@@ -15,6 +15,7 @@ This document specifies the architecture for a **catalog-agnostic medical code e
 - **Catalog-agnostic**: Single architecture supports multiple code systems
 - **Database-driven**: All code logic stored in database tables, not hardcoded
 - **Rules-based validation**: Configurable validation rules stored as data
+- **Guided coding**: Decision tree navigation to reach most specific codes
 - **Performance-first**: Sub-100ms search response times
 - **API-first**: RESTful API for all operations
 - **Version-aware**: Support multiple code set versions simultaneously
@@ -27,12 +28,13 @@ This document specifies the architecture for a **catalog-agnostic medical code e
 2. [Core Data Model](#2-core-data-model)
 3. [Component Architecture](#3-component-architecture)
 4. [Code Search Engine](#4-code-search-engine)
-5. [Validation Engine](#5-validation-engine)
-6. [API Specifications](#6-api-specifications)
-7. [Performance Requirements](#7-performance-requirements)
-8. [Data Loading Pipeline](#8-data-loading-pipeline)
-9. [Deployment Architecture](#9-deployment-architecture)
-10. [Security & Compliance](#10-security--compliance)
+5. [Guided Coding Engine](#5-guided-coding-engine)
+6. [Validation Engine](#6-validation-engine)
+7. [API Specifications](#7-api-specifications)
+8. [Performance Requirements](#8-performance-requirements)
+9. [Data Loading Pipeline](#9-data-loading-pipeline)
+10. [Deployment Architecture](#10-deployment-architecture)
+11. [Security & Compliance](#11-security--compliance)
 
 ---
 
@@ -42,10 +44,11 @@ This document specifies the architecture for a **catalog-agnostic medical code e
 
 The encoder provides medical coders with:
 1. **Fast code search** with fuzzy matching and synonyms
-2. **Code validation** against demographic and clinical rules
-3. **Edit checking** (NCCI, MUE, age/sex edits)
-4. **Code relationships** (excludes, includes, code-also)
-5. **Real-time feedback** on code selection impact
+2. **Guided coding** via decision tree navigation to most specific codes
+3. **Code validation** against demographic and clinical rules
+4. **Edit checking** (NCCI, MUE, age/sex edits)
+5. **Code relationships** (excludes, includes, code-also)
+6. **Real-time feedback** on code selection impact
 
 ### 1.2 High-Level Architecture
 
@@ -64,14 +67,18 @@ The encoder provides medical coders with:
 │                  APPLICATION LAYER                           │
 │                                                               │
 │  ┌─────────────┐  ┌──────────────┐  ┌─────────────────┐    │
-│  │   Search    │  │  Validation  │  │   Relationship  │    │
-│  │   Engine    │  │   Engine     │  │     Engine      │    │
+│  │   Search    │  │   Guided     │  │   Validation    │    │
+│  │   Engine    │  │   Coding     │  │     Engine      │    │
 │  └─────────────┘  └──────────────┘  └─────────────────┘    │
 │                                                               │
 │  ┌─────────────┐  ┌──────────────┐  ┌─────────────────┐    │
-│  │    Edit     │  │   Version    │  │     Cache       │    │
-│  │   Checker   │  │   Manager    │  │     Layer       │    │
+│  │Relationship │  │    Edit      │  │    Version      │    │
+│  │   Engine    │  │   Checker    │  │    Manager      │    │
 │  └─────────────┘  └──────────────┘  └─────────────────┘    │
+│                                                               │
+│  ┌───────────────────────────────────────────────────────┐  │
+│  │                     Cache Layer                        │  │
+│  └───────────────────────────────────────────────────────┘  │
 └──────────────────────────┬──────────────────────────────────┘
                            │
 ┌──────────────────────────┴──────────────────────────────────┐
@@ -385,6 +392,149 @@ CREATE TABLE code_hierarchies (
 
 CREATE INDEX idx_hierarchy_parent ON code_hierarchies(parent_id);
 CREATE INDEX idx_hierarchy_codeset ON code_hierarchies(code_set_id);
+```
+
+#### 2.2.9 Guided Coding Tables
+
+**CRITICAL DESIGN**: These tables support the question-answer workflow that guides coders from a general term to the most specific billable code.
+
+```sql
+-- Decision trees for guided coding (one per code category/concept)
+CREATE TABLE coding_trees (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    code_set_id UUID REFERENCES code_sets(id),
+
+    root_node_id UUID,                    -- Entry point (set after nodes created)
+    entry_code VARCHAR(20),               -- Category code that triggers this tree (e.g., 'S72')
+    entry_terms TEXT[],                   -- Search terms that trigger this tree
+    title VARCHAR(255) NOT NULL,          -- "Femur Fracture Coding"
+    description TEXT,                     -- Help text for coders
+
+    is_active BOOLEAN DEFAULT TRUE,
+    created_at TIMESTAMP DEFAULT NOW(),
+    updated_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX idx_trees_entry_code ON coding_trees(code_set_id, entry_code);
+CREATE INDEX idx_trees_active ON coding_trees(code_set_id, is_active) WHERE is_active = TRUE;
+
+-- Nodes in the decision tree (questions or terminals)
+CREATE TABLE coding_tree_nodes (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    tree_id UUID REFERENCES coding_trees(id) ON DELETE CASCADE,
+
+    node_type VARCHAR(20) NOT NULL,       -- 'question', 'terminal', 'info'
+
+    -- For question nodes
+    question_text TEXT,                   -- "Which part of the femur?"
+    help_text TEXT,                       -- Additional guidance for coders
+    input_type VARCHAR(20),               -- 'single_choice', 'multi_choice', 'yes_no'
+
+    -- For terminal nodes
+    resolved_code VARCHAR(20),            -- Final code (e.g., 'S72.001A')
+    requires_additional BOOLEAN DEFAULT FALSE,  -- Need to code additional conditions?
+    additional_code_prompt TEXT,          -- "Also code any associated wound infection"
+
+    -- For info nodes (display information, auto-advance)
+    info_text TEXT,
+
+    -- Display ordering
+    display_order INTEGER DEFAULT 0,
+
+    created_at TIMESTAMP DEFAULT NOW()
+);
+
+CREATE INDEX idx_nodes_tree ON coding_tree_nodes(tree_id);
+CREATE INDEX idx_nodes_type ON coding_tree_nodes(tree_id, node_type);
+
+-- Edges connecting nodes (answers that lead to next question or terminal)
+CREATE TABLE coding_tree_edges (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+
+    from_node_id UUID REFERENCES coding_tree_nodes(id) ON DELETE CASCADE,
+    to_node_id UUID REFERENCES coding_tree_nodes(id) ON DELETE CASCADE,
+
+    -- The answer that triggers this edge
+    answer_value VARCHAR(100) NOT NULL,   -- 'left', 'right', 'yes', 'displaced'
+    answer_display TEXT NOT NULL,         -- "Left side" (shown in UI)
+
+    -- Optional: Only show this edge if previous answers match
+    condition JSONB,                      -- {"laterality": "bilateral"} or null
+
+    -- Display ordering within a question's options
+    display_order INTEGER DEFAULT 0,
+
+    created_at TIMESTAMP DEFAULT NOW(),
+
+    UNIQUE(from_node_id, answer_value)
+);
+
+CREATE INDEX idx_edges_from ON coding_tree_edges(from_node_id);
+CREATE INDEX idx_edges_to ON coding_tree_edges(to_node_id);
+
+-- Track coding sessions (stateful navigation through trees)
+CREATE TABLE coding_sessions (
+    id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    tree_id UUID REFERENCES coding_trees(id),
+    user_id UUID,                         -- Who is coding (optional, for analytics)
+
+    current_node_id UUID REFERENCES coding_tree_nodes(id),
+    answers JSONB DEFAULT '{}',           -- {"part": "neck", "side": "left", "type": "displaced"}
+    path UUID[] DEFAULT '{}',             -- Node IDs traversed (for back navigation)
+
+    status VARCHAR(20) DEFAULT 'in_progress',  -- 'in_progress', 'completed', 'abandoned'
+    resolved_codes VARCHAR(20)[],         -- Final code(s) selected
+
+    -- Context passed in at session start
+    initial_context JSONB,                -- {"search_term": "femur fracture", "patient_age": 45}
+
+    started_at TIMESTAMP DEFAULT NOW(),
+    completed_at TIMESTAMP,
+
+    -- Session expiration (for cleanup)
+    expires_at TIMESTAMP DEFAULT NOW() + INTERVAL '24 hours'
+);
+
+CREATE INDEX idx_sessions_user ON coding_sessions(user_id, status);
+CREATE INDEX idx_sessions_tree ON coding_sessions(tree_id);
+CREATE INDEX idx_sessions_expires ON coding_sessions(expires_at) WHERE status = 'in_progress';
+```
+
+**Design Rationale:**
+- **`coding_trees`**: Entry point for guided coding, triggered by category codes or search terms
+- **`coding_tree_nodes`**: Questions, terminals, or info displays in the decision flow
+- **`coding_tree_edges`**: Answers that connect questions; supports conditional display
+- **`coding_sessions`**: Stateful tracking allows resuming interrupted coding, back navigation, and analytics
+- **Conditional edges**: Some options only appear based on previous answers (e.g., "bilateral" options)
+
+**Example Tree: Femur Fracture (S72)**
+
+```
+Tree: "Femur Fracture Coding" (entry_code: S72)
+│
+├─ Q1: "Which part of the femur?" [single_choice]
+│   ├─ "Head" → Q2a (head-specific questions)
+│   ├─ "Neck" → Q2b
+│   ├─ "Shaft" → Q2c
+│   └─ "Distal end" → Q2d
+│
+├─ Q2b: "Which side?" [single_choice]
+│   ├─ "Left" → Q3
+│   ├─ "Right" → Q3
+│   └─ "Unspecified" → Q3
+│
+├─ Q3: "Type of fracture?" [single_choice]
+│   ├─ "Displaced" → Q4
+│   └─ "Nondisplaced" → Q4
+│
+├─ Q4: "Episode of care?" [single_choice]
+│   ├─ "Initial encounter" → TERMINAL(S72.001A)
+│   ├─ "Subsequent encounter, routine healing" → TERMINAL(S72.001D)
+│   ├─ "Subsequent encounter, delayed healing" → TERMINAL(S72.001G)
+│   └─ "Sequela" → TERMINAL(S72.001S)
+│
+└─ TERMINAL: code="S72.001A", requires_additional=true
+    └─ "Also code external cause if applicable (W00-Y99)"
 ```
 
 ### 2.3 Elasticsearch Index Schema
@@ -824,6 +974,162 @@ class VersionManager:
         pass
 ```
 
+#### 3.1.6 Guided Coding Engine Component
+
+**Responsibility**: Navigate decision trees to guide coders from general terms to specific billable codes
+
+**Key Features**:
+- Session-based stateful navigation through coding trees
+- Support for back navigation (undo previous answers)
+- Conditional question display based on previous answers
+- Integration with search (trigger guided coding from search results)
+- Session persistence for resuming interrupted coding
+
+**Implementation**:
+```python
+class GuidedCodingEngine:
+    """
+    Manages decision tree navigation for code selection.
+
+    Workflow:
+    1. Coder searches for "femur fracture"
+    2. Search returns category code S72 with has_guided_coding=True
+    3. Coder starts guided coding session
+    4. Engine presents questions one at a time
+    5. Coder answers questions
+    6. Engine traverses tree based on answers
+    7. Terminal node reached → return specific billable code
+    """
+
+    def __init__(self, db_session, cache_client):
+        self.db = db_session
+        self.cache = cache_client
+
+    def find_tree_for_code(
+        self,
+        code: str,
+        code_system: str,
+        version: str = None
+    ) -> Optional[CodingTree]:
+        """
+        Find guided coding tree for a category code.
+
+        Matches on:
+        - Exact entry_code match (e.g., 'S72')
+        - Parent category match (e.g., 'S72.0' matches tree for 'S72')
+        """
+        pass
+
+    def find_tree_for_search_term(
+        self,
+        term: str,
+        code_system: str
+    ) -> Optional[CodingTree]:
+        """
+        Find guided coding tree by search term.
+
+        Matches against coding_trees.entry_terms array.
+        """
+        pass
+
+    def start_session(
+        self,
+        tree_id: UUID,
+        user_id: Optional[UUID] = None,
+        initial_context: Optional[dict] = None
+    ) -> CodingSession:
+        """
+        Start a new guided coding session.
+
+        Returns session with first question ready.
+
+        Args:
+            tree_id: The coding tree to navigate
+            user_id: Optional user for analytics
+            initial_context: Optional context (patient age, search term, etc.)
+        """
+        pass
+
+    def get_current_state(
+        self,
+        session_id: UUID
+    ) -> SessionState:
+        """
+        Get current session state including current question or terminal result.
+
+        Returns:
+            SessionState with either:
+            - current_question: Question with options
+            - terminal_result: Final code(s) if coding complete
+        """
+        pass
+
+    def submit_answer(
+        self,
+        session_id: UUID,
+        answer_value: str
+    ) -> SessionState:
+        """
+        Submit answer for current question and advance to next node.
+
+        Args:
+            session_id: Active coding session
+            answer_value: The answer value (matches edge.answer_value)
+
+        Returns:
+            Updated SessionState with next question or terminal result
+        """
+        pass
+
+    def go_back(
+        self,
+        session_id: UUID
+    ) -> SessionState:
+        """
+        Return to previous question.
+
+        Pops the last node from path and removes its answer.
+        """
+        pass
+
+    def abandon_session(
+        self,
+        session_id: UUID
+    ):
+        """
+        Mark session as abandoned (for analytics).
+        """
+        pass
+```
+
+**Guided Coding Flow**:
+```
+1. User searches: "femur fracture"
+   ↓
+2. Search returns category code S72 with has_guided_coding=True
+   ↓
+3. User clicks "Code with guided assistant"
+   ↓
+4. API: POST /api/v1/coding/sessions {tree_id or code}
+   ↓
+5. Engine creates session, returns first question:
+   "Which part of the femur?"
+   Options: [Head, Neck, Shaft, Distal end]
+   ↓
+6. User selects "Neck"
+   ↓
+7. API: POST /api/v1/coding/sessions/{id}/answer {answer: "neck"}
+   ↓
+8. Engine advances, returns next question:
+   "Which side?"
+   Options: [Left, Right, Unspecified]
+   ↓
+9. ... continues until terminal node ...
+   ↓
+10. Terminal reached: Return final code S72.001A
+    with prompt: "Also code external cause if applicable"
+```
+
 ### 3.2 Component Interaction Flow
 
 **Example: User Searches for Code**
@@ -966,9 +1272,244 @@ GET /api/v1/codes/ICD10CM/I21.09?version=FY2025
 
 ---
 
-## 5. Validation Engine
+## 5. Guided Coding Engine
 
-### 5.1 Validation Rule Types
+The Guided Coding Engine provides a question-answer workflow that helps coders navigate from general search terms to the most specific billable code. This is essential for complex code hierarchies where multiple levels of specificity exist (e.g., ICD-10-CM fracture codes with laterality, type, and episode of care).
+
+### 5.1 Guided Coding Workflow
+
+```
+┌─────────────────────────────────────────────────────────────────────────┐
+│                        GUIDED CODING WORKFLOW                            │
+├─────────────────────────────────────────────────────────────────────────┤
+│                                                                          │
+│  1. ENTRY POINT                                                          │
+│     ┌─────────────────────┐                                              │
+│     │ User searches for   │──→ Search returns category code             │
+│     │ "femur fracture"    │    S72 with has_guided_coding=true          │
+│     └─────────────────────┘                                              │
+│                │                                                         │
+│                ▼                                                         │
+│  2. SESSION START                                                        │
+│     ┌─────────────────────┐                                              │
+│     │ User clicks         │──→ POST /api/v1/coding/sessions             │
+│     │ "Start guided coding"│   Creates new session, returns Q1          │
+│     └─────────────────────┘                                              │
+│                │                                                         │
+│                ▼                                                         │
+│  3. QUESTION LOOP                                                        │
+│     ┌─────────────────────┐                                              │
+│     │ Display question    │   "Which part of the femur?"                │
+│     │ with options        │   [Head] [Neck] [Shaft] [Distal]            │
+│     └─────────────────────┘                                              │
+│                │                                                         │
+│                ▼                                                         │
+│     ┌─────────────────────┐                                              │
+│     │ User selects answer │──→ POST /sessions/{id}/answer               │
+│     │ "Neck"              │    Engine advances to next node             │
+│     └─────────────────────┘                                              │
+│                │                                                         │
+│           ┌────┴────┐                                                    │
+│           ▼         ▼                                                    │
+│     [More Qs?]  [Terminal?]                                              │
+│         │           │                                                    │
+│         │           ▼                                                    │
+│         │     ┌─────────────────────┐                                    │
+│         │     │ Return final code   │  S72.001A                         │
+│         │     │ with suggestions    │  "Also code external cause"       │
+│         │     └─────────────────────┘                                    │
+│         │                                                                │
+│         └──→ Loop back to Question                                       │
+│                                                                          │
+│  4. NAVIGATION                                                           │
+│     - User can go back: POST /sessions/{id}/back                        │
+│     - User can abandon: DELETE /sessions/{id}                           │
+│     - Sessions expire after 24 hours                                    │
+│                                                                          │
+└─────────────────────────────────────────────────────────────────────────┘
+```
+
+### 5.2 Integration with Search
+
+Search results indicate when guided coding is available:
+
+```python
+class CodeSearchResult:
+    code: str
+    description: str
+    is_billable: bool
+    has_guided_coding: bool      # NEW: indicates tree exists
+    guided_coding_tree_id: UUID  # NEW: tree ID for starting session
+```
+
+**Search Response Example**:
+```json
+{
+  "results": [
+    {
+      "code": "S72",
+      "description": "Fracture of femur",
+      "is_billable": false,
+      "has_guided_coding": true,
+      "guided_coding_tree_id": "550e8400-e29b-41d4-a716-446655440000"
+    }
+  ]
+}
+```
+
+### 5.3 Session State Management
+
+Sessions track the coder's progress through the decision tree:
+
+```python
+@dataclass
+class SessionState:
+    session_id: UUID
+    completed: bool
+
+    # If not completed, current question
+    current_question: Optional[Question]
+
+    # If completed, terminal result
+    terminal_result: Optional[TerminalResult]
+
+    # Progress indicator
+    progress: ProgressInfo
+
+    # All answers so far (for display/debugging)
+    answers: Dict[str, str]
+
+@dataclass
+class Question:
+    node_id: UUID
+    question_text: str
+    help_text: Optional[str]
+    input_type: str  # 'single_choice', 'multi_choice', 'yes_no'
+    options: List[QuestionOption]
+
+@dataclass
+class QuestionOption:
+    value: str       # Internal value (e.g., 'left')
+    display: str     # Display text (e.g., 'Left side')
+
+@dataclass
+class TerminalResult:
+    code: str
+    description: str
+    requires_additional: bool
+    additional_prompt: Optional[str]
+    suggested_codes: List[str]
+
+@dataclass
+class ProgressInfo:
+    current_step: int
+    estimated_total: int
+    percentage: int
+```
+
+### 5.4 Conditional Logic
+
+Some questions only appear based on previous answers:
+
+```python
+# Edge with condition: only show "Bilateral" option if anatomical site supports it
+{
+    "from_node_id": "q_laterality",
+    "to_node_id": "q_bilateral_type",
+    "answer_value": "bilateral",
+    "answer_display": "Bilateral (both sides)",
+    "condition": {
+        "anatomical_site": ["knee", "hip", "wrist"]  # Only these support bilateral
+    }
+}
+```
+
+The engine filters options based on conditions:
+
+```python
+def _get_available_options(self, node_id: UUID, answers: dict) -> List[Edge]:
+    edges = self.db.query(CodingTreeEdge).filter(
+        CodingTreeEdge.from_node_id == node_id
+    ).all()
+
+    return [
+        edge for edge in edges
+        if self._condition_matches(edge.condition, answers)
+    ]
+
+def _condition_matches(self, condition: dict, answers: dict) -> bool:
+    if not condition:
+        return True
+
+    for key, allowed_values in condition.items():
+        if answers.get(key) not in allowed_values:
+            return False
+
+    return True
+```
+
+### 5.5 Tree Data Population
+
+Decision trees can be populated via:
+
+1. **Auto-generation from ICD-10 structure**: Parse the tabular XML to build trees based on code hierarchy and required specificity (7th character, laterality)
+
+2. **Manual curation**: For complex clinical scenarios where the hierarchy alone isn't sufficient
+
+3. **Hybrid**: Auto-generate base trees, then manually refine question wording and add clinical guidance
+
+**Example: Auto-generating from ICD-10-CM structure**:
+
+```python
+class TreeGenerator:
+    """
+    Generates coding trees from ICD-10-CM tabular structure.
+    """
+
+    def generate_tree_for_category(
+        self,
+        category_code: str,  # e.g., 'S72'
+        code_set_id: UUID
+    ) -> CodingTree:
+        """
+        Build decision tree for a code category.
+
+        Algorithm:
+        1. Get all codes under category
+        2. Identify differentiating factors:
+           - Subcategory (anatomical site)
+           - Laterality (left/right/unspecified)
+           - Type (displaced/nondisplaced)
+           - Episode (initial/subsequent/sequela)
+        3. Build tree with questions for each factor
+        4. Terminal nodes = billable codes
+        """
+        pass
+```
+
+### 5.6 Performance Considerations
+
+**Caching**:
+- Cache tree structure (changes only on code set updates)
+- Don't cache sessions (user-specific, short-lived)
+
+**Session Cleanup**:
+- Expired sessions cleaned up via scheduled job
+- Sessions auto-expire after 24 hours of inactivity
+
+**Performance Targets**:
+| Operation | Target |
+|-----------|--------|
+| Start session | < 50ms |
+| Submit answer | < 30ms |
+| Go back | < 30ms |
+| Get session state | < 20ms |
+
+---
+
+## 6. Validation Engine
+
+### 6.1 Validation Rule Types
 
 #### 5.1.1 Demographic Validation
 
@@ -1146,7 +1687,7 @@ class EditValidator:
         return None
 ```
 
-### 5.2 Validation Pipeline
+### 6.2 Validation Pipeline
 
 ```python
 class ValidationPipeline:
@@ -1196,7 +1737,7 @@ class ValidationPipeline:
         return report
 ```
 
-### 5.3 Validation Response Format
+### 6.3 Validation Response Format
 
 ```json
 {
@@ -1240,9 +1781,9 @@ class ValidationPipeline:
 
 ---
 
-## 6. API Specifications
+## 7. API Specifications
 
-### 6.1 API Design Principles
+### 7.1 API Design Principles
 
 - **RESTful**: Resource-based URLs, standard HTTP methods
 - **Versioned**: `/api/v1/...` for future compatibility
@@ -1251,9 +1792,9 @@ class ValidationPipeline:
 - **Rate-limited**: 1000 requests/hour per API key (configurable)
 - **Documented**: OpenAPI 3.0 spec auto-generated from FastAPI
 
-### 6.2 Core Endpoints
+### 7.2 Core Endpoints
 
-#### 6.2.1 Code Search Endpoints
+#### 7.2.1 Code Search Endpoints
 
 ```http
 ### Search for codes
@@ -1370,7 +1911,7 @@ Response: 200 OK
 }
 ```
 
-#### 6.2.2 Validation Endpoints
+#### 7.2.2 Validation Endpoints
 
 ```http
 ### Validate single code
@@ -1447,7 +1988,7 @@ Response: 200 OK
 }
 ```
 
-#### 6.2.3 Relationship Endpoints
+#### 7.2.3 Relationship Endpoints
 
 ```http
 ### Get related codes
@@ -1500,7 +2041,7 @@ Response: 200 OK
 }
 ```
 
-#### 6.2.4 Version Management Endpoints
+#### 7.2.4 Version Management Endpoints
 
 ```http
 ### List available versions
@@ -1560,7 +2101,162 @@ Response: 200 OK
 }
 ```
 
-### 6.3 Authentication & Rate Limiting
+#### 7.2.5 Guided Coding Endpoints
+
+```http
+### Start guided coding session
+POST /api/v1/coding/sessions
+Request Body:
+{
+  "code_system": "ICD10CM",
+  "entry_point": "S72",           # Category code OR
+  "search_term": "femur fracture", # Search term (optional alternative)
+  "context": {                     # Optional patient context
+    "patient_age": 45,
+    "patient_sex": "F"
+  }
+}
+
+Response: 201 Created
+{
+  "session_id": "550e8400-e29b-41d4-a716-446655440000",
+  "tree_id": "660e8400-e29b-41d4-a716-446655440001",
+  "tree_title": "Femur Fracture Coding",
+  "current_question": {
+    "node_id": "770e8400-e29b-41d4-a716-446655440002",
+    "question_text": "Which part of the femur?",
+    "help_text": "Select the anatomical location of the fracture",
+    "input_type": "single_choice",
+    "options": [
+      {"value": "head", "display": "Head of femur"},
+      {"value": "neck", "display": "Neck of femur"},
+      {"value": "shaft", "display": "Shaft of femur"},
+      {"value": "distal", "display": "Distal end of femur"}
+    ]
+  },
+  "progress": {
+    "current_step": 1,
+    "estimated_total": 5,
+    "percentage": 20
+  }
+}
+
+### Submit answer to current question
+POST /api/v1/coding/sessions/{session_id}/answer
+Request Body:
+{
+  "answer": "neck"
+}
+
+Response: 200 OK
+{
+  "session_id": "550e8400-e29b-41d4-a716-446655440000",
+  "current_question": {
+    "node_id": "880e8400-e29b-41d4-a716-446655440003",
+    "question_text": "Which side?",
+    "input_type": "single_choice",
+    "options": [
+      {"value": "left", "display": "Left"},
+      {"value": "right", "display": "Right"},
+      {"value": "unspecified", "display": "Unspecified"}
+    ]
+  },
+  "answers_so_far": {
+    "part": "neck"
+  },
+  "progress": {
+    "current_step": 2,
+    "estimated_total": 5,
+    "percentage": 40
+  }
+}
+
+### Submit answer - Terminal reached
+POST /api/v1/coding/sessions/{session_id}/answer
+Request Body:
+{
+  "answer": "initial"
+}
+
+Response: 200 OK
+{
+  "session_id": "550e8400-e29b-41d4-a716-446655440000",
+  "completed": true,
+  "terminal_result": {
+    "code": "S72.001A",
+    "description": "Fracture of unspecified part of neck of right femur, initial encounter",
+    "is_billable": true,
+    "requires_additional": true,
+    "additional_prompt": "Also code external cause of injury (W00-Y99) if applicable"
+  },
+  "answers": {
+    "part": "neck",
+    "side": "right",
+    "type": "displaced",
+    "episode": "initial"
+  },
+  "suggested_additional_codes": [
+    {
+      "code": "W19.XXXA",
+      "description": "Unspecified fall, initial encounter",
+      "reason": "Common external cause for fractures"
+    }
+  ]
+}
+
+### Get current session state
+GET /api/v1/coding/sessions/{session_id}
+
+Response: 200 OK
+{
+  "session_id": "...",
+  "status": "in_progress",
+  "current_question": {...},
+  "answers_so_far": {...},
+  "progress": {...}
+}
+
+### Go back to previous question
+POST /api/v1/coding/sessions/{session_id}/back
+
+Response: 200 OK
+{
+  "session_id": "...",
+  "current_question": {
+    "node_id": "...",
+    "question_text": "Which part of the femur?",
+    ...
+  },
+  "answers_so_far": {},
+  "progress": {
+    "current_step": 1,
+    "estimated_total": 5,
+    "percentage": 20
+  }
+}
+
+### Abandon session
+DELETE /api/v1/coding/sessions/{session_id}
+
+Response: 204 No Content
+
+### List active sessions for user (optional)
+GET /api/v1/coding/sessions?status=in_progress
+
+Response: 200 OK
+{
+  "sessions": [
+    {
+      "session_id": "...",
+      "tree_title": "Femur Fracture Coding",
+      "started_at": "2026-02-04T10:30:00Z",
+      "progress": {...}
+    }
+  ]
+}
+```
+
+### 7.3 Authentication & Rate Limiting
 
 ```python
 # API Key authentication
@@ -1618,9 +2314,9 @@ async def rate_limit(request: Request, call_next):
 
 ---
 
-## 7. Performance Requirements
+## 8. Performance Requirements
 
-### 7.1 Response Time Targets
+### 8.1 Response Time Targets
 
 | Endpoint | Target (p50) | Target (p95) | Target (p99) |
 |----------|--------------|--------------|--------------|
@@ -1631,13 +2327,13 @@ async def rate_limit(request: Request, call_next):
 | Claim validation (10 codes) | < 200ms | < 500ms | < 1000ms |
 | Relationship query | < 50ms | < 100ms | < 200ms |
 
-### 7.2 Throughput Targets
+### 8.2 Throughput Targets
 
 - **Sustained load**: 100 requests/second
 - **Peak load**: 500 requests/second (5x sustained)
 - **Concurrent users**: 500 simultaneous users
 
-### 7.3 Database Performance
+### 8.3 Database Performance
 
 ```sql
 -- Expected query performance benchmarks
@@ -1675,7 +2371,7 @@ WHERE source_code_id = ?
 -- Should use: idx_relationships_source
 ```
 
-### 7.4 Caching Strategy
+### 8.4 Caching Strategy
 
 **Three-tier caching:**
 
@@ -1719,17 +2415,17 @@ f"ncci:{version}:{code1}:{code2}"
 
 ---
 
-## 8. Data Loading Pipeline
+## 9. Data Loading Pipeline
 
-### 8.1 ETL Architecture
+### 9.1 ETL Architecture
 
 ```
 CMS Source Files → Download → Parse → Transform → Load → Validate → Index
 ```
 
-### 8.2 Data Loaders
+### 9.2 Data Loaders
 
-#### 8.2.1 ICD-10-CM Loader
+#### 9.2.1 ICD-10-CM Loader
 
 ```python
 class ICD10CMLoader:
@@ -1799,7 +2495,7 @@ class ICD10CMLoader:
         pass
 ```
 
-#### 8.2.2 CPT Loader
+#### 9.2.2 CPT Loader
 
 ```python
 class CPTLoader:
@@ -1839,7 +2535,7 @@ class CPTLoader:
         pass
 ```
 
-#### 8.2.3 NCCI Edits Loader
+#### 9.2.3 NCCI Edits Loader
 
 ```python
 class NCCILoader:
@@ -1886,7 +2582,7 @@ class NCCILoader:
         pass
 ```
 
-### 8.3 Data Validation Pipeline
+### 9.3 Data Validation Pipeline
 
 ```python
 class DataValidator:
@@ -1942,7 +2638,7 @@ class DataValidator:
         return CheckResult(passed=True)
 ```
 
-### 8.4 Data Update Strategy
+### 9.4 Data Update Strategy
 
 **Annual Major Updates** (October 1):
 1. Download new code set files
@@ -1966,9 +2662,9 @@ class DataValidator:
 
 ---
 
-## 9. Deployment Architecture
+## 10. Deployment Architecture
 
-### 9.1 Production Deployment (Kubernetes)
+### 10.1 Production Deployment (Kubernetes)
 
 ```yaml
 # kubernetes/deployment.yaml
@@ -2034,7 +2730,7 @@ spec:
   type: LoadBalancer
 ```
 
-### 9.2 Database Deployment
+### 10.2 Database Deployment
 
 ```yaml
 # PostgreSQL with replication
@@ -2068,7 +2764,7 @@ spec:
           storage: 100Gi
 ```
 
-### 9.3 Elasticsearch Cluster
+### 10.3 Elasticsearch Cluster
 
 ```yaml
 apiVersion: elasticsearch.k8s.elastic.co/v1
@@ -2093,7 +2789,7 @@ spec:
             storage: 50Gi
 ```
 
-### 9.4 Monitoring & Observability
+### 10.4 Monitoring & Observability
 
 **Metrics (Prometheus)**:
 ```python
@@ -2186,9 +2882,9 @@ async def get_code(system: str, code: str):
 
 ---
 
-## 10. Security & Compliance
+## 11. Security & Compliance
 
-### 10.1 Security Requirements
+### 11.1 Security Requirements
 
 **Authentication**:
 - API key-based authentication for all endpoints
@@ -2212,7 +2908,7 @@ async def get_code(system: str, code: str):
 - All data modifications logged
 - Audit logs retained for 7 years (HIPAA requirement)
 
-### 10.2 Compliance Considerations
+### 11.2 Compliance Considerations
 
 **HIPAA Compliance** (if handling PHI):
 - This encoder does NOT process PHI directly
@@ -2231,7 +2927,7 @@ async def get_code(system: str, code: str):
 - NCCI edits: Public domain (CMS)
 - MS-DRG logic: Public domain (CMS)
 
-### 10.3 Disaster Recovery
+### 11.3 Disaster Recovery
 
 **Backup Strategy**:
 - PostgreSQL: Continuous WAL archiving + daily snapshots
@@ -2276,7 +2972,11 @@ async def get_code(system: str, code: str):
 | `ncci_edits` | ~1,500,000 | 400 MB |
 | `validation_rules` | ~100 | < 1 MB |
 | `code_hierarchies` | ~5,000 | 10 MB |
-| **Total** | **~3.2M rows** | **~1.5 GB** |
+| `coding_trees` | ~500 | < 1 MB |
+| `coding_tree_nodes` | ~50,000 | 20 MB |
+| `coding_tree_edges` | ~150,000 | 30 MB |
+| `coding_sessions` | ~100,000 (transient) | 50 MB |
+| **Total** | **~3.5M rows** | **~1.6 GB** |
 
 **With indexes**: ~3 GB total database size
 
@@ -2303,6 +3003,7 @@ async def get_code(system: str, code: str):
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
 | 1.0 | 2026-02-04 | Engineering Team | Initial draft |
+| 1.1 | 2026-02-04 | Engineering Team | Added Guided Coding Engine (Section 5) |
 
 ---
 
