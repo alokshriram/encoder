@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D38
+  title: Neoplasm of uncertain behavior of middle ear and respiratory and intrathoracic organs
+  description: Guided coding for neoplasm of uncertain behavior of middle ear and respiratory and intrathoracic organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D38
+nodes:
+- id: q_D38
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of middle ear and respiratory and intrathoracic organs:'
+  answers:
+  - text: larynx
+    code: larynx
+    next: t_D38_0
+  - text: trachea, bronchus and lung
+    code: trachea_bronchus_and_lung
+    next: t_D38_1
+  - text: pleura
+    code: pleura
+    next: t_D38_2
+  - text: mediastinum
+    code: mediastinum
+    next: t_D38_3
+  - text: thymus
+    code: thymus
+    next: t_D38_4
+  - text: other respiratory organs
+    code: other_respiratory_organs
+    next: t_D38_5
+  - text: respiratory organ, unspecified
+    code: respiratory_organ_unspecified
+    next: t_D38_6
+- id: t_D38_0
+  type: terminal
+  code: D38.0
+  description: Neoplasm of uncertain behavior of larynx
+- id: t_D38_1
+  type: terminal
+  code: D38.1
+  description: Neoplasm of uncertain behavior of trachea, bronchus and lung
+- id: t_D38_2
+  type: terminal
+  code: D38.2
+  description: Neoplasm of uncertain behavior of pleura
+- id: t_D38_3
+  type: terminal
+  code: D38.3
+  description: Neoplasm of uncertain behavior of mediastinum
+- id: t_D38_4
+  type: terminal
+  code: D38.4
+  description: Neoplasm of uncertain behavior of thymus
+- id: t_D38_5
+  type: terminal
+  code: D38.5
+  description: Neoplasm of uncertain behavior of other respiratory organs
+- id: t_D38_6
+  type: terminal
+  code: D38.6
+  description: Neoplasm of uncertain behavior of respiratory organ, unspecified

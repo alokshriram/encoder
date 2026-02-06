@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X06
+  title: Exposure to ignition or melting of other clothing and apparel
+  description: Guided coding for exposure to ignition or melting of other clothing and apparel
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X06
+nodes:
+- id: q_X06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of plastic jewelry
+    code: of_plastic_jewelry
+    next: q_X06_0
+  - text: melting of plastic jewelry
+    code: melting_of_plastic_jewelry
+    next: q_X06_1
+  - text: of other clothing and apparel
+    code: of_other_clothing_and_apparel
+    next: q_X06_2
+  - text: melting of other clothing and apparel
+    code: melting_of_other_clothing_and_
+    next: q_X06_3
+- id: q_X06_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X06_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X06_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X06_0XXS
+- id: q_X06_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X06_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X06_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X06_1XXS
+- id: q_X06_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X06_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X06_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X06_2XXS
+- id: q_X06_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X06_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X06_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X06_3XXS
+- id: t_X06_0XXA
+  type: terminal
+  code: X06.0XXA
+  description: Exposure to ignition of plastic jewelry, initial encounter
+- id: t_X06_0XXD
+  type: terminal
+  code: X06.0XXD
+  description: Exposure to ignition of plastic jewelry, subsequent encounter
+- id: t_X06_0XXS
+  type: terminal
+  code: X06.0XXS
+  description: Exposure to ignition of plastic jewelry, sequela
+- id: t_X06_1XXA
+  type: terminal
+  code: X06.1XXA
+  description: Exposure to melting of plastic jewelry, initial encounter
+- id: t_X06_1XXD
+  type: terminal
+  code: X06.1XXD
+  description: Exposure to melting of plastic jewelry, subsequent encounter
+- id: t_X06_1XXS
+  type: terminal
+  code: X06.1XXS
+  description: Exposure to melting of plastic jewelry, sequela
+- id: t_X06_2XXA
+  type: terminal
+  code: X06.2XXA
+  description: Exposure to ignition of other clothing and apparel, initial encounter
+- id: t_X06_2XXD
+  type: terminal
+  code: X06.2XXD
+  description: Exposure to ignition of other clothing and apparel, subsequent encounter
+- id: t_X06_2XXS
+  type: terminal
+  code: X06.2XXS
+  description: Exposure to ignition of other clothing and apparel, sequela
+- id: t_X06_3XXA
+  type: terminal
+  code: X06.3XXA
+  description: Exposure to melting of other clothing and apparel, initial encounter
+- id: t_X06_3XXD
+  type: terminal
+  code: X06.3XXD
+  description: Exposure to melting of other clothing and apparel, subsequent encounter
+- id: t_X06_3XXS
+  type: terminal
+  code: X06.3XXS
+  description: Exposure to melting of other clothing and apparel, sequela

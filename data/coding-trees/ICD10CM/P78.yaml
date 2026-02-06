@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P78
+  title: Other perinatal digestive system disorders
+  description: Guided coding for other perinatal digestive system disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P78
+nodes:
+- id: q_P78
+  type: question
+  question: 'Select the specific type of other perinatal digestive system disorders:'
+  answers:
+  - text: Perinatal intestinal perforation
+    code: perinatal_intestinal_perforati
+    next: t_P78_0
+  - text: neonatal peritonitis
+    code: neonatal_peritonitis
+    next: t_P78_1
+  - text: Neonatal hematemesis and melena due to swallowed maternal blood
+    code: neonatal_hematemesis_and_melen
+    next: t_P78_2
+  - text: Noninfective neonatal diarrhea
+    code: noninfective_neonatal_diarrhea
+    next: t_P78_3
+  - text: specified perinatal digestive system disorders
+    code: specified_perinatal_digestive_
+    next: q_P78_8
+  - text: Perinatal digestive system disorder, unspecified
+    code: perinatal_digestive_system_dis
+    next: t_P78_9
+- id: q_P78_8
+  type: question
+  question: 'Select the specific type of other specified perinatal digestive system disorders:'
+  answers:
+  - text: Congenital cirrhosis (of liver)
+    code: congenital_cirrhosis_of_liver
+    next: t_P78_81
+  - text: Peptic ulcer of newborn
+    code: peptic_ulcer_of_newborn
+    next: t_P78_82
+  - text: Newborn esophageal reflux
+    code: newborn_esophageal_reflux
+    next: t_P78_83
+  - text: Gestational alloimmune liver disease
+    code: gestational_alloimmune_liver_d
+    next: t_P78_84
+  - text: Other specified perinatal digestive system disorders
+    code: other_specified_perinatal_dige
+    next: t_P78_89
+- id: t_P78_0
+  type: terminal
+  code: P78.0
+  description: Perinatal intestinal perforation
+- id: t_P78_1
+  type: terminal
+  code: P78.1
+  description: Other neonatal peritonitis
+- id: t_P78_2
+  type: terminal
+  code: P78.2
+  description: Neonatal hematemesis and melena due to swallowed maternal blood
+- id: t_P78_3
+  type: terminal
+  code: P78.3
+  description: Noninfective neonatal diarrhea
+- id: t_P78_81
+  type: terminal
+  code: P78.81
+  description: Congenital cirrhosis (of liver)
+- id: t_P78_82
+  type: terminal
+  code: P78.82
+  description: Peptic ulcer of newborn
+- id: t_P78_83
+  type: terminal
+  code: P78.83
+  description: Newborn esophageal reflux
+- id: t_P78_84
+  type: terminal
+  code: P78.84
+  description: Gestational alloimmune liver disease
+- id: t_P78_89
+  type: terminal
+  code: P78.89
+  description: Other specified perinatal digestive system disorders
+- id: t_P78_9
+  type: terminal
+  code: P78.9
+  description: Perinatal digestive system disorder, unspecified

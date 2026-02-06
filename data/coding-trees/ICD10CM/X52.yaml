@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X52
+  title: Prolonged stay in weightless environment
+  description: Guided coding for prolonged stay in weightless environment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X52
+nodes:
+- id: q_X52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X52_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X52_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X52_XXXS
+- id: t_X52_XXXA
+  type: terminal
+  code: X52.XXXA
+  description: Prolonged stay in weightless environment, initial encounter
+- id: t_X52_XXXD
+  type: terminal
+  code: X52.XXXD
+  description: Prolonged stay in weightless environment, subsequent encounter
+- id: t_X52_XXXS
+  type: terminal
+  code: X52.XXXS
+  description: Prolonged stay in weightless environment, sequela

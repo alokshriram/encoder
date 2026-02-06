@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N26
+  title: Unspecified contracted kidney
+  description: Guided coding for unspecified contracted kidney
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N26
+nodes:
+- id: q_N26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Atrophy of kidney (terminal)
+    code: atrophy_of_kidney_terminal
+    next: t_N26_1
+  - text: Page kidney
+    code: page_kidney
+    next: t_N26_2
+  - text: Renal sclerosis, unspecified
+    code: renal_sclerosis_unspecified
+    next: t_N26_9
+- id: t_N26_1
+  type: terminal
+  code: N26.1
+  description: Atrophy of kidney (terminal)
+- id: t_N26_2
+  type: terminal
+  code: N26.2
+  description: Page kidney
+- id: t_N26_9
+  type: terminal
+  code: N26.9
+  description: Renal sclerosis, unspecified

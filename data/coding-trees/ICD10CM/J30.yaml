@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J30
+  title: Vasomotor and allergic rhinitis
+  description: Guided coding for vasomotor and allergic rhinitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J30
+nodes:
+- id: q_J30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: rhinitis
+    code: rhinitis
+    next: t_J30_0
+  - text: Allergic rhinitis due to pollen
+    code: allergic_rhinitis_due_to_polle
+    next: t_J30_1
+  - text: Other seasonal allergic rhinitis
+    code: other_seasonal_allergic_rhinit
+    next: t_J30_2
+  - text: Allergic rhinitis due to food
+    code: allergic_rhinitis_due_to_food
+    next: t_J30_5
+  - text: Other allergic rhinitis
+    code: other_allergic_rhinitis
+    next: q_J30_8
+  - text: Allergic rhinitis, unspecified
+    code: allergic_rhinitis_unspecified
+    next: t_J30_9
+- id: q_J30_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Allergic rhinitis due to animal (cat) (dog) hair and dander
+    code: allergic_rhinitis_due_to_anima
+    next: t_J30_81
+  - text: Other allergic rhinitis
+    code: other_allergic_rhinitis
+    next: t_J30_89
+- id: t_J30_0
+  type: terminal
+  code: J30.0
+  description: Vasomotor rhinitis
+- id: t_J30_1
+  type: terminal
+  code: J30.1
+  description: Allergic rhinitis due to pollen
+- id: t_J30_2
+  type: terminal
+  code: J30.2
+  description: Other seasonal allergic rhinitis
+- id: t_J30_5
+  type: terminal
+  code: J30.5
+  description: Allergic rhinitis due to food
+- id: t_J30_81
+  type: terminal
+  code: J30.81
+  description: Allergic rhinitis due to animal (cat) (dog) hair and dander
+- id: t_J30_89
+  type: terminal
+  code: J30.89
+  description: Other allergic rhinitis
+- id: t_J30_9
+  type: terminal
+  code: J30.9
+  description: Allergic rhinitis, unspecified

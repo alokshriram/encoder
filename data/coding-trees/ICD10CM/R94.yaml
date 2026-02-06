@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R94
+  title: Abnormal results of function studies
+  description: Guided coding for abnormal results of function studies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R94
+nodes:
+- id: q_R94
+  type: question
+  question: 'Select the specific type of abnormal results of function studies:'
+  answers:
+  - text: of central nervous system
+    code: of_central_nervous_system
+    next: q_R94_0
+  - text: of peripheral nervous system and special senses
+    code: of_peripheral_nervous_system_a
+    next: q_R94_1
+  - text: pulmonary function studies
+    code: pulmonary_function_studies
+    next: t_R94_2
+  - text: cardiovascular function studies
+    code: cardiovascular_function_studie
+    next: q_R94_3
+  - text: kidney function studies
+    code: kidney_function_studies
+    next: t_R94_4
+  - text: liver function studies
+    code: liver_function_studies
+    next: t_R94_5
+  - text: thyroid function studies
+    code: thyroid_function_studies
+    next: t_R94_6
+  - text: other endocrine function studies
+    code: other_endocrine_function_studi
+    next: t_R94_7
+  - text: of other organs and systems
+    code: of_other_organs_and_systems
+    next: t_R94_8
+- id: q_R94_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electroencephalogram [EEG]
+    code: electroencephalogram_eeg
+    next: t_R94_01
+  - text: brain scan
+    code: brain_scan
+    next: t_R94_02
+  - text: other function studies of central nervous system
+    code: other_function_studies_of_cent
+    next: t_R94_09
+- id: q_R94_11
+  type: question
+  question: 'Select the specific type of abnormal results of function studies of eye:'
+  answers:
+  - text: electro-oculogram [EOG]
+    code: electro_oculogram_eog
+    next: t_R94_110
+  - text: electroretinogram [ERG]
+    code: electroretinogram_erg
+    next: t_R94_111
+  - text: visually evoked potential [VEP]
+    code: visually_evoked_potential_vep
+    next: t_R94_112
+  - text: oculomotor study
+    code: oculomotor_study
+    next: t_R94_113
+  - text: other function studies of eye
+    code: other_function_studies_of_eye
+    next: t_R94_118
+- id: q_R94_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: auditory function study
+    code: auditory_function_study
+    next: t_R94_120
+  - text: vestibular function study
+    code: vestibular_function_study
+    next: t_R94_121
+  - text: other function studies of ear and other special senses
+    code: other_function_studies_of_ear_
+    next: t_R94_128
+- id: q_R94_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: response to nerve stimulation, unspecified
+    code: response_to_nerve_stimulation_
+    next: t_R94_130
+  - text: electromyogram [EMG]
+    code: electromyogram_emg
+    next: t_R94_131
+  - text: other function studies of peripheral nervous system
+    code: other_function_studies_of_peri
+    next: t_R94_138
+- id: q_R94_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: eye
+    code: eye
+    next: q_R94_11
+  - text: ear and other special senses
+    code: ear_and_other_special_senses
+    next: q_R94_12
+  - text: Abnormal results of function studies of peripheral nervous system
+    code: abnormal_results_of_function_s
+    next: q_R94_13
+- id: q_R94_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: result of cardiovascular function study, unspecified
+    code: result_of_cardiovascular_funct
+    next: t_R94_30
+  - text: electrocardiogram [ECG] [EKG]
+    code: electrocardiogram_ecg_ekg
+    next: t_R94_31
+  - text: result of other cardiovascular function study
+    code: result_of_other_cardiovascular
+    next: t_R94_39
+- id: t_R94_01
+  type: terminal
+  code: R94.01
+  description: Abnormal electroencephalogram [EEG]
+- id: t_R94_02
+  type: terminal
+  code: R94.02
+  description: Abnormal brain scan
+- id: t_R94_09
+  type: terminal
+  code: R94.09
+  description: Abnormal results of other function studies of central nervous system
+- id: t_R94_110
+  type: terminal
+  code: R94.110
+  description: Abnormal electro-oculogram [EOG]
+- id: t_R94_111
+  type: terminal
+  code: R94.111
+  description: Abnormal electroretinogram [ERG]
+- id: t_R94_112
+  type: terminal
+  code: R94.112
+  description: Abnormal visually evoked potential [VEP]
+- id: t_R94_113
+  type: terminal
+  code: R94.113
+  description: Abnormal oculomotor study
+- id: t_R94_118
+  type: terminal
+  code: R94.118
+  description: Abnormal results of other function studies of eye
+- id: t_R94_120
+  type: terminal
+  code: R94.120
+  description: Abnormal auditory function study
+- id: t_R94_121
+  type: terminal
+  code: R94.121
+  description: Abnormal vestibular function study
+- id: t_R94_128
+  type: terminal
+  code: R94.128
+  description: Abnormal results of other function studies of ear and other special senses
+- id: t_R94_130
+  type: terminal
+  code: R94.130
+  description: Abnormal response to nerve stimulation, unspecified
+- id: t_R94_131
+  type: terminal
+  code: R94.131
+  description: Abnormal electromyogram [EMG]
+- id: t_R94_138
+  type: terminal
+  code: R94.138
+  description: Abnormal results of other function studies of peripheral nervous system
+- id: t_R94_2
+  type: terminal
+  code: R94.2
+  description: Abnormal results of pulmonary function studies
+- id: t_R94_30
+  type: terminal
+  code: R94.30
+  description: Abnormal result of cardiovascular function study, unspecified
+- id: t_R94_31
+  type: terminal
+  code: R94.31
+  description: Abnormal electrocardiogram [ECG] [EKG]
+- id: t_R94_39
+  type: terminal
+  code: R94.39
+  description: Abnormal result of other cardiovascular function study
+- id: t_R94_4
+  type: terminal
+  code: R94.4
+  description: Abnormal results of kidney function studies
+- id: t_R94_5
+  type: terminal
+  code: R94.5
+  description: Abnormal results of liver function studies
+- id: t_R94_6
+  type: terminal
+  code: R94.6
+  description: Abnormal results of thyroid function studies
+- id: t_R94_7
+  type: terminal
+  code: R94.7
+  description: Abnormal results of other endocrine function studies
+- id: t_R94_8
+  type: terminal
+  code: R94.8
+  description: Abnormal results of function studies of other organs and systems

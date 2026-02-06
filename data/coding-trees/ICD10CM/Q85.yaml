@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q85
+  title: Phakomatoses, not elsewhere classified
+  description: Guided coding for phakomatoses, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q85
+nodes:
+- id: q_Q85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neurofibromatosis (nonmalignant)
+    code: neurofibromatosis_nonmalignant
+    next: q_Q85_0
+  - text: Tuberous sclerosis
+    code: tuberous_sclerosis
+    next: t_Q85_1
+  - text: Other phakomatoses, not elsewhere classified
+    code: other_phakomatoses_not_elsewhe
+    next: q_Q85_8
+  - text: Phakomatosis, unspecified
+    code: phakomatosis_unspecified
+    next: t_Q85_9
+- id: q_Q85_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neurofibromatosis, unspecified
+    code: neurofibromatosis_unspecified
+    next: t_Q85_00
+  - text: Neurofibromatosis, type 1
+    code: neurofibromatosis_type_1
+    next: t_Q85_01
+  - text: Neurofibromatosis, type 2
+    code: neurofibromatosis_type_2
+    next: t_Q85_02
+  - text: Schwannomatosis
+    code: schwannomatosis
+    next: t_Q85_03
+  - text: Other neurofibromatosis
+    code: other_neurofibromatosis
+    next: t_Q85_09
+- id: q_Q85_8
+  type: question
+  question: 'Select the specific type of other phakomatoses, not elsewhere classified:'
+  answers:
+  - text: PTEN hamartoma tumor syndrome
+    code: pten_hamartoma_tumor_syndrome
+    next: t_Q85_81
+  - text: Cowden syndrome
+    code: cowden_syndrome
+    next: t_Q85_82
+  - text: Von Hippel-Lindau syndrome
+    code: von_hippel_lindau_syndrome
+    next: t_Q85_83
+  - text: Other phakomatoses, not elsewhere classified
+    code: other_phakomatoses_not_elsewhe
+    next: t_Q85_89
+- id: t_Q85_00
+  type: terminal
+  code: Q85.00
+  description: Neurofibromatosis, unspecified
+- id: t_Q85_01
+  type: terminal
+  code: Q85.01
+  description: Neurofibromatosis, type 1
+- id: t_Q85_02
+  type: terminal
+  code: Q85.02
+  description: Neurofibromatosis, type 2
+- id: t_Q85_03
+  type: terminal
+  code: Q85.03
+  description: Schwannomatosis
+- id: t_Q85_09
+  type: terminal
+  code: Q85.09
+  description: Other neurofibromatosis
+- id: t_Q85_1
+  type: terminal
+  code: Q85.1
+  description: Tuberous sclerosis
+- id: t_Q85_81
+  type: terminal
+  code: Q85.81
+  description: PTEN hamartoma tumor syndrome
+- id: t_Q85_82
+  type: terminal
+  code: Q85.82
+  description: Other Cowden syndrome
+- id: t_Q85_83
+  type: terminal
+  code: Q85.83
+  description: Von Hippel-Lindau syndrome
+- id: t_Q85_89
+  type: terminal
+  code: Q85.89
+  description: Other phakomatoses, not elsewhere classified
+- id: t_Q85_9
+  type: terminal
+  code: Q85.9
+  description: Phakomatosis, unspecified

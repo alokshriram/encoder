@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E75
+  title: Disorders of sphingolipid metabolism and other lipid storage disorders
+  description: Guided coding for disorders of sphingolipid metabolism and other lipid storage disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E75
+nodes:
+- id: q_E75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: GM2 gangliosidosis
+    code: gm2_gangliosidosis
+    next: q_E75_0
+  - text: Other and unspecified gangliosidosis
+    code: other_and_unspecified_ganglios
+    next: q_E75_1
+  - text: Other sphingolipidosis
+    code: other_sphingolipidosis
+    next: q_E75_2
+  - text: Sphingolipidosis, unspecified
+    code: sphingolipidosis_unspecified
+    next: t_E75_3
+  - text: Neuronal ceroid lipofuscinosis
+    code: neuronal_ceroid_lipofuscinosis
+    next: t_E75_4
+  - text: Other lipid storage disorders
+    code: other_lipid_storage_disorders
+    next: t_E75_5
+  - text: Lipid storage disorder, unspecified
+    code: lipid_storage_disorder_unspeci
+    next: t_E75_6
+- id: q_E75_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E75_00
+  - text: Sandhoff disease
+    code: sandhoff_disease
+    next: t_E75_01
+  - text: Tay-Sachs disease
+    code: tay_sachs_disease
+    next: t_E75_02
+  - text: Other GM2 gangliosidosis
+    code: other_gm2_gangliosidosis
+    next: t_E75_09
+- id: q_E75_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified gangliosidosis
+    code: unspecified_gangliosidosis
+    next: t_E75_10
+  - text: Mucolipidosis IV
+    code: mucolipidosis_iv
+    next: t_E75_11
+  - text: gangliosidosis
+    code: gangliosidosis
+    next: t_E75_19
+- id: q_E75_24
+  type: question
+  question: What type?
+  answers:
+  - text: type A
+    code: type_a
+    next: t_E75_240
+  - text: type B
+    code: type_b
+    next: t_E75_241
+  - text: type C
+    code: type_c
+    next: t_E75_242
+  - text: type D
+    code: type_d
+    next: t_E75_243
+  - text: type A/B
+    code: type_a_b
+    next: t_E75_244
+  - text: Other Niemann-Pick disease
+    code: other_niemann_pick_disease
+    next: t_E75_248
+  - text: unspecified
+    code: unspecified
+    next: t_E75_249
+- id: q_E75_2
+  type: question
+  question: 'Select the specific type of other sphingolipidosis:'
+  answers:
+  - text: Fabry (-Anderson) disease
+    code: fabry_anderson_disease
+    next: t_E75_21
+  - text: Gaucher disease
+    code: gaucher_disease
+    next: t_E75_22
+  - text: Krabbe disease
+    code: krabbe_disease
+    next: t_E75_23
+  - text: Niemann-Pick disease
+    code: niemann_pick_disease
+    next: q_E75_24
+  - text: Metachromatic leukodystrophy
+    code: metachromatic_leukodystrophy
+    next: t_E75_25
+  - text: Sulfatase deficiency
+    code: sulfatase_deficiency
+    next: t_E75_26
+  - text: Pelizaeus-Merzbacher disease
+    code: pelizaeus_merzbacher_disease
+    next: t_E75_27
+  - text: Canavan disease
+    code: canavan_disease
+    next: t_E75_28
+  - text: Other sphingolipidosis
+    code: other_sphingolipidosis
+    next: t_E75_29
+- id: t_E75_00
+  type: terminal
+  code: E75.00
+  description: GM2 gangliosidosis, unspecified
+- id: t_E75_01
+  type: terminal
+  code: E75.01
+  description: Sandhoff disease
+- id: t_E75_02
+  type: terminal
+  code: E75.02
+  description: Tay-Sachs disease
+- id: t_E75_09
+  type: terminal
+  code: E75.09
+  description: Other GM2 gangliosidosis
+- id: t_E75_10
+  type: terminal
+  code: E75.10
+  description: Unspecified gangliosidosis
+- id: t_E75_11
+  type: terminal
+  code: E75.11
+  description: Mucolipidosis IV
+- id: t_E75_19
+  type: terminal
+  code: E75.19
+  description: Other gangliosidosis
+- id: t_E75_21
+  type: terminal
+  code: E75.21
+  description: Fabry (-Anderson) disease
+- id: t_E75_22
+  type: terminal
+  code: E75.22
+  description: Gaucher disease
+- id: t_E75_23
+  type: terminal
+  code: E75.23
+  description: Krabbe disease
+- id: t_E75_240
+  type: terminal
+  code: E75.240
+  description: Niemann-Pick disease type A
+- id: t_E75_241
+  type: terminal
+  code: E75.241
+  description: Niemann-Pick disease type B
+- id: t_E75_242
+  type: terminal
+  code: E75.242
+  description: Niemann-Pick disease type C
+- id: t_E75_243
+  type: terminal
+  code: E75.243
+  description: Niemann-Pick disease type D
+- id: t_E75_244
+  type: terminal
+  code: E75.244
+  description: Niemann-Pick disease type A/B
+- id: t_E75_248
+  type: terminal
+  code: E75.248
+  description: Other Niemann-Pick disease
+- id: t_E75_249
+  type: terminal
+  code: E75.249
+  description: Niemann-Pick disease, unspecified
+- id: t_E75_25
+  type: terminal
+  code: E75.25
+  description: Metachromatic leukodystrophy
+- id: t_E75_26
+  type: terminal
+  code: E75.26
+  description: Sulfatase deficiency
+- id: t_E75_27
+  type: terminal
+  code: E75.27
+  description: Pelizaeus-Merzbacher disease
+- id: t_E75_28
+  type: terminal
+  code: E75.28
+  description: Canavan disease
+- id: t_E75_29
+  type: terminal
+  code: E75.29
+  description: Other sphingolipidosis
+- id: t_E75_3
+  type: terminal
+  code: E75.3
+  description: Sphingolipidosis, unspecified
+- id: t_E75_4
+  type: terminal
+  code: E75.4
+  description: Neuronal ceroid lipofuscinosis
+- id: t_E75_5
+  type: terminal
+  code: E75.5
+  description: Other lipid storage disorders
+- id: t_E75_6
+  type: terminal
+  code: E75.6
+  description: Lipid storage disorder, unspecified

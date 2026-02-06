@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E88
+  title: Other and unspecified metabolic disorders
+  description: Guided coding for other and unspecified metabolic disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E88
+nodes:
+- id: q_E88
+  type: question
+  question: 'Select the specific type of other and unspecified metabolic disorders:'
+  answers:
+  - text: Disorders of plasma-protein metabolism, not elsewhere classified
+    code: disorders_of_plasma_protein_me
+    next: q_E88_0
+  - text: Lipodystrophy, not elsewhere classified
+    code: lipodystrophy_not_elsewhere_cl
+    next: q_E88_1
+  - text: Lipomatosis, not elsewhere classified
+    code: lipomatosis_not_elsewhere_clas
+    next: t_E88_2
+  - text: Tumor lysis syndrome
+    code: tumor_lysis_syndrome
+    next: t_E88_3
+  - text: Mitochondrial metabolism disorders
+    code: mitochondrial_metabolism_disor
+    next: q_E88_4
+  - text: specified metabolic disorders
+    code: specified_metabolic_disorders
+    next: q_E88_8
+  - text: Metabolic disorder, unspecified
+    code: metabolic_disorder_unspecified
+    next: t_E88_9
+  - text: Wasting disease (syndrome) due to underlying condition
+    code: wasting_disease_syndrome_due_t
+    next: t_E88_A
+- id: q_E88_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Alpha-1-antitrypsin deficiency
+    code: alpha_1_antitrypsin_deficiency
+    next: t_E88_01
+  - text: Plasminogen deficiency
+    code: plasminogen_deficiency
+    next: t_E88_02
+  - text: Other disorders of plasma-protein metabolism, not elsewhere classified
+    code: other_disorders_of_plasma_prot
+    next: t_E88_09
+- id: q_E88_1
+  type: question
+  question: 'Select the specific type of lipodystrophy, not elsewhere classified:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E88_10
+  - text: Partial lipodystrophy
+    code: partial_lipodystrophy
+    next: t_E88_11
+  - text: Generalized lipodystrophy
+    code: generalized_lipodystrophy
+    next: t_E88_12
+  - text: Localized lipodystrophy
+    code: localized_lipodystrophy
+    next: t_E88_13
+  - text: HIV-associated lipodystrophy
+    code: hiv_associated_lipodystrophy
+    next: t_E88_14
+  - text: Other lipodystrophy, not elsewhere classified
+    code: other_lipodystrophy_not_elsewh
+    next: t_E88_19
+- id: q_E88_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_E88_40
+  - text: MELAS syndrome
+    code: melas_syndrome
+    next: t_E88_41
+  - text: MERRF syndrome
+    code: merrf_syndrome
+    next: t_E88_42
+  - text: Disorders of mitochondrial tRNA synthetases
+    code: disorders_of_mitochondrial_trn
+    next: t_E88_43
+  - text: Other mitochondrial metabolism disorders
+    code: other_mitochondrial_metabolism
+    next: t_E88_49
+- id: q_E88_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Metabolic syndrome
+    code: metabolic_syndrome
+    next: t_E88_810
+  - text: Insulin resistance syndrome, Type A
+    code: insulin_resistance_syndrome_ty
+    next: t_E88_811
+  - text: Other insulin resistance
+    code: other_insulin_resistance
+    next: t_E88_818
+  - text: Insulin resistance, unspecified
+    code: insulin_resistance_unspecified
+    next: t_E88_819
+- id: q_E88_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Metabolic syndrome and other insulin resistance
+    code: metabolic_syndrome_and_other_i
+    next: q_E88_81
+  - text: Obesity due to disruption of MC4R pathway
+    code: obesity_due_to_disruption_of_m
+    next: t_E88_82
+  - text: Other specified metabolic disorders
+    code: other_specified_metabolic_diso
+    next: t_E88_89
+- id: t_E88_01
+  type: terminal
+  code: E88.01
+  description: Alpha-1-antitrypsin deficiency
+- id: t_E88_02
+  type: terminal
+  code: E88.02
+  description: Plasminogen deficiency
+- id: t_E88_09
+  type: terminal
+  code: E88.09
+  description: Other disorders of plasma-protein metabolism, not elsewhere classified
+- id: t_E88_10
+  type: terminal
+  code: E88.10
+  description: Lipodystrophy, unspecified
+- id: t_E88_11
+  type: terminal
+  code: E88.11
+  description: Partial lipodystrophy
+- id: t_E88_12
+  type: terminal
+  code: E88.12
+  description: Generalized lipodystrophy
+- id: t_E88_13
+  type: terminal
+  code: E88.13
+  description: Localized lipodystrophy
+- id: t_E88_14
+  type: terminal
+  code: E88.14
+  description: HIV-associated lipodystrophy
+- id: t_E88_19
+  type: terminal
+  code: E88.19
+  description: Other lipodystrophy, not elsewhere classified
+- id: t_E88_2
+  type: terminal
+  code: E88.2
+  description: Lipomatosis, not elsewhere classified
+- id: t_E88_3
+  type: terminal
+  code: E88.3
+  description: Tumor lysis syndrome
+- id: t_E88_40
+  type: terminal
+  code: E88.40
+  description: Mitochondrial metabolism disorder, unspecified
+- id: t_E88_41
+  type: terminal
+  code: E88.41
+  description: MELAS syndrome
+- id: t_E88_42
+  type: terminal
+  code: E88.42
+  description: MERRF syndrome
+- id: t_E88_43
+  type: terminal
+  code: E88.43
+  description: Disorders of mitochondrial tRNA synthetases
+- id: t_E88_49
+  type: terminal
+  code: E88.49
+  description: Other mitochondrial metabolism disorders
+- id: t_E88_810
+  type: terminal
+  code: E88.810
+  description: Metabolic syndrome
+- id: t_E88_811
+  type: terminal
+  code: E88.811
+  description: Insulin resistance syndrome, Type A
+- id: t_E88_818
+  type: terminal
+  code: E88.818
+  description: Other insulin resistance
+- id: t_E88_819
+  type: terminal
+  code: E88.819
+  description: Insulin resistance, unspecified
+- id: t_E88_82
+  type: terminal
+  code: E88.82
+  description: Obesity due to disruption of MC4R pathway
+- id: t_E88_89
+  type: terminal
+  code: E88.89
+  description: Other specified metabolic disorders
+- id: t_E88_9
+  type: terminal
+  code: E88.9
+  description: Metabolic disorder, unspecified
+- id: t_E88_A
+  type: terminal
+  code: E88.A
+  description: Wasting disease (syndrome) due to underlying condition

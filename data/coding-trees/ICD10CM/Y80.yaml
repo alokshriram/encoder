@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y80
+  title: Physical medicine devices associated with adverse incidents
+  description: Guided coding for physical medicine devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y80
+nodes:
+- id: q_Y80
+  type: question
+  question: 'Select the specific type of physical medicine devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring physical medicine devices associated with adverse incidents
+    code: diagnostic_and_monitoring_phys
+    next: t_Y80_0
+  - text: Therapeutic (nonsurgical) and rehabilitative physical medicine devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y80_1
+  - text: Prosthetic and other implants, materials and accessory physical medicine devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y80_2
+  - text: Surgical instruments, materials and physical medicine devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y80_3
+  - text: Miscellaneous physical medicine devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_physical_medicin
+    next: t_Y80_8
+- id: t_Y80_0
+  type: terminal
+  code: Y80.0
+  description: Diagnostic and monitoring physical medicine devices associated with adverse incidents
+- id: t_Y80_1
+  type: terminal
+  code: Y80.1
+  description: Therapeutic (nonsurgical) and rehabilitative physical medicine devices associated with adverse incidents
+- id: t_Y80_2
+  type: terminal
+  code: Y80.2
+  description: Prosthetic and other implants, materials and accessory physical medicine devices associated with adverse incidents
+- id: t_Y80_3
+  type: terminal
+  code: Y80.3
+  description: Surgical instruments, materials and physical medicine devices (including sutures) associated with adverse incidents
+- id: t_Y80_8
+  type: terminal
+  code: Y80.8
+  description: Miscellaneous physical medicine devices associated with adverse incidents, not elsewhere classified

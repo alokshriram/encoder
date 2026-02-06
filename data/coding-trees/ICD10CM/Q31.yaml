@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q31
+  title: Congenital malformations of larynx
+  description: Guided coding for congenital malformations of larynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q31
+nodes:
+- id: q_Q31
+  type: question
+  question: 'Select the specific type of congenital malformations of larynx:'
+  answers:
+  - text: Web of larynx
+    code: web_of_larynx
+    next: t_Q31_0
+  - text: subglottic stenosis
+    code: subglottic_stenosis
+    next: t_Q31_1
+  - text: Laryngeal hypoplasia
+    code: laryngeal_hypoplasia
+    next: t_Q31_2
+  - text: Laryngocele
+    code: laryngocele
+    next: t_Q31_3
+  - text: laryngomalacia
+    code: laryngomalacia
+    next: t_Q31_5
+  - text: Other congenital malformations of larynx
+    code: other_congenital_malformations
+    next: t_Q31_8
+  - text: malformation of larynx, unspecified
+    code: malformation_of_larynx_unspeci
+    next: t_Q31_9
+- id: t_Q31_0
+  type: terminal
+  code: Q31.0
+  description: Web of larynx
+- id: t_Q31_1
+  type: terminal
+  code: Q31.1
+  description: Congenital subglottic stenosis
+- id: t_Q31_2
+  type: terminal
+  code: Q31.2
+  description: Laryngeal hypoplasia
+- id: t_Q31_3
+  type: terminal
+  code: Q31.3
+  description: Laryngocele
+- id: t_Q31_5
+  type: terminal
+  code: Q31.5
+  description: Congenital laryngomalacia
+- id: t_Q31_8
+  type: terminal
+  code: Q31.8
+  description: Other congenital malformations of larynx
+- id: t_Q31_9
+  type: terminal
+  code: Q31.9
+  description: Congenital malformation of larynx, unspecified

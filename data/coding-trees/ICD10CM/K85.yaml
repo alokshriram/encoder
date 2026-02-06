@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K85
+  title: Acute pancreatitis
+  description: Guided coding for acute pancreatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K85
+nodes:
+- id: q_K85
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Idiopathic acute pancreatitis
+    code: idiopathic_acute_pancreatitis
+    next: q_K85_0
+  - text: Biliary acute pancreatitis
+    code: biliary_acute_pancreatitis
+    next: q_K85_1
+  - text: Alcohol induced acute pancreatitis
+    code: alcohol_induced_acute_pancreat
+    next: q_K85_2
+  - text: Drug induced acute pancreatitis
+    code: drug_induced_acute_pancreatiti
+    next: q_K85_3
+  - text: Other acute pancreatitis
+    code: other_acute_pancreatitis
+    next: q_K85_8
+  - text: unspecified
+    code: unspecified
+    next: q_K85_9
+- id: q_K85_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without necrosis or infection
+    code: without_necrosis_or_infection
+    next: t_K85_00
+  - text: with uninfected necrosis
+    code: with_uninfected_necrosis
+    next: t_K85_01
+  - text: with infected necrosis
+    code: with_infected_necrosis
+    next: t_K85_02
+- id: q_K85_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without necrosis or infection
+    code: without_necrosis_or_infection
+    next: t_K85_10
+  - text: with uninfected necrosis
+    code: with_uninfected_necrosis
+    next: t_K85_11
+  - text: with infected necrosis
+    code: with_infected_necrosis
+    next: t_K85_12
+- id: q_K85_2
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without necrosis or infection
+    code: without_necrosis_or_infection
+    next: t_K85_20
+  - text: with uninfected necrosis
+    code: with_uninfected_necrosis
+    next: t_K85_21
+  - text: with infected necrosis
+    code: with_infected_necrosis
+    next: t_K85_22
+- id: q_K85_3
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without necrosis or infection
+    code: without_necrosis_or_infection
+    next: t_K85_30
+  - text: with uninfected necrosis
+    code: with_uninfected_necrosis
+    next: t_K85_31
+  - text: with infected necrosis
+    code: with_infected_necrosis
+    next: t_K85_32
+- id: q_K85_8
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without necrosis or infection
+    code: without_necrosis_or_infection
+    next: t_K85_80
+  - text: with uninfected necrosis
+    code: with_uninfected_necrosis
+    next: t_K85_81
+  - text: with infected necrosis
+    code: with_infected_necrosis
+    next: t_K85_82
+- id: q_K85_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pancreatitis without necrosis or infection, unspecified
+    code: pancreatitis_without_necrosis_
+    next: t_K85_90
+  - text: pancreatitis with uninfected necrosis, unspecified
+    code: pancreatitis_with_uninfected_n
+    next: t_K85_91
+  - text: pancreatitis with infected necrosis, unspecified
+    code: pancreatitis_with_infected_nec
+    next: t_K85_92
+- id: t_K85_00
+  type: terminal
+  code: K85.00
+  description: Idiopathic acute pancreatitis without necrosis or infection
+- id: t_K85_01
+  type: terminal
+  code: K85.01
+  description: Idiopathic acute pancreatitis with uninfected necrosis
+- id: t_K85_02
+  type: terminal
+  code: K85.02
+  description: Idiopathic acute pancreatitis with infected necrosis
+- id: t_K85_10
+  type: terminal
+  code: K85.10
+  description: Biliary acute pancreatitis without necrosis or infection
+- id: t_K85_11
+  type: terminal
+  code: K85.11
+  description: Biliary acute pancreatitis with uninfected necrosis
+- id: t_K85_12
+  type: terminal
+  code: K85.12
+  description: Biliary acute pancreatitis with infected necrosis
+- id: t_K85_20
+  type: terminal
+  code: K85.20
+  description: Alcohol induced acute pancreatitis without necrosis or infection
+- id: t_K85_21
+  type: terminal
+  code: K85.21
+  description: Alcohol induced acute pancreatitis with uninfected necrosis
+- id: t_K85_22
+  type: terminal
+  code: K85.22
+  description: Alcohol induced acute pancreatitis with infected necrosis
+- id: t_K85_30
+  type: terminal
+  code: K85.30
+  description: Drug induced acute pancreatitis without necrosis or infection
+- id: t_K85_31
+  type: terminal
+  code: K85.31
+  description: Drug induced acute pancreatitis with uninfected necrosis
+- id: t_K85_32
+  type: terminal
+  code: K85.32
+  description: Drug induced acute pancreatitis with infected necrosis
+- id: t_K85_80
+  type: terminal
+  code: K85.80
+  description: Other acute pancreatitis without necrosis or infection
+- id: t_K85_81
+  type: terminal
+  code: K85.81
+  description: Other acute pancreatitis with uninfected necrosis
+- id: t_K85_82
+  type: terminal
+  code: K85.82
+  description: Other acute pancreatitis with infected necrosis
+- id: t_K85_90
+  type: terminal
+  code: K85.90
+  description: Acute pancreatitis without necrosis or infection, unspecified
+- id: t_K85_91
+  type: terminal
+  code: K85.91
+  description: Acute pancreatitis with uninfected necrosis, unspecified
+- id: t_K85_92
+  type: terminal
+  code: K85.92
+  description: Acute pancreatitis with infected necrosis, unspecified

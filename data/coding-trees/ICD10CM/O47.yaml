@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O47
+  title: False labor
+  description: Guided coding for false labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O47
+nodes:
+- id: q_O47
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: before 37 completed weeks of gestation
+    code: before_37_completed_weeks_of_g
+    next: q_O47_0
+  - text: at or after 37 completed weeks of gestation
+    code: at_or_after_37_completed_weeks
+    next: t_O47_1
+  - text: unspecified
+    code: unspecified
+    next: t_O47_9
+- id: q_O47_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O47_00
+  - text: second trimester
+    code: second_trimester
+    next: t_O47_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O47_03
+- id: t_O47_00
+  type: terminal
+  code: O47.00
+  description: False labor before 37 completed weeks of gestation, unspecified trimester
+- id: t_O47_02
+  type: terminal
+  code: O47.02
+  description: False labor before 37 completed weeks of gestation, second trimester
+- id: t_O47_03
+  type: terminal
+  code: O47.03
+  description: False labor before 37 completed weeks of gestation, third trimester
+- id: t_O47_1
+  type: terminal
+  code: O47.1
+  description: False labor at or after 37 completed weeks of gestation
+- id: t_O47_9
+  type: terminal
+  code: O47.9
+  description: False labor, unspecified

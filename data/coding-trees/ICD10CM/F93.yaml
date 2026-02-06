@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F93
+  title: Emotional disorders with onset specific to childhood
+  description: Guided coding for emotional disorders with onset specific to childhood
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F93
+nodes:
+- id: q_F93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Separation anxiety disorder of childhood
+    code: separation_anxiety_disorder_of
+    next: t_F93_0
+  - text: Other childhood emotional disorders
+    code: other_childhood_emotional_diso
+    next: t_F93_8
+  - text: Childhood emotional disorder, unspecified
+    code: childhood_emotional_disorder_u
+    next: t_F93_9
+- id: t_F93_0
+  type: terminal
+  code: F93.0
+  description: Separation anxiety disorder of childhood
+- id: t_F93_8
+  type: terminal
+  code: F93.8
+  description: Other childhood emotional disorders
+- id: t_F93_9
+  type: terminal
+  code: F93.9
+  description: Childhood emotional disorder, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R15
+  title: Fecal incontinence
+  description: Guided coding for fecal incontinence
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R15
+nodes:
+- id: q_R15
+  type: question
+  question: 'Select the specific type of fecal incontinence:'
+  answers:
+  - text: Incomplete defecation
+    code: incomplete_defecation
+    next: t_R15_0
+  - text: smearing
+    code: smearing
+    next: t_R15_1
+  - text: urgency
+    code: urgency
+    next: t_R15_2
+  - text: Full incontinence of feces
+    code: full_incontinence_of_feces
+    next: t_R15_9
+- id: t_R15_0
+  type: terminal
+  code: R15.0
+  description: Incomplete defecation
+- id: t_R15_1
+  type: terminal
+  code: R15.1
+  description: Fecal smearing
+- id: t_R15_2
+  type: terminal
+  code: R15.2
+  description: Fecal urgency
+- id: t_R15_9
+  type: terminal
+  code: R15.9
+  description: Full incontinence of feces

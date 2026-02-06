@@ -1,0 +1,463 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O43
+  title: Placental disorders
+  description: Guided coding for placental disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O43
+nodes:
+- id: q_O43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: transfusion syndromes
+    code: transfusion_syndromes
+    next: q_O43_0
+  - text: Malformation of placenta
+    code: malformation_of_placenta
+    next: q_O43_1
+  - text: Morbidly adherent placenta
+    code: morbidly_adherent_placenta
+    next: q_O43_2
+  - text: Other placental disorders
+    code: other_placental_disorders
+    next: q_O43_8
+  - text: Unspecified placental disorder
+    code: unspecified_placental_disorder
+    next: q_O43_9
+- id: q_O43_01
+  type: question
+  question: 'Select the specific type of fetomaternal placental transfusion syndrome:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_019
+- id: q_O43_02
+  type: question
+  question: 'Select the specific type of fetus-to-fetus placental transfusion syndrome:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_021
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_022
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_023
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_029
+- id: q_O43_0
+  type: question
+  question: 'Select the specific type of placental transfusion syndromes:'
+  answers:
+  - text: Fetomaternal placental transfusion syndrome
+    code: fetomaternal_placental_transfu
+    next: q_O43_01
+  - text: Fetus-to-fetus placental transfusion syndrome
+    code: fetus_to_fetus_placental_trans
+    next: q_O43_02
+- id: q_O43_10
+  type: question
+  question: 'Select the specific type of malformation of placenta, unspecified:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_101
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_102
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_103
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_109
+- id: q_O43_11
+  type: question
+  question: 'Select the specific type of circumvallate placenta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_119
+- id: q_O43_12
+  type: question
+  question: 'Select the specific type of velamentous insertion of umbilical cord:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_121
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_122
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_123
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_129
+- id: q_O43_19
+  type: question
+  question: 'Select the specific type of other malformation of placenta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_191
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_192
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_193
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_199
+- id: q_O43_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_O43_10
+  - text: Circumvallate placenta
+    code: circumvallate_placenta
+    next: q_O43_11
+  - text: Velamentous insertion of umbilical cord
+    code: velamentous_insertion_of_umbil
+    next: q_O43_12
+  - text: Other malformation of placenta
+    code: other_malformation_of_placenta
+    next: q_O43_19
+- id: q_O43_21
+  type: question
+  question: 'Select the specific type of placenta accreta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_213
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_219
+- id: q_O43_22
+  type: question
+  question: 'Select the specific type of placenta increta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_221
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_222
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_223
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_229
+- id: q_O43_23
+  type: question
+  question: 'Select the specific type of placenta percreta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_231
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_232
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_233
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_239
+- id: q_O43_2
+  type: question
+  question: 'Select the specific type of morbidly adherent placenta:'
+  answers:
+  - text: Placenta accreta
+    code: placenta_accreta
+    next: q_O43_21
+  - text: Placenta increta
+    code: placenta_increta
+    next: q_O43_22
+  - text: Placenta percreta
+    code: placenta_percreta
+    next: q_O43_23
+- id: q_O43_81
+  type: question
+  question: 'Select the specific type of placental infarction:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_811
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_812
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_813
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_819
+- id: q_O43_89
+  type: question
+  question: 'Select the specific type of other placental disorders:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_891
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_892
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_893
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_899
+- id: q_O43_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Placental infarction
+    code: placental_infarction
+    next: q_O43_81
+  - text: Other placental disorders
+    code: other_placental_disorders
+    next: q_O43_89
+- id: q_O43_9
+  type: question
+  question: 'Select the specific type of unspecified placental disorder:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O43_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O43_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O43_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O43_93
+- id: t_O43_011
+  type: terminal
+  code: O43.011
+  description: Fetomaternal placental transfusion syndrome, first trimester
+- id: t_O43_012
+  type: terminal
+  code: O43.012
+  description: Fetomaternal placental transfusion syndrome, second trimester
+- id: t_O43_013
+  type: terminal
+  code: O43.013
+  description: Fetomaternal placental transfusion syndrome, third trimester
+- id: t_O43_019
+  type: terminal
+  code: O43.019
+  description: Fetomaternal placental transfusion syndrome, unspecified trimester
+- id: t_O43_021
+  type: terminal
+  code: O43.021
+  description: Fetus-to-fetus placental transfusion syndrome, first trimester
+- id: t_O43_022
+  type: terminal
+  code: O43.022
+  description: Fetus-to-fetus placental transfusion syndrome, second trimester
+- id: t_O43_023
+  type: terminal
+  code: O43.023
+  description: Fetus-to-fetus placental transfusion syndrome, third trimester
+- id: t_O43_029
+  type: terminal
+  code: O43.029
+  description: Fetus-to-fetus placental transfusion syndrome, unspecified trimester
+- id: t_O43_101
+  type: terminal
+  code: O43.101
+  description: Malformation of placenta, unspecified, first trimester
+- id: t_O43_102
+  type: terminal
+  code: O43.102
+  description: Malformation of placenta, unspecified, second trimester
+- id: t_O43_103
+  type: terminal
+  code: O43.103
+  description: Malformation of placenta, unspecified, third trimester
+- id: t_O43_109
+  type: terminal
+  code: O43.109
+  description: Malformation of placenta, unspecified, unspecified trimester
+- id: t_O43_111
+  type: terminal
+  code: O43.111
+  description: Circumvallate placenta, first trimester
+- id: t_O43_112
+  type: terminal
+  code: O43.112
+  description: Circumvallate placenta, second trimester
+- id: t_O43_113
+  type: terminal
+  code: O43.113
+  description: Circumvallate placenta, third trimester
+- id: t_O43_119
+  type: terminal
+  code: O43.119
+  description: Circumvallate placenta, unspecified trimester
+- id: t_O43_121
+  type: terminal
+  code: O43.121
+  description: Velamentous insertion of umbilical cord, first trimester
+- id: t_O43_122
+  type: terminal
+  code: O43.122
+  description: Velamentous insertion of umbilical cord, second trimester
+- id: t_O43_123
+  type: terminal
+  code: O43.123
+  description: Velamentous insertion of umbilical cord, third trimester
+- id: t_O43_129
+  type: terminal
+  code: O43.129
+  description: Velamentous insertion of umbilical cord, unspecified trimester
+- id: t_O43_191
+  type: terminal
+  code: O43.191
+  description: Other malformation of placenta, first trimester
+- id: t_O43_192
+  type: terminal
+  code: O43.192
+  description: Other malformation of placenta, second trimester
+- id: t_O43_193
+  type: terminal
+  code: O43.193
+  description: Other malformation of placenta, third trimester
+- id: t_O43_199
+  type: terminal
+  code: O43.199
+  description: Other malformation of placenta, unspecified trimester
+- id: t_O43_211
+  type: terminal
+  code: O43.211
+  description: Placenta accreta, first trimester
+- id: t_O43_212
+  type: terminal
+  code: O43.212
+  description: Placenta accreta, second trimester
+- id: t_O43_213
+  type: terminal
+  code: O43.213
+  description: Placenta accreta, third trimester
+- id: t_O43_219
+  type: terminal
+  code: O43.219
+  description: Placenta accreta, unspecified trimester
+- id: t_O43_221
+  type: terminal
+  code: O43.221
+  description: Placenta increta, first trimester
+- id: t_O43_222
+  type: terminal
+  code: O43.222
+  description: Placenta increta, second trimester
+- id: t_O43_223
+  type: terminal
+  code: O43.223
+  description: Placenta increta, third trimester
+- id: t_O43_229
+  type: terminal
+  code: O43.229
+  description: Placenta increta, unspecified trimester
+- id: t_O43_231
+  type: terminal
+  code: O43.231
+  description: Placenta percreta, first trimester
+- id: t_O43_232
+  type: terminal
+  code: O43.232
+  description: Placenta percreta, second trimester
+- id: t_O43_233
+  type: terminal
+  code: O43.233
+  description: Placenta percreta, third trimester
+- id: t_O43_239
+  type: terminal
+  code: O43.239
+  description: Placenta percreta, unspecified trimester
+- id: t_O43_811
+  type: terminal
+  code: O43.811
+  description: Placental infarction, first trimester
+- id: t_O43_812
+  type: terminal
+  code: O43.812
+  description: Placental infarction, second trimester
+- id: t_O43_813
+  type: terminal
+  code: O43.813
+  description: Placental infarction, third trimester
+- id: t_O43_819
+  type: terminal
+  code: O43.819
+  description: Placental infarction, unspecified trimester
+- id: t_O43_891
+  type: terminal
+  code: O43.891
+  description: Other placental disorders, first trimester
+- id: t_O43_892
+  type: terminal
+  code: O43.892
+  description: Other placental disorders, second trimester
+- id: t_O43_893
+  type: terminal
+  code: O43.893
+  description: Other placental disorders, third trimester
+- id: t_O43_899
+  type: terminal
+  code: O43.899
+  description: Other placental disorders, unspecified trimester
+- id: t_O43_90
+  type: terminal
+  code: O43.90
+  description: Unspecified placental disorder, unspecified trimester
+- id: t_O43_91
+  type: terminal
+  code: O43.91
+  description: Unspecified placental disorder, first trimester
+- id: t_O43_92
+  type: terminal
+  code: O43.92
+  description: Unspecified placental disorder, second trimester
+- id: t_O43_93
+  type: terminal
+  code: O43.93
+  description: Unspecified placental disorder, third trimester

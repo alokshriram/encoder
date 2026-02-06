@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P14
+  title: Birth injury to peripheral nervous system
+  description: Guided coding for birth injury to peripheral nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P14
+nodes:
+- id: q_P14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Erb's paralysis due to birth injury
+    code: erb_s_paralysis_due_to_birth_i
+    next: t_P14_0
+  - text: Klumpke's paralysis due to birth injury
+    code: klumpke_s_paralysis_due_to_bir
+    next: t_P14_1
+  - text: Phrenic nerve paralysis due to birth injury
+    code: phrenic_nerve_paralysis_due_to
+    next: t_P14_2
+  - text: Other brachial plexus birth injuries
+    code: other_brachial_plexus_birth_in
+    next: t_P14_3
+  - text: injuries to other parts of peripheral nervous system
+    code: injuries_to_other_parts_of_per
+    next: t_P14_8
+  - text: unspecified
+    code: unspecified
+    next: t_P14_9
+- id: t_P14_0
+  type: terminal
+  code: P14.0
+  description: Erb's paralysis due to birth injury
+- id: t_P14_1
+  type: terminal
+  code: P14.1
+  description: Klumpke's paralysis due to birth injury
+- id: t_P14_2
+  type: terminal
+  code: P14.2
+  description: Phrenic nerve paralysis due to birth injury
+- id: t_P14_3
+  type: terminal
+  code: P14.3
+  description: Other brachial plexus birth injuries
+- id: t_P14_8
+  type: terminal
+  code: P14.8
+  description: Birth injuries to other parts of peripheral nervous system
+- id: t_P14_9
+  type: terminal
+  code: P14.9
+  description: Birth injury to peripheral nervous system, unspecified

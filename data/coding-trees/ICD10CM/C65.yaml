@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C65
+  title: Malignant neoplasm of renal pelvis
+  description: Guided coding for malignant neoplasm of renal pelvis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C65
+nodes:
+- id: q_C65
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right renal pelvis
+    code: right_renal_pelvis
+    next: t_C65_1
+  - text: left renal pelvis
+    code: left_renal_pelvis
+    next: t_C65_2
+  - text: unspecified renal pelvis
+    code: unspecified_renal_pelvis
+    next: t_C65_9
+- id: t_C65_1
+  type: terminal
+  code: C65.1
+  description: Malignant neoplasm of right renal pelvis
+- id: t_C65_2
+  type: terminal
+  code: C65.2
+  description: Malignant neoplasm of left renal pelvis
+- id: t_C65_9
+  type: terminal
+  code: C65.9
+  description: Malignant neoplasm of unspecified renal pelvis

@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F33
+  title: Major depressive disorder, recurrent
+  description: Guided coding for major depressive disorder, recurrent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F33
+nodes:
+- id: q_F33
+  type: question
+  question: What is the severity?
+  answers:
+  - text: mild
+    code: mild
+    next: t_F33_0
+  - text: moderate
+    code: moderate
+    next: t_F33_1
+  - text: severe without psychotic features
+    code: severe_without_psychotic_featu
+    next: t_F33_2
+  - text: severe with psychotic symptoms
+    code: severe_with_psychotic_symptoms
+    next: t_F33_3
+  - text: in remission
+    code: in_remission
+    next: q_F33_4
+  - text: Other recurrent depressive disorders
+    code: other_recurrent_depressive_dis
+    next: t_F33_8
+  - text: unspecified
+    code: unspecified
+    next: t_F33_9
+- id: q_F33_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F33_40
+  - text: partial remission
+    code: partial_remission
+    next: t_F33_41
+  - text: full remission
+    code: full_remission
+    next: t_F33_42
+- id: t_F33_0
+  type: terminal
+  code: F33.0
+  description: Major depressive disorder, recurrent, mild
+- id: t_F33_1
+  type: terminal
+  code: F33.1
+  description: Major depressive disorder, recurrent, moderate
+- id: t_F33_2
+  type: terminal
+  code: F33.2
+  description: Major depressive disorder, recurrent severe without psychotic features
+- id: t_F33_3
+  type: terminal
+  code: F33.3
+  description: Major depressive disorder, recurrent, severe with psychotic symptoms
+- id: t_F33_40
+  type: terminal
+  code: F33.40
+  description: Major depressive disorder, recurrent, in remission, unspecified
+- id: t_F33_41
+  type: terminal
+  code: F33.41
+  description: Major depressive disorder, recurrent, in partial remission
+- id: t_F33_42
+  type: terminal
+  code: F33.42
+  description: Major depressive disorder, recurrent, in full remission
+- id: t_F33_8
+  type: terminal
+  code: F33.8
+  description: Other recurrent depressive disorders
+- id: t_F33_9
+  type: terminal
+  code: F33.9
+  description: Major depressive disorder, recurrent, unspecified

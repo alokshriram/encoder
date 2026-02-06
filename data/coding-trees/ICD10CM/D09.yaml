@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D09
+  title: Carcinoma in situ of other and unspecified sites
+  description: Guided coding for carcinoma in situ of other and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D09
+nodes:
+- id: q_D09
+  type: question
+  question: 'Select the specific type of carcinoma in situ of other and unspecified sites:'
+  answers:
+  - text: bladder
+    code: bladder
+    next: t_D09_0
+  - text: urinary organs
+    code: urinary_organs
+    next: q_D09_1
+  - text: eye
+    code: eye
+    next: q_D09_2
+  - text: thyroid and other endocrine glands
+    code: thyroid_and_other_endocrine_gl
+    next: t_D09_3
+  - text: specified sites
+    code: specified_sites
+    next: t_D09_8
+  - text: situ, unspecified
+    code: situ_unspecified
+    next: t_D09_9
+- id: q_D09_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified urinary organ
+    code: unspecified_urinary_organ
+    next: t_D09_10
+  - text: urinary organs
+    code: urinary_organs
+    next: t_D09_19
+- id: q_D09_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_D09_20
+  - text: right eye
+    code: right_eye
+    next: t_D09_21
+  - text: left eye
+    code: left_eye
+    next: t_D09_22
+- id: t_D09_0
+  type: terminal
+  code: D09.0
+  description: Carcinoma in situ of bladder
+- id: t_D09_10
+  type: terminal
+  code: D09.10
+  description: Carcinoma in situ of unspecified urinary organ
+- id: t_D09_19
+  type: terminal
+  code: D09.19
+  description: Carcinoma in situ of other urinary organs
+- id: t_D09_20
+  type: terminal
+  code: D09.20
+  description: Carcinoma in situ of unspecified eye
+- id: t_D09_21
+  type: terminal
+  code: D09.21
+  description: Carcinoma in situ of right eye
+- id: t_D09_22
+  type: terminal
+  code: D09.22
+  description: Carcinoma in situ of left eye
+- id: t_D09_3
+  type: terminal
+  code: D09.3
+  description: Carcinoma in situ of thyroid and other endocrine glands
+- id: t_D09_8
+  type: terminal
+  code: D09.8
+  description: Carcinoma in situ of other specified sites
+- id: t_D09_9
+  type: terminal
+  code: D09.9
+  description: Carcinoma in situ, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I07
+  title: Rheumatic tricuspid valve diseases
+  description: Guided coding for rheumatic tricuspid valve diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I07
+nodes:
+- id: q_I07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: stenosis
+    code: stenosis
+    next: t_I07_0
+  - text: insufficiency
+    code: insufficiency
+    next: t_I07_1
+  - text: stenosis and insufficiency
+    code: stenosis_and_insufficiency
+    next: t_I07_2
+  - text: Other rheumatic tricuspid valve diseases
+    code: other_rheumatic_tricuspid_valv
+    next: t_I07_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_I07_9
+- id: t_I07_0
+  type: terminal
+  code: I07.0
+  description: Rheumatic tricuspid stenosis
+- id: t_I07_1
+  type: terminal
+  code: I07.1
+  description: Rheumatic tricuspid insufficiency
+- id: t_I07_2
+  type: terminal
+  code: I07.2
+  description: Rheumatic tricuspid stenosis and insufficiency
+- id: t_I07_8
+  type: terminal
+  code: I07.8
+  description: Other rheumatic tricuspid valve diseases
+- id: t_I07_9
+  type: terminal
+  code: I07.9
+  description: Rheumatic tricuspid valve disease, unspecified

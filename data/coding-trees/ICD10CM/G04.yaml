@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G04
+  title: Encephalitis, myelitis and encephalomyelitis
+  description: Guided coding for encephalitis, myelitis and encephalomyelitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G04
+nodes:
+- id: q_G04
+  type: question
+  question: 'Select the specific type of encephalitis, myelitis and encephalomyelitis:'
+  answers:
+  - text: Acute disseminated encephalitis and encephalomyelitis (ADEM)
+    code: acute_disseminated_encephaliti
+    next: q_G04_0
+  - text: Tropical spastic paraplegia
+    code: tropical_spastic_paraplegia
+    next: t_G04_1
+  - text: Bacterial meningoencephalitis and meningomyelitis, not elsewhere classified
+    code: bacterial_meningoencephalitis_
+    next: t_G04_2
+  - text: Acute necrotizing hemorrhagic encephalopathy
+    code: acute_necrotizing_hemorrhagic_
+    next: q_G04_3
+  - text: Other encephalitis, myelitis and encephalomyelitis
+    code: other_encephalitis_myelitis_an
+    next: q_G04_8
+  - text: unspecified
+    code: unspecified
+    next: q_G04_9
+- id: q_G04_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: encephalomyelitis, unspecified
+    code: encephalomyelitis_unspecified
+    next: t_G04_00
+  - text: Postinfectious acute disseminated encephalitis and encephalomyelitis (postinfectious ADEM)
+    code: postinfectious_acute_dissemina
+    next: t_G04_01
+  - text: Postimmunization acute disseminated encephalitis, myelitis and encephalomyelitis
+    code: postimmunization_acute_dissemi
+    next: t_G04_02
+- id: q_G04_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G04_30
+  - text: Postinfectious acute necrotizing hemorrhagic encephalopathy
+    code: postinfectious_acute_necrotizi
+    next: t_G04_31
+  - text: Postimmunization acute necrotizing hemorrhagic encephalopathy
+    code: postimmunization_acute_necroti
+    next: t_G04_32
+  - text: Other acute necrotizing hemorrhagic encephalopathy
+    code: other_acute_necrotizing_hemorr
+    next: t_G04_39
+- id: q_G04_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: encephalitis and encephalomyelitis
+    code: encephalitis_and_encephalomyel
+    next: t_G04_81
+  - text: Acute flaccid myelitis
+    code: acute_flaccid_myelitis
+    next: t_G04_82
+  - text: myelitis
+    code: myelitis
+    next: t_G04_89
+- id: q_G04_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Encephalitis and encephalomyelitis, unspecified
+    code: encephalitis_and_encephalomyel
+    next: t_G04_90
+  - text: Myelitis, unspecified
+    code: myelitis_unspecified
+    next: t_G04_91
+- id: t_G04_00
+  type: terminal
+  code: G04.00
+  description: Acute disseminated encephalitis and encephalomyelitis, unspecified
+- id: t_G04_01
+  type: terminal
+  code: G04.01
+  description: Postinfectious acute disseminated encephalitis and encephalomyelitis (postinfectious ADEM)
+- id: t_G04_02
+  type: terminal
+  code: G04.02
+  description: Postimmunization acute disseminated encephalitis, myelitis and encephalomyelitis
+- id: t_G04_1
+  type: terminal
+  code: G04.1
+  description: Tropical spastic paraplegia
+- id: t_G04_2
+  type: terminal
+  code: G04.2
+  description: Bacterial meningoencephalitis and meningomyelitis, not elsewhere classified
+- id: t_G04_30
+  type: terminal
+  code: G04.30
+  description: Acute necrotizing hemorrhagic encephalopathy, unspecified
+- id: t_G04_31
+  type: terminal
+  code: G04.31
+  description: Postinfectious acute necrotizing hemorrhagic encephalopathy
+- id: t_G04_32
+  type: terminal
+  code: G04.32
+  description: Postimmunization acute necrotizing hemorrhagic encephalopathy
+- id: t_G04_39
+  type: terminal
+  code: G04.39
+  description: Other acute necrotizing hemorrhagic encephalopathy
+- id: t_G04_81
+  type: terminal
+  code: G04.81
+  description: Other encephalitis and encephalomyelitis
+- id: t_G04_82
+  type: terminal
+  code: G04.82
+  description: Acute flaccid myelitis
+- id: t_G04_89
+  type: terminal
+  code: G04.89
+  description: Other myelitis
+- id: t_G04_90
+  type: terminal
+  code: G04.90
+  description: Encephalitis and encephalomyelitis, unspecified
+- id: t_G04_91
+  type: terminal
+  code: G04.91
+  description: Myelitis, unspecified

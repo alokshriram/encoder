@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I01
+  title: Rheumatic fever with heart involvement
+  description: Guided coding for rheumatic fever with heart involvement
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I01
+nodes:
+- id: q_I01
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute rheumatic pericarditis
+    code: acute_rheumatic_pericarditis
+    next: t_I01_0
+  - text: Acute rheumatic endocarditis
+    code: acute_rheumatic_endocarditis
+    next: t_I01_1
+  - text: Acute rheumatic myocarditis
+    code: acute_rheumatic_myocarditis
+    next: t_I01_2
+  - text: Other acute rheumatic heart disease
+    code: other_acute_rheumatic_heart_di
+    next: t_I01_8
+  - text: Acute rheumatic heart disease, unspecified
+    code: acute_rheumatic_heart_disease_
+    next: t_I01_9
+- id: t_I01_0
+  type: terminal
+  code: I01.0
+  description: Acute rheumatic pericarditis
+- id: t_I01_1
+  type: terminal
+  code: I01.1
+  description: Acute rheumatic endocarditis
+- id: t_I01_2
+  type: terminal
+  code: I01.2
+  description: Acute rheumatic myocarditis
+- id: t_I01_8
+  type: terminal
+  code: I01.8
+  description: Other acute rheumatic heart disease
+- id: t_I01_9
+  type: terminal
+  code: I01.9
+  description: Acute rheumatic heart disease, unspecified

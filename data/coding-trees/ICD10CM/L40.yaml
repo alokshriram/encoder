@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L40
+  title: Psoriasis
+  description: Guided coding for psoriasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L40
+nodes:
+- id: q_L40
+  type: question
+  question: 'Select the specific type of psoriasis:'
+  answers:
+  - text: vulgaris
+    code: vulgaris
+    next: t_L40_0
+  - text: Generalized pustular psoriasis
+    code: generalized_pustular_psoriasis
+    next: t_L40_1
+  - text: Acrodermatitis continua
+    code: acrodermatitis_continua
+    next: t_L40_2
+  - text: Pustulosis palmaris et plantaris
+    code: pustulosis_palmaris_et_plantar
+    next: t_L40_3
+  - text: Guttate psoriasis
+    code: guttate_psoriasis
+    next: t_L40_4
+  - text: Arthropathic psoriasis
+    code: arthropathic_psoriasis
+    next: q_L40_5
+  - text: Other psoriasis
+    code: other_psoriasis
+    next: t_L40_8
+  - text: unspecified
+    code: unspecified
+    next: t_L40_9
+- id: q_L40_5
+  type: question
+  question: 'Select the specific type of arthropathic psoriasis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L40_50
+  - text: Distal interphalangeal psoriatic arthropathy
+    code: distal_interphalangeal_psoriat
+    next: t_L40_51
+  - text: Psoriatic arthritis mutilans
+    code: psoriatic_arthritis_mutilans
+    next: t_L40_52
+  - text: Psoriatic spondylitis
+    code: psoriatic_spondylitis
+    next: t_L40_53
+  - text: Psoriatic juvenile arthropathy
+    code: psoriatic_juvenile_arthropathy
+    next: t_L40_54
+  - text: Other psoriatic arthropathy
+    code: other_psoriatic_arthropathy
+    next: t_L40_59
+- id: t_L40_0
+  type: terminal
+  code: L40.0
+  description: Psoriasis vulgaris
+- id: t_L40_1
+  type: terminal
+  code: L40.1
+  description: Generalized pustular psoriasis
+- id: t_L40_2
+  type: terminal
+  code: L40.2
+  description: Acrodermatitis continua
+- id: t_L40_3
+  type: terminal
+  code: L40.3
+  description: Pustulosis palmaris et plantaris
+- id: t_L40_4
+  type: terminal
+  code: L40.4
+  description: Guttate psoriasis
+- id: t_L40_50
+  type: terminal
+  code: L40.50
+  description: Arthropathic psoriasis, unspecified
+- id: t_L40_51
+  type: terminal
+  code: L40.51
+  description: Distal interphalangeal psoriatic arthropathy
+- id: t_L40_52
+  type: terminal
+  code: L40.52
+  description: Psoriatic arthritis mutilans
+- id: t_L40_53
+  type: terminal
+  code: L40.53
+  description: Psoriatic spondylitis
+- id: t_L40_54
+  type: terminal
+  code: L40.54
+  description: Psoriatic juvenile arthropathy
+- id: t_L40_59
+  type: terminal
+  code: L40.59
+  description: Other psoriatic arthropathy
+- id: t_L40_8
+  type: terminal
+  code: L40.8
+  description: Other psoriasis
+- id: t_L40_9
+  type: terminal
+  code: L40.9
+  description: Psoriasis, unspecified

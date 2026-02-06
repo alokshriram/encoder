@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H57
+  title: Other disorders of eye and adnexa
+  description: Guided coding for other disorders of eye and adnexa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H57
+nodes:
+- id: q_H57
+  type: question
+  question: 'Select the specific type of other disorders of eye and adnexa:'
+  answers:
+  - text: Anomalies of pupillary function
+    code: anomalies_of_pupillary_functio
+    next: q_H57_0
+  - text: Ocular pain
+    code: ocular_pain
+    next: q_H57_1
+  - text: specified disorders of eye and adnexa
+    code: specified_disorders_of_eye_and
+    next: q_H57_8
+  - text: Unspecified disorder of eye and adnexa
+    code: unspecified_disorder_of_eye_an
+    next: t_H57_9
+- id: q_H57_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H57_051
+  - text: left eye
+    code: left_eye
+    next: t_H57_052
+  - text: bilateral
+    code: bilateral
+    next: t_H57_053
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H57_059
+- id: q_H57_0
+  type: question
+  question: 'Select the specific type of anomalies of pupillary function:'
+  answers:
+  - text: Unspecified anomaly of pupillary function
+    code: unspecified_anomaly_of_pupilla
+    next: t_H57_00
+  - text: Argyll Robertson pupil, atypical
+    code: argyll_robertson_pupil_atypica
+    next: t_H57_01
+  - text: Anisocoria
+    code: anisocoria
+    next: t_H57_02
+  - text: Miosis
+    code: miosis
+    next: t_H57_03
+  - text: Mydriasis
+    code: mydriasis
+    next: t_H57_04
+  - text: Tonic pupil
+    code: tonic_pupil
+    next: q_H57_05
+  - text: Other anomalies of pupillary function
+    code: other_anomalies_of_pupillary_f
+    next: t_H57_09
+- id: q_H57_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H57_10
+  - text: right eye
+    code: right_eye
+    next: t_H57_11
+  - text: left eye
+    code: left_eye
+    next: t_H57_12
+  - text: bilateral
+    code: bilateral
+    next: t_H57_13
+- id: q_H57_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right
+    code: right
+    next: t_H57_811
+  - text: left
+    code: left
+    next: t_H57_812
+  - text: bilateral
+    code: bilateral
+    next: t_H57_813
+  - text: unspecified
+    code: unspecified
+    next: t_H57_819
+- id: q_H57_8A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: sensation, right eye
+    code: sensation_right_eye
+    next: t_H57_8A1
+  - text: sensation, left eye
+    code: sensation_left_eye
+    next: t_H57_8A2
+  - text: sensation, bilateral eyes
+    code: sensation_bilateral_eyes
+    next: t_H57_8A3
+  - text: sensation, unspecified eye
+    code: sensation_unspecified_eye
+    next: t_H57_8A9
+- id: q_H57_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Brow ptosis
+    code: brow_ptosis
+    next: q_H57_81
+  - text: Other specified disorders of eye and adnexa
+    code: other_specified_disorders_of_e
+    next: t_H57_89
+  - text: Foreign body sensation eye (ocular)
+    code: foreign_body_sensation_eye_ocu
+    next: q_H57_8A
+- id: t_H57_00
+  type: terminal
+  code: H57.00
+  description: Unspecified anomaly of pupillary function
+- id: t_H57_01
+  type: terminal
+  code: H57.01
+  description: Argyll Robertson pupil, atypical
+- id: t_H57_02
+  type: terminal
+  code: H57.02
+  description: Anisocoria
+- id: t_H57_03
+  type: terminal
+  code: H57.03
+  description: Miosis
+- id: t_H57_04
+  type: terminal
+  code: H57.04
+  description: Mydriasis
+- id: t_H57_051
+  type: terminal
+  code: H57.051
+  description: Tonic pupil, right eye
+- id: t_H57_052
+  type: terminal
+  code: H57.052
+  description: Tonic pupil, left eye
+- id: t_H57_053
+  type: terminal
+  code: H57.053
+  description: Tonic pupil, bilateral
+- id: t_H57_059
+  type: terminal
+  code: H57.059
+  description: Tonic pupil, unspecified eye
+- id: t_H57_09
+  type: terminal
+  code: H57.09
+  description: Other anomalies of pupillary function
+- id: t_H57_10
+  type: terminal
+  code: H57.10
+  description: Ocular pain, unspecified eye
+- id: t_H57_11
+  type: terminal
+  code: H57.11
+  description: Ocular pain, right eye
+- id: t_H57_12
+  type: terminal
+  code: H57.12
+  description: Ocular pain, left eye
+- id: t_H57_13
+  type: terminal
+  code: H57.13
+  description: Ocular pain, bilateral
+- id: t_H57_811
+  type: terminal
+  code: H57.811
+  description: Brow ptosis, right
+- id: t_H57_812
+  type: terminal
+  code: H57.812
+  description: Brow ptosis, left
+- id: t_H57_813
+  type: terminal
+  code: H57.813
+  description: Brow ptosis, bilateral
+- id: t_H57_819
+  type: terminal
+  code: H57.819
+  description: Brow ptosis, unspecified
+- id: t_H57_89
+  type: terminal
+  code: H57.89
+  description: Other specified disorders of eye and adnexa
+- id: t_H57_8A1
+  type: terminal
+  code: H57.8A1
+  description: Foreign body sensation, right eye
+- id: t_H57_8A2
+  type: terminal
+  code: H57.8A2
+  description: Foreign body sensation, left eye
+- id: t_H57_8A3
+  type: terminal
+  code: H57.8A3
+  description: Foreign body sensation, bilateral eyes
+- id: t_H57_8A9
+  type: terminal
+  code: H57.8A9
+  description: Foreign body sensation, unspecified eye
+- id: t_H57_9
+  type: terminal
+  code: H57.9
+  description: Unspecified disorder of eye and adnexa

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P71
+  title: Transitory neonatal disorders of calcium and magnesium metabolism
+  description: Guided coding for transitory neonatal disorders of calcium and magnesium metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P71
+nodes:
+- id: q_P71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cow's milk hypocalcemia in newborn
+    code: cow_s_milk_hypocalcemia_in_new
+    next: t_P71_0
+  - text: Other neonatal hypocalcemia
+    code: other_neonatal_hypocalcemia
+    next: t_P71_1
+  - text: Neonatal hypomagnesemia
+    code: neonatal_hypomagnesemia
+    next: t_P71_2
+  - text: Neonatal tetany without calcium or magnesium deficiency
+    code: neonatal_tetany_without_calciu
+    next: t_P71_3
+  - text: hypoparathyroidism
+    code: hypoparathyroidism
+    next: t_P71_4
+  - text: Other transitory neonatal disorders of calcium and magnesium metabolism
+    code: other_transitory_neonatal_diso
+    next: t_P71_8
+  - text: disorder of calcium and magnesium metabolism, unspecified
+    code: disorder_of_calcium_and_magnes
+    next: t_P71_9
+- id: t_P71_0
+  type: terminal
+  code: P71.0
+  description: Cow's milk hypocalcemia in newborn
+- id: t_P71_1
+  type: terminal
+  code: P71.1
+  description: Other neonatal hypocalcemia
+- id: t_P71_2
+  type: terminal
+  code: P71.2
+  description: Neonatal hypomagnesemia
+- id: t_P71_3
+  type: terminal
+  code: P71.3
+  description: Neonatal tetany without calcium or magnesium deficiency
+- id: t_P71_4
+  type: terminal
+  code: P71.4
+  description: Transitory neonatal hypoparathyroidism
+- id: t_P71_8
+  type: terminal
+  code: P71.8
+  description: Other transitory neonatal disorders of calcium and magnesium metabolism
+- id: t_P71_9
+  type: terminal
+  code: P71.9
+  description: Transitory neonatal disorder of calcium and magnesium metabolism, unspecified

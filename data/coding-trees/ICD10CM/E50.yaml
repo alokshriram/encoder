@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E50
+  title: Vitamin A deficiency
+  description: Guided coding for vitamin a deficiency
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E50
+nodes:
+- id: q_E50
+  type: question
+  question: 'Select the specific type of vitamin a deficiency:'
+  answers:
+  - text: with conjunctival xerosis
+    code: with_conjunctival_xerosis
+    next: t_E50_0
+  - text: with Bitot's spot and conjunctival xerosis
+    code: with_bitot_s_spot_and_conjunct
+    next: t_E50_1
+  - text: with corneal xerosis
+    code: with_corneal_xerosis
+    next: t_E50_2
+  - text: with corneal ulceration and xerosis
+    code: with_corneal_ulceration_and_xe
+    next: t_E50_3
+  - text: with keratomalacia
+    code: with_keratomalacia
+    next: t_E50_4
+  - text: with night blindness
+    code: with_night_blindness
+    next: t_E50_5
+  - text: with xerophthalmic scars of cornea
+    code: with_xerophthalmic_scars_of_co
+    next: t_E50_6
+  - text: Other ocular manifestations of vitamin A deficiency
+    code: other_ocular_manifestations_of
+    next: t_E50_7
+  - text: Other manifestations of vitamin A deficiency
+    code: other_manifestations_of_vitami
+    next: t_E50_8
+  - text: unspecified
+    code: unspecified
+    next: t_E50_9
+- id: t_E50_0
+  type: terminal
+  code: E50.0
+  description: Vitamin A deficiency with conjunctival xerosis
+- id: t_E50_1
+  type: terminal
+  code: E50.1
+  description: Vitamin A deficiency with Bitot's spot and conjunctival xerosis
+- id: t_E50_2
+  type: terminal
+  code: E50.2
+  description: Vitamin A deficiency with corneal xerosis
+- id: t_E50_3
+  type: terminal
+  code: E50.3
+  description: Vitamin A deficiency with corneal ulceration and xerosis
+- id: t_E50_4
+  type: terminal
+  code: E50.4
+  description: Vitamin A deficiency with keratomalacia
+- id: t_E50_5
+  type: terminal
+  code: E50.5
+  description: Vitamin A deficiency with night blindness
+- id: t_E50_6
+  type: terminal
+  code: E50.6
+  description: Vitamin A deficiency with xerophthalmic scars of cornea
+- id: t_E50_7
+  type: terminal
+  code: E50.7
+  description: Other ocular manifestations of vitamin A deficiency
+- id: t_E50_8
+  type: terminal
+  code: E50.8
+  description: Other manifestations of vitamin A deficiency
+- id: t_E50_9
+  type: terminal
+  code: E50.9
+  description: Vitamin A deficiency, unspecified

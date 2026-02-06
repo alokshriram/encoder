@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B30
+  title: Viral conjunctivitis
+  description: Guided coding for viral conjunctivitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B30
+nodes:
+- id: q_B30
+  type: question
+  question: 'Select the specific type of viral conjunctivitis:'
+  answers:
+  - text: Keratoconjunctivitis due to adenovirus
+    code: keratoconjunctivitis_due_to_ad
+    next: t_B30_0
+  - text: Conjunctivitis due to adenovirus
+    code: conjunctivitis_due_to_adenovir
+    next: t_B30_1
+  - text: pharyngoconjunctivitis
+    code: pharyngoconjunctivitis
+    next: t_B30_2
+  - text: Acute epidemic hemorrhagic conjunctivitis (enteroviral)
+    code: acute_epidemic_hemorrhagic_con
+    next: t_B30_3
+  - text: Other viral conjunctivitis
+    code: other_viral_conjunctivitis
+    next: t_B30_8
+  - text: unspecified
+    code: unspecified
+    next: t_B30_9
+- id: t_B30_0
+  type: terminal
+  code: B30.0
+  description: Keratoconjunctivitis due to adenovirus
+- id: t_B30_1
+  type: terminal
+  code: B30.1
+  description: Conjunctivitis due to adenovirus
+- id: t_B30_2
+  type: terminal
+  code: B30.2
+  description: Viral pharyngoconjunctivitis
+- id: t_B30_3
+  type: terminal
+  code: B30.3
+  description: Acute epidemic hemorrhagic conjunctivitis (enteroviral)
+- id: t_B30_8
+  type: terminal
+  code: B30.8
+  description: Other viral conjunctivitis
+- id: t_B30_9
+  type: terminal
+  code: B30.9
+  description: Viral conjunctivitis, unspecified

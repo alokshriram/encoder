@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F52
+  title: Sexual dysfunction not due to a substance or known physiological condition
+  description: Guided coding for sexual dysfunction not due to a substance or known physiological condition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F52
+nodes:
+- id: q_F52
+  type: question
+  question: 'Select the specific type of sexual dysfunction not due to a substance or known physiological condition:'
+  answers:
+  - text: Hypoactive sexual desire disorder
+    code: hypoactive_sexual_desire_disor
+    next: t_F52_0
+  - text: aversion disorder
+    code: aversion_disorder
+    next: t_F52_1
+  - text: arousal disorders
+    code: arousal_disorders
+    next: q_F52_2
+  - text: Orgasmic disorder
+    code: orgasmic_disorder
+    next: q_F52_3
+  - text: Premature ejaculation
+    code: premature_ejaculation
+    next: t_F52_4
+  - text: Vaginismus not due to a substance or known physiological condition
+    code: vaginismus_not_due_to_a_substa
+    next: t_F52_5
+  - text: Dyspareunia not due to a substance or known physiological condition
+    code: dyspareunia_not_due_to_a_subst
+    next: t_F52_6
+  - text: Other sexual dysfunction not due to a substance or known physiological condition
+    code: other_sexual_dysfunction_not_d
+    next: t_F52_8
+  - text: Unspecified sexual dysfunction not due to a substance or known physiological condition
+    code: unspecified_sexual_dysfunction
+    next: t_F52_9
+- id: q_F52_2
+  type: question
+  question: 'Select the specific type of sexual arousal disorders:'
+  answers:
+  - text: Male erectile disorder
+    code: male_erectile_disorder
+    next: t_F52_21
+  - text: Female sexual arousal disorder
+    code: female_sexual_arousal_disorder
+    next: t_F52_22
+- id: q_F52_3
+  type: question
+  question: 'Select the specific type of orgasmic disorder:'
+  answers:
+  - text: Female orgasmic disorder
+    code: female_orgasmic_disorder
+    next: t_F52_31
+  - text: Male orgasmic disorder
+    code: male_orgasmic_disorder
+    next: t_F52_32
+- id: t_F52_0
+  type: terminal
+  code: F52.0
+  description: Hypoactive sexual desire disorder
+- id: t_F52_1
+  type: terminal
+  code: F52.1
+  description: Sexual aversion disorder
+- id: t_F52_21
+  type: terminal
+  code: F52.21
+  description: Male erectile disorder
+- id: t_F52_22
+  type: terminal
+  code: F52.22
+  description: Female sexual arousal disorder
+- id: t_F52_31
+  type: terminal
+  code: F52.31
+  description: Female orgasmic disorder
+- id: t_F52_32
+  type: terminal
+  code: F52.32
+  description: Male orgasmic disorder
+- id: t_F52_4
+  type: terminal
+  code: F52.4
+  description: Premature ejaculation
+- id: t_F52_5
+  type: terminal
+  code: F52.5
+  description: Vaginismus not due to a substance or known physiological condition
+- id: t_F52_6
+  type: terminal
+  code: F52.6
+  description: Dyspareunia not due to a substance or known physiological condition
+- id: t_F52_8
+  type: terminal
+  code: F52.8
+  description: Other sexual dysfunction not due to a substance or known physiological condition
+- id: t_F52_9
+  type: terminal
+  code: F52.9
+  description: Unspecified sexual dysfunction not due to a substance or known physiological condition

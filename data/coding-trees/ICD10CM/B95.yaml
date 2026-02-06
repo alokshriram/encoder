@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B95
+  title: Streptococcus, Staphylococcus, and Enterococcus as the cause of diseases classified elsewhere
+  description: Guided coding for streptococcus, staphylococcus, and enterococcus as the cause of diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B95
+nodes:
+- id: q_B95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: group A, as the cause of diseases classified elsewhere
+    code: group_a_as_the_cause_of_diseas
+    next: t_B95_0
+  - text: group B, as the cause of diseases classified elsewhere
+    code: group_b_as_the_cause_of_diseas
+    next: t_B95_1
+  - text: Enterococcus as the cause of diseases classified elsewhere
+    code: enterococcus_as_the_cause_of_d
+    next: t_B95_2
+  - text: Streptococcus pneumoniae as the cause of diseases classified elsewhere
+    code: streptococcus_pneumoniae_as_th
+    next: t_B95_3
+  - text: Other streptococcus as the cause of diseases classified elsewhere
+    code: other_streptococcus_as_the_cau
+    next: t_B95_4
+  - text: Unspecified streptococcus as the cause of diseases classified elsewhere
+    code: unspecified_streptococcus_as_t
+    next: t_B95_5
+  - text: Staphylococcus aureus as the cause of diseases classified elsewhere
+    code: staphylococcus_aureus_as_the_c
+    next: q_B95_6
+  - text: Other staphylococcus as the cause of diseases classified elsewhere
+    code: other_staphylococcus_as_the_ca
+    next: t_B95_7
+  - text: Unspecified staphylococcus as the cause of diseases classified elsewhere
+    code: unspecified_staphylococcus_as_
+    next: t_B95_8
+- id: q_B95_6
+  type: question
+  question: 'Select the specific type of staphylococcus aureus as the cause of diseases classified elsewhere:'
+  answers:
+  - text: Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere
+    code: methicillin_susceptible_staphy
+    next: t_B95_61
+  - text: Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere
+    code: methicillin_resistant_staphylo
+    next: t_B95_62
+- id: t_B95_0
+  type: terminal
+  code: B95.0
+  description: Streptococcus, group A, as the cause of diseases classified elsewhere
+- id: t_B95_1
+  type: terminal
+  code: B95.1
+  description: Streptococcus, group B, as the cause of diseases classified elsewhere
+- id: t_B95_2
+  type: terminal
+  code: B95.2
+  description: Enterococcus as the cause of diseases classified elsewhere
+- id: t_B95_3
+  type: terminal
+  code: B95.3
+  description: Streptococcus pneumoniae as the cause of diseases classified elsewhere
+- id: t_B95_4
+  type: terminal
+  code: B95.4
+  description: Other streptococcus as the cause of diseases classified elsewhere
+- id: t_B95_5
+  type: terminal
+  code: B95.5
+  description: Unspecified streptococcus as the cause of diseases classified elsewhere
+- id: t_B95_61
+  type: terminal
+  code: B95.61
+  description: Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere
+- id: t_B95_62
+  type: terminal
+  code: B95.62
+  description: Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere
+- id: t_B95_7
+  type: terminal
+  code: B95.7
+  description: Other staphylococcus as the cause of diseases classified elsewhere
+- id: t_B95_8
+  type: terminal
+  code: B95.8
+  description: Unspecified staphylococcus as the cause of diseases classified elsewhere

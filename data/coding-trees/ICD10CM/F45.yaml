@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F45
+  title: Somatoform disorders
+  description: Guided coding for somatoform disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F45
+nodes:
+- id: q_F45
+  type: question
+  question: 'Select the specific type of somatoform disorders:'
+  answers:
+  - text: Somatization disorder
+    code: somatization_disorder
+    next: t_F45_0
+  - text: Undifferentiated somatoform disorder
+    code: undifferentiated_somatoform_di
+    next: t_F45_1
+  - text: Hypochondriacal disorders
+    code: hypochondriacal_disorders
+    next: q_F45_2
+  - text: Pain disorders related to psychological factors
+    code: pain_disorders_related_to_psyc
+    next: q_F45_4
+  - text: Other somatoform disorders
+    code: other_somatoform_disorders
+    next: t_F45_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F45_9
+- id: q_F45_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F45_20
+  - text: Hypochondriasis
+    code: hypochondriasis
+    next: t_F45_21
+  - text: Body dysmorphic disorder
+    code: body_dysmorphic_disorder
+    next: t_F45_22
+  - text: Other hypochondriacal disorders
+    code: other_hypochondriacal_disorder
+    next: t_F45_29
+- id: q_F45_4
+  type: question
+  question: 'Select the specific type of pain disorders related to psychological factors:'
+  answers:
+  - text: disorder exclusively related to psychological factors
+    code: disorder_exclusively_related_t
+    next: t_F45_41
+  - text: disorder with related psychological factors
+    code: disorder_with_related_psycholo
+    next: t_F45_42
+- id: t_F45_0
+  type: terminal
+  code: F45.0
+  description: Somatization disorder
+- id: t_F45_1
+  type: terminal
+  code: F45.1
+  description: Undifferentiated somatoform disorder
+- id: t_F45_20
+  type: terminal
+  code: F45.20
+  description: Hypochondriacal disorder, unspecified
+- id: t_F45_21
+  type: terminal
+  code: F45.21
+  description: Hypochondriasis
+- id: t_F45_22
+  type: terminal
+  code: F45.22
+  description: Body dysmorphic disorder
+- id: t_F45_29
+  type: terminal
+  code: F45.29
+  description: Other hypochondriacal disorders
+- id: t_F45_41
+  type: terminal
+  code: F45.41
+  description: Pain disorder exclusively related to psychological factors
+- id: t_F45_42
+  type: terminal
+  code: F45.42
+  description: Pain disorder with related psychological factors
+- id: t_F45_8
+  type: terminal
+  code: F45.8
+  description: Other somatoform disorders
+- id: t_F45_9
+  type: terminal
+  code: F45.9
+  description: Somatoform disorder, unspecified

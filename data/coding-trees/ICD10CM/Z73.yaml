@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z73
+  title: Problems related to life management difficulty
+  description: Guided coding for problems related to life management difficulty
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z73
+nodes:
+- id: q_Z73
+  type: question
+  question: 'Select the specific type of problems related to life management difficulty:'
+  answers:
+  - text: Burn-out
+    code: burn_out
+    next: t_Z73_0
+  - text: Type A behavior pattern
+    code: type_a_behavior_pattern
+    next: t_Z73_1
+  - text: Lack of relaxation and leisure
+    code: lack_of_relaxation_and_leisure
+    next: t_Z73_2
+  - text: Stress, not elsewhere classified
+    code: stress_not_elsewhere_classifie
+    next: t_Z73_3
+  - text: Inadequate social skills, not elsewhere classified
+    code: inadequate_social_skills_not_e
+    next: t_Z73_4
+  - text: Social role conflict, not elsewhere classified
+    code: social_role_conflict_not_elsew
+    next: t_Z73_5
+  - text: Limitation of activities due to disability
+    code: limitation_of_activities_due_t
+    next: t_Z73_6
+  - text: Other problems related to life management difficulty
+    code: other_problems_related_to_life
+    next: q_Z73_8
+  - text: Problem related to life management difficulty, unspecified
+    code: problem_related_to_life_manage
+    next: t_Z73_9
+- id: q_Z73_81
+  type: question
+  question: 'Select the specific type of behavioral insomnia of childhood:'
+  answers:
+  - text: sleep-onset association type
+    code: sleep_onset_association_type
+    next: t_Z73_810
+  - text: limit setting type
+    code: limit_setting_type
+    next: t_Z73_811
+  - text: combined type
+    code: combined_type
+    next: t_Z73_812
+  - text: unspecified type
+    code: unspecified_type
+    next: t_Z73_819
+- id: q_Z73_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Behavioral insomnia of childhood
+    code: behavioral_insomnia_of_childho
+    next: q_Z73_81
+  - text: Dual sensory impairment
+    code: dual_sensory_impairment
+    next: t_Z73_82
+  - text: Other problems related to life management difficulty
+    code: other_problems_related_to_life
+    next: t_Z73_89
+- id: t_Z73_0
+  type: terminal
+  code: Z73.0
+  description: Burn-out
+- id: t_Z73_1
+  type: terminal
+  code: Z73.1
+  description: Type A behavior pattern
+- id: t_Z73_2
+  type: terminal
+  code: Z73.2
+  description: Lack of relaxation and leisure
+- id: t_Z73_3
+  type: terminal
+  code: Z73.3
+  description: Stress, not elsewhere classified
+- id: t_Z73_4
+  type: terminal
+  code: Z73.4
+  description: Inadequate social skills, not elsewhere classified
+- id: t_Z73_5
+  type: terminal
+  code: Z73.5
+  description: Social role conflict, not elsewhere classified
+- id: t_Z73_6
+  type: terminal
+  code: Z73.6
+  description: Limitation of activities due to disability
+- id: t_Z73_810
+  type: terminal
+  code: Z73.810
+  description: Behavioral insomnia of childhood, sleep-onset association type
+- id: t_Z73_811
+  type: terminal
+  code: Z73.811
+  description: Behavioral insomnia of childhood, limit setting type
+- id: t_Z73_812
+  type: terminal
+  code: Z73.812
+  description: Behavioral insomnia of childhood, combined type
+- id: t_Z73_819
+  type: terminal
+  code: Z73.819
+  description: Behavioral insomnia of childhood, unspecified type
+- id: t_Z73_82
+  type: terminal
+  code: Z73.82
+  description: Dual sensory impairment
+- id: t_Z73_89
+  type: terminal
+  code: Z73.89
+  description: Other problems related to life management difficulty
+- id: t_Z73_9
+  type: terminal
+  code: Z73.9
+  description: Problem related to life management difficulty, unspecified

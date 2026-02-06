@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E03
+  title: Other hypothyroidism
+  description: Guided coding for other hypothyroidism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E03
+nodes:
+- id: q_E03
+  type: question
+  question: 'Select the specific type of other hypothyroidism:'
+  answers:
+  - text: Congenital hypothyroidism with diffuse goiter
+    code: congenital_hypothyroidism_with
+    next: t_E03_0
+  - text: Congenital hypothyroidism without goiter
+    code: congenital_hypothyroidism_with_2
+    next: t_E03_1
+  - text: Hypothyroidism due to medicaments and other exogenous substances
+    code: hypothyroidism_due_to_medicame
+    next: t_E03_2
+  - text: Postinfectious hypothyroidism
+    code: postinfectious_hypothyroidism
+    next: t_E03_3
+  - text: Atrophy of thyroid (acquired)
+    code: atrophy_of_thyroid_acquired
+    next: t_E03_4
+  - text: Myxedema coma
+    code: myxedema_coma
+    next: t_E03_5
+  - text: specified hypothyroidism
+    code: specified_hypothyroidism
+    next: t_E03_8
+  - text: Hypothyroidism, unspecified
+    code: hypothyroidism_unspecified
+    next: t_E03_9
+- id: t_E03_0
+  type: terminal
+  code: E03.0
+  description: Congenital hypothyroidism with diffuse goiter
+- id: t_E03_1
+  type: terminal
+  code: E03.1
+  description: Congenital hypothyroidism without goiter
+- id: t_E03_2
+  type: terminal
+  code: E03.2
+  description: Hypothyroidism due to medicaments and other exogenous substances
+- id: t_E03_3
+  type: terminal
+  code: E03.3
+  description: Postinfectious hypothyroidism
+- id: t_E03_4
+  type: terminal
+  code: E03.4
+  description: Atrophy of thyroid (acquired)
+- id: t_E03_5
+  type: terminal
+  code: E03.5
+  description: Myxedema coma
+- id: t_E03_8
+  type: terminal
+  code: E03.8
+  description: Other specified hypothyroidism
+- id: t_E03_9
+  type: terminal
+  code: E03.9
+  description: Hypothyroidism, unspecified

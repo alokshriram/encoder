@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A95
+  title: Yellow fever
+  description: Guided coding for yellow fever
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A95
+nodes:
+- id: q_A95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sylvatic yellow fever
+    code: sylvatic_yellow_fever
+    next: t_A95_0
+  - text: Urban yellow fever
+    code: urban_yellow_fever
+    next: t_A95_1
+  - text: unspecified
+    code: unspecified
+    next: t_A95_9
+- id: t_A95_0
+  type: terminal
+  code: A95.0
+  description: Sylvatic yellow fever
+- id: t_A95_1
+  type: terminal
+  code: A95.1
+  description: Urban yellow fever
+- id: t_A95_9
+  type: terminal
+  code: A95.9
+  description: Yellow fever, unspecified

@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J37
+  title: Chronic laryngitis and laryngotracheitis
+  description: Guided coding for chronic laryngitis and laryngotracheitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J37
+nodes:
+- id: q_J37
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic laryngitis
+    code: chronic_laryngitis
+    next: t_J37_0
+  - text: laryngotracheitis
+    code: laryngotracheitis
+    next: t_J37_1
+- id: t_J37_0
+  type: terminal
+  code: J37.0
+  description: Chronic laryngitis
+- id: t_J37_1
+  type: terminal
+  code: J37.1
+  description: Chronic laryngotracheitis

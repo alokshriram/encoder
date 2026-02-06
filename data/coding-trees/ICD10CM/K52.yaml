@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K52
+  title: Other and unspecified noninfective gastroenteritis and colitis
+  description: Guided coding for other and unspecified noninfective gastroenteritis and colitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K52
+nodes:
+- id: q_K52
+  type: question
+  question: 'Select the specific type of other and unspecified noninfective gastroenteritis and colitis:'
+  answers:
+  - text: Gastroenteritis and colitis due to radiation
+    code: gastroenteritis_and_colitis_du
+    next: t_K52_0
+  - text: Toxic gastroenteritis and colitis
+    code: toxic_gastroenteritis_and_coli
+    next: t_K52_1
+  - text: Allergic and dietetic gastroenteritis and colitis
+    code: allergic_and_dietetic_gastroen
+    next: q_K52_2
+  - text: Indeterminate colitis
+    code: indeterminate_colitis
+    next: t_K52_3
+  - text: specified noninfective gastroenteritis and colitis
+    code: specified_noninfective_gastroe
+    next: q_K52_8
+  - text: Noninfective gastroenteritis and colitis, unspecified
+    code: noninfective_gastroenteritis_a
+    next: t_K52_9
+- id: q_K52_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Food protein-induced enterocolitis syndrome
+    code: food_protein_induced_enterocol
+    next: t_K52_21
+  - text: Food protein-induced enteropathy
+    code: food_protein_induced_enteropat
+    next: t_K52_22
+  - text: Other allergic and dietetic gastroenteritis and colitis
+    code: other_allergic_and_dietetic_ga
+    next: t_K52_29
+- id: q_K52_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Collagenous colitis
+    code: collagenous_colitis
+    next: t_K52_831
+  - text: Lymphocytic colitis
+    code: lymphocytic_colitis
+    next: t_K52_832
+  - text: Other microscopic colitis
+    code: other_microscopic_colitis
+    next: t_K52_838
+  - text: unspecified
+    code: unspecified
+    next: t_K52_839
+- id: q_K52_8
+  type: question
+  question: 'Select the specific type of other specified noninfective gastroenteritis and colitis:'
+  answers:
+  - text: Eosinophilic gastritis or gastroenteritis
+    code: eosinophilic_gastritis_or_gast
+    next: t_K52_81
+  - text: Eosinophilic colitis
+    code: eosinophilic_colitis
+    next: t_K52_82
+  - text: Microscopic colitis
+    code: microscopic_colitis
+    next: q_K52_83
+  - text: Other specified noninfective gastroenteritis and colitis
+    code: other_specified_noninfective_g
+    next: t_K52_89
+- id: t_K52_0
+  type: terminal
+  code: K52.0
+  description: Gastroenteritis and colitis due to radiation
+- id: t_K52_1
+  type: terminal
+  code: K52.1
+  description: Toxic gastroenteritis and colitis
+- id: t_K52_21
+  type: terminal
+  code: K52.21
+  description: Food protein-induced enterocolitis syndrome
+- id: t_K52_22
+  type: terminal
+  code: K52.22
+  description: Food protein-induced enteropathy
+- id: t_K52_29
+  type: terminal
+  code: K52.29
+  description: Other allergic and dietetic gastroenteritis and colitis
+- id: t_K52_3
+  type: terminal
+  code: K52.3
+  description: Indeterminate colitis
+- id: t_K52_81
+  type: terminal
+  code: K52.81
+  description: Eosinophilic gastritis or gastroenteritis
+- id: t_K52_82
+  type: terminal
+  code: K52.82
+  description: Eosinophilic colitis
+- id: t_K52_831
+  type: terminal
+  code: K52.831
+  description: Collagenous colitis
+- id: t_K52_832
+  type: terminal
+  code: K52.832
+  description: Lymphocytic colitis
+- id: t_K52_838
+  type: terminal
+  code: K52.838
+  description: Other microscopic colitis
+- id: t_K52_839
+  type: terminal
+  code: K52.839
+  description: Microscopic colitis, unspecified
+- id: t_K52_89
+  type: terminal
+  code: K52.89
+  description: Other specified noninfective gastroenteritis and colitis
+- id: t_K52_9
+  type: terminal
+  code: K52.9
+  description: Noninfective gastroenteritis and colitis, unspecified

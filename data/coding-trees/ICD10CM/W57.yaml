@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W57
+  title: Bitten or stung by nonvenomous insect and other nonvenomous arthropods
+  description: Guided coding for bitten or stung by nonvenomous insect and other nonvenomous arthropods
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W57
+nodes:
+- id: q_W57
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W57_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W57_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W57_XXXS
+- id: t_W57_XXXA
+  type: terminal
+  code: W57.XXXA
+  description: Bitten or stung by nonvenomous insect and other nonvenomous arthropods, initial encounter
+- id: t_W57_XXXD
+  type: terminal
+  code: W57.XXXD
+  description: Bitten or stung by nonvenomous insect and other nonvenomous arthropods, subsequent encounter
+- id: t_W57_XXXS
+  type: terminal
+  code: W57.XXXS
+  description: Bitten or stung by nonvenomous insect and other nonvenomous arthropods, sequela

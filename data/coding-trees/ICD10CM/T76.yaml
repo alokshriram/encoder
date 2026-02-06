@@ -1,0 +1,519 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T76
+  title: Adult and child abuse, neglect and other maltreatment, suspected
+  description: Guided coding for adult and child abuse, neglect and other maltreatment, suspected
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T76
+nodes:
+- id: q_T76
+  type: question
+  question: 'Select the specific type of adult and child abuse, neglect and other maltreatment, suspected:'
+  answers:
+  - text: Neglect or abandonment, suspected
+    code: neglect_or_abandonment_suspect
+    next: q_T76_0
+  - text: Physical abuse, suspected
+    code: physical_abuse_suspected
+    next: q_T76_1
+  - text: Sexual abuse, suspected
+    code: sexual_abuse_suspected
+    next: q_T76_2
+  - text: Psychological abuse, suspected
+    code: psychological_abuse_suspected
+    next: q_T76_3
+  - text: Forced sexual exploitation, suspected
+    code: forced_sexual_exploitation_sus
+    next: q_T76_5
+  - text: Forced labor exploitation, suspected
+    code: forced_labor_exploitation_susp
+    next: q_T76_6
+  - text: Unspecified maltreatment, suspected
+    code: unspecified_maltreatment_suspe
+    next: q_T76_9
+  - text: Financial abuse, suspected
+    code: financial_abuse_suspected
+    next: q_T76_A
+- id: q_T76_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_01XD
+  - text: sequela
+    code: sequela
+    next: t_T76_01XS
+- id: q_T76_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_02XD
+  - text: sequela
+    code: sequela
+    next: t_T76_02XS
+- id: q_T76_0
+  type: question
+  question: 'Select the specific type of neglect or abandonment, suspected:'
+  answers:
+  - text: Adult neglect or abandonment, suspected
+    code: adult_neglect_or_abandonment_s
+    next: q_T76_01
+  - text: Child neglect or abandonment, suspected
+    code: child_neglect_or_abandonment_s
+    next: q_T76_02
+- id: q_T76_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_11XD
+  - text: sequela
+    code: sequela
+    next: t_T76_11XS
+- id: q_T76_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_12XD
+  - text: sequela
+    code: sequela
+    next: t_T76_12XS
+- id: q_T76_1
+  type: question
+  question: 'Select the specific type of physical abuse, suspected:'
+  answers:
+  - text: Adult physical abuse, suspected
+    code: adult_physical_abuse_suspected
+    next: q_T76_11
+  - text: Child physical abuse, suspected
+    code: child_physical_abuse_suspected
+    next: q_T76_12
+- id: q_T76_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_21XD
+  - text: sequela
+    code: sequela
+    next: t_T76_21XS
+- id: q_T76_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_22XD
+  - text: sequela
+    code: sequela
+    next: t_T76_22XS
+- id: q_T76_2
+  type: question
+  question: 'Select the specific type of sexual abuse, suspected:'
+  answers:
+  - text: Adult sexual abuse, suspected
+    code: adult_sexual_abuse_suspected
+    next: q_T76_21
+  - text: Child sexual abuse, suspected
+    code: child_sexual_abuse_suspected
+    next: q_T76_22
+- id: q_T76_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_31XD
+  - text: sequela
+    code: sequela
+    next: t_T76_31XS
+- id: q_T76_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_32XD
+  - text: sequela
+    code: sequela
+    next: t_T76_32XS
+- id: q_T76_3
+  type: question
+  question: 'Select the specific type of psychological abuse, suspected:'
+  answers:
+  - text: Adult psychological abuse, suspected
+    code: adult_psychological_abuse_susp
+    next: q_T76_31
+  - text: Child psychological abuse, suspected
+    code: child_psychological_abuse_susp
+    next: q_T76_32
+- id: q_T76_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_51XD
+  - text: sequela
+    code: sequela
+    next: t_T76_51XS
+- id: q_T76_52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_52XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_52XD
+  - text: sequela
+    code: sequela
+    next: t_T76_52XS
+- id: q_T76_5
+  type: question
+  question: 'Select the specific type of forced sexual exploitation, suspected:'
+  answers:
+  - text: Adult forced sexual exploitation, suspected
+    code: adult_forced_sexual_exploitati
+    next: q_T76_51
+  - text: Child sexual exploitation, suspected
+    code: child_sexual_exploitation_susp
+    next: q_T76_52
+- id: q_T76_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_61XD
+  - text: sequela
+    code: sequela
+    next: t_T76_61XS
+- id: q_T76_62
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_62XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_62XD
+  - text: sequela
+    code: sequela
+    next: t_T76_62XS
+- id: q_T76_6
+  type: question
+  question: 'Select the specific type of forced labor exploitation, suspected:'
+  answers:
+  - text: Adult forced labor exploitation, suspected
+    code: adult_forced_labor_exploitatio
+    next: q_T76_61
+  - text: Child forced labor exploitation, suspected
+    code: child_forced_labor_exploitatio
+    next: q_T76_62
+- id: q_T76_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_91XD
+  - text: sequela
+    code: sequela
+    next: t_T76_91XS
+- id: q_T76_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_92XD
+  - text: sequela
+    code: sequela
+    next: t_T76_92XS
+- id: q_T76_9
+  type: question
+  question: 'Select the specific type of unspecified maltreatment, suspected:'
+  answers:
+  - text: adult maltreatment, suspected
+    code: adult_maltreatment_suspected
+    next: q_T76_91
+  - text: child maltreatment, suspected
+    code: child_maltreatment_suspected
+    next: q_T76_92
+- id: q_T76_A1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_A1XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_A1XD
+  - text: sequela
+    code: sequela
+    next: t_T76_A1XS
+- id: q_T76_A2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T76_A2XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T76_A2XD
+  - text: sequela
+    code: sequela
+    next: t_T76_A2XS
+- id: q_T76_A
+  type: question
+  question: 'Select the specific type of financial abuse, suspected:'
+  answers:
+  - text: Adult financial abuse, suspected
+    code: adult_financial_abuse_suspecte
+    next: q_T76_A1
+  - text: Child financial abuse, suspected
+    code: child_financial_abuse_suspecte
+    next: q_T76_A2
+- id: t_T76_01XA
+  type: terminal
+  code: T76.01XA
+  description: Adult neglect or abandonment, suspected, initial encounter
+- id: t_T76_01XD
+  type: terminal
+  code: T76.01XD
+  description: Adult neglect or abandonment, suspected, subsequent encounter
+- id: t_T76_01XS
+  type: terminal
+  code: T76.01XS
+  description: Adult neglect or abandonment, suspected, sequela
+- id: t_T76_02XA
+  type: terminal
+  code: T76.02XA
+  description: Child neglect or abandonment, suspected, initial encounter
+- id: t_T76_02XD
+  type: terminal
+  code: T76.02XD
+  description: Child neglect or abandonment, suspected, subsequent encounter
+- id: t_T76_02XS
+  type: terminal
+  code: T76.02XS
+  description: Child neglect or abandonment, suspected, sequela
+- id: t_T76_11XA
+  type: terminal
+  code: T76.11XA
+  description: Adult physical abuse, suspected, initial encounter
+- id: t_T76_11XD
+  type: terminal
+  code: T76.11XD
+  description: Adult physical abuse, suspected, subsequent encounter
+- id: t_T76_11XS
+  type: terminal
+  code: T76.11XS
+  description: Adult physical abuse, suspected, sequela
+- id: t_T76_12XA
+  type: terminal
+  code: T76.12XA
+  description: Child physical abuse, suspected, initial encounter
+- id: t_T76_12XD
+  type: terminal
+  code: T76.12XD
+  description: Child physical abuse, suspected, subsequent encounter
+- id: t_T76_12XS
+  type: terminal
+  code: T76.12XS
+  description: Child physical abuse, suspected, sequela
+- id: t_T76_21XA
+  type: terminal
+  code: T76.21XA
+  description: Adult sexual abuse, suspected, initial encounter
+- id: t_T76_21XD
+  type: terminal
+  code: T76.21XD
+  description: Adult sexual abuse, suspected, subsequent encounter
+- id: t_T76_21XS
+  type: terminal
+  code: T76.21XS
+  description: Adult sexual abuse, suspected, sequela
+- id: t_T76_22XA
+  type: terminal
+  code: T76.22XA
+  description: Child sexual abuse, suspected, initial encounter
+- id: t_T76_22XD
+  type: terminal
+  code: T76.22XD
+  description: Child sexual abuse, suspected, subsequent encounter
+- id: t_T76_22XS
+  type: terminal
+  code: T76.22XS
+  description: Child sexual abuse, suspected, sequela
+- id: t_T76_31XA
+  type: terminal
+  code: T76.31XA
+  description: Adult psychological abuse, suspected, initial encounter
+- id: t_T76_31XD
+  type: terminal
+  code: T76.31XD
+  description: Adult psychological abuse, suspected, subsequent encounter
+- id: t_T76_31XS
+  type: terminal
+  code: T76.31XS
+  description: Adult psychological abuse, suspected, sequela
+- id: t_T76_32XA
+  type: terminal
+  code: T76.32XA
+  description: Child psychological abuse, suspected, initial encounter
+- id: t_T76_32XD
+  type: terminal
+  code: T76.32XD
+  description: Child psychological abuse, suspected, subsequent encounter
+- id: t_T76_32XS
+  type: terminal
+  code: T76.32XS
+  description: Child psychological abuse, suspected, sequela
+- id: t_T76_51XA
+  type: terminal
+  code: T76.51XA
+  description: Adult forced sexual exploitation, suspected, initial encounter
+- id: t_T76_51XD
+  type: terminal
+  code: T76.51XD
+  description: Adult forced sexual exploitation, suspected, subsequent encounter
+- id: t_T76_51XS
+  type: terminal
+  code: T76.51XS
+  description: Adult forced sexual exploitation, suspected, sequela
+- id: t_T76_52XA
+  type: terminal
+  code: T76.52XA
+  description: Child sexual exploitation, suspected, initial encounter
+- id: t_T76_52XD
+  type: terminal
+  code: T76.52XD
+  description: Child sexual exploitation, suspected, subsequent encounter
+- id: t_T76_52XS
+  type: terminal
+  code: T76.52XS
+  description: Child sexual exploitation, suspected, sequela
+- id: t_T76_61XA
+  type: terminal
+  code: T76.61XA
+  description: Adult forced labor exploitation, suspected, initial encounter
+- id: t_T76_61XD
+  type: terminal
+  code: T76.61XD
+  description: Adult forced labor exploitation, suspected, subsequent encounter
+- id: t_T76_61XS
+  type: terminal
+  code: T76.61XS
+  description: Adult forced labor exploitation, suspected, sequela
+- id: t_T76_62XA
+  type: terminal
+  code: T76.62XA
+  description: Child forced labor exploitation, suspected, initial encounter
+- id: t_T76_62XD
+  type: terminal
+  code: T76.62XD
+  description: Child forced labor exploitation, suspected, subsequent encounter
+- id: t_T76_62XS
+  type: terminal
+  code: T76.62XS
+  description: Child forced labor exploitation, suspected, sequela
+- id: t_T76_91XA
+  type: terminal
+  code: T76.91XA
+  description: Unspecified adult maltreatment, suspected, initial encounter
+- id: t_T76_91XD
+  type: terminal
+  code: T76.91XD
+  description: Unspecified adult maltreatment, suspected, subsequent encounter
+- id: t_T76_91XS
+  type: terminal
+  code: T76.91XS
+  description: Unspecified adult maltreatment, suspected, sequela
+- id: t_T76_92XA
+  type: terminal
+  code: T76.92XA
+  description: Unspecified child maltreatment, suspected, initial encounter
+- id: t_T76_92XD
+  type: terminal
+  code: T76.92XD
+  description: Unspecified child maltreatment, suspected, subsequent encounter
+- id: t_T76_92XS
+  type: terminal
+  code: T76.92XS
+  description: Unspecified child maltreatment, suspected, sequela
+- id: t_T76_A1XA
+  type: terminal
+  code: T76.A1XA
+  description: Adult financial abuse, suspected, initial encounter
+- id: t_T76_A1XD
+  type: terminal
+  code: T76.A1XD
+  description: Adult financial abuse, suspected, subsequent encounter
+- id: t_T76_A1XS
+  type: terminal
+  code: T76.A1XS
+  description: Adult financial abuse, suspected, sequela
+- id: t_T76_A2XA
+  type: terminal
+  code: T76.A2XA
+  description: Child financial abuse, suspected, initial encounter
+- id: t_T76_A2XD
+  type: terminal
+  code: T76.A2XD
+  description: Child financial abuse, suspected, subsequent encounter
+- id: t_T76_A2XS
+  type: terminal
+  code: T76.A2XS
+  description: Child financial abuse, suspected, sequela

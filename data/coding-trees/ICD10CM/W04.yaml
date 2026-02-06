@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W04
+  title: Fall while being carried or supported by other persons
+  description: Guided coding for fall while being carried or supported by other persons
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W04
+nodes:
+- id: q_W04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W04_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W04_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W04_XXXS
+- id: t_W04_XXXA
+  type: terminal
+  code: W04.XXXA
+  description: Fall while being carried or supported by other persons, initial encounter
+- id: t_W04_XXXD
+  type: terminal
+  code: W04.XXXD
+  description: Fall while being carried or supported by other persons, subsequent encounter
+- id: t_W04_XXXS
+  type: terminal
+  code: W04.XXXS
+  description: Fall while being carried or supported by other persons, sequela

@@ -1,0 +1,195 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H90
+  title: Conductive and sensorineural hearing loss
+  description: Guided coding for conductive and sensorineural hearing loss
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H90
+nodes:
+- id: q_H90
+  type: question
+  question: 'Select the specific type of conductive and sensorineural hearing loss:'
+  answers:
+  - text: hearing loss, bilateral
+    code: hearing_loss_bilateral
+    next: t_H90_0
+  - text: hearing loss, unilateral with unrestricted hearing on the contralateral side
+    code: hearing_loss_unilateral_with_u
+    next: q_H90_1
+  - text: hearing loss, unspecified
+    code: hearing_loss_unspecified
+    next: t_H90_2
+  - text: Sensorineural hearing loss, bilateral
+    code: sensorineural_hearing_loss_bil
+    next: t_H90_3
+  - text: Sensorineural hearing loss, unilateral with unrestricted hearing on the contralateral side
+    code: sensorineural_hearing_loss_uni
+    next: q_H90_4
+  - text: Unspecified sensorineural hearing loss
+    code: unspecified_sensorineural_hear
+    next: t_H90_5
+  - text: Mixed conductive and sensorineural hearing loss, bilateral
+    code: mixed_conductive_and_sensorine
+    next: t_H90_6
+  - text: Mixed conductive and sensorineural hearing loss, unilateral with unrestricted hearing on the contralateral side
+    code: mixed_conductive_and_sensorine_2
+    next: q_H90_7
+  - text: Mixed conductive and sensorineural hearing loss, unspecified
+    code: mixed_conductive_and_sensorine_3
+    next: t_H90_8
+  - text: with restricted hearing on the contralateral side
+    code: with_restricted_hearing_on_the
+    next: q_H90_A
+- id: q_H90_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral, right ear, with unrestricted hearing on the contralateral side
+    code: unilateral_right_ear_with_unre
+    next: t_H90_11
+  - text: unilateral, left ear, with unrestricted hearing on the contralateral side
+    code: unilateral_left_ear_with_unres
+    next: t_H90_12
+- id: q_H90_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral, right ear, with unrestricted hearing on the contralateral side
+    code: unilateral_right_ear_with_unre
+    next: t_H90_41
+  - text: unilateral, left ear, with unrestricted hearing on the contralateral side
+    code: unilateral_left_ear_with_unres
+    next: t_H90_42
+- id: q_H90_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral, right ear, with unrestricted hearing on the contralateral side
+    code: unilateral_right_ear_with_unre
+    next: t_H90_71
+  - text: unilateral, left ear, with unrestricted hearing on the contralateral side
+    code: unilateral_left_ear_with_unres
+    next: t_H90_72
+- id: q_H90_A1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear with restricted hearing on the contralateral side
+    code: right_ear_with_restricted_hear
+    next: t_H90_A11
+  - text: left ear with restricted hearing on the contralateral side
+    code: left_ear_with_restricted_heari
+    next: t_H90_A12
+- id: q_H90_A2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear, with restricted hearing on the contralateral side
+    code: right_ear_with_restricted_hear
+    next: t_H90_A21
+  - text: left ear, with restricted hearing on the contralateral side
+    code: left_ear_with_restricted_heari
+    next: t_H90_A22
+- id: q_H90_A3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral, right ear with restricted hearing on the contralateral side
+    code: unilateral_right_ear_with_rest
+    next: t_H90_A31
+  - text: unilateral, left ear with restricted hearing on the contralateral side
+    code: unilateral_left_ear_with_restr
+    next: t_H90_A32
+- id: q_H90_A
+  type: question
+  question: 'Select the specific type of conductive and sensorineural hearing loss with restricted hearing on the contralateral
+    side:'
+  answers:
+  - text: hearing loss, unilateral, with restricted hearing on the contralateral side
+    code: hearing_loss_unilateral_with_r
+    next: q_H90_A1
+  - text: Sensorineural hearing loss, unilateral, with restricted hearing on the contralateral side
+    code: sensorineural_hearing_loss_uni
+    next: q_H90_A2
+  - text: Mixed conductive and sensorineural hearing loss, unilateral with restricted hearing on the contralateral side
+    code: mixed_conductive_and_sensorine
+    next: q_H90_A3
+- id: t_H90_0
+  type: terminal
+  code: H90.0
+  description: Conductive hearing loss, bilateral
+- id: t_H90_11
+  type: terminal
+  code: H90.11
+  description: Conductive hearing loss, unilateral, right ear, with unrestricted hearing on the contralateral side
+- id: t_H90_12
+  type: terminal
+  code: H90.12
+  description: Conductive hearing loss, unilateral, left ear, with unrestricted hearing on the contralateral side
+- id: t_H90_2
+  type: terminal
+  code: H90.2
+  description: Conductive hearing loss, unspecified
+- id: t_H90_3
+  type: terminal
+  code: H90.3
+  description: Sensorineural hearing loss, bilateral
+- id: t_H90_41
+  type: terminal
+  code: H90.41
+  description: Sensorineural hearing loss, unilateral, right ear, with unrestricted hearing on the contralateral side
+- id: t_H90_42
+  type: terminal
+  code: H90.42
+  description: Sensorineural hearing loss, unilateral, left ear, with unrestricted hearing on the contralateral side
+- id: t_H90_5
+  type: terminal
+  code: H90.5
+  description: Unspecified sensorineural hearing loss
+- id: t_H90_6
+  type: terminal
+  code: H90.6
+  description: Mixed conductive and sensorineural hearing loss, bilateral
+- id: t_H90_71
+  type: terminal
+  code: H90.71
+  description: Mixed conductive and sensorineural hearing loss, unilateral, right ear, with unrestricted hearing on the contralateral
+    side
+- id: t_H90_72
+  type: terminal
+  code: H90.72
+  description: Mixed conductive and sensorineural hearing loss, unilateral, left ear, with unrestricted hearing on the contralateral
+    side
+- id: t_H90_8
+  type: terminal
+  code: H90.8
+  description: Mixed conductive and sensorineural hearing loss, unspecified
+- id: t_H90_A11
+  type: terminal
+  code: H90.A11
+  description: Conductive hearing loss, unilateral, right ear with restricted hearing on the contralateral side
+- id: t_H90_A12
+  type: terminal
+  code: H90.A12
+  description: Conductive hearing loss, unilateral, left ear with restricted hearing on the contralateral side
+- id: t_H90_A21
+  type: terminal
+  code: H90.A21
+  description: Sensorineural hearing loss, unilateral, right ear, with restricted hearing on the contralateral side
+- id: t_H90_A22
+  type: terminal
+  code: H90.A22
+  description: Sensorineural hearing loss, unilateral, left ear, with restricted hearing on the contralateral side
+- id: t_H90_A31
+  type: terminal
+  code: H90.A31
+  description: Mixed conductive and sensorineural hearing loss, unilateral, right ear with restricted hearing on the contralateral
+    side
+- id: t_H90_A32
+  type: terminal
+  code: H90.A32
+  description: Mixed conductive and sensorineural hearing loss, unilateral, left ear with restricted hearing on the contralateral
+    side

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B39
+  title: Histoplasmosis
+  description: Guided coding for histoplasmosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B39
+nodes:
+- id: q_B39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute pulmonary histoplasmosis capsulati
+    code: acute_pulmonary_histoplasmosis
+    next: t_B39_0
+  - text: Chronic pulmonary histoplasmosis capsulati
+    code: chronic_pulmonary_histoplasmos
+    next: t_B39_1
+  - text: Pulmonary histoplasmosis capsulati, unspecified
+    code: pulmonary_histoplasmosis_capsu
+    next: t_B39_2
+  - text: Disseminated histoplasmosis capsulati
+    code: disseminated_histoplasmosis_ca
+    next: t_B39_3
+  - text: capsulati, unspecified
+    code: capsulati_unspecified
+    next: t_B39_4
+  - text: duboisii
+    code: duboisii
+    next: t_B39_5
+  - text: unspecified
+    code: unspecified
+    next: t_B39_9
+- id: t_B39_0
+  type: terminal
+  code: B39.0
+  description: Acute pulmonary histoplasmosis capsulati
+- id: t_B39_1
+  type: terminal
+  code: B39.1
+  description: Chronic pulmonary histoplasmosis capsulati
+- id: t_B39_2
+  type: terminal
+  code: B39.2
+  description: Pulmonary histoplasmosis capsulati, unspecified
+- id: t_B39_3
+  type: terminal
+  code: B39.3
+  description: Disseminated histoplasmosis capsulati
+- id: t_B39_4
+  type: terminal
+  code: B39.4
+  description: Histoplasmosis capsulati, unspecified
+- id: t_B39_5
+  type: terminal
+  code: B39.5
+  description: Histoplasmosis duboisii
+- id: t_B39_9
+  type: terminal
+  code: B39.9
+  description: Histoplasmosis, unspecified

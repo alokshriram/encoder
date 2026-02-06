@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N32
+  title: Other disorders of bladder
+  description: Guided coding for other disorders of bladder
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N32
+nodes:
+- id: q_N32
+  type: question
+  question: 'Select the specific type of other disorders of bladder:'
+  answers:
+  - text: Bladder-neck obstruction
+    code: bladder_neck_obstruction
+    next: t_N32_0
+  - text: Vesicointestinal fistula
+    code: vesicointestinal_fistula
+    next: t_N32_1
+  - text: Vesical fistula, not elsewhere classified
+    code: vesical_fistula_not_elsewhere_
+    next: t_N32_2
+  - text: Diverticulum of bladder
+    code: diverticulum_of_bladder
+    next: t_N32_3
+  - text: specified disorders of bladder
+    code: specified_disorders_of_bladder
+    next: q_N32_8
+  - text: Bladder disorder, unspecified
+    code: bladder_disorder_unspecified
+    next: t_N32_9
+- id: q_N32_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Overactive bladder
+    code: overactive_bladder
+    next: t_N32_81
+  - text: Other specified disorders of bladder
+    code: other_specified_disorders_of_b
+    next: t_N32_89
+- id: t_N32_0
+  type: terminal
+  code: N32.0
+  description: Bladder-neck obstruction
+- id: t_N32_1
+  type: terminal
+  code: N32.1
+  description: Vesicointestinal fistula
+- id: t_N32_2
+  type: terminal
+  code: N32.2
+  description: Vesical fistula, not elsewhere classified
+- id: t_N32_3
+  type: terminal
+  code: N32.3
+  description: Diverticulum of bladder
+- id: t_N32_81
+  type: terminal
+  code: N32.81
+  description: Overactive bladder
+- id: t_N32_89
+  type: terminal
+  code: N32.89
+  description: Other specified disorders of bladder
+- id: t_N32_9
+  type: terminal
+  code: N32.9
+  description: Bladder disorder, unspecified

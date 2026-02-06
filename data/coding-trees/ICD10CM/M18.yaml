@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M18
+  title: Osteoarthritis of first carpometacarpal joint
+  description: Guided coding for osteoarthritis of first carpometacarpal joint
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M18
+nodes:
+- id: q_M18
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Bilateral primary osteoarthritis of first carpometacarpal joints
+    code: bilateral_primary_osteoarthrit
+    next: t_M18_0
+  - text: Unilateral primary osteoarthritis of first carpometacarpal joint
+    code: unilateral_primary_osteoarthri
+    next: q_M18_1
+  - text: Bilateral post-traumatic osteoarthritis of first carpometacarpal joints
+    code: bilateral_post_traumatic_osteo
+    next: t_M18_2
+  - text: Unilateral post-traumatic osteoarthritis of first carpometacarpal joint
+    code: unilateral_post_traumatic_oste
+    next: q_M18_3
+  - text: Other bilateral secondary osteoarthritis of first carpometacarpal joints
+    code: other_bilateral_secondary_oste
+    next: t_M18_4
+  - text: Other unilateral secondary osteoarthritis of first carpometacarpal joint
+    code: other_unilateral_secondary_ost
+    next: q_M18_5
+  - text: unspecified
+    code: unspecified
+    next: t_M18_9
+- id: q_M18_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M18_10
+  - text: right hand
+    code: right_hand
+    next: t_M18_11
+  - text: left hand
+    code: left_hand
+    next: t_M18_12
+- id: q_M18_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M18_30
+  - text: right hand
+    code: right_hand
+    next: t_M18_31
+  - text: left hand
+    code: left_hand
+    next: t_M18_32
+- id: q_M18_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M18_50
+  - text: right hand
+    code: right_hand
+    next: t_M18_51
+  - text: left hand
+    code: left_hand
+    next: t_M18_52
+- id: t_M18_0
+  type: terminal
+  code: M18.0
+  description: Bilateral primary osteoarthritis of first carpometacarpal joints
+- id: t_M18_10
+  type: terminal
+  code: M18.10
+  description: Unilateral primary osteoarthritis of first carpometacarpal joint, unspecified hand
+- id: t_M18_11
+  type: terminal
+  code: M18.11
+  description: Unilateral primary osteoarthritis of first carpometacarpal joint, right hand
+- id: t_M18_12
+  type: terminal
+  code: M18.12
+  description: Unilateral primary osteoarthritis of first carpometacarpal joint, left hand
+- id: t_M18_2
+  type: terminal
+  code: M18.2
+  description: Bilateral post-traumatic osteoarthritis of first carpometacarpal joints
+- id: t_M18_30
+  type: terminal
+  code: M18.30
+  description: Unilateral post-traumatic osteoarthritis of first carpometacarpal joint, unspecified hand
+- id: t_M18_31
+  type: terminal
+  code: M18.31
+  description: Unilateral post-traumatic osteoarthritis of first carpometacarpal joint, right hand
+- id: t_M18_32
+  type: terminal
+  code: M18.32
+  description: Unilateral post-traumatic osteoarthritis of first carpometacarpal joint, left hand
+- id: t_M18_4
+  type: terminal
+  code: M18.4
+  description: Other bilateral secondary osteoarthritis of first carpometacarpal joints
+- id: t_M18_50
+  type: terminal
+  code: M18.50
+  description: Other unilateral secondary osteoarthritis of first carpometacarpal joint, unspecified hand
+- id: t_M18_51
+  type: terminal
+  code: M18.51
+  description: Other unilateral secondary osteoarthritis of first carpometacarpal joint, right hand
+- id: t_M18_52
+  type: terminal
+  code: M18.52
+  description: Other unilateral secondary osteoarthritis of first carpometacarpal joint, left hand
+- id: t_M18_9
+  type: terminal
+  code: M18.9
+  description: Osteoarthritis of first carpometacarpal joint, unspecified

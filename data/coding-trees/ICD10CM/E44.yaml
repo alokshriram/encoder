@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E44
+  title: Protein-calorie malnutrition of moderate and mild degree
+  description: Guided coding for protein-calorie malnutrition of moderate and mild degree
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E44
+nodes:
+- id: q_E44
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Moderate protein-calorie malnutrition
+    code: moderate_protein_calorie_malnu
+    next: t_E44_0
+  - text: Mild protein-calorie malnutrition
+    code: mild_protein_calorie_malnutrit
+    next: t_E44_1
+- id: t_E44_0
+  type: terminal
+  code: E44.0
+  description: Moderate protein-calorie malnutrition
+- id: t_E44_1
+  type: terminal
+  code: E44.1
+  description: Mild protein-calorie malnutrition

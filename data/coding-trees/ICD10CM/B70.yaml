@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B70
+  title: Diphyllobothriasis and sparganosis
+  description: Guided coding for diphyllobothriasis and sparganosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B70
+nodes:
+- id: q_B70
+  type: question
+  question: 'Select the specific type of diphyllobothriasis and sparganosis:'
+  answers:
+  - text: Diphyllobothriasis
+    code: diphyllobothriasis
+    next: t_B70_0
+  - text: Sparganosis
+    code: sparganosis
+    next: t_B70_1
+- id: t_B70_0
+  type: terminal
+  code: B70.0
+  description: Diphyllobothriasis
+- id: t_B70_1
+  type: terminal
+  code: B70.1
+  description: Sparganosis

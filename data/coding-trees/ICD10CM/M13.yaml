@@ -1,0 +1,456 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M13
+  title: Other arthritis
+  description: Guided coding for other arthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M13
+nodes:
+- id: q_M13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Polyarthritis, unspecified
+    code: polyarthritis_unspecified
+    next: t_M13_0
+  - text: Monoarthritis, not elsewhere classified
+    code: monoarthritis_not_elsewhere_cl
+    next: q_M13_1
+  - text: specified arthritis
+    code: specified_arthritis
+    next: q_M13_8
+- id: q_M13_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M13_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M13_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M13_119
+- id: q_M13_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M13_121
+  - text: left elbow
+    code: left_elbow
+    next: t_M13_122
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M13_129
+- id: q_M13_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M13_131
+  - text: left wrist
+    code: left_wrist
+    next: t_M13_132
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M13_139
+- id: q_M13_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M13_141
+  - text: left hand
+    code: left_hand
+    next: t_M13_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M13_149
+- id: q_M13_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M13_151
+  - text: left hip
+    code: left_hip
+    next: t_M13_152
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M13_159
+- id: q_M13_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M13_161
+  - text: left knee
+    code: left_knee
+    next: t_M13_162
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M13_169
+- id: q_M13_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M13_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M13_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M13_179
+- id: q_M13_1
+  type: question
+  question: 'Select the specific type of monoarthritis, not elsewhere classified:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M13_10
+  - text: shoulder
+    code: shoulder
+    next: q_M13_11
+  - text: elbow
+    code: elbow
+    next: q_M13_12
+  - text: wrist
+    code: wrist
+    next: q_M13_13
+  - text: hand
+    code: hand
+    next: q_M13_14
+  - text: hip
+    code: hip
+    next: q_M13_15
+  - text: knee
+    code: knee
+    next: q_M13_16
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M13_17
+- id: q_M13_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M13_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M13_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M13_819
+- id: q_M13_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M13_821
+  - text: left elbow
+    code: left_elbow
+    next: t_M13_822
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M13_829
+- id: q_M13_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M13_831
+  - text: left wrist
+    code: left_wrist
+    next: t_M13_832
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M13_839
+- id: q_M13_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M13_841
+  - text: left hand
+    code: left_hand
+    next: t_M13_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M13_849
+- id: q_M13_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M13_851
+  - text: left hip
+    code: left_hip
+    next: t_M13_852
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M13_859
+- id: q_M13_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M13_861
+  - text: left knee
+    code: left_knee
+    next: t_M13_862
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M13_869
+- id: q_M13_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M13_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M13_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M13_879
+- id: q_M13_8
+  type: question
+  question: 'Select the specific type of other specified arthritis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M13_80
+  - text: shoulder
+    code: shoulder
+    next: q_M13_81
+  - text: elbow
+    code: elbow
+    next: q_M13_82
+  - text: wrist
+    code: wrist
+    next: q_M13_83
+  - text: hand
+    code: hand
+    next: q_M13_84
+  - text: hip
+    code: hip
+    next: q_M13_85
+  - text: knee
+    code: knee
+    next: q_M13_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M13_87
+  - text: other site
+    code: other_site
+    next: t_M13_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M13_89
+- id: t_M13_0
+  type: terminal
+  code: M13.0
+  description: Polyarthritis, unspecified
+- id: t_M13_10
+  type: terminal
+  code: M13.10
+  description: Monoarthritis, not elsewhere classified, unspecified site
+- id: t_M13_111
+  type: terminal
+  code: M13.111
+  description: Monoarthritis, not elsewhere classified, right shoulder
+- id: t_M13_112
+  type: terminal
+  code: M13.112
+  description: Monoarthritis, not elsewhere classified, left shoulder
+- id: t_M13_119
+  type: terminal
+  code: M13.119
+  description: Monoarthritis, not elsewhere classified, unspecified shoulder
+- id: t_M13_121
+  type: terminal
+  code: M13.121
+  description: Monoarthritis, not elsewhere classified, right elbow
+- id: t_M13_122
+  type: terminal
+  code: M13.122
+  description: Monoarthritis, not elsewhere classified, left elbow
+- id: t_M13_129
+  type: terminal
+  code: M13.129
+  description: Monoarthritis, not elsewhere classified, unspecified elbow
+- id: t_M13_131
+  type: terminal
+  code: M13.131
+  description: Monoarthritis, not elsewhere classified, right wrist
+- id: t_M13_132
+  type: terminal
+  code: M13.132
+  description: Monoarthritis, not elsewhere classified, left wrist
+- id: t_M13_139
+  type: terminal
+  code: M13.139
+  description: Monoarthritis, not elsewhere classified, unspecified wrist
+- id: t_M13_141
+  type: terminal
+  code: M13.141
+  description: Monoarthritis, not elsewhere classified, right hand
+- id: t_M13_142
+  type: terminal
+  code: M13.142
+  description: Monoarthritis, not elsewhere classified, left hand
+- id: t_M13_149
+  type: terminal
+  code: M13.149
+  description: Monoarthritis, not elsewhere classified, unspecified hand
+- id: t_M13_151
+  type: terminal
+  code: M13.151
+  description: Monoarthritis, not elsewhere classified, right hip
+- id: t_M13_152
+  type: terminal
+  code: M13.152
+  description: Monoarthritis, not elsewhere classified, left hip
+- id: t_M13_159
+  type: terminal
+  code: M13.159
+  description: Monoarthritis, not elsewhere classified, unspecified hip
+- id: t_M13_161
+  type: terminal
+  code: M13.161
+  description: Monoarthritis, not elsewhere classified, right knee
+- id: t_M13_162
+  type: terminal
+  code: M13.162
+  description: Monoarthritis, not elsewhere classified, left knee
+- id: t_M13_169
+  type: terminal
+  code: M13.169
+  description: Monoarthritis, not elsewhere classified, unspecified knee
+- id: t_M13_171
+  type: terminal
+  code: M13.171
+  description: Monoarthritis, not elsewhere classified, right ankle and foot
+- id: t_M13_172
+  type: terminal
+  code: M13.172
+  description: Monoarthritis, not elsewhere classified, left ankle and foot
+- id: t_M13_179
+  type: terminal
+  code: M13.179
+  description: Monoarthritis, not elsewhere classified, unspecified ankle and foot
+- id: t_M13_80
+  type: terminal
+  code: M13.80
+  description: Other specified arthritis, unspecified site
+- id: t_M13_811
+  type: terminal
+  code: M13.811
+  description: Other specified arthritis, right shoulder
+- id: t_M13_812
+  type: terminal
+  code: M13.812
+  description: Other specified arthritis, left shoulder
+- id: t_M13_819
+  type: terminal
+  code: M13.819
+  description: Other specified arthritis, unspecified shoulder
+- id: t_M13_821
+  type: terminal
+  code: M13.821
+  description: Other specified arthritis, right elbow
+- id: t_M13_822
+  type: terminal
+  code: M13.822
+  description: Other specified arthritis, left elbow
+- id: t_M13_829
+  type: terminal
+  code: M13.829
+  description: Other specified arthritis, unspecified elbow
+- id: t_M13_831
+  type: terminal
+  code: M13.831
+  description: Other specified arthritis, right wrist
+- id: t_M13_832
+  type: terminal
+  code: M13.832
+  description: Other specified arthritis, left wrist
+- id: t_M13_839
+  type: terminal
+  code: M13.839
+  description: Other specified arthritis, unspecified wrist
+- id: t_M13_841
+  type: terminal
+  code: M13.841
+  description: Other specified arthritis, right hand
+- id: t_M13_842
+  type: terminal
+  code: M13.842
+  description: Other specified arthritis, left hand
+- id: t_M13_849
+  type: terminal
+  code: M13.849
+  description: Other specified arthritis, unspecified hand
+- id: t_M13_851
+  type: terminal
+  code: M13.851
+  description: Other specified arthritis, right hip
+- id: t_M13_852
+  type: terminal
+  code: M13.852
+  description: Other specified arthritis, left hip
+- id: t_M13_859
+  type: terminal
+  code: M13.859
+  description: Other specified arthritis, unspecified hip
+- id: t_M13_861
+  type: terminal
+  code: M13.861
+  description: Other specified arthritis, right knee
+- id: t_M13_862
+  type: terminal
+  code: M13.862
+  description: Other specified arthritis, left knee
+- id: t_M13_869
+  type: terminal
+  code: M13.869
+  description: Other specified arthritis, unspecified knee
+- id: t_M13_871
+  type: terminal
+  code: M13.871
+  description: Other specified arthritis, right ankle and foot
+- id: t_M13_872
+  type: terminal
+  code: M13.872
+  description: Other specified arthritis, left ankle and foot
+- id: t_M13_879
+  type: terminal
+  code: M13.879
+  description: Other specified arthritis, unspecified ankle and foot
+- id: t_M13_88
+  type: terminal
+  code: M13.88
+  description: Other specified arthritis, other site
+- id: t_M13_89
+  type: terminal
+  code: M13.89
+  description: Other specified arthritis, multiple sites

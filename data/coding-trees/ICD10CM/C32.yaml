@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C32
+  title: Malignant neoplasm of larynx
+  description: Guided coding for malignant neoplasm of larynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C32
+nodes:
+- id: q_C32
+  type: question
+  question: 'Select the specific type of malignant neoplasm of larynx:'
+  answers:
+  - text: glottis
+    code: glottis
+    next: t_C32_0
+  - text: supraglottis
+    code: supraglottis
+    next: t_C32_1
+  - text: subglottis
+    code: subglottis
+    next: t_C32_2
+  - text: laryngeal cartilage
+    code: laryngeal_cartilage
+    next: t_C32_3
+  - text: overlapping sites of larynx
+    code: overlapping_sites_of_larynx
+    next: t_C32_8
+  - text: unspecified
+    code: unspecified
+    next: t_C32_9
+- id: t_C32_0
+  type: terminal
+  code: C32.0
+  description: Malignant neoplasm of glottis
+- id: t_C32_1
+  type: terminal
+  code: C32.1
+  description: Malignant neoplasm of supraglottis
+- id: t_C32_2
+  type: terminal
+  code: C32.2
+  description: Malignant neoplasm of subglottis
+- id: t_C32_3
+  type: terminal
+  code: C32.3
+  description: Malignant neoplasm of laryngeal cartilage
+- id: t_C32_8
+  type: terminal
+  code: C32.8
+  description: Malignant neoplasm of overlapping sites of larynx
+- id: t_C32_9
+  type: terminal
+  code: C32.9
+  description: Malignant neoplasm of larynx, unspecified

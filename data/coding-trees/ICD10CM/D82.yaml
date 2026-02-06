@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D82
+  title: Immunodeficiency associated with other major defects
+  description: Guided coding for immunodeficiency associated with other major defects
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D82
+nodes:
+- id: q_D82
+  type: question
+  question: 'Select the specific type of immunodeficiency associated with other major defects:'
+  answers:
+  - text: Wiskott-Aldrich syndrome
+    code: wiskott_aldrich_syndrome
+    next: t_D82_0
+  - text: Di George's syndrome
+    code: di_george_s_syndrome
+    next: t_D82_1
+  - text: with short-limbed stature
+    code: with_short_limbed_stature
+    next: t_D82_2
+  - text: following hereditary defective response to Epstein-Barr virus
+    code: following_hereditary_defective
+    next: t_D82_3
+  - text: Hyperimmunoglobulin E [IgE] syndrome
+    code: hyperimmunoglobulin_e_ige_synd
+    next: t_D82_4
+  - text: specified major defects
+    code: specified_major_defects
+    next: t_D82_8
+  - text: major defect, unspecified
+    code: major_defect_unspecified
+    next: t_D82_9
+- id: t_D82_0
+  type: terminal
+  code: D82.0
+  description: Wiskott-Aldrich syndrome
+- id: t_D82_1
+  type: terminal
+  code: D82.1
+  description: Di George's syndrome
+- id: t_D82_2
+  type: terminal
+  code: D82.2
+  description: Immunodeficiency with short-limbed stature
+- id: t_D82_3
+  type: terminal
+  code: D82.3
+  description: Immunodeficiency following hereditary defective response to Epstein-Barr virus
+- id: t_D82_4
+  type: terminal
+  code: D82.4
+  description: Hyperimmunoglobulin E [IgE] syndrome
+- id: t_D82_8
+  type: terminal
+  code: D82.8
+  description: Immunodeficiency associated with other specified major defects
+- id: t_D82_9
+  type: terminal
+  code: D82.9
+  description: Immunodeficiency associated with major defect, unspecified

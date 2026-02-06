@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H17
+  title: Corneal scars and opacities
+  description: Guided coding for corneal scars and opacities
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H17
+nodes:
+- id: q_H17
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Adherent leukoma
+    code: adherent_leukoma
+    next: q_H17_0
+  - text: Central corneal opacity
+    code: central_corneal_opacity
+    next: q_H17_1
+  - text: Other corneal scars and opacities
+    code: other_corneal_scars_and_opacit
+    next: q_H17_8
+  - text: Unspecified corneal scar and opacity
+    code: unspecified_corneal_scar_and_o
+    next: t_H17_9
+- id: q_H17_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H17_00
+  - text: right eye
+    code: right_eye
+    next: t_H17_01
+  - text: left eye
+    code: left_eye
+    next: t_H17_02
+  - text: bilateral
+    code: bilateral
+    next: t_H17_03
+- id: q_H17_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H17_10
+  - text: right eye
+    code: right_eye
+    next: t_H17_11
+  - text: left eye
+    code: left_eye
+    next: t_H17_12
+  - text: bilateral
+    code: bilateral
+    next: t_H17_13
+- id: q_H17_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H17_811
+  - text: left eye
+    code: left_eye
+    next: t_H17_812
+  - text: bilateral
+    code: bilateral
+    next: t_H17_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H17_819
+- id: q_H17_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H17_821
+  - text: left eye
+    code: left_eye
+    next: t_H17_822
+  - text: bilateral
+    code: bilateral
+    next: t_H17_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H17_829
+- id: q_H17_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Minor opacity of cornea
+    code: minor_opacity_of_cornea
+    next: q_H17_81
+  - text: Peripheral opacity of cornea
+    code: peripheral_opacity_of_cornea
+    next: q_H17_82
+  - text: Other corneal scars and opacities
+    code: other_corneal_scars_and_opacit
+    next: t_H17_89
+- id: t_H17_00
+  type: terminal
+  code: H17.00
+  description: Adherent leukoma, unspecified eye
+- id: t_H17_01
+  type: terminal
+  code: H17.01
+  description: Adherent leukoma, right eye
+- id: t_H17_02
+  type: terminal
+  code: H17.02
+  description: Adherent leukoma, left eye
+- id: t_H17_03
+  type: terminal
+  code: H17.03
+  description: Adherent leukoma, bilateral
+- id: t_H17_10
+  type: terminal
+  code: H17.10
+  description: Central corneal opacity, unspecified eye
+- id: t_H17_11
+  type: terminal
+  code: H17.11
+  description: Central corneal opacity, right eye
+- id: t_H17_12
+  type: terminal
+  code: H17.12
+  description: Central corneal opacity, left eye
+- id: t_H17_13
+  type: terminal
+  code: H17.13
+  description: Central corneal opacity, bilateral
+- id: t_H17_811
+  type: terminal
+  code: H17.811
+  description: Minor opacity of cornea, right eye
+- id: t_H17_812
+  type: terminal
+  code: H17.812
+  description: Minor opacity of cornea, left eye
+- id: t_H17_813
+  type: terminal
+  code: H17.813
+  description: Minor opacity of cornea, bilateral
+- id: t_H17_819
+  type: terminal
+  code: H17.819
+  description: Minor opacity of cornea, unspecified eye
+- id: t_H17_821
+  type: terminal
+  code: H17.821
+  description: Peripheral opacity of cornea, right eye
+- id: t_H17_822
+  type: terminal
+  code: H17.822
+  description: Peripheral opacity of cornea, left eye
+- id: t_H17_823
+  type: terminal
+  code: H17.823
+  description: Peripheral opacity of cornea, bilateral
+- id: t_H17_829
+  type: terminal
+  code: H17.829
+  description: Peripheral opacity of cornea, unspecified eye
+- id: t_H17_89
+  type: terminal
+  code: H17.89
+  description: Other corneal scars and opacities
+- id: t_H17_9
+  type: terminal
+  code: H17.9
+  description: Unspecified corneal scar and opacity

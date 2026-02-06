@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D15
+  title: Benign neoplasm of other and unspecified intrathoracic organs
+  description: Guided coding for benign neoplasm of other and unspecified intrathoracic organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D15
+nodes:
+- id: q_D15
+  type: question
+  question: 'Select the specific type of benign neoplasm of other and unspecified intrathoracic organs:'
+  answers:
+  - text: thymus
+    code: thymus
+    next: t_D15_0
+  - text: heart
+    code: heart
+    next: t_D15_1
+  - text: mediastinum
+    code: mediastinum
+    next: t_D15_2
+  - text: specified intrathoracic organs
+    code: specified_intrathoracic_organs
+    next: t_D15_7
+  - text: intrathoracic organ, unspecified
+    code: intrathoracic_organ_unspecifie
+    next: t_D15_9
+- id: t_D15_0
+  type: terminal
+  code: D15.0
+  description: Benign neoplasm of thymus
+- id: t_D15_1
+  type: terminal
+  code: D15.1
+  description: Benign neoplasm of heart
+- id: t_D15_2
+  type: terminal
+  code: D15.2
+  description: Benign neoplasm of mediastinum
+- id: t_D15_7
+  type: terminal
+  code: D15.7
+  description: Benign neoplasm of other specified intrathoracic organs
+- id: t_D15_9
+  type: terminal
+  code: D15.9
+  description: Benign neoplasm of intrathoracic organ, unspecified

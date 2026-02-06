@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F25
+  title: Schizoaffective disorders
+  description: Guided coding for schizoaffective disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F25
+nodes:
+- id: q_F25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder, bipolar type
+    code: disorder_bipolar_type
+    next: t_F25_0
+  - text: disorder, depressive type
+    code: disorder_depressive_type
+    next: t_F25_1
+  - text: Other schizoaffective disorders
+    code: other_schizoaffective_disorder
+    next: t_F25_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F25_9
+- id: t_F25_0
+  type: terminal
+  code: F25.0
+  description: Schizoaffective disorder, bipolar type
+- id: t_F25_1
+  type: terminal
+  code: F25.1
+  description: Schizoaffective disorder, depressive type
+- id: t_F25_8
+  type: terminal
+  code: F25.8
+  description: Other schizoaffective disorders
+- id: t_F25_9
+  type: terminal
+  code: F25.9
+  description: Schizoaffective disorder, unspecified

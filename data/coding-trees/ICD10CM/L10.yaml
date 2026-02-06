@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L10
+  title: Pemphigus
+  description: Guided coding for pemphigus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L10
+nodes:
+- id: q_L10
+  type: question
+  question: 'Select the specific type of pemphigus:'
+  answers:
+  - text: vulgaris
+    code: vulgaris
+    next: t_L10_0
+  - text: vegetans
+    code: vegetans
+    next: t_L10_1
+  - text: foliaceous
+    code: foliaceous
+    next: t_L10_2
+  - text: Brazilian pemphigus [fogo selvagem]
+    code: brazilian_pemphigus_fogo_selva
+    next: t_L10_3
+  - text: erythematosus
+    code: erythematosus
+    next: t_L10_4
+  - text: Drug-induced pemphigus
+    code: drug_induced_pemphigus
+    next: t_L10_5
+  - text: Other pemphigus
+    code: other_pemphigus
+    next: q_L10_8
+  - text: unspecified
+    code: unspecified
+    next: t_L10_9
+- id: q_L10_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Paraneoplastic pemphigus
+    code: paraneoplastic_pemphigus
+    next: t_L10_81
+  - text: Other pemphigus
+    code: other_pemphigus
+    next: t_L10_89
+- id: t_L10_0
+  type: terminal
+  code: L10.0
+  description: Pemphigus vulgaris
+- id: t_L10_1
+  type: terminal
+  code: L10.1
+  description: Pemphigus vegetans
+- id: t_L10_2
+  type: terminal
+  code: L10.2
+  description: Pemphigus foliaceous
+- id: t_L10_3
+  type: terminal
+  code: L10.3
+  description: Brazilian pemphigus [fogo selvagem]
+- id: t_L10_4
+  type: terminal
+  code: L10.4
+  description: Pemphigus erythematosus
+- id: t_L10_5
+  type: terminal
+  code: L10.5
+  description: Drug-induced pemphigus
+- id: t_L10_81
+  type: terminal
+  code: L10.81
+  description: Paraneoplastic pemphigus
+- id: t_L10_89
+  type: terminal
+  code: L10.89
+  description: Other pemphigus
+- id: t_L10_9
+  type: terminal
+  code: L10.9
+  description: Pemphigus, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L55
+  title: Sunburn
+  description: Guided coding for sunburn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L55
+nodes:
+- id: q_L55
+  type: question
+  question: 'Select the specific type of sunburn:'
+  answers:
+  - text: of first degree
+    code: of_first_degree
+    next: t_L55_0
+  - text: of second degree
+    code: of_second_degree
+    next: t_L55_1
+  - text: of third degree
+    code: of_third_degree
+    next: t_L55_2
+  - text: unspecified
+    code: unspecified
+    next: t_L55_9
+- id: t_L55_0
+  type: terminal
+  code: L55.0
+  description: Sunburn of first degree
+- id: t_L55_1
+  type: terminal
+  code: L55.1
+  description: Sunburn of second degree
+- id: t_L55_2
+  type: terminal
+  code: L55.2
+  description: Sunburn of third degree
+- id: t_L55_9
+  type: terminal
+  code: L55.9
+  description: Sunburn, unspecified

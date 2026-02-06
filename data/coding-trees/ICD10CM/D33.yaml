@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D33
+  title: Benign neoplasm of brain and other parts of central nervous system
+  description: Guided coding for benign neoplasm of brain and other parts of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D33
+nodes:
+- id: q_D33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: brain, supratentorial
+    code: brain_supratentorial
+    next: t_D33_0
+  - text: brain, infratentorial
+    code: brain_infratentorial
+    next: t_D33_1
+  - text: brain, unspecified
+    code: brain_unspecified
+    next: t_D33_2
+  - text: cranial nerves
+    code: cranial_nerves
+    next: t_D33_3
+  - text: spinal cord
+    code: spinal_cord
+    next: t_D33_4
+  - text: other specified parts of central nervous system
+    code: other_specified_parts_of_centr
+    next: t_D33_7
+  - text: central nervous system, unspecified
+    code: central_nervous_system_unspeci
+    next: t_D33_9
+- id: t_D33_0
+  type: terminal
+  code: D33.0
+  description: Benign neoplasm of brain, supratentorial
+- id: t_D33_1
+  type: terminal
+  code: D33.1
+  description: Benign neoplasm of brain, infratentorial
+- id: t_D33_2
+  type: terminal
+  code: D33.2
+  description: Benign neoplasm of brain, unspecified
+- id: t_D33_3
+  type: terminal
+  code: D33.3
+  description: Benign neoplasm of cranial nerves
+- id: t_D33_4
+  type: terminal
+  code: D33.4
+  description: Benign neoplasm of spinal cord
+- id: t_D33_7
+  type: terminal
+  code: D33.7
+  description: Benign neoplasm of other specified parts of central nervous system
+- id: t_D33_9
+  type: terminal
+  code: D33.9
+  description: Benign neoplasm of central nervous system, unspecified

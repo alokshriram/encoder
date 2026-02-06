@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M54
+  title: Dorsalgia
+  description: Guided coding for dorsalgia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M54
+nodes:
+- id: q_M54
+  type: question
+  question: 'Select the specific type of dorsalgia:'
+  answers:
+  - text: Panniculitis affecting regions of neck and back
+    code: panniculitis_affecting_regions
+    next: q_M54_0
+  - text: Radiculopathy
+    code: radiculopathy
+    next: q_M54_1
+  - text: Cervicalgia
+    code: cervicalgia
+    next: t_M54_2
+  - text: Sciatica
+    code: sciatica
+    next: q_M54_3
+  - text: Lumbago with sciatica
+    code: lumbago_with_sciatica
+    next: q_M54_4
+  - text: Low back pain
+    code: low_back_pain
+    next: q_M54_5
+  - text: Pain in thoracic spine
+    code: pain_in_thoracic_spine
+    next: t_M54_6
+  - text: Other dorsalgia
+    code: other_dorsalgia
+    next: q_M54_8
+  - text: unspecified
+    code: unspecified
+    next: t_M54_9
+- id: q_M54_0
+  type: question
+  question: 'Select the specific type of panniculitis affecting regions of neck and back:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M54_00
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M54_01
+  - text: cervical region
+    code: cervical_region
+    next: t_M54_02
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M54_03
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M54_04
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M54_05
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M54_06
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M54_07
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M54_08
+  - text: regions, neck and back, multiple sites in spine
+    code: regions_neck_and_back_multiple
+    next: t_M54_09
+- id: q_M54_1
+  type: question
+  question: 'Select the specific type of radiculopathy:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M54_10
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M54_11
+  - text: cervical region
+    code: cervical_region
+    next: t_M54_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M54_13
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M54_14
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M54_15
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M54_16
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M54_17
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M54_18
+- id: q_M54_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified side
+    code: unspecified_side
+    next: t_M54_30
+  - text: right side
+    code: right_side
+    next: t_M54_31
+  - text: left side
+    code: left_side
+    next: t_M54_32
+- id: q_M54_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified side
+    code: unspecified_side
+    next: t_M54_40
+  - text: right side
+    code: right_side
+    next: t_M54_41
+  - text: left side
+    code: left_side
+    next: t_M54_42
+- id: q_M54_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_M54_50
+  - text: Vertebrogenic low back pain
+    code: vertebrogenic_low_back_pain
+    next: t_M54_51
+  - text: Other low back pain
+    code: other_low_back_pain
+    next: t_M54_59
+- id: q_M54_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Occipital neuralgia
+    code: occipital_neuralgia
+    next: t_M54_81
+  - text: Other dorsalgia
+    code: other_dorsalgia
+    next: t_M54_89
+- id: t_M54_00
+  type: terminal
+  code: M54.00
+  description: Panniculitis affecting regions of neck and back, site unspecified
+- id: t_M54_01
+  type: terminal
+  code: M54.01
+  description: Panniculitis affecting regions of neck and back, occipito-atlanto-axial region
+- id: t_M54_02
+  type: terminal
+  code: M54.02
+  description: Panniculitis affecting regions of neck and back, cervical region
+- id: t_M54_03
+  type: terminal
+  code: M54.03
+  description: Panniculitis affecting regions of neck and back, cervicothoracic region
+- id: t_M54_04
+  type: terminal
+  code: M54.04
+  description: Panniculitis affecting regions of neck and back, thoracic region
+- id: t_M54_05
+  type: terminal
+  code: M54.05
+  description: Panniculitis affecting regions of neck and back, thoracolumbar region
+- id: t_M54_06
+  type: terminal
+  code: M54.06
+  description: Panniculitis affecting regions of neck and back, lumbar region
+- id: t_M54_07
+  type: terminal
+  code: M54.07
+  description: Panniculitis affecting regions of neck and back, lumbosacral region
+- id: t_M54_08
+  type: terminal
+  code: M54.08
+  description: Panniculitis affecting regions of neck and back, sacral and sacrococcygeal region
+- id: t_M54_09
+  type: terminal
+  code: M54.09
+  description: Panniculitis affecting regions, neck and back, multiple sites in spine
+- id: t_M54_10
+  type: terminal
+  code: M54.10
+  description: Radiculopathy, site unspecified
+- id: t_M54_11
+  type: terminal
+  code: M54.11
+  description: Radiculopathy, occipito-atlanto-axial region
+- id: t_M54_12
+  type: terminal
+  code: M54.12
+  description: Radiculopathy, cervical region
+- id: t_M54_13
+  type: terminal
+  code: M54.13
+  description: Radiculopathy, cervicothoracic region
+- id: t_M54_14
+  type: terminal
+  code: M54.14
+  description: Radiculopathy, thoracic region
+- id: t_M54_15
+  type: terminal
+  code: M54.15
+  description: Radiculopathy, thoracolumbar region
+- id: t_M54_16
+  type: terminal
+  code: M54.16
+  description: Radiculopathy, lumbar region
+- id: t_M54_17
+  type: terminal
+  code: M54.17
+  description: Radiculopathy, lumbosacral region
+- id: t_M54_18
+  type: terminal
+  code: M54.18
+  description: Radiculopathy, sacral and sacrococcygeal region
+- id: t_M54_2
+  type: terminal
+  code: M54.2
+  description: Cervicalgia
+- id: t_M54_30
+  type: terminal
+  code: M54.30
+  description: Sciatica, unspecified side
+- id: t_M54_31
+  type: terminal
+  code: M54.31
+  description: Sciatica, right side
+- id: t_M54_32
+  type: terminal
+  code: M54.32
+  description: Sciatica, left side
+- id: t_M54_40
+  type: terminal
+  code: M54.40
+  description: Lumbago with sciatica, unspecified side
+- id: t_M54_41
+  type: terminal
+  code: M54.41
+  description: Lumbago with sciatica, right side
+- id: t_M54_42
+  type: terminal
+  code: M54.42
+  description: Lumbago with sciatica, left side
+- id: t_M54_50
+  type: terminal
+  code: M54.50
+  description: Low back pain, unspecified
+- id: t_M54_51
+  type: terminal
+  code: M54.51
+  description: Vertebrogenic low back pain
+- id: t_M54_59
+  type: terminal
+  code: M54.59
+  description: Other low back pain
+- id: t_M54_6
+  type: terminal
+  code: M54.6
+  description: Pain in thoracic spine
+- id: t_M54_81
+  type: terminal
+  code: M54.81
+  description: Occipital neuralgia
+- id: t_M54_89
+  type: terminal
+  code: M54.89
+  description: Other dorsalgia
+- id: t_M54_9
+  type: terminal
+  code: M54.9
+  description: Dorsalgia, unspecified

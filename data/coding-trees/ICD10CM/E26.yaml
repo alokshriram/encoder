@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E26
+  title: Hyperaldosteronism
+  description: Guided coding for hyperaldosteronism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E26
+nodes:
+- id: q_E26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary hyperaldosteronism
+    code: primary_hyperaldosteronism
+    next: q_E26_0
+  - text: Secondary hyperaldosteronism
+    code: secondary_hyperaldosteronism
+    next: t_E26_1
+  - text: Other hyperaldosteronism
+    code: other_hyperaldosteronism
+    next: q_E26_8
+  - text: unspecified
+    code: unspecified
+    next: t_E26_9
+- id: q_E26_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Conn's syndrome
+    code: conn_s_syndrome
+    next: t_E26_01
+  - text: Glucocorticoid-remediable aldosteronism
+    code: glucocorticoid_remediable_aldo
+    next: t_E26_02
+  - text: Other primary hyperaldosteronism
+    code: other_primary_hyperaldosteroni
+    next: t_E26_09
+- id: q_E26_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bartter's syndrome
+    code: bartter_s_syndrome
+    next: t_E26_81
+  - text: Other hyperaldosteronism
+    code: other_hyperaldosteronism
+    next: t_E26_89
+- id: t_E26_01
+  type: terminal
+  code: E26.01
+  description: Conn's syndrome
+- id: t_E26_02
+  type: terminal
+  code: E26.02
+  description: Glucocorticoid-remediable aldosteronism
+- id: t_E26_09
+  type: terminal
+  code: E26.09
+  description: Other primary hyperaldosteronism
+- id: t_E26_1
+  type: terminal
+  code: E26.1
+  description: Secondary hyperaldosteronism
+- id: t_E26_81
+  type: terminal
+  code: E26.81
+  description: Bartter's syndrome
+- id: t_E26_89
+  type: terminal
+  code: E26.89
+  description: Other hyperaldosteronism
+- id: t_E26_9
+  type: terminal
+  code: E26.9
+  description: Hyperaldosteronism, unspecified

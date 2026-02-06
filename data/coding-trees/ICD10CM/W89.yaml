@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W89
+  title: Exposure to man-made visible and ultraviolet light
+  description: Guided coding for exposure to man-made visible and ultraviolet light
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W89
+nodes:
+- id: q_W89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: welding light (arc)
+    code: welding_light_arc
+    next: q_W89_0
+  - text: tanning bed
+    code: tanning_bed
+    next: q_W89_1
+  - text: other man-made visible and ultraviolet light
+    code: other_man_made_visible_and_ult
+    next: q_W89_8
+  - text: unspecified man-made visible and ultraviolet light
+    code: unspecified_man_made_visible_a
+    next: q_W89_9
+- id: q_W89_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W89_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W89_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W89_0XXS
+- id: q_W89_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W89_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W89_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W89_1XXS
+- id: q_W89_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W89_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W89_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W89_8XXS
+- id: q_W89_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W89_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W89_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W89_9XXS
+- id: t_W89_0XXA
+  type: terminal
+  code: W89.0XXA
+  description: Exposure to welding light (arc), initial encounter
+- id: t_W89_0XXD
+  type: terminal
+  code: W89.0XXD
+  description: Exposure to welding light (arc), subsequent encounter
+- id: t_W89_0XXS
+  type: terminal
+  code: W89.0XXS
+  description: Exposure to welding light (arc), sequela
+- id: t_W89_1XXA
+  type: terminal
+  code: W89.1XXA
+  description: Exposure to tanning bed, initial encounter
+- id: t_W89_1XXD
+  type: terminal
+  code: W89.1XXD
+  description: Exposure to tanning bed, subsequent encounter
+- id: t_W89_1XXS
+  type: terminal
+  code: W89.1XXS
+  description: Exposure to tanning bed, sequela
+- id: t_W89_8XXA
+  type: terminal
+  code: W89.8XXA
+  description: Exposure to other man-made visible and ultraviolet light, initial encounter
+- id: t_W89_8XXD
+  type: terminal
+  code: W89.8XXD
+  description: Exposure to other man-made visible and ultraviolet light, subsequent encounter
+- id: t_W89_8XXS
+  type: terminal
+  code: W89.8XXS
+  description: Exposure to other man-made visible and ultraviolet light, sequela
+- id: t_W89_9XXA
+  type: terminal
+  code: W89.9XXA
+  description: Exposure to unspecified man-made visible and ultraviolet light, initial encounter
+- id: t_W89_9XXD
+  type: terminal
+  code: W89.9XXD
+  description: Exposure to unspecified man-made visible and ultraviolet light, subsequent encounter
+- id: t_W89_9XXS
+  type: terminal
+  code: W89.9XXS
+  description: Exposure to unspecified man-made visible and ultraviolet light, sequela

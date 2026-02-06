@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z39
+  title: Encounter for maternal postpartum care and examination
+  description: Guided coding for encounter for maternal postpartum care and examination
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z39
+nodes:
+- id: q_Z39
+  type: question
+  question: 'Select the specific type of encounter for maternal postpartum care and examination:'
+  answers:
+  - text: care and examination of mother immediately after delivery
+    code: care_and_examination_of_mother
+    next: t_Z39_0
+  - text: care and examination of lactating mother
+    code: care_and_examination_of_lactat
+    next: t_Z39_1
+  - text: routine postpartum follow-up
+    code: routine_postpartum_follow_up
+    next: t_Z39_2
+- id: t_Z39_0
+  type: terminal
+  code: Z39.0
+  description: Encounter for care and examination of mother immediately after delivery
+- id: t_Z39_1
+  type: terminal
+  code: Z39.1
+  description: Encounter for care and examination of lactating mother
+- id: t_Z39_2
+  type: terminal
+  code: Z39.2
+  description: Encounter for routine postpartum follow-up

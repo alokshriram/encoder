@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S19
+  title: Other specified and unspecified injuries of neck
+  description: Guided coding for other specified and unspecified injuries of neck
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S19
+nodes:
+- id: q_S19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injuries of neck
+    code: injuries_of_neck
+    next: q_S19_8
+  - text: Unspecified injury of neck
+    code: unspecified_injury_of_neck
+    next: q_S19_9
+- id: q_S19_80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_80XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_80XD
+  - text: sequela
+    code: sequela
+    next: t_S19_80XS
+- id: q_S19_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_81XD
+  - text: sequela
+    code: sequela
+    next: t_S19_81XS
+- id: q_S19_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_82XD
+  - text: sequela
+    code: sequela
+    next: t_S19_82XS
+- id: q_S19_83
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_83XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_83XD
+  - text: sequela
+    code: sequela
+    next: t_S19_83XS
+- id: q_S19_84
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_84XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_84XD
+  - text: sequela
+    code: sequela
+    next: t_S19_84XS
+- id: q_S19_85
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_85XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_85XD
+  - text: sequela
+    code: sequela
+    next: t_S19_85XS
+- id: q_S19_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_89XD
+  - text: sequela
+    code: sequela
+    next: t_S19_89XS
+- id: q_S19_8
+  type: question
+  question: 'Select the specific type of other specified injuries of neck:'
+  answers:
+  - text: unspecified part of neck
+    code: unspecified_part_of_neck
+    next: q_S19_80
+  - text: larynx
+    code: larynx
+    next: q_S19_81
+  - text: cervical trachea
+    code: cervical_trachea
+    next: q_S19_82
+  - text: vocal cord
+    code: vocal_cord
+    next: q_S19_83
+  - text: thyroid gland
+    code: thyroid_gland
+    next: q_S19_84
+  - text: pharynx and cervical esophagus
+    code: pharynx_and_cervical_esophagus
+    next: q_S19_85
+  - text: other specified part of neck
+    code: other_specified_part_of_neck
+    next: q_S19_89
+- id: q_S19_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S19_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S19_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S19_9XXS
+- id: t_S19_80XA
+  type: terminal
+  code: S19.80XA
+  description: Other specified injuries of unspecified part of neck, initial encounter
+- id: t_S19_80XD
+  type: terminal
+  code: S19.80XD
+  description: Other specified injuries of unspecified part of neck, subsequent encounter
+- id: t_S19_80XS
+  type: terminal
+  code: S19.80XS
+  description: Other specified injuries of unspecified part of neck, sequela
+- id: t_S19_81XA
+  type: terminal
+  code: S19.81XA
+  description: Other specified injuries of larynx, initial encounter
+- id: t_S19_81XD
+  type: terminal
+  code: S19.81XD
+  description: Other specified injuries of larynx, subsequent encounter
+- id: t_S19_81XS
+  type: terminal
+  code: S19.81XS
+  description: Other specified injuries of larynx, sequela
+- id: t_S19_82XA
+  type: terminal
+  code: S19.82XA
+  description: Other specified injuries of cervical trachea, initial encounter
+- id: t_S19_82XD
+  type: terminal
+  code: S19.82XD
+  description: Other specified injuries of cervical trachea, subsequent encounter
+- id: t_S19_82XS
+  type: terminal
+  code: S19.82XS
+  description: Other specified injuries of cervical trachea, sequela
+- id: t_S19_83XA
+  type: terminal
+  code: S19.83XA
+  description: Other specified injuries of vocal cord, initial encounter
+- id: t_S19_83XD
+  type: terminal
+  code: S19.83XD
+  description: Other specified injuries of vocal cord, subsequent encounter
+- id: t_S19_83XS
+  type: terminal
+  code: S19.83XS
+  description: Other specified injuries of vocal cord, sequela
+- id: t_S19_84XA
+  type: terminal
+  code: S19.84XA
+  description: Other specified injuries of thyroid gland, initial encounter
+- id: t_S19_84XD
+  type: terminal
+  code: S19.84XD
+  description: Other specified injuries of thyroid gland, subsequent encounter
+- id: t_S19_84XS
+  type: terminal
+  code: S19.84XS
+  description: Other specified injuries of thyroid gland, sequela
+- id: t_S19_85XA
+  type: terminal
+  code: S19.85XA
+  description: Other specified injuries of pharynx and cervical esophagus, initial encounter
+- id: t_S19_85XD
+  type: terminal
+  code: S19.85XD
+  description: Other specified injuries of pharynx and cervical esophagus, subsequent encounter
+- id: t_S19_85XS
+  type: terminal
+  code: S19.85XS
+  description: Other specified injuries of pharynx and cervical esophagus, sequela
+- id: t_S19_89XA
+  type: terminal
+  code: S19.89XA
+  description: Other specified injuries of other specified part of neck, initial encounter
+- id: t_S19_89XD
+  type: terminal
+  code: S19.89XD
+  description: Other specified injuries of other specified part of neck, subsequent encounter
+- id: t_S19_89XS
+  type: terminal
+  code: S19.89XS
+  description: Other specified injuries of other specified part of neck, sequela
+- id: t_S19_9XXA
+  type: terminal
+  code: S19.9XXA
+  description: Unspecified injury of neck, initial encounter
+- id: t_S19_9XXD
+  type: terminal
+  code: S19.9XXD
+  description: Unspecified injury of neck, subsequent encounter
+- id: t_S19_9XXS
+  type: terminal
+  code: S19.9XXS
+  description: Unspecified injury of neck, sequela

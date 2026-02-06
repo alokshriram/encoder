@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C68
+  title: Malignant neoplasm of other and unspecified urinary organs
+  description: Guided coding for malignant neoplasm of other and unspecified urinary organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C68
+nodes:
+- id: q_C68
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and unspecified urinary organs:'
+  answers:
+  - text: urethra
+    code: urethra
+    next: t_C68_0
+  - text: paraurethral glands
+    code: paraurethral_glands
+    next: t_C68_1
+  - text: overlapping sites of urinary organs
+    code: overlapping_sites_of_urinary_o
+    next: t_C68_8
+  - text: urinary organ, unspecified
+    code: urinary_organ_unspecified
+    next: t_C68_9
+- id: t_C68_0
+  type: terminal
+  code: C68.0
+  description: Malignant neoplasm of urethra
+- id: t_C68_1
+  type: terminal
+  code: C68.1
+  description: Malignant neoplasm of paraurethral glands
+- id: t_C68_8
+  type: terminal
+  code: C68.8
+  description: Malignant neoplasm of overlapping sites of urinary organs
+- id: t_C68_9
+  type: terminal
+  code: C68.9
+  description: Malignant neoplasm of urinary organ, unspecified

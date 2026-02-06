@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P59
+  title: Neonatal jaundice from other and unspecified causes
+  description: Guided coding for neonatal jaundice from other and unspecified causes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P59
+nodes:
+- id: q_P59
+  type: question
+  question: 'Select the specific type of neonatal jaundice from other and unspecified causes:'
+  answers:
+  - text: associated with preterm delivery
+    code: associated_with_preterm_delive
+    next: t_P59_0
+  - text: Inspissated bile syndrome
+    code: inspissated_bile_syndrome
+    next: t_P59_1
+  - text: hepatocellular damage
+    code: hepatocellular_damage
+    next: q_P59_2
+  - text: breast milk inhibitor
+    code: breast_milk_inhibitor
+    next: t_P59_3
+  - text: specified causes
+    code: specified_causes
+    next: t_P59_8
+  - text: jaundice, unspecified
+    code: jaundice_unspecified
+    next: t_P59_9
+- id: q_P59_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified hepatocellular damage
+    code: unspecified_hepatocellular_dam
+    next: t_P59_20
+  - text: hepatocellular damage
+    code: hepatocellular_damage
+    next: t_P59_29
+- id: t_P59_0
+  type: terminal
+  code: P59.0
+  description: Neonatal jaundice associated with preterm delivery
+- id: t_P59_1
+  type: terminal
+  code: P59.1
+  description: Inspissated bile syndrome
+- id: t_P59_20
+  type: terminal
+  code: P59.20
+  description: Neonatal jaundice from unspecified hepatocellular damage
+- id: t_P59_29
+  type: terminal
+  code: P59.29
+  description: Neonatal jaundice from other hepatocellular damage
+- id: t_P59_3
+  type: terminal
+  code: P59.3
+  description: Neonatal jaundice from breast milk inhibitor
+- id: t_P59_8
+  type: terminal
+  code: P59.8
+  description: Neonatal jaundice from other specified causes
+- id: t_P59_9
+  type: terminal
+  code: P59.9
+  description: Neonatal jaundice, unspecified

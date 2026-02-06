@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P36
+  title: Bacterial sepsis of newborn
+  description: Guided coding for bacterial sepsis of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P36
+nodes:
+- id: q_P36
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sepsis of newborn due to streptococcus, group B
+    code: sepsis_of_newborn_due_to_strep
+    next: t_P36_0
+  - text: Sepsis of newborn due to other and unspecified streptococci
+    code: sepsis_of_newborn_due_to_other
+    next: q_P36_1
+  - text: Sepsis of newborn due to Staphylococcus aureus
+    code: sepsis_of_newborn_due_to_staph
+    next: t_P36_2
+  - text: Sepsis of newborn due to other and unspecified staphylococci
+    code: sepsis_of_newborn_due_to_other_2
+    next: q_P36_3
+  - text: Sepsis of newborn due to Escherichia coli
+    code: sepsis_of_newborn_due_to_esche
+    next: t_P36_4
+  - text: Sepsis of newborn due to anaerobes
+    code: sepsis_of_newborn_due_to_anaer
+    next: t_P36_5
+  - text: Other bacterial sepsis of newborn
+    code: other_bacterial_sepsis_of_newb
+    next: t_P36_8
+  - text: unspecified
+    code: unspecified
+    next: t_P36_9
+- id: q_P36_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified streptococci
+    code: unspecified_streptococci
+    next: t_P36_10
+  - text: streptococci
+    code: streptococci
+    next: t_P36_19
+- id: q_P36_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified staphylococci
+    code: unspecified_staphylococci
+    next: t_P36_30
+  - text: staphylococci
+    code: staphylococci
+    next: t_P36_39
+- id: t_P36_0
+  type: terminal
+  code: P36.0
+  description: Sepsis of newborn due to streptococcus, group B
+- id: t_P36_10
+  type: terminal
+  code: P36.10
+  description: Sepsis of newborn due to unspecified streptococci
+- id: t_P36_19
+  type: terminal
+  code: P36.19
+  description: Sepsis of newborn due to other streptococci
+- id: t_P36_2
+  type: terminal
+  code: P36.2
+  description: Sepsis of newborn due to Staphylococcus aureus
+- id: t_P36_30
+  type: terminal
+  code: P36.30
+  description: Sepsis of newborn due to unspecified staphylococci
+- id: t_P36_39
+  type: terminal
+  code: P36.39
+  description: Sepsis of newborn due to other staphylococci
+- id: t_P36_4
+  type: terminal
+  code: P36.4
+  description: Sepsis of newborn due to Escherichia coli
+- id: t_P36_5
+  type: terminal
+  code: P36.5
+  description: Sepsis of newborn due to anaerobes
+- id: t_P36_8
+  type: terminal
+  code: P36.8
+  description: Other bacterial sepsis of newborn
+- id: t_P36_9
+  type: terminal
+  code: P36.9
+  description: Bacterial sepsis of newborn, unspecified

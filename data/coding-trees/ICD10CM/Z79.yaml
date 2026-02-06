@@ -1,0 +1,295 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z79
+  title: Long term (current) drug therapy
+  description: Guided coding for long term (current) drug therapy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z79
+nodes:
+- id: q_Z79
+  type: question
+  question: 'Select the specific type of long term (current) drug therapy:'
+  answers:
+  - text: use of anticoagulants and antithrombotics/antiplatelets
+    code: use_of_anticoagulants_and_anti
+    next: q_Z79_0
+  - text: use of non-steroidal anti-inflammatories (NSAID)
+    code: use_of_non_steroidal_anti_infl
+    next: t_Z79_1
+  - text: use of antibiotics
+    code: use_of_antibiotics
+    next: t_Z79_2
+  - text: use of hormonal contraceptives
+    code: use_of_hormonal_contraceptives
+    next: t_Z79_3
+  - text: use of insulin
+    code: use_of_insulin
+    next: t_Z79_4
+  - text: use of steroids
+    code: use_of_steroids
+    next: q_Z79_5
+  - text: use of immunomodulators and immunosuppressants
+    code: use_of_immunomodulators_and_im
+    next: q_Z79_6
+  - text: Other long term (current) drug therapy
+    code: other_long_term_current_drug_t
+    next: q_Z79_8
+- id: q_Z79_0
+  type: question
+  question: 'Select the specific type of long term (current) use of anticoagulants and antithrombotics/antiplatelets:'
+  answers:
+  - text: Long term (current) use of anticoagulants
+    code: long_term_current_use_of_antic
+    next: t_Z79_01
+  - text: antithrombotics/antiplatelets
+    code: antithrombotics_antiplatelets
+    next: t_Z79_02
+- id: q_Z79_5
+  type: question
+  question: 'Select the specific type of long term (current) use of steroids:'
+  answers:
+  - text: inhaled steroids
+    code: inhaled_steroids
+    next: t_Z79_51
+  - text: systemic steroids
+    code: systemic_steroids
+    next: t_Z79_52
+- id: q_Z79_62
+  type: question
+  question: 'Select the specific type of long term (current) use of immunosuppressant:'
+  answers:
+  - text: immunosuppressive biologic
+    code: immunosuppressive_biologic
+    next: t_Z79_620
+  - text: calcineurin inhibitor
+    code: calcineurin_inhibitor
+    next: t_Z79_621
+  - text: Janus kinase inhibitor
+    code: janus_kinase_inhibitor
+    next: t_Z79_622
+  - text: mammalian target of rapamycin (mTOR) inhibitor
+    code: mammalian_target_of_rapamycin_
+    next: t_Z79_623
+  - text: inhibitors of nucleotide synthesis
+    code: inhibitors_of_nucleotide_synth
+    next: t_Z79_624
+- id: q_Z79_63
+  type: question
+  question: 'Select the specific type of long term (current) use of chemotherapeutic agent:'
+  answers:
+  - text: alkylating agent
+    code: alkylating_agent
+    next: t_Z79_630
+  - text: antimetabolite agent
+    code: antimetabolite_agent
+    next: t_Z79_631
+  - text: antitumor antibiotic
+    code: antitumor_antibiotic
+    next: t_Z79_632
+  - text: mitotic inhibitor
+    code: mitotic_inhibitor
+    next: t_Z79_633
+  - text: topoisomerase inhibitor
+    code: topoisomerase_inhibitor
+    next: t_Z79_634
+- id: q_Z79_6
+  type: question
+  question: 'Select the specific type of long term (current) use of immunomodulators and immunosuppressants:'
+  answers:
+  - text: unspecified immunomodulators and immunosuppressants
+    code: unspecified_immunomodulators_a
+    next: t_Z79_60
+  - text: immunomodulator
+    code: immunomodulator
+    next: t_Z79_61
+  - text: immunosuppressant
+    code: immunosuppressant
+    next: q_Z79_62
+  - text: chemotherapeutic agent
+    code: chemotherapeutic_agent
+    next: q_Z79_63
+  - text: myelosuppressive agent
+    code: myelosuppressive_agent
+    next: t_Z79_64
+  - text: other immunomodulators and immunosuppressants
+    code: other_immunomodulators_and_imm
+    next: t_Z79_69
+- id: q_Z79_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: selective estrogen receptor modulators (SERMs)
+    code: selective_estrogen_receptor_mo
+    next: t_Z79_810
+  - text: aromatase inhibitors
+    code: aromatase_inhibitors
+    next: t_Z79_811
+  - text: other agents affecting estrogen receptors and estrogen levels
+    code: other_agents_affecting_estroge
+    next: t_Z79_818
+- id: q_Z79_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hormone replacement therapy
+    code: hormone_replacement_therapy
+    next: t_Z79_890
+  - text: Long term (current) use of opiate analgesic
+    code: long_term_current_use_of_opiat
+    next: t_Z79_891
+  - text: Other long term (current) drug therapy
+    code: other_long_term_current_drug_t
+    next: t_Z79_899
+- id: q_Z79_8
+  type: question
+  question: 'Select the specific type of other long term (current) drug therapy:'
+  answers:
+  - text: Long term (current) use of agents affecting estrogen receptors and estrogen levels
+    code: long_term_current_use_of_agent
+    next: q_Z79_81
+  - text: Long term (current) use of aspirin
+    code: long_term_current_use_of_aspir
+    next: t_Z79_82
+  - text: Long term (current) use of bisphosphonates
+    code: long_term_current_use_of_bisph
+    next: t_Z79_83
+  - text: Long term (current) use of oral hypoglycemic drugs
+    code: long_term_current_use_of_oral_
+    next: t_Z79_84
+  - text: Long-term (current) use of injectable non-insulin antidiabetic drugs
+    code: long_term_current_use_of_injec
+    next: t_Z79_85
+  - text: Other long term (current) drug therapy
+    code: other_long_term_current_drug_t
+    next: q_Z79_89
+- id: t_Z79_01
+  type: terminal
+  code: Z79.01
+  description: Long term (current) use of anticoagulants
+- id: t_Z79_02
+  type: terminal
+  code: Z79.02
+  description: Long term (current) use of antithrombotics/antiplatelets
+- id: t_Z79_1
+  type: terminal
+  code: Z79.1
+  description: Long term (current) use of non-steroidal anti-inflammatories (NSAID)
+- id: t_Z79_2
+  type: terminal
+  code: Z79.2
+  description: Long term (current) use of antibiotics
+- id: t_Z79_3
+  type: terminal
+  code: Z79.3
+  description: Long term (current) use of hormonal contraceptives
+- id: t_Z79_4
+  type: terminal
+  code: Z79.4
+  description: Long term (current) use of insulin
+- id: t_Z79_51
+  type: terminal
+  code: Z79.51
+  description: Long term (current) use of inhaled steroids
+- id: t_Z79_52
+  type: terminal
+  code: Z79.52
+  description: Long term (current) use of systemic steroids
+- id: t_Z79_60
+  type: terminal
+  code: Z79.60
+  description: Long term (current) use of unspecified immunomodulators and immunosuppressants
+- id: t_Z79_61
+  type: terminal
+  code: Z79.61
+  description: Long term (current) use of immunomodulator
+- id: t_Z79_620
+  type: terminal
+  code: Z79.620
+  description: Long term (current) use of immunosuppressive biologic
+- id: t_Z79_621
+  type: terminal
+  code: Z79.621
+  description: Long term (current) use of calcineurin inhibitor
+- id: t_Z79_622
+  type: terminal
+  code: Z79.622
+  description: Long term (current) use of Janus kinase inhibitor
+- id: t_Z79_623
+  type: terminal
+  code: Z79.623
+  description: Long term (current) use of mammalian target of rapamycin (mTOR) inhibitor
+- id: t_Z79_624
+  type: terminal
+  code: Z79.624
+  description: Long term (current) use of inhibitors of nucleotide synthesis
+- id: t_Z79_630
+  type: terminal
+  code: Z79.630
+  description: Long term (current) use of alkylating agent
+- id: t_Z79_631
+  type: terminal
+  code: Z79.631
+  description: Long term (current) use of antimetabolite agent
+- id: t_Z79_632
+  type: terminal
+  code: Z79.632
+  description: Long term (current) use of antitumor antibiotic
+- id: t_Z79_633
+  type: terminal
+  code: Z79.633
+  description: Long term (current) use of mitotic inhibitor
+- id: t_Z79_634
+  type: terminal
+  code: Z79.634
+  description: Long term (current) use of topoisomerase inhibitor
+- id: t_Z79_64
+  type: terminal
+  code: Z79.64
+  description: Long term (current) use of myelosuppressive agent
+- id: t_Z79_69
+  type: terminal
+  code: Z79.69
+  description: Long term (current) use of other immunomodulators and immunosuppressants
+- id: t_Z79_810
+  type: terminal
+  code: Z79.810
+  description: Long term (current) use of selective estrogen receptor modulators (SERMs)
+- id: t_Z79_811
+  type: terminal
+  code: Z79.811
+  description: Long term (current) use of aromatase inhibitors
+- id: t_Z79_818
+  type: terminal
+  code: Z79.818
+  description: Long term (current) use of other agents affecting estrogen receptors and estrogen levels
+- id: t_Z79_82
+  type: terminal
+  code: Z79.82
+  description: Long term (current) use of aspirin
+- id: t_Z79_83
+  type: terminal
+  code: Z79.83
+  description: Long term (current) use of bisphosphonates
+- id: t_Z79_84
+  type: terminal
+  code: Z79.84
+  description: Long term (current) use of oral hypoglycemic drugs
+- id: t_Z79_85
+  type: terminal
+  code: Z79.85
+  description: Long-term (current) use of injectable non-insulin antidiabetic drugs
+- id: t_Z79_890
+  type: terminal
+  code: Z79.890
+  description: Hormone replacement therapy
+- id: t_Z79_891
+  type: terminal
+  code: Z79.891
+  description: Long term (current) use of opiate analgesic
+- id: t_Z79_899
+  type: terminal
+  code: Z79.899
+  description: Other long term (current) drug therapy

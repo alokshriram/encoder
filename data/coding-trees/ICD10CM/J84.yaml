@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J84
+  title: Other interstitial pulmonary diseases
+  description: Guided coding for other interstitial pulmonary diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J84
+nodes:
+- id: q_J84
+  type: question
+  question: 'Select the specific type of other interstitial pulmonary diseases:'
+  answers:
+  - text: Alveolar and parieto-alveolar conditions
+    code: alveolar_and_parieto_alveolar_
+    next: q_J84_0
+  - text: with fibrosis
+    code: with_fibrosis
+    next: q_J84_1
+  - text: Lymphoid interstitial pneumonia
+    code: lymphoid_interstitial_pneumoni
+    next: t_J84_2
+  - text: specified interstitial pulmonary diseases
+    code: specified_interstitial_pulmona
+    next: q_J84_8
+  - text: Interstitial pulmonary disease, unspecified
+    code: interstitial_pulmonary_disease
+    next: t_J84_9
+- id: q_J84_0
+  type: question
+  question: 'Select the specific type of alveolar and parieto-alveolar conditions:'
+  answers:
+  - text: proteinosis
+    code: proteinosis
+    next: t_J84_01
+  - text: Pulmonary alveolar microlithiasis
+    code: pulmonary_alveolar_microlithia
+    next: t_J84_02
+  - text: Idiopathic pulmonary hemosiderosis
+    code: idiopathic_pulmonary_hemosider
+    next: t_J84_03
+  - text: Other alveolar and parieto-alveolar conditions
+    code: other_alveolar_and_parieto_alv
+    next: t_J84_09
+- id: q_J84_11
+  type: question
+  question: 'Select the specific type of idiopathic interstitial pneumonia:'
+  answers:
+  - text: not otherwise specified
+    code: not_otherwise_specified
+    next: t_J84_111
+  - text: pulmonary fibrosis
+    code: pulmonary_fibrosis
+    next: t_J84_112
+  - text: non-specific interstitial pneumonitis
+    code: non_specific_interstitial_pneu
+    next: t_J84_113
+  - text: Acute interstitial pneumonitis
+    code: acute_interstitial_pneumonitis
+    next: t_J84_114
+  - text: Respiratory bronchiolitis interstitial lung disease
+    code: respiratory_bronchiolitis_inte
+    next: t_J84_115
+  - text: Cryptogenic organizing pneumonia
+    code: cryptogenic_organizing_pneumon
+    next: t_J84_116
+  - text: Desquamative interstitial pneumonia
+    code: desquamative_interstitial_pneu
+    next: t_J84_117
+- id: q_J84_17
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Interstitial lung disease with progressive fibrotic phenotype in diseases classified elsewhere
+    code: interstitial_lung_disease_with
+    next: t_J84_170
+  - text: Other interstitial pulmonary diseases with fibrosis in diseases classified elsewhere
+    code: other_interstitial_pulmonary_d
+    next: t_J84_178
+- id: q_J84_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pulmonary fibrosis, unspecified
+    code: pulmonary_fibrosis_unspecified
+    next: t_J84_10
+  - text: Idiopathic interstitial pneumonia
+    code: idiopathic_interstitial_pneumo
+    next: q_J84_11
+  - text: in diseases classified elsewhere
+    code: in_diseases_classified_elsewhe
+    next: q_J84_17
+- id: q_J84_84
+  type: question
+  question: 'Select the specific type of other interstitial lung diseases of childhood:'
+  answers:
+  - text: Neuroendocrine cell hyperplasia of infancy
+    code: neuroendocrine_cell_hyperplasi
+    next: t_J84_841
+  - text: Pulmonary interstitial glycogenosis
+    code: pulmonary_interstitial_glycoge
+    next: t_J84_842
+  - text: Alveolar capillary dysplasia with vein misalignment
+    code: alveolar_capillary_dysplasia_w
+    next: t_J84_843
+  - text: Other interstitial lung diseases of childhood
+    code: other_interstitial_lung_diseas
+    next: t_J84_848
+- id: q_J84_8
+  type: question
+  question: 'Select the specific type of other specified interstitial pulmonary diseases:'
+  answers:
+  - text: Lymphangioleiomyomatosis
+    code: lymphangioleiomyomatosis
+    next: t_J84_81
+  - text: Adult pulmonary Langerhans cell histiocytosis
+    code: adult_pulmonary_langerhans_cel
+    next: t_J84_82
+  - text: Surfactant mutations of the lung
+    code: surfactant_mutations_of_the_lu
+    next: t_J84_83
+  - text: interstitial lung diseases of childhood
+    code: interstitial_lung_diseases_of_
+    next: q_J84_84
+  - text: Other specified interstitial pulmonary diseases
+    code: other_specified_interstitial_p
+    next: t_J84_89
+- id: t_J84_01
+  type: terminal
+  code: J84.01
+  description: Alveolar proteinosis
+- id: t_J84_02
+  type: terminal
+  code: J84.02
+  description: Pulmonary alveolar microlithiasis
+- id: t_J84_03
+  type: terminal
+  code: J84.03
+  description: Idiopathic pulmonary hemosiderosis
+- id: t_J84_09
+  type: terminal
+  code: J84.09
+  description: Other alveolar and parieto-alveolar conditions
+- id: t_J84_10
+  type: terminal
+  code: J84.10
+  description: Pulmonary fibrosis, unspecified
+- id: t_J84_111
+  type: terminal
+  code: J84.111
+  description: Idiopathic interstitial pneumonia, not otherwise specified
+- id: t_J84_112
+  type: terminal
+  code: J84.112
+  description: Idiopathic pulmonary fibrosis
+- id: t_J84_113
+  type: terminal
+  code: J84.113
+  description: Idiopathic non-specific interstitial pneumonitis
+- id: t_J84_114
+  type: terminal
+  code: J84.114
+  description: Acute interstitial pneumonitis
+- id: t_J84_115
+  type: terminal
+  code: J84.115
+  description: Respiratory bronchiolitis interstitial lung disease
+- id: t_J84_116
+  type: terminal
+  code: J84.116
+  description: Cryptogenic organizing pneumonia
+- id: t_J84_117
+  type: terminal
+  code: J84.117
+  description: Desquamative interstitial pneumonia
+- id: t_J84_170
+  type: terminal
+  code: J84.170
+  description: Interstitial lung disease with progressive fibrotic phenotype in diseases classified elsewhere
+- id: t_J84_178
+  type: terminal
+  code: J84.178
+  description: Other interstitial pulmonary diseases with fibrosis in diseases classified elsewhere
+- id: t_J84_2
+  type: terminal
+  code: J84.2
+  description: Lymphoid interstitial pneumonia
+- id: t_J84_81
+  type: terminal
+  code: J84.81
+  description: Lymphangioleiomyomatosis
+- id: t_J84_82
+  type: terminal
+  code: J84.82
+  description: Adult pulmonary Langerhans cell histiocytosis
+- id: t_J84_83
+  type: terminal
+  code: J84.83
+  description: Surfactant mutations of the lung
+- id: t_J84_841
+  type: terminal
+  code: J84.841
+  description: Neuroendocrine cell hyperplasia of infancy
+- id: t_J84_842
+  type: terminal
+  code: J84.842
+  description: Pulmonary interstitial glycogenosis
+- id: t_J84_843
+  type: terminal
+  code: J84.843
+  description: Alveolar capillary dysplasia with vein misalignment
+- id: t_J84_848
+  type: terminal
+  code: J84.848
+  description: Other interstitial lung diseases of childhood
+- id: t_J84_89
+  type: terminal
+  code: J84.89
+  description: Other specified interstitial pulmonary diseases
+- id: t_J84_9
+  type: terminal
+  code: J84.9
+  description: Interstitial pulmonary disease, unspecified

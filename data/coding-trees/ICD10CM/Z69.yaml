@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z69
+  title: Encounter for mental health services for victim and perpetrator of abuse
+  description: Guided coding for encounter for mental health services for victim and perpetrator of abuse
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z69
+nodes:
+- id: q_Z69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: child abuse problems
+    code: child_abuse_problems
+    next: q_Z69_0
+  - text: spousal or partner abuse problems
+    code: spousal_or_partner_abuse_probl
+    next: q_Z69_1
+  - text: or perpetrator of other abuse
+    code: or_perpetrator_of_other_abuse
+    next: q_Z69_8
+- id: q_Z69_01
+  type: question
+  question: 'Select the specific type of encounter for mental health services for parental child abuse:'
+  answers:
+  - text: victim of parental child abuse
+    code: victim_of_parental_child_abuse
+    next: t_Z69_010
+  - text: perpetrator of parental child abuse
+    code: perpetrator_of_parental_child_
+    next: t_Z69_011
+- id: q_Z69_02
+  type: question
+  question: 'Select the specific type of encounter for mental health services for non-parental child abuse:'
+  answers:
+  - text: victim of non-parental child abuse
+    code: victim_of_non_parental_child_a
+    next: t_Z69_020
+  - text: perpetrator of non-parental child abuse
+    code: perpetrator_of_non_parental_ch
+    next: t_Z69_021
+- id: q_Z69_0
+  type: question
+  question: 'Select the specific type of encounter for mental health services for child abuse problems:'
+  answers:
+  - text: parental child abuse
+    code: parental_child_abuse
+    next: q_Z69_01
+  - text: non-parental child abuse
+    code: non_parental_child_abuse
+    next: q_Z69_02
+- id: q_Z69_1
+  type: question
+  question: 'Select the specific type of encounter for mental health services for spousal or partner abuse problems:'
+  answers:
+  - text: victim of spousal or partner abuse
+    code: victim_of_spousal_or_partner_a
+    next: t_Z69_11
+  - text: perpetrator of spousal or partner abuse
+    code: perpetrator_of_spousal_or_part
+    next: t_Z69_12
+- id: q_Z69_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of other abuse
+    code: of_other_abuse
+    next: t_Z69_81
+  - text: perpetrator of other abuse
+    code: perpetrator_of_other_abuse
+    next: t_Z69_82
+- id: t_Z69_010
+  type: terminal
+  code: Z69.010
+  description: Encounter for mental health services for victim of parental child abuse
+- id: t_Z69_011
+  type: terminal
+  code: Z69.011
+  description: Encounter for mental health services for perpetrator of parental child abuse
+- id: t_Z69_020
+  type: terminal
+  code: Z69.020
+  description: Encounter for mental health services for victim of non-parental child abuse
+- id: t_Z69_021
+  type: terminal
+  code: Z69.021
+  description: Encounter for mental health services for perpetrator of non-parental child abuse
+- id: t_Z69_11
+  type: terminal
+  code: Z69.11
+  description: Encounter for mental health services for victim of spousal or partner abuse
+- id: t_Z69_12
+  type: terminal
+  code: Z69.12
+  description: Encounter for mental health services for perpetrator of spousal or partner abuse
+- id: t_Z69_81
+  type: terminal
+  code: Z69.81
+  description: Encounter for mental health services for victim of other abuse
+- id: t_Z69_82
+  type: terminal
+  code: Z69.82
+  description: Encounter for mental health services for perpetrator of other abuse

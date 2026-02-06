@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y27
+  title: Contact with steam, hot vapors and hot objects, undetermined intent
+  description: Guided coding for contact with steam, hot vapors and hot objects, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y27
+nodes:
+- id: q_Y27
+  type: question
+  question: 'Select the specific type of contact with steam, hot vapors and hot objects, undetermined intent:'
+  answers:
+  - text: steam and hot vapors, undetermined intent
+    code: steam_and_hot_vapors_undetermi
+    next: q_Y27_0
+  - text: hot tap water, undetermined intent
+    code: hot_tap_water_undetermined_int
+    next: q_Y27_1
+  - text: hot fluids, undetermined intent
+    code: hot_fluids_undetermined_intent
+    next: q_Y27_2
+  - text: hot household appliance, undetermined intent
+    code: hot_household_appliance_undete
+    next: q_Y27_3
+  - text: other hot objects, undetermined intent
+    code: other_hot_objects_undetermined
+    next: q_Y27_8
+  - text: unspecified hot objects, undetermined intent
+    code: unspecified_hot_objects_undete
+    next: q_Y27_9
+- id: q_Y27_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_0XXS
+- id: q_Y27_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_1XXS
+- id: q_Y27_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_2XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_2XXS
+- id: q_Y27_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_3XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_3XXS
+- id: q_Y27_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_8XXS
+- id: q_Y27_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y27_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y27_9XXD
+  - text: sequela
+    code: sequela
+    next: t_Y27_9XXS
+- id: t_Y27_0XXA
+  type: terminal
+  code: Y27.0XXA
+  description: Contact with steam and hot vapors, undetermined intent, initial encounter
+- id: t_Y27_0XXD
+  type: terminal
+  code: Y27.0XXD
+  description: Contact with steam and hot vapors, undetermined intent, subsequent encounter
+- id: t_Y27_0XXS
+  type: terminal
+  code: Y27.0XXS
+  description: Contact with steam and hot vapors, undetermined intent, sequela
+- id: t_Y27_1XXA
+  type: terminal
+  code: Y27.1XXA
+  description: Contact with hot tap water, undetermined intent, initial encounter
+- id: t_Y27_1XXD
+  type: terminal
+  code: Y27.1XXD
+  description: Contact with hot tap water, undetermined intent, subsequent encounter
+- id: t_Y27_1XXS
+  type: terminal
+  code: Y27.1XXS
+  description: Contact with hot tap water, undetermined intent, sequela
+- id: t_Y27_2XXA
+  type: terminal
+  code: Y27.2XXA
+  description: Contact with hot fluids, undetermined intent, initial encounter
+- id: t_Y27_2XXD
+  type: terminal
+  code: Y27.2XXD
+  description: Contact with hot fluids, undetermined intent, subsequent encounter
+- id: t_Y27_2XXS
+  type: terminal
+  code: Y27.2XXS
+  description: Contact with hot fluids, undetermined intent, sequela
+- id: t_Y27_3XXA
+  type: terminal
+  code: Y27.3XXA
+  description: Contact with hot household appliance, undetermined intent, initial encounter
+- id: t_Y27_3XXD
+  type: terminal
+  code: Y27.3XXD
+  description: Contact with hot household appliance, undetermined intent, subsequent encounter
+- id: t_Y27_3XXS
+  type: terminal
+  code: Y27.3XXS
+  description: Contact with hot household appliance, undetermined intent, sequela
+- id: t_Y27_8XXA
+  type: terminal
+  code: Y27.8XXA
+  description: Contact with other hot objects, undetermined intent, initial encounter
+- id: t_Y27_8XXD
+  type: terminal
+  code: Y27.8XXD
+  description: Contact with other hot objects, undetermined intent, subsequent encounter
+- id: t_Y27_8XXS
+  type: terminal
+  code: Y27.8XXS
+  description: Contact with other hot objects, undetermined intent, sequela
+- id: t_Y27_9XXA
+  type: terminal
+  code: Y27.9XXA
+  description: Contact with unspecified hot objects, undetermined intent, initial encounter
+- id: t_Y27_9XXD
+  type: terminal
+  code: Y27.9XXD
+  description: Contact with unspecified hot objects, undetermined intent, subsequent encounter
+- id: t_Y27_9XXS
+  type: terminal
+  code: Y27.9XXS
+  description: Contact with unspecified hot objects, undetermined intent, sequela

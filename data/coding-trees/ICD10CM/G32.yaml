@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G32
+  title: Other degenerative disorders of nervous system in diseases classified elsewhere
+  description: Guided coding for other degenerative disorders of nervous system in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G32
+nodes:
+- id: q_G32
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Subacute combined degeneration of spinal cord in diseases classified elsewhere
+    code: subacute_combined_degeneration
+    next: t_G32_0
+  - text: specified degenerative disorders of nervous system in diseases classified elsewhere
+    code: specified_degenerative_disorde
+    next: q_G32_8
+- id: q_G32_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebellar ataxia in diseases classified elsewhere
+    code: cerebellar_ataxia_in_diseases_
+    next: t_G32_81
+  - text: Other specified degenerative disorders of nervous system in diseases classified elsewhere
+    code: other_specified_degenerative_d
+    next: t_G32_89
+- id: t_G32_0
+  type: terminal
+  code: G32.0
+  description: Subacute combined degeneration of spinal cord in diseases classified elsewhere
+- id: t_G32_81
+  type: terminal
+  code: G32.81
+  description: Cerebellar ataxia in diseases classified elsewhere
+- id: t_G32_89
+  type: terminal
+  code: G32.89
+  description: Other specified degenerative disorders of nervous system in diseases classified elsewhere

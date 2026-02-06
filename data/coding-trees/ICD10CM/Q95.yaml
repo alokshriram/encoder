@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q95
+  title: Balanced rearrangements and structural markers, not elsewhere classified
+  description: Guided coding for balanced rearrangements and structural markers, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q95
+nodes:
+- id: q_Q95
+  type: question
+  question: 'Select the specific type of balanced rearrangements and structural markers, not elsewhere classified:'
+  answers:
+  - text: translocation and insertion in normal individual
+    code: translocation_and_insertion_in
+    next: t_Q95_0
+  - text: Chromosome inversion in normal individual
+    code: chromosome_inversion_in_normal
+    next: t_Q95_1
+  - text: autosomal rearrangement in abnormal individual
+    code: autosomal_rearrangement_in_abn
+    next: t_Q95_2
+  - text: sex/autosomal rearrangement in abnormal individual
+    code: sex_autosomal_rearrangement_in
+    next: t_Q95_3
+  - text: Individual with autosomal fragile site
+    code: individual_with_autosomal_frag
+    next: t_Q95_5
+  - text: Other balanced rearrangements and structural markers
+    code: other_balanced_rearrangements_
+    next: t_Q95_8
+  - text: rearrangement and structural marker, unspecified
+    code: rearrangement_and_structural_m
+    next: t_Q95_9
+- id: t_Q95_0
+  type: terminal
+  code: Q95.0
+  description: Balanced translocation and insertion in normal individual
+- id: t_Q95_1
+  type: terminal
+  code: Q95.1
+  description: Chromosome inversion in normal individual
+- id: t_Q95_2
+  type: terminal
+  code: Q95.2
+  description: Balanced autosomal rearrangement in abnormal individual
+- id: t_Q95_3
+  type: terminal
+  code: Q95.3
+  description: Balanced sex/autosomal rearrangement in abnormal individual
+- id: t_Q95_5
+  type: terminal
+  code: Q95.5
+  description: Individual with autosomal fragile site
+- id: t_Q95_8
+  type: terminal
+  code: Q95.8
+  description: Other balanced rearrangements and structural markers
+- id: t_Q95_9
+  type: terminal
+  code: Q95.9
+  description: Balanced rearrangement and structural marker, unspecified

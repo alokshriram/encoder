@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A43
+  title: Nocardiosis
+  description: Guided coding for nocardiosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A43
+nodes:
+- id: q_A43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pulmonary nocardiosis
+    code: pulmonary_nocardiosis
+    next: t_A43_0
+  - text: Cutaneous nocardiosis
+    code: cutaneous_nocardiosis
+    next: t_A43_1
+  - text: Other forms of nocardiosis
+    code: other_forms_of_nocardiosis
+    next: t_A43_8
+  - text: unspecified
+    code: unspecified
+    next: t_A43_9
+- id: t_A43_0
+  type: terminal
+  code: A43.0
+  description: Pulmonary nocardiosis
+- id: t_A43_1
+  type: terminal
+  code: A43.1
+  description: Cutaneous nocardiosis
+- id: t_A43_8
+  type: terminal
+  code: A43.8
+  description: Other forms of nocardiosis
+- id: t_A43_9
+  type: terminal
+  code: A43.9
+  description: Nocardiosis, unspecified

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q62
+  title: Congenital obstructive defects of renal pelvis and congenital malformations of ureter
+  description: Guided coding for congenital obstructive defects of renal pelvis and congenital malformations of ureter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q62
+nodes:
+- id: q_Q62
+  type: question
+  question: 'Select the specific type of congenital obstructive defects of renal pelvis and congenital malformations of ureter:'
+  answers:
+  - text: hydronephrosis
+    code: hydronephrosis
+    next: t_Q62_0
+  - text: occlusion of ureter
+    code: occlusion_of_ureter
+    next: q_Q62_1
+  - text: megaureter
+    code: megaureter
+    next: t_Q62_2
+  - text: Other obstructive defects of renal pelvis and ureter
+    code: other_obstructive_defects_of_r
+    next: q_Q62_3
+  - text: Agenesis of ureter
+    code: agenesis_of_ureter
+    next: t_Q62_4
+  - text: Duplication of ureter
+    code: duplication_of_ureter
+    next: t_Q62_5
+  - text: Malposition of ureter
+    code: malposition_of_ureter
+    next: q_Q62_6
+  - text: vesico-uretero-renal reflux
+    code: vesico_uretero_renal_reflux
+    next: t_Q62_7
+  - text: Other congenital malformations of ureter
+    code: other_congenital_malformations
+    next: t_Q62_8
+- id: q_Q62_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q62_10
+  - text: opelvic junction
+    code: opelvic_junction
+    next: t_Q62_11
+  - text: ovesical orifice
+    code: ovesical_orifice
+    next: t_Q62_12
+- id: q_Q62_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital ureterocele, orthotopic
+    code: congenital_ureterocele_orthoto
+    next: t_Q62_31
+  - text: Cecoureterocele
+    code: cecoureterocele
+    next: t_Q62_32
+  - text: Other obstructive defects of renal pelvis and ureter
+    code: other_obstructive_defects_of_r
+    next: t_Q62_39
+- id: q_Q62_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q62_60
+  - text: Deviation of ureter
+    code: deviation_of_ureter
+    next: t_Q62_61
+  - text: Displacement of ureter
+    code: displacement_of_ureter
+    next: t_Q62_62
+  - text: Anomalous implantation of ureter
+    code: anomalous_implantation_of_uret
+    next: t_Q62_63
+  - text: Other malposition of ureter
+    code: other_malposition_of_ureter
+    next: t_Q62_69
+- id: t_Q62_0
+  type: terminal
+  code: Q62.0
+  description: Congenital hydronephrosis
+- id: t_Q62_10
+  type: terminal
+  code: Q62.10
+  description: Congenital occlusion of ureter, unspecified
+- id: t_Q62_11
+  type: terminal
+  code: Q62.11
+  description: Congenital occlusion of ureteropelvic junction
+- id: t_Q62_12
+  type: terminal
+  code: Q62.12
+  description: Congenital occlusion of ureterovesical orifice
+- id: t_Q62_2
+  type: terminal
+  code: Q62.2
+  description: Congenital megaureter
+- id: t_Q62_31
+  type: terminal
+  code: Q62.31
+  description: Congenital ureterocele, orthotopic
+- id: t_Q62_32
+  type: terminal
+  code: Q62.32
+  description: Cecoureterocele
+- id: t_Q62_39
+  type: terminal
+  code: Q62.39
+  description: Other obstructive defects of renal pelvis and ureter
+- id: t_Q62_4
+  type: terminal
+  code: Q62.4
+  description: Agenesis of ureter
+- id: t_Q62_5
+  type: terminal
+  code: Q62.5
+  description: Duplication of ureter
+- id: t_Q62_60
+  type: terminal
+  code: Q62.60
+  description: Malposition of ureter, unspecified
+- id: t_Q62_61
+  type: terminal
+  code: Q62.61
+  description: Deviation of ureter
+- id: t_Q62_62
+  type: terminal
+  code: Q62.62
+  description: Displacement of ureter
+- id: t_Q62_63
+  type: terminal
+  code: Q62.63
+  description: Anomalous implantation of ureter
+- id: t_Q62_69
+  type: terminal
+  code: Q62.69
+  description: Other malposition of ureter
+- id: t_Q62_7
+  type: terminal
+  code: Q62.7
+  description: Congenital vesico-uretero-renal reflux
+- id: t_Q62_8
+  type: terminal
+  code: Q62.8
+  description: Other congenital malformations of ureter

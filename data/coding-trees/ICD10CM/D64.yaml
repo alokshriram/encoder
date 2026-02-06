@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D64
+  title: Other anemias
+  description: Guided coding for other anemias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D64
+nodes:
+- id: q_D64
+  type: question
+  question: 'Select the specific type of other anemias:'
+  answers:
+  - text: Hereditary sideroblastic anemia
+    code: hereditary_sideroblastic_anemi
+    next: t_D64_0
+  - text: Secondary sideroblastic anemia due to disease
+    code: secondary_sideroblastic_anemia
+    next: t_D64_1
+  - text: Secondary sideroblastic anemia due to drugs and toxins
+    code: secondary_sideroblastic_anemia_2
+    next: t_D64_2
+  - text: sideroblastic anemias
+    code: sideroblastic_anemias
+    next: t_D64_3
+  - text: Congenital dyserythropoietic anemia
+    code: congenital_dyserythropoietic_a
+    next: t_D64_4
+  - text: specified anemias
+    code: specified_anemias
+    next: q_D64_8
+  - text: Anemia, unspecified
+    code: anemia_unspecified
+    next: t_D64_9
+- id: q_D64_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anemia due to antineoplastic chemotherapy
+    code: anemia_due_to_antineoplastic_c
+    next: t_D64_81
+  - text: Other specified anemias
+    code: other_specified_anemias
+    next: t_D64_89
+- id: t_D64_0
+  type: terminal
+  code: D64.0
+  description: Hereditary sideroblastic anemia
+- id: t_D64_1
+  type: terminal
+  code: D64.1
+  description: Secondary sideroblastic anemia due to disease
+- id: t_D64_2
+  type: terminal
+  code: D64.2
+  description: Secondary sideroblastic anemia due to drugs and toxins
+- id: t_D64_3
+  type: terminal
+  code: D64.3
+  description: Other sideroblastic anemias
+- id: t_D64_4
+  type: terminal
+  code: D64.4
+  description: Congenital dyserythropoietic anemia
+- id: t_D64_81
+  type: terminal
+  code: D64.81
+  description: Anemia due to antineoplastic chemotherapy
+- id: t_D64_89
+  type: terminal
+  code: D64.89
+  description: Other specified anemias
+- id: t_D64_9
+  type: terminal
+  code: D64.9
+  description: Anemia, unspecified

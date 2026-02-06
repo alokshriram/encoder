@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G89
+  title: Pain, not elsewhere classified
+  description: Guided coding for pain, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G89
+nodes:
+- id: q_G89
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Central pain syndrome
+    code: central_pain_syndrome
+    next: t_G89_0
+  - text: Acute pain, not elsewhere classified
+    code: acute_pain_not_elsewhere_class
+    next: q_G89_1
+  - text: Chronic pain, not elsewhere classified
+    code: chronic_pain_not_elsewhere_cla
+    next: q_G89_2
+  - text: Neoplasm related pain (acute) (chronic)
+    code: neoplasm_related_pain_acute_ch
+    next: t_G89_3
+  - text: Chronic pain syndrome
+    code: chronic_pain_syndrome
+    next: t_G89_4
+- id: q_G89_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: pain due to trauma
+    code: pain_due_to_trauma
+    next: t_G89_11
+  - text: post-thoracotomy pain
+    code: post_thoracotomy_pain
+    next: t_G89_12
+  - text: Other acute postprocedural pain
+    code: other_acute_postprocedural_pai
+    next: t_G89_18
+- id: q_G89_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: pain due to trauma
+    code: pain_due_to_trauma
+    next: t_G89_21
+  - text: post-thoracotomy pain
+    code: post_thoracotomy_pain
+    next: t_G89_22
+  - text: Other chronic postprocedural pain
+    code: other_chronic_postprocedural_p
+    next: t_G89_28
+  - text: Other chronic pain
+    code: other_chronic_pain
+    next: t_G89_29
+- id: t_G89_0
+  type: terminal
+  code: G89.0
+  description: Central pain syndrome
+- id: t_G89_11
+  type: terminal
+  code: G89.11
+  description: Acute pain due to trauma
+- id: t_G89_12
+  type: terminal
+  code: G89.12
+  description: Acute post-thoracotomy pain
+- id: t_G89_18
+  type: terminal
+  code: G89.18
+  description: Other acute postprocedural pain
+- id: t_G89_21
+  type: terminal
+  code: G89.21
+  description: Chronic pain due to trauma
+- id: t_G89_22
+  type: terminal
+  code: G89.22
+  description: Chronic post-thoracotomy pain
+- id: t_G89_28
+  type: terminal
+  code: G89.28
+  description: Other chronic postprocedural pain
+- id: t_G89_29
+  type: terminal
+  code: G89.29
+  description: Other chronic pain
+- id: t_G89_3
+  type: terminal
+  code: G89.3
+  description: Neoplasm related pain (acute) (chronic)
+- id: t_G89_4
+  type: terminal
+  code: G89.4
+  description: Chronic pain syndrome

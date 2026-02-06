@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G92
+  title: Toxic encephalopathy
+  description: Guided coding for toxic encephalopathy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G92
+nodes:
+- id: q_G92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Immune effector cell-associated neurotoxicity syndrome
+    code: immune_effector_cell_associate
+    next: q_G92_0
+  - text: Other toxic encephalopathy
+    code: other_toxic_encephalopathy
+    next: t_G92_8
+  - text: Unspecified toxic encephalopathy
+    code: unspecified_toxic_encephalopat
+    next: t_G92_9
+- id: q_G92_0
+  type: question
+  question: 'Select the specific type of immune effector cell-associated neurotoxicity syndrome:'
+  answers:
+  - text: grade unspecified
+    code: grade_unspecified
+    next: t_G92_00
+  - text: grade 1
+    code: grade_1
+    next: t_G92_01
+  - text: grade 2
+    code: grade_2
+    next: t_G92_02
+  - text: grade 3
+    code: grade_3
+    next: t_G92_03
+  - text: grade 4
+    code: grade_4
+    next: t_G92_04
+  - text: grade 5
+    code: grade_5
+    next: t_G92_05
+- id: t_G92_00
+  type: terminal
+  code: G92.00
+  description: Immune effector cell-associated neurotoxicity syndrome, grade unspecified
+- id: t_G92_01
+  type: terminal
+  code: G92.01
+  description: Immune effector cell-associated neurotoxicity syndrome, grade 1
+- id: t_G92_02
+  type: terminal
+  code: G92.02
+  description: Immune effector cell-associated neurotoxicity syndrome, grade 2
+- id: t_G92_03
+  type: terminal
+  code: G92.03
+  description: Immune effector cell-associated neurotoxicity syndrome, grade 3
+- id: t_G92_04
+  type: terminal
+  code: G92.04
+  description: Immune effector cell-associated neurotoxicity syndrome, grade 4
+- id: t_G92_05
+  type: terminal
+  code: G92.05
+  description: Immune effector cell-associated neurotoxicity syndrome, grade 5
+- id: t_G92_8
+  type: terminal
+  code: G92.8
+  description: Other toxic encephalopathy
+- id: t_G92_9
+  type: terminal
+  code: G92.9
+  description: Unspecified toxic encephalopathy

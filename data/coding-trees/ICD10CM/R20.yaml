@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R20
+  title: Disturbances of skin sensation
+  description: Guided coding for disturbances of skin sensation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R20
+nodes:
+- id: q_R20
+  type: question
+  question: 'Select the specific type of disturbances of skin sensation:'
+  answers:
+  - text: Anesthesia of skin
+    code: anesthesia_of_skin
+    next: t_R20_0
+  - text: Hypoesthesia of skin
+    code: hypoesthesia_of_skin
+    next: t_R20_1
+  - text: Paresthesia of skin
+    code: paresthesia_of_skin
+    next: t_R20_2
+  - text: Hyperesthesia
+    code: hyperesthesia
+    next: t_R20_3
+  - text: Other disturbances of skin sensation
+    code: other_disturbances_of_skin_sen
+    next: t_R20_8
+  - text: Unspecified disturbances of skin sensation
+    code: unspecified_disturbances_of_sk
+    next: t_R20_9
+- id: t_R20_0
+  type: terminal
+  code: R20.0
+  description: Anesthesia of skin
+- id: t_R20_1
+  type: terminal
+  code: R20.1
+  description: Hypoesthesia of skin
+- id: t_R20_2
+  type: terminal
+  code: R20.2
+  description: Paresthesia of skin
+- id: t_R20_3
+  type: terminal
+  code: R20.3
+  description: Hyperesthesia
+- id: t_R20_8
+  type: terminal
+  code: R20.8
+  description: Other disturbances of skin sensation
+- id: t_R20_9
+  type: terminal
+  code: R20.9
+  description: Unspecified disturbances of skin sensation

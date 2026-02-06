@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z11
+  title: Encounter for screening for infectious and parasitic diseases
+  description: Guided coding for encounter for screening for infectious and parasitic diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z11
+nodes:
+- id: q_Z11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: intestinal infectious diseases
+    code: intestinal_infectious_diseases
+    next: t_Z11_0
+  - text: respiratory tuberculosis
+    code: respiratory_tuberculosis
+    next: t_Z11_1
+  - text: other bacterial diseases
+    code: other_bacterial_diseases
+    next: t_Z11_2
+  - text: infections with a predominantly sexual mode of transmission
+    code: infections_with_a_predominantl
+    next: t_Z11_3
+  - text: human immunodeficiency virus [HIV]
+    code: human_immunodeficiency_virus_h
+    next: t_Z11_4
+  - text: other viral diseases
+    code: other_viral_diseases
+    next: q_Z11_5
+  - text: other protozoal diseases and helminthiases
+    code: other_protozoal_diseases_and_h
+    next: t_Z11_6
+  - text: testing for latent tuberculosis infection
+    code: testing_for_latent_tuberculosi
+    next: t_Z11_7
+  - text: other infectious and parasitic diseases
+    code: other_infectious_and_parasitic
+    next: t_Z11_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z11_9
+- id: q_Z11_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: human papillomavirus (HPV)
+    code: human_papillomavirus_hpv
+    next: t_Z11_51
+  - text: COVID-19
+    code: covid_19
+    next: t_Z11_52
+  - text: Encounter for screening for other viral diseases
+    code: encounter_for_screening_for_ot
+    next: t_Z11_59
+- id: t_Z11_0
+  type: terminal
+  code: Z11.0
+  description: Encounter for screening for intestinal infectious diseases
+- id: t_Z11_1
+  type: terminal
+  code: Z11.1
+  description: Encounter for screening for respiratory tuberculosis
+- id: t_Z11_2
+  type: terminal
+  code: Z11.2
+  description: Encounter for screening for other bacterial diseases
+- id: t_Z11_3
+  type: terminal
+  code: Z11.3
+  description: Encounter for screening for infections with a predominantly sexual mode of transmission
+- id: t_Z11_4
+  type: terminal
+  code: Z11.4
+  description: Encounter for screening for human immunodeficiency virus [HIV]
+- id: t_Z11_51
+  type: terminal
+  code: Z11.51
+  description: Encounter for screening for human papillomavirus (HPV)
+- id: t_Z11_52
+  type: terminal
+  code: Z11.52
+  description: Encounter for screening for COVID-19
+- id: t_Z11_59
+  type: terminal
+  code: Z11.59
+  description: Encounter for screening for other viral diseases
+- id: t_Z11_6
+  type: terminal
+  code: Z11.6
+  description: Encounter for screening for other protozoal diseases and helminthiases
+- id: t_Z11_7
+  type: terminal
+  code: Z11.7
+  description: Encounter for testing for latent tuberculosis infection
+- id: t_Z11_8
+  type: terminal
+  code: Z11.8
+  description: Encounter for screening for other infectious and parasitic diseases
+- id: t_Z11_9
+  type: terminal
+  code: Z11.9
+  description: Encounter for screening for infectious and parasitic diseases, unspecified

@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J93
+  title: Pneumothorax and air leak
+  description: Guided coding for pneumothorax and air leak
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J93
+nodes:
+- id: q_J93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Spontaneous tension pneumothorax
+    code: spontaneous_tension_pneumothor
+    next: t_J93_0
+  - text: Other spontaneous pneumothorax
+    code: other_spontaneous_pneumothorax
+    next: q_J93_1
+  - text: Other pneumothorax and air leak
+    code: other_pneumothorax_and_air_lea
+    next: q_J93_8
+  - text: Pneumothorax, unspecified
+    code: pneumothorax_unspecified
+    next: t_J93_9
+- id: q_J93_1
+  type: question
+  question: 'Select the specific type of other spontaneous pneumothorax:'
+  answers:
+  - text: Primary spontaneous pneumothorax
+    code: primary_spontaneous_pneumothor
+    next: t_J93_11
+  - text: Secondary spontaneous pneumothorax
+    code: secondary_spontaneous_pneumoth
+    next: t_J93_12
+- id: q_J93_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic pneumothorax
+    code: chronic_pneumothorax
+    next: t_J93_81
+  - text: air leak
+    code: air_leak
+    next: t_J93_82
+  - text: Other pneumothorax
+    code: other_pneumothorax
+    next: t_J93_83
+- id: t_J93_0
+  type: terminal
+  code: J93.0
+  description: Spontaneous tension pneumothorax
+- id: t_J93_11
+  type: terminal
+  code: J93.11
+  description: Primary spontaneous pneumothorax
+- id: t_J93_12
+  type: terminal
+  code: J93.12
+  description: Secondary spontaneous pneumothorax
+- id: t_J93_81
+  type: terminal
+  code: J93.81
+  description: Chronic pneumothorax
+- id: t_J93_82
+  type: terminal
+  code: J93.82
+  description: Other air leak
+- id: t_J93_83
+  type: terminal
+  code: J93.83
+  description: Other pneumothorax
+- id: t_J93_9
+  type: terminal
+  code: J93.9
+  description: Pneumothorax, unspecified

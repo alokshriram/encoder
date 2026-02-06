@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K50
+  title: Crohn's disease [regional enteritis]
+  description: Guided coding for crohn's disease [regional enteritis]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K50
+nodes:
+- id: q_K50
+  type: question
+  question: 'Select the specific type of crohn''s disease [regional enteritis]:'
+  answers:
+  - text: of small intestine
+    code: of_small_intestine
+    next: q_K50_0
+  - text: of large intestine
+    code: of_large_intestine
+    next: q_K50_1
+  - text: of both small and large intestine
+    code: of_both_small_and_large_intest
+    next: q_K50_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: q_K50_9
+- id: q_K50_01
+  type: question
+  question: 'Select the specific type of crohn''s disease of small intestine with complications:'
+  answers:
+  - text: rectal bleeding
+    code: rectal_bleeding
+    next: t_K50_011
+  - text: intestinal obstruction
+    code: intestinal_obstruction
+    next: t_K50_012
+  - text: fistula
+    code: fistula
+    next: t_K50_013
+  - text: abscess
+    code: abscess
+    next: t_K50_014
+  - text: other complication
+    code: other_complication
+    next: t_K50_018
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_K50_019
+- id: q_K50_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without complications
+    code: without_complications
+    next: t_K50_00
+  - text: with complications
+    code: with_complications
+    next: q_K50_01
+- id: q_K50_11
+  type: question
+  question: 'Select the specific type of crohn''s disease of large intestine with complications:'
+  answers:
+  - text: rectal bleeding
+    code: rectal_bleeding
+    next: t_K50_111
+  - text: intestinal obstruction
+    code: intestinal_obstruction
+    next: t_K50_112
+  - text: fistula
+    code: fistula
+    next: t_K50_113
+  - text: abscess
+    code: abscess
+    next: t_K50_114
+  - text: other complication
+    code: other_complication
+    next: t_K50_118
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_K50_119
+- id: q_K50_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without complications
+    code: without_complications
+    next: t_K50_10
+  - text: with complications
+    code: with_complications
+    next: q_K50_11
+- id: q_K50_81
+  type: question
+  question: 'Select the specific type of crohn''s disease of both small and large intestine with complications:'
+  answers:
+  - text: rectal bleeding
+    code: rectal_bleeding
+    next: t_K50_811
+  - text: intestinal obstruction
+    code: intestinal_obstruction
+    next: t_K50_812
+  - text: fistula
+    code: fistula
+    next: t_K50_813
+  - text: abscess
+    code: abscess
+    next: t_K50_814
+  - text: other complication
+    code: other_complication
+    next: t_K50_818
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_K50_819
+- id: q_K50_8
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without complications
+    code: without_complications
+    next: t_K50_80
+  - text: with complications
+    code: with_complications
+    next: q_K50_81
+- id: q_K50_91
+  type: question
+  question: 'Select the specific type of crohn''s disease, unspecified, with complications:'
+  answers:
+  - text: rectal bleeding
+    code: rectal_bleeding
+    next: t_K50_911
+  - text: intestinal obstruction
+    code: intestinal_obstruction
+    next: t_K50_912
+  - text: fistula
+    code: fistula
+    next: t_K50_913
+  - text: abscess
+    code: abscess
+    next: t_K50_914
+  - text: other complication
+    code: other_complication
+    next: t_K50_918
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_K50_919
+- id: q_K50_9
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without complications
+    code: without_complications
+    next: t_K50_90
+  - text: with complications
+    code: with_complications
+    next: q_K50_91
+- id: t_K50_00
+  type: terminal
+  code: K50.00
+  description: Crohn's disease of small intestine without complications
+- id: t_K50_011
+  type: terminal
+  code: K50.011
+  description: Crohn's disease of small intestine with rectal bleeding
+- id: t_K50_012
+  type: terminal
+  code: K50.012
+  description: Crohn's disease of small intestine with intestinal obstruction
+- id: t_K50_013
+  type: terminal
+  code: K50.013
+  description: Crohn's disease of small intestine with fistula
+- id: t_K50_014
+  type: terminal
+  code: K50.014
+  description: Crohn's disease of small intestine with abscess
+- id: t_K50_018
+  type: terminal
+  code: K50.018
+  description: Crohn's disease of small intestine with other complication
+- id: t_K50_019
+  type: terminal
+  code: K50.019
+  description: Crohn's disease of small intestine with unspecified complications
+- id: t_K50_10
+  type: terminal
+  code: K50.10
+  description: Crohn's disease of large intestine without complications
+- id: t_K50_111
+  type: terminal
+  code: K50.111
+  description: Crohn's disease of large intestine with rectal bleeding
+- id: t_K50_112
+  type: terminal
+  code: K50.112
+  description: Crohn's disease of large intestine with intestinal obstruction
+- id: t_K50_113
+  type: terminal
+  code: K50.113
+  description: Crohn's disease of large intestine with fistula
+- id: t_K50_114
+  type: terminal
+  code: K50.114
+  description: Crohn's disease of large intestine with abscess
+- id: t_K50_118
+  type: terminal
+  code: K50.118
+  description: Crohn's disease of large intestine with other complication
+- id: t_K50_119
+  type: terminal
+  code: K50.119
+  description: Crohn's disease of large intestine with unspecified complications
+- id: t_K50_80
+  type: terminal
+  code: K50.80
+  description: Crohn's disease of both small and large intestine without complications
+- id: t_K50_811
+  type: terminal
+  code: K50.811
+  description: Crohn's disease of both small and large intestine with rectal bleeding
+- id: t_K50_812
+  type: terminal
+  code: K50.812
+  description: Crohn's disease of both small and large intestine with intestinal obstruction
+- id: t_K50_813
+  type: terminal
+  code: K50.813
+  description: Crohn's disease of both small and large intestine with fistula
+- id: t_K50_814
+  type: terminal
+  code: K50.814
+  description: Crohn's disease of both small and large intestine with abscess
+- id: t_K50_818
+  type: terminal
+  code: K50.818
+  description: Crohn's disease of both small and large intestine with other complication
+- id: t_K50_819
+  type: terminal
+  code: K50.819
+  description: Crohn's disease of both small and large intestine with unspecified complications
+- id: t_K50_90
+  type: terminal
+  code: K50.90
+  description: Crohn's disease, unspecified, without complications
+- id: t_K50_911
+  type: terminal
+  code: K50.911
+  description: Crohn's disease, unspecified, with rectal bleeding
+- id: t_K50_912
+  type: terminal
+  code: K50.912
+  description: Crohn's disease, unspecified, with intestinal obstruction
+- id: t_K50_913
+  type: terminal
+  code: K50.913
+  description: Crohn's disease, unspecified, with fistula
+- id: t_K50_914
+  type: terminal
+  code: K50.914
+  description: Crohn's disease, unspecified, with abscess
+- id: t_K50_918
+  type: terminal
+  code: K50.918
+  description: Crohn's disease, unspecified, with other complication
+- id: t_K50_919
+  type: terminal
+  code: K50.919
+  description: Crohn's disease, unspecified, with unspecified complications

@@ -1,0 +1,946 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M06
+  title: Other rheumatoid arthritis
+  description: Guided coding for other rheumatoid arthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M06
+nodes:
+- id: q_M06
+  type: question
+  question: 'Select the specific type of other rheumatoid arthritis:'
+  answers:
+  - text: Rheumatoid arthritis without rheumatoid factor
+    code: rheumatoid_arthritis_without_r
+    next: q_M06_0
+  - text: Adult-onset Still's disease
+    code: adult_onset_still_s_disease
+    next: t_M06_1
+  - text: Rheumatoid bursitis
+    code: rheumatoid_bursitis
+    next: q_M06_2
+  - text: Rheumatoid nodule
+    code: rheumatoid_nodule
+    next: q_M06_3
+  - text: Inflammatory polyarthropathy
+    code: inflammatory_polyarthropathy
+    next: t_M06_4
+  - text: specified rheumatoid arthritis
+    code: specified_rheumatoid_arthritis
+    next: q_M06_8
+  - text: Rheumatoid arthritis, unspecified
+    code: rheumatoid_arthritis_unspecifi
+    next: t_M06_9
+- id: q_M06_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M06_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M06_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M06_019
+- id: q_M06_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M06_021
+  - text: left elbow
+    code: left_elbow
+    next: t_M06_022
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M06_029
+- id: q_M06_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M06_031
+  - text: left wrist
+    code: left_wrist
+    next: t_M06_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M06_039
+- id: q_M06_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M06_041
+  - text: left hand
+    code: left_hand
+    next: t_M06_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M06_049
+- id: q_M06_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M06_051
+  - text: left hip
+    code: left_hip
+    next: t_M06_052
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M06_059
+- id: q_M06_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M06_061
+  - text: left knee
+    code: left_knee
+    next: t_M06_062
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M06_069
+- id: q_M06_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M06_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M06_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M06_079
+- id: q_M06_0
+  type: question
+  question: 'Select the specific type of rheumatoid arthritis without rheumatoid factor:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M06_00
+  - text: shoulder
+    code: shoulder
+    next: q_M06_01
+  - text: elbow
+    code: elbow
+    next: q_M06_02
+  - text: wrist
+    code: wrist
+    next: q_M06_03
+  - text: hand
+    code: hand
+    next: q_M06_04
+  - text: hip
+    code: hip
+    next: q_M06_05
+  - text: knee
+    code: knee
+    next: q_M06_06
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M06_07
+  - text: vertebrae
+    code: vertebrae
+    next: t_M06_08
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M06_09
+  - text: other specified site
+    code: other_specified_site
+    next: t_M06_0A
+- id: q_M06_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M06_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M06_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M06_219
+- id: q_M06_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M06_221
+  - text: left elbow
+    code: left_elbow
+    next: t_M06_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M06_229
+- id: q_M06_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M06_231
+  - text: left wrist
+    code: left_wrist
+    next: t_M06_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M06_239
+- id: q_M06_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M06_241
+  - text: left hand
+    code: left_hand
+    next: t_M06_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M06_249
+- id: q_M06_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M06_251
+  - text: left hip
+    code: left_hip
+    next: t_M06_252
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M06_259
+- id: q_M06_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M06_261
+  - text: left knee
+    code: left_knee
+    next: t_M06_262
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M06_269
+- id: q_M06_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M06_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M06_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M06_279
+- id: q_M06_2
+  type: question
+  question: 'Select the specific type of rheumatoid bursitis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M06_20
+  - text: shoulder
+    code: shoulder
+    next: q_M06_21
+  - text: elbow
+    code: elbow
+    next: q_M06_22
+  - text: wrist
+    code: wrist
+    next: q_M06_23
+  - text: hand
+    code: hand
+    next: q_M06_24
+  - text: hip
+    code: hip
+    next: q_M06_25
+  - text: knee
+    code: knee
+    next: q_M06_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M06_27
+  - text: vertebrae
+    code: vertebrae
+    next: t_M06_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M06_29
+- id: q_M06_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M06_311
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M06_312
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M06_319
+- id: q_M06_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M06_321
+  - text: left elbow
+    code: left_elbow
+    next: t_M06_322
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M06_329
+- id: q_M06_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M06_331
+  - text: left wrist
+    code: left_wrist
+    next: t_M06_332
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M06_339
+- id: q_M06_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M06_341
+  - text: left hand
+    code: left_hand
+    next: t_M06_342
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M06_349
+- id: q_M06_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M06_351
+  - text: left hip
+    code: left_hip
+    next: t_M06_352
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M06_359
+- id: q_M06_36
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M06_361
+  - text: left knee
+    code: left_knee
+    next: t_M06_362
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M06_369
+- id: q_M06_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M06_371
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M06_372
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M06_379
+- id: q_M06_3
+  type: question
+  question: 'Select the specific type of rheumatoid nodule:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M06_30
+  - text: shoulder
+    code: shoulder
+    next: q_M06_31
+  - text: elbow
+    code: elbow
+    next: q_M06_32
+  - text: wrist
+    code: wrist
+    next: q_M06_33
+  - text: hand
+    code: hand
+    next: q_M06_34
+  - text: hip
+    code: hip
+    next: q_M06_35
+  - text: knee
+    code: knee
+    next: q_M06_36
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M06_37
+  - text: vertebrae
+    code: vertebrae
+    next: t_M06_38
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M06_39
+- id: q_M06_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M06_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M06_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M06_819
+- id: q_M06_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M06_821
+  - text: left elbow
+    code: left_elbow
+    next: t_M06_822
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M06_829
+- id: q_M06_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M06_831
+  - text: left wrist
+    code: left_wrist
+    next: t_M06_832
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M06_839
+- id: q_M06_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M06_841
+  - text: left hand
+    code: left_hand
+    next: t_M06_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M06_849
+- id: q_M06_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M06_851
+  - text: left hip
+    code: left_hip
+    next: t_M06_852
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M06_859
+- id: q_M06_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M06_861
+  - text: left knee
+    code: left_knee
+    next: t_M06_862
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M06_869
+- id: q_M06_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M06_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M06_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M06_879
+- id: q_M06_8
+  type: question
+  question: 'Select the specific type of other specified rheumatoid arthritis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M06_80
+  - text: shoulder
+    code: shoulder
+    next: q_M06_81
+  - text: elbow
+    code: elbow
+    next: q_M06_82
+  - text: wrist
+    code: wrist
+    next: q_M06_83
+  - text: hand
+    code: hand
+    next: q_M06_84
+  - text: hip
+    code: hip
+    next: q_M06_85
+  - text: knee
+    code: knee
+    next: q_M06_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M06_87
+  - text: vertebrae
+    code: vertebrae
+    next: t_M06_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M06_89
+  - text: other specified site
+    code: other_specified_site
+    next: t_M06_8A
+- id: t_M06_00
+  type: terminal
+  code: M06.00
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified site
+- id: t_M06_011
+  type: terminal
+  code: M06.011
+  description: Rheumatoid arthritis without rheumatoid factor, right shoulder
+- id: t_M06_012
+  type: terminal
+  code: M06.012
+  description: Rheumatoid arthritis without rheumatoid factor, left shoulder
+- id: t_M06_019
+  type: terminal
+  code: M06.019
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified shoulder
+- id: t_M06_021
+  type: terminal
+  code: M06.021
+  description: Rheumatoid arthritis without rheumatoid factor, right elbow
+- id: t_M06_022
+  type: terminal
+  code: M06.022
+  description: Rheumatoid arthritis without rheumatoid factor, left elbow
+- id: t_M06_029
+  type: terminal
+  code: M06.029
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified elbow
+- id: t_M06_031
+  type: terminal
+  code: M06.031
+  description: Rheumatoid arthritis without rheumatoid factor, right wrist
+- id: t_M06_032
+  type: terminal
+  code: M06.032
+  description: Rheumatoid arthritis without rheumatoid factor, left wrist
+- id: t_M06_039
+  type: terminal
+  code: M06.039
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified wrist
+- id: t_M06_041
+  type: terminal
+  code: M06.041
+  description: Rheumatoid arthritis without rheumatoid factor, right hand
+- id: t_M06_042
+  type: terminal
+  code: M06.042
+  description: Rheumatoid arthritis without rheumatoid factor, left hand
+- id: t_M06_049
+  type: terminal
+  code: M06.049
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified hand
+- id: t_M06_051
+  type: terminal
+  code: M06.051
+  description: Rheumatoid arthritis without rheumatoid factor, right hip
+- id: t_M06_052
+  type: terminal
+  code: M06.052
+  description: Rheumatoid arthritis without rheumatoid factor, left hip
+- id: t_M06_059
+  type: terminal
+  code: M06.059
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified hip
+- id: t_M06_061
+  type: terminal
+  code: M06.061
+  description: Rheumatoid arthritis without rheumatoid factor, right knee
+- id: t_M06_062
+  type: terminal
+  code: M06.062
+  description: Rheumatoid arthritis without rheumatoid factor, left knee
+- id: t_M06_069
+  type: terminal
+  code: M06.069
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified knee
+- id: t_M06_071
+  type: terminal
+  code: M06.071
+  description: Rheumatoid arthritis without rheumatoid factor, right ankle and foot
+- id: t_M06_072
+  type: terminal
+  code: M06.072
+  description: Rheumatoid arthritis without rheumatoid factor, left ankle and foot
+- id: t_M06_079
+  type: terminal
+  code: M06.079
+  description: Rheumatoid arthritis without rheumatoid factor, unspecified ankle and foot
+- id: t_M06_08
+  type: terminal
+  code: M06.08
+  description: Rheumatoid arthritis without rheumatoid factor, vertebrae
+- id: t_M06_09
+  type: terminal
+  code: M06.09
+  description: Rheumatoid arthritis without rheumatoid factor, multiple sites
+- id: t_M06_0A
+  type: terminal
+  code: M06.0A
+  description: Rheumatoid arthritis without rheumatoid factor, other specified site
+- id: t_M06_1
+  type: terminal
+  code: M06.1
+  description: Adult-onset Still's disease
+- id: t_M06_20
+  type: terminal
+  code: M06.20
+  description: Rheumatoid bursitis, unspecified site
+- id: t_M06_211
+  type: terminal
+  code: M06.211
+  description: Rheumatoid bursitis, right shoulder
+- id: t_M06_212
+  type: terminal
+  code: M06.212
+  description: Rheumatoid bursitis, left shoulder
+- id: t_M06_219
+  type: terminal
+  code: M06.219
+  description: Rheumatoid bursitis, unspecified shoulder
+- id: t_M06_221
+  type: terminal
+  code: M06.221
+  description: Rheumatoid bursitis, right elbow
+- id: t_M06_222
+  type: terminal
+  code: M06.222
+  description: Rheumatoid bursitis, left elbow
+- id: t_M06_229
+  type: terminal
+  code: M06.229
+  description: Rheumatoid bursitis, unspecified elbow
+- id: t_M06_231
+  type: terminal
+  code: M06.231
+  description: Rheumatoid bursitis, right wrist
+- id: t_M06_232
+  type: terminal
+  code: M06.232
+  description: Rheumatoid bursitis, left wrist
+- id: t_M06_239
+  type: terminal
+  code: M06.239
+  description: Rheumatoid bursitis, unspecified wrist
+- id: t_M06_241
+  type: terminal
+  code: M06.241
+  description: Rheumatoid bursitis, right hand
+- id: t_M06_242
+  type: terminal
+  code: M06.242
+  description: Rheumatoid bursitis, left hand
+- id: t_M06_249
+  type: terminal
+  code: M06.249
+  description: Rheumatoid bursitis, unspecified hand
+- id: t_M06_251
+  type: terminal
+  code: M06.251
+  description: Rheumatoid bursitis, right hip
+- id: t_M06_252
+  type: terminal
+  code: M06.252
+  description: Rheumatoid bursitis, left hip
+- id: t_M06_259
+  type: terminal
+  code: M06.259
+  description: Rheumatoid bursitis, unspecified hip
+- id: t_M06_261
+  type: terminal
+  code: M06.261
+  description: Rheumatoid bursitis, right knee
+- id: t_M06_262
+  type: terminal
+  code: M06.262
+  description: Rheumatoid bursitis, left knee
+- id: t_M06_269
+  type: terminal
+  code: M06.269
+  description: Rheumatoid bursitis, unspecified knee
+- id: t_M06_271
+  type: terminal
+  code: M06.271
+  description: Rheumatoid bursitis, right ankle and foot
+- id: t_M06_272
+  type: terminal
+  code: M06.272
+  description: Rheumatoid bursitis, left ankle and foot
+- id: t_M06_279
+  type: terminal
+  code: M06.279
+  description: Rheumatoid bursitis, unspecified ankle and foot
+- id: t_M06_28
+  type: terminal
+  code: M06.28
+  description: Rheumatoid bursitis, vertebrae
+- id: t_M06_29
+  type: terminal
+  code: M06.29
+  description: Rheumatoid bursitis, multiple sites
+- id: t_M06_30
+  type: terminal
+  code: M06.30
+  description: Rheumatoid nodule, unspecified site
+- id: t_M06_311
+  type: terminal
+  code: M06.311
+  description: Rheumatoid nodule, right shoulder
+- id: t_M06_312
+  type: terminal
+  code: M06.312
+  description: Rheumatoid nodule, left shoulder
+- id: t_M06_319
+  type: terminal
+  code: M06.319
+  description: Rheumatoid nodule, unspecified shoulder
+- id: t_M06_321
+  type: terminal
+  code: M06.321
+  description: Rheumatoid nodule, right elbow
+- id: t_M06_322
+  type: terminal
+  code: M06.322
+  description: Rheumatoid nodule, left elbow
+- id: t_M06_329
+  type: terminal
+  code: M06.329
+  description: Rheumatoid nodule, unspecified elbow
+- id: t_M06_331
+  type: terminal
+  code: M06.331
+  description: Rheumatoid nodule, right wrist
+- id: t_M06_332
+  type: terminal
+  code: M06.332
+  description: Rheumatoid nodule, left wrist
+- id: t_M06_339
+  type: terminal
+  code: M06.339
+  description: Rheumatoid nodule, unspecified wrist
+- id: t_M06_341
+  type: terminal
+  code: M06.341
+  description: Rheumatoid nodule, right hand
+- id: t_M06_342
+  type: terminal
+  code: M06.342
+  description: Rheumatoid nodule, left hand
+- id: t_M06_349
+  type: terminal
+  code: M06.349
+  description: Rheumatoid nodule, unspecified hand
+- id: t_M06_351
+  type: terminal
+  code: M06.351
+  description: Rheumatoid nodule, right hip
+- id: t_M06_352
+  type: terminal
+  code: M06.352
+  description: Rheumatoid nodule, left hip
+- id: t_M06_359
+  type: terminal
+  code: M06.359
+  description: Rheumatoid nodule, unspecified hip
+- id: t_M06_361
+  type: terminal
+  code: M06.361
+  description: Rheumatoid nodule, right knee
+- id: t_M06_362
+  type: terminal
+  code: M06.362
+  description: Rheumatoid nodule, left knee
+- id: t_M06_369
+  type: terminal
+  code: M06.369
+  description: Rheumatoid nodule, unspecified knee
+- id: t_M06_371
+  type: terminal
+  code: M06.371
+  description: Rheumatoid nodule, right ankle and foot
+- id: t_M06_372
+  type: terminal
+  code: M06.372
+  description: Rheumatoid nodule, left ankle and foot
+- id: t_M06_379
+  type: terminal
+  code: M06.379
+  description: Rheumatoid nodule, unspecified ankle and foot
+- id: t_M06_38
+  type: terminal
+  code: M06.38
+  description: Rheumatoid nodule, vertebrae
+- id: t_M06_39
+  type: terminal
+  code: M06.39
+  description: Rheumatoid nodule, multiple sites
+- id: t_M06_4
+  type: terminal
+  code: M06.4
+  description: Inflammatory polyarthropathy
+- id: t_M06_80
+  type: terminal
+  code: M06.80
+  description: Other specified rheumatoid arthritis, unspecified site
+- id: t_M06_811
+  type: terminal
+  code: M06.811
+  description: Other specified rheumatoid arthritis, right shoulder
+- id: t_M06_812
+  type: terminal
+  code: M06.812
+  description: Other specified rheumatoid arthritis, left shoulder
+- id: t_M06_819
+  type: terminal
+  code: M06.819
+  description: Other specified rheumatoid arthritis, unspecified shoulder
+- id: t_M06_821
+  type: terminal
+  code: M06.821
+  description: Other specified rheumatoid arthritis, right elbow
+- id: t_M06_822
+  type: terminal
+  code: M06.822
+  description: Other specified rheumatoid arthritis, left elbow
+- id: t_M06_829
+  type: terminal
+  code: M06.829
+  description: Other specified rheumatoid arthritis, unspecified elbow
+- id: t_M06_831
+  type: terminal
+  code: M06.831
+  description: Other specified rheumatoid arthritis, right wrist
+- id: t_M06_832
+  type: terminal
+  code: M06.832
+  description: Other specified rheumatoid arthritis, left wrist
+- id: t_M06_839
+  type: terminal
+  code: M06.839
+  description: Other specified rheumatoid arthritis, unspecified wrist
+- id: t_M06_841
+  type: terminal
+  code: M06.841
+  description: Other specified rheumatoid arthritis, right hand
+- id: t_M06_842
+  type: terminal
+  code: M06.842
+  description: Other specified rheumatoid arthritis, left hand
+- id: t_M06_849
+  type: terminal
+  code: M06.849
+  description: Other specified rheumatoid arthritis, unspecified hand
+- id: t_M06_851
+  type: terminal
+  code: M06.851
+  description: Other specified rheumatoid arthritis, right hip
+- id: t_M06_852
+  type: terminal
+  code: M06.852
+  description: Other specified rheumatoid arthritis, left hip
+- id: t_M06_859
+  type: terminal
+  code: M06.859
+  description: Other specified rheumatoid arthritis, unspecified hip
+- id: t_M06_861
+  type: terminal
+  code: M06.861
+  description: Other specified rheumatoid arthritis, right knee
+- id: t_M06_862
+  type: terminal
+  code: M06.862
+  description: Other specified rheumatoid arthritis, left knee
+- id: t_M06_869
+  type: terminal
+  code: M06.869
+  description: Other specified rheumatoid arthritis, unspecified knee
+- id: t_M06_871
+  type: terminal
+  code: M06.871
+  description: Other specified rheumatoid arthritis, right ankle and foot
+- id: t_M06_872
+  type: terminal
+  code: M06.872
+  description: Other specified rheumatoid arthritis, left ankle and foot
+- id: t_M06_879
+  type: terminal
+  code: M06.879
+  description: Other specified rheumatoid arthritis, unspecified ankle and foot
+- id: t_M06_88
+  type: terminal
+  code: M06.88
+  description: Other specified rheumatoid arthritis, vertebrae
+- id: t_M06_89
+  type: terminal
+  code: M06.89
+  description: Other specified rheumatoid arthritis, multiple sites
+- id: t_M06_8A
+  type: terminal
+  code: M06.8A
+  description: Other specified rheumatoid arthritis, other specified site
+- id: t_M06_9
+  type: terminal
+  code: M06.9
+  description: Rheumatoid arthritis, unspecified

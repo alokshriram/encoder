@@ -1,0 +1,240 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F01
+  title: Vascular dementia
+  description: Guided coding for vascular dementia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F01
+nodes:
+- id: q_F01
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified severity
+    code: unspecified_severity
+    next: q_F01_5
+  - text: mild
+    code: mild
+    next: q_F01_A
+  - text: moderate
+    code: moderate
+    next: q_F01_B
+  - text: severe
+    code: severe
+    next: q_F01_C
+- id: q_F01_51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F01_511
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F01_518
+- id: q_F01_5
+  type: question
+  question: 'Select the specific type of vascular dementia, unspecified severity:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F01_50
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F01_51
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F01_52
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F01_53
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F01_54
+- id: q_F01_A1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F01_A11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F01_A18
+- id: q_F01_A
+  type: question
+  question: 'Select the specific type of vascular dementia, mild:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F01_A0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F01_A1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F01_A2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F01_A3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F01_A4
+- id: q_F01_B1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F01_B11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F01_B18
+- id: q_F01_B
+  type: question
+  question: 'Select the specific type of vascular dementia, moderate:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F01_B0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F01_B1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F01_B2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F01_B3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F01_B4
+- id: q_F01_C1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F01_C11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F01_C18
+- id: q_F01_C
+  type: question
+  question: 'Select the specific type of vascular dementia, severe:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F01_C0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F01_C1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F01_C2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F01_C3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F01_C4
+- id: t_F01_50
+  type: terminal
+  code: F01.50
+  description: Vascular dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance,
+    and anxiety
+- id: t_F01_511
+  type: terminal
+  code: F01.511
+  description: Vascular dementia, unspecified severity, with agitation
+- id: t_F01_518
+  type: terminal
+  code: F01.518
+  description: Vascular dementia, unspecified severity, with other behavioral disturbance
+- id: t_F01_52
+  type: terminal
+  code: F01.52
+  description: Vascular dementia, unspecified severity, with psychotic disturbance
+- id: t_F01_53
+  type: terminal
+  code: F01.53
+  description: Vascular dementia, unspecified severity, with mood disturbance
+- id: t_F01_54
+  type: terminal
+  code: F01.54
+  description: Vascular dementia, unspecified severity, with anxiety
+- id: t_F01_A0
+  type: terminal
+  code: F01.A0
+  description: Vascular dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+- id: t_F01_A11
+  type: terminal
+  code: F01.A11
+  description: Vascular dementia, mild, with agitation
+- id: t_F01_A18
+  type: terminal
+  code: F01.A18
+  description: Vascular dementia, mild, with other behavioral disturbance
+- id: t_F01_A2
+  type: terminal
+  code: F01.A2
+  description: Vascular dementia, mild, with psychotic disturbance
+- id: t_F01_A3
+  type: terminal
+  code: F01.A3
+  description: Vascular dementia, mild, with mood disturbance
+- id: t_F01_A4
+  type: terminal
+  code: F01.A4
+  description: Vascular dementia, mild, with anxiety
+- id: t_F01_B0
+  type: terminal
+  code: F01.B0
+  description: Vascular dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+- id: t_F01_B11
+  type: terminal
+  code: F01.B11
+  description: Vascular dementia, moderate, with agitation
+- id: t_F01_B18
+  type: terminal
+  code: F01.B18
+  description: Vascular dementia, moderate, with other behavioral disturbance
+- id: t_F01_B2
+  type: terminal
+  code: F01.B2
+  description: Vascular dementia, moderate, with psychotic disturbance
+- id: t_F01_B3
+  type: terminal
+  code: F01.B3
+  description: Vascular dementia, moderate, with mood disturbance
+- id: t_F01_B4
+  type: terminal
+  code: F01.B4
+  description: Vascular dementia, moderate, with anxiety
+- id: t_F01_C0
+  type: terminal
+  code: F01.C0
+  description: Vascular dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+- id: t_F01_C11
+  type: terminal
+  code: F01.C11
+  description: Vascular dementia, severe, with agitation
+- id: t_F01_C18
+  type: terminal
+  code: F01.C18
+  description: Vascular dementia, severe, with other behavioral disturbance
+- id: t_F01_C2
+  type: terminal
+  code: F01.C2
+  description: Vascular dementia, severe, with psychotic disturbance
+- id: t_F01_C3
+  type: terminal
+  code: F01.C3
+  description: Vascular dementia, severe, with mood disturbance
+- id: t_F01_C4
+  type: terminal
+  code: F01.C4
+  description: Vascular dementia, severe, with anxiety

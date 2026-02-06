@@ -1,0 +1,37 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D76
+  title: Other specified diseases with participation of lymphoreticular and reticulohistiocytic tissue
+  description: Guided coding for other specified diseases with participation of lymphoreticular and reticulohistiocytic tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D76
+nodes:
+- id: q_D76
+  type: question
+  question: 'Select the specific type of other specified diseases with participation of lymphoreticular and reticulohistiocytic
+    tissue:'
+  answers:
+  - text: Hemophagocytic lymphohistiocytosis
+    code: hemophagocytic_lymphohistiocyt
+    next: t_D76_1
+  - text: Hemophagocytic syndrome, infection-associated
+    code: hemophagocytic_syndrome_infect
+    next: t_D76_2
+  - text: histiocytosis syndromes
+    code: histiocytosis_syndromes
+    next: t_D76_3
+- id: t_D76_1
+  type: terminal
+  code: D76.1
+  description: Hemophagocytic lymphohistiocytosis
+- id: t_D76_2
+  type: terminal
+  code: D76.2
+  description: Hemophagocytic syndrome, infection-associated
+- id: t_D76_3
+  type: terminal
+  code: D76.3
+  description: Other histiocytosis syndromes

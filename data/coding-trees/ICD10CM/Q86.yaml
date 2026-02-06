@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q86
+  title: Congenital malformation syndromes due to known exogenous causes, not elsewhere classified
+  description: Guided coding for congenital malformation syndromes due to known exogenous causes, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q86
+nodes:
+- id: q_Q86
+  type: question
+  question: 'Select the specific type of congenital malformation syndromes due to known exogenous causes, not elsewhere classified:'
+  answers:
+  - text: Fetal alcohol syndrome (dysmorphic)
+    code: fetal_alcohol_syndrome_dysmorp
+    next: t_Q86_0
+  - text: Fetal hydantoin syndrome
+    code: fetal_hydantoin_syndrome
+    next: t_Q86_1
+  - text: Dysmorphism due to warfarin
+    code: dysmorphism_due_to_warfarin
+    next: t_Q86_2
+  - text: Other congenital malformation syndromes due to known exogenous causes
+    code: other_congenital_malformation_
+    next: t_Q86_8
+- id: t_Q86_0
+  type: terminal
+  code: Q86.0
+  description: Fetal alcohol syndrome (dysmorphic)
+- id: t_Q86_1
+  type: terminal
+  code: Q86.1
+  description: Fetal hydantoin syndrome
+- id: t_Q86_2
+  type: terminal
+  code: Q86.2
+  description: Dysmorphism due to warfarin
+- id: t_Q86_8
+  type: terminal
+  code: Q86.8
+  description: Other congenital malformation syndromes due to known exogenous causes

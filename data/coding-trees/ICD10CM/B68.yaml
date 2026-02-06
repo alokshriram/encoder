@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B68
+  title: Taeniasis
+  description: Guided coding for taeniasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B68
+nodes:
+- id: q_B68
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Taenia solium taeniasis
+    code: taenia_solium_taeniasis
+    next: t_B68_0
+  - text: Taenia saginata taeniasis
+    code: taenia_saginata_taeniasis
+    next: t_B68_1
+  - text: unspecified
+    code: unspecified
+    next: t_B68_9
+- id: t_B68_0
+  type: terminal
+  code: B68.0
+  description: Taenia solium taeniasis
+- id: t_B68_1
+  type: terminal
+  code: B68.1
+  description: Taenia saginata taeniasis
+- id: t_B68_9
+  type: terminal
+  code: B68.9
+  description: Taeniasis, unspecified

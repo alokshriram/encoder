@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z18
+  title: Retained foreign body fragments
+  description: Guided coding for retained foreign body fragments
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z18
+nodes:
+- id: q_Z18
+  type: question
+  question: 'Select the specific type of retained foreign body fragments:'
+  answers:
+  - text: radioactive fragments
+    code: radioactive_fragments
+    next: q_Z18_0
+  - text: metal fragments
+    code: metal_fragments
+    next: q_Z18_1
+  - text: plastic fragments
+    code: plastic_fragments
+    next: t_Z18_2
+  - text: organic fragments
+    code: organic_fragments
+    next: q_Z18_3
+  - text: Other specified retained foreign body
+    code: other_specified_retained_forei
+    next: q_Z18_8
+  - text: unspecified material
+    code: unspecified_material
+    next: t_Z18_9
+- id: q_Z18_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: depleted uranium fragments
+    code: depleted_uranium_fragments
+    next: t_Z18_01
+  - text: Other retained radioactive fragments
+    code: other_retained_radioactive_fra
+    next: t_Z18_09
+- id: q_Z18_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z18_10
+  - text: magnetic metal fragments
+    code: magnetic_metal_fragments
+    next: t_Z18_11
+  - text: nonmagnetic metal fragments
+    code: nonmagnetic_metal_fragments
+    next: t_Z18_12
+- id: q_Z18_3
+  type: question
+  question: 'Select the specific type of retained organic fragments:'
+  answers:
+  - text: animal quills or spines
+    code: animal_quills_or_spines
+    next: t_Z18_31
+  - text: tooth
+    code: tooth
+    next: t_Z18_32
+  - text: wood fragments
+    code: wood_fragments
+    next: t_Z18_33
+  - text: Other retained organic fragments
+    code: other_retained_organic_fragmen
+    next: t_Z18_39
+- id: q_Z18_8
+  type: question
+  question: 'Select the specific type of other specified retained foreign body:'
+  answers:
+  - text: Retained glass fragments
+    code: retained_glass_fragments
+    next: t_Z18_81
+  - text: Retained stone or crystalline fragments
+    code: retained_stone_or_crystalline_
+    next: t_Z18_83
+  - text: fragments
+    code: fragments
+    next: t_Z18_89
+- id: t_Z18_01
+  type: terminal
+  code: Z18.01
+  description: Retained depleted uranium fragments
+- id: t_Z18_09
+  type: terminal
+  code: Z18.09
+  description: Other retained radioactive fragments
+- id: t_Z18_10
+  type: terminal
+  code: Z18.10
+  description: Retained metal fragments, unspecified
+- id: t_Z18_11
+  type: terminal
+  code: Z18.11
+  description: Retained magnetic metal fragments
+- id: t_Z18_12
+  type: terminal
+  code: Z18.12
+  description: Retained nonmagnetic metal fragments
+- id: t_Z18_2
+  type: terminal
+  code: Z18.2
+  description: Retained plastic fragments
+- id: t_Z18_31
+  type: terminal
+  code: Z18.31
+  description: Retained animal quills or spines
+- id: t_Z18_32
+  type: terminal
+  code: Z18.32
+  description: Retained tooth
+- id: t_Z18_33
+  type: terminal
+  code: Z18.33
+  description: Retained wood fragments
+- id: t_Z18_39
+  type: terminal
+  code: Z18.39
+  description: Other retained organic fragments
+- id: t_Z18_81
+  type: terminal
+  code: Z18.81
+  description: Retained glass fragments
+- id: t_Z18_83
+  type: terminal
+  code: Z18.83
+  description: Retained stone or crystalline fragments
+- id: t_Z18_89
+  type: terminal
+  code: Z18.89
+  description: Other specified retained foreign body fragments
+- id: t_Z18_9
+  type: terminal
+  code: Z18.9
+  description: Retained foreign body fragments, unspecified material

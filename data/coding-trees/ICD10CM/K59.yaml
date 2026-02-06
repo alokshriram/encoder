@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K59
+  title: Other functional intestinal disorders
+  description: Guided coding for other functional intestinal disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K59
+nodes:
+- id: q_K59
+  type: question
+  question: 'Select the specific type of other functional intestinal disorders:'
+  answers:
+  - text: Constipation
+    code: constipation
+    next: q_K59_0
+  - text: Functional diarrhea
+    code: functional_diarrhea
+    next: t_K59_1
+  - text: Neurogenic bowel, not elsewhere classified
+    code: neurogenic_bowel_not_elsewhere
+    next: t_K59_2
+  - text: Megacolon, not elsewhere classified
+    code: megacolon_not_elsewhere_classi
+    next: q_K59_3
+  - text: Anal spasm
+    code: anal_spasm
+    next: t_K59_4
+  - text: specified functional intestinal disorders
+    code: specified_functional_intestina
+    next: q_K59_8
+  - text: Functional intestinal disorder, unspecified
+    code: functional_intestinal_disorder
+    next: t_K59_9
+- id: q_K59_0
+  type: question
+  question: 'Select the specific type of constipation:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K59_00
+  - text: Slow transit constipation
+    code: slow_transit_constipation
+    next: t_K59_01
+  - text: Outlet dysfunction constipation
+    code: outlet_dysfunction_constipatio
+    next: t_K59_02
+  - text: Drug induced constipation
+    code: drug_induced_constipation
+    next: t_K59_03
+  - text: Chronic idiopathic constipation
+    code: chronic_idiopathic_constipatio
+    next: t_K59_04
+  - text: Other constipation
+    code: other_constipation
+    next: t_K59_09
+- id: q_K59_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Toxic megacolon
+    code: toxic_megacolon
+    next: t_K59_31
+  - text: Other megacolon
+    code: other_megacolon
+    next: t_K59_39
+- id: q_K59_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ogilvie syndrome
+    code: ogilvie_syndrome
+    next: t_K59_81
+  - text: Other specified functional intestinal disorders
+    code: other_specified_functional_int
+    next: t_K59_89
+- id: t_K59_00
+  type: terminal
+  code: K59.00
+  description: Constipation, unspecified
+- id: t_K59_01
+  type: terminal
+  code: K59.01
+  description: Slow transit constipation
+- id: t_K59_02
+  type: terminal
+  code: K59.02
+  description: Outlet dysfunction constipation
+- id: t_K59_03
+  type: terminal
+  code: K59.03
+  description: Drug induced constipation
+- id: t_K59_04
+  type: terminal
+  code: K59.04
+  description: Chronic idiopathic constipation
+- id: t_K59_09
+  type: terminal
+  code: K59.09
+  description: Other constipation
+- id: t_K59_1
+  type: terminal
+  code: K59.1
+  description: Functional diarrhea
+- id: t_K59_2
+  type: terminal
+  code: K59.2
+  description: Neurogenic bowel, not elsewhere classified
+- id: t_K59_31
+  type: terminal
+  code: K59.31
+  description: Toxic megacolon
+- id: t_K59_39
+  type: terminal
+  code: K59.39
+  description: Other megacolon
+- id: t_K59_4
+  type: terminal
+  code: K59.4
+  description: Anal spasm
+- id: t_K59_81
+  type: terminal
+  code: K59.81
+  description: Ogilvie syndrome
+- id: t_K59_89
+  type: terminal
+  code: K59.89
+  description: Other specified functional intestinal disorders
+- id: t_K59_9
+  type: terminal
+  code: K59.9
+  description: Functional intestinal disorder, unspecified

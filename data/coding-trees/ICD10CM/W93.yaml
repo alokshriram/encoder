@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W93
+  title: Exposure to excessive cold of man-made origin
+  description: Guided coding for exposure to excessive cold of man-made origin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W93
+nodes:
+- id: q_W93
+  type: question
+  question: 'Select the specific type of exposure to excessive cold of man-made origin:'
+  answers:
+  - text: Contact with or inhalation of dry ice
+    code: contact_with_or_inhalation_of_
+    next: q_W93_0
+  - text: Contact with or inhalation of liquid air
+    code: contact_with_or_inhalation_of__2
+    next: q_W93_1
+  - text: Prolonged exposure in deep freeze unit or refrigerator
+    code: prolonged_exposure_in_deep_fre
+    next: q_W93_2
+  - text: other excessive cold of man-made origin
+    code: other_excessive_cold_of_man_ma
+    next: q_W93_8
+- id: q_W93_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_01XD
+  - text: sequela
+    code: sequela
+    next: t_W93_01XS
+- id: q_W93_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_02XD
+  - text: sequela
+    code: sequela
+    next: t_W93_02XS
+- id: q_W93_0
+  type: question
+  question: 'Select the specific type of contact with or inhalation of dry ice:'
+  answers:
+  - text: dry ice
+    code: dry_ice
+    next: q_W93_01
+  - text: Inhalation of dry ice
+    code: inhalation_of_dry_ice
+    next: q_W93_02
+- id: q_W93_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_11XD
+  - text: sequela
+    code: sequela
+    next: t_W93_11XS
+- id: q_W93_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_12XD
+  - text: sequela
+    code: sequela
+    next: t_W93_12XS
+- id: q_W93_1
+  type: question
+  question: 'Select the specific type of contact with or inhalation of liquid air:'
+  answers:
+  - text: liquid air
+    code: liquid_air
+    next: q_W93_11
+  - text: Inhalation of liquid air
+    code: inhalation_of_liquid_air
+    next: q_W93_12
+- id: q_W93_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W93_2XXS
+- id: q_W93_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W93_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W93_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W93_8XXS
+- id: t_W93_01XA
+  type: terminal
+  code: W93.01XA
+  description: Contact with dry ice, initial encounter
+- id: t_W93_01XD
+  type: terminal
+  code: W93.01XD
+  description: Contact with dry ice, subsequent encounter
+- id: t_W93_01XS
+  type: terminal
+  code: W93.01XS
+  description: Contact with dry ice, sequela
+- id: t_W93_02XA
+  type: terminal
+  code: W93.02XA
+  description: Inhalation of dry ice, initial encounter
+- id: t_W93_02XD
+  type: terminal
+  code: W93.02XD
+  description: Inhalation of dry ice, subsequent encounter
+- id: t_W93_02XS
+  type: terminal
+  code: W93.02XS
+  description: Inhalation of dry ice, sequela
+- id: t_W93_11XA
+  type: terminal
+  code: W93.11XA
+  description: Contact with liquid air, initial encounter
+- id: t_W93_11XD
+  type: terminal
+  code: W93.11XD
+  description: Contact with liquid air, subsequent encounter
+- id: t_W93_11XS
+  type: terminal
+  code: W93.11XS
+  description: Contact with liquid air, sequela
+- id: t_W93_12XA
+  type: terminal
+  code: W93.12XA
+  description: Inhalation of liquid air, initial encounter
+- id: t_W93_12XD
+  type: terminal
+  code: W93.12XD
+  description: Inhalation of liquid air, subsequent encounter
+- id: t_W93_12XS
+  type: terminal
+  code: W93.12XS
+  description: Inhalation of liquid air, sequela
+- id: t_W93_2XXA
+  type: terminal
+  code: W93.2XXA
+  description: Prolonged exposure in deep freeze unit or refrigerator, initial encounter
+- id: t_W93_2XXD
+  type: terminal
+  code: W93.2XXD
+  description: Prolonged exposure in deep freeze unit or refrigerator, subsequent encounter
+- id: t_W93_2XXS
+  type: terminal
+  code: W93.2XXS
+  description: Prolonged exposure in deep freeze unit or refrigerator, sequela
+- id: t_W93_8XXA
+  type: terminal
+  code: W93.8XXA
+  description: Exposure to other excessive cold of man-made origin, initial encounter
+- id: t_W93_8XXD
+  type: terminal
+  code: W93.8XXD
+  description: Exposure to other excessive cold of man-made origin, subsequent encounter
+- id: t_W93_8XXS
+  type: terminal
+  code: W93.8XXS
+  description: Exposure to other excessive cold of man-made origin, sequela

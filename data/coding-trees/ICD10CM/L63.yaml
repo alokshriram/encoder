@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L63
+  title: Alopecia areata
+  description: Guided coding for alopecia areata
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L63
+nodes:
+- id: q_L63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (capitis) totalis
+    code: capitis_totalis
+    next: t_L63_0
+  - text: universalis
+    code: universalis
+    next: t_L63_1
+  - text: Ophiasis
+    code: ophiasis
+    next: t_L63_2
+  - text: Other alopecia areata
+    code: other_alopecia_areata
+    next: t_L63_8
+  - text: unspecified
+    code: unspecified
+    next: t_L63_9
+- id: t_L63_0
+  type: terminal
+  code: L63.0
+  description: Alopecia (capitis) totalis
+- id: t_L63_1
+  type: terminal
+  code: L63.1
+  description: Alopecia universalis
+- id: t_L63_2
+  type: terminal
+  code: L63.2
+  description: Ophiasis
+- id: t_L63_8
+  type: terminal
+  code: L63.8
+  description: Other alopecia areata
+- id: t_L63_9
+  type: terminal
+  code: L63.9
+  description: Alopecia areata, unspecified

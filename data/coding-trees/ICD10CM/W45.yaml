@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W45
+  title: Foreign body or object entering through skin
+  description: Guided coding for foreign body or object entering through skin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W45
+nodes:
+- id: q_W45
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nail entering through skin
+    code: nail_entering_through_skin
+    next: q_W45_0
+  - text: Fishing hook entering through skin
+    code: fishing_hook_entering_through_
+    next: q_W45_3
+  - text: Other foreign body or object entering through skin
+    code: other_foreign_body_or_object_e
+    next: q_W45_8
+- id: q_W45_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W45_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W45_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W45_0XXS
+- id: q_W45_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W45_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W45_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W45_3XXS
+- id: q_W45_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W45_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W45_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W45_8XXS
+- id: t_W45_0XXA
+  type: terminal
+  code: W45.0XXA
+  description: Nail entering through skin, initial encounter
+- id: t_W45_0XXD
+  type: terminal
+  code: W45.0XXD
+  description: Nail entering through skin, subsequent encounter
+- id: t_W45_0XXS
+  type: terminal
+  code: W45.0XXS
+  description: Nail entering through skin, sequela
+- id: t_W45_3XXA
+  type: terminal
+  code: W45.3XXA
+  description: Fishing hook entering through skin, initial encounter
+- id: t_W45_3XXD
+  type: terminal
+  code: W45.3XXD
+  description: Fishing hook entering through skin, subsequent encounter
+- id: t_W45_3XXS
+  type: terminal
+  code: W45.3XXS
+  description: Fishing hook entering through skin, sequela
+- id: t_W45_8XXA
+  type: terminal
+  code: W45.8XXA
+  description: Other foreign body or object entering through skin, initial encounter
+- id: t_W45_8XXD
+  type: terminal
+  code: W45.8XXD
+  description: Other foreign body or object entering through skin, subsequent encounter
+- id: t_W45_8XXS
+  type: terminal
+  code: W45.8XXS
+  description: Other foreign body or object entering through skin, sequela

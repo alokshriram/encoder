@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L51
+  title: Erythema multiforme
+  description: Guided coding for erythema multiforme
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L51
+nodes:
+- id: q_L51
+  type: question
+  question: 'Select the specific type of erythema multiforme:'
+  answers:
+  - text: Nonbullous erythema multiforme
+    code: nonbullous_erythema_multiforme
+    next: t_L51_0
+  - text: Stevens-Johnson syndrome
+    code: stevens_johnson_syndrome
+    next: t_L51_1
+  - text: Toxic epidermal necrolysis [Lyell]
+    code: toxic_epidermal_necrolysis_lye
+    next: t_L51_2
+  - text: Stevens-Johnson syndrome-toxic epidermal necrolysis overlap syndrome
+    code: stevens_johnson_syndrome_toxic
+    next: t_L51_3
+  - text: Other erythema multiforme
+    code: other_erythema_multiforme
+    next: t_L51_8
+  - text: unspecified
+    code: unspecified
+    next: t_L51_9
+- id: t_L51_0
+  type: terminal
+  code: L51.0
+  description: Nonbullous erythema multiforme
+- id: t_L51_1
+  type: terminal
+  code: L51.1
+  description: Stevens-Johnson syndrome
+- id: t_L51_2
+  type: terminal
+  code: L51.2
+  description: Toxic epidermal necrolysis [Lyell]
+- id: t_L51_3
+  type: terminal
+  code: L51.3
+  description: Stevens-Johnson syndrome-toxic epidermal necrolysis overlap syndrome
+- id: t_L51_8
+  type: terminal
+  code: L51.8
+  description: Other erythema multiforme
+- id: t_L51_9
+  type: terminal
+  code: L51.9
+  description: Erythema multiforme, unspecified

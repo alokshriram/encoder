@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P15
+  title: Other birth injuries
+  description: Guided coding for other birth injuries
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P15
+nodes:
+- id: q_P15
+  type: question
+  question: 'Select the specific type of other birth injuries:'
+  answers:
+  - text: Birth injury to liver
+    code: birth_injury_to_liver
+    next: t_P15_0
+  - text: Birth injury to spleen
+    code: birth_injury_to_spleen
+    next: t_P15_1
+  - text: Sternomastoid injury due to birth injury
+    code: sternomastoid_injury_due_to_bi
+    next: t_P15_2
+  - text: Birth injury to eye
+    code: birth_injury_to_eye
+    next: t_P15_3
+  - text: Birth injury to face
+    code: birth_injury_to_face
+    next: t_P15_4
+  - text: Birth injury to external genitalia
+    code: birth_injury_to_external_genit
+    next: t_P15_5
+  - text: Subcutaneous fat necrosis due to birth injury
+    code: subcutaneous_fat_necrosis_due_
+    next: t_P15_6
+  - text: specified birth injuries
+    code: specified_birth_injuries
+    next: t_P15_8
+  - text: Birth injury, unspecified
+    code: birth_injury_unspecified
+    next: t_P15_9
+- id: t_P15_0
+  type: terminal
+  code: P15.0
+  description: Birth injury to liver
+- id: t_P15_1
+  type: terminal
+  code: P15.1
+  description: Birth injury to spleen
+- id: t_P15_2
+  type: terminal
+  code: P15.2
+  description: Sternomastoid injury due to birth injury
+- id: t_P15_3
+  type: terminal
+  code: P15.3
+  description: Birth injury to eye
+- id: t_P15_4
+  type: terminal
+  code: P15.4
+  description: Birth injury to face
+- id: t_P15_5
+  type: terminal
+  code: P15.5
+  description: Birth injury to external genitalia
+- id: t_P15_6
+  type: terminal
+  code: P15.6
+  description: Subcutaneous fat necrosis due to birth injury
+- id: t_P15_8
+  type: terminal
+  code: P15.8
+  description: Other specified birth injuries
+- id: t_P15_9
+  type: terminal
+  code: P15.9
+  description: Birth injury, unspecified

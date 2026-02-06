@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N42
+  title: Other and unspecified disorders of prostate
+  description: Guided coding for other and unspecified disorders of prostate
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N42
+nodes:
+- id: q_N42
+  type: question
+  question: 'Select the specific type of other and unspecified disorders of prostate:'
+  answers:
+  - text: Calculus of prostate
+    code: calculus_of_prostate
+    next: t_N42_0
+  - text: Congestion and hemorrhage of prostate
+    code: congestion_and_hemorrhage_of_p
+    next: t_N42_1
+  - text: Dysplasia of prostate
+    code: dysplasia_of_prostate
+    next: q_N42_3
+  - text: specified disorders of prostate
+    code: specified_disorders_of_prostat
+    next: q_N42_8
+  - text: Disorder of prostate, unspecified
+    code: disorder_of_prostate_unspecifi
+    next: t_N42_9
+- id: q_N42_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified dysplasia of prostate
+    code: unspecified_dysplasia_of_prost
+    next: t_N42_30
+  - text: Prostatic intraepithelial neoplasia
+    code: prostatic_intraepithelial_neop
+    next: t_N42_31
+  - text: Atypical small acinar proliferation of prostate
+    code: atypical_small_acinar_prolifer
+    next: t_N42_32
+  - text: Other dysplasia of prostate
+    code: other_dysplasia_of_prostate
+    next: t_N42_39
+- id: q_N42_8
+  type: question
+  question: 'Select the specific type of other specified disorders of prostate:'
+  answers:
+  - text: Prostatodynia syndrome
+    code: prostatodynia_syndrome
+    next: t_N42_81
+  - text: Prostatosis syndrome
+    code: prostatosis_syndrome
+    next: t_N42_82
+  - text: Cyst of prostate
+    code: cyst_of_prostate
+    next: t_N42_83
+  - text: Other specified disorders of prostate
+    code: other_specified_disorders_of_p
+    next: t_N42_89
+- id: t_N42_0
+  type: terminal
+  code: N42.0
+  description: Calculus of prostate
+- id: t_N42_1
+  type: terminal
+  code: N42.1
+  description: Congestion and hemorrhage of prostate
+- id: t_N42_30
+  type: terminal
+  code: N42.30
+  description: Unspecified dysplasia of prostate
+- id: t_N42_31
+  type: terminal
+  code: N42.31
+  description: Prostatic intraepithelial neoplasia
+- id: t_N42_32
+  type: terminal
+  code: N42.32
+  description: Atypical small acinar proliferation of prostate
+- id: t_N42_39
+  type: terminal
+  code: N42.39
+  description: Other dysplasia of prostate
+- id: t_N42_81
+  type: terminal
+  code: N42.81
+  description: Prostatodynia syndrome
+- id: t_N42_82
+  type: terminal
+  code: N42.82
+  description: Prostatosis syndrome
+- id: t_N42_83
+  type: terminal
+  code: N42.83
+  description: Cyst of prostate
+- id: t_N42_89
+  type: terminal
+  code: N42.89
+  description: Other specified disorders of prostate
+- id: t_N42_9
+  type: terminal
+  code: N42.9
+  description: Disorder of prostate, unspecified

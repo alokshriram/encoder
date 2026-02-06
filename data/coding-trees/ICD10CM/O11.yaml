@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O11
+  title: Pre-existing hypertension with pre-eclampsia
+  description: Guided coding for pre-existing hypertension with pre-eclampsia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O11
+nodes:
+- id: q_O11
+  type: question
+  question: 'Select the specific type of pre-existing hypertension with pre-eclampsia:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O11_1
+  - text: second trimester
+    code: second_trimester
+    next: t_O11_2
+  - text: third trimester
+    code: third_trimester
+    next: t_O11_3
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O11_4
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O11_5
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O11_9
+- id: t_O11_1
+  type: terminal
+  code: O11.1
+  description: Pre-existing hypertension with pre-eclampsia, first trimester
+- id: t_O11_2
+  type: terminal
+  code: O11.2
+  description: Pre-existing hypertension with pre-eclampsia, second trimester
+- id: t_O11_3
+  type: terminal
+  code: O11.3
+  description: Pre-existing hypertension with pre-eclampsia, third trimester
+- id: t_O11_4
+  type: terminal
+  code: O11.4
+  description: Pre-existing hypertension with pre-eclampsia, complicating childbirth
+- id: t_O11_5
+  type: terminal
+  code: O11.5
+  description: Pre-existing hypertension with pre-eclampsia, complicating the puerperium
+- id: t_O11_9
+  type: terminal
+  code: O11.9
+  description: Pre-existing hypertension with pre-eclampsia, unspecified trimester

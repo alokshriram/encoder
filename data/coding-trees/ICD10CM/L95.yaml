@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L95
+  title: Vasculitis limited to skin, not elsewhere classified
+  description: Guided coding for vasculitis limited to skin, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L95
+nodes:
+- id: q_L95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Livedoid vasculitis
+    code: livedoid_vasculitis
+    next: t_L95_0
+  - text: Erythema elevatum diutinum
+    code: erythema_elevatum_diutinum
+    next: t_L95_1
+  - text: Other vasculitis limited to the skin
+    code: other_vasculitis_limited_to_th
+    next: t_L95_8
+  - text: the skin, unspecified
+    code: the_skin_unspecified
+    next: t_L95_9
+- id: t_L95_0
+  type: terminal
+  code: L95.0
+  description: Livedoid vasculitis
+- id: t_L95_1
+  type: terminal
+  code: L95.1
+  description: Erythema elevatum diutinum
+- id: t_L95_8
+  type: terminal
+  code: L95.8
+  description: Other vasculitis limited to the skin
+- id: t_L95_9
+  type: terminal
+  code: L95.9
+  description: Vasculitis limited to the skin, unspecified

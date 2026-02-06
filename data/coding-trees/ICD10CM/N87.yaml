@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N87
+  title: Dysplasia of cervix uteri
+  description: Guided coding for dysplasia of cervix uteri
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N87
+nodes:
+- id: q_N87
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Mild cervical dysplasia
+    code: mild_cervical_dysplasia
+    next: t_N87_0
+  - text: Moderate cervical dysplasia
+    code: moderate_cervical_dysplasia
+    next: t_N87_1
+  - text: unspecified
+    code: unspecified
+    next: t_N87_9
+- id: t_N87_0
+  type: terminal
+  code: N87.0
+  description: Mild cervical dysplasia
+- id: t_N87_1
+  type: terminal
+  code: N87.1
+  description: Moderate cervical dysplasia
+- id: t_N87_9
+  type: terminal
+  code: N87.9
+  description: Dysplasia of cervix uteri, unspecified

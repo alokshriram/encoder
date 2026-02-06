@@ -1,0 +1,792 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S13
+  title: Dislocation and sprain of joints and ligaments at neck level
+  description: Guided coding for dislocation and sprain of joints and ligaments at neck level
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S13
+nodes:
+- id: q_S13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Traumatic rupture of cervical intervertebral disc
+    code: traumatic_rupture_of_cervical_
+    next: q_S13_0
+  - text: Subluxation and dislocation of cervical vertebrae
+    code: subluxation_and_dislocation_of
+    next: q_S13_1
+  - text: of other and unspecified parts of neck
+    code: of_other_and_unspecified_parts
+    next: q_S13_2
+  - text: Sprain of ligaments of cervical spine
+    code: sprain_of_ligaments_of_cervica
+    next: q_S13_4
+  - text: Sprain of thyroid region
+    code: sprain_of_thyroid_region
+    next: q_S13_5
+  - text: Sprain of joints and ligaments of other parts of neck
+    code: sprain_of_joints_and_ligaments
+    next: q_S13_8
+  - text: Sprain of joints and ligaments of unspecified parts of neck
+    code: sprain_of_joints_and_ligaments_2
+    next: q_S13_9
+- id: q_S13_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S13_0XXS
+- id: q_S13_100
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_100A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_100D
+  - text: sequela
+    code: sequela
+    next: t_S13_100S
+- id: q_S13_101
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_101A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_101D
+  - text: sequela
+    code: sequela
+    next: t_S13_101S
+- id: q_S13_10
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of unspecified cervical vertebrae
+    code: of_unspecified_cervical_verteb
+    next: q_S13_100
+  - text: Dislocation of unspecified cervical vertebrae
+    code: dislocation_of_unspecified_cer
+    next: q_S13_101
+- id: q_S13_110
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_110A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_110D
+  - text: sequela
+    code: sequela
+    next: t_S13_110S
+- id: q_S13_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_111D
+  - text: sequela
+    code: sequela
+    next: t_S13_111S
+- id: q_S13_11
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c0/c1 cervical vertebrae:'
+  answers:
+  - text: of C0/C1 cervical vertebrae
+    code: of_c0_c1_cervical_vertebrae
+    next: q_S13_110
+  - text: Dislocation of C0/C1 cervical vertebrae
+    code: dislocation_of_c0_c1_cervical_
+    next: q_S13_111
+- id: q_S13_120
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_120A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_120D
+  - text: sequela
+    code: sequela
+    next: t_S13_120S
+- id: q_S13_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_121D
+  - text: sequela
+    code: sequela
+    next: t_S13_121S
+- id: q_S13_12
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c1/c2 cervical vertebrae:'
+  answers:
+  - text: of C1/C2 cervical vertebrae
+    code: of_c1_c2_cervical_vertebrae
+    next: q_S13_120
+  - text: Dislocation of C1/C2 cervical vertebrae
+    code: dislocation_of_c1_c2_cervical_
+    next: q_S13_121
+- id: q_S13_130
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_130A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_130D
+  - text: sequela
+    code: sequela
+    next: t_S13_130S
+- id: q_S13_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_131D
+  - text: sequela
+    code: sequela
+    next: t_S13_131S
+- id: q_S13_13
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c2/c3 cervical vertebrae:'
+  answers:
+  - text: of C2/C3 cervical vertebrae
+    code: of_c2_c3_cervical_vertebrae
+    next: q_S13_130
+  - text: Dislocation of C2/C3 cervical vertebrae
+    code: dislocation_of_c2_c3_cervical_
+    next: q_S13_131
+- id: q_S13_140
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_140A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_140D
+  - text: sequela
+    code: sequela
+    next: t_S13_140S
+- id: q_S13_141
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_141A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_141D
+  - text: sequela
+    code: sequela
+    next: t_S13_141S
+- id: q_S13_14
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c3/c4 cervical vertebrae:'
+  answers:
+  - text: of C3/C4 cervical vertebrae
+    code: of_c3_c4_cervical_vertebrae
+    next: q_S13_140
+  - text: Dislocation of C3/C4 cervical vertebrae
+    code: dislocation_of_c3_c4_cervical_
+    next: q_S13_141
+- id: q_S13_150
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_150A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_150D
+  - text: sequela
+    code: sequela
+    next: t_S13_150S
+- id: q_S13_151
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_151A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_151D
+  - text: sequela
+    code: sequela
+    next: t_S13_151S
+- id: q_S13_15
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c4/c5 cervical vertebrae:'
+  answers:
+  - text: of C4/C5 cervical vertebrae
+    code: of_c4_c5_cervical_vertebrae
+    next: q_S13_150
+  - text: Dislocation of C4/C5 cervical vertebrae
+    code: dislocation_of_c4_c5_cervical_
+    next: q_S13_151
+- id: q_S13_160
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_160A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_160D
+  - text: sequela
+    code: sequela
+    next: t_S13_160S
+- id: q_S13_161
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_161A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_161D
+  - text: sequela
+    code: sequela
+    next: t_S13_161S
+- id: q_S13_16
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c5/c6 cervical vertebrae:'
+  answers:
+  - text: of C5/C6 cervical vertebrae
+    code: of_c5_c6_cervical_vertebrae
+    next: q_S13_160
+  - text: Dislocation of C5/C6 cervical vertebrae
+    code: dislocation_of_c5_c6_cervical_
+    next: q_S13_161
+- id: q_S13_170
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_170A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_170D
+  - text: sequela
+    code: sequela
+    next: t_S13_170S
+- id: q_S13_171
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_171A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_171D
+  - text: sequela
+    code: sequela
+    next: t_S13_171S
+- id: q_S13_17
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c6/c7 cervical vertebrae:'
+  answers:
+  - text: of C6/C7 cervical vertebrae
+    code: of_c6_c7_cervical_vertebrae
+    next: q_S13_170
+  - text: Dislocation of C6/C7 cervical vertebrae
+    code: dislocation_of_c6_c7_cervical_
+    next: q_S13_171
+- id: q_S13_180
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_180A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_180D
+  - text: sequela
+    code: sequela
+    next: t_S13_180S
+- id: q_S13_181
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_181A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_181D
+  - text: sequela
+    code: sequela
+    next: t_S13_181S
+- id: q_S13_18
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of c7/t1 cervical vertebrae:'
+  answers:
+  - text: of C7/T1 cervical vertebrae
+    code: of_c7_t1_cervical_vertebrae
+    next: q_S13_180
+  - text: Dislocation of C7/T1 cervical vertebrae
+    code: dislocation_of_c7_t1_cervical_
+    next: q_S13_181
+- id: q_S13_1
+  type: question
+  question: 'Select the specific type of subluxation and dislocation of cervical vertebrae:'
+  answers:
+  - text: unspecified cervical vertebrae
+    code: unspecified_cervical_vertebrae
+    next: q_S13_10
+  - text: C0/C1 cervical vertebrae
+    code: c0_c1_cervical_vertebrae
+    next: q_S13_11
+  - text: C1/C2 cervical vertebrae
+    code: c1_c2_cervical_vertebrae
+    next: q_S13_12
+  - text: C2/C3 cervical vertebrae
+    code: c2_c3_cervical_vertebrae
+    next: q_S13_13
+  - text: C3/C4 cervical vertebrae
+    code: c3_c4_cervical_vertebrae
+    next: q_S13_14
+  - text: C4/C5 cervical vertebrae
+    code: c4_c5_cervical_vertebrae
+    next: q_S13_15
+  - text: C5/C6 cervical vertebrae
+    code: c5_c6_cervical_vertebrae
+    next: q_S13_16
+  - text: C6/C7 cervical vertebrae
+    code: c6_c7_cervical_vertebrae
+    next: q_S13_17
+  - text: C7/T1 cervical vertebrae
+    code: c7_t1_cervical_vertebrae
+    next: q_S13_18
+- id: q_S13_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_20XD
+  - text: sequela
+    code: sequela
+    next: t_S13_20XS
+- id: q_S13_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_29XD
+  - text: sequela
+    code: sequela
+    next: t_S13_29XS
+- id: q_S13_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified parts of neck
+    code: unspecified_parts_of_neck
+    next: q_S13_20
+  - text: parts of neck
+    code: parts_of_neck
+    next: q_S13_29
+- id: q_S13_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_4XXD
+  - text: sequela
+    code: sequela
+    next: t_S13_4XXS
+- id: q_S13_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_5XXD
+  - text: sequela
+    code: sequela
+    next: t_S13_5XXS
+- id: q_S13_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_8XXD
+  - text: sequela
+    code: sequela
+    next: t_S13_8XXS
+- id: q_S13_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S13_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S13_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S13_9XXS
+- id: t_S13_0XXA
+  type: terminal
+  code: S13.0XXA
+  description: Traumatic rupture of cervical intervertebral disc, initial encounter
+- id: t_S13_0XXD
+  type: terminal
+  code: S13.0XXD
+  description: Traumatic rupture of cervical intervertebral disc, subsequent encounter
+- id: t_S13_0XXS
+  type: terminal
+  code: S13.0XXS
+  description: Traumatic rupture of cervical intervertebral disc, sequela
+- id: t_S13_100A
+  type: terminal
+  code: S13.100A
+  description: Subluxation of unspecified cervical vertebrae, initial encounter
+- id: t_S13_100D
+  type: terminal
+  code: S13.100D
+  description: Subluxation of unspecified cervical vertebrae, subsequent encounter
+- id: t_S13_100S
+  type: terminal
+  code: S13.100S
+  description: Subluxation of unspecified cervical vertebrae, sequela
+- id: t_S13_101A
+  type: terminal
+  code: S13.101A
+  description: Dislocation of unspecified cervical vertebrae, initial encounter
+- id: t_S13_101D
+  type: terminal
+  code: S13.101D
+  description: Dislocation of unspecified cervical vertebrae, subsequent encounter
+- id: t_S13_101S
+  type: terminal
+  code: S13.101S
+  description: Dislocation of unspecified cervical vertebrae, sequela
+- id: t_S13_110A
+  type: terminal
+  code: S13.110A
+  description: Subluxation of C0/C1 cervical vertebrae, initial encounter
+- id: t_S13_110D
+  type: terminal
+  code: S13.110D
+  description: Subluxation of C0/C1 cervical vertebrae, subsequent encounter
+- id: t_S13_110S
+  type: terminal
+  code: S13.110S
+  description: Subluxation of C0/C1 cervical vertebrae, sequela
+- id: t_S13_111A
+  type: terminal
+  code: S13.111A
+  description: Dislocation of C0/C1 cervical vertebrae, initial encounter
+- id: t_S13_111D
+  type: terminal
+  code: S13.111D
+  description: Dislocation of C0/C1 cervical vertebrae, subsequent encounter
+- id: t_S13_111S
+  type: terminal
+  code: S13.111S
+  description: Dislocation of C0/C1 cervical vertebrae, sequela
+- id: t_S13_120A
+  type: terminal
+  code: S13.120A
+  description: Subluxation of C1/C2 cervical vertebrae, initial encounter
+- id: t_S13_120D
+  type: terminal
+  code: S13.120D
+  description: Subluxation of C1/C2 cervical vertebrae, subsequent encounter
+- id: t_S13_120S
+  type: terminal
+  code: S13.120S
+  description: Subluxation of C1/C2 cervical vertebrae, sequela
+- id: t_S13_121A
+  type: terminal
+  code: S13.121A
+  description: Dislocation of C1/C2 cervical vertebrae, initial encounter
+- id: t_S13_121D
+  type: terminal
+  code: S13.121D
+  description: Dislocation of C1/C2 cervical vertebrae, subsequent encounter
+- id: t_S13_121S
+  type: terminal
+  code: S13.121S
+  description: Dislocation of C1/C2 cervical vertebrae, sequela
+- id: t_S13_130A
+  type: terminal
+  code: S13.130A
+  description: Subluxation of C2/C3 cervical vertebrae, initial encounter
+- id: t_S13_130D
+  type: terminal
+  code: S13.130D
+  description: Subluxation of C2/C3 cervical vertebrae, subsequent encounter
+- id: t_S13_130S
+  type: terminal
+  code: S13.130S
+  description: Subluxation of C2/C3 cervical vertebrae, sequela
+- id: t_S13_131A
+  type: terminal
+  code: S13.131A
+  description: Dislocation of C2/C3 cervical vertebrae, initial encounter
+- id: t_S13_131D
+  type: terminal
+  code: S13.131D
+  description: Dislocation of C2/C3 cervical vertebrae, subsequent encounter
+- id: t_S13_131S
+  type: terminal
+  code: S13.131S
+  description: Dislocation of C2/C3 cervical vertebrae, sequela
+- id: t_S13_140A
+  type: terminal
+  code: S13.140A
+  description: Subluxation of C3/C4 cervical vertebrae, initial encounter
+- id: t_S13_140D
+  type: terminal
+  code: S13.140D
+  description: Subluxation of C3/C4 cervical vertebrae, subsequent encounter
+- id: t_S13_140S
+  type: terminal
+  code: S13.140S
+  description: Subluxation of C3/C4 cervical vertebrae, sequela
+- id: t_S13_141A
+  type: terminal
+  code: S13.141A
+  description: Dislocation of C3/C4 cervical vertebrae, initial encounter
+- id: t_S13_141D
+  type: terminal
+  code: S13.141D
+  description: Dislocation of C3/C4 cervical vertebrae, subsequent encounter
+- id: t_S13_141S
+  type: terminal
+  code: S13.141S
+  description: Dislocation of C3/C4 cervical vertebrae, sequela
+- id: t_S13_150A
+  type: terminal
+  code: S13.150A
+  description: Subluxation of C4/C5 cervical vertebrae, initial encounter
+- id: t_S13_150D
+  type: terminal
+  code: S13.150D
+  description: Subluxation of C4/C5 cervical vertebrae, subsequent encounter
+- id: t_S13_150S
+  type: terminal
+  code: S13.150S
+  description: Subluxation of C4/C5 cervical vertebrae, sequela
+- id: t_S13_151A
+  type: terminal
+  code: S13.151A
+  description: Dislocation of C4/C5 cervical vertebrae, initial encounter
+- id: t_S13_151D
+  type: terminal
+  code: S13.151D
+  description: Dislocation of C4/C5 cervical vertebrae, subsequent encounter
+- id: t_S13_151S
+  type: terminal
+  code: S13.151S
+  description: Dislocation of C4/C5 cervical vertebrae, sequela
+- id: t_S13_160A
+  type: terminal
+  code: S13.160A
+  description: Subluxation of C5/C6 cervical vertebrae, initial encounter
+- id: t_S13_160D
+  type: terminal
+  code: S13.160D
+  description: Subluxation of C5/C6 cervical vertebrae, subsequent encounter
+- id: t_S13_160S
+  type: terminal
+  code: S13.160S
+  description: Subluxation of C5/C6 cervical vertebrae, sequela
+- id: t_S13_161A
+  type: terminal
+  code: S13.161A
+  description: Dislocation of C5/C6 cervical vertebrae, initial encounter
+- id: t_S13_161D
+  type: terminal
+  code: S13.161D
+  description: Dislocation of C5/C6 cervical vertebrae, subsequent encounter
+- id: t_S13_161S
+  type: terminal
+  code: S13.161S
+  description: Dislocation of C5/C6 cervical vertebrae, sequela
+- id: t_S13_170A
+  type: terminal
+  code: S13.170A
+  description: Subluxation of C6/C7 cervical vertebrae, initial encounter
+- id: t_S13_170D
+  type: terminal
+  code: S13.170D
+  description: Subluxation of C6/C7 cervical vertebrae, subsequent encounter
+- id: t_S13_170S
+  type: terminal
+  code: S13.170S
+  description: Subluxation of C6/C7 cervical vertebrae, sequela
+- id: t_S13_171A
+  type: terminal
+  code: S13.171A
+  description: Dislocation of C6/C7 cervical vertebrae, initial encounter
+- id: t_S13_171D
+  type: terminal
+  code: S13.171D
+  description: Dislocation of C6/C7 cervical vertebrae, subsequent encounter
+- id: t_S13_171S
+  type: terminal
+  code: S13.171S
+  description: Dislocation of C6/C7 cervical vertebrae, sequela
+- id: t_S13_180A
+  type: terminal
+  code: S13.180A
+  description: Subluxation of C7/T1 cervical vertebrae, initial encounter
+- id: t_S13_180D
+  type: terminal
+  code: S13.180D
+  description: Subluxation of C7/T1 cervical vertebrae, subsequent encounter
+- id: t_S13_180S
+  type: terminal
+  code: S13.180S
+  description: Subluxation of C7/T1 cervical vertebrae, sequela
+- id: t_S13_181A
+  type: terminal
+  code: S13.181A
+  description: Dislocation of C7/T1 cervical vertebrae, initial encounter
+- id: t_S13_181D
+  type: terminal
+  code: S13.181D
+  description: Dislocation of C7/T1 cervical vertebrae, subsequent encounter
+- id: t_S13_181S
+  type: terminal
+  code: S13.181S
+  description: Dislocation of C7/T1 cervical vertebrae, sequela
+- id: t_S13_20XA
+  type: terminal
+  code: S13.20XA
+  description: Dislocation of unspecified parts of neck, initial encounter
+- id: t_S13_20XD
+  type: terminal
+  code: S13.20XD
+  description: Dislocation of unspecified parts of neck, subsequent encounter
+- id: t_S13_20XS
+  type: terminal
+  code: S13.20XS
+  description: Dislocation of unspecified parts of neck, sequela
+- id: t_S13_29XA
+  type: terminal
+  code: S13.29XA
+  description: Dislocation of other parts of neck, initial encounter
+- id: t_S13_29XD
+  type: terminal
+  code: S13.29XD
+  description: Dislocation of other parts of neck, subsequent encounter
+- id: t_S13_29XS
+  type: terminal
+  code: S13.29XS
+  description: Dislocation of other parts of neck, sequela
+- id: t_S13_4XXA
+  type: terminal
+  code: S13.4XXA
+  description: Sprain of ligaments of cervical spine, initial encounter
+- id: t_S13_4XXD
+  type: terminal
+  code: S13.4XXD
+  description: Sprain of ligaments of cervical spine, subsequent encounter
+- id: t_S13_4XXS
+  type: terminal
+  code: S13.4XXS
+  description: Sprain of ligaments of cervical spine, sequela
+- id: t_S13_5XXA
+  type: terminal
+  code: S13.5XXA
+  description: Sprain of thyroid region, initial encounter
+- id: t_S13_5XXD
+  type: terminal
+  code: S13.5XXD
+  description: Sprain of thyroid region, subsequent encounter
+- id: t_S13_5XXS
+  type: terminal
+  code: S13.5XXS
+  description: Sprain of thyroid region, sequela
+- id: t_S13_8XXA
+  type: terminal
+  code: S13.8XXA
+  description: Sprain of joints and ligaments of other parts of neck, initial encounter
+- id: t_S13_8XXD
+  type: terminal
+  code: S13.8XXD
+  description: Sprain of joints and ligaments of other parts of neck, subsequent encounter
+- id: t_S13_8XXS
+  type: terminal
+  code: S13.8XXS
+  description: Sprain of joints and ligaments of other parts of neck, sequela
+- id: t_S13_9XXA
+  type: terminal
+  code: S13.9XXA
+  description: Sprain of joints and ligaments of unspecified parts of neck, initial encounter
+- id: t_S13_9XXD
+  type: terminal
+  code: S13.9XXD
+  description: Sprain of joints and ligaments of unspecified parts of neck, subsequent encounter
+- id: t_S13_9XXS
+  type: terminal
+  code: S13.9XXS
+  description: Sprain of joints and ligaments of unspecified parts of neck, sequela

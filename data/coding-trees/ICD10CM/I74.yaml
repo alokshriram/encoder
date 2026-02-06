@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I74
+  title: Arterial embolism and thrombosis
+  description: Guided coding for arterial embolism and thrombosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I74
+nodes:
+- id: q_I74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Embolism and thrombosis of abdominal aorta
+    code: embolism_and_thrombosis_of_abd
+    next: q_I74_0
+  - text: Embolism and thrombosis of other and unspecified parts of aorta
+    code: embolism_and_thrombosis_of_oth
+    next: q_I74_1
+  - text: Embolism and thrombosis of arteries of the upper extremities
+    code: embolism_and_thrombosis_of_art
+    next: t_I74_2
+  - text: Embolism and thrombosis of arteries of the lower extremities
+    code: embolism_and_thrombosis_of_art_2
+    next: t_I74_3
+  - text: Embolism and thrombosis of arteries of extremities, unspecified
+    code: embolism_and_thrombosis_of_art_3
+    next: t_I74_4
+  - text: Embolism and thrombosis of iliac artery
+    code: embolism_and_thrombosis_of_ili
+    next: t_I74_5
+  - text: Embolism and thrombosis of other arteries
+    code: embolism_and_thrombosis_of_oth_2
+    next: t_I74_8
+  - text: Embolism and thrombosis of unspecified artery
+    code: embolism_and_thrombosis_of_uns
+    next: t_I74_9
+- id: q_I74_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Saddle embolus of abdominal aorta
+    code: saddle_embolus_of_abdominal_ao
+    next: t_I74_01
+  - text: Other arterial embolism and thrombosis of abdominal aorta
+    code: other_arterial_embolism_and_th
+    next: t_I74_09
+- id: q_I74_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified parts of aorta
+    code: unspecified_parts_of_aorta
+    next: t_I74_10
+  - text: thoracic aorta
+    code: thoracic_aorta
+    next: t_I74_11
+  - text: parts of aorta
+    code: parts_of_aorta
+    next: t_I74_19
+- id: t_I74_01
+  type: terminal
+  code: I74.01
+  description: Saddle embolus of abdominal aorta
+- id: t_I74_09
+  type: terminal
+  code: I74.09
+  description: Other arterial embolism and thrombosis of abdominal aorta
+- id: t_I74_10
+  type: terminal
+  code: I74.10
+  description: Embolism and thrombosis of unspecified parts of aorta
+- id: t_I74_11
+  type: terminal
+  code: I74.11
+  description: Embolism and thrombosis of thoracic aorta
+- id: t_I74_19
+  type: terminal
+  code: I74.19
+  description: Embolism and thrombosis of other parts of aorta
+- id: t_I74_2
+  type: terminal
+  code: I74.2
+  description: Embolism and thrombosis of arteries of the upper extremities
+- id: t_I74_3
+  type: terminal
+  code: I74.3
+  description: Embolism and thrombosis of arteries of the lower extremities
+- id: t_I74_4
+  type: terminal
+  code: I74.4
+  description: Embolism and thrombosis of arteries of extremities, unspecified
+- id: t_I74_5
+  type: terminal
+  code: I74.5
+  description: Embolism and thrombosis of iliac artery
+- id: t_I74_8
+  type: terminal
+  code: I74.8
+  description: Embolism and thrombosis of other arteries
+- id: t_I74_9
+  type: terminal
+  code: I74.9
+  description: Embolism and thrombosis of unspecified artery

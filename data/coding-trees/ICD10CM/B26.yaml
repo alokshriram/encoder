@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B26
+  title: Mumps
+  description: Guided coding for mumps
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B26
+nodes:
+- id: q_B26
+  type: question
+  question: 'Select the specific type of mumps:'
+  answers:
+  - text: orchitis
+    code: orchitis
+    next: t_B26_0
+  - text: meningitis
+    code: meningitis
+    next: t_B26_1
+  - text: encephalitis
+    code: encephalitis
+    next: t_B26_2
+  - text: pancreatitis
+    code: pancreatitis
+    next: t_B26_3
+  - text: with other complications
+    code: with_other_complications
+    next: q_B26_8
+  - text: without complication
+    code: without_complication
+    next: t_B26_9
+- id: q_B26_8
+  type: question
+  question: 'Select the specific type of mumps with other complications:'
+  answers:
+  - text: hepatitis
+    code: hepatitis
+    next: t_B26_81
+  - text: myocarditis
+    code: myocarditis
+    next: t_B26_82
+  - text: nephritis
+    code: nephritis
+    next: t_B26_83
+  - text: polyneuropathy
+    code: polyneuropathy
+    next: t_B26_84
+  - text: arthritis
+    code: arthritis
+    next: t_B26_85
+  - text: Other mumps complications
+    code: other_mumps_complications
+    next: t_B26_89
+- id: t_B26_0
+  type: terminal
+  code: B26.0
+  description: Mumps orchitis
+- id: t_B26_1
+  type: terminal
+  code: B26.1
+  description: Mumps meningitis
+- id: t_B26_2
+  type: terminal
+  code: B26.2
+  description: Mumps encephalitis
+- id: t_B26_3
+  type: terminal
+  code: B26.3
+  description: Mumps pancreatitis
+- id: t_B26_81
+  type: terminal
+  code: B26.81
+  description: Mumps hepatitis
+- id: t_B26_82
+  type: terminal
+  code: B26.82
+  description: Mumps myocarditis
+- id: t_B26_83
+  type: terminal
+  code: B26.83
+  description: Mumps nephritis
+- id: t_B26_84
+  type: terminal
+  code: B26.84
+  description: Mumps polyneuropathy
+- id: t_B26_85
+  type: terminal
+  code: B26.85
+  description: Mumps arthritis
+- id: t_B26_89
+  type: terminal
+  code: B26.89
+  description: Other mumps complications
+- id: t_B26_9
+  type: terminal
+  code: B26.9
+  description: Mumps without complication

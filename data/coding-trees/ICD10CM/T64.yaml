@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T64
+  title: Toxic effect of aflatoxin and other mycotoxin food contaminants
+  description: Guided coding for toxic effect of aflatoxin and other mycotoxin food contaminants
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T64
+nodes:
+- id: q_T64
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Toxic effect of aflatoxin
+    code: toxic_effect_of_aflatoxin
+    next: q_T64_0
+  - text: other mycotoxin food contaminants
+    code: other_mycotoxin_food_contamina
+    next: q_T64_8
+- id: q_T64_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_01XD
+  - text: sequela
+    code: sequela
+    next: t_T64_01XS
+- id: q_T64_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_02XD
+  - text: sequela
+    code: sequela
+    next: t_T64_02XS
+- id: q_T64_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_03XD
+  - text: sequela
+    code: sequela
+    next: t_T64_03XS
+- id: q_T64_04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_04XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_04XD
+  - text: sequela
+    code: sequela
+    next: t_T64_04XS
+- id: q_T64_0
+  type: question
+  question: 'Select the specific type of toxic effect of aflatoxin:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T64_01
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T64_02
+  - text: assault
+    code: assault
+    next: q_T64_03
+  - text: undetermined
+    code: undetermined
+    next: q_T64_04
+- id: q_T64_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_81XD
+  - text: sequela
+    code: sequela
+    next: t_T64_81XS
+- id: q_T64_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_82XD
+  - text: sequela
+    code: sequela
+    next: t_T64_82XS
+- id: q_T64_83
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_83XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_83XD
+  - text: sequela
+    code: sequela
+    next: t_T64_83XS
+- id: q_T64_84
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T64_84XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T64_84XD
+  - text: sequela
+    code: sequela
+    next: t_T64_84XS
+- id: q_T64_8
+  type: question
+  question: 'Select the specific type of toxic effect of other mycotoxin food contaminants:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T64_81
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T64_82
+  - text: assault
+    code: assault
+    next: q_T64_83
+  - text: undetermined
+    code: undetermined
+    next: q_T64_84
+- id: t_T64_01XA
+  type: terminal
+  code: T64.01XA
+  description: Toxic effect of aflatoxin, accidental (unintentional), initial encounter
+- id: t_T64_01XD
+  type: terminal
+  code: T64.01XD
+  description: Toxic effect of aflatoxin, accidental (unintentional), subsequent encounter
+- id: t_T64_01XS
+  type: terminal
+  code: T64.01XS
+  description: Toxic effect of aflatoxin, accidental (unintentional), sequela
+- id: t_T64_02XA
+  type: terminal
+  code: T64.02XA
+  description: Toxic effect of aflatoxin, intentional self-harm, initial encounter
+- id: t_T64_02XD
+  type: terminal
+  code: T64.02XD
+  description: Toxic effect of aflatoxin, intentional self-harm, subsequent encounter
+- id: t_T64_02XS
+  type: terminal
+  code: T64.02XS
+  description: Toxic effect of aflatoxin, intentional self-harm, sequela
+- id: t_T64_03XA
+  type: terminal
+  code: T64.03XA
+  description: Toxic effect of aflatoxin, assault, initial encounter
+- id: t_T64_03XD
+  type: terminal
+  code: T64.03XD
+  description: Toxic effect of aflatoxin, assault, subsequent encounter
+- id: t_T64_03XS
+  type: terminal
+  code: T64.03XS
+  description: Toxic effect of aflatoxin, assault, sequela
+- id: t_T64_04XA
+  type: terminal
+  code: T64.04XA
+  description: Toxic effect of aflatoxin, undetermined, initial encounter
+- id: t_T64_04XD
+  type: terminal
+  code: T64.04XD
+  description: Toxic effect of aflatoxin, undetermined, subsequent encounter
+- id: t_T64_04XS
+  type: terminal
+  code: T64.04XS
+  description: Toxic effect of aflatoxin, undetermined, sequela
+- id: t_T64_81XA
+  type: terminal
+  code: T64.81XA
+  description: Toxic effect of other mycotoxin food contaminants, accidental (unintentional), initial encounter
+- id: t_T64_81XD
+  type: terminal
+  code: T64.81XD
+  description: Toxic effect of other mycotoxin food contaminants, accidental (unintentional), subsequent encounter
+- id: t_T64_81XS
+  type: terminal
+  code: T64.81XS
+  description: Toxic effect of other mycotoxin food contaminants, accidental (unintentional), sequela
+- id: t_T64_82XA
+  type: terminal
+  code: T64.82XA
+  description: Toxic effect of other mycotoxin food contaminants, intentional self-harm, initial encounter
+- id: t_T64_82XD
+  type: terminal
+  code: T64.82XD
+  description: Toxic effect of other mycotoxin food contaminants, intentional self-harm, subsequent encounter
+- id: t_T64_82XS
+  type: terminal
+  code: T64.82XS
+  description: Toxic effect of other mycotoxin food contaminants, intentional self-harm, sequela
+- id: t_T64_83XA
+  type: terminal
+  code: T64.83XA
+  description: Toxic effect of other mycotoxin food contaminants, assault, initial encounter
+- id: t_T64_83XD
+  type: terminal
+  code: T64.83XD
+  description: Toxic effect of other mycotoxin food contaminants, assault, subsequent encounter
+- id: t_T64_83XS
+  type: terminal
+  code: T64.83XS
+  description: Toxic effect of other mycotoxin food contaminants, assault, sequela
+- id: t_T64_84XA
+  type: terminal
+  code: T64.84XA
+  description: Toxic effect of other mycotoxin food contaminants, undetermined, initial encounter
+- id: t_T64_84XD
+  type: terminal
+  code: T64.84XD
+  description: Toxic effect of other mycotoxin food contaminants, undetermined, subsequent encounter
+- id: t_T64_84XS
+  type: terminal
+  code: T64.84XS
+  description: Toxic effect of other mycotoxin food contaminants, undetermined, sequela

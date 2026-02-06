@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q54
+  title: Hypospadias
+  description: Guided coding for hypospadias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q54
+nodes:
+- id: q_Q54
+  type: question
+  question: 'Select the specific type of hypospadias:'
+  answers:
+  - text: balanic
+    code: balanic
+    next: t_Q54_0
+  - text: penile
+    code: penile
+    next: t_Q54_1
+  - text: penoscrotal
+    code: penoscrotal
+    next: t_Q54_2
+  - text: perineal
+    code: perineal
+    next: t_Q54_3
+  - text: Congenital chordee
+    code: congenital_chordee
+    next: t_Q54_4
+  - text: Other hypospadias
+    code: other_hypospadias
+    next: t_Q54_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q54_9
+- id: t_Q54_0
+  type: terminal
+  code: Q54.0
+  description: Hypospadias, balanic
+- id: t_Q54_1
+  type: terminal
+  code: Q54.1
+  description: Hypospadias, penile
+- id: t_Q54_2
+  type: terminal
+  code: Q54.2
+  description: Hypospadias, penoscrotal
+- id: t_Q54_3
+  type: terminal
+  code: Q54.3
+  description: Hypospadias, perineal
+- id: t_Q54_4
+  type: terminal
+  code: Q54.4
+  description: Congenital chordee
+- id: t_Q54_8
+  type: terminal
+  code: Q54.8
+  description: Other hypospadias
+- id: t_Q54_9
+  type: terminal
+  code: Q54.9
+  description: Hypospadias, unspecified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q63
+  title: Other congenital malformations of kidney
+  description: Guided coding for other congenital malformations of kidney
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q63
+nodes:
+- id: q_Q63
+  type: question
+  question: 'Select the specific type of other congenital malformations of kidney:'
+  answers:
+  - text: Accessory kidney
+    code: accessory_kidney
+    next: t_Q63_0
+  - text: Lobulated, fused and horseshoe kidney
+    code: lobulated_fused_and_horseshoe_
+    next: t_Q63_1
+  - text: Ectopic kidney
+    code: ectopic_kidney
+    next: t_Q63_2
+  - text: Hyperplastic and giant kidney
+    code: hyperplastic_and_giant_kidney
+    next: t_Q63_3
+  - text: specified congenital malformations of kidney
+    code: specified_congenital_malformat
+    next: t_Q63_8
+  - text: Congenital malformation of kidney, unspecified
+    code: congenital_malformation_of_kid
+    next: t_Q63_9
+- id: t_Q63_0
+  type: terminal
+  code: Q63.0
+  description: Accessory kidney
+- id: t_Q63_1
+  type: terminal
+  code: Q63.1
+  description: Lobulated, fused and horseshoe kidney
+- id: t_Q63_2
+  type: terminal
+  code: Q63.2
+  description: Ectopic kidney
+- id: t_Q63_3
+  type: terminal
+  code: Q63.3
+  description: Hyperplastic and giant kidney
+- id: t_Q63_8
+  type: terminal
+  code: Q63.8
+  description: Other specified congenital malformations of kidney
+- id: t_Q63_9
+  type: terminal
+  code: Q63.9
+  description: Congenital malformation of kidney, unspecified

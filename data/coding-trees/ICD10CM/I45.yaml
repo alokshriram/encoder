@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I45
+  title: Other conduction disorders
+  description: Guided coding for other conduction disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I45
+nodes:
+- id: q_I45
+  type: question
+  question: 'Select the specific type of other conduction disorders:'
+  answers:
+  - text: Right fascicular block
+    code: right_fascicular_block
+    next: t_I45_0
+  - text: and unspecified right bundle-branch block
+    code: and_unspecified_right_bundle_b
+    next: q_I45_1
+  - text: Bifascicular block
+    code: bifascicular_block
+    next: t_I45_2
+  - text: Trifascicular block
+    code: trifascicular_block
+    next: t_I45_3
+  - text: Nonspecific intraventricular block
+    code: nonspecific_intraventricular_b
+    next: t_I45_4
+  - text: specified heart block
+    code: specified_heart_block
+    next: t_I45_5
+  - text: Pre-excitation syndrome
+    code: pre_excitation_syndrome
+    next: t_I45_6
+  - text: specified conduction disorders
+    code: specified_conduction_disorders
+    next: q_I45_8
+  - text: Conduction disorder, unspecified
+    code: conduction_disorder_unspecifie
+    next: t_I45_9
+- id: q_I45_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Unspecified right bundle-branch block
+    code: unspecified_right_bundle_branc
+    next: t_I45_10
+  - text: right bundle-branch block
+    code: right_bundle_branch_block
+    next: t_I45_19
+- id: q_I45_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Long QT syndrome
+    code: long_qt_syndrome
+    next: t_I45_81
+  - text: Other specified conduction disorders
+    code: other_specified_conduction_dis
+    next: t_I45_89
+- id: t_I45_0
+  type: terminal
+  code: I45.0
+  description: Right fascicular block
+- id: t_I45_10
+  type: terminal
+  code: I45.10
+  description: Unspecified right bundle-branch block
+- id: t_I45_19
+  type: terminal
+  code: I45.19
+  description: Other right bundle-branch block
+- id: t_I45_2
+  type: terminal
+  code: I45.2
+  description: Bifascicular block
+- id: t_I45_3
+  type: terminal
+  code: I45.3
+  description: Trifascicular block
+- id: t_I45_4
+  type: terminal
+  code: I45.4
+  description: Nonspecific intraventricular block
+- id: t_I45_5
+  type: terminal
+  code: I45.5
+  description: Other specified heart block
+- id: t_I45_6
+  type: terminal
+  code: I45.6
+  description: Pre-excitation syndrome
+- id: t_I45_81
+  type: terminal
+  code: I45.81
+  description: Long QT syndrome
+- id: t_I45_89
+  type: terminal
+  code: I45.89
+  description: Other specified conduction disorders
+- id: t_I45_9
+  type: terminal
+  code: I45.9
+  description: Conduction disorder, unspecified

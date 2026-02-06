@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z00
+  title: Encounter for general examination without complaint, suspected or reported diagnosis
+  description: Guided coding for encounter for general examination without complaint, suspected or reported diagnosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z00
+nodes:
+- id: q_Z00
+  type: question
+  question: 'Select the specific type of encounter for general examination without complaint, suspected or reported diagnosis:'
+  answers:
+  - text: adult medical examination
+    code: adult_medical_examination
+    next: q_Z00_0
+  - text: newborn, infant and child health examinations
+    code: newborn_infant_and_child_healt
+    next: q_Z00_1
+  - text: examination for period of rapid growth in childhood
+    code: examination_for_period_of_rapi
+    next: t_Z00_2
+  - text: examination for adolescent development state
+    code: examination_for_adolescent_dev
+    next: t_Z00_3
+  - text: examination of potential donor of organ and tissue
+    code: examination_of_potential_donor
+    next: t_Z00_5
+  - text: examination for normal comparison and control in clinical research program
+    code: examination_for_normal_compari
+    next: t_Z00_6
+  - text: examination for period of delayed growth in childhood
+    code: examination_for_period_of_dela
+    next: q_Z00_7
+  - text: other general examination
+    code: other_general_examination
+    next: t_Z00_8
+- id: q_Z00_0
+  type: question
+  question: 'Select the specific type of encounter for general adult medical examination:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z00_00
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z00_01
+- id: q_Z00_11
+  type: question
+  question: 'Select the specific type of newborn health examination:'
+  answers:
+  - text: Health examination for newborn under 8 days old
+    code: health_examination_for_newborn
+    next: t_Z00_110
+  - text: Health examination for newborn 8 to 28 days old
+    code: health_examination_for_newborn_2
+    next: t_Z00_111
+- id: q_Z00_12
+  type: question
+  question: 'Select the specific type of encounter for routine child health examination:'
+  answers:
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z00_121
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z00_129
+- id: q_Z00_1
+  type: question
+  question: 'Select the specific type of encounter for newborn, infant and child health examinations:'
+  answers:
+  - text: Newborn health examination
+    code: newborn_health_examination
+    next: q_Z00_11
+  - text: routine child health examination
+    code: routine_child_health_examinati
+    next: q_Z00_12
+- id: q_Z00_7
+  type: question
+  question: 'Select the specific type of encounter for examination for period of delayed growth in childhood:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z00_70
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z00_71
+- id: t_Z00_00
+  type: terminal
+  code: Z00.00
+  description: Encounter for general adult medical examination without abnormal findings
+- id: t_Z00_01
+  type: terminal
+  code: Z00.01
+  description: Encounter for general adult medical examination with abnormal findings
+- id: t_Z00_110
+  type: terminal
+  code: Z00.110
+  description: Health examination for newborn under 8 days old
+- id: t_Z00_111
+  type: terminal
+  code: Z00.111
+  description: Health examination for newborn 8 to 28 days old
+- id: t_Z00_121
+  type: terminal
+  code: Z00.121
+  description: Encounter for routine child health examination with abnormal findings
+- id: t_Z00_129
+  type: terminal
+  code: Z00.129
+  description: Encounter for routine child health examination without abnormal findings
+- id: t_Z00_2
+  type: terminal
+  code: Z00.2
+  description: Encounter for examination for period of rapid growth in childhood
+- id: t_Z00_3
+  type: terminal
+  code: Z00.3
+  description: Encounter for examination for adolescent development state
+- id: t_Z00_5
+  type: terminal
+  code: Z00.5
+  description: Encounter for examination of potential donor of organ and tissue
+- id: t_Z00_6
+  type: terminal
+  code: Z00.6
+  description: Encounter for examination for normal comparison and control in clinical research program
+- id: t_Z00_70
+  type: terminal
+  code: Z00.70
+  description: Encounter for examination for period of delayed growth in childhood without abnormal findings
+- id: t_Z00_71
+  type: terminal
+  code: Z00.71
+  description: Encounter for examination for period of delayed growth in childhood with abnormal findings
+- id: t_Z00_8
+  type: terminal
+  code: Z00.8
+  description: Encounter for other general examination

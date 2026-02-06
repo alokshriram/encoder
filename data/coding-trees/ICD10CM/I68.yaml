@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I68
+  title: Cerebrovascular disorders in diseases classified elsewhere
+  description: Guided coding for cerebrovascular disorders in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I68
+nodes:
+- id: q_I68
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebral amyloid angiopathy
+    code: cerebral_amyloid_angiopathy
+    next: t_I68_0
+  - text: Cerebral arteritis in other diseases classified elsewhere
+    code: cerebral_arteritis_in_other_di
+    next: t_I68_2
+  - text: Other cerebrovascular disorders in diseases classified elsewhere
+    code: other_cerebrovascular_disorder
+    next: t_I68_8
+- id: t_I68_0
+  type: terminal
+  code: I68.0
+  description: Cerebral amyloid angiopathy
+- id: t_I68_2
+  type: terminal
+  code: I68.2
+  description: Cerebral arteritis in other diseases classified elsewhere
+- id: t_I68_8
+  type: terminal
+  code: I68.8
+  description: Other cerebrovascular disorders in diseases classified elsewhere

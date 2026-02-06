@@ -1,0 +1,476 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V28
+  title: Motorcycle rider injured in noncollision transport accident
+  description: Guided coding for motorcycle rider injured in noncollision transport accident
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V28
+nodes:
+- id: q_V28
+  type: question
+  question: 'Select the specific type of motorcycle rider injured in noncollision transport accident:'
+  answers:
+  - text: driver injured in noncollision transport accident in nontraffic accident
+    code: driver_injured_in_noncollision
+    next: q_V28_0
+  - text: passenger injured in noncollision transport accident in nontraffic accident
+    code: passenger_injured_in_noncollis
+    next: q_V28_1
+  - text: Unspecified motorcycle rider injured in noncollision transport accident in nontraffic accident
+    code: unspecified_motorcycle_rider_i
+    next: q_V28_2
+  - text: Person boarding or alighting a motorcycle injured in noncollision transport accident
+    code: person_boarding_or_alighting_a
+    next: q_V28_3
+  - text: driver injured in noncollision transport accident in traffic accident
+    code: driver_injured_in_noncollision_2
+    next: q_V28_4
+  - text: passenger injured in noncollision transport accident in traffic accident
+    code: passenger_injured_in_noncollis_2
+    next: q_V28_5
+  - text: Unspecified motorcycle rider injured in noncollision transport accident in traffic accident
+    code: unspecified_motorcycle_rider_i_2
+    next: q_V28_9
+- id: q_V28_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_01XD
+  - text: sequela
+    code: sequela
+    next: t_V28_01XS
+- id: q_V28_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_09XD
+  - text: sequela
+    code: sequela
+    next: t_V28_09XS
+- id: q_V28_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in noncollision transport accident in nontraffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V28_01
+  - text: Other motorcycle driver injured in noncollision transport accident in nontraffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V28_09
+- id: q_V28_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_11XD
+  - text: sequela
+    code: sequela
+    next: t_V28_11XS
+- id: q_V28_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_19XD
+  - text: sequela
+    code: sequela
+    next: t_V28_19XS
+- id: q_V28_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in noncollision transport accident in nontraffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V28_11
+  - text: Other motorcycle passenger injured in noncollision transport accident in nontraffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V28_19
+- id: q_V28_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_21XD
+  - text: sequela
+    code: sequela
+    next: t_V28_21XS
+- id: q_V28_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_29XD
+  - text: sequela
+    code: sequela
+    next: t_V28_29XS
+- id: q_V28_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in noncollision transport accident in nontraffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V28_21
+  - text: rider of other motorcycle injured in noncollision transport accident in nontraffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V28_29
+- id: q_V28_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_31XD
+  - text: sequela
+    code: sequela
+    next: t_V28_31XS
+- id: q_V28_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_39XD
+  - text: sequela
+    code: sequela
+    next: t_V28_39XS
+- id: q_V28_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an electric (assisted) bicycle injured in noncollision transport accident
+    code: an_electric_assisted_bicycle_i
+    next: q_V28_31
+  - text: other motorcycle injured in noncollision transport accident
+    code: other_motorcycle_injured_in_no
+    next: q_V28_39
+- id: q_V28_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_41XD
+  - text: sequela
+    code: sequela
+    next: t_V28_41XS
+- id: q_V28_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_49XD
+  - text: sequela
+    code: sequela
+    next: t_V28_49XS
+- id: q_V28_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in noncollision transport accident in traffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V28_41
+  - text: Other motorcycle driver injured in noncollision transport accident in traffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V28_49
+- id: q_V28_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_51XD
+  - text: sequela
+    code: sequela
+    next: t_V28_51XS
+- id: q_V28_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_59XD
+  - text: sequela
+    code: sequela
+    next: t_V28_59XS
+- id: q_V28_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in noncollision transport accident in traffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V28_51
+  - text: Other motorcycle passenger injured in noncollision transport accident in traffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V28_59
+- id: q_V28_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_91XD
+  - text: sequela
+    code: sequela
+    next: t_V28_91XS
+- id: q_V28_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V28_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V28_99XD
+  - text: sequela
+    code: sequela
+    next: t_V28_99XS
+- id: q_V28_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in noncollision transport accident in traffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V28_91
+  - text: rider of other motorcycle injured in noncollision transport accident in traffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V28_99
+- id: t_V28_01XA
+  type: terminal
+  code: V28.01XA
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in nontraffic accident, initial
+    encounter
+- id: t_V28_01XD
+  type: terminal
+  code: V28.01XD
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in nontraffic accident, subsequent
+    encounter
+- id: t_V28_01XS
+  type: terminal
+  code: V28.01XS
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V28_09XA
+  type: terminal
+  code: V28.09XA
+  description: Other motorcycle driver injured in noncollision transport accident in nontraffic accident, initial encounter
+- id: t_V28_09XD
+  type: terminal
+  code: V28.09XD
+  description: Other motorcycle driver injured in noncollision transport accident in nontraffic accident, subsequent encounter
+- id: t_V28_09XS
+  type: terminal
+  code: V28.09XS
+  description: Other motorcycle driver injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V28_11XA
+  type: terminal
+  code: V28.11XA
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in nontraffic accident, initial
+    encounter
+- id: t_V28_11XD
+  type: terminal
+  code: V28.11XD
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in nontraffic accident, subsequent
+    encounter
+- id: t_V28_11XS
+  type: terminal
+  code: V28.11XS
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V28_19XA
+  type: terminal
+  code: V28.19XA
+  description: Other motorcycle passenger injured in noncollision transport accident in nontraffic accident, initial encounter
+- id: t_V28_19XD
+  type: terminal
+  code: V28.19XD
+  description: Other motorcycle passenger injured in noncollision transport accident in nontraffic accident, subsequent encounter
+- id: t_V28_19XS
+  type: terminal
+  code: V28.19XS
+  description: Other motorcycle passenger injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V28_21XA
+  type: terminal
+  code: V28.21XA
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in nontraffic accident,
+    initial encounter
+- id: t_V28_21XD
+  type: terminal
+  code: V28.21XD
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in nontraffic accident,
+    subsequent encounter
+- id: t_V28_21XS
+  type: terminal
+  code: V28.21XS
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in nontraffic accident,
+    sequela
+- id: t_V28_29XA
+  type: terminal
+  code: V28.29XA
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in nontraffic accident, initial
+    encounter
+- id: t_V28_29XD
+  type: terminal
+  code: V28.29XD
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in nontraffic accident, subsequent
+    encounter
+- id: t_V28_29XS
+  type: terminal
+  code: V28.29XS
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V28_31XA
+  type: terminal
+  code: V28.31XA
+  description: Person boarding or alighting an electric (assisted) bicycle injured in noncollision transport accident, initial
+    encounter
+- id: t_V28_31XD
+  type: terminal
+  code: V28.31XD
+  description: Person boarding or alighting an electric (assisted) bicycle injured in noncollision transport accident, subsequent
+    encounter
+- id: t_V28_31XS
+  type: terminal
+  code: V28.31XS
+  description: Person boarding or alighting an electric (assisted) bicycle injured in noncollision transport accident, sequela
+- id: t_V28_39XA
+  type: terminal
+  code: V28.39XA
+  description: Person boarding or alighting other motorcycle injured in noncollision transport accident, initial encounter
+- id: t_V28_39XD
+  type: terminal
+  code: V28.39XD
+  description: Person boarding or alighting other motorcycle injured in noncollision transport accident, subsequent encounter
+- id: t_V28_39XS
+  type: terminal
+  code: V28.39XS
+  description: Person boarding or alighting other motorcycle injured in noncollision transport accident, sequela
+- id: t_V28_41XA
+  type: terminal
+  code: V28.41XA
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in traffic accident, initial
+    encounter
+- id: t_V28_41XD
+  type: terminal
+  code: V28.41XD
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in traffic accident, subsequent
+    encounter
+- id: t_V28_41XS
+  type: terminal
+  code: V28.41XS
+  description: Electric (assisted) bicycle driver injured in noncollision transport accident in traffic accident, sequela
+- id: t_V28_49XA
+  type: terminal
+  code: V28.49XA
+  description: Other motorcycle driver injured in noncollision transport accident in traffic accident, initial encounter
+- id: t_V28_49XD
+  type: terminal
+  code: V28.49XD
+  description: Other motorcycle driver injured in noncollision transport accident in traffic accident, subsequent encounter
+- id: t_V28_49XS
+  type: terminal
+  code: V28.49XS
+  description: Other motorcycle driver injured in noncollision transport accident in traffic accident, sequela
+- id: t_V28_51XA
+  type: terminal
+  code: V28.51XA
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in traffic accident, initial
+    encounter
+- id: t_V28_51XD
+  type: terminal
+  code: V28.51XD
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in traffic accident, subsequent
+    encounter
+- id: t_V28_51XS
+  type: terminal
+  code: V28.51XS
+  description: Electric (assisted) bicycle passenger injured in noncollision transport accident in traffic accident, sequela
+- id: t_V28_59XA
+  type: terminal
+  code: V28.59XA
+  description: Other motorcycle passenger injured in noncollision transport accident in traffic accident, initial encounter
+- id: t_V28_59XD
+  type: terminal
+  code: V28.59XD
+  description: Other motorcycle passenger injured in noncollision transport accident in traffic accident, subsequent encounter
+- id: t_V28_59XS
+  type: terminal
+  code: V28.59XS
+  description: Other motorcycle passenger injured in noncollision transport accident in traffic accident, sequela
+- id: t_V28_91XA
+  type: terminal
+  code: V28.91XA
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in traffic accident,
+    initial encounter
+- id: t_V28_91XD
+  type: terminal
+  code: V28.91XD
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in traffic accident,
+    subsequent encounter
+- id: t_V28_91XS
+  type: terminal
+  code: V28.91XS
+  description: Unspecified electric (assisted) bicycle rider injured in noncollision transport accident in traffic accident,
+    sequela
+- id: t_V28_99XA
+  type: terminal
+  code: V28.99XA
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in traffic accident, initial
+    encounter
+- id: t_V28_99XD
+  type: terminal
+  code: V28.99XD
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in traffic accident, subsequent
+    encounter
+- id: t_V28_99XS
+  type: terminal
+  code: V28.99XS
+  description: Unspecified rider of other motorcycle injured in noncollision transport accident in traffic accident, sequela

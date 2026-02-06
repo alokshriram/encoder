@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K40
+  title: Inguinal hernia
+  description: Guided coding for inguinal hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K40
+nodes:
+- id: q_K40
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Bilateral inguinal hernia, with obstruction, without gangrene
+    code: bilateral_inguinal_hernia_with
+    next: q_K40_0
+  - text: Bilateral inguinal hernia, with gangrene
+    code: bilateral_inguinal_hernia_with_2
+    next: q_K40_1
+  - text: Bilateral inguinal hernia, without obstruction or gangrene
+    code: bilateral_inguinal_hernia_with_3
+    next: q_K40_2
+  - text: Unilateral inguinal hernia, with obstruction, without gangrene
+    code: unilateral_inguinal_hernia_wit
+    next: q_K40_3
+  - text: Unilateral inguinal hernia, with gangrene
+    code: unilateral_inguinal_hernia_wit_2
+    next: q_K40_4
+  - text: Unilateral inguinal hernia, without obstruction or gangrene
+    code: unilateral_inguinal_hernia_wit_3
+    next: q_K40_9
+- id: q_K40_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_00
+  - text: recurrent
+    code: recurrent
+    next: t_K40_01
+- id: q_K40_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_10
+  - text: recurrent
+    code: recurrent
+    next: t_K40_11
+- id: q_K40_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_20
+  - text: recurrent
+    code: recurrent
+    next: t_K40_21
+- id: q_K40_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_30
+  - text: recurrent
+    code: recurrent
+    next: t_K40_31
+- id: q_K40_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_40
+  - text: recurrent
+    code: recurrent
+    next: t_K40_41
+- id: q_K40_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K40_90
+  - text: recurrent
+    code: recurrent
+    next: t_K40_91
+- id: t_K40_00
+  type: terminal
+  code: K40.00
+  description: Bilateral inguinal hernia, with obstruction, without gangrene, not specified as recurrent
+- id: t_K40_01
+  type: terminal
+  code: K40.01
+  description: Bilateral inguinal hernia, with obstruction, without gangrene, recurrent
+- id: t_K40_10
+  type: terminal
+  code: K40.10
+  description: Bilateral inguinal hernia, with gangrene, not specified as recurrent
+- id: t_K40_11
+  type: terminal
+  code: K40.11
+  description: Bilateral inguinal hernia, with gangrene, recurrent
+- id: t_K40_20
+  type: terminal
+  code: K40.20
+  description: Bilateral inguinal hernia, without obstruction or gangrene, not specified as recurrent
+- id: t_K40_21
+  type: terminal
+  code: K40.21
+  description: Bilateral inguinal hernia, without obstruction or gangrene, recurrent
+- id: t_K40_30
+  type: terminal
+  code: K40.30
+  description: Unilateral inguinal hernia, with obstruction, without gangrene, not specified as recurrent
+- id: t_K40_31
+  type: terminal
+  code: K40.31
+  description: Unilateral inguinal hernia, with obstruction, without gangrene, recurrent
+- id: t_K40_40
+  type: terminal
+  code: K40.40
+  description: Unilateral inguinal hernia, with gangrene, not specified as recurrent
+- id: t_K40_41
+  type: terminal
+  code: K40.41
+  description: Unilateral inguinal hernia, with gangrene, recurrent
+- id: t_K40_90
+  type: terminal
+  code: K40.90
+  description: Unilateral inguinal hernia, without obstruction or gangrene, not specified as recurrent
+- id: t_K40_91
+  type: terminal
+  code: K40.91
+  description: Unilateral inguinal hernia, without obstruction or gangrene, recurrent

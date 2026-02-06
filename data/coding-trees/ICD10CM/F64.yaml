@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F64
+  title: Gender identity disorders
+  description: Guided coding for gender identity disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F64
+nodes:
+- id: q_F64
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Transsexualism
+    code: transsexualism
+    next: t_F64_0
+  - text: Dual role transvestism
+    code: dual_role_transvestism
+    next: t_F64_1
+  - text: disorder of childhood
+    code: disorder_of_childhood
+    next: t_F64_2
+  - text: Other gender identity disorders
+    code: other_gender_identity_disorder
+    next: t_F64_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F64_9
+- id: t_F64_0
+  type: terminal
+  code: F64.0
+  description: Transsexualism
+- id: t_F64_1
+  type: terminal
+  code: F64.1
+  description: Dual role transvestism
+- id: t_F64_2
+  type: terminal
+  code: F64.2
+  description: Gender identity disorder of childhood
+- id: t_F64_8
+  type: terminal
+  code: F64.8
+  description: Other gender identity disorders
+- id: t_F64_9
+  type: terminal
+  code: F64.9
+  description: Gender identity disorder, unspecified

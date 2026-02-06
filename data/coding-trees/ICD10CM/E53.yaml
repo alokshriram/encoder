@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E53
+  title: Deficiency of other B group vitamins
+  description: Guided coding for deficiency of other b group vitamins
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E53
+nodes:
+- id: q_E53
+  type: question
+  question: 'Select the specific type of deficiency of other b group vitamins:'
+  answers:
+  - text: Riboflavin deficiency
+    code: riboflavin_deficiency
+    next: t_E53_0
+  - text: Pyridoxine deficiency
+    code: pyridoxine_deficiency
+    next: t_E53_1
+  - text: specified B group vitamins
+    code: specified_b_group_vitamins
+    next: t_E53_8
+  - text: Vitamin B deficiency, unspecified
+    code: vitamin_b_deficiency_unspecifi
+    next: t_E53_9
+- id: t_E53_0
+  type: terminal
+  code: E53.0
+  description: Riboflavin deficiency
+- id: t_E53_1
+  type: terminal
+  code: E53.1
+  description: Pyridoxine deficiency
+- id: t_E53_8
+  type: terminal
+  code: E53.8
+  description: Deficiency of other specified B group vitamins
+- id: t_E53_9
+  type: terminal
+  code: E53.9
+  description: Vitamin B deficiency, unspecified

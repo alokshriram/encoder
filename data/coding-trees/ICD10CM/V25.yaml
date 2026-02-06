@@ -1,0 +1,496 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V25
+  title: Motorcycle rider injured in collision with railway train or railway vehicle
+  description: Guided coding for motorcycle rider injured in collision with railway train or railway vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V25
+nodes:
+- id: q_V25
+  type: question
+  question: 'Select the specific type of motorcycle rider injured in collision with railway train or railway vehicle:'
+  answers:
+  - text: driver injured in collision with railway train or railway vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V25_0
+  - text: passenger injured in collision with railway train or railway vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V25_1
+  - text: Unspecified motorcycle rider injured in collision with railway train or railway vehicle in nontraffic accident
+    code: unspecified_motorcycle_rider_i
+    next: q_V25_2
+  - text: Person boarding or alighting a motorcycle injured in collision with railway train or railway vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V25_3
+  - text: driver injured in collision with railway train or railway vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V25_4
+  - text: passenger injured in collision with railway train or railway vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V25_5
+  - text: Unspecified motorcycle rider injured in collision with railway train or railway vehicle in traffic accident
+    code: unspecified_motorcycle_rider_i_2
+    next: q_V25_9
+- id: q_V25_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_01XD
+  - text: sequela
+    code: sequela
+    next: t_V25_01XS
+- id: q_V25_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_09XD
+  - text: sequela
+    code: sequela
+    next: t_V25_09XS
+- id: q_V25_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in nontraffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V25_01
+  - text: Other motorcycle driver injured in collision with railway train or railway vehicle in nontraffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V25_09
+- id: q_V25_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_11XD
+  - text: sequela
+    code: sequela
+    next: t_V25_11XS
+- id: q_V25_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_19XD
+  - text: sequela
+    code: sequela
+    next: t_V25_19XS
+- id: q_V25_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in nontraffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V25_11
+  - text: Other motorcycle passenger injured in collision with railway train or railway vehicle in nontraffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V25_19
+- id: q_V25_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_21XD
+  - text: sequela
+    code: sequela
+    next: t_V25_21XS
+- id: q_V25_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_29XD
+  - text: sequela
+    code: sequela
+    next: t_V25_29XS
+- id: q_V25_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in nontraffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V25_21
+  - text: rider of other motorcycle injured in collision with railway train or railway vehicle in nontraffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V25_29
+- id: q_V25_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_31XD
+  - text: sequela
+    code: sequela
+    next: t_V25_31XS
+- id: q_V25_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_39XD
+  - text: sequela
+    code: sequela
+    next: t_V25_39XS
+- id: q_V25_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an electric (assisted) bicycle injured in collision with railway train or railway vehicle
+    code: an_electric_assisted_bicycle_i
+    next: q_V25_31
+  - text: other motorcycle injured in collision with railway train or railway vehicle
+    code: other_motorcycle_injured_in_co
+    next: q_V25_39
+- id: q_V25_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_41XD
+  - text: sequela
+    code: sequela
+    next: t_V25_41XS
+- id: q_V25_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_49XD
+  - text: sequela
+    code: sequela
+    next: t_V25_49XS
+- id: q_V25_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in traffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V25_41
+  - text: Other motorcycle driver injured in collision with railway train or railway vehicle in traffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V25_49
+- id: q_V25_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_51XD
+  - text: sequela
+    code: sequela
+    next: t_V25_51XS
+- id: q_V25_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_59XD
+  - text: sequela
+    code: sequela
+    next: t_V25_59XS
+- id: q_V25_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in traffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V25_51
+  - text: Other motorcycle passenger injured in collision with railway train or railway vehicle in traffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V25_59
+- id: q_V25_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_91XD
+  - text: sequela
+    code: sequela
+    next: t_V25_91XS
+- id: q_V25_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V25_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V25_99XD
+  - text: sequela
+    code: sequela
+    next: t_V25_99XS
+- id: q_V25_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in traffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V25_91
+  - text: rider of other motorcycle injured in collision with railway train or railway vehicle in traffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V25_99
+- id: t_V25_01XA
+  type: terminal
+  code: V25.01XA
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in nontraffic
+    accident, initial encounter
+- id: t_V25_01XD
+  type: terminal
+  code: V25.01XD
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V25_01XS
+  type: terminal
+  code: V25.01XS
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in nontraffic
+    accident, sequela
+- id: t_V25_09XA
+  type: terminal
+  code: V25.09XA
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V25_09XD
+  type: terminal
+  code: V25.09XD
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V25_09XS
+  type: terminal
+  code: V25.09XS
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V25_11XA
+  type: terminal
+  code: V25.11XA
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in nontraffic
+    accident, initial encounter
+- id: t_V25_11XD
+  type: terminal
+  code: V25.11XD
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V25_11XS
+  type: terminal
+  code: V25.11XS
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in nontraffic
+    accident, sequela
+- id: t_V25_19XA
+  type: terminal
+  code: V25.19XA
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V25_19XD
+  type: terminal
+  code: V25.19XD
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V25_19XS
+  type: terminal
+  code: V25.19XS
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V25_21XA
+  type: terminal
+  code: V25.21XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    nontraffic accident, initial encounter
+- id: t_V25_21XD
+  type: terminal
+  code: V25.21XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    nontraffic accident, subsequent encounter
+- id: t_V25_21XS
+  type: terminal
+  code: V25.21XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    nontraffic accident, sequela
+- id: t_V25_29XA
+  type: terminal
+  code: V25.29XA
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in nontraffic
+    accident, initial encounter
+- id: t_V25_29XD
+  type: terminal
+  code: V25.29XD
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V25_29XS
+  type: terminal
+  code: V25.29XS
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in nontraffic
+    accident, sequela
+- id: t_V25_31XA
+  type: terminal
+  code: V25.31XA
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with railway train or railway
+    vehicle, initial encounter
+- id: t_V25_31XD
+  type: terminal
+  code: V25.31XD
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with railway train or railway
+    vehicle, subsequent encounter
+- id: t_V25_31XS
+  type: terminal
+  code: V25.31XS
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with railway train or railway
+    vehicle, sequela
+- id: t_V25_39XA
+  type: terminal
+  code: V25.39XA
+  description: Person boarding or alighting other motorcycle injured in collision with railway train or railway vehicle, initial
+    encounter
+- id: t_V25_39XD
+  type: terminal
+  code: V25.39XD
+  description: Person boarding or alighting other motorcycle injured in collision with railway train or railway vehicle, subsequent
+    encounter
+- id: t_V25_39XS
+  type: terminal
+  code: V25.39XS
+  description: Person boarding or alighting other motorcycle injured in collision with railway train or railway vehicle, sequela
+- id: t_V25_41XA
+  type: terminal
+  code: V25.41XA
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in traffic accident,
+    initial encounter
+- id: t_V25_41XD
+  type: terminal
+  code: V25.41XD
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in traffic accident,
+    subsequent encounter
+- id: t_V25_41XS
+  type: terminal
+  code: V25.41XS
+  description: Electric (assisted) bicycle driver injured in collision with railway train or railway vehicle in traffic accident,
+    sequela
+- id: t_V25_49XA
+  type: terminal
+  code: V25.49XA
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V25_49XD
+  type: terminal
+  code: V25.49XD
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V25_49XS
+  type: terminal
+  code: V25.49XS
+  description: Other motorcycle driver injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V25_51XA
+  type: terminal
+  code: V25.51XA
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in traffic
+    accident, initial encounter
+- id: t_V25_51XD
+  type: terminal
+  code: V25.51XD
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in traffic
+    accident, subsequent encounter
+- id: t_V25_51XS
+  type: terminal
+  code: V25.51XS
+  description: Electric (assisted) bicycle passenger injured in collision with railway train or railway vehicle in traffic
+    accident, sequela
+- id: t_V25_59XA
+  type: terminal
+  code: V25.59XA
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in traffic accident,
+    initial encounter
+- id: t_V25_59XD
+  type: terminal
+  code: V25.59XD
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in traffic accident,
+    subsequent encounter
+- id: t_V25_59XS
+  type: terminal
+  code: V25.59XS
+  description: Other motorcycle passenger injured in collision with railway train or railway vehicle in traffic accident,
+    sequela
+- id: t_V25_91XA
+  type: terminal
+  code: V25.91XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    traffic accident, initial encounter
+- id: t_V25_91XD
+  type: terminal
+  code: V25.91XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    traffic accident, subsequent encounter
+- id: t_V25_91XS
+  type: terminal
+  code: V25.91XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with railway train or railway vehicle in
+    traffic accident, sequela
+- id: t_V25_99XA
+  type: terminal
+  code: V25.99XA
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in traffic
+    accident, initial encounter
+- id: t_V25_99XD
+  type: terminal
+  code: V25.99XD
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in traffic
+    accident, subsequent encounter
+- id: t_V25_99XS
+  type: terminal
+  code: V25.99XS
+  description: Unspecified rider of other motorcycle injured in collision with railway train or railway vehicle in traffic
+    accident, sequela

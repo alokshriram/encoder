@@ -1,0 +1,393 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M50
+  title: Cervical disc disorders
+  description: Guided coding for cervical disc disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M50
+nodes:
+- id: q_M50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder with myelopathy
+    code: disorder_with_myelopathy
+    next: q_M50_0
+  - text: disorder with radiculopathy
+    code: disorder_with_radiculopathy
+    next: q_M50_1
+  - text: Other cervical disc displacement
+    code: other_cervical_disc_displaceme
+    next: q_M50_2
+  - text: Other cervical disc degeneration
+    code: other_cervical_disc_degenerati
+    next: q_M50_3
+  - text: Other cervical disc disorders
+    code: other_cervical_disc_disorders
+    next: q_M50_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: q_M50_9
+- id: q_M50_02
+  type: question
+  question: 'Select the specific type of cervical disc disorder with myelopathy, mid-cervical region:'
+  answers:
+  - text: unspecified level
+    code: unspecified_level
+    next: t_M50_020
+  - text: at C4-C5 level with myelopathy
+    code: at_c4_c5_level_with_myelopathy
+    next: t_M50_021
+  - text: at C5-C6 level with myelopathy
+    code: at_c5_c6_level_with_myelopathy
+    next: t_M50_022
+  - text: at C6-C7 level with myelopathy
+    code: at_c6_c7_level_with_myelopathy
+    next: t_M50_023
+- id: q_M50_0
+  type: question
+  question: 'Select the specific type of cervical disc disorder with myelopathy:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_00
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_01
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_02
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_03
+- id: q_M50_12
+  type: question
+  question: 'Select the specific type of cervical disc disorder with radiculopathy, mid-cervical region:'
+  answers:
+  - text: Mid-cervical disc disorder, unspecified level
+    code: mid_cervical_disc_disorder_uns
+    next: t_M50_120
+  - text: at C4-C5 level with radiculopathy
+    code: at_c4_c5_level_with_radiculopa
+    next: t_M50_121
+  - text: at C5-C6 level with radiculopathy
+    code: at_c5_c6_level_with_radiculopa
+    next: t_M50_122
+  - text: at C6-C7 level with radiculopathy
+    code: at_c6_c7_level_with_radiculopa
+    next: t_M50_123
+- id: q_M50_1
+  type: question
+  question: 'Select the specific type of cervical disc disorder with radiculopathy:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_10
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_11
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_13
+- id: q_M50_22
+  type: question
+  question: 'Select the specific type of other cervical disc displacement, mid-cervical region:'
+  answers:
+  - text: unspecified level
+    code: unspecified_level
+    next: t_M50_220
+  - text: displacement at C4-C5 level
+    code: displacement_at_c4_c5_level
+    next: t_M50_221
+  - text: displacement at C5-C6 level
+    code: displacement_at_c5_c6_level
+    next: t_M50_222
+  - text: displacement at C6-C7 level
+    code: displacement_at_c6_c7_level
+    next: t_M50_223
+- id: q_M50_2
+  type: question
+  question: 'Select the specific type of other cervical disc displacement:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_20
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_21
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_22
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_23
+- id: q_M50_32
+  type: question
+  question: 'Select the specific type of other cervical disc degeneration, mid-cervical region:'
+  answers:
+  - text: unspecified level
+    code: unspecified_level
+    next: t_M50_320
+  - text: degeneration at C4-C5 level
+    code: degeneration_at_c4_c5_level
+    next: t_M50_321
+  - text: degeneration at C5-C6 level
+    code: degeneration_at_c5_c6_level
+    next: t_M50_322
+  - text: degeneration at C6-C7 level
+    code: degeneration_at_c6_c7_level
+    next: t_M50_323
+- id: q_M50_3
+  type: question
+  question: 'Select the specific type of other cervical disc degeneration:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_30
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_31
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_32
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_33
+- id: q_M50_82
+  type: question
+  question: 'Select the specific type of other cervical disc disorders, mid-cervical region:'
+  answers:
+  - text: unspecified level
+    code: unspecified_level
+    next: t_M50_820
+  - text: disorders at C4-C5 level
+    code: disorders_at_c4_c5_level
+    next: t_M50_821
+  - text: disorders at C5-C6 level
+    code: disorders_at_c5_c6_level
+    next: t_M50_822
+  - text: disorders at C6-C7 level
+    code: disorders_at_c6_c7_level
+    next: t_M50_823
+- id: q_M50_8
+  type: question
+  question: 'Select the specific type of other cervical disc disorders:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_80
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_81
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_82
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_83
+- id: q_M50_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified cervical disc disorder, mid-cervical region, unspecified level
+    code: unspecified_cervical_disc_diso
+    next: t_M50_920
+  - text: Unspecified cervical disc disorder at C4-C5 level
+    code: unspecified_cervical_disc_diso_2
+    next: t_M50_921
+  - text: Unspecified cervical disc disorder at C5-C6 level
+    code: unspecified_cervical_disc_diso_3
+    next: t_M50_922
+  - text: Unspecified cervical disc disorder at C6-C7 level
+    code: unspecified_cervical_disc_diso_4
+    next: t_M50_923
+- id: q_M50_9
+  type: question
+  question: 'Select the specific type of cervical disc disorder, unspecified:'
+  answers:
+  - text: unspecified cervical region
+    code: unspecified_cervical_region
+    next: t_M50_90
+  - text: high cervical region
+    code: high_cervical_region
+    next: t_M50_91
+  - text: mid-cervical region
+    code: mid_cervical_region
+    next: q_M50_92
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M50_93
+- id: t_M50_00
+  type: terminal
+  code: M50.00
+  description: Cervical disc disorder with myelopathy, unspecified cervical region
+- id: t_M50_01
+  type: terminal
+  code: M50.01
+  description: Cervical disc disorder with myelopathy, high cervical region
+- id: t_M50_020
+  type: terminal
+  code: M50.020
+  description: Cervical disc disorder with myelopathy, mid-cervical region, unspecified level
+- id: t_M50_021
+  type: terminal
+  code: M50.021
+  description: Cervical disc disorder at C4-C5 level with myelopathy
+- id: t_M50_022
+  type: terminal
+  code: M50.022
+  description: Cervical disc disorder at C5-C6 level with myelopathy
+- id: t_M50_023
+  type: terminal
+  code: M50.023
+  description: Cervical disc disorder at C6-C7 level with myelopathy
+- id: t_M50_03
+  type: terminal
+  code: M50.03
+  description: Cervical disc disorder with myelopathy, cervicothoracic region
+- id: t_M50_10
+  type: terminal
+  code: M50.10
+  description: Cervical disc disorder with radiculopathy, unspecified cervical region
+- id: t_M50_11
+  type: terminal
+  code: M50.11
+  description: Cervical disc disorder with radiculopathy, high cervical region
+- id: t_M50_120
+  type: terminal
+  code: M50.120
+  description: Mid-cervical disc disorder, unspecified level
+- id: t_M50_121
+  type: terminal
+  code: M50.121
+  description: Cervical disc disorder at C4-C5 level with radiculopathy
+- id: t_M50_122
+  type: terminal
+  code: M50.122
+  description: Cervical disc disorder at C5-C6 level with radiculopathy
+- id: t_M50_123
+  type: terminal
+  code: M50.123
+  description: Cervical disc disorder at C6-C7 level with radiculopathy
+- id: t_M50_13
+  type: terminal
+  code: M50.13
+  description: Cervical disc disorder with radiculopathy, cervicothoracic region
+- id: t_M50_20
+  type: terminal
+  code: M50.20
+  description: Other cervical disc displacement, unspecified cervical region
+- id: t_M50_21
+  type: terminal
+  code: M50.21
+  description: Other cervical disc displacement, high cervical region
+- id: t_M50_220
+  type: terminal
+  code: M50.220
+  description: Other cervical disc displacement, mid-cervical region, unspecified level
+- id: t_M50_221
+  type: terminal
+  code: M50.221
+  description: Other cervical disc displacement at C4-C5 level
+- id: t_M50_222
+  type: terminal
+  code: M50.222
+  description: Other cervical disc displacement at C5-C6 level
+- id: t_M50_223
+  type: terminal
+  code: M50.223
+  description: Other cervical disc displacement at C6-C7 level
+- id: t_M50_23
+  type: terminal
+  code: M50.23
+  description: Other cervical disc displacement, cervicothoracic region
+- id: t_M50_30
+  type: terminal
+  code: M50.30
+  description: Other cervical disc degeneration, unspecified cervical region
+- id: t_M50_31
+  type: terminal
+  code: M50.31
+  description: Other cervical disc degeneration, high cervical region
+- id: t_M50_320
+  type: terminal
+  code: M50.320
+  description: Other cervical disc degeneration, mid-cervical region, unspecified level
+- id: t_M50_321
+  type: terminal
+  code: M50.321
+  description: Other cervical disc degeneration at C4-C5 level
+- id: t_M50_322
+  type: terminal
+  code: M50.322
+  description: Other cervical disc degeneration at C5-C6 level
+- id: t_M50_323
+  type: terminal
+  code: M50.323
+  description: Other cervical disc degeneration at C6-C7 level
+- id: t_M50_33
+  type: terminal
+  code: M50.33
+  description: Other cervical disc degeneration, cervicothoracic region
+- id: t_M50_80
+  type: terminal
+  code: M50.80
+  description: Other cervical disc disorders, unspecified cervical region
+- id: t_M50_81
+  type: terminal
+  code: M50.81
+  description: Other cervical disc disorders, high cervical region
+- id: t_M50_820
+  type: terminal
+  code: M50.820
+  description: Other cervical disc disorders, mid-cervical region, unspecified level
+- id: t_M50_821
+  type: terminal
+  code: M50.821
+  description: Other cervical disc disorders at C4-C5 level
+- id: t_M50_822
+  type: terminal
+  code: M50.822
+  description: Other cervical disc disorders at C5-C6 level
+- id: t_M50_823
+  type: terminal
+  code: M50.823
+  description: Other cervical disc disorders at C6-C7 level
+- id: t_M50_83
+  type: terminal
+  code: M50.83
+  description: Other cervical disc disorders, cervicothoracic region
+- id: t_M50_90
+  type: terminal
+  code: M50.90
+  description: Cervical disc disorder, unspecified, unspecified cervical region
+- id: t_M50_91
+  type: terminal
+  code: M50.91
+  description: Cervical disc disorder, unspecified, high cervical region
+- id: t_M50_920
+  type: terminal
+  code: M50.920
+  description: Unspecified cervical disc disorder, mid-cervical region, unspecified level
+- id: t_M50_921
+  type: terminal
+  code: M50.921
+  description: Unspecified cervical disc disorder at C4-C5 level
+- id: t_M50_922
+  type: terminal
+  code: M50.922
+  description: Unspecified cervical disc disorder at C5-C6 level
+- id: t_M50_923
+  type: terminal
+  code: M50.923
+  description: Unspecified cervical disc disorder at C6-C7 level
+- id: t_M50_93
+  type: terminal
+  code: M50.93
+  description: Cervical disc disorder, unspecified, cervicothoracic region

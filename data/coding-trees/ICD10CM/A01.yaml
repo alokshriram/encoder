@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A01
+  title: Typhoid and paratyphoid fevers
+  description: Guided coding for typhoid and paratyphoid fevers
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A01
+nodes:
+- id: q_A01
+  type: question
+  question: 'Select the specific type of typhoid and paratyphoid fevers:'
+  answers:
+  - text: fever
+    code: fever
+    next: q_A01_0
+  - text: Paratyphoid fever A
+    code: paratyphoid_fever_a
+    next: t_A01_1
+  - text: Paratyphoid fever B
+    code: paratyphoid_fever_b
+    next: t_A01_2
+  - text: Paratyphoid fever C
+    code: paratyphoid_fever_c
+    next: t_A01_3
+  - text: Paratyphoid fever, unspecified
+    code: paratyphoid_fever_unspecified
+    next: t_A01_4
+- id: q_A01_0
+  type: question
+  question: 'Select the specific type of typhoid fever:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A01_00
+  - text: meningitis
+    code: meningitis
+    next: t_A01_01
+  - text: with heart involvement
+    code: with_heart_involvement
+    next: t_A01_02
+  - text: pneumonia
+    code: pneumonia
+    next: t_A01_03
+  - text: arthritis
+    code: arthritis
+    next: t_A01_04
+  - text: osteomyelitis
+    code: osteomyelitis
+    next: t_A01_05
+  - text: with other complications
+    code: with_other_complications
+    next: t_A01_09
+- id: t_A01_00
+  type: terminal
+  code: A01.00
+  description: Typhoid fever, unspecified
+- id: t_A01_01
+  type: terminal
+  code: A01.01
+  description: Typhoid meningitis
+- id: t_A01_02
+  type: terminal
+  code: A01.02
+  description: Typhoid fever with heart involvement
+- id: t_A01_03
+  type: terminal
+  code: A01.03
+  description: Typhoid pneumonia
+- id: t_A01_04
+  type: terminal
+  code: A01.04
+  description: Typhoid arthritis
+- id: t_A01_05
+  type: terminal
+  code: A01.05
+  description: Typhoid osteomyelitis
+- id: t_A01_09
+  type: terminal
+  code: A01.09
+  description: Typhoid fever with other complications
+- id: t_A01_1
+  type: terminal
+  code: A01.1
+  description: Paratyphoid fever A
+- id: t_A01_2
+  type: terminal
+  code: A01.2
+  description: Paratyphoid fever B
+- id: t_A01_3
+  type: terminal
+  code: A01.3
+  description: Paratyphoid fever C
+- id: t_A01_4
+  type: terminal
+  code: A01.4
+  description: Paratyphoid fever, unspecified

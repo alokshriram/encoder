@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G31
+  title: Other degenerative diseases of nervous system, not elsewhere classified
+  description: Guided coding for other degenerative diseases of nervous system, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G31
+nodes:
+- id: q_G31
+  type: question
+  question: 'Select the specific type of other degenerative diseases of nervous system, not elsewhere classified:'
+  answers:
+  - text: Frontotemporal dementia
+    code: frontotemporal_dementia
+    next: q_G31_0
+  - text: Senile degeneration of brain, not elsewhere classified
+    code: senile_degeneration_of_brain_n
+    next: t_G31_1
+  - text: Degeneration of nervous system due to alcohol
+    code: degeneration_of_nervous_system
+    next: t_G31_2
+  - text: specified degenerative diseases of nervous system
+    code: specified_degenerative_disease
+    next: q_G31_8
+  - text: Degenerative disease of nervous system, unspecified
+    code: degenerative_disease_of_nervou
+    next: t_G31_9
+- id: q_G31_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pick's disease
+    code: pick_s_disease
+    next: t_G31_01
+  - text: Other frontotemporal neurocognitive disorder
+    code: other_frontotemporal_neurocogn
+    next: t_G31_09
+- id: q_G31_8
+  type: question
+  question: 'Select the specific type of other specified degenerative diseases of nervous system:'
+  answers:
+  - text: Leukodystrophy, unspecified
+    code: leukodystrophy_unspecified
+    next: t_G31_80
+  - text: Alpers disease
+    code: alpers_disease
+    next: t_G31_81
+  - text: Leigh's disease
+    code: leigh_s_disease
+    next: t_G31_82
+  - text: Neurocognitive disorder with Lewy bodies
+    code: neurocognitive_disorder_with_l
+    next: t_G31_83
+  - text: Mild cognitive impairment of uncertain or unknown etiology
+    code: mild_cognitive_impairment_of_u
+    next: t_G31_84
+  - text: Corticobasal degeneration
+    code: corticobasal_degeneration
+    next: t_G31_85
+  - text: Alexander disease
+    code: alexander_disease
+    next: t_G31_86
+  - text: Primary progressive apraxia of speech
+    code: primary_progressive_apraxia_of
+    next: t_G31_87
+  - text: Other specified degenerative diseases of nervous system
+    code: other_specified_degenerative_d
+    next: t_G31_89
+- id: t_G31_01
+  type: terminal
+  code: G31.01
+  description: Pick's disease
+- id: t_G31_09
+  type: terminal
+  code: G31.09
+  description: Other frontotemporal neurocognitive disorder
+- id: t_G31_1
+  type: terminal
+  code: G31.1
+  description: Senile degeneration of brain, not elsewhere classified
+- id: t_G31_2
+  type: terminal
+  code: G31.2
+  description: Degeneration of nervous system due to alcohol
+- id: t_G31_80
+  type: terminal
+  code: G31.80
+  description: Leukodystrophy, unspecified
+- id: t_G31_81
+  type: terminal
+  code: G31.81
+  description: Alpers disease
+- id: t_G31_82
+  type: terminal
+  code: G31.82
+  description: Leigh's disease
+- id: t_G31_83
+  type: terminal
+  code: G31.83
+  description: Neurocognitive disorder with Lewy bodies
+- id: t_G31_84
+  type: terminal
+  code: G31.84
+  description: Mild cognitive impairment of uncertain or unknown etiology
+- id: t_G31_85
+  type: terminal
+  code: G31.85
+  description: Corticobasal degeneration
+- id: t_G31_86
+  type: terminal
+  code: G31.86
+  description: Alexander disease
+- id: t_G31_87
+  type: terminal
+  code: G31.87
+  description: Primary progressive apraxia of speech
+- id: t_G31_89
+  type: terminal
+  code: G31.89
+  description: Other specified degenerative diseases of nervous system
+- id: t_G31_9
+  type: terminal
+  code: G31.9
+  description: Degenerative disease of nervous system, unspecified

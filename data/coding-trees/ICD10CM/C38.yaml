@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C38
+  title: Malignant neoplasm of heart, mediastinum and pleura
+  description: Guided coding for malignant neoplasm of heart, mediastinum and pleura
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C38
+nodes:
+- id: q_C38
+  type: question
+  question: 'Select the specific type of malignant neoplasm of heart, mediastinum and pleura:'
+  answers:
+  - text: heart
+    code: heart
+    next: t_C38_0
+  - text: anterior mediastinum
+    code: anterior_mediastinum
+    next: t_C38_1
+  - text: posterior mediastinum
+    code: posterior_mediastinum
+    next: t_C38_2
+  - text: mediastinum, part unspecified
+    code: mediastinum_part_unspecified
+    next: t_C38_3
+  - text: pleura
+    code: pleura
+    next: t_C38_4
+  - text: overlapping sites of heart, mediastinum and pleura
+    code: overlapping_sites_of_heart_med
+    next: t_C38_8
+- id: t_C38_0
+  type: terminal
+  code: C38.0
+  description: Malignant neoplasm of heart
+- id: t_C38_1
+  type: terminal
+  code: C38.1
+  description: Malignant neoplasm of anterior mediastinum
+- id: t_C38_2
+  type: terminal
+  code: C38.2
+  description: Malignant neoplasm of posterior mediastinum
+- id: t_C38_3
+  type: terminal
+  code: C38.3
+  description: Malignant neoplasm of mediastinum, part unspecified
+- id: t_C38_4
+  type: terminal
+  code: C38.4
+  description: Malignant neoplasm of pleura
+- id: t_C38_8
+  type: terminal
+  code: C38.8
+  description: Malignant neoplasm of overlapping sites of heart, mediastinum and pleura

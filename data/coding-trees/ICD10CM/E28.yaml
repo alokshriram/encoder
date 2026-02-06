@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E28
+  title: Ovarian dysfunction
+  description: Guided coding for ovarian dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E28
+nodes:
+- id: q_E28
+  type: question
+  question: 'Select the specific type of ovarian dysfunction:'
+  answers:
+  - text: Estrogen excess
+    code: estrogen_excess
+    next: t_E28_0
+  - text: Androgen excess
+    code: androgen_excess
+    next: t_E28_1
+  - text: Polycystic ovarian syndrome
+    code: polycystic_ovarian_syndrome
+    next: t_E28_2
+  - text: Primary ovarian failure
+    code: primary_ovarian_failure
+    next: q_E28_3
+  - text: Other ovarian dysfunction
+    code: other_ovarian_dysfunction
+    next: t_E28_8
+  - text: unspecified
+    code: unspecified
+    next: t_E28_9
+- id: q_E28_31
+  type: question
+  question: 'Select the specific type of premature menopause:'
+  answers:
+  - text: Symptomatic premature menopause
+    code: symptomatic_premature_menopaus
+    next: t_E28_310
+  - text: Asymptomatic premature menopause
+    code: asymptomatic_premature_menopau
+    next: t_E28_319
+- id: q_E28_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Premature menopause
+    code: premature_menopause
+    next: q_E28_31
+  - text: Other primary ovarian failure
+    code: other_primary_ovarian_failure
+    next: t_E28_39
+- id: t_E28_0
+  type: terminal
+  code: E28.0
+  description: Estrogen excess
+- id: t_E28_1
+  type: terminal
+  code: E28.1
+  description: Androgen excess
+- id: t_E28_2
+  type: terminal
+  code: E28.2
+  description: Polycystic ovarian syndrome
+- id: t_E28_310
+  type: terminal
+  code: E28.310
+  description: Symptomatic premature menopause
+- id: t_E28_319
+  type: terminal
+  code: E28.319
+  description: Asymptomatic premature menopause
+- id: t_E28_39
+  type: terminal
+  code: E28.39
+  description: Other primary ovarian failure
+- id: t_E28_8
+  type: terminal
+  code: E28.8
+  description: Other ovarian dysfunction
+- id: t_E28_9
+  type: terminal
+  code: E28.9
+  description: Ovarian dysfunction, unspecified

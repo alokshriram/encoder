@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z84
+  title: Family history of other conditions
+  description: Guided coding for family history of other conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z84
+nodes:
+- id: q_Z84
+  type: question
+  question: 'Select the specific type of family history of other conditions:'
+  answers:
+  - text: diseases of the skin and subcutaneous tissue
+    code: diseases_of_the_skin_and_subcu
+    next: t_Z84_0
+  - text: disorders of kidney and ureter
+    code: disorders_of_kidney_and_ureter
+    next: q_Z84_1
+  - text: diseases of the genitourinary system
+    code: diseases_of_the_genitourinary_
+    next: t_Z84_2
+  - text: consanguinity
+    code: consanguinity
+    next: t_Z84_3
+  - text: specified conditions
+    code: specified_conditions
+    next: q_Z84_8
+  - text: exposure to diethylstilbestrol
+    code: exposure_to_diethylstilbestrol
+    next: t_Z84_A
+- id: q_Z84_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: APOL1-mediated kidney disease [AMKD]
+    code: apol1_mediated_kidney_disease_
+    next: t_Z84_11
+  - text: other disorders of kidney and ureter
+    code: other_disorders_of_kidney_and_
+    next: t_Z84_19
+- id: q_Z84_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carrier of genetic disease
+    code: carrier_of_genetic_disease
+    next: t_Z84_81
+  - text: sudden infant death syndrome
+    code: sudden_infant_death_syndrome
+    next: t_Z84_82
+  - text: Family history of other specified conditions
+    code: family_history_of_other_specif
+    next: t_Z84_89
+- id: t_Z84_0
+  type: terminal
+  code: Z84.0
+  description: Family history of diseases of the skin and subcutaneous tissue
+- id: t_Z84_11
+  type: terminal
+  code: Z84.11
+  description: Family history of APOL1-mediated kidney disease [AMKD]
+- id: t_Z84_19
+  type: terminal
+  code: Z84.19
+  description: Family history of other disorders of kidney and ureter
+- id: t_Z84_2
+  type: terminal
+  code: Z84.2
+  description: Family history of other diseases of the genitourinary system
+- id: t_Z84_3
+  type: terminal
+  code: Z84.3
+  description: Family history of consanguinity
+- id: t_Z84_81
+  type: terminal
+  code: Z84.81
+  description: Family history of carrier of genetic disease
+- id: t_Z84_82
+  type: terminal
+  code: Z84.82
+  description: Family history of sudden infant death syndrome
+- id: t_Z84_89
+  type: terminal
+  code: Z84.89
+  description: Family history of other specified conditions
+- id: t_Z84_A
+  type: terminal
+  code: Z84.A
+  description: Family history of exposure to diethylstilbestrol

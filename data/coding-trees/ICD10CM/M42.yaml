@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M42
+  title: Spinal osteochondrosis
+  description: Guided coding for spinal osteochondrosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M42
+nodes:
+- id: q_M42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Juvenile osteochondrosis of spine
+    code: juvenile_osteochondrosis_of_sp
+    next: q_M42_0
+  - text: Adult osteochondrosis of spine
+    code: adult_osteochondrosis_of_spine
+    next: q_M42_1
+  - text: unspecified
+    code: unspecified
+    next: t_M42_9
+- id: q_M42_0
+  type: question
+  question: 'Select the specific type of juvenile osteochondrosis of spine:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M42_00
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M42_01
+  - text: cervical region
+    code: cervical_region
+    next: t_M42_02
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M42_03
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M42_04
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M42_05
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M42_06
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M42_07
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M42_08
+  - text: multiple sites in spine
+    code: multiple_sites_in_spine
+    next: t_M42_09
+- id: q_M42_1
+  type: question
+  question: 'Select the specific type of adult osteochondrosis of spine:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M42_10
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M42_11
+  - text: cervical region
+    code: cervical_region
+    next: t_M42_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M42_13
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M42_14
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M42_15
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M42_16
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M42_17
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M42_18
+  - text: multiple sites in spine
+    code: multiple_sites_in_spine
+    next: t_M42_19
+- id: t_M42_00
+  type: terminal
+  code: M42.00
+  description: Juvenile osteochondrosis of spine, site unspecified
+- id: t_M42_01
+  type: terminal
+  code: M42.01
+  description: Juvenile osteochondrosis of spine, occipito-atlanto-axial region
+- id: t_M42_02
+  type: terminal
+  code: M42.02
+  description: Juvenile osteochondrosis of spine, cervical region
+- id: t_M42_03
+  type: terminal
+  code: M42.03
+  description: Juvenile osteochondrosis of spine, cervicothoracic region
+- id: t_M42_04
+  type: terminal
+  code: M42.04
+  description: Juvenile osteochondrosis of spine, thoracic region
+- id: t_M42_05
+  type: terminal
+  code: M42.05
+  description: Juvenile osteochondrosis of spine, thoracolumbar region
+- id: t_M42_06
+  type: terminal
+  code: M42.06
+  description: Juvenile osteochondrosis of spine, lumbar region
+- id: t_M42_07
+  type: terminal
+  code: M42.07
+  description: Juvenile osteochondrosis of spine, lumbosacral region
+- id: t_M42_08
+  type: terminal
+  code: M42.08
+  description: Juvenile osteochondrosis of spine, sacral and sacrococcygeal region
+- id: t_M42_09
+  type: terminal
+  code: M42.09
+  description: Juvenile osteochondrosis of spine, multiple sites in spine
+- id: t_M42_10
+  type: terminal
+  code: M42.10
+  description: Adult osteochondrosis of spine, site unspecified
+- id: t_M42_11
+  type: terminal
+  code: M42.11
+  description: Adult osteochondrosis of spine, occipito-atlanto-axial region
+- id: t_M42_12
+  type: terminal
+  code: M42.12
+  description: Adult osteochondrosis of spine, cervical region
+- id: t_M42_13
+  type: terminal
+  code: M42.13
+  description: Adult osteochondrosis of spine, cervicothoracic region
+- id: t_M42_14
+  type: terminal
+  code: M42.14
+  description: Adult osteochondrosis of spine, thoracic region
+- id: t_M42_15
+  type: terminal
+  code: M42.15
+  description: Adult osteochondrosis of spine, thoracolumbar region
+- id: t_M42_16
+  type: terminal
+  code: M42.16
+  description: Adult osteochondrosis of spine, lumbar region
+- id: t_M42_17
+  type: terminal
+  code: M42.17
+  description: Adult osteochondrosis of spine, lumbosacral region
+- id: t_M42_18
+  type: terminal
+  code: M42.18
+  description: Adult osteochondrosis of spine, sacral and sacrococcygeal region
+- id: t_M42_19
+  type: terminal
+  code: M42.19
+  description: Adult osteochondrosis of spine, multiple sites in spine
+- id: t_M42_9
+  type: terminal
+  code: M42.9
+  description: Spinal osteochondrosis, unspecified

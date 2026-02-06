@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C11
+  title: Malignant neoplasm of nasopharynx
+  description: Guided coding for malignant neoplasm of nasopharynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C11
+nodes:
+- id: q_C11
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: superior wall of nasopharynx
+    code: superior_wall_of_nasopharynx
+    next: t_C11_0
+  - text: posterior wall of nasopharynx
+    code: posterior_wall_of_nasopharynx
+    next: t_C11_1
+  - text: lateral wall of nasopharynx
+    code: lateral_wall_of_nasopharynx
+    next: t_C11_2
+  - text: anterior wall of nasopharynx
+    code: anterior_wall_of_nasopharynx
+    next: t_C11_3
+  - text: overlapping sites of nasopharynx
+    code: overlapping_sites_of_nasophary
+    next: t_C11_8
+  - text: unspecified
+    code: unspecified
+    next: t_C11_9
+- id: t_C11_0
+  type: terminal
+  code: C11.0
+  description: Malignant neoplasm of superior wall of nasopharynx
+- id: t_C11_1
+  type: terminal
+  code: C11.1
+  description: Malignant neoplasm of posterior wall of nasopharynx
+- id: t_C11_2
+  type: terminal
+  code: C11.2
+  description: Malignant neoplasm of lateral wall of nasopharynx
+- id: t_C11_3
+  type: terminal
+  code: C11.3
+  description: Malignant neoplasm of anterior wall of nasopharynx
+- id: t_C11_8
+  type: terminal
+  code: C11.8
+  description: Malignant neoplasm of overlapping sites of nasopharynx
+- id: t_C11_9
+  type: terminal
+  code: C11.9
+  description: Malignant neoplasm of nasopharynx, unspecified

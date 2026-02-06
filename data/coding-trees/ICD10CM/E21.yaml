@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E21
+  title: Hyperparathyroidism and other disorders of parathyroid gland
+  description: Guided coding for hyperparathyroidism and other disorders of parathyroid gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E21
+nodes:
+- id: q_E21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary hyperparathyroidism
+    code: primary_hyperparathyroidism
+    next: t_E21_0
+  - text: Secondary hyperparathyroidism, not elsewhere classified
+    code: secondary_hyperparathyroidism_
+    next: t_E21_1
+  - text: Other hyperparathyroidism
+    code: other_hyperparathyroidism
+    next: t_E21_2
+  - text: Hyperparathyroidism, unspecified
+    code: hyperparathyroidism_unspecifie
+    next: t_E21_3
+  - text: Other specified disorders of parathyroid gland
+    code: other_specified_disorders_of_p
+    next: t_E21_4
+  - text: Disorder of parathyroid gland, unspecified
+    code: disorder_of_parathyroid_gland_
+    next: t_E21_5
+- id: t_E21_0
+  type: terminal
+  code: E21.0
+  description: Primary hyperparathyroidism
+- id: t_E21_1
+  type: terminal
+  code: E21.1
+  description: Secondary hyperparathyroidism, not elsewhere classified
+- id: t_E21_2
+  type: terminal
+  code: E21.2
+  description: Other hyperparathyroidism
+- id: t_E21_3
+  type: terminal
+  code: E21.3
+  description: Hyperparathyroidism, unspecified
+- id: t_E21_4
+  type: terminal
+  code: E21.4
+  description: Other specified disorders of parathyroid gland
+- id: t_E21_5
+  type: terminal
+  code: E21.5
+  description: Disorder of parathyroid gland, unspecified

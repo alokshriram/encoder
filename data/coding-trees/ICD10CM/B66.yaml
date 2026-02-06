@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B66
+  title: Other fluke infections
+  description: Guided coding for other fluke infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B66
+nodes:
+- id: q_B66
+  type: question
+  question: 'Select the specific type of other fluke infections:'
+  answers:
+  - text: Opisthorchiasis
+    code: opisthorchiasis
+    next: t_B66_0
+  - text: Clonorchiasis
+    code: clonorchiasis
+    next: t_B66_1
+  - text: Dicroceliasis
+    code: dicroceliasis
+    next: t_B66_2
+  - text: Fascioliasis
+    code: fascioliasis
+    next: t_B66_3
+  - text: Paragonimiasis
+    code: paragonimiasis
+    next: t_B66_4
+  - text: Fasciolopsiasis
+    code: fasciolopsiasis
+    next: t_B66_5
+  - text: specified fluke infections
+    code: specified_fluke_infections
+    next: t_B66_8
+  - text: Fluke infection, unspecified
+    code: fluke_infection_unspecified
+    next: t_B66_9
+- id: t_B66_0
+  type: terminal
+  code: B66.0
+  description: Opisthorchiasis
+- id: t_B66_1
+  type: terminal
+  code: B66.1
+  description: Clonorchiasis
+- id: t_B66_2
+  type: terminal
+  code: B66.2
+  description: Dicroceliasis
+- id: t_B66_3
+  type: terminal
+  code: B66.3
+  description: Fascioliasis
+- id: t_B66_4
+  type: terminal
+  code: B66.4
+  description: Paragonimiasis
+- id: t_B66_5
+  type: terminal
+  code: B66.5
+  description: Fasciolopsiasis
+- id: t_B66_8
+  type: terminal
+  code: B66.8
+  description: Other specified fluke infections
+- id: t_B66_9
+  type: terminal
+  code: B66.9
+  description: Fluke infection, unspecified

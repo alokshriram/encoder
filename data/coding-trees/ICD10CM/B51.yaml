@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B51
+  title: Plasmodium vivax malaria
+  description: Guided coding for plasmodium vivax malaria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B51
+nodes:
+- id: q_B51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with rupture of spleen
+    code: with_rupture_of_spleen
+    next: t_B51_0
+  - text: with other complications
+    code: with_other_complications
+    next: t_B51_8
+  - text: without complication
+    code: without_complication
+    next: t_B51_9
+- id: t_B51_0
+  type: terminal
+  code: B51.0
+  description: Plasmodium vivax malaria with rupture of spleen
+- id: t_B51_8
+  type: terminal
+  code: B51.8
+  description: Plasmodium vivax malaria with other complications
+- id: t_B51_9
+  type: terminal
+  code: B51.9
+  description: Plasmodium vivax malaria without complication

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A25
+  title: Rat-bite fevers
+  description: Guided coding for rat-bite fevers
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A25
+nodes:
+- id: q_A25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Spirillosis
+    code: spirillosis
+    next: t_A25_0
+  - text: Streptobacillosis
+    code: streptobacillosis
+    next: t_A25_1
+  - text: fever, unspecified
+    code: fever_unspecified
+    next: t_A25_9
+- id: t_A25_0
+  type: terminal
+  code: A25.0
+  description: Spirillosis
+- id: t_A25_1
+  type: terminal
+  code: A25.1
+  description: Streptobacillosis
+- id: t_A25_9
+  type: terminal
+  code: A25.9
+  description: Rat-bite fever, unspecified

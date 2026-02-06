@@ -1,0 +1,407 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O24
+  title: Diabetes mellitus in pregnancy, childbirth, and the puerperium
+  description: Guided coding for diabetes mellitus in pregnancy, childbirth, and the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O24
+nodes:
+- id: q_O24
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pre-existing type 1 diabetes mellitus, in pregnancy, childbirth and the puerperium
+    code: pre_existing_type_1_diabetes_m
+    next: q_O24_0
+  - text: Pre-existing type 2 diabetes mellitus, in pregnancy, childbirth and the puerperium
+    code: pre_existing_type_2_diabetes_m
+    next: q_O24_1
+  - text: Unspecified pre-existing diabetes mellitus in pregnancy, childbirth and the puerperium
+    code: unspecified_pre_existing_diabe
+    next: q_O24_3
+  - text: Gestational diabetes mellitus
+    code: gestational_diabetes_mellitus
+    next: q_O24_4
+  - text: Other pre-existing diabetes mellitus in pregnancy, childbirth, and the puerperium
+    code: other_pre_existing_diabetes_me
+    next: q_O24_8
+  - text: Unspecified diabetes mellitus in pregnancy, childbirth and the puerperium
+    code: unspecified_diabetes_mellitus_
+    next: q_O24_9
+- id: q_O24_01
+  type: question
+  question: 'Select the specific type of pre-existing type 1 diabetes mellitus, in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O24_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O24_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O24_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O24_019
+- id: q_O24_0
+  type: question
+  question: 'Select the specific type of pre-existing type 1 diabetes mellitus, in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O24_01
+  - text: childbirth
+    code: childbirth
+    next: t_O24_02
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O24_03
+- id: q_O24_11
+  type: question
+  question: 'Select the specific type of pre-existing type 2 diabetes mellitus, in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O24_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O24_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O24_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O24_119
+- id: q_O24_1
+  type: question
+  question: 'Select the specific type of pre-existing type 2 diabetes mellitus, in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O24_11
+  - text: childbirth
+    code: childbirth
+    next: t_O24_12
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O24_13
+- id: q_O24_31
+  type: question
+  question: 'Select the specific type of unspecified pre-existing diabetes mellitus in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O24_311
+  - text: second trimester
+    code: second_trimester
+    next: t_O24_312
+  - text: third trimester
+    code: third_trimester
+    next: t_O24_313
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O24_319
+- id: q_O24_3
+  type: question
+  question: 'Select the specific type of unspecified pre-existing diabetes mellitus in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O24_31
+  - text: childbirth
+    code: childbirth
+    next: t_O24_32
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O24_33
+- id: q_O24_41
+  type: question
+  question: 'Select the specific type of gestational diabetes mellitus in pregnancy:'
+  answers:
+  - text: diet controlled
+    code: diet_controlled
+    next: t_O24_410
+  - text: insulin controlled
+    code: insulin_controlled
+    next: t_O24_414
+  - text: controlled by oral hypoglycemic drugs
+    code: controlled_by_oral_hypoglycemi
+    next: t_O24_415
+  - text: unspecified control
+    code: unspecified_control
+    next: t_O24_419
+- id: q_O24_42
+  type: question
+  question: 'Select the specific type of gestational diabetes mellitus in childbirth:'
+  answers:
+  - text: diet controlled
+    code: diet_controlled
+    next: t_O24_420
+  - text: insulin controlled
+    code: insulin_controlled
+    next: t_O24_424
+  - text: controlled by oral hypoglycemic drugs
+    code: controlled_by_oral_hypoglycemi
+    next: t_O24_425
+  - text: unspecified control
+    code: unspecified_control
+    next: t_O24_429
+- id: q_O24_43
+  type: question
+  question: 'Select the specific type of gestational diabetes mellitus in the puerperium:'
+  answers:
+  - text: diet controlled
+    code: diet_controlled
+    next: t_O24_430
+  - text: insulin controlled
+    code: insulin_controlled
+    next: t_O24_434
+  - text: puerperium, controlled by oral hypoglycemic drugs
+    code: puerperium_controlled_by_oral_
+    next: t_O24_435
+  - text: unspecified control
+    code: unspecified_control
+    next: t_O24_439
+- id: q_O24_4
+  type: question
+  question: 'Select the specific type of gestational diabetes mellitus:'
+  answers:
+  - text: in pregnancy
+    code: in_pregnancy
+    next: q_O24_41
+  - text: in childbirth
+    code: in_childbirth
+    next: q_O24_42
+  - text: in the puerperium
+    code: in_the_puerperium
+    next: q_O24_43
+- id: q_O24_81
+  type: question
+  question: 'Select the specific type of other pre-existing diabetes mellitus in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O24_811
+  - text: second trimester
+    code: second_trimester
+    next: t_O24_812
+  - text: third trimester
+    code: third_trimester
+    next: t_O24_813
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O24_819
+- id: q_O24_8
+  type: question
+  question: 'Select the specific type of other pre-existing diabetes mellitus in pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O24_81
+  - text: childbirth
+    code: childbirth
+    next: t_O24_82
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O24_83
+- id: q_O24_91
+  type: question
+  question: 'Select the specific type of unspecified diabetes mellitus in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O24_911
+  - text: second trimester
+    code: second_trimester
+    next: t_O24_912
+  - text: third trimester
+    code: third_trimester
+    next: t_O24_913
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O24_919
+- id: q_O24_9
+  type: question
+  question: 'Select the specific type of unspecified diabetes mellitus in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O24_91
+  - text: childbirth
+    code: childbirth
+    next: t_O24_92
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O24_93
+- id: t_O24_011
+  type: terminal
+  code: O24.011
+  description: Pre-existing type 1 diabetes mellitus, in pregnancy, first trimester
+- id: t_O24_012
+  type: terminal
+  code: O24.012
+  description: Pre-existing type 1 diabetes mellitus, in pregnancy, second trimester
+- id: t_O24_013
+  type: terminal
+  code: O24.013
+  description: Pre-existing type 1 diabetes mellitus, in pregnancy, third trimester
+- id: t_O24_019
+  type: terminal
+  code: O24.019
+  description: Pre-existing type 1 diabetes mellitus, in pregnancy, unspecified trimester
+- id: t_O24_02
+  type: terminal
+  code: O24.02
+  description: Pre-existing type 1 diabetes mellitus, in childbirth
+- id: t_O24_03
+  type: terminal
+  code: O24.03
+  description: Pre-existing type 1 diabetes mellitus, in the puerperium
+- id: t_O24_111
+  type: terminal
+  code: O24.111
+  description: Pre-existing type 2 diabetes mellitus, in pregnancy, first trimester
+- id: t_O24_112
+  type: terminal
+  code: O24.112
+  description: Pre-existing type 2 diabetes mellitus, in pregnancy, second trimester
+- id: t_O24_113
+  type: terminal
+  code: O24.113
+  description: Pre-existing type 2 diabetes mellitus, in pregnancy, third trimester
+- id: t_O24_119
+  type: terminal
+  code: O24.119
+  description: Pre-existing type 2 diabetes mellitus, in pregnancy, unspecified trimester
+- id: t_O24_12
+  type: terminal
+  code: O24.12
+  description: Pre-existing type 2 diabetes mellitus, in childbirth
+- id: t_O24_13
+  type: terminal
+  code: O24.13
+  description: Pre-existing type 2 diabetes mellitus, in the puerperium
+- id: t_O24_311
+  type: terminal
+  code: O24.311
+  description: Unspecified pre-existing diabetes mellitus in pregnancy, first trimester
+- id: t_O24_312
+  type: terminal
+  code: O24.312
+  description: Unspecified pre-existing diabetes mellitus in pregnancy, second trimester
+- id: t_O24_313
+  type: terminal
+  code: O24.313
+  description: Unspecified pre-existing diabetes mellitus in pregnancy, third trimester
+- id: t_O24_319
+  type: terminal
+  code: O24.319
+  description: Unspecified pre-existing diabetes mellitus in pregnancy, unspecified trimester
+- id: t_O24_32
+  type: terminal
+  code: O24.32
+  description: Unspecified pre-existing diabetes mellitus in childbirth
+- id: t_O24_33
+  type: terminal
+  code: O24.33
+  description: Unspecified pre-existing diabetes mellitus in the puerperium
+- id: t_O24_410
+  type: terminal
+  code: O24.410
+  description: Gestational diabetes mellitus in pregnancy, diet controlled
+- id: t_O24_414
+  type: terminal
+  code: O24.414
+  description: Gestational diabetes mellitus in pregnancy, insulin controlled
+- id: t_O24_415
+  type: terminal
+  code: O24.415
+  description: Gestational diabetes mellitus in pregnancy, controlled by oral hypoglycemic drugs
+- id: t_O24_419
+  type: terminal
+  code: O24.419
+  description: Gestational diabetes mellitus in pregnancy, unspecified control
+- id: t_O24_420
+  type: terminal
+  code: O24.420
+  description: Gestational diabetes mellitus in childbirth, diet controlled
+- id: t_O24_424
+  type: terminal
+  code: O24.424
+  description: Gestational diabetes mellitus in childbirth, insulin controlled
+- id: t_O24_425
+  type: terminal
+  code: O24.425
+  description: Gestational diabetes mellitus in childbirth, controlled by oral hypoglycemic drugs
+- id: t_O24_429
+  type: terminal
+  code: O24.429
+  description: Gestational diabetes mellitus in childbirth, unspecified control
+- id: t_O24_430
+  type: terminal
+  code: O24.430
+  description: Gestational diabetes mellitus in the puerperium, diet controlled
+- id: t_O24_434
+  type: terminal
+  code: O24.434
+  description: Gestational diabetes mellitus in the puerperium, insulin controlled
+- id: t_O24_435
+  type: terminal
+  code: O24.435
+  description: Gestational diabetes mellitus in puerperium, controlled by oral hypoglycemic drugs
+- id: t_O24_439
+  type: terminal
+  code: O24.439
+  description: Gestational diabetes mellitus in the puerperium, unspecified control
+- id: t_O24_811
+  type: terminal
+  code: O24.811
+  description: Other pre-existing diabetes mellitus in pregnancy, first trimester
+- id: t_O24_812
+  type: terminal
+  code: O24.812
+  description: Other pre-existing diabetes mellitus in pregnancy, second trimester
+- id: t_O24_813
+  type: terminal
+  code: O24.813
+  description: Other pre-existing diabetes mellitus in pregnancy, third trimester
+- id: t_O24_819
+  type: terminal
+  code: O24.819
+  description: Other pre-existing diabetes mellitus in pregnancy, unspecified trimester
+- id: t_O24_82
+  type: terminal
+  code: O24.82
+  description: Other pre-existing diabetes mellitus in childbirth
+- id: t_O24_83
+  type: terminal
+  code: O24.83
+  description: Other pre-existing diabetes mellitus in the puerperium
+- id: t_O24_911
+  type: terminal
+  code: O24.911
+  description: Unspecified diabetes mellitus in pregnancy, first trimester
+- id: t_O24_912
+  type: terminal
+  code: O24.912
+  description: Unspecified diabetes mellitus in pregnancy, second trimester
+- id: t_O24_913
+  type: terminal
+  code: O24.913
+  description: Unspecified diabetes mellitus in pregnancy, third trimester
+- id: t_O24_919
+  type: terminal
+  code: O24.919
+  description: Unspecified diabetes mellitus in pregnancy, unspecified trimester
+- id: t_O24_92
+  type: terminal
+  code: O24.92
+  description: Unspecified diabetes mellitus in childbirth
+- id: t_O24_93
+  type: terminal
+  code: O24.93
+  description: Unspecified diabetes mellitus in the puerperium

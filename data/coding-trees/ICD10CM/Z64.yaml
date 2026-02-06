@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z64
+  title: Problems related to certain psychosocial circumstances
+  description: Guided coding for problems related to certain psychosocial circumstances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z64
+nodes:
+- id: q_Z64
+  type: question
+  question: 'Select the specific type of problems related to certain psychosocial circumstances:'
+  answers:
+  - text: unwanted pregnancy
+    code: unwanted_pregnancy
+    next: t_Z64_0
+  - text: multiparity
+    code: multiparity
+    next: t_Z64_1
+  - text: Discord with counselors
+    code: discord_with_counselors
+    next: t_Z64_4
+- id: t_Z64_0
+  type: terminal
+  code: Z64.0
+  description: Problems related to unwanted pregnancy
+- id: t_Z64_1
+  type: terminal
+  code: Z64.1
+  description: Problems related to multiparity
+- id: t_Z64_4
+  type: terminal
+  code: Z64.4
+  description: Discord with counselors

@@ -1,0 +1,582 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S48
+  title: Traumatic amputation of shoulder and upper arm
+  description: Guided coding for traumatic amputation of shoulder and upper arm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S48
+nodes:
+- id: q_S48
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: at shoulder joint
+    code: at_shoulder_joint
+    next: q_S48_0
+  - text: at level between shoulder and elbow
+    code: at_level_between_shoulder_and_
+    next: q_S48_1
+  - text: level unspecified
+    code: level_unspecified
+    next: q_S48_9
+- id: q_S48_011
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_011A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_011D
+  - text: sequela
+    code: sequela
+    next: t_S48_011S
+- id: q_S48_012
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_012A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_012D
+  - text: sequela
+    code: sequela
+    next: t_S48_012S
+- id: q_S48_019
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_019A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_019D
+  - text: sequela
+    code: sequela
+    next: t_S48_019S
+- id: q_S48_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder joint
+    code: right_shoulder_joint
+    next: q_S48_011
+  - text: left shoulder joint
+    code: left_shoulder_joint
+    next: q_S48_012
+  - text: unspecified shoulder joint
+    code: unspecified_shoulder_joint
+    next: q_S48_019
+- id: q_S48_021
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_021A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_021D
+  - text: sequela
+    code: sequela
+    next: t_S48_021S
+- id: q_S48_022
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_022A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_022D
+  - text: sequela
+    code: sequela
+    next: t_S48_022S
+- id: q_S48_029
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_029A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_029D
+  - text: sequela
+    code: sequela
+    next: t_S48_029S
+- id: q_S48_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder joint
+    code: right_shoulder_joint
+    next: q_S48_021
+  - text: left shoulder joint
+    code: left_shoulder_joint
+    next: q_S48_022
+  - text: unspecified shoulder joint
+    code: unspecified_shoulder_joint
+    next: q_S48_029
+- id: q_S48_0
+  type: question
+  question: 'Select the specific type of traumatic amputation at shoulder joint:'
+  answers:
+  - text: Complete traumatic amputation at shoulder joint
+    code: complete_traumatic_amputation_
+    next: q_S48_01
+  - text: Partial traumatic amputation at shoulder joint
+    code: partial_traumatic_amputation_a
+    next: q_S48_02
+- id: q_S48_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_111D
+  - text: sequela
+    code: sequela
+    next: t_S48_111S
+- id: q_S48_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_112D
+  - text: sequela
+    code: sequela
+    next: t_S48_112S
+- id: q_S48_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_119D
+  - text: sequela
+    code: sequela
+    next: t_S48_119S
+- id: q_S48_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder and elbow
+    code: right_shoulder_and_elbow
+    next: q_S48_111
+  - text: left shoulder and elbow
+    code: left_shoulder_and_elbow
+    next: q_S48_112
+  - text: unspecified shoulder and elbow
+    code: unspecified_shoulder_and_elbow
+    next: q_S48_119
+- id: q_S48_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_121D
+  - text: sequela
+    code: sequela
+    next: t_S48_121S
+- id: q_S48_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_122D
+  - text: sequela
+    code: sequela
+    next: t_S48_122S
+- id: q_S48_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_129D
+  - text: sequela
+    code: sequela
+    next: t_S48_129S
+- id: q_S48_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder and elbow
+    code: right_shoulder_and_elbow
+    next: q_S48_121
+  - text: left shoulder and elbow
+    code: left_shoulder_and_elbow
+    next: q_S48_122
+  - text: unspecified shoulder and elbow
+    code: unspecified_shoulder_and_elbow
+    next: q_S48_129
+- id: q_S48_1
+  type: question
+  question: 'Select the specific type of traumatic amputation at level between shoulder and elbow:'
+  answers:
+  - text: Complete traumatic amputation at level between shoulder and elbow
+    code: complete_traumatic_amputation_
+    next: q_S48_11
+  - text: Partial traumatic amputation at level between shoulder and elbow
+    code: partial_traumatic_amputation_a
+    next: q_S48_12
+- id: q_S48_911
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_911A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_911D
+  - text: sequela
+    code: sequela
+    next: t_S48_911S
+- id: q_S48_912
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_912A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_912D
+  - text: sequela
+    code: sequela
+    next: t_S48_912S
+- id: q_S48_919
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_919A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_919D
+  - text: sequela
+    code: sequela
+    next: t_S48_919S
+- id: q_S48_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right shoulder and upper arm, level unspecified
+    code: right_shoulder_and_upper_arm_l
+    next: q_S48_911
+  - text: left shoulder and upper arm, level unspecified
+    code: left_shoulder_and_upper_arm_le
+    next: q_S48_912
+  - text: unspecified shoulder and upper arm, level unspecified
+    code: unspecified_shoulder_and_upper
+    next: q_S48_919
+- id: q_S48_921
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_921A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_921D
+  - text: sequela
+    code: sequela
+    next: t_S48_921S
+- id: q_S48_922
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_922A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_922D
+  - text: sequela
+    code: sequela
+    next: t_S48_922S
+- id: q_S48_929
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S48_929A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S48_929D
+  - text: sequela
+    code: sequela
+    next: t_S48_929S
+- id: q_S48_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right shoulder and upper arm, level unspecified
+    code: right_shoulder_and_upper_arm_l
+    next: q_S48_921
+  - text: left shoulder and upper arm, level unspecified
+    code: left_shoulder_and_upper_arm_le
+    next: q_S48_922
+  - text: unspecified shoulder and upper arm, level unspecified
+    code: unspecified_shoulder_and_upper
+    next: q_S48_929
+- id: q_S48_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Complete traumatic amputation of shoulder and upper arm, level unspecified
+    code: complete_traumatic_amputation_
+    next: q_S48_91
+  - text: Partial traumatic amputation of shoulder and upper arm, level unspecified
+    code: partial_traumatic_amputation_o
+    next: q_S48_92
+- id: t_S48_011A
+  type: terminal
+  code: S48.011A
+  description: Complete traumatic amputation at right shoulder joint, initial encounter
+- id: t_S48_011D
+  type: terminal
+  code: S48.011D
+  description: Complete traumatic amputation at right shoulder joint, subsequent encounter
+- id: t_S48_011S
+  type: terminal
+  code: S48.011S
+  description: Complete traumatic amputation at right shoulder joint, sequela
+- id: t_S48_012A
+  type: terminal
+  code: S48.012A
+  description: Complete traumatic amputation at left shoulder joint, initial encounter
+- id: t_S48_012D
+  type: terminal
+  code: S48.012D
+  description: Complete traumatic amputation at left shoulder joint, subsequent encounter
+- id: t_S48_012S
+  type: terminal
+  code: S48.012S
+  description: Complete traumatic amputation at left shoulder joint, sequela
+- id: t_S48_019A
+  type: terminal
+  code: S48.019A
+  description: Complete traumatic amputation at unspecified shoulder joint, initial encounter
+- id: t_S48_019D
+  type: terminal
+  code: S48.019D
+  description: Complete traumatic amputation at unspecified shoulder joint, subsequent encounter
+- id: t_S48_019S
+  type: terminal
+  code: S48.019S
+  description: Complete traumatic amputation at unspecified shoulder joint, sequela
+- id: t_S48_021A
+  type: terminal
+  code: S48.021A
+  description: Partial traumatic amputation at right shoulder joint, initial encounter
+- id: t_S48_021D
+  type: terminal
+  code: S48.021D
+  description: Partial traumatic amputation at right shoulder joint, subsequent encounter
+- id: t_S48_021S
+  type: terminal
+  code: S48.021S
+  description: Partial traumatic amputation at right shoulder joint, sequela
+- id: t_S48_022A
+  type: terminal
+  code: S48.022A
+  description: Partial traumatic amputation at left shoulder joint, initial encounter
+- id: t_S48_022D
+  type: terminal
+  code: S48.022D
+  description: Partial traumatic amputation at left shoulder joint, subsequent encounter
+- id: t_S48_022S
+  type: terminal
+  code: S48.022S
+  description: Partial traumatic amputation at left shoulder joint, sequela
+- id: t_S48_029A
+  type: terminal
+  code: S48.029A
+  description: Partial traumatic amputation at unspecified shoulder joint, initial encounter
+- id: t_S48_029D
+  type: terminal
+  code: S48.029D
+  description: Partial traumatic amputation at unspecified shoulder joint, subsequent encounter
+- id: t_S48_029S
+  type: terminal
+  code: S48.029S
+  description: Partial traumatic amputation at unspecified shoulder joint, sequela
+- id: t_S48_111A
+  type: terminal
+  code: S48.111A
+  description: Complete traumatic amputation at level between right shoulder and elbow, initial encounter
+- id: t_S48_111D
+  type: terminal
+  code: S48.111D
+  description: Complete traumatic amputation at level between right shoulder and elbow, subsequent encounter
+- id: t_S48_111S
+  type: terminal
+  code: S48.111S
+  description: Complete traumatic amputation at level between right shoulder and elbow, sequela
+- id: t_S48_112A
+  type: terminal
+  code: S48.112A
+  description: Complete traumatic amputation at level between left shoulder and elbow, initial encounter
+- id: t_S48_112D
+  type: terminal
+  code: S48.112D
+  description: Complete traumatic amputation at level between left shoulder and elbow, subsequent encounter
+- id: t_S48_112S
+  type: terminal
+  code: S48.112S
+  description: Complete traumatic amputation at level between left shoulder and elbow, sequela
+- id: t_S48_119A
+  type: terminal
+  code: S48.119A
+  description: Complete traumatic amputation at level between unspecified shoulder and elbow, initial encounter
+- id: t_S48_119D
+  type: terminal
+  code: S48.119D
+  description: Complete traumatic amputation at level between unspecified shoulder and elbow, subsequent encounter
+- id: t_S48_119S
+  type: terminal
+  code: S48.119S
+  description: Complete traumatic amputation at level between unspecified shoulder and elbow, sequela
+- id: t_S48_121A
+  type: terminal
+  code: S48.121A
+  description: Partial traumatic amputation at level between right shoulder and elbow, initial encounter
+- id: t_S48_121D
+  type: terminal
+  code: S48.121D
+  description: Partial traumatic amputation at level between right shoulder and elbow, subsequent encounter
+- id: t_S48_121S
+  type: terminal
+  code: S48.121S
+  description: Partial traumatic amputation at level between right shoulder and elbow, sequela
+- id: t_S48_122A
+  type: terminal
+  code: S48.122A
+  description: Partial traumatic amputation at level between left shoulder and elbow, initial encounter
+- id: t_S48_122D
+  type: terminal
+  code: S48.122D
+  description: Partial traumatic amputation at level between left shoulder and elbow, subsequent encounter
+- id: t_S48_122S
+  type: terminal
+  code: S48.122S
+  description: Partial traumatic amputation at level between left shoulder and elbow, sequela
+- id: t_S48_129A
+  type: terminal
+  code: S48.129A
+  description: Partial traumatic amputation at level between unspecified shoulder and elbow, initial encounter
+- id: t_S48_129D
+  type: terminal
+  code: S48.129D
+  description: Partial traumatic amputation at level between unspecified shoulder and elbow, subsequent encounter
+- id: t_S48_129S
+  type: terminal
+  code: S48.129S
+  description: Partial traumatic amputation at level between unspecified shoulder and elbow, sequela
+- id: t_S48_911A
+  type: terminal
+  code: S48.911A
+  description: Complete traumatic amputation of right shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_911D
+  type: terminal
+  code: S48.911D
+  description: Complete traumatic amputation of right shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_911S
+  type: terminal
+  code: S48.911S
+  description: Complete traumatic amputation of right shoulder and upper arm, level unspecified, sequela
+- id: t_S48_912A
+  type: terminal
+  code: S48.912A
+  description: Complete traumatic amputation of left shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_912D
+  type: terminal
+  code: S48.912D
+  description: Complete traumatic amputation of left shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_912S
+  type: terminal
+  code: S48.912S
+  description: Complete traumatic amputation of left shoulder and upper arm, level unspecified, sequela
+- id: t_S48_919A
+  type: terminal
+  code: S48.919A
+  description: Complete traumatic amputation of unspecified shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_919D
+  type: terminal
+  code: S48.919D
+  description: Complete traumatic amputation of unspecified shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_919S
+  type: terminal
+  code: S48.919S
+  description: Complete traumatic amputation of unspecified shoulder and upper arm, level unspecified, sequela
+- id: t_S48_921A
+  type: terminal
+  code: S48.921A
+  description: Partial traumatic amputation of right shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_921D
+  type: terminal
+  code: S48.921D
+  description: Partial traumatic amputation of right shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_921S
+  type: terminal
+  code: S48.921S
+  description: Partial traumatic amputation of right shoulder and upper arm, level unspecified, sequela
+- id: t_S48_922A
+  type: terminal
+  code: S48.922A
+  description: Partial traumatic amputation of left shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_922D
+  type: terminal
+  code: S48.922D
+  description: Partial traumatic amputation of left shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_922S
+  type: terminal
+  code: S48.922S
+  description: Partial traumatic amputation of left shoulder and upper arm, level unspecified, sequela
+- id: t_S48_929A
+  type: terminal
+  code: S48.929A
+  description: Partial traumatic amputation of unspecified shoulder and upper arm, level unspecified, initial encounter
+- id: t_S48_929D
+  type: terminal
+  code: S48.929D
+  description: Partial traumatic amputation of unspecified shoulder and upper arm, level unspecified, subsequent encounter
+- id: t_S48_929S
+  type: terminal
+  code: S48.929S
+  description: Partial traumatic amputation of unspecified shoulder and upper arm, level unspecified, sequela

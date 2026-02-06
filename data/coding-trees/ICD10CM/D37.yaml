@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D37
+  title: Neoplasm of uncertain behavior of oral cavity and digestive organs
+  description: Guided coding for neoplasm of uncertain behavior of oral cavity and digestive organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D37
+nodes:
+- id: q_D37
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of oral cavity and digestive organs:'
+  answers:
+  - text: lip, oral cavity and pharynx
+    code: lip_oral_cavity_and_pharynx
+    next: q_D37_0
+  - text: stomach
+    code: stomach
+    next: t_D37_1
+  - text: small intestine
+    code: small_intestine
+    next: t_D37_2
+  - text: appendix
+    code: appendix
+    next: t_D37_3
+  - text: colon
+    code: colon
+    next: t_D37_4
+  - text: rectum
+    code: rectum
+    next: t_D37_5
+  - text: liver, gallbladder and bile ducts
+    code: liver_gallbladder_and_bile_duc
+    next: t_D37_6
+  - text: other specified digestive organs
+    code: other_specified_digestive_orga
+    next: t_D37_8
+  - text: digestive organ, unspecified
+    code: digestive_organ_unspecified
+    next: t_D37_9
+- id: q_D37_03
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of the major salivary glands:'
+  answers:
+  - text: parotid salivary glands
+    code: parotid_salivary_glands
+    next: t_D37_030
+  - text: sublingual salivary glands
+    code: sublingual_salivary_glands
+    next: t_D37_031
+  - text: submandibular salivary glands
+    code: submandibular_salivary_glands
+    next: t_D37_032
+  - text: unspecified
+    code: unspecified
+    next: t_D37_039
+- id: q_D37_0
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of lip, oral cavity and pharynx:'
+  answers:
+  - text: lip
+    code: lip
+    next: t_D37_01
+  - text: tongue
+    code: tongue
+    next: t_D37_02
+  - text: the major salivary glands
+    code: the_major_salivary_glands
+    next: q_D37_03
+  - text: the minor salivary glands
+    code: the_minor_salivary_glands
+    next: t_D37_04
+  - text: pharynx
+    code: pharynx
+    next: t_D37_05
+  - text: other specified sites of the oral cavity
+    code: other_specified_sites_of_the_o
+    next: t_D37_09
+- id: t_D37_01
+  type: terminal
+  code: D37.01
+  description: Neoplasm of uncertain behavior of lip
+- id: t_D37_02
+  type: terminal
+  code: D37.02
+  description: Neoplasm of uncertain behavior of tongue
+- id: t_D37_030
+  type: terminal
+  code: D37.030
+  description: Neoplasm of uncertain behavior of the parotid salivary glands
+- id: t_D37_031
+  type: terminal
+  code: D37.031
+  description: Neoplasm of uncertain behavior of the sublingual salivary glands
+- id: t_D37_032
+  type: terminal
+  code: D37.032
+  description: Neoplasm of uncertain behavior of the submandibular salivary glands
+- id: t_D37_039
+  type: terminal
+  code: D37.039
+  description: Neoplasm of uncertain behavior of the major salivary glands, unspecified
+- id: t_D37_04
+  type: terminal
+  code: D37.04
+  description: Neoplasm of uncertain behavior of the minor salivary glands
+- id: t_D37_05
+  type: terminal
+  code: D37.05
+  description: Neoplasm of uncertain behavior of pharynx
+- id: t_D37_09
+  type: terminal
+  code: D37.09
+  description: Neoplasm of uncertain behavior of other specified sites of the oral cavity
+- id: t_D37_1
+  type: terminal
+  code: D37.1
+  description: Neoplasm of uncertain behavior of stomach
+- id: t_D37_2
+  type: terminal
+  code: D37.2
+  description: Neoplasm of uncertain behavior of small intestine
+- id: t_D37_3
+  type: terminal
+  code: D37.3
+  description: Neoplasm of uncertain behavior of appendix
+- id: t_D37_4
+  type: terminal
+  code: D37.4
+  description: Neoplasm of uncertain behavior of colon
+- id: t_D37_5
+  type: terminal
+  code: D37.5
+  description: Neoplasm of uncertain behavior of rectum
+- id: t_D37_6
+  type: terminal
+  code: D37.6
+  description: Neoplasm of uncertain behavior of liver, gallbladder and bile ducts
+- id: t_D37_8
+  type: terminal
+  code: D37.8
+  description: Neoplasm of uncertain behavior of other specified digestive organs
+- id: t_D37_9
+  type: terminal
+  code: D37.9
+  description: Neoplasm of uncertain behavior of digestive organ, unspecified

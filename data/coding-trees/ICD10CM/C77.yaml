@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C77
+  title: Secondary and unspecified malignant neoplasm of lymph nodes
+  description: Guided coding for secondary and unspecified malignant neoplasm of lymph nodes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C77
+nodes:
+- id: q_C77
+  type: question
+  question: 'Select the specific type of secondary and unspecified malignant neoplasm of lymph nodes:'
+  answers:
+  - text: of head, face and neck
+    code: of_head_face_and_neck
+    next: t_C77_0
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C77_1
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C77_2
+  - text: axilla and upper limb lymph nodes
+    code: axilla_and_upper_limb_lymph_no
+    next: t_C77_3
+  - text: inguinal and lower limb lymph nodes
+    code: inguinal_and_lower_limb_lymph_
+    next: t_C77_4
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C77_5
+  - text: of multiple regions
+    code: of_multiple_regions
+    next: t_C77_8
+  - text: node, unspecified
+    code: node_unspecified
+    next: t_C77_9
+- id: t_C77_0
+  type: terminal
+  code: C77.0
+  description: Secondary and unspecified malignant neoplasm of lymph nodes of head, face and neck
+- id: t_C77_1
+  type: terminal
+  code: C77.1
+  description: Secondary and unspecified malignant neoplasm of intrathoracic lymph nodes
+- id: t_C77_2
+  type: terminal
+  code: C77.2
+  description: Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes
+- id: t_C77_3
+  type: terminal
+  code: C77.3
+  description: Secondary and unspecified malignant neoplasm of axilla and upper limb lymph nodes
+- id: t_C77_4
+  type: terminal
+  code: C77.4
+  description: Secondary and unspecified malignant neoplasm of inguinal and lower limb lymph nodes
+- id: t_C77_5
+  type: terminal
+  code: C77.5
+  description: Secondary and unspecified malignant neoplasm of intrapelvic lymph nodes
+- id: t_C77_8
+  type: terminal
+  code: C77.8
+  description: Secondary and unspecified malignant neoplasm of lymph nodes of multiple regions
+- id: t_C77_9
+  type: terminal
+  code: C77.9
+  description: Secondary and unspecified malignant neoplasm of lymph node, unspecified

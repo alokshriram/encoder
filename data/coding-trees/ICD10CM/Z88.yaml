@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z88
+  title: Allergy status to drugs, medicaments and biological substances
+  description: Guided coding for allergy status to drugs, medicaments and biological substances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z88
+nodes:
+- id: q_Z88
+  type: question
+  question: 'Select the specific type of allergy status to drugs, medicaments and biological substances:'
+  answers:
+  - text: penicillin
+    code: penicillin
+    next: t_Z88_0
+  - text: other antibiotic agents
+    code: other_antibiotic_agents
+    next: t_Z88_1
+  - text: sulfonamides
+    code: sulfonamides
+    next: t_Z88_2
+  - text: other anti-infective agents
+    code: other_anti_infective_agents
+    next: t_Z88_3
+  - text: anesthetic agent
+    code: anesthetic_agent
+    next: t_Z88_4
+  - text: narcotic agent
+    code: narcotic_agent
+    next: t_Z88_5
+  - text: analgesic agent
+    code: analgesic_agent
+    next: t_Z88_6
+  - text: serum and vaccine
+    code: serum_and_vaccine
+    next: t_Z88_7
+  - text: other drugs, medicaments and biological substances
+    code: other_drugs_medicaments_and_bi
+    next: t_Z88_8
+  - text: unspecified drugs, medicaments and biological substances
+    code: unspecified_drugs_medicaments_
+    next: t_Z88_9
+- id: t_Z88_0
+  type: terminal
+  code: Z88.0
+  description: Allergy status to penicillin
+- id: t_Z88_1
+  type: terminal
+  code: Z88.1
+  description: Allergy status to other antibiotic agents
+- id: t_Z88_2
+  type: terminal
+  code: Z88.2
+  description: Allergy status to sulfonamides
+- id: t_Z88_3
+  type: terminal
+  code: Z88.3
+  description: Allergy status to other anti-infective agents
+- id: t_Z88_4
+  type: terminal
+  code: Z88.4
+  description: Allergy status to anesthetic agent
+- id: t_Z88_5
+  type: terminal
+  code: Z88.5
+  description: Allergy status to narcotic agent
+- id: t_Z88_6
+  type: terminal
+  code: Z88.6
+  description: Allergy status to analgesic agent
+- id: t_Z88_7
+  type: terminal
+  code: Z88.7
+  description: Allergy status to serum and vaccine
+- id: t_Z88_8
+  type: terminal
+  code: Z88.8
+  description: Allergy status to other drugs, medicaments and biological substances
+- id: t_Z88_9
+  type: terminal
+  code: Z88.9
+  description: Allergy status to unspecified drugs, medicaments and biological substances

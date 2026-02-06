@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L74
+  title: Eccrine sweat disorders
+  description: Guided coding for eccrine sweat disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L74
+nodes:
+- id: q_L74
+  type: question
+  question: 'Select the specific type of eccrine sweat disorders:'
+  answers:
+  - text: Miliaria rubra
+    code: miliaria_rubra
+    next: t_L74_0
+  - text: Miliaria crystallina
+    code: miliaria_crystallina
+    next: t_L74_1
+  - text: Miliaria profunda
+    code: miliaria_profunda
+    next: t_L74_2
+  - text: Miliaria, unspecified
+    code: miliaria_unspecified
+    next: t_L74_3
+  - text: Anhidrosis
+    code: anhidrosis
+    next: t_L74_4
+  - text: Focal hyperhidrosis
+    code: focal_hyperhidrosis
+    next: q_L74_5
+  - text: Other eccrine sweat disorders
+    code: other_eccrine_sweat_disorders
+    next: t_L74_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_L74_9
+- id: q_L74_51
+  type: question
+  question: 'Select the specific type of primary focal hyperhidrosis:'
+  answers:
+  - text: axilla
+    code: axilla
+    next: t_L74_510
+  - text: face
+    code: face
+    next: t_L74_511
+  - text: palms
+    code: palms
+    next: t_L74_512
+  - text: soles
+    code: soles
+    next: t_L74_513
+  - text: unspecified
+    code: unspecified
+    next: t_L74_519
+- id: q_L74_5
+  type: question
+  question: 'Select the specific type of focal hyperhidrosis:'
+  answers:
+  - text: Primary focal hyperhidrosis
+    code: primary_focal_hyperhidrosis
+    next: q_L74_51
+  - text: Secondary focal hyperhidrosis
+    code: secondary_focal_hyperhidrosis
+    next: t_L74_52
+- id: t_L74_0
+  type: terminal
+  code: L74.0
+  description: Miliaria rubra
+- id: t_L74_1
+  type: terminal
+  code: L74.1
+  description: Miliaria crystallina
+- id: t_L74_2
+  type: terminal
+  code: L74.2
+  description: Miliaria profunda
+- id: t_L74_3
+  type: terminal
+  code: L74.3
+  description: Miliaria, unspecified
+- id: t_L74_4
+  type: terminal
+  code: L74.4
+  description: Anhidrosis
+- id: t_L74_510
+  type: terminal
+  code: L74.510
+  description: Primary focal hyperhidrosis, axilla
+- id: t_L74_511
+  type: terminal
+  code: L74.511
+  description: Primary focal hyperhidrosis, face
+- id: t_L74_512
+  type: terminal
+  code: L74.512
+  description: Primary focal hyperhidrosis, palms
+- id: t_L74_513
+  type: terminal
+  code: L74.513
+  description: Primary focal hyperhidrosis, soles
+- id: t_L74_519
+  type: terminal
+  code: L74.519
+  description: Primary focal hyperhidrosis, unspecified
+- id: t_L74_52
+  type: terminal
+  code: L74.52
+  description: Secondary focal hyperhidrosis
+- id: t_L74_8
+  type: terminal
+  code: L74.8
+  description: Other eccrine sweat disorders
+- id: t_L74_9
+  type: terminal
+  code: L74.9
+  description: Eccrine sweat disorder, unspecified

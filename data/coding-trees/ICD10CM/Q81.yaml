@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q81
+  title: Epidermolysis bullosa
+  description: Guided coding for epidermolysis bullosa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q81
+nodes:
+- id: q_Q81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: simplex
+    code: simplex
+    next: t_Q81_0
+  - text: letalis
+    code: letalis
+    next: t_Q81_1
+  - text: dystrophica
+    code: dystrophica
+    next: t_Q81_2
+  - text: Other epidermolysis bullosa
+    code: other_epidermolysis_bullosa
+    next: t_Q81_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q81_9
+- id: t_Q81_0
+  type: terminal
+  code: Q81.0
+  description: Epidermolysis bullosa simplex
+- id: t_Q81_1
+  type: terminal
+  code: Q81.1
+  description: Epidermolysis bullosa letalis
+- id: t_Q81_2
+  type: terminal
+  code: Q81.2
+  description: Epidermolysis bullosa dystrophica
+- id: t_Q81_8
+  type: terminal
+  code: Q81.8
+  description: Other epidermolysis bullosa
+- id: t_Q81_9
+  type: terminal
+  code: Q81.9
+  description: Epidermolysis bullosa, unspecified

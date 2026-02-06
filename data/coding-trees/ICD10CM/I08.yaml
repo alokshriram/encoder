@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I08
+  title: Multiple valve diseases
+  description: Guided coding for multiple valve diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I08
+nodes:
+- id: q_I08
+  type: question
+  question: 'Select the specific type of multiple valve diseases:'
+  answers:
+  - text: Rheumatic disorders of both mitral and aortic valves
+    code: rheumatic_disorders_of_both_mi
+    next: t_I08_0
+  - text: Rheumatic disorders of both mitral and tricuspid valves
+    code: rheumatic_disorders_of_both_mi_2
+    next: t_I08_1
+  - text: Rheumatic disorders of both aortic and tricuspid valves
+    code: rheumatic_disorders_of_both_ao
+    next: t_I08_2
+  - text: Combined rheumatic disorders of mitral, aortic and tricuspid valves
+    code: combined_rheumatic_disorders_o
+    next: t_I08_3
+  - text: Other rheumatic multiple valve diseases
+    code: other_rheumatic_multiple_valve
+    next: t_I08_8
+  - text: Rheumatic multiple valve disease, unspecified
+    code: rheumatic_multiple_valve_disea
+    next: t_I08_9
+- id: t_I08_0
+  type: terminal
+  code: I08.0
+  description: Rheumatic disorders of both mitral and aortic valves
+- id: t_I08_1
+  type: terminal
+  code: I08.1
+  description: Rheumatic disorders of both mitral and tricuspid valves
+- id: t_I08_2
+  type: terminal
+  code: I08.2
+  description: Rheumatic disorders of both aortic and tricuspid valves
+- id: t_I08_3
+  type: terminal
+  code: I08.3
+  description: Combined rheumatic disorders of mitral, aortic and tricuspid valves
+- id: t_I08_8
+  type: terminal
+  code: I08.8
+  description: Other rheumatic multiple valve diseases
+- id: t_I08_9
+  type: terminal
+  code: I08.9
+  description: Rheumatic multiple valve disease, unspecified

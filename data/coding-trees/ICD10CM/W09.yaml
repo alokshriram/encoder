@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W09
+  title: Fall on and from playground equipment
+  description: Guided coding for fall on and from playground equipment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W09
+nodes:
+- id: q_W09
+  type: question
+  question: 'Select the specific type of fall on and from playground equipment:'
+  answers:
+  - text: or from playground slide
+    code: or_from_playground_slide
+    next: q_W09_0
+  - text: from playground swing
+    code: from_playground_swing
+    next: q_W09_1
+  - text: or from jungle gym
+    code: or_from_jungle_gym
+    next: q_W09_2
+  - text: or from other playground equipment
+    code: or_from_other_playground_equip
+    next: q_W09_8
+- id: q_W09_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W09_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W09_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W09_0XXS
+- id: q_W09_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W09_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W09_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W09_1XXS
+- id: q_W09_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W09_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W09_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W09_2XXS
+- id: q_W09_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W09_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W09_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W09_8XXS
+- id: t_W09_0XXA
+  type: terminal
+  code: W09.0XXA
+  description: Fall on or from playground slide, initial encounter
+- id: t_W09_0XXD
+  type: terminal
+  code: W09.0XXD
+  description: Fall on or from playground slide, subsequent encounter
+- id: t_W09_0XXS
+  type: terminal
+  code: W09.0XXS
+  description: Fall on or from playground slide, sequela
+- id: t_W09_1XXA
+  type: terminal
+  code: W09.1XXA
+  description: Fall from playground swing, initial encounter
+- id: t_W09_1XXD
+  type: terminal
+  code: W09.1XXD
+  description: Fall from playground swing, subsequent encounter
+- id: t_W09_1XXS
+  type: terminal
+  code: W09.1XXS
+  description: Fall from playground swing, sequela
+- id: t_W09_2XXA
+  type: terminal
+  code: W09.2XXA
+  description: Fall on or from jungle gym, initial encounter
+- id: t_W09_2XXD
+  type: terminal
+  code: W09.2XXD
+  description: Fall on or from jungle gym, subsequent encounter
+- id: t_W09_2XXS
+  type: terminal
+  code: W09.2XXS
+  description: Fall on or from jungle gym, sequela
+- id: t_W09_8XXA
+  type: terminal
+  code: W09.8XXA
+  description: Fall on or from other playground equipment, initial encounter
+- id: t_W09_8XXD
+  type: terminal
+  code: W09.8XXD
+  description: Fall on or from other playground equipment, subsequent encounter
+- id: t_W09_8XXS
+  type: terminal
+  code: W09.8XXS
+  description: Fall on or from other playground equipment, sequela

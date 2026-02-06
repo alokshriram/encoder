@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N63
+  title: Unspecified lump in breast
+  description: Guided coding for unspecified lump in breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N63
+nodes:
+- id: q_N63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_N63_0
+  - text: the right breast
+    code: the_right_breast
+    next: q_N63_1
+  - text: the left breast
+    code: the_left_breast
+    next: q_N63_2
+  - text: axillary tail
+    code: axillary_tail
+    next: q_N63_3
+  - text: subareolar
+    code: subareolar
+    next: q_N63_4
+- id: q_N63_1
+  type: question
+  question: 'Select the specific type of unspecified lump in the right breast:'
+  answers:
+  - text: unspecified quadrant
+    code: unspecified_quadrant
+    next: t_N63_10
+  - text: upper outer quadrant
+    code: upper_outer_quadrant
+    next: t_N63_11
+  - text: upper inner quadrant
+    code: upper_inner_quadrant
+    next: t_N63_12
+  - text: lower outer quadrant
+    code: lower_outer_quadrant
+    next: t_N63_13
+  - text: lower inner quadrant
+    code: lower_inner_quadrant
+    next: t_N63_14
+  - text: overlapping quadrants
+    code: overlapping_quadrants
+    next: t_N63_15
+- id: q_N63_2
+  type: question
+  question: 'Select the specific type of unspecified lump in the left breast:'
+  answers:
+  - text: unspecified quadrant
+    code: unspecified_quadrant
+    next: t_N63_20
+  - text: upper outer quadrant
+    code: upper_outer_quadrant
+    next: t_N63_21
+  - text: upper inner quadrant
+    code: upper_inner_quadrant
+    next: t_N63_22
+  - text: lower outer quadrant
+    code: lower_outer_quadrant
+    next: t_N63_23
+  - text: lower inner quadrant
+    code: lower_inner_quadrant
+    next: t_N63_24
+  - text: overlapping quadrants
+    code: overlapping_quadrants
+    next: t_N63_25
+- id: q_N63_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of the right breast
+    code: of_the_right_breast
+    next: t_N63_31
+  - text: of the left breast
+    code: of_the_left_breast
+    next: t_N63_32
+- id: q_N63_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast, subareolar
+    code: right_breast_subareolar
+    next: t_N63_41
+  - text: left breast, subareolar
+    code: left_breast_subareolar
+    next: t_N63_42
+- id: t_N63_0
+  type: terminal
+  code: N63.0
+  description: Unspecified lump in unspecified breast
+- id: t_N63_10
+  type: terminal
+  code: N63.10
+  description: Unspecified lump in the right breast, unspecified quadrant
+- id: t_N63_11
+  type: terminal
+  code: N63.11
+  description: Unspecified lump in the right breast, upper outer quadrant
+- id: t_N63_12
+  type: terminal
+  code: N63.12
+  description: Unspecified lump in the right breast, upper inner quadrant
+- id: t_N63_13
+  type: terminal
+  code: N63.13
+  description: Unspecified lump in the right breast, lower outer quadrant
+- id: t_N63_14
+  type: terminal
+  code: N63.14
+  description: Unspecified lump in the right breast, lower inner quadrant
+- id: t_N63_15
+  type: terminal
+  code: N63.15
+  description: Unspecified lump in the right breast, overlapping quadrants
+- id: t_N63_20
+  type: terminal
+  code: N63.20
+  description: Unspecified lump in the left breast, unspecified quadrant
+- id: t_N63_21
+  type: terminal
+  code: N63.21
+  description: Unspecified lump in the left breast, upper outer quadrant
+- id: t_N63_22
+  type: terminal
+  code: N63.22
+  description: Unspecified lump in the left breast, upper inner quadrant
+- id: t_N63_23
+  type: terminal
+  code: N63.23
+  description: Unspecified lump in the left breast, lower outer quadrant
+- id: t_N63_24
+  type: terminal
+  code: N63.24
+  description: Unspecified lump in the left breast, lower inner quadrant
+- id: t_N63_25
+  type: terminal
+  code: N63.25
+  description: Unspecified lump in the left breast, overlapping quadrants
+- id: t_N63_31
+  type: terminal
+  code: N63.31
+  description: Unspecified lump in axillary tail of the right breast
+- id: t_N63_32
+  type: terminal
+  code: N63.32
+  description: Unspecified lump in axillary tail of the left breast
+- id: t_N63_41
+  type: terminal
+  code: N63.41
+  description: Unspecified lump in right breast, subareolar
+- id: t_N63_42
+  type: terminal
+  code: N63.42
+  description: Unspecified lump in left breast, subareolar

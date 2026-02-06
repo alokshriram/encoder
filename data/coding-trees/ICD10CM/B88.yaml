@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B88
+  title: Other infestations
+  description: Guided coding for other infestations
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B88
+nodes:
+- id: q_B88
+  type: question
+  question: 'Select the specific type of other infestations:'
+  answers:
+  - text: acariasis
+    code: acariasis
+    next: q_B88_0
+  - text: Tungiasis [sandflea infestation]
+    code: tungiasis_sandflea_infestation
+    next: t_B88_1
+  - text: arthropod infestations
+    code: arthropod_infestations
+    next: t_B88_2
+  - text: External hirudiniasis
+    code: external_hirudiniasis
+    next: t_B88_3
+  - text: specified infestations
+    code: specified_infestations
+    next: t_B88_8
+  - text: Infestation, unspecified
+    code: infestation_unspecified
+    next: t_B88_9
+- id: q_B88_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infestation by Demodex mites
+    code: infestation_by_demodex_mites
+    next: t_B88_01
+  - text: Other acariasis
+    code: other_acariasis
+    next: t_B88_09
+- id: t_B88_01
+  type: terminal
+  code: B88.01
+  description: Infestation by Demodex mites
+- id: t_B88_09
+  type: terminal
+  code: B88.09
+  description: Other acariasis
+- id: t_B88_1
+  type: terminal
+  code: B88.1
+  description: Tungiasis [sandflea infestation]
+- id: t_B88_2
+  type: terminal
+  code: B88.2
+  description: Other arthropod infestations
+- id: t_B88_3
+  type: terminal
+  code: B88.3
+  description: External hirudiniasis
+- id: t_B88_8
+  type: terminal
+  code: B88.8
+  description: Other specified infestations
+- id: t_B88_9
+  type: terminal
+  code: B88.9
+  description: Infestation, unspecified

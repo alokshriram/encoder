@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K27
+  title: Peptic ulcer, site unspecified
+  description: Guided coding for peptic ulcer, site unspecified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K27
+nodes:
+- id: q_K27
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute peptic ulcer, site unspecified, with hemorrhage
+    code: acute_peptic_ulcer_site_unspec
+    next: t_K27_0
+  - text: Acute peptic ulcer, site unspecified, with perforation
+    code: acute_peptic_ulcer_site_unspec_2
+    next: t_K27_1
+  - text: Acute peptic ulcer, site unspecified, with both hemorrhage and perforation
+    code: acute_peptic_ulcer_site_unspec_3
+    next: t_K27_2
+  - text: Acute peptic ulcer, site unspecified, without hemorrhage or perforation
+    code: acute_peptic_ulcer_site_unspec_4
+    next: t_K27_3
+  - text: Chronic or unspecified peptic ulcer, site unspecified, with hemorrhage
+    code: chronic_or_unspecified_peptic_
+    next: t_K27_4
+  - text: Chronic or unspecified peptic ulcer, site unspecified, with perforation
+    code: chronic_or_unspecified_peptic__2
+    next: t_K27_5
+  - text: Chronic or unspecified peptic ulcer, site unspecified, with both hemorrhage and perforation
+    code: chronic_or_unspecified_peptic__3
+    next: t_K27_6
+  - text: Chronic peptic ulcer, site unspecified, without hemorrhage or perforation
+    code: chronic_peptic_ulcer_site_unsp
+    next: t_K27_7
+  - text: unspecified as acute or chronic, without hemorrhage or perforation
+    code: unspecified_as_acute_or_chroni
+    next: t_K27_9
+- id: t_K27_0
+  type: terminal
+  code: K27.0
+  description: Acute peptic ulcer, site unspecified, with hemorrhage
+- id: t_K27_1
+  type: terminal
+  code: K27.1
+  description: Acute peptic ulcer, site unspecified, with perforation
+- id: t_K27_2
+  type: terminal
+  code: K27.2
+  description: Acute peptic ulcer, site unspecified, with both hemorrhage and perforation
+- id: t_K27_3
+  type: terminal
+  code: K27.3
+  description: Acute peptic ulcer, site unspecified, without hemorrhage or perforation
+- id: t_K27_4
+  type: terminal
+  code: K27.4
+  description: Chronic or unspecified peptic ulcer, site unspecified, with hemorrhage
+- id: t_K27_5
+  type: terminal
+  code: K27.5
+  description: Chronic or unspecified peptic ulcer, site unspecified, with perforation
+- id: t_K27_6
+  type: terminal
+  code: K27.6
+  description: Chronic or unspecified peptic ulcer, site unspecified, with both hemorrhage and perforation
+- id: t_K27_7
+  type: terminal
+  code: K27.7
+  description: Chronic peptic ulcer, site unspecified, without hemorrhage or perforation
+- id: t_K27_9
+  type: terminal
+  code: K27.9
+  description: Peptic ulcer, site unspecified, unspecified as acute or chronic, without hemorrhage or perforation

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W20
+  title: Struck by thrown, projected or falling object
+  description: Guided coding for struck by thrown, projected or falling object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W20
+nodes:
+- id: q_W20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: falling object in cave-in
+    code: falling_object_in_cave_in
+    next: q_W20_0
+  - text: object due to collapse of building
+    code: object_due_to_collapse_of_buil
+    next: q_W20_1
+  - text: Other cause of strike by thrown, projected or falling object
+    code: other_cause_of_strike_by_throw
+    next: q_W20_8
+- id: q_W20_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W20_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W20_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W20_0XXS
+- id: q_W20_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W20_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W20_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W20_1XXS
+- id: q_W20_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W20_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W20_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W20_8XXS
+- id: t_W20_0XXA
+  type: terminal
+  code: W20.0XXA
+  description: Struck by falling object in cave-in, initial encounter
+- id: t_W20_0XXD
+  type: terminal
+  code: W20.0XXD
+  description: Struck by falling object in cave-in, subsequent encounter
+- id: t_W20_0XXS
+  type: terminal
+  code: W20.0XXS
+  description: Struck by falling object in cave-in, sequela
+- id: t_W20_1XXA
+  type: terminal
+  code: W20.1XXA
+  description: Struck by object due to collapse of building, initial encounter
+- id: t_W20_1XXD
+  type: terminal
+  code: W20.1XXD
+  description: Struck by object due to collapse of building, subsequent encounter
+- id: t_W20_1XXS
+  type: terminal
+  code: W20.1XXS
+  description: Struck by object due to collapse of building, sequela
+- id: t_W20_8XXA
+  type: terminal
+  code: W20.8XXA
+  description: Other cause of strike by thrown, projected or falling object, initial encounter
+- id: t_W20_8XXD
+  type: terminal
+  code: W20.8XXD
+  description: Other cause of strike by thrown, projected or falling object, subsequent encounter
+- id: t_W20_8XXS
+  type: terminal
+  code: W20.8XXS
+  description: Other cause of strike by thrown, projected or falling object, sequela

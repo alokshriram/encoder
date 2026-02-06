@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G72
+  title: Other and unspecified myopathies
+  description: Guided coding for other and unspecified myopathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G72
+nodes:
+- id: q_G72
+  type: question
+  question: 'Select the specific type of other and unspecified myopathies:'
+  answers:
+  - text: Drug-induced myopathy
+    code: drug_induced_myopathy
+    next: t_G72_0
+  - text: Alcoholic myopathy
+    code: alcoholic_myopathy
+    next: t_G72_1
+  - text: Myopathy due to other toxic agents
+    code: myopathy_due_to_other_toxic_ag
+    next: t_G72_2
+  - text: Periodic paralysis
+    code: periodic_paralysis
+    next: t_G72_3
+  - text: Inflammatory and immune myopathies, not elsewhere classified
+    code: inflammatory_and_immune_myopat
+    next: q_G72_4
+  - text: specified myopathies
+    code: specified_myopathies
+    next: q_G72_8
+  - text: Myopathy, unspecified
+    code: myopathy_unspecified
+    next: t_G72_9
+- id: q_G72_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Inclusion body myositis [IBM]
+    code: inclusion_body_myositis_ibm
+    next: t_G72_41
+  - text: Other inflammatory and immune myopathies, not elsewhere classified
+    code: other_inflammatory_and_immune_
+    next: t_G72_49
+- id: q_G72_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Critical illness myopathy
+    code: critical_illness_myopathy
+    next: t_G72_81
+  - text: Other specified myopathies
+    code: other_specified_myopathies
+    next: t_G72_89
+- id: t_G72_0
+  type: terminal
+  code: G72.0
+  description: Drug-induced myopathy
+- id: t_G72_1
+  type: terminal
+  code: G72.1
+  description: Alcoholic myopathy
+- id: t_G72_2
+  type: terminal
+  code: G72.2
+  description: Myopathy due to other toxic agents
+- id: t_G72_3
+  type: terminal
+  code: G72.3
+  description: Periodic paralysis
+- id: t_G72_41
+  type: terminal
+  code: G72.41
+  description: Inclusion body myositis [IBM]
+- id: t_G72_49
+  type: terminal
+  code: G72.49
+  description: Other inflammatory and immune myopathies, not elsewhere classified
+- id: t_G72_81
+  type: terminal
+  code: G72.81
+  description: Critical illness myopathy
+- id: t_G72_89
+  type: terminal
+  code: G72.89
+  description: Other specified myopathies
+- id: t_G72_9
+  type: terminal
+  code: G72.9
+  description: Myopathy, unspecified

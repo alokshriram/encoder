@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R03
+  title: Abnormal blood-pressure reading, without diagnosis
+  description: Guided coding for abnormal blood-pressure reading, without diagnosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R03
+nodes:
+- id: q_R03
+  type: question
+  question: 'Select the specific type of abnormal blood-pressure reading, without diagnosis:'
+  answers:
+  - text: Elevated blood-pressure reading, without diagnosis of hypertension
+    code: elevated_blood_pressure_readin
+    next: t_R03_0
+  - text: Nonspecific low blood-pressure reading
+    code: nonspecific_low_blood_pressure
+    next: t_R03_1
+- id: t_R03_0
+  type: terminal
+  code: R03.0
+  description: Elevated blood-pressure reading, without diagnosis of hypertension
+- id: t_R03_1
+  type: terminal
+  code: R03.1
+  description: Nonspecific low blood-pressure reading

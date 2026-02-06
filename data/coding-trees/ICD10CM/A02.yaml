@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A02
+  title: Other salmonella infections
+  description: Guided coding for other salmonella infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A02
+nodes:
+- id: q_A02
+  type: question
+  question: 'Select the specific type of other salmonella infections:'
+  answers:
+  - text: Salmonella enteritis
+    code: salmonella_enteritis
+    next: t_A02_0
+  - text: Salmonella sepsis
+    code: salmonella_sepsis
+    next: t_A02_1
+  - text: Localized salmonella infections
+    code: localized_salmonella_infection
+    next: q_A02_2
+  - text: specified salmonella infections
+    code: specified_salmonella_infection
+    next: t_A02_8
+  - text: Salmonella infection, unspecified
+    code: salmonella_infection_unspecifi
+    next: t_A02_9
+- id: q_A02_2
+  type: question
+  question: 'Select the specific type of localized salmonella infections:'
+  answers:
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_A02_20
+  - text: Salmonella meningitis
+    code: salmonella_meningitis
+    next: t_A02_21
+  - text: Salmonella pneumonia
+    code: salmonella_pneumonia
+    next: t_A02_22
+  - text: Salmonella arthritis
+    code: salmonella_arthritis
+    next: t_A02_23
+  - text: Salmonella osteomyelitis
+    code: salmonella_osteomyelitis
+    next: t_A02_24
+  - text: Salmonella pyelonephritis
+    code: salmonella_pyelonephritis
+    next: t_A02_25
+  - text: Salmonella with other localized infection
+    code: salmonella_with_other_localize
+    next: t_A02_29
+- id: t_A02_0
+  type: terminal
+  code: A02.0
+  description: Salmonella enteritis
+- id: t_A02_1
+  type: terminal
+  code: A02.1
+  description: Salmonella sepsis
+- id: t_A02_20
+  type: terminal
+  code: A02.20
+  description: Localized salmonella infection, unspecified
+- id: t_A02_21
+  type: terminal
+  code: A02.21
+  description: Salmonella meningitis
+- id: t_A02_22
+  type: terminal
+  code: A02.22
+  description: Salmonella pneumonia
+- id: t_A02_23
+  type: terminal
+  code: A02.23
+  description: Salmonella arthritis
+- id: t_A02_24
+  type: terminal
+  code: A02.24
+  description: Salmonella osteomyelitis
+- id: t_A02_25
+  type: terminal
+  code: A02.25
+  description: Salmonella pyelonephritis
+- id: t_A02_29
+  type: terminal
+  code: A02.29
+  description: Salmonella with other localized infection
+- id: t_A02_8
+  type: terminal
+  code: A02.8
+  description: Other specified salmonella infections
+- id: t_A02_9
+  type: terminal
+  code: A02.9
+  description: Salmonella infection, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D71
+  title: Functional disorders of polymorphonuclear neutrophils
+  description: Guided coding for functional disorders of polymorphonuclear neutrophils
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D71
+nodes:
+- id: q_D71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Leukocyte adhesion deficiency
+    code: leukocyte_adhesion_deficiency
+    next: t_D71_1
+  - text: Other functional disorders of polymorphonuclear neutrophils
+    code: other_functional_disorders_of_
+    next: t_D71_8
+  - text: unspecified
+    code: unspecified
+    next: t_D71_9
+- id: t_D71_1
+  type: terminal
+  code: D71.1
+  description: Leukocyte adhesion deficiency
+- id: t_D71_8
+  type: terminal
+  code: D71.8
+  description: Other functional disorders of polymorphonuclear neutrophils
+- id: t_D71_9
+  type: terminal
+  code: D71.9
+  description: Functional disorders of polymorphonuclear neutrophils, unspecified

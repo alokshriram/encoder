@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A38
+  title: Scarlet fever
+  description: Guided coding for scarlet fever
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A38
+nodes:
+- id: q_A38
+  type: question
+  question: 'Select the specific type of scarlet fever:'
+  answers:
+  - text: with otitis media
+    code: with_otitis_media
+    next: t_A38_0
+  - text: with myocarditis
+    code: with_myocarditis
+    next: t_A38_1
+  - text: with other complications
+    code: with_other_complications
+    next: t_A38_8
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_A38_9
+- id: t_A38_0
+  type: terminal
+  code: A38.0
+  description: Scarlet fever with otitis media
+- id: t_A38_1
+  type: terminal
+  code: A38.1
+  description: Scarlet fever with myocarditis
+- id: t_A38_8
+  type: terminal
+  code: A38.8
+  description: Scarlet fever with other complications
+- id: t_A38_9
+  type: terminal
+  code: A38.9
+  description: Scarlet fever, uncomplicated

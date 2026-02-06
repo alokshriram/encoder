@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C76
+  title: Malignant neoplasm of other and ill-defined sites
+  description: Guided coding for malignant neoplasm of other and ill-defined sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C76
+nodes:
+- id: q_C76
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and ill-defined sites:'
+  answers:
+  - text: head, face and neck
+    code: head_face_and_neck
+    next: t_C76_0
+  - text: thorax
+    code: thorax
+    next: t_C76_1
+  - text: abdomen
+    code: abdomen
+    next: t_C76_2
+  - text: pelvis
+    code: pelvis
+    next: t_C76_3
+  - text: upper limb
+    code: upper_limb
+    next: q_C76_4
+  - text: lower limb
+    code: lower_limb
+    next: q_C76_5
+  - text: specified ill-defined sites
+    code: specified_ill_defined_sites
+    next: t_C76_8
+- id: q_C76_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_C76_40
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_C76_41
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_C76_42
+- id: q_C76_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb
+    code: unspecified_lower_limb
+    next: t_C76_50
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_C76_51
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_C76_52
+- id: t_C76_0
+  type: terminal
+  code: C76.0
+  description: Malignant neoplasm of head, face and neck
+- id: t_C76_1
+  type: terminal
+  code: C76.1
+  description: Malignant neoplasm of thorax
+- id: t_C76_2
+  type: terminal
+  code: C76.2
+  description: Malignant neoplasm of abdomen
+- id: t_C76_3
+  type: terminal
+  code: C76.3
+  description: Malignant neoplasm of pelvis
+- id: t_C76_40
+  type: terminal
+  code: C76.40
+  description: Malignant neoplasm of unspecified upper limb
+- id: t_C76_41
+  type: terminal
+  code: C76.41
+  description: Malignant neoplasm of right upper limb
+- id: t_C76_42
+  type: terminal
+  code: C76.42
+  description: Malignant neoplasm of left upper limb
+- id: t_C76_50
+  type: terminal
+  code: C76.50
+  description: Malignant neoplasm of unspecified lower limb
+- id: t_C76_51
+  type: terminal
+  code: C76.51
+  description: Malignant neoplasm of right lower limb
+- id: t_C76_52
+  type: terminal
+  code: C76.52
+  description: Malignant neoplasm of left lower limb
+- id: t_C76_8
+  type: terminal
+  code: C76.8
+  description: Malignant neoplasm of other specified ill-defined sites

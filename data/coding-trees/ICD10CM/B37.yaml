@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B37
+  title: Candidiasis
+  description: Guided coding for candidiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B37
+nodes:
+- id: q_B37
+  type: question
+  question: 'Select the specific type of candidiasis:'
+  answers:
+  - text: Candidal stomatitis
+    code: candidal_stomatitis
+    next: t_B37_0
+  - text: Pulmonary candidiasis
+    code: pulmonary_candidiasis
+    next: t_B37_1
+  - text: of skin and nail
+    code: of_skin_and_nail
+    next: t_B37_2
+  - text: of vulva and vagina
+    code: of_vulva_and_vagina
+    next: q_B37_3
+  - text: of other urogenital sites
+    code: of_other_urogenital_sites
+    next: q_B37_4
+  - text: Candidal meningitis
+    code: candidal_meningitis
+    next: t_B37_5
+  - text: Candidal endocarditis
+    code: candidal_endocarditis
+    next: t_B37_6
+  - text: Candidal sepsis
+    code: candidal_sepsis
+    next: t_B37_7
+  - text: of other sites
+    code: of_other_sites
+    next: q_B37_8
+  - text: unspecified
+    code: unspecified
+    next: t_B37_9
+- id: q_B37_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute candidiasis of vulva and vagina
+    code: acute_candidiasis_of_vulva_and
+    next: t_B37_31
+  - text: Chronic candidiasis of vulva and vagina
+    code: chronic_candidiasis_of_vulva_a
+    next: t_B37_32
+- id: q_B37_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Candidal cystitis and urethritis
+    code: candidal_cystitis_and_urethrit
+    next: t_B37_41
+  - text: Candidal balanitis
+    code: candidal_balanitis
+    next: t_B37_42
+  - text: Other urogenital candidiasis
+    code: other_urogenital_candidiasis
+    next: t_B37_49
+- id: q_B37_8
+  type: question
+  question: 'Select the specific type of candidiasis of other sites:'
+  answers:
+  - text: Candidal esophagitis
+    code: candidal_esophagitis
+    next: t_B37_81
+  - text: Candidal enteritis
+    code: candidal_enteritis
+    next: t_B37_82
+  - text: Candidal cheilitis
+    code: candidal_cheilitis
+    next: t_B37_83
+  - text: Candidal otitis externa
+    code: candidal_otitis_externa
+    next: t_B37_84
+  - text: Other sites of candidiasis
+    code: other_sites_of_candidiasis
+    next: t_B37_89
+- id: t_B37_0
+  type: terminal
+  code: B37.0
+  description: Candidal stomatitis
+- id: t_B37_1
+  type: terminal
+  code: B37.1
+  description: Pulmonary candidiasis
+- id: t_B37_2
+  type: terminal
+  code: B37.2
+  description: Candidiasis of skin and nail
+- id: t_B37_31
+  type: terminal
+  code: B37.31
+  description: Acute candidiasis of vulva and vagina
+- id: t_B37_32
+  type: terminal
+  code: B37.32
+  description: Chronic candidiasis of vulva and vagina
+- id: t_B37_41
+  type: terminal
+  code: B37.41
+  description: Candidal cystitis and urethritis
+- id: t_B37_42
+  type: terminal
+  code: B37.42
+  description: Candidal balanitis
+- id: t_B37_49
+  type: terminal
+  code: B37.49
+  description: Other urogenital candidiasis
+- id: t_B37_5
+  type: terminal
+  code: B37.5
+  description: Candidal meningitis
+- id: t_B37_6
+  type: terminal
+  code: B37.6
+  description: Candidal endocarditis
+- id: t_B37_7
+  type: terminal
+  code: B37.7
+  description: Candidal sepsis
+- id: t_B37_81
+  type: terminal
+  code: B37.81
+  description: Candidal esophagitis
+- id: t_B37_82
+  type: terminal
+  code: B37.82
+  description: Candidal enteritis
+- id: t_B37_83
+  type: terminal
+  code: B37.83
+  description: Candidal cheilitis
+- id: t_B37_84
+  type: terminal
+  code: B37.84
+  description: Candidal otitis externa
+- id: t_B37_89
+  type: terminal
+  code: B37.89
+  description: Other sites of candidiasis
+- id: t_B37_9
+  type: terminal
+  code: B37.9
+  description: Candidiasis, unspecified

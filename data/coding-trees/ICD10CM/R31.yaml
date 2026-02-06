@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R31
+  title: Hematuria
+  description: Guided coding for hematuria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R31
+nodes:
+- id: q_R31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Gross hematuria
+    code: gross_hematuria
+    next: t_R31_0
+  - text: Benign essential microscopic hematuria
+    code: benign_essential_microscopic_h
+    next: t_R31_1
+  - text: Other microscopic hematuria
+    code: other_microscopic_hematuria
+    next: q_R31_2
+  - text: unspecified
+    code: unspecified
+    next: t_R31_9
+- id: q_R31_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Asymptomatic microscopic hematuria
+    code: asymptomatic_microscopic_hemat
+    next: t_R31_21
+  - text: Other microscopic hematuria
+    code: other_microscopic_hematuria
+    next: t_R31_29
+- id: t_R31_0
+  type: terminal
+  code: R31.0
+  description: Gross hematuria
+- id: t_R31_1
+  type: terminal
+  code: R31.1
+  description: Benign essential microscopic hematuria
+- id: t_R31_21
+  type: terminal
+  code: R31.21
+  description: Asymptomatic microscopic hematuria
+- id: t_R31_29
+  type: terminal
+  code: R31.29
+  description: Other microscopic hematuria
+- id: t_R31_9
+  type: terminal
+  code: R31.9
+  description: Hematuria, unspecified

@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G81
+  title: Hemiplegia and hemiparesis
+  description: Guided coding for hemiplegia and hemiparesis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G81
+nodes:
+- id: q_G81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Flaccid hemiplegia
+    code: flaccid_hemiplegia
+    next: q_G81_0
+  - text: Spastic hemiplegia
+    code: spastic_hemiplegia
+    next: q_G81_1
+  - text: Hemiplegia, unspecified
+    code: hemiplegia_unspecified
+    next: q_G81_9
+- id: q_G81_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G81_00
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G81_01
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G81_02
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G81_03
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G81_04
+- id: q_G81_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G81_10
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G81_11
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G81_12
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G81_13
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G81_14
+- id: q_G81_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G81_90
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G81_91
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G81_92
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G81_93
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G81_94
+- id: t_G81_00
+  type: terminal
+  code: G81.00
+  description: Flaccid hemiplegia affecting unspecified side
+- id: t_G81_01
+  type: terminal
+  code: G81.01
+  description: Flaccid hemiplegia affecting right dominant side
+- id: t_G81_02
+  type: terminal
+  code: G81.02
+  description: Flaccid hemiplegia affecting left dominant side
+- id: t_G81_03
+  type: terminal
+  code: G81.03
+  description: Flaccid hemiplegia affecting right nondominant side
+- id: t_G81_04
+  type: terminal
+  code: G81.04
+  description: Flaccid hemiplegia affecting left nondominant side
+- id: t_G81_10
+  type: terminal
+  code: G81.10
+  description: Spastic hemiplegia affecting unspecified side
+- id: t_G81_11
+  type: terminal
+  code: G81.11
+  description: Spastic hemiplegia affecting right dominant side
+- id: t_G81_12
+  type: terminal
+  code: G81.12
+  description: Spastic hemiplegia affecting left dominant side
+- id: t_G81_13
+  type: terminal
+  code: G81.13
+  description: Spastic hemiplegia affecting right nondominant side
+- id: t_G81_14
+  type: terminal
+  code: G81.14
+  description: Spastic hemiplegia affecting left nondominant side
+- id: t_G81_90
+  type: terminal
+  code: G81.90
+  description: Hemiplegia, unspecified affecting unspecified side
+- id: t_G81_91
+  type: terminal
+  code: G81.91
+  description: Hemiplegia, unspecified affecting right dominant side
+- id: t_G81_92
+  type: terminal
+  code: G81.92
+  description: Hemiplegia, unspecified affecting left dominant side
+- id: t_G81_93
+  type: terminal
+  code: G81.93
+  description: Hemiplegia, unspecified affecting right nondominant side
+- id: t_G81_94
+  type: terminal
+  code: G81.94
+  description: Hemiplegia, unspecified affecting left nondominant side

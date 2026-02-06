@@ -1,0 +1,456 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H93
+  title: Other disorders of ear, not elsewhere classified
+  description: Guided coding for other disorders of ear, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H93
+nodes:
+- id: q_H93
+  type: question
+  question: 'Select the specific type of other disorders of ear, not elsewhere classified:'
+  answers:
+  - text: Degenerative and vascular disorders of ear
+    code: degenerative_and_vascular_diso
+    next: q_H93_0
+  - text: Tinnitus
+    code: tinnitus
+    next: q_H93_1
+  - text: abnormal auditory perceptions
+    code: abnormal_auditory_perceptions
+    next: q_H93_2
+  - text: Disorders of acoustic nerve
+    code: disorders_of_acoustic_nerve
+    next: q_H93_3X
+  - text: specified disorders of ear
+    code: specified_disorders_of_ear
+    next: q_H93_8X
+  - text: Unspecified disorder of ear
+    code: unspecified_disorder_of_ear
+    next: q_H93_9
+  - text: Pulsatile tinnitus
+    code: pulsatile_tinnitus
+    next: q_H93_A
+- id: q_H93_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_011
+  - text: left ear
+    code: left_ear
+    next: t_H93_012
+  - text: bilateral
+    code: bilateral
+    next: t_H93_013
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_019
+- id: q_H93_09
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_091
+  - text: left ear
+    code: left_ear
+    next: t_H93_092
+  - text: bilateral
+    code: bilateral
+    next: t_H93_093
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_099
+- id: q_H93_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Transient ischemic deafness
+    code: transient_ischemic_deafness
+    next: q_H93_01
+  - text: Unspecified degenerative and vascular disorders of ear
+    code: unspecified_degenerative_and_v
+    next: q_H93_09
+- id: q_H93_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_11
+  - text: left ear
+    code: left_ear
+    next: t_H93_12
+  - text: bilateral
+    code: bilateral
+    next: t_H93_13
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_19
+- id: q_H93_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_211
+  - text: left ear
+    code: left_ear
+    next: t_H93_212
+  - text: bilateral
+    code: bilateral
+    next: t_H93_213
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_219
+- id: q_H93_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_221
+  - text: left ear
+    code: left_ear
+    next: t_H93_222
+  - text: bilateral
+    code: bilateral
+    next: t_H93_223
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_229
+- id: q_H93_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_231
+  - text: left ear
+    code: left_ear
+    next: t_H93_232
+  - text: bilateral
+    code: bilateral
+    next: t_H93_233
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_239
+- id: q_H93_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_241
+  - text: left ear
+    code: left_ear
+    next: t_H93_242
+  - text: bilateral
+    code: bilateral
+    next: t_H93_243
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_249
+- id: q_H93_29
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_291
+  - text: left ear
+    code: left_ear
+    next: t_H93_292
+  - text: bilateral
+    code: bilateral
+    next: t_H93_293
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_299
+- id: q_H93_2
+  type: question
+  question: 'Select the specific type of other abnormal auditory perceptions:'
+  answers:
+  - text: Auditory recruitment
+    code: auditory_recruitment
+    next: q_H93_21
+  - text: Diplacusis
+    code: diplacusis
+    next: q_H93_22
+  - text: Hyperacusis
+    code: hyperacusis
+    next: q_H93_23
+  - text: Temporary auditory threshold shift
+    code: temporary_auditory_threshold_s
+    next: q_H93_24
+  - text: Central auditory processing disorder
+    code: central_auditory_processing_di
+    next: t_H93_25
+  - text: Other abnormal auditory perceptions
+    code: other_abnormal_auditory_percep
+    next: q_H93_29
+- id: q_H93_3X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right acoustic nerve
+    code: right_acoustic_nerve
+    next: t_H93_3X1
+  - text: left acoustic nerve
+    code: left_acoustic_nerve
+    next: t_H93_3X2
+  - text: bilateral acoustic nerves
+    code: bilateral_acoustic_nerves
+    next: t_H93_3X3
+  - text: unspecified acoustic nerve
+    code: unspecified_acoustic_nerve
+    next: t_H93_3X9
+- id: q_H93_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_8X1
+  - text: left ear
+    code: left_ear
+    next: t_H93_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H93_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_8X9
+- id: q_H93_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_90
+  - text: right ear
+    code: right_ear
+    next: t_H93_91
+  - text: left ear
+    code: left_ear
+    next: t_H93_92
+  - text: bilateral
+    code: bilateral
+    next: t_H93_93
+- id: q_H93_A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H93_A1
+  - text: left ear
+    code: left_ear
+    next: t_H93_A2
+  - text: bilateral
+    code: bilateral
+    next: t_H93_A3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H93_A9
+- id: t_H93_011
+  type: terminal
+  code: H93.011
+  description: Transient ischemic deafness, right ear
+- id: t_H93_012
+  type: terminal
+  code: H93.012
+  description: Transient ischemic deafness, left ear
+- id: t_H93_013
+  type: terminal
+  code: H93.013
+  description: Transient ischemic deafness, bilateral
+- id: t_H93_019
+  type: terminal
+  code: H93.019
+  description: Transient ischemic deafness, unspecified ear
+- id: t_H93_091
+  type: terminal
+  code: H93.091
+  description: Unspecified degenerative and vascular disorders of right ear
+- id: t_H93_092
+  type: terminal
+  code: H93.092
+  description: Unspecified degenerative and vascular disorders of left ear
+- id: t_H93_093
+  type: terminal
+  code: H93.093
+  description: Unspecified degenerative and vascular disorders of ear, bilateral
+- id: t_H93_099
+  type: terminal
+  code: H93.099
+  description: Unspecified degenerative and vascular disorders of unspecified ear
+- id: t_H93_11
+  type: terminal
+  code: H93.11
+  description: Tinnitus, right ear
+- id: t_H93_12
+  type: terminal
+  code: H93.12
+  description: Tinnitus, left ear
+- id: t_H93_13
+  type: terminal
+  code: H93.13
+  description: Tinnitus, bilateral
+- id: t_H93_19
+  type: terminal
+  code: H93.19
+  description: Tinnitus, unspecified ear
+- id: t_H93_211
+  type: terminal
+  code: H93.211
+  description: Auditory recruitment, right ear
+- id: t_H93_212
+  type: terminal
+  code: H93.212
+  description: Auditory recruitment, left ear
+- id: t_H93_213
+  type: terminal
+  code: H93.213
+  description: Auditory recruitment, bilateral
+- id: t_H93_219
+  type: terminal
+  code: H93.219
+  description: Auditory recruitment, unspecified ear
+- id: t_H93_221
+  type: terminal
+  code: H93.221
+  description: Diplacusis, right ear
+- id: t_H93_222
+  type: terminal
+  code: H93.222
+  description: Diplacusis, left ear
+- id: t_H93_223
+  type: terminal
+  code: H93.223
+  description: Diplacusis, bilateral
+- id: t_H93_229
+  type: terminal
+  code: H93.229
+  description: Diplacusis, unspecified ear
+- id: t_H93_231
+  type: terminal
+  code: H93.231
+  description: Hyperacusis, right ear
+- id: t_H93_232
+  type: terminal
+  code: H93.232
+  description: Hyperacusis, left ear
+- id: t_H93_233
+  type: terminal
+  code: H93.233
+  description: Hyperacusis, bilateral
+- id: t_H93_239
+  type: terminal
+  code: H93.239
+  description: Hyperacusis, unspecified ear
+- id: t_H93_241
+  type: terminal
+  code: H93.241
+  description: Temporary auditory threshold shift, right ear
+- id: t_H93_242
+  type: terminal
+  code: H93.242
+  description: Temporary auditory threshold shift, left ear
+- id: t_H93_243
+  type: terminal
+  code: H93.243
+  description: Temporary auditory threshold shift, bilateral
+- id: t_H93_249
+  type: terminal
+  code: H93.249
+  description: Temporary auditory threshold shift, unspecified ear
+- id: t_H93_25
+  type: terminal
+  code: H93.25
+  description: Central auditory processing disorder
+- id: t_H93_291
+  type: terminal
+  code: H93.291
+  description: Other abnormal auditory perceptions, right ear
+- id: t_H93_292
+  type: terminal
+  code: H93.292
+  description: Other abnormal auditory perceptions, left ear
+- id: t_H93_293
+  type: terminal
+  code: H93.293
+  description: Other abnormal auditory perceptions, bilateral
+- id: t_H93_299
+  type: terminal
+  code: H93.299
+  description: Other abnormal auditory perceptions, unspecified ear
+- id: t_H93_3X1
+  type: terminal
+  code: H93.3X1
+  description: Disorders of right acoustic nerve
+- id: t_H93_3X2
+  type: terminal
+  code: H93.3X2
+  description: Disorders of left acoustic nerve
+- id: t_H93_3X3
+  type: terminal
+  code: H93.3X3
+  description: Disorders of bilateral acoustic nerves
+- id: t_H93_3X9
+  type: terminal
+  code: H93.3X9
+  description: Disorders of unspecified acoustic nerve
+- id: t_H93_8X1
+  type: terminal
+  code: H93.8X1
+  description: Other specified disorders of right ear
+- id: t_H93_8X2
+  type: terminal
+  code: H93.8X2
+  description: Other specified disorders of left ear
+- id: t_H93_8X3
+  type: terminal
+  code: H93.8X3
+  description: Other specified disorders of ear, bilateral
+- id: t_H93_8X9
+  type: terminal
+  code: H93.8X9
+  description: Other specified disorders of ear, unspecified ear
+- id: t_H93_90
+  type: terminal
+  code: H93.90
+  description: Unspecified disorder of ear, unspecified ear
+- id: t_H93_91
+  type: terminal
+  code: H93.91
+  description: Unspecified disorder of right ear
+- id: t_H93_92
+  type: terminal
+  code: H93.92
+  description: Unspecified disorder of left ear
+- id: t_H93_93
+  type: terminal
+  code: H93.93
+  description: Unspecified disorder of ear, bilateral
+- id: t_H93_A1
+  type: terminal
+  code: H93.A1
+  description: Pulsatile tinnitus, right ear
+- id: t_H93_A2
+  type: terminal
+  code: H93.A2
+  description: Pulsatile tinnitus, left ear
+- id: t_H93_A3
+  type: terminal
+  code: H93.A3
+  description: Pulsatile tinnitus, bilateral
+- id: t_H93_A9
+  type: terminal
+  code: H93.A9
+  description: Pulsatile tinnitus, unspecified ear

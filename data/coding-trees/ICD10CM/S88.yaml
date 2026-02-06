@@ -1,0 +1,582 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S88
+  title: Traumatic amputation of lower leg
+  description: Guided coding for traumatic amputation of lower leg
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S88
+nodes:
+- id: q_S88
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: at knee level
+    code: at_knee_level
+    next: q_S88_0
+  - text: at level between knee and ankle
+    code: at_level_between_knee_and_ankl
+    next: q_S88_1
+  - text: level unspecified
+    code: level_unspecified
+    next: q_S88_9
+- id: q_S88_011
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_011A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_011D
+  - text: sequela
+    code: sequela
+    next: t_S88_011S
+- id: q_S88_012
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_012A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_012D
+  - text: sequela
+    code: sequela
+    next: t_S88_012S
+- id: q_S88_019
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_019A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_019D
+  - text: sequela
+    code: sequela
+    next: t_S88_019S
+- id: q_S88_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: q_S88_011
+  - text: left lower leg
+    code: left_lower_leg
+    next: q_S88_012
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: q_S88_019
+- id: q_S88_021
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_021A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_021D
+  - text: sequela
+    code: sequela
+    next: t_S88_021S
+- id: q_S88_022
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_022A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_022D
+  - text: sequela
+    code: sequela
+    next: t_S88_022S
+- id: q_S88_029
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_029A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_029D
+  - text: sequela
+    code: sequela
+    next: t_S88_029S
+- id: q_S88_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: q_S88_021
+  - text: left lower leg
+    code: left_lower_leg
+    next: q_S88_022
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: q_S88_029
+- id: q_S88_0
+  type: question
+  question: 'Select the specific type of traumatic amputation at knee level:'
+  answers:
+  - text: Complete traumatic amputation at knee level
+    code: complete_traumatic_amputation_
+    next: q_S88_01
+  - text: Partial traumatic amputation at knee level
+    code: partial_traumatic_amputation_a
+    next: q_S88_02
+- id: q_S88_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_111D
+  - text: sequela
+    code: sequela
+    next: t_S88_111S
+- id: q_S88_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_112D
+  - text: sequela
+    code: sequela
+    next: t_S88_112S
+- id: q_S88_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_119D
+  - text: sequela
+    code: sequela
+    next: t_S88_119S
+- id: q_S88_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: q_S88_111
+  - text: left lower leg
+    code: left_lower_leg
+    next: q_S88_112
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: q_S88_119
+- id: q_S88_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_121D
+  - text: sequela
+    code: sequela
+    next: t_S88_121S
+- id: q_S88_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_122D
+  - text: sequela
+    code: sequela
+    next: t_S88_122S
+- id: q_S88_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_129D
+  - text: sequela
+    code: sequela
+    next: t_S88_129S
+- id: q_S88_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: q_S88_121
+  - text: left lower leg
+    code: left_lower_leg
+    next: q_S88_122
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: q_S88_129
+- id: q_S88_1
+  type: question
+  question: 'Select the specific type of traumatic amputation at level between knee and ankle:'
+  answers:
+  - text: Complete traumatic amputation at level between knee and ankle
+    code: complete_traumatic_amputation_
+    next: q_S88_11
+  - text: Partial traumatic amputation at level between knee and ankle
+    code: partial_traumatic_amputation_a
+    next: q_S88_12
+- id: q_S88_911
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_911A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_911D
+  - text: sequela
+    code: sequela
+    next: t_S88_911S
+- id: q_S88_912
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_912A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_912D
+  - text: sequela
+    code: sequela
+    next: t_S88_912S
+- id: q_S88_919
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_919A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_919D
+  - text: sequela
+    code: sequela
+    next: t_S88_919S
+- id: q_S88_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right lower leg, level unspecified
+    code: right_lower_leg_level_unspecif
+    next: q_S88_911
+  - text: left lower leg, level unspecified
+    code: left_lower_leg_level_unspecifi
+    next: q_S88_912
+  - text: unspecified lower leg, level unspecified
+    code: unspecified_lower_leg_level_un
+    next: q_S88_919
+- id: q_S88_921
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_921A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_921D
+  - text: sequela
+    code: sequela
+    next: t_S88_921S
+- id: q_S88_922
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_922A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_922D
+  - text: sequela
+    code: sequela
+    next: t_S88_922S
+- id: q_S88_929
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S88_929A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S88_929D
+  - text: sequela
+    code: sequela
+    next: t_S88_929S
+- id: q_S88_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right lower leg, level unspecified
+    code: right_lower_leg_level_unspecif
+    next: q_S88_921
+  - text: left lower leg, level unspecified
+    code: left_lower_leg_level_unspecifi
+    next: q_S88_922
+  - text: unspecified lower leg, level unspecified
+    code: unspecified_lower_leg_level_un
+    next: q_S88_929
+- id: q_S88_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Complete traumatic amputation of lower leg, level unspecified
+    code: complete_traumatic_amputation_
+    next: q_S88_91
+  - text: Partial traumatic amputation of lower leg, level unspecified
+    code: partial_traumatic_amputation_o
+    next: q_S88_92
+- id: t_S88_011A
+  type: terminal
+  code: S88.011A
+  description: Complete traumatic amputation at knee level, right lower leg, initial encounter
+- id: t_S88_011D
+  type: terminal
+  code: S88.011D
+  description: Complete traumatic amputation at knee level, right lower leg, subsequent encounter
+- id: t_S88_011S
+  type: terminal
+  code: S88.011S
+  description: Complete traumatic amputation at knee level, right lower leg, sequela
+- id: t_S88_012A
+  type: terminal
+  code: S88.012A
+  description: Complete traumatic amputation at knee level, left lower leg, initial encounter
+- id: t_S88_012D
+  type: terminal
+  code: S88.012D
+  description: Complete traumatic amputation at knee level, left lower leg, subsequent encounter
+- id: t_S88_012S
+  type: terminal
+  code: S88.012S
+  description: Complete traumatic amputation at knee level, left lower leg, sequela
+- id: t_S88_019A
+  type: terminal
+  code: S88.019A
+  description: Complete traumatic amputation at knee level, unspecified lower leg, initial encounter
+- id: t_S88_019D
+  type: terminal
+  code: S88.019D
+  description: Complete traumatic amputation at knee level, unspecified lower leg, subsequent encounter
+- id: t_S88_019S
+  type: terminal
+  code: S88.019S
+  description: Complete traumatic amputation at knee level, unspecified lower leg, sequela
+- id: t_S88_021A
+  type: terminal
+  code: S88.021A
+  description: Partial traumatic amputation at knee level, right lower leg, initial encounter
+- id: t_S88_021D
+  type: terminal
+  code: S88.021D
+  description: Partial traumatic amputation at knee level, right lower leg, subsequent encounter
+- id: t_S88_021S
+  type: terminal
+  code: S88.021S
+  description: Partial traumatic amputation at knee level, right lower leg, sequela
+- id: t_S88_022A
+  type: terminal
+  code: S88.022A
+  description: Partial traumatic amputation at knee level, left lower leg, initial encounter
+- id: t_S88_022D
+  type: terminal
+  code: S88.022D
+  description: Partial traumatic amputation at knee level, left lower leg, subsequent encounter
+- id: t_S88_022S
+  type: terminal
+  code: S88.022S
+  description: Partial traumatic amputation at knee level, left lower leg, sequela
+- id: t_S88_029A
+  type: terminal
+  code: S88.029A
+  description: Partial traumatic amputation at knee level, unspecified lower leg, initial encounter
+- id: t_S88_029D
+  type: terminal
+  code: S88.029D
+  description: Partial traumatic amputation at knee level, unspecified lower leg, subsequent encounter
+- id: t_S88_029S
+  type: terminal
+  code: S88.029S
+  description: Partial traumatic amputation at knee level, unspecified lower leg, sequela
+- id: t_S88_111A
+  type: terminal
+  code: S88.111A
+  description: Complete traumatic amputation at level between knee and ankle, right lower leg, initial encounter
+- id: t_S88_111D
+  type: terminal
+  code: S88.111D
+  description: Complete traumatic amputation at level between knee and ankle, right lower leg, subsequent encounter
+- id: t_S88_111S
+  type: terminal
+  code: S88.111S
+  description: Complete traumatic amputation at level between knee and ankle, right lower leg, sequela
+- id: t_S88_112A
+  type: terminal
+  code: S88.112A
+  description: Complete traumatic amputation at level between knee and ankle, left lower leg, initial encounter
+- id: t_S88_112D
+  type: terminal
+  code: S88.112D
+  description: Complete traumatic amputation at level between knee and ankle, left lower leg, subsequent encounter
+- id: t_S88_112S
+  type: terminal
+  code: S88.112S
+  description: Complete traumatic amputation at level between knee and ankle, left lower leg, sequela
+- id: t_S88_119A
+  type: terminal
+  code: S88.119A
+  description: Complete traumatic amputation at level between knee and ankle, unspecified lower leg, initial encounter
+- id: t_S88_119D
+  type: terminal
+  code: S88.119D
+  description: Complete traumatic amputation at level between knee and ankle, unspecified lower leg, subsequent encounter
+- id: t_S88_119S
+  type: terminal
+  code: S88.119S
+  description: Complete traumatic amputation at level between knee and ankle, unspecified lower leg, sequela
+- id: t_S88_121A
+  type: terminal
+  code: S88.121A
+  description: Partial traumatic amputation at level between knee and ankle, right lower leg, initial encounter
+- id: t_S88_121D
+  type: terminal
+  code: S88.121D
+  description: Partial traumatic amputation at level between knee and ankle, right lower leg, subsequent encounter
+- id: t_S88_121S
+  type: terminal
+  code: S88.121S
+  description: Partial traumatic amputation at level between knee and ankle, right lower leg, sequela
+- id: t_S88_122A
+  type: terminal
+  code: S88.122A
+  description: Partial traumatic amputation at level between knee and ankle, left lower leg, initial encounter
+- id: t_S88_122D
+  type: terminal
+  code: S88.122D
+  description: Partial traumatic amputation at level between knee and ankle, left lower leg, subsequent encounter
+- id: t_S88_122S
+  type: terminal
+  code: S88.122S
+  description: Partial traumatic amputation at level between knee and ankle, left lower leg, sequela
+- id: t_S88_129A
+  type: terminal
+  code: S88.129A
+  description: Partial traumatic amputation at level between knee and ankle, unspecified lower leg, initial encounter
+- id: t_S88_129D
+  type: terminal
+  code: S88.129D
+  description: Partial traumatic amputation at level between knee and ankle, unspecified lower leg, subsequent encounter
+- id: t_S88_129S
+  type: terminal
+  code: S88.129S
+  description: Partial traumatic amputation at level between knee and ankle, unspecified lower leg, sequela
+- id: t_S88_911A
+  type: terminal
+  code: S88.911A
+  description: Complete traumatic amputation of right lower leg, level unspecified, initial encounter
+- id: t_S88_911D
+  type: terminal
+  code: S88.911D
+  description: Complete traumatic amputation of right lower leg, level unspecified, subsequent encounter
+- id: t_S88_911S
+  type: terminal
+  code: S88.911S
+  description: Complete traumatic amputation of right lower leg, level unspecified, sequela
+- id: t_S88_912A
+  type: terminal
+  code: S88.912A
+  description: Complete traumatic amputation of left lower leg, level unspecified, initial encounter
+- id: t_S88_912D
+  type: terminal
+  code: S88.912D
+  description: Complete traumatic amputation of left lower leg, level unspecified, subsequent encounter
+- id: t_S88_912S
+  type: terminal
+  code: S88.912S
+  description: Complete traumatic amputation of left lower leg, level unspecified, sequela
+- id: t_S88_919A
+  type: terminal
+  code: S88.919A
+  description: Complete traumatic amputation of unspecified lower leg, level unspecified, initial encounter
+- id: t_S88_919D
+  type: terminal
+  code: S88.919D
+  description: Complete traumatic amputation of unspecified lower leg, level unspecified, subsequent encounter
+- id: t_S88_919S
+  type: terminal
+  code: S88.919S
+  description: Complete traumatic amputation of unspecified lower leg, level unspecified, sequela
+- id: t_S88_921A
+  type: terminal
+  code: S88.921A
+  description: Partial traumatic amputation of right lower leg, level unspecified, initial encounter
+- id: t_S88_921D
+  type: terminal
+  code: S88.921D
+  description: Partial traumatic amputation of right lower leg, level unspecified, subsequent encounter
+- id: t_S88_921S
+  type: terminal
+  code: S88.921S
+  description: Partial traumatic amputation of right lower leg, level unspecified, sequela
+- id: t_S88_922A
+  type: terminal
+  code: S88.922A
+  description: Partial traumatic amputation of left lower leg, level unspecified, initial encounter
+- id: t_S88_922D
+  type: terminal
+  code: S88.922D
+  description: Partial traumatic amputation of left lower leg, level unspecified, subsequent encounter
+- id: t_S88_922S
+  type: terminal
+  code: S88.922S
+  description: Partial traumatic amputation of left lower leg, level unspecified, sequela
+- id: t_S88_929A
+  type: terminal
+  code: S88.929A
+  description: Partial traumatic amputation of unspecified lower leg, level unspecified, initial encounter
+- id: t_S88_929D
+  type: terminal
+  code: S88.929D
+  description: Partial traumatic amputation of unspecified lower leg, level unspecified, subsequent encounter
+- id: t_S88_929S
+  type: terminal
+  code: S88.929S
+  description: Partial traumatic amputation of unspecified lower leg, level unspecified, sequela

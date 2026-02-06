@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W46
+  title: Contact with hypodermic needle
+  description: Guided coding for contact with hypodermic needle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W46
+nodes:
+- id: q_W46
+  type: question
+  question: 'Select the specific type of contact with hypodermic needle:'
+  answers:
+  - text: Contact with hypodermic needle
+    code: contact_with_hypodermic_needle
+    next: q_W46_0
+  - text: contaminated hypodermic needle
+    code: contaminated_hypodermic_needle
+    next: q_W46_1
+- id: q_W46_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W46_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W46_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W46_0XXS
+- id: q_W46_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W46_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W46_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W46_1XXS
+- id: t_W46_0XXA
+  type: terminal
+  code: W46.0XXA
+  description: Contact with hypodermic needle, initial encounter
+- id: t_W46_0XXD
+  type: terminal
+  code: W46.0XXD
+  description: Contact with hypodermic needle, subsequent encounter
+- id: t_W46_0XXS
+  type: terminal
+  code: W46.0XXS
+  description: Contact with hypodermic needle, sequela
+- id: t_W46_1XXA
+  type: terminal
+  code: W46.1XXA
+  description: Contact with contaminated hypodermic needle, initial encounter
+- id: t_W46_1XXD
+  type: terminal
+  code: W46.1XXD
+  description: Contact with contaminated hypodermic needle, subsequent encounter
+- id: t_W46_1XXS
+  type: terminal
+  code: W46.1XXS
+  description: Contact with contaminated hypodermic needle, sequela

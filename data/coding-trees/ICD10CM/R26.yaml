@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R26
+  title: Abnormalities of gait and mobility
+  description: Guided coding for abnormalities of gait and mobility
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R26
+nodes:
+- id: q_R26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ataxic gait
+    code: ataxic_gait
+    next: t_R26_0
+  - text: Paralytic gait
+    code: paralytic_gait
+    next: t_R26_1
+  - text: Difficulty in walking, not elsewhere classified
+    code: difficulty_in_walking_not_else
+    next: t_R26_2
+  - text: Other abnormalities of gait and mobility
+    code: other_abnormalities_of_gait_an
+    next: q_R26_8
+  - text: Unspecified abnormalities of gait and mobility
+    code: unspecified_abnormalities_of_g
+    next: t_R26_9
+- id: q_R26_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unsteadiness on feet
+    code: unsteadiness_on_feet
+    next: t_R26_81
+  - text: Other abnormalities of gait and mobility
+    code: other_abnormalities_of_gait_an
+    next: t_R26_89
+- id: t_R26_0
+  type: terminal
+  code: R26.0
+  description: Ataxic gait
+- id: t_R26_1
+  type: terminal
+  code: R26.1
+  description: Paralytic gait
+- id: t_R26_2
+  type: terminal
+  code: R26.2
+  description: Difficulty in walking, not elsewhere classified
+- id: t_R26_81
+  type: terminal
+  code: R26.81
+  description: Unsteadiness on feet
+- id: t_R26_89
+  type: terminal
+  code: R26.89
+  description: Other abnormalities of gait and mobility
+- id: t_R26_9
+  type: terminal
+  code: R26.9
+  description: Unspecified abnormalities of gait and mobility

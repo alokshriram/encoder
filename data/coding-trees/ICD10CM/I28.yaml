@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I28
+  title: Other diseases of pulmonary vessels
+  description: Guided coding for other diseases of pulmonary vessels
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I28
+nodes:
+- id: q_I28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Arteriovenous fistula of pulmonary vessels
+    code: arteriovenous_fistula_of_pulmo
+    next: t_I28_0
+  - text: Aneurysm of pulmonary artery
+    code: aneurysm_of_pulmonary_artery
+    next: t_I28_1
+  - text: Other diseases of pulmonary vessels
+    code: other_diseases_of_pulmonary_ve
+    next: t_I28_8
+  - text: Disease of pulmonary vessels, unspecified
+    code: disease_of_pulmonary_vessels_u
+    next: t_I28_9
+- id: t_I28_0
+  type: terminal
+  code: I28.0
+  description: Arteriovenous fistula of pulmonary vessels
+- id: t_I28_1
+  type: terminal
+  code: I28.1
+  description: Aneurysm of pulmonary artery
+- id: t_I28_8
+  type: terminal
+  code: I28.8
+  description: Other diseases of pulmonary vessels
+- id: t_I28_9
+  type: terminal
+  code: I28.9
+  description: Disease of pulmonary vessels, unspecified

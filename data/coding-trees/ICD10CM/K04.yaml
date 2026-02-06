@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K04
+  title: Diseases of pulp and periapical tissues
+  description: Guided coding for diseases of pulp and periapical tissues
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K04
+nodes:
+- id: q_K04
+  type: question
+  question: 'Select the specific type of diseases of pulp and periapical tissues:'
+  answers:
+  - text: Pulpitis
+    code: pulpitis
+    next: q_K04_0
+  - text: Necrosis of pulp
+    code: necrosis_of_pulp
+    next: t_K04_1
+  - text: Pulp degeneration
+    code: pulp_degeneration
+    next: t_K04_2
+  - text: Abnormal hard tissue formation in pulp
+    code: abnormal_hard_tissue_formation
+    next: t_K04_3
+  - text: Acute apical periodontitis of pulpal origin
+    code: acute_apical_periodontitis_of_
+    next: t_K04_4
+  - text: Chronic apical periodontitis
+    code: chronic_apical_periodontitis
+    next: t_K04_5
+  - text: Periapical abscess with sinus
+    code: periapical_abscess_with_sinus
+    next: t_K04_6
+  - text: Periapical abscess without sinus
+    code: periapical_abscess_without_sin
+    next: t_K04_7
+  - text: Radicular cyst
+    code: radicular_cyst
+    next: t_K04_8
+  - text: Other and unspecified diseases of pulp and periapical tissues
+    code: other_and_unspecified_diseases
+    next: q_K04_9
+- id: q_K04_0
+  type: question
+  question: 'Select the specific type of pulpitis:'
+  answers:
+  - text: Reversible pulpitis
+    code: reversible_pulpitis
+    next: t_K04_01
+  - text: Irreversible pulpitis
+    code: irreversible_pulpitis
+    next: t_K04_02
+- id: q_K04_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified diseases of pulp and periapical tissues
+    code: unspecified_diseases_of_pulp_a
+    next: t_K04_90
+  - text: diseases of pulp and periapical tissues
+    code: diseases_of_pulp_and_periapica
+    next: t_K04_99
+- id: t_K04_01
+  type: terminal
+  code: K04.01
+  description: Reversible pulpitis
+- id: t_K04_02
+  type: terminal
+  code: K04.02
+  description: Irreversible pulpitis
+- id: t_K04_1
+  type: terminal
+  code: K04.1
+  description: Necrosis of pulp
+- id: t_K04_2
+  type: terminal
+  code: K04.2
+  description: Pulp degeneration
+- id: t_K04_3
+  type: terminal
+  code: K04.3
+  description: Abnormal hard tissue formation in pulp
+- id: t_K04_4
+  type: terminal
+  code: K04.4
+  description: Acute apical periodontitis of pulpal origin
+- id: t_K04_5
+  type: terminal
+  code: K04.5
+  description: Chronic apical periodontitis
+- id: t_K04_6
+  type: terminal
+  code: K04.6
+  description: Periapical abscess with sinus
+- id: t_K04_7
+  type: terminal
+  code: K04.7
+  description: Periapical abscess without sinus
+- id: t_K04_8
+  type: terminal
+  code: K04.8
+  description: Radicular cyst
+- id: t_K04_90
+  type: terminal
+  code: K04.90
+  description: Unspecified diseases of pulp and periapical tissues
+- id: t_K04_99
+  type: terminal
+  code: K04.99
+  description: Other diseases of pulp and periapical tissues

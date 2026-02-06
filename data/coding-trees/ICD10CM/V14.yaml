@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V14
+  title: Pedal cycle rider injured in collision with heavy transport vehicle or bus
+  description: Guided coding for pedal cycle rider injured in collision with heavy transport vehicle or bus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V14
+nodes:
+- id: q_V14
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in collision with heavy transport vehicle or bus:'
+  answers:
+  - text: driver injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V14_0
+  - text: passenger injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V14_1
+  - text: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V14_2
+  - text: Person boarding or alighting a pedal cycle injured in collision with heavy transport vehicle or bus
+    code: person_boarding_or_alighting_a
+    next: q_V14_3
+  - text: driver injured in collision with heavy transport vehicle or bus in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V14_4
+  - text: passenger injured in collision with heavy transport vehicle or bus in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V14_5
+  - text: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V14_9
+- id: q_V14_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_0XXS
+- id: q_V14_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_1XXS
+- id: q_V14_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_2XXS
+- id: q_V14_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_3XXS
+- id: q_V14_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_4XXS
+- id: q_V14_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_5XXS
+- id: q_V14_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V14_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V14_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V14_9XXS
+- id: t_V14_0XXA
+  type: terminal
+  code: V14.0XXA
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in nontraffic accident, initial
+    encounter
+- id: t_V14_0XXD
+  type: terminal
+  code: V14.0XXD
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in nontraffic accident, subsequent
+    encounter
+- id: t_V14_0XXS
+  type: terminal
+  code: V14.0XXS
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in nontraffic accident, sequela
+- id: t_V14_1XXA
+  type: terminal
+  code: V14.1XXA
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in nontraffic accident, initial
+    encounter
+- id: t_V14_1XXD
+  type: terminal
+  code: V14.1XXD
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in nontraffic accident, subsequent
+    encounter
+- id: t_V14_1XXS
+  type: terminal
+  code: V14.1XXS
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in nontraffic accident, sequela
+- id: t_V14_2XXA
+  type: terminal
+  code: V14.2XXA
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    initial encounter
+- id: t_V14_2XXD
+  type: terminal
+  code: V14.2XXD
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    subsequent encounter
+- id: t_V14_2XXS
+  type: terminal
+  code: V14.2XXS
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    sequela
+- id: t_V14_3XXA
+  type: terminal
+  code: V14.3XXA
+  description: Person boarding or alighting a pedal cycle injured in collision with heavy transport vehicle or bus, initial
+    encounter
+- id: t_V14_3XXD
+  type: terminal
+  code: V14.3XXD
+  description: Person boarding or alighting a pedal cycle injured in collision with heavy transport vehicle or bus, subsequent
+    encounter
+- id: t_V14_3XXS
+  type: terminal
+  code: V14.3XXS
+  description: Person boarding or alighting a pedal cycle injured in collision with heavy transport vehicle or bus, sequela
+- id: t_V14_4XXA
+  type: terminal
+  code: V14.4XXA
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in traffic accident, initial encounter
+- id: t_V14_4XXD
+  type: terminal
+  code: V14.4XXD
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V14_4XXS
+  type: terminal
+  code: V14.4XXS
+  description: Pedal cycle driver injured in collision with heavy transport vehicle or bus in traffic accident, sequela
+- id: t_V14_5XXA
+  type: terminal
+  code: V14.5XXA
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in traffic accident, initial
+    encounter
+- id: t_V14_5XXD
+  type: terminal
+  code: V14.5XXD
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V14_5XXS
+  type: terminal
+  code: V14.5XXS
+  description: Pedal cycle passenger injured in collision with heavy transport vehicle or bus in traffic accident, sequela
+- id: t_V14_9XXA
+  type: terminal
+  code: V14.9XXA
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in traffic accident, initial
+    encounter
+- id: t_V14_9XXD
+  type: terminal
+  code: V14.9XXD
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V14_9XXS
+  type: terminal
+  code: V14.9XXS
+  description: Unspecified pedal cyclist injured in collision with heavy transport vehicle or bus in traffic accident, sequela

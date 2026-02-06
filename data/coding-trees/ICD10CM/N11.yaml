@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N11
+  title: Chronic tubulo-interstitial nephritis
+  description: Guided coding for chronic tubulo-interstitial nephritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N11
+nodes:
+- id: q_N11
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Nonobstructive reflux-associated chronic pyelonephritis
+    code: nonobstructive_reflux_associat
+    next: t_N11_0
+  - text: obstructive pyelonephritis
+    code: obstructive_pyelonephritis
+    next: t_N11_1
+  - text: Other chronic tubulo-interstitial nephritis
+    code: other_chronic_tubulo_interstit
+    next: t_N11_8
+  - text: unspecified
+    code: unspecified
+    next: t_N11_9
+- id: t_N11_0
+  type: terminal
+  code: N11.0
+  description: Nonobstructive reflux-associated chronic pyelonephritis
+- id: t_N11_1
+  type: terminal
+  code: N11.1
+  description: Chronic obstructive pyelonephritis
+- id: t_N11_8
+  type: terminal
+  code: N11.8
+  description: Other chronic tubulo-interstitial nephritis
+- id: t_N11_9
+  type: terminal
+  code: N11.9
+  description: Chronic tubulo-interstitial nephritis, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W67
+  title: Accidental drowning and submersion while in swimming-pool
+  description: Guided coding for accidental drowning and submersion while in swimming-pool
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W67
+nodes:
+- id: q_W67
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W67_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W67_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W67_XXXS
+- id: t_W67_XXXA
+  type: terminal
+  code: W67.XXXA
+  description: Accidental drowning and submersion while in swimming-pool, initial encounter
+- id: t_W67_XXXD
+  type: terminal
+  code: W67.XXXD
+  description: Accidental drowning and submersion while in swimming-pool, subsequent encounter
+- id: t_W67_XXXS
+  type: terminal
+  code: W67.XXXS
+  description: Accidental drowning and submersion while in swimming-pool, sequela

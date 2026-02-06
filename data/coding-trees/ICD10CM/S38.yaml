@@ -1,0 +1,422 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S38
+  title: Crushing injury and traumatic amputation of abdomen, lower back, pelvis and external genitals
+  description: Guided coding for crushing injury and traumatic amputation of abdomen, lower back, pelvis and external genitals
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S38
+nodes:
+- id: q_S38
+  type: question
+  question: 'Select the specific type of crushing injury and traumatic amputation of abdomen, lower back, pelvis and external
+    genitals:'
+  answers:
+  - text: of external genital organs
+    code: of_external_genital_organs
+    next: q_S38_0
+  - text: of abdomen, lower back, and pelvis
+    code: of_abdomen_lower_back_and_pelv
+    next: q_S38_1
+  - text: Traumatic amputation of external genital organs
+    code: traumatic_amputation_of_extern
+    next: q_S38_2
+  - text: Transection (partial) of abdomen
+    code: transection_partial_of_abdomen
+    next: q_S38_3
+- id: q_S38_001
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_001A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_001D
+  - text: sequela
+    code: sequela
+    next: t_S38_001S
+- id: q_S38_002
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_002A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_002D
+  - text: sequela
+    code: sequela
+    next: t_S38_002S
+- id: q_S38_00
+  type: question
+  question: 'Select the specific type of crushing injury of unspecified external genital organs:'
+  answers:
+  - text: male
+    code: male
+    next: q_S38_001
+  - text: female
+    code: female
+    next: q_S38_002
+- id: q_S38_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_01XD
+  - text: sequela
+    code: sequela
+    next: t_S38_01XS
+- id: q_S38_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_02XD
+  - text: sequela
+    code: sequela
+    next: t_S38_02XS
+- id: q_S38_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_03XD
+  - text: sequela
+    code: sequela
+    next: t_S38_03XS
+- id: q_S38_0
+  type: question
+  question: 'Select the specific type of crushing injury of external genital organs:'
+  answers:
+  - text: unspecified external genital organs
+    code: unspecified_external_genital_o
+    next: q_S38_00
+  - text: penis
+    code: penis
+    next: q_S38_01
+  - text: scrotum and testis
+    code: scrotum_and_testis
+    next: q_S38_02
+  - text: vulva
+    code: vulva
+    next: q_S38_03
+- id: q_S38_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_1XXD
+  - text: sequela
+    code: sequela
+    next: t_S38_1XXS
+- id: q_S38_211
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_211A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_211D
+  - text: sequela
+    code: sequela
+    next: t_S38_211S
+- id: q_S38_212
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_212A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_212D
+  - text: sequela
+    code: sequela
+    next: t_S38_212S
+- id: q_S38_21
+  type: question
+  question: 'Select the specific type of traumatic amputation of female external genital organs:'
+  answers:
+  - text: Complete traumatic amputation of female external genital organs
+    code: complete_traumatic_amputation_
+    next: q_S38_211
+  - text: Partial traumatic amputation of female external genital organs
+    code: partial_traumatic_amputation_o
+    next: q_S38_212
+- id: q_S38_221
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_221A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_221D
+  - text: sequela
+    code: sequela
+    next: t_S38_221S
+- id: q_S38_222
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_222A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_222D
+  - text: sequela
+    code: sequela
+    next: t_S38_222S
+- id: q_S38_22
+  type: question
+  question: 'Select the specific type of traumatic amputation of penis:'
+  answers:
+  - text: Complete traumatic amputation of penis
+    code: complete_traumatic_amputation_
+    next: q_S38_221
+  - text: Partial traumatic amputation of penis
+    code: partial_traumatic_amputation_o
+    next: q_S38_222
+- id: q_S38_231
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_231A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_231D
+  - text: sequela
+    code: sequela
+    next: t_S38_231S
+- id: q_S38_232
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_232A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_232D
+  - text: sequela
+    code: sequela
+    next: t_S38_232S
+- id: q_S38_23
+  type: question
+  question: 'Select the specific type of traumatic amputation of scrotum and testis:'
+  answers:
+  - text: Complete traumatic amputation of scrotum and testis
+    code: complete_traumatic_amputation_
+    next: q_S38_231
+  - text: Partial traumatic amputation of scrotum and testis
+    code: partial_traumatic_amputation_o
+    next: q_S38_232
+- id: q_S38_2
+  type: question
+  question: 'Select the specific type of traumatic amputation of external genital organs:'
+  answers:
+  - text: female external genital organs
+    code: female_external_genital_organs
+    next: q_S38_21
+  - text: penis
+    code: penis
+    next: q_S38_22
+  - text: scrotum and testis
+    code: scrotum_and_testis
+    next: q_S38_23
+- id: q_S38_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S38_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S38_3XXD
+  - text: sequela
+    code: sequela
+    next: t_S38_3XXS
+- id: t_S38_001A
+  type: terminal
+  code: S38.001A
+  description: Crushing injury of unspecified external genital organs, male, initial encounter
+- id: t_S38_001D
+  type: terminal
+  code: S38.001D
+  description: Crushing injury of unspecified external genital organs, male, subsequent encounter
+- id: t_S38_001S
+  type: terminal
+  code: S38.001S
+  description: Crushing injury of unspecified external genital organs, male, sequela
+- id: t_S38_002A
+  type: terminal
+  code: S38.002A
+  description: Crushing injury of unspecified external genital organs, female, initial encounter
+- id: t_S38_002D
+  type: terminal
+  code: S38.002D
+  description: Crushing injury of unspecified external genital organs, female, subsequent encounter
+- id: t_S38_002S
+  type: terminal
+  code: S38.002S
+  description: Crushing injury of unspecified external genital organs, female, sequela
+- id: t_S38_01XA
+  type: terminal
+  code: S38.01XA
+  description: Crushing injury of penis, initial encounter
+- id: t_S38_01XD
+  type: terminal
+  code: S38.01XD
+  description: Crushing injury of penis, subsequent encounter
+- id: t_S38_01XS
+  type: terminal
+  code: S38.01XS
+  description: Crushing injury of penis, sequela
+- id: t_S38_02XA
+  type: terminal
+  code: S38.02XA
+  description: Crushing injury of scrotum and testis, initial encounter
+- id: t_S38_02XD
+  type: terminal
+  code: S38.02XD
+  description: Crushing injury of scrotum and testis, subsequent encounter
+- id: t_S38_02XS
+  type: terminal
+  code: S38.02XS
+  description: Crushing injury of scrotum and testis, sequela
+- id: t_S38_03XA
+  type: terminal
+  code: S38.03XA
+  description: Crushing injury of vulva, initial encounter
+- id: t_S38_03XD
+  type: terminal
+  code: S38.03XD
+  description: Crushing injury of vulva, subsequent encounter
+- id: t_S38_03XS
+  type: terminal
+  code: S38.03XS
+  description: Crushing injury of vulva, sequela
+- id: t_S38_1XXA
+  type: terminal
+  code: S38.1XXA
+  description: Crushing injury of abdomen, lower back, and pelvis, initial encounter
+- id: t_S38_1XXD
+  type: terminal
+  code: S38.1XXD
+  description: Crushing injury of abdomen, lower back, and pelvis, subsequent encounter
+- id: t_S38_1XXS
+  type: terminal
+  code: S38.1XXS
+  description: Crushing injury of abdomen, lower back, and pelvis, sequela
+- id: t_S38_211A
+  type: terminal
+  code: S38.211A
+  description: Complete traumatic amputation of female external genital organs, initial encounter
+- id: t_S38_211D
+  type: terminal
+  code: S38.211D
+  description: Complete traumatic amputation of female external genital organs, subsequent encounter
+- id: t_S38_211S
+  type: terminal
+  code: S38.211S
+  description: Complete traumatic amputation of female external genital organs, sequela
+- id: t_S38_212A
+  type: terminal
+  code: S38.212A
+  description: Partial traumatic amputation of female external genital organs, initial encounter
+- id: t_S38_212D
+  type: terminal
+  code: S38.212D
+  description: Partial traumatic amputation of female external genital organs, subsequent encounter
+- id: t_S38_212S
+  type: terminal
+  code: S38.212S
+  description: Partial traumatic amputation of female external genital organs, sequela
+- id: t_S38_221A
+  type: terminal
+  code: S38.221A
+  description: Complete traumatic amputation of penis, initial encounter
+- id: t_S38_221D
+  type: terminal
+  code: S38.221D
+  description: Complete traumatic amputation of penis, subsequent encounter
+- id: t_S38_221S
+  type: terminal
+  code: S38.221S
+  description: Complete traumatic amputation of penis, sequela
+- id: t_S38_222A
+  type: terminal
+  code: S38.222A
+  description: Partial traumatic amputation of penis, initial encounter
+- id: t_S38_222D
+  type: terminal
+  code: S38.222D
+  description: Partial traumatic amputation of penis, subsequent encounter
+- id: t_S38_222S
+  type: terminal
+  code: S38.222S
+  description: Partial traumatic amputation of penis, sequela
+- id: t_S38_231A
+  type: terminal
+  code: S38.231A
+  description: Complete traumatic amputation of scrotum and testis, initial encounter
+- id: t_S38_231D
+  type: terminal
+  code: S38.231D
+  description: Complete traumatic amputation of scrotum and testis, subsequent encounter
+- id: t_S38_231S
+  type: terminal
+  code: S38.231S
+  description: Complete traumatic amputation of scrotum and testis, sequela
+- id: t_S38_232A
+  type: terminal
+  code: S38.232A
+  description: Partial traumatic amputation of scrotum and testis, initial encounter
+- id: t_S38_232D
+  type: terminal
+  code: S38.232D
+  description: Partial traumatic amputation of scrotum and testis, subsequent encounter
+- id: t_S38_232S
+  type: terminal
+  code: S38.232S
+  description: Partial traumatic amputation of scrotum and testis, sequela
+- id: t_S38_3XXA
+  type: terminal
+  code: S38.3XXA
+  description: Transection (partial) of abdomen, initial encounter
+- id: t_S38_3XXD
+  type: terminal
+  code: S38.3XXD
+  description: Transection (partial) of abdomen, subsequent encounter
+- id: t_S38_3XXS
+  type: terminal
+  code: S38.3XXS
+  description: Transection (partial) of abdomen, sequela

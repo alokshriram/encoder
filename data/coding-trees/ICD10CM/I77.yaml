@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I77
+  title: Other disorders of arteries and arterioles
+  description: Guided coding for other disorders of arteries and arterioles
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I77
+nodes:
+- id: q_I77
+  type: question
+  question: 'Select the specific type of other disorders of arteries and arterioles:'
+  answers:
+  - text: Arteriovenous fistula, acquired
+    code: arteriovenous_fistula_acquired
+    next: t_I77_0
+  - text: Stricture of artery
+    code: stricture_of_artery
+    next: t_I77_1
+  - text: Rupture of artery
+    code: rupture_of_artery
+    next: t_I77_2
+  - text: Arterial fibromuscular dysplasia
+    code: arterial_fibromuscular_dysplas
+    next: t_I77_3
+  - text: Celiac artery compression syndrome
+    code: celiac_artery_compression_synd
+    next: t_I77_4
+  - text: Necrosis of artery
+    code: necrosis_of_artery
+    next: t_I77_5
+  - text: Arteritis, unspecified
+    code: arteritis_unspecified
+    next: t_I77_6
+  - text: arterial dissection
+    code: arterial_dissection
+    next: q_I77_7
+  - text: specified disorders of arteries and arterioles
+    code: specified_disorders_of_arterie
+    next: q_I77_8
+  - text: Disorder of arteries and arterioles, unspecified
+    code: disorder_of_arteries_and_arter
+    next: t_I77_9
+- id: q_I77_7
+  type: question
+  question: 'Select the specific type of other arterial dissection:'
+  answers:
+  - text: Dissection of unspecified artery
+    code: dissection_of_unspecified_arte
+    next: t_I77_70
+  - text: Dissection of carotid artery
+    code: dissection_of_carotid_artery
+    next: t_I77_71
+  - text: Dissection of iliac artery
+    code: dissection_of_iliac_artery
+    next: t_I77_72
+  - text: Dissection of renal artery
+    code: dissection_of_renal_artery
+    next: t_I77_73
+  - text: Dissection of vertebral artery
+    code: dissection_of_vertebral_artery
+    next: t_I77_74
+  - text: Dissection of other precerebral arteries
+    code: dissection_of_other_precerebra
+    next: t_I77_75
+  - text: Dissection of artery of upper extremity
+    code: dissection_of_artery_of_upper_
+    next: t_I77_76
+  - text: Dissection of artery of lower extremity
+    code: dissection_of_artery_of_lower_
+    next: t_I77_77
+  - text: Dissection of other specified artery
+    code: dissection_of_other_specified_
+    next: t_I77_79
+- id: q_I77_81
+  type: question
+  question: 'Select the specific type of aortic ectasia:'
+  answers:
+  - text: Thoracic aortic ectasia
+    code: thoracic_aortic_ectasia
+    next: t_I77_810
+  - text: Abdominal aortic ectasia
+    code: abdominal_aortic_ectasia
+    next: t_I77_811
+  - text: Thoracoabdominal aortic ectasia
+    code: thoracoabdominal_aortic_ectasi
+    next: t_I77_812
+  - text: unspecified site
+    code: unspecified_site
+    next: t_I77_819
+- id: q_I77_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aortic ectasia
+    code: aortic_ectasia
+    next: q_I77_81
+  - text: Antineutrophilic cytoplasmic antibody [ANCA] vasculitis
+    code: antineutrophilic_cytoplasmic_a
+    next: t_I77_82
+  - text: Other specified disorders of arteries and arterioles
+    code: other_specified_disorders_of_a
+    next: t_I77_89
+- id: t_I77_0
+  type: terminal
+  code: I77.0
+  description: Arteriovenous fistula, acquired
+- id: t_I77_1
+  type: terminal
+  code: I77.1
+  description: Stricture of artery
+- id: t_I77_2
+  type: terminal
+  code: I77.2
+  description: Rupture of artery
+- id: t_I77_3
+  type: terminal
+  code: I77.3
+  description: Arterial fibromuscular dysplasia
+- id: t_I77_4
+  type: terminal
+  code: I77.4
+  description: Celiac artery compression syndrome
+- id: t_I77_5
+  type: terminal
+  code: I77.5
+  description: Necrosis of artery
+- id: t_I77_6
+  type: terminal
+  code: I77.6
+  description: Arteritis, unspecified
+- id: t_I77_70
+  type: terminal
+  code: I77.70
+  description: Dissection of unspecified artery
+- id: t_I77_71
+  type: terminal
+  code: I77.71
+  description: Dissection of carotid artery
+- id: t_I77_72
+  type: terminal
+  code: I77.72
+  description: Dissection of iliac artery
+- id: t_I77_73
+  type: terminal
+  code: I77.73
+  description: Dissection of renal artery
+- id: t_I77_74
+  type: terminal
+  code: I77.74
+  description: Dissection of vertebral artery
+- id: t_I77_75
+  type: terminal
+  code: I77.75
+  description: Dissection of other precerebral arteries
+- id: t_I77_76
+  type: terminal
+  code: I77.76
+  description: Dissection of artery of upper extremity
+- id: t_I77_77
+  type: terminal
+  code: I77.77
+  description: Dissection of artery of lower extremity
+- id: t_I77_79
+  type: terminal
+  code: I77.79
+  description: Dissection of other specified artery
+- id: t_I77_810
+  type: terminal
+  code: I77.810
+  description: Thoracic aortic ectasia
+- id: t_I77_811
+  type: terminal
+  code: I77.811
+  description: Abdominal aortic ectasia
+- id: t_I77_812
+  type: terminal
+  code: I77.812
+  description: Thoracoabdominal aortic ectasia
+- id: t_I77_819
+  type: terminal
+  code: I77.819
+  description: Aortic ectasia, unspecified site
+- id: t_I77_82
+  type: terminal
+  code: I77.82
+  description: Antineutrophilic cytoplasmic antibody [ANCA] vasculitis
+- id: t_I77_89
+  type: terminal
+  code: I77.89
+  description: Other specified disorders of arteries and arterioles
+- id: t_I77_9
+  type: terminal
+  code: I77.9
+  description: Disorder of arteries and arterioles, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L11
+  title: Other acantholytic disorders
+  description: Guided coding for other acantholytic disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L11
+nodes:
+- id: q_L11
+  type: question
+  question: 'Select the specific type of other acantholytic disorders:'
+  answers:
+  - text: Acquired keratosis follicularis
+    code: acquired_keratosis_folliculari
+    next: t_L11_0
+  - text: Transient acantholytic dermatosis [Grover]
+    code: transient_acantholytic_dermato
+    next: t_L11_1
+  - text: specified acantholytic disorders
+    code: specified_acantholytic_disorde
+    next: t_L11_8
+  - text: Acantholytic disorder, unspecified
+    code: acantholytic_disorder_unspecif
+    next: t_L11_9
+- id: t_L11_0
+  type: terminal
+  code: L11.0
+  description: Acquired keratosis follicularis
+- id: t_L11_1
+  type: terminal
+  code: L11.1
+  description: Transient acantholytic dermatosis [Grover]
+- id: t_L11_8
+  type: terminal
+  code: L11.8
+  description: Other specified acantholytic disorders
+- id: t_L11_9
+  type: terminal
+  code: L11.9
+  description: Acantholytic disorder, unspecified

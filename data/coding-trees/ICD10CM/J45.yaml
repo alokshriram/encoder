@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J45
+  title: Asthma
+  description: Guided coding for asthma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J45
+nodes:
+- id: q_J45
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Mild intermittent asthma
+    code: mild_intermittent_asthma
+    next: q_J45_2
+  - text: Mild persistent asthma
+    code: mild_persistent_asthma
+    next: q_J45_3
+  - text: Moderate persistent asthma
+    code: moderate_persistent_asthma
+    next: q_J45_4
+  - text: Severe persistent asthma
+    code: severe_persistent_asthma
+    next: q_J45_5
+  - text: Other and unspecified asthma
+    code: other_and_unspecified_asthma
+    next: q_J45_9
+- id: q_J45_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J45_20
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J45_21
+  - text: with status asthmaticus
+    code: with_status_asthmaticus
+    next: t_J45_22
+- id: q_J45_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J45_30
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J45_31
+  - text: with status asthmaticus
+    code: with_status_asthmaticus
+    next: t_J45_32
+- id: q_J45_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J45_40
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J45_41
+  - text: with status asthmaticus
+    code: with_status_asthmaticus
+    next: t_J45_42
+- id: q_J45_5
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J45_50
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J45_51
+  - text: with status asthmaticus
+    code: with_status_asthmaticus
+    next: t_J45_52
+- id: q_J45_90
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J45_901
+  - text: with status asthmaticus
+    code: with_status_asthmaticus
+    next: t_J45_902
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J45_909
+- id: q_J45_99
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Exercise induced bronchospasm
+    code: exercise_induced_bronchospasm
+    next: t_J45_990
+  - text: Cough variant asthma
+    code: cough_variant_asthma
+    next: t_J45_991
+  - text: Other asthma
+    code: other_asthma
+    next: t_J45_998
+- id: q_J45_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified asthma
+    code: unspecified_asthma
+    next: q_J45_90
+  - text: asthma
+    code: asthma
+    next: q_J45_99
+- id: t_J45_20
+  type: terminal
+  code: J45.20
+  description: Mild intermittent asthma, uncomplicated
+- id: t_J45_21
+  type: terminal
+  code: J45.21
+  description: Mild intermittent asthma with (acute) exacerbation
+- id: t_J45_22
+  type: terminal
+  code: J45.22
+  description: Mild intermittent asthma with status asthmaticus
+- id: t_J45_30
+  type: terminal
+  code: J45.30
+  description: Mild persistent asthma, uncomplicated
+- id: t_J45_31
+  type: terminal
+  code: J45.31
+  description: Mild persistent asthma with (acute) exacerbation
+- id: t_J45_32
+  type: terminal
+  code: J45.32
+  description: Mild persistent asthma with status asthmaticus
+- id: t_J45_40
+  type: terminal
+  code: J45.40
+  description: Moderate persistent asthma, uncomplicated
+- id: t_J45_41
+  type: terminal
+  code: J45.41
+  description: Moderate persistent asthma with (acute) exacerbation
+- id: t_J45_42
+  type: terminal
+  code: J45.42
+  description: Moderate persistent asthma with status asthmaticus
+- id: t_J45_50
+  type: terminal
+  code: J45.50
+  description: Severe persistent asthma, uncomplicated
+- id: t_J45_51
+  type: terminal
+  code: J45.51
+  description: Severe persistent asthma with (acute) exacerbation
+- id: t_J45_52
+  type: terminal
+  code: J45.52
+  description: Severe persistent asthma with status asthmaticus
+- id: t_J45_901
+  type: terminal
+  code: J45.901
+  description: Unspecified asthma with (acute) exacerbation
+- id: t_J45_902
+  type: terminal
+  code: J45.902
+  description: Unspecified asthma with status asthmaticus
+- id: t_J45_909
+  type: terminal
+  code: J45.909
+  description: Unspecified asthma, uncomplicated
+- id: t_J45_990
+  type: terminal
+  code: J45.990
+  description: Exercise induced bronchospasm
+- id: t_J45_991
+  type: terminal
+  code: J45.991
+  description: Cough variant asthma
+- id: t_J45_998
+  type: terminal
+  code: J45.998
+  description: Other asthma

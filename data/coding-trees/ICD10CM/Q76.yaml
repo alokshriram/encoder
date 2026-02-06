@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q76
+  title: Congenital malformations of spine and bony thorax
+  description: Guided coding for congenital malformations of spine and bony thorax
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q76
+nodes:
+- id: q_Q76
+  type: question
+  question: 'Select the specific type of congenital malformations of spine and bony thorax:'
+  answers:
+  - text: Spina bifida occulta
+    code: spina_bifida_occulta
+    next: t_Q76_0
+  - text: Klippel-Feil syndrome
+    code: klippel_feil_syndrome
+    next: t_Q76_1
+  - text: spondylolisthesis
+    code: spondylolisthesis
+    next: t_Q76_2
+  - text: scoliosis due to congenital bony malformation
+    code: scoliosis_due_to_congenital_bo
+    next: t_Q76_3
+  - text: Other congenital malformations of spine, not associated with scoliosis
+    code: other_congenital_malformations
+    next: q_Q76_4
+  - text: Cervical rib
+    code: cervical_rib
+    next: t_Q76_5
+  - text: Other congenital malformations of ribs
+    code: other_congenital_malformations_2
+    next: t_Q76_6
+  - text: malformation of sternum
+    code: malformation_of_sternum
+    next: t_Q76_7
+  - text: Other congenital malformations of bony thorax
+    code: other_congenital_malformations_3
+    next: t_Q76_8
+  - text: malformation of bony thorax, unspecified
+    code: malformation_of_bony_thorax_un
+    next: t_Q76_9
+- id: q_Q76_41
+  type: question
+  question: 'Select the specific type of congenital kyphosis:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_Q76_411
+  - text: cervical region
+    code: cervical_region
+    next: t_Q76_412
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_Q76_413
+  - text: thoracic region
+    code: thoracic_region
+    next: t_Q76_414
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_Q76_415
+  - text: unspecified region
+    code: unspecified_region
+    next: t_Q76_419
+- id: q_Q76_42
+  type: question
+  question: 'Select the specific type of congenital lordosis:'
+  answers:
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_Q76_425
+  - text: lumbar region
+    code: lumbar_region
+    next: t_Q76_426
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_Q76_427
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_Q76_428
+  - text: unspecified region
+    code: unspecified_region
+    next: t_Q76_429
+- id: q_Q76_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital kyphosis
+    code: congenital_kyphosis
+    next: q_Q76_41
+  - text: Congenital lordosis
+    code: congenital_lordosis
+    next: q_Q76_42
+  - text: Other congenital malformations of spine, not associated with scoliosis
+    code: other_congenital_malformations
+    next: t_Q76_49
+- id: t_Q76_0
+  type: terminal
+  code: Q76.0
+  description: Spina bifida occulta
+- id: t_Q76_1
+  type: terminal
+  code: Q76.1
+  description: Klippel-Feil syndrome
+- id: t_Q76_2
+  type: terminal
+  code: Q76.2
+  description: Congenital spondylolisthesis
+- id: t_Q76_3
+  type: terminal
+  code: Q76.3
+  description: Congenital scoliosis due to congenital bony malformation
+- id: t_Q76_411
+  type: terminal
+  code: Q76.411
+  description: Congenital kyphosis, occipito-atlanto-axial region
+- id: t_Q76_412
+  type: terminal
+  code: Q76.412
+  description: Congenital kyphosis, cervical region
+- id: t_Q76_413
+  type: terminal
+  code: Q76.413
+  description: Congenital kyphosis, cervicothoracic region
+- id: t_Q76_414
+  type: terminal
+  code: Q76.414
+  description: Congenital kyphosis, thoracic region
+- id: t_Q76_415
+  type: terminal
+  code: Q76.415
+  description: Congenital kyphosis, thoracolumbar region
+- id: t_Q76_419
+  type: terminal
+  code: Q76.419
+  description: Congenital kyphosis, unspecified region
+- id: t_Q76_425
+  type: terminal
+  code: Q76.425
+  description: Congenital lordosis, thoracolumbar region
+- id: t_Q76_426
+  type: terminal
+  code: Q76.426
+  description: Congenital lordosis, lumbar region
+- id: t_Q76_427
+  type: terminal
+  code: Q76.427
+  description: Congenital lordosis, lumbosacral region
+- id: t_Q76_428
+  type: terminal
+  code: Q76.428
+  description: Congenital lordosis, sacral and sacrococcygeal region
+- id: t_Q76_429
+  type: terminal
+  code: Q76.429
+  description: Congenital lordosis, unspecified region
+- id: t_Q76_49
+  type: terminal
+  code: Q76.49
+  description: Other congenital malformations of spine, not associated with scoliosis
+- id: t_Q76_5
+  type: terminal
+  code: Q76.5
+  description: Cervical rib
+- id: t_Q76_6
+  type: terminal
+  code: Q76.6
+  description: Other congenital malformations of ribs
+- id: t_Q76_7
+  type: terminal
+  code: Q76.7
+  description: Congenital malformation of sternum
+- id: t_Q76_8
+  type: terminal
+  code: Q76.8
+  description: Other congenital malformations of bony thorax
+- id: t_Q76_9
+  type: terminal
+  code: Q76.9
+  description: Congenital malformation of bony thorax, unspecified

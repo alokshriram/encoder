@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X58
+  title: Exposure to other specified factors
+  description: Guided coding for exposure to other specified factors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X58
+nodes:
+- id: q_X58
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X58_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X58_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X58_XXXS
+- id: t_X58_XXXA
+  type: terminal
+  code: X58.XXXA
+  description: Exposure to other specified factors, initial encounter
+- id: t_X58_XXXD
+  type: terminal
+  code: X58.XXXD
+  description: Exposure to other specified factors, subsequent encounter
+- id: t_X58_XXXS
+  type: terminal
+  code: X58.XXXS
+  description: Exposure to other specified factors, sequela

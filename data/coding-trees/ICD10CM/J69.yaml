@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J69
+  title: Pneumonitis due to solids and liquids
+  description: Guided coding for pneumonitis due to solids and liquids
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J69
+nodes:
+- id: q_J69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: inhalation of food and vomit
+    code: inhalation_of_food_and_vomit
+    next: t_J69_0
+  - text: inhalation of oils and essences
+    code: inhalation_of_oils_and_essence
+    next: t_J69_1
+  - text: inhalation of other solids and liquids
+    code: inhalation_of_other_solids_and
+    next: t_J69_8
+- id: t_J69_0
+  type: terminal
+  code: J69.0
+  description: Pneumonitis due to inhalation of food and vomit
+- id: t_J69_1
+  type: terminal
+  code: J69.1
+  description: Pneumonitis due to inhalation of oils and essences
+- id: t_J69_8
+  type: terminal
+  code: J69.8
+  description: Pneumonitis due to inhalation of other solids and liquids

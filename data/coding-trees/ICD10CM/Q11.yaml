@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q11
+  title: Anophthalmos, microphthalmos and macrophthalmos
+  description: Guided coding for anophthalmos, microphthalmos and macrophthalmos
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q11
+nodes:
+- id: q_Q11
+  type: question
+  question: 'Select the specific type of anophthalmos, microphthalmos and macrophthalmos:'
+  answers:
+  - text: Cystic eyeball
+    code: cystic_eyeball
+    next: t_Q11_0
+  - text: Other anophthalmos
+    code: other_anophthalmos
+    next: t_Q11_1
+  - text: Microphthalmos
+    code: microphthalmos
+    next: t_Q11_2
+  - text: Macrophthalmos
+    code: macrophthalmos
+    next: t_Q11_3
+- id: t_Q11_0
+  type: terminal
+  code: Q11.0
+  description: Cystic eyeball
+- id: t_Q11_1
+  type: terminal
+  code: Q11.1
+  description: Other anophthalmos
+- id: t_Q11_2
+  type: terminal
+  code: Q11.2
+  description: Microphthalmos
+- id: t_Q11_3
+  type: terminal
+  code: Q11.3
+  description: Macrophthalmos

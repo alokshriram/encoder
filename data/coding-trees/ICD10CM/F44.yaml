@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F44
+  title: Dissociative and conversion disorders
+  description: Guided coding for dissociative and conversion disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F44
+nodes:
+- id: q_F44
+  type: question
+  question: 'Select the specific type of dissociative and conversion disorders:'
+  answers:
+  - text: amnesia
+    code: amnesia
+    next: t_F44_0
+  - text: fugue
+    code: fugue
+    next: t_F44_1
+  - text: stupor
+    code: stupor
+    next: t_F44_2
+  - text: Conversion disorder with motor symptom or deficit
+    code: conversion_disorder_with_motor
+    next: t_F44_4
+  - text: Conversion disorder with seizures or convulsions
+    code: conversion_disorder_with_seizu
+    next: t_F44_5
+  - text: Conversion disorder with sensory symptom or deficit
+    code: conversion_disorder_with_senso
+    next: t_F44_6
+  - text: Conversion disorder with mixed symptom presentation
+    code: conversion_disorder_with_mixed
+    next: t_F44_7
+  - text: Other dissociative and conversion disorders
+    code: other_dissociative_and_convers
+    next: q_F44_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F44_9
+- id: q_F44_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dissociative identity disorder
+    code: dissociative_identity_disorder
+    next: t_F44_81
+  - text: Other dissociative and conversion disorders
+    code: other_dissociative_and_convers
+    next: t_F44_89
+- id: t_F44_0
+  type: terminal
+  code: F44.0
+  description: Dissociative amnesia
+- id: t_F44_1
+  type: terminal
+  code: F44.1
+  description: Dissociative fugue
+- id: t_F44_2
+  type: terminal
+  code: F44.2
+  description: Dissociative stupor
+- id: t_F44_4
+  type: terminal
+  code: F44.4
+  description: Conversion disorder with motor symptom or deficit
+- id: t_F44_5
+  type: terminal
+  code: F44.5
+  description: Conversion disorder with seizures or convulsions
+- id: t_F44_6
+  type: terminal
+  code: F44.6
+  description: Conversion disorder with sensory symptom or deficit
+- id: t_F44_7
+  type: terminal
+  code: F44.7
+  description: Conversion disorder with mixed symptom presentation
+- id: t_F44_81
+  type: terminal
+  code: F44.81
+  description: Dissociative identity disorder
+- id: t_F44_89
+  type: terminal
+  code: F44.89
+  description: Other dissociative and conversion disorders
+- id: t_F44_9
+  type: terminal
+  code: F44.9
+  description: Dissociative and conversion disorder, unspecified

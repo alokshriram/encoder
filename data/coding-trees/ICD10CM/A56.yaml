@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A56
+  title: Other sexually transmitted chlamydial diseases
+  description: Guided coding for other sexually transmitted chlamydial diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A56
+nodes:
+- id: q_A56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chlamydial infection of lower genitourinary tract
+    code: chlamydial_infection_of_lower_
+    next: q_A56_0
+  - text: Chlamydial infection of pelviperitoneum and other genitourinary organs
+    code: chlamydial_infection_of_pelvip
+    next: q_A56_1
+  - text: Chlamydial infection of genitourinary tract, unspecified
+    code: chlamydial_infection_of_genito
+    next: t_A56_2
+  - text: Chlamydial infection of anus and rectum
+    code: chlamydial_infection_of_anus_a
+    next: t_A56_3
+  - text: Chlamydial infection of pharynx
+    code: chlamydial_infection_of_pharyn
+    next: t_A56_4
+  - text: Sexually transmitted chlamydial infection of other sites
+    code: sexually_transmitted_chlamydia
+    next: t_A56_8
+- id: q_A56_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A56_00
+  - text: cystitis and urethritis
+    code: cystitis_and_urethritis
+    next: t_A56_01
+  - text: vulvovaginitis
+    code: vulvovaginitis
+    next: t_A56_02
+  - text: Other chlamydial infection of lower genitourinary tract
+    code: other_chlamydial_infection_of_
+    next: t_A56_09
+- id: q_A56_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: female pelvic inflammatory disease
+    code: female_pelvic_inflammatory_dis
+    next: t_A56_11
+  - text: Other chlamydial genitourinary infection
+    code: other_chlamydial_genitourinary
+    next: t_A56_19
+- id: t_A56_00
+  type: terminal
+  code: A56.00
+  description: Chlamydial infection of lower genitourinary tract, unspecified
+- id: t_A56_01
+  type: terminal
+  code: A56.01
+  description: Chlamydial cystitis and urethritis
+- id: t_A56_02
+  type: terminal
+  code: A56.02
+  description: Chlamydial vulvovaginitis
+- id: t_A56_09
+  type: terminal
+  code: A56.09
+  description: Other chlamydial infection of lower genitourinary tract
+- id: t_A56_11
+  type: terminal
+  code: A56.11
+  description: Chlamydial female pelvic inflammatory disease
+- id: t_A56_19
+  type: terminal
+  code: A56.19
+  description: Other chlamydial genitourinary infection
+- id: t_A56_2
+  type: terminal
+  code: A56.2
+  description: Chlamydial infection of genitourinary tract, unspecified
+- id: t_A56_3
+  type: terminal
+  code: A56.3
+  description: Chlamydial infection of anus and rectum
+- id: t_A56_4
+  type: terminal
+  code: A56.4
+  description: Chlamydial infection of pharynx
+- id: t_A56_8
+  type: terminal
+  code: A56.8
+  description: Sexually transmitted chlamydial infection of other sites

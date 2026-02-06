@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B53
+  title: Other specified malaria
+  description: Guided coding for other specified malaria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B53
+nodes:
+- id: q_B53
+  type: question
+  question: 'Select the specific type of other specified malaria:'
+  answers:
+  - text: Plasmodium ovale malaria
+    code: plasmodium_ovale_malaria
+    next: t_B53_0
+  - text: Malaria due to simian plasmodia
+    code: malaria_due_to_simian_plasmodi
+    next: t_B53_1
+  - text: malaria, not elsewhere classified
+    code: malaria_not_elsewhere_classifi
+    next: t_B53_8
+- id: t_B53_0
+  type: terminal
+  code: B53.0
+  description: Plasmodium ovale malaria
+- id: t_B53_1
+  type: terminal
+  code: B53.1
+  description: Malaria due to simian plasmodia
+- id: t_B53_8
+  type: terminal
+  code: B53.8
+  description: Other malaria, not elsewhere classified

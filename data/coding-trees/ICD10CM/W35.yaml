@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W35
+  title: Explosion and rupture of boiler
+  description: Guided coding for explosion and rupture of boiler
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W35
+nodes:
+- id: q_W35
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W35_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W35_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W35_XXXS
+- id: t_W35_XXXA
+  type: terminal
+  code: W35.XXXA
+  description: Explosion and rupture of boiler, initial encounter
+- id: t_W35_XXXD
+  type: terminal
+  code: W35.XXXD
+  description: Explosion and rupture of boiler, subsequent encounter
+- id: t_W35_XXXS
+  type: terminal
+  code: W35.XXXS
+  description: Explosion and rupture of boiler, sequela

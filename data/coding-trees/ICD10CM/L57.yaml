@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L57
+  title: Skin changes due to chronic exposure to nonionizing radiation
+  description: Guided coding for skin changes due to chronic exposure to nonionizing radiation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L57
+nodes:
+- id: q_L57
+  type: question
+  question: 'Select the specific type of skin changes due to chronic exposure to nonionizing radiation:'
+  answers:
+  - text: Actinic keratosis
+    code: actinic_keratosis
+    next: t_L57_0
+  - text: Actinic reticuloid
+    code: actinic_reticuloid
+    next: t_L57_1
+  - text: Cutis rhomboidalis nuchae
+    code: cutis_rhomboidalis_nuchae
+    next: t_L57_2
+  - text: Poikiloderma of Civatte
+    code: poikiloderma_of_civatte
+    next: t_L57_3
+  - text: Cutis laxa senilis
+    code: cutis_laxa_senilis
+    next: t_L57_4
+  - text: Actinic granuloma
+    code: actinic_granuloma
+    next: t_L57_5
+  - text: Other skin changes due to chronic exposure to nonionizing radiation
+    code: other_skin_changes_due_to_chro
+    next: t_L57_8
+  - text: unspecified
+    code: unspecified
+    next: t_L57_9
+- id: t_L57_0
+  type: terminal
+  code: L57.0
+  description: Actinic keratosis
+- id: t_L57_1
+  type: terminal
+  code: L57.1
+  description: Actinic reticuloid
+- id: t_L57_2
+  type: terminal
+  code: L57.2
+  description: Cutis rhomboidalis nuchae
+- id: t_L57_3
+  type: terminal
+  code: L57.3
+  description: Poikiloderma of Civatte
+- id: t_L57_4
+  type: terminal
+  code: L57.4
+  description: Cutis laxa senilis
+- id: t_L57_5
+  type: terminal
+  code: L57.5
+  description: Actinic granuloma
+- id: t_L57_8
+  type: terminal
+  code: L57.8
+  description: Other skin changes due to chronic exposure to nonionizing radiation
+- id: t_L57_9
+  type: terminal
+  code: L57.9
+  description: Skin changes due to chronic exposure to nonionizing radiation, unspecified

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K68
+  title: Disorders of retroperitoneum
+  description: Guided coding for disorders of retroperitoneum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K68
+nodes:
+- id: q_K68
+  type: question
+  question: 'Select the specific type of disorders of retroperitoneum:'
+  answers:
+  - text: Retroperitoneal abscess
+    code: retroperitoneal_abscess
+    next: q_K68_1
+  - text: Retroperitoneal fibrosis
+    code: retroperitoneal_fibrosis
+    next: t_K68_2
+  - text: Retroperitoneal hematoma
+    code: retroperitoneal_hematoma
+    next: t_K68_3
+  - text: Other disorders of retroperitoneum
+    code: other_disorders_of_retroperito
+    next: t_K68_9
+- id: q_K68_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postprocedural retroperitoneal abscess
+    code: postprocedural_retroperitoneal
+    next: t_K68_11
+  - text: Psoas muscle abscess
+    code: psoas_muscle_abscess
+    next: t_K68_12
+  - text: Other retroperitoneal abscess
+    code: other_retroperitoneal_abscess
+    next: t_K68_19
+- id: t_K68_11
+  type: terminal
+  code: K68.11
+  description: Postprocedural retroperitoneal abscess
+- id: t_K68_12
+  type: terminal
+  code: K68.12
+  description: Psoas muscle abscess
+- id: t_K68_19
+  type: terminal
+  code: K68.19
+  description: Other retroperitoneal abscess
+- id: t_K68_2
+  type: terminal
+  code: K68.2
+  description: Retroperitoneal fibrosis
+- id: t_K68_3
+  type: terminal
+  code: K68.3
+  description: Retroperitoneal hematoma
+- id: t_K68_9
+  type: terminal
+  code: K68.9
+  description: Other disorders of retroperitoneum

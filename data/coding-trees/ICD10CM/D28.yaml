@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D28
+  title: Benign neoplasm of other and unspecified female genital organs
+  description: Guided coding for benign neoplasm of other and unspecified female genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D28
+nodes:
+- id: q_D28
+  type: question
+  question: 'Select the specific type of benign neoplasm of other and unspecified female genital organs:'
+  answers:
+  - text: vulva
+    code: vulva
+    next: t_D28_0
+  - text: vagina
+    code: vagina
+    next: t_D28_1
+  - text: uterine tubes and ligaments
+    code: uterine_tubes_and_ligaments
+    next: t_D28_2
+  - text: specified female genital organs
+    code: specified_female_genital_organ
+    next: t_D28_7
+  - text: female genital organ, unspecified
+    code: female_genital_organ_unspecifi
+    next: t_D28_9
+- id: t_D28_0
+  type: terminal
+  code: D28.0
+  description: Benign neoplasm of vulva
+- id: t_D28_1
+  type: terminal
+  code: D28.1
+  description: Benign neoplasm of vagina
+- id: t_D28_2
+  type: terminal
+  code: D28.2
+  description: Benign neoplasm of uterine tubes and ligaments
+- id: t_D28_7
+  type: terminal
+  code: D28.7
+  description: Benign neoplasm of other specified female genital organs
+- id: t_D28_9
+  type: terminal
+  code: D28.9
+  description: Benign neoplasm of female genital organ, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G36
+  title: Other acute disseminated demyelination
+  description: Guided coding for other acute disseminated demyelination
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G36
+nodes:
+- id: q_G36
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Neuromyelitis optica [Devic]
+    code: neuromyelitis_optica_devic
+    next: t_G36_0
+  - text: Acute and subacute hemorrhagic leukoencephalitis [Hurst]
+    code: acute_and_subacute_hemorrhagic
+    next: t_G36_1
+  - text: specified acute disseminated demyelination
+    code: specified_acute_disseminated_d
+    next: t_G36_8
+  - text: Acute disseminated demyelination, unspecified
+    code: acute_disseminated_demyelinati
+    next: t_G36_9
+- id: t_G36_0
+  type: terminal
+  code: G36.0
+  description: Neuromyelitis optica [Devic]
+- id: t_G36_1
+  type: terminal
+  code: G36.1
+  description: Acute and subacute hemorrhagic leukoencephalitis [Hurst]
+- id: t_G36_8
+  type: terminal
+  code: G36.8
+  description: Other specified acute disseminated demyelination
+- id: t_G36_9
+  type: terminal
+  code: G36.9
+  description: Acute disseminated demyelination, unspecified

@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K35
+  title: Acute appendicitis
+  description: Guided coding for acute appendicitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K35
+nodes:
+- id: q_K35
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with generalized peritonitis
+    code: with_generalized_peritonitis
+    next: q_K35_2
+  - text: with localized peritonitis
+    code: with_localized_peritonitis
+    next: q_K35_3
+  - text: Other and unspecified acute appendicitis
+    code: other_and_unspecified_acute_ap
+    next: q_K35_8
+- id: q_K35_20
+  type: question
+  question: Are complications present?
+  answers:
+  - text: perforation or abscess
+    code: perforation_or_abscess
+    next: t_K35_200
+  - text: with perforation, without abscess
+    code: with_perforation_without_absce
+    next: t_K35_201
+  - text: unspecified as to perforation
+    code: unspecified_as_to_perforation
+    next: t_K35_209
+- id: q_K35_21
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without perforation, with abscess
+    code: without_perforation_with_absce
+    next: t_K35_210
+  - text: perforation and abscess
+    code: perforation_and_abscess
+    next: t_K35_211
+  - text: unspecified as to perforation
+    code: unspecified_as_to_perforation
+    next: t_K35_219
+- id: q_K35_2
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without abscess
+    code: without_abscess
+    next: q_K35_20
+  - text: with abscess
+    code: with_abscess
+    next: q_K35_21
+- id: q_K35_3
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without perforation or gangrene
+    code: without_perforation_or_gangren
+    next: t_K35_30
+  - text: and gangrene, without perforation
+    code: and_gangrene_without_perforati
+    next: t_K35_31
+  - text: perforation, localized peritonitis, and gangrene, without abscess
+    code: perforation_localized_peritoni
+    next: t_K35_32
+  - text: perforation, localized peritonitis, and gangrene, with abscess
+    code: perforation_localized_peritoni_2
+    next: t_K35_33
+- id: q_K35_89
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without perforation or gangrene
+    code: without_perforation_or_gangren
+    next: t_K35_890
+  - text: without perforation, with gangrene
+    code: without_perforation_with_gangr
+    next: t_K35_891
+- id: q_K35_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified acute appendicitis
+    code: unspecified_acute_appendicitis
+    next: t_K35_80
+  - text: acute appendicitis
+    code: acute_appendicitis
+    next: q_K35_89
+- id: t_K35_200
+  type: terminal
+  code: K35.200
+  description: Acute appendicitis with generalized peritonitis, without perforation or abscess
+- id: t_K35_201
+  type: terminal
+  code: K35.201
+  description: Acute appendicitis with generalized peritonitis, with perforation, without abscess
+- id: t_K35_209
+  type: terminal
+  code: K35.209
+  description: Acute appendicitis with generalized peritonitis, without abscess, unspecified as to perforation
+- id: t_K35_210
+  type: terminal
+  code: K35.210
+  description: Acute appendicitis with generalized peritonitis, without perforation, with abscess
+- id: t_K35_211
+  type: terminal
+  code: K35.211
+  description: Acute appendicitis with generalized peritonitis, with perforation and abscess
+- id: t_K35_219
+  type: terminal
+  code: K35.219
+  description: Acute appendicitis with generalized peritonitis, with abscess, unspecified as to perforation
+- id: t_K35_30
+  type: terminal
+  code: K35.30
+  description: Acute appendicitis with localized peritonitis, without perforation or gangrene
+- id: t_K35_31
+  type: terminal
+  code: K35.31
+  description: Acute appendicitis with localized peritonitis and gangrene, without perforation
+- id: t_K35_32
+  type: terminal
+  code: K35.32
+  description: Acute appendicitis with perforation, localized peritonitis, and gangrene, without abscess
+- id: t_K35_33
+  type: terminal
+  code: K35.33
+  description: Acute appendicitis with perforation, localized peritonitis, and gangrene, with abscess
+- id: t_K35_80
+  type: terminal
+  code: K35.80
+  description: Unspecified acute appendicitis
+- id: t_K35_890
+  type: terminal
+  code: K35.890
+  description: Other acute appendicitis without perforation or gangrene
+- id: t_K35_891
+  type: terminal
+  code: K35.891
+  description: Other acute appendicitis without perforation, with gangrene

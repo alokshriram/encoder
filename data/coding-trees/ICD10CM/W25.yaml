@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W25
+  title: Contact with sharp glass
+  description: Guided coding for contact with sharp glass
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W25
+nodes:
+- id: q_W25
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W25_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W25_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W25_XXXS
+- id: t_W25_XXXA
+  type: terminal
+  code: W25.XXXA
+  description: Contact with sharp glass, initial encounter
+- id: t_W25_XXXD
+  type: terminal
+  code: W25.XXXD
+  description: Contact with sharp glass, subsequent encounter
+- id: t_W25_XXXS
+  type: terminal
+  code: W25.XXXS
+  description: Contact with sharp glass, sequela

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J39
+  title: Other diseases of upper respiratory tract
+  description: Guided coding for other diseases of upper respiratory tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J39
+nodes:
+- id: q_J39
+  type: question
+  question: 'Select the specific type of other diseases of upper respiratory tract:'
+  answers:
+  - text: Retropharyngeal and parapharyngeal abscess
+    code: retropharyngeal_and_parapharyn
+    next: t_J39_0
+  - text: abscess of pharynx
+    code: abscess_of_pharynx
+    next: t_J39_1
+  - text: pharynx
+    code: pharynx
+    next: t_J39_2
+  - text: Upper respiratory tract hypersensitivity reaction, site unspecified
+    code: upper_respiratory_tract_hypers
+    next: t_J39_3
+  - text: specified diseases of upper respiratory tract
+    code: specified_diseases_of_upper_re
+    next: t_J39_8
+  - text: Disease of upper respiratory tract, unspecified
+    code: disease_of_upper_respiratory_t
+    next: t_J39_9
+- id: t_J39_0
+  type: terminal
+  code: J39.0
+  description: Retropharyngeal and parapharyngeal abscess
+- id: t_J39_1
+  type: terminal
+  code: J39.1
+  description: Other abscess of pharynx
+- id: t_J39_2
+  type: terminal
+  code: J39.2
+  description: Other diseases of pharynx
+- id: t_J39_3
+  type: terminal
+  code: J39.3
+  description: Upper respiratory tract hypersensitivity reaction, site unspecified
+- id: t_J39_8
+  type: terminal
+  code: J39.8
+  description: Other specified diseases of upper respiratory tract
+- id: t_J39_9
+  type: terminal
+  code: J39.9
+  description: Disease of upper respiratory tract, unspecified

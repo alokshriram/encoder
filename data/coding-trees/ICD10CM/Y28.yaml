@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y28
+  title: Contact with sharp object, undetermined intent
+  description: Guided coding for contact with sharp object, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y28
+nodes:
+- id: q_Y28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: glass, undetermined intent
+    code: glass_undetermined_intent
+    next: q_Y28_0
+  - text: knife, undetermined intent
+    code: knife_undetermined_intent
+    next: q_Y28_1
+  - text: sword or dagger, undetermined intent
+    code: sword_or_dagger_undetermined_i
+    next: q_Y28_2
+  - text: other sharp object, undetermined intent
+    code: other_sharp_object_undetermine
+    next: q_Y28_8
+  - text: unspecified sharp object, undetermined intent
+    code: unspecified_sharp_object_undet
+    next: q_Y28_9
+- id: q_Y28_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y28_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y28_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y28_0XXS
+- id: q_Y28_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y28_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y28_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y28_1XXS
+- id: q_Y28_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y28_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y28_2XXD
+  - text: sequela
+    code: sequela
+    next: t_Y28_2XXS
+- id: q_Y28_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y28_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y28_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y28_8XXS
+- id: q_Y28_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y28_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y28_9XXD
+  - text: sequela
+    code: sequela
+    next: t_Y28_9XXS
+- id: t_Y28_0XXA
+  type: terminal
+  code: Y28.0XXA
+  description: Contact with sharp glass, undetermined intent, initial encounter
+- id: t_Y28_0XXD
+  type: terminal
+  code: Y28.0XXD
+  description: Contact with sharp glass, undetermined intent, subsequent encounter
+- id: t_Y28_0XXS
+  type: terminal
+  code: Y28.0XXS
+  description: Contact with sharp glass, undetermined intent, sequela
+- id: t_Y28_1XXA
+  type: terminal
+  code: Y28.1XXA
+  description: Contact with knife, undetermined intent, initial encounter
+- id: t_Y28_1XXD
+  type: terminal
+  code: Y28.1XXD
+  description: Contact with knife, undetermined intent, subsequent encounter
+- id: t_Y28_1XXS
+  type: terminal
+  code: Y28.1XXS
+  description: Contact with knife, undetermined intent, sequela
+- id: t_Y28_2XXA
+  type: terminal
+  code: Y28.2XXA
+  description: Contact with sword or dagger, undetermined intent, initial encounter
+- id: t_Y28_2XXD
+  type: terminal
+  code: Y28.2XXD
+  description: Contact with sword or dagger, undetermined intent, subsequent encounter
+- id: t_Y28_2XXS
+  type: terminal
+  code: Y28.2XXS
+  description: Contact with sword or dagger, undetermined intent, sequela
+- id: t_Y28_8XXA
+  type: terminal
+  code: Y28.8XXA
+  description: Contact with other sharp object, undetermined intent, initial encounter
+- id: t_Y28_8XXD
+  type: terminal
+  code: Y28.8XXD
+  description: Contact with other sharp object, undetermined intent, subsequent encounter
+- id: t_Y28_8XXS
+  type: terminal
+  code: Y28.8XXS
+  description: Contact with other sharp object, undetermined intent, sequela
+- id: t_Y28_9XXA
+  type: terminal
+  code: Y28.9XXA
+  description: Contact with unspecified sharp object, undetermined intent, initial encounter
+- id: t_Y28_9XXD
+  type: terminal
+  code: Y28.9XXD
+  description: Contact with unspecified sharp object, undetermined intent, subsequent encounter
+- id: t_Y28_9XXS
+  type: terminal
+  code: Y28.9XXS
+  description: Contact with unspecified sharp object, undetermined intent, sequela

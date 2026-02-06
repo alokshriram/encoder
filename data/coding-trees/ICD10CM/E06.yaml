@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E06
+  title: Thyroiditis
+  description: Guided coding for thyroiditis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E06
+nodes:
+- id: q_E06
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute thyroiditis
+    code: acute_thyroiditis
+    next: t_E06_0
+  - text: Subacute thyroiditis
+    code: subacute_thyroiditis
+    next: t_E06_1
+  - text: Chronic thyroiditis with transient thyrotoxicosis
+    code: chronic_thyroiditis_with_trans
+    next: t_E06_2
+  - text: Autoimmune thyroiditis
+    code: autoimmune_thyroiditis
+    next: t_E06_3
+  - text: Drug-induced thyroiditis
+    code: drug_induced_thyroiditis
+    next: t_E06_4
+  - text: Other chronic thyroiditis
+    code: other_chronic_thyroiditis
+    next: t_E06_5
+  - text: unspecified
+    code: unspecified
+    next: t_E06_9
+- id: t_E06_0
+  type: terminal
+  code: E06.0
+  description: Acute thyroiditis
+- id: t_E06_1
+  type: terminal
+  code: E06.1
+  description: Subacute thyroiditis
+- id: t_E06_2
+  type: terminal
+  code: E06.2
+  description: Chronic thyroiditis with transient thyrotoxicosis
+- id: t_E06_3
+  type: terminal
+  code: E06.3
+  description: Autoimmune thyroiditis
+- id: t_E06_4
+  type: terminal
+  code: E06.4
+  description: Drug-induced thyroiditis
+- id: t_E06_5
+  type: terminal
+  code: E06.5
+  description: Other chronic thyroiditis
+- id: t_E06_9
+  type: terminal
+  code: E06.9
+  description: Thyroiditis, unspecified

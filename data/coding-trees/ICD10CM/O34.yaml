@@ -1,0 +1,498 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O34
+  title: Maternal care for abnormality of pelvic organs
+  description: Guided coding for maternal care for abnormality of pelvic organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O34
+nodes:
+- id: q_O34
+  type: question
+  question: 'Select the specific type of maternal care for abnormality of pelvic organs:'
+  answers:
+  - text: congenital malformation of uterus
+    code: congenital_malformation_of_ute
+    next: q_O34_0
+  - text: benign tumor of corpus uteri
+    code: benign_tumor_of_corpus_uteri
+    next: q_O34_1
+  - text: due to uterine scar from previous surgery
+    code: due_to_uterine_scar_from_previ
+    next: q_O34_2
+  - text: cervical incompetence
+    code: cervical_incompetence
+    next: q_O34_3
+  - text: other abnormalities of cervix
+    code: other_abnormalities_of_cervix
+    next: q_O34_4
+  - text: other abnormalities of gravid uterus
+    code: other_abnormalities_of_gravid_
+    next: q_O34_5
+  - text: vagina
+    code: vagina
+    next: q_O34_6
+  - text: vulva and perineum
+    code: vulva_and_perineum
+    next: q_O34_7
+  - text: other abnormalities of pelvic organs
+    code: other_abnormalities_of_pelvic_
+    next: q_O34_8
+  - text: organ, unspecified
+    code: organ_unspecified
+    next: q_O34_9
+- id: q_O34_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified congenital malformation of uterus, unspecified trimester
+    code: unspecified_congenital_malform
+    next: t_O34_00
+  - text: unspecified congenital malformation of uterus, first trimester
+    code: unspecified_congenital_malform_2
+    next: t_O34_01
+  - text: unspecified congenital malformation of uterus, second trimester
+    code: unspecified_congenital_malform_3
+    next: t_O34_02
+  - text: unspecified congenital malformation of uterus, third trimester
+    code: unspecified_congenital_malform_4
+    next: t_O34_03
+- id: q_O34_1
+  type: question
+  question: 'Select the specific type of maternal care for benign tumor of corpus uteri:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_13
+- id: q_O34_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: low transverse scar from previous cesarean delivery
+    code: low_transverse_scar_from_previ
+    next: t_O34_211
+  - text: vertical scar from previous cesarean delivery
+    code: vertical_scar_from_previous_ce
+    next: t_O34_212
+  - text: other type scar from previous cesarean delivery
+    code: other_type_scar_from_previous_
+    next: t_O34_218
+  - text: unspecified type scar from previous cesarean delivery
+    code: unspecified_type_scar_from_pre
+    next: t_O34_219
+- id: q_O34_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: for scar from previous cesarean delivery
+    code: for_scar_from_previous_cesarea
+    next: q_O34_21
+  - text: for cesarean scar defect (isthmocele)
+    code: for_cesarean_scar_defect_isthm
+    next: t_O34_22
+  - text: other previous surgery
+    code: other_previous_surgery
+    next: t_O34_29
+- id: q_O34_3
+  type: question
+  question: 'Select the specific type of maternal care for cervical incompetence:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_30
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_31
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_32
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_33
+- id: q_O34_4
+  type: question
+  question: 'Select the specific type of maternal care for other abnormalities of cervix:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_40
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_41
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_42
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_43
+- id: q_O34_51
+  type: question
+  question: 'Select the specific type of maternal care for incarceration of gravid uterus:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_511
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_512
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_513
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_519
+- id: q_O34_52
+  type: question
+  question: 'Select the specific type of maternal care for prolapse of gravid uterus:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_521
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_522
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_523
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_529
+- id: q_O34_53
+  type: question
+  question: 'Select the specific type of maternal care for retroversion of gravid uterus:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_531
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_532
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_533
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_539
+- id: q_O34_59
+  type: question
+  question: 'Select the specific type of maternal care for other abnormalities of gravid uterus:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_591
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_592
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_593
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_599
+- id: q_O34_5
+  type: question
+  question: 'Select the specific type of maternal care for other abnormalities of gravid uterus:'
+  answers:
+  - text: incarceration of gravid uterus
+    code: incarceration_of_gravid_uterus
+    next: q_O34_51
+  - text: prolapse of gravid uterus
+    code: prolapse_of_gravid_uterus
+    next: q_O34_52
+  - text: retroversion of gravid uterus
+    code: retroversion_of_gravid_uterus
+    next: q_O34_53
+  - text: Maternal care for other abnormalities of gravid uterus
+    code: maternal_care_for_other_abnorm
+    next: q_O34_59
+- id: q_O34_6
+  type: question
+  question: 'Select the specific type of maternal care for abnormality of vagina:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_60
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_61
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_62
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_63
+- id: q_O34_7
+  type: question
+  question: 'Select the specific type of maternal care for abnormality of vulva and perineum:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_70
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_71
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_72
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_73
+- id: q_O34_8
+  type: question
+  question: 'Select the specific type of maternal care for other abnormalities of pelvic organs:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_80
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_81
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_82
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_83
+- id: q_O34_9
+  type: question
+  question: 'Select the specific type of maternal care for abnormality of pelvic organ, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O34_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O34_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O34_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O34_93
+- id: t_O34_00
+  type: terminal
+  code: O34.00
+  description: Maternal care for unspecified congenital malformation of uterus, unspecified trimester
+- id: t_O34_01
+  type: terminal
+  code: O34.01
+  description: Maternal care for unspecified congenital malformation of uterus, first trimester
+- id: t_O34_02
+  type: terminal
+  code: O34.02
+  description: Maternal care for unspecified congenital malformation of uterus, second trimester
+- id: t_O34_03
+  type: terminal
+  code: O34.03
+  description: Maternal care for unspecified congenital malformation of uterus, third trimester
+- id: t_O34_10
+  type: terminal
+  code: O34.10
+  description: Maternal care for benign tumor of corpus uteri, unspecified trimester
+- id: t_O34_11
+  type: terminal
+  code: O34.11
+  description: Maternal care for benign tumor of corpus uteri, first trimester
+- id: t_O34_12
+  type: terminal
+  code: O34.12
+  description: Maternal care for benign tumor of corpus uteri, second trimester
+- id: t_O34_13
+  type: terminal
+  code: O34.13
+  description: Maternal care for benign tumor of corpus uteri, third trimester
+- id: t_O34_211
+  type: terminal
+  code: O34.211
+  description: Maternal care for low transverse scar from previous cesarean delivery
+- id: t_O34_212
+  type: terminal
+  code: O34.212
+  description: Maternal care for vertical scar from previous cesarean delivery
+- id: t_O34_218
+  type: terminal
+  code: O34.218
+  description: Maternal care for other type scar from previous cesarean delivery
+- id: t_O34_219
+  type: terminal
+  code: O34.219
+  description: Maternal care for unspecified type scar from previous cesarean delivery
+- id: t_O34_22
+  type: terminal
+  code: O34.22
+  description: Maternal care for cesarean scar defect (isthmocele)
+- id: t_O34_29
+  type: terminal
+  code: O34.29
+  description: Maternal care due to uterine scar from other previous surgery
+- id: t_O34_30
+  type: terminal
+  code: O34.30
+  description: Maternal care for cervical incompetence, unspecified trimester
+- id: t_O34_31
+  type: terminal
+  code: O34.31
+  description: Maternal care for cervical incompetence, first trimester
+- id: t_O34_32
+  type: terminal
+  code: O34.32
+  description: Maternal care for cervical incompetence, second trimester
+- id: t_O34_33
+  type: terminal
+  code: O34.33
+  description: Maternal care for cervical incompetence, third trimester
+- id: t_O34_40
+  type: terminal
+  code: O34.40
+  description: Maternal care for other abnormalities of cervix, unspecified trimester
+- id: t_O34_41
+  type: terminal
+  code: O34.41
+  description: Maternal care for other abnormalities of cervix, first trimester
+- id: t_O34_42
+  type: terminal
+  code: O34.42
+  description: Maternal care for other abnormalities of cervix, second trimester
+- id: t_O34_43
+  type: terminal
+  code: O34.43
+  description: Maternal care for other abnormalities of cervix, third trimester
+- id: t_O34_511
+  type: terminal
+  code: O34.511
+  description: Maternal care for incarceration of gravid uterus, first trimester
+- id: t_O34_512
+  type: terminal
+  code: O34.512
+  description: Maternal care for incarceration of gravid uterus, second trimester
+- id: t_O34_513
+  type: terminal
+  code: O34.513
+  description: Maternal care for incarceration of gravid uterus, third trimester
+- id: t_O34_519
+  type: terminal
+  code: O34.519
+  description: Maternal care for incarceration of gravid uterus, unspecified trimester
+- id: t_O34_521
+  type: terminal
+  code: O34.521
+  description: Maternal care for prolapse of gravid uterus, first trimester
+- id: t_O34_522
+  type: terminal
+  code: O34.522
+  description: Maternal care for prolapse of gravid uterus, second trimester
+- id: t_O34_523
+  type: terminal
+  code: O34.523
+  description: Maternal care for prolapse of gravid uterus, third trimester
+- id: t_O34_529
+  type: terminal
+  code: O34.529
+  description: Maternal care for prolapse of gravid uterus, unspecified trimester
+- id: t_O34_531
+  type: terminal
+  code: O34.531
+  description: Maternal care for retroversion of gravid uterus, first trimester
+- id: t_O34_532
+  type: terminal
+  code: O34.532
+  description: Maternal care for retroversion of gravid uterus, second trimester
+- id: t_O34_533
+  type: terminal
+  code: O34.533
+  description: Maternal care for retroversion of gravid uterus, third trimester
+- id: t_O34_539
+  type: terminal
+  code: O34.539
+  description: Maternal care for retroversion of gravid uterus, unspecified trimester
+- id: t_O34_591
+  type: terminal
+  code: O34.591
+  description: Maternal care for other abnormalities of gravid uterus, first trimester
+- id: t_O34_592
+  type: terminal
+  code: O34.592
+  description: Maternal care for other abnormalities of gravid uterus, second trimester
+- id: t_O34_593
+  type: terminal
+  code: O34.593
+  description: Maternal care for other abnormalities of gravid uterus, third trimester
+- id: t_O34_599
+  type: terminal
+  code: O34.599
+  description: Maternal care for other abnormalities of gravid uterus, unspecified trimester
+- id: t_O34_60
+  type: terminal
+  code: O34.60
+  description: Maternal care for abnormality of vagina, unspecified trimester
+- id: t_O34_61
+  type: terminal
+  code: O34.61
+  description: Maternal care for abnormality of vagina, first trimester
+- id: t_O34_62
+  type: terminal
+  code: O34.62
+  description: Maternal care for abnormality of vagina, second trimester
+- id: t_O34_63
+  type: terminal
+  code: O34.63
+  description: Maternal care for abnormality of vagina, third trimester
+- id: t_O34_70
+  type: terminal
+  code: O34.70
+  description: Maternal care for abnormality of vulva and perineum, unspecified trimester
+- id: t_O34_71
+  type: terminal
+  code: O34.71
+  description: Maternal care for abnormality of vulva and perineum, first trimester
+- id: t_O34_72
+  type: terminal
+  code: O34.72
+  description: Maternal care for abnormality of vulva and perineum, second trimester
+- id: t_O34_73
+  type: terminal
+  code: O34.73
+  description: Maternal care for abnormality of vulva and perineum, third trimester
+- id: t_O34_80
+  type: terminal
+  code: O34.80
+  description: Maternal care for other abnormalities of pelvic organs, unspecified trimester
+- id: t_O34_81
+  type: terminal
+  code: O34.81
+  description: Maternal care for other abnormalities of pelvic organs, first trimester
+- id: t_O34_82
+  type: terminal
+  code: O34.82
+  description: Maternal care for other abnormalities of pelvic organs, second trimester
+- id: t_O34_83
+  type: terminal
+  code: O34.83
+  description: Maternal care for other abnormalities of pelvic organs, third trimester
+- id: t_O34_90
+  type: terminal
+  code: O34.90
+  description: Maternal care for abnormality of pelvic organ, unspecified, unspecified trimester
+- id: t_O34_91
+  type: terminal
+  code: O34.91
+  description: Maternal care for abnormality of pelvic organ, unspecified, first trimester
+- id: t_O34_92
+  type: terminal
+  code: O34.92
+  description: Maternal care for abnormality of pelvic organ, unspecified, second trimester
+- id: t_O34_93
+  type: terminal
+  code: O34.93
+  description: Maternal care for abnormality of pelvic organ, unspecified, third trimester

@@ -1,0 +1,517 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V49
+  title: Car occupant injured in other and unspecified transport accidents
+  description: Guided coding for car occupant injured in other and unspecified transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V49
+nodes:
+- id: q_V49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Driver injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V49_0
+  - text: Passenger injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V49_1
+  - text: Unspecified car occupant injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: unspecified_car_occupant_injur
+    next: q_V49_2
+  - text: (driver) (passenger) injured in unspecified nontraffic accident
+    code: driver_passenger_injured_in_un
+    next: q_V49_3
+  - text: Driver injured in collision with other and unspecified motor vehicles in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V49_4
+  - text: Passenger injured in collision with other and unspecified motor vehicles in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V49_5
+  - text: Unspecified car occupant injured in collision with other and unspecified motor vehicles in traffic accident
+    code: unspecified_car_occupant_injur_2
+    next: q_V49_6
+  - text: (driver) (passenger) injured in other specified transport accidents
+    code: driver_passenger_injured_in_ot
+    next: q_V49_8
+  - text: (driver) (passenger) injured in unspecified traffic accident
+    code: driver_passenger_injured_in_un_2
+    next: q_V49_9
+- id: q_V49_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_00XD
+  - text: sequela
+    code: sequela
+    next: t_V49_00XS
+- id: q_V49_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_09XD
+  - text: sequela
+    code: sequela
+    next: t_V49_09XS
+- id: q_V49_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_00
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V49_09
+- id: q_V49_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_10XD
+  - text: sequela
+    code: sequela
+    next: t_V49_10XS
+- id: q_V49_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_19XD
+  - text: sequela
+    code: sequela
+    next: t_V49_19XS
+- id: q_V49_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_10
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V49_19
+- id: q_V49_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_20XD
+  - text: sequela
+    code: sequela
+    next: t_V49_20XS
+- id: q_V49_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_29XD
+  - text: sequela
+    code: sequela
+    next: t_V49_29XS
+- id: q_V49_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_20
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V49_29
+- id: q_V49_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V49_3XXS
+- id: q_V49_40
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_40XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_40XD
+  - text: sequela
+    code: sequela
+    next: t_V49_40XS
+- id: q_V49_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_49XD
+  - text: sequela
+    code: sequela
+    next: t_V49_49XS
+- id: q_V49_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_40
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V49_49
+- id: q_V49_50
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_50XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_50XD
+  - text: sequela
+    code: sequela
+    next: t_V49_50XS
+- id: q_V49_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_59XD
+  - text: sequela
+    code: sequela
+    next: t_V49_59XS
+- id: q_V49_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_50
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V49_59
+- id: q_V49_60
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_60XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_60XD
+  - text: sequela
+    code: sequela
+    next: t_V49_60XS
+- id: q_V49_69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_69XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_69XD
+  - text: sequela
+    code: sequela
+    next: t_V49_69XS
+- id: q_V49_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V49_60
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V49_69
+- id: q_V49_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_81XD
+  - text: sequela
+    code: sequela
+    next: t_V49_81XS
+- id: q_V49_88
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_88XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_88XD
+  - text: sequela
+    code: sequela
+    next: t_V49_88XS
+- id: q_V49_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: transport accident with military vehicle
+    code: transport_accident_with_milita
+    next: q_V49_81
+  - text: Car occupant (driver) (passenger) injured in other specified transport accidents
+    code: car_occupant_driver_passenger_
+    next: q_V49_88
+- id: q_V49_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V49_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V49_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V49_9XXS
+- id: t_V49_00XA
+  type: terminal
+  code: V49.00XA
+  description: Driver injured in collision with unspecified motor vehicles in nontraffic accident, initial encounter
+- id: t_V49_00XD
+  type: terminal
+  code: V49.00XD
+  description: Driver injured in collision with unspecified motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V49_00XS
+  type: terminal
+  code: V49.00XS
+  description: Driver injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V49_09XA
+  type: terminal
+  code: V49.09XA
+  description: Driver injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V49_09XD
+  type: terminal
+  code: V49.09XD
+  description: Driver injured in collision with other motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V49_09XS
+  type: terminal
+  code: V49.09XS
+  description: Driver injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V49_10XA
+  type: terminal
+  code: V49.10XA
+  description: Passenger injured in collision with unspecified motor vehicles in nontraffic accident, initial encounter
+- id: t_V49_10XD
+  type: terminal
+  code: V49.10XD
+  description: Passenger injured in collision with unspecified motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V49_10XS
+  type: terminal
+  code: V49.10XS
+  description: Passenger injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V49_19XA
+  type: terminal
+  code: V49.19XA
+  description: Passenger injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V49_19XD
+  type: terminal
+  code: V49.19XD
+  description: Passenger injured in collision with other motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V49_19XS
+  type: terminal
+  code: V49.19XS
+  description: Passenger injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V49_20XA
+  type: terminal
+  code: V49.20XA
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in nontraffic accident, initial
+    encounter
+- id: t_V49_20XD
+  type: terminal
+  code: V49.20XD
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V49_20XS
+  type: terminal
+  code: V49.20XS
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V49_29XA
+  type: terminal
+  code: V49.29XA
+  description: Unspecified car occupant injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V49_29XD
+  type: terminal
+  code: V49.29XD
+  description: Unspecified car occupant injured in collision with other motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V49_29XS
+  type: terminal
+  code: V49.29XS
+  description: Unspecified car occupant injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V49_3XXA
+  type: terminal
+  code: V49.3XXA
+  description: Car occupant (driver) (passenger) injured in unspecified nontraffic accident, initial encounter
+- id: t_V49_3XXD
+  type: terminal
+  code: V49.3XXD
+  description: Car occupant (driver) (passenger) injured in unspecified nontraffic accident, subsequent encounter
+- id: t_V49_3XXS
+  type: terminal
+  code: V49.3XXS
+  description: Car occupant (driver) (passenger) injured in unspecified nontraffic accident, sequela
+- id: t_V49_40XA
+  type: terminal
+  code: V49.40XA
+  description: Driver injured in collision with unspecified motor vehicles in traffic accident, initial encounter
+- id: t_V49_40XD
+  type: terminal
+  code: V49.40XD
+  description: Driver injured in collision with unspecified motor vehicles in traffic accident, subsequent encounter
+- id: t_V49_40XS
+  type: terminal
+  code: V49.40XS
+  description: Driver injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V49_49XA
+  type: terminal
+  code: V49.49XA
+  description: Driver injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V49_49XD
+  type: terminal
+  code: V49.49XD
+  description: Driver injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V49_49XS
+  type: terminal
+  code: V49.49XS
+  description: Driver injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V49_50XA
+  type: terminal
+  code: V49.50XA
+  description: Passenger injured in collision with unspecified motor vehicles in traffic accident, initial encounter
+- id: t_V49_50XD
+  type: terminal
+  code: V49.50XD
+  description: Passenger injured in collision with unspecified motor vehicles in traffic accident, subsequent encounter
+- id: t_V49_50XS
+  type: terminal
+  code: V49.50XS
+  description: Passenger injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V49_59XA
+  type: terminal
+  code: V49.59XA
+  description: Passenger injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V49_59XD
+  type: terminal
+  code: V49.59XD
+  description: Passenger injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V49_59XS
+  type: terminal
+  code: V49.59XS
+  description: Passenger injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V49_60XA
+  type: terminal
+  code: V49.60XA
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in traffic accident, initial
+    encounter
+- id: t_V49_60XD
+  type: terminal
+  code: V49.60XD
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in traffic accident, subsequent
+    encounter
+- id: t_V49_60XS
+  type: terminal
+  code: V49.60XS
+  description: Unspecified car occupant injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V49_69XA
+  type: terminal
+  code: V49.69XA
+  description: Unspecified car occupant injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V49_69XD
+  type: terminal
+  code: V49.69XD
+  description: Unspecified car occupant injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V49_69XS
+  type: terminal
+  code: V49.69XS
+  description: Unspecified car occupant injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V49_81XA
+  type: terminal
+  code: V49.81XA
+  description: Car occupant (driver) (passenger) injured in transport accident with military vehicle, initial encounter
+- id: t_V49_81XD
+  type: terminal
+  code: V49.81XD
+  description: Car occupant (driver) (passenger) injured in transport accident with military vehicle, subsequent encounter
+- id: t_V49_81XS
+  type: terminal
+  code: V49.81XS
+  description: Car occupant (driver) (passenger) injured in transport accident with military vehicle, sequela
+- id: t_V49_88XA
+  type: terminal
+  code: V49.88XA
+  description: Car occupant (driver) (passenger) injured in other specified transport accidents, initial encounter
+- id: t_V49_88XD
+  type: terminal
+  code: V49.88XD
+  description: Car occupant (driver) (passenger) injured in other specified transport accidents, subsequent encounter
+- id: t_V49_88XS
+  type: terminal
+  code: V49.88XS
+  description: Car occupant (driver) (passenger) injured in other specified transport accidents, sequela
+- id: t_V49_9XXA
+  type: terminal
+  code: V49.9XXA
+  description: Car occupant (driver) (passenger) injured in unspecified traffic accident, initial encounter
+- id: t_V49_9XXD
+  type: terminal
+  code: V49.9XXD
+  description: Car occupant (driver) (passenger) injured in unspecified traffic accident, subsequent encounter
+- id: t_V49_9XXS
+  type: terminal
+  code: V49.9XXS
+  description: Car occupant (driver) (passenger) injured in unspecified traffic accident, sequela

@@ -1,0 +1,582 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G43
+  title: Migraine
+  description: Guided coding for migraine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G43
+nodes:
+- id: q_G43
+  type: question
+  question: 'Select the specific type of migraine:'
+  answers:
+  - text: without aura
+    code: without_aura
+    next: q_G43_0
+  - text: with aura
+    code: with_aura
+    next: q_G43_1
+  - text: Hemiplegic migraine
+    code: hemiplegic_migraine
+    next: q_G43_4
+  - text: Persistent migraine aura without cerebral infarction
+    code: persistent_migraine_aura_witho
+    next: q_G43_5
+  - text: Persistent migraine aura with cerebral infarction
+    code: persistent_migraine_aura_with_
+    next: q_G43_6
+  - text: Chronic migraine without aura
+    code: chronic_migraine_without_aura
+    next: q_G43_7
+  - text: Other migraine
+    code: other_migraine
+    next: q_G43_8
+  - text: unspecified
+    code: unspecified
+    next: q_G43_9
+  - text: Cyclical vomiting
+    code: cyclical_vomiting
+    next: q_G43_A
+  - text: Ophthalmoplegic migraine
+    code: ophthalmoplegic_migraine
+    next: q_G43_B
+  - text: Periodic headache syndromes in child or adult
+    code: periodic_headache_syndromes_in
+    next: q_G43_C
+  - text: Abdominal migraine
+    code: abdominal_migraine
+    next: q_G43_D
+  - text: Chronic migraine with aura
+    code: chronic_migraine_with_aura
+    next: q_G43_E
+- id: q_G43_00
+  type: question
+  question: 'Select the specific type of migraine without aura, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_001
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_009
+- id: q_G43_01
+  type: question
+  question: 'Select the specific type of migraine without aura, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_011
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_019
+- id: q_G43_0
+  type: question
+  question: 'Select the specific type of migraine without aura:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_00
+  - text: intractable
+    code: intractable
+    next: q_G43_01
+- id: q_G43_10
+  type: question
+  question: 'Select the specific type of migraine with aura, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_101
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_109
+- id: q_G43_11
+  type: question
+  question: 'Select the specific type of migraine with aura, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_111
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_119
+- id: q_G43_1
+  type: question
+  question: 'Select the specific type of migraine with aura:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_10
+  - text: intractable
+    code: intractable
+    next: q_G43_11
+- id: q_G43_40
+  type: question
+  question: 'Select the specific type of hemiplegic migraine, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_401
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_409
+- id: q_G43_41
+  type: question
+  question: 'Select the specific type of hemiplegic migraine, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_411
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_419
+- id: q_G43_4
+  type: question
+  question: 'Select the specific type of hemiplegic migraine:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_40
+  - text: intractable
+    code: intractable
+    next: q_G43_41
+- id: q_G43_50
+  type: question
+  question: 'Select the specific type of persistent migraine aura without cerebral infarction, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_501
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_509
+- id: q_G43_51
+  type: question
+  question: 'Select the specific type of persistent migraine aura without cerebral infarction, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_511
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_519
+- id: q_G43_5
+  type: question
+  question: 'Select the specific type of persistent migraine aura without cerebral infarction:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_50
+  - text: intractable
+    code: intractable
+    next: q_G43_51
+- id: q_G43_60
+  type: question
+  question: 'Select the specific type of persistent migraine aura with cerebral infarction, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_601
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_609
+- id: q_G43_61
+  type: question
+  question: 'Select the specific type of persistent migraine aura with cerebral infarction, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_611
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_619
+- id: q_G43_6
+  type: question
+  question: 'Select the specific type of persistent migraine aura with cerebral infarction:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_60
+  - text: intractable
+    code: intractable
+    next: q_G43_61
+- id: q_G43_70
+  type: question
+  question: 'Select the specific type of chronic migraine without aura, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_701
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_709
+- id: q_G43_71
+  type: question
+  question: 'Select the specific type of chronic migraine without aura, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_711
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_719
+- id: q_G43_7
+  type: question
+  question: 'Select the specific type of chronic migraine without aura:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_70
+  - text: intractable
+    code: intractable
+    next: q_G43_71
+- id: q_G43_80
+  type: question
+  question: 'Select the specific type of other migraine, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_801
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_809
+- id: q_G43_81
+  type: question
+  question: 'Select the specific type of other migraine, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_811
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_819
+- id: q_G43_82
+  type: question
+  question: 'Select the specific type of menstrual migraine, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_821
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_829
+- id: q_G43_83
+  type: question
+  question: 'Select the specific type of menstrual migraine, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_831
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_839
+- id: q_G43_8
+  type: question
+  question: 'Select the specific type of other migraine:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_80
+  - text: intractable
+    code: intractable
+    next: q_G43_81
+  - text: Menstrual migraine, not intractable
+    code: menstrual_migraine_not_intract
+    next: q_G43_82
+  - text: Menstrual migraine, intractable
+    code: menstrual_migraine_intractable
+    next: q_G43_83
+- id: q_G43_90
+  type: question
+  question: 'Select the specific type of migraine, unspecified, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_901
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_909
+- id: q_G43_91
+  type: question
+  question: 'Select the specific type of migraine, unspecified, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_911
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_919
+- id: q_G43_9
+  type: question
+  question: 'Select the specific type of migraine, unspecified:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_90
+  - text: intractable
+    code: intractable
+    next: q_G43_91
+- id: q_G43_A
+  type: question
+  question: 'Select the specific type of cyclical vomiting:'
+  answers:
+  - text: in migraine, not intractable
+    code: in_migraine_not_intractable
+    next: t_G43_A0
+  - text: in migraine, intractable
+    code: in_migraine_intractable
+    next: t_G43_A1
+- id: q_G43_B
+  type: question
+  question: 'Select the specific type of ophthalmoplegic migraine:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: t_G43_B0
+  - text: intractable
+    code: intractable
+    next: t_G43_B1
+- id: q_G43_C
+  type: question
+  question: 'Select the specific type of periodic headache syndromes in child or adult:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: t_G43_C0
+  - text: intractable
+    code: intractable
+    next: t_G43_C1
+- id: q_G43_D
+  type: question
+  question: 'Select the specific type of abdominal migraine:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: t_G43_D0
+  - text: intractable
+    code: intractable
+    next: t_G43_D1
+- id: q_G43_E0
+  type: question
+  question: 'Select the specific type of chronic migraine with aura, not intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_E01
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_E09
+- id: q_G43_E1
+  type: question
+  question: 'Select the specific type of chronic migraine with aura, intractable:'
+  answers:
+  - text: with status migrainosus
+    code: with_status_migrainosus
+    next: t_G43_E11
+  - text: without status migrainosus
+    code: without_status_migrainosus
+    next: t_G43_E19
+- id: q_G43_E
+  type: question
+  question: 'Select the specific type of chronic migraine with aura:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G43_E0
+  - text: intractable
+    code: intractable
+    next: q_G43_E1
+- id: t_G43_001
+  type: terminal
+  code: G43.001
+  description: Migraine without aura, not intractable, with status migrainosus
+- id: t_G43_009
+  type: terminal
+  code: G43.009
+  description: Migraine without aura, not intractable, without status migrainosus
+- id: t_G43_011
+  type: terminal
+  code: G43.011
+  description: Migraine without aura, intractable, with status migrainosus
+- id: t_G43_019
+  type: terminal
+  code: G43.019
+  description: Migraine without aura, intractable, without status migrainosus
+- id: t_G43_101
+  type: terminal
+  code: G43.101
+  description: Migraine with aura, not intractable, with status migrainosus
+- id: t_G43_109
+  type: terminal
+  code: G43.109
+  description: Migraine with aura, not intractable, without status migrainosus
+- id: t_G43_111
+  type: terminal
+  code: G43.111
+  description: Migraine with aura, intractable, with status migrainosus
+- id: t_G43_119
+  type: terminal
+  code: G43.119
+  description: Migraine with aura, intractable, without status migrainosus
+- id: t_G43_401
+  type: terminal
+  code: G43.401
+  description: Hemiplegic migraine, not intractable, with status migrainosus
+- id: t_G43_409
+  type: terminal
+  code: G43.409
+  description: Hemiplegic migraine, not intractable, without status migrainosus
+- id: t_G43_411
+  type: terminal
+  code: G43.411
+  description: Hemiplegic migraine, intractable, with status migrainosus
+- id: t_G43_419
+  type: terminal
+  code: G43.419
+  description: Hemiplegic migraine, intractable, without status migrainosus
+- id: t_G43_501
+  type: terminal
+  code: G43.501
+  description: Persistent migraine aura without cerebral infarction, not intractable, with status migrainosus
+- id: t_G43_509
+  type: terminal
+  code: G43.509
+  description: Persistent migraine aura without cerebral infarction, not intractable, without status migrainosus
+- id: t_G43_511
+  type: terminal
+  code: G43.511
+  description: Persistent migraine aura without cerebral infarction, intractable, with status migrainosus
+- id: t_G43_519
+  type: terminal
+  code: G43.519
+  description: Persistent migraine aura without cerebral infarction, intractable, without status migrainosus
+- id: t_G43_601
+  type: terminal
+  code: G43.601
+  description: Persistent migraine aura with cerebral infarction, not intractable, with status migrainosus
+- id: t_G43_609
+  type: terminal
+  code: G43.609
+  description: Persistent migraine aura with cerebral infarction, not intractable, without status migrainosus
+- id: t_G43_611
+  type: terminal
+  code: G43.611
+  description: Persistent migraine aura with cerebral infarction, intractable, with status migrainosus
+- id: t_G43_619
+  type: terminal
+  code: G43.619
+  description: Persistent migraine aura with cerebral infarction, intractable, without status migrainosus
+- id: t_G43_701
+  type: terminal
+  code: G43.701
+  description: Chronic migraine without aura, not intractable, with status migrainosus
+- id: t_G43_709
+  type: terminal
+  code: G43.709
+  description: Chronic migraine without aura, not intractable, without status migrainosus
+- id: t_G43_711
+  type: terminal
+  code: G43.711
+  description: Chronic migraine without aura, intractable, with status migrainosus
+- id: t_G43_719
+  type: terminal
+  code: G43.719
+  description: Chronic migraine without aura, intractable, without status migrainosus
+- id: t_G43_801
+  type: terminal
+  code: G43.801
+  description: Other migraine, not intractable, with status migrainosus
+- id: t_G43_809
+  type: terminal
+  code: G43.809
+  description: Other migraine, not intractable, without status migrainosus
+- id: t_G43_811
+  type: terminal
+  code: G43.811
+  description: Other migraine, intractable, with status migrainosus
+- id: t_G43_819
+  type: terminal
+  code: G43.819
+  description: Other migraine, intractable, without status migrainosus
+- id: t_G43_821
+  type: terminal
+  code: G43.821
+  description: Menstrual migraine, not intractable, with status migrainosus
+- id: t_G43_829
+  type: terminal
+  code: G43.829
+  description: Menstrual migraine, not intractable, without status migrainosus
+- id: t_G43_831
+  type: terminal
+  code: G43.831
+  description: Menstrual migraine, intractable, with status migrainosus
+- id: t_G43_839
+  type: terminal
+  code: G43.839
+  description: Menstrual migraine, intractable, without status migrainosus
+- id: t_G43_901
+  type: terminal
+  code: G43.901
+  description: Migraine, unspecified, not intractable, with status migrainosus
+- id: t_G43_909
+  type: terminal
+  code: G43.909
+  description: Migraine, unspecified, not intractable, without status migrainosus
+- id: t_G43_911
+  type: terminal
+  code: G43.911
+  description: Migraine, unspecified, intractable, with status migrainosus
+- id: t_G43_919
+  type: terminal
+  code: G43.919
+  description: Migraine, unspecified, intractable, without status migrainosus
+- id: t_G43_A0
+  type: terminal
+  code: G43.A0
+  description: Cyclical vomiting, in migraine, not intractable
+- id: t_G43_A1
+  type: terminal
+  code: G43.A1
+  description: Cyclical vomiting, in migraine, intractable
+- id: t_G43_B0
+  type: terminal
+  code: G43.B0
+  description: Ophthalmoplegic migraine, not intractable
+- id: t_G43_B1
+  type: terminal
+  code: G43.B1
+  description: Ophthalmoplegic migraine, intractable
+- id: t_G43_C0
+  type: terminal
+  code: G43.C0
+  description: Periodic headache syndromes in child or adult, not intractable
+- id: t_G43_C1
+  type: terminal
+  code: G43.C1
+  description: Periodic headache syndromes in child or adult, intractable
+- id: t_G43_D0
+  type: terminal
+  code: G43.D0
+  description: Abdominal migraine, not intractable
+- id: t_G43_D1
+  type: terminal
+  code: G43.D1
+  description: Abdominal migraine, intractable
+- id: t_G43_E01
+  type: terminal
+  code: G43.E01
+  description: Chronic migraine with aura, not intractable, with status migrainosus
+- id: t_G43_E09
+  type: terminal
+  code: G43.E09
+  description: Chronic migraine with aura, not intractable, without status migrainosus
+- id: t_G43_E11
+  type: terminal
+  code: G43.E11
+  description: Chronic migraine with aura, intractable, with status migrainosus
+- id: t_G43_E19
+  type: terminal
+  code: G43.E19
+  description: Chronic migraine with aura, intractable, without status migrainosus

@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R82
+  title: Other and unspecified abnormal findings in urine
+  description: Guided coding for other and unspecified abnormal findings in urine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R82
+nodes:
+- id: q_R82
+  type: question
+  question: 'Select the specific type of other and unspecified abnormal findings in urine:'
+  answers:
+  - text: Chyluria
+    code: chyluria
+    next: t_R82_0
+  - text: Myoglobinuria
+    code: myoglobinuria
+    next: t_R82_1
+  - text: Biliuria
+    code: biliuria
+    next: t_R82_2
+  - text: Hemoglobinuria
+    code: hemoglobinuria
+    next: t_R82_3
+  - text: Acetonuria
+    code: acetonuria
+    next: t_R82_4
+  - text: Elevated urine levels of drugs, medicaments and biological substances
+    code: elevated_urine_levels_of_drugs
+    next: t_R82_5
+  - text: Abnormal urine levels of substances chiefly nonmedicinal as to source
+    code: abnormal_urine_levels_of_subst
+    next: t_R82_6
+  - text: Abnormal findings on microbiological examination of urine
+    code: abnormal_findings_on_microbiol
+    next: q_R82_7
+  - text: Abnormal findings on cytological and histological examination of urine
+    code: abnormal_findings_on_cytologic
+    next: q_R82_8
+  - text: Other and unspecified abnormal findings in urine
+    code: other_and_unspecified_abnormal
+    next: q_R82_9
+- id: q_R82_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bacteriuria
+    code: bacteriuria
+    next: t_R82_71
+  - text: Other abnormal findings on microbiological examination of urine
+    code: other_abnormal_findings_on_mic
+    next: t_R82_79
+- id: q_R82_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pyuria
+    code: pyuria
+    next: t_R82_81
+  - text: Other abnormal findings on cytological and histological examination of urine
+    code: other_abnormal_findings_on_cyt
+    next: t_R82_89
+- id: q_R82_99
+  type: question
+  question: 'Select the specific type of other abnormal findings in urine:'
+  answers:
+  - text: Hypocitraturia
+    code: hypocitraturia
+    next: t_R82_991
+  - text: Hyperoxaluria
+    code: hyperoxaluria
+    next: t_R82_992
+  - text: Hyperuricosuria
+    code: hyperuricosuria
+    next: t_R82_993
+  - text: Hypercalciuria
+    code: hypercalciuria
+    next: t_R82_994
+  - text: Other abnormal findings in urine
+    code: other_abnormal_findings_in_uri
+    next: t_R82_998
+- id: q_R82_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified abnormal findings in urine
+    code: unspecified_abnormal_findings_
+    next: t_R82_90
+  - text: chromoabnormalities of urine
+    code: chromoabnormalities_of_urine
+    next: t_R82_91
+  - text: abnormal findings in urine
+    code: abnormal_findings_in_urine
+    next: q_R82_99
+- id: t_R82_0
+  type: terminal
+  code: R82.0
+  description: Chyluria
+- id: t_R82_1
+  type: terminal
+  code: R82.1
+  description: Myoglobinuria
+- id: t_R82_2
+  type: terminal
+  code: R82.2
+  description: Biliuria
+- id: t_R82_3
+  type: terminal
+  code: R82.3
+  description: Hemoglobinuria
+- id: t_R82_4
+  type: terminal
+  code: R82.4
+  description: Acetonuria
+- id: t_R82_5
+  type: terminal
+  code: R82.5
+  description: Elevated urine levels of drugs, medicaments and biological substances
+- id: t_R82_6
+  type: terminal
+  code: R82.6
+  description: Abnormal urine levels of substances chiefly nonmedicinal as to source
+- id: t_R82_71
+  type: terminal
+  code: R82.71
+  description: Bacteriuria
+- id: t_R82_79
+  type: terminal
+  code: R82.79
+  description: Other abnormal findings on microbiological examination of urine
+- id: t_R82_81
+  type: terminal
+  code: R82.81
+  description: Pyuria
+- id: t_R82_89
+  type: terminal
+  code: R82.89
+  description: Other abnormal findings on cytological and histological examination of urine
+- id: t_R82_90
+  type: terminal
+  code: R82.90
+  description: Unspecified abnormal findings in urine
+- id: t_R82_91
+  type: terminal
+  code: R82.91
+  description: Other chromoabnormalities of urine
+- id: t_R82_991
+  type: terminal
+  code: R82.991
+  description: Hypocitraturia
+- id: t_R82_992
+  type: terminal
+  code: R82.992
+  description: Hyperoxaluria
+- id: t_R82_993
+  type: terminal
+  code: R82.993
+  description: Hyperuricosuria
+- id: t_R82_994
+  type: terminal
+  code: R82.994
+  description: Hypercalciuria
+- id: t_R82_998
+  type: terminal
+  code: R82.998
+  description: Other abnormal findings in urine

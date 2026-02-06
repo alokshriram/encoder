@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O72
+  title: Postpartum hemorrhage
+  description: Guided coding for postpartum hemorrhage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O72
+nodes:
+- id: q_O72
+  type: question
+  question: 'Select the specific type of postpartum hemorrhage:'
+  answers:
+  - text: Third-stage hemorrhage
+    code: third_stage_hemorrhage
+    next: t_O72_0
+  - text: Other immediate postpartum hemorrhage
+    code: other_immediate_postpartum_hem
+    next: t_O72_1
+  - text: Delayed and secondary postpartum hemorrhage
+    code: delayed_and_secondary_postpart
+    next: t_O72_2
+  - text: coagulation defects
+    code: coagulation_defects
+    next: t_O72_3
+- id: t_O72_0
+  type: terminal
+  code: O72.0
+  description: Third-stage hemorrhage
+- id: t_O72_1
+  type: terminal
+  code: O72.1
+  description: Other immediate postpartum hemorrhage
+- id: t_O72_2
+  type: terminal
+  code: O72.2
+  description: Delayed and secondary postpartum hemorrhage
+- id: t_O72_3
+  type: terminal
+  code: O72.3
+  description: Postpartum coagulation defects

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A75
+  title: Typhus fever
+  description: Guided coding for typhus fever
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A75
+nodes:
+- id: q_A75
+  type: question
+  question: 'Select the specific type of typhus fever:'
+  answers:
+  - text: Epidemic louse-borne typhus fever due to Rickettsia prowazekii
+    code: epidemic_louse_borne_typhus_fe
+    next: t_A75_0
+  - text: Recrudescent typhus [Brill's disease]
+    code: recrudescent_typhus_brill_s_di
+    next: t_A75_1
+  - text: due to Rickettsia typhi
+    code: due_to_rickettsia_typhi
+    next: t_A75_2
+  - text: due to Rickettsia tsutsugamushi
+    code: due_to_rickettsia_tsutsugamush
+    next: t_A75_3
+  - text: unspecified
+    code: unspecified
+    next: t_A75_9
+- id: t_A75_0
+  type: terminal
+  code: A75.0
+  description: Epidemic louse-borne typhus fever due to Rickettsia prowazekii
+- id: t_A75_1
+  type: terminal
+  code: A75.1
+  description: Recrudescent typhus [Brill's disease]
+- id: t_A75_2
+  type: terminal
+  code: A75.2
+  description: Typhus fever due to Rickettsia typhi
+- id: t_A75_3
+  type: terminal
+  code: A75.3
+  description: Typhus fever due to Rickettsia tsutsugamushi
+- id: t_A75_9
+  type: terminal
+  code: A75.9
+  description: Typhus fever, unspecified

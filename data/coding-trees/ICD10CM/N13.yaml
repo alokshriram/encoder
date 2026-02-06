@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N13
+  title: Obstructive and reflux uropathy
+  description: Guided coding for obstructive and reflux uropathy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N13
+nodes:
+- id: q_N13
+  type: question
+  question: 'Select the specific type of obstructive and reflux uropathy:'
+  answers:
+  - text: Hydronephrosis with ureteropelvic junction obstruction
+    code: hydronephrosis_with_ureteropel
+    next: t_N13_0
+  - text: Hydronephrosis with ureteral stricture, not elsewhere classified
+    code: hydronephrosis_with_ureteral_s
+    next: t_N13_1
+  - text: Hydronephrosis with renal and ureteral calculous obstruction
+    code: hydronephrosis_with_renal_and_
+    next: t_N13_2
+  - text: Other and unspecified hydronephrosis
+    code: other_and_unspecified_hydronep
+    next: q_N13_3
+  - text: Hydroureter
+    code: hydroureter
+    next: t_N13_4
+  - text: Crossing vessel and stricture of ureter without hydronephrosis
+    code: crossing_vessel_and_stricture_
+    next: t_N13_5
+  - text: Pyonephrosis
+    code: pyonephrosis
+    next: t_N13_6
+  - text: Vesicoureteral-reflux
+    code: vesicoureteral_reflux
+    next: q_N13_7
+  - text: Other obstructive and reflux uropathy
+    code: other_obstructive_and_reflux_u
+    next: t_N13_8
+  - text: unspecified
+    code: unspecified
+    next: t_N13_9
+- id: q_N13_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified hydronephrosis
+    code: unspecified_hydronephrosis
+    next: t_N13_30
+  - text: hydronephrosis
+    code: hydronephrosis
+    next: t_N13_39
+- id: q_N13_72
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_N13_721
+  - text: bilateral
+    code: bilateral
+    next: t_N13_722
+  - text: unspecified
+    code: unspecified
+    next: t_N13_729
+- id: q_N13_73
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_N13_731
+  - text: bilateral
+    code: bilateral
+    next: t_N13_732
+  - text: unspecified
+    code: unspecified
+    next: t_N13_739
+- id: q_N13_7
+  type: question
+  question: 'Select the specific type of vesicoureteral-reflux:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N13_70
+  - text: without reflux nephropathy
+    code: without_reflux_nephropathy
+    next: t_N13_71
+  - text: with reflux nephropathy without hydroureter
+    code: with_reflux_nephropathy_withou
+    next: q_N13_72
+  - text: with reflux nephropathy with hydroureter
+    code: with_reflux_nephropathy_with_h
+    next: q_N13_73
+- id: t_N13_0
+  type: terminal
+  code: N13.0
+  description: Hydronephrosis with ureteropelvic junction obstruction
+- id: t_N13_1
+  type: terminal
+  code: N13.1
+  description: Hydronephrosis with ureteral stricture, not elsewhere classified
+- id: t_N13_2
+  type: terminal
+  code: N13.2
+  description: Hydronephrosis with renal and ureteral calculous obstruction
+- id: t_N13_30
+  type: terminal
+  code: N13.30
+  description: Unspecified hydronephrosis
+- id: t_N13_39
+  type: terminal
+  code: N13.39
+  description: Other hydronephrosis
+- id: t_N13_4
+  type: terminal
+  code: N13.4
+  description: Hydroureter
+- id: t_N13_5
+  type: terminal
+  code: N13.5
+  description: Crossing vessel and stricture of ureter without hydronephrosis
+- id: t_N13_6
+  type: terminal
+  code: N13.6
+  description: Pyonephrosis
+- id: t_N13_70
+  type: terminal
+  code: N13.70
+  description: Vesicoureteral-reflux, unspecified
+- id: t_N13_71
+  type: terminal
+  code: N13.71
+  description: Vesicoureteral-reflux without reflux nephropathy
+- id: t_N13_721
+  type: terminal
+  code: N13.721
+  description: Vesicoureteral-reflux with reflux nephropathy without hydroureter, unilateral
+- id: t_N13_722
+  type: terminal
+  code: N13.722
+  description: Vesicoureteral-reflux with reflux nephropathy without hydroureter, bilateral
+- id: t_N13_729
+  type: terminal
+  code: N13.729
+  description: Vesicoureteral-reflux with reflux nephropathy without hydroureter, unspecified
+- id: t_N13_731
+  type: terminal
+  code: N13.731
+  description: Vesicoureteral-reflux with reflux nephropathy with hydroureter, unilateral
+- id: t_N13_732
+  type: terminal
+  code: N13.732
+  description: Vesicoureteral-reflux with reflux nephropathy with hydroureter, bilateral
+- id: t_N13_739
+  type: terminal
+  code: N13.739
+  description: Vesicoureteral-reflux with reflux nephropathy with hydroureter, unspecified
+- id: t_N13_8
+  type: terminal
+  code: N13.8
+  description: Other obstructive and reflux uropathy
+- id: t_N13_9
+  type: terminal
+  code: N13.9
+  description: Obstructive and reflux uropathy, unspecified

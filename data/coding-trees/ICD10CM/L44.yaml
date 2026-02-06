@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L44
+  title: Other papulosquamous disorders
+  description: Guided coding for other papulosquamous disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L44
+nodes:
+- id: q_L44
+  type: question
+  question: 'Select the specific type of other papulosquamous disorders:'
+  answers:
+  - text: Pityriasis rubra pilaris
+    code: pityriasis_rubra_pilaris
+    next: t_L44_0
+  - text: Lichen nitidus
+    code: lichen_nitidus
+    next: t_L44_1
+  - text: Lichen striatus
+    code: lichen_striatus
+    next: t_L44_2
+  - text: Lichen ruber moniliformis
+    code: lichen_ruber_moniliformis
+    next: t_L44_3
+  - text: Infantile papular acrodermatitis [Gianotti-Crosti]
+    code: infantile_papular_acrodermatit
+    next: t_L44_4
+  - text: specified papulosquamous disorders
+    code: specified_papulosquamous_disor
+    next: t_L44_8
+  - text: Papulosquamous disorder, unspecified
+    code: papulosquamous_disorder_unspec
+    next: t_L44_9
+- id: t_L44_0
+  type: terminal
+  code: L44.0
+  description: Pityriasis rubra pilaris
+- id: t_L44_1
+  type: terminal
+  code: L44.1
+  description: Lichen nitidus
+- id: t_L44_2
+  type: terminal
+  code: L44.2
+  description: Lichen striatus
+- id: t_L44_3
+  type: terminal
+  code: L44.3
+  description: Lichen ruber moniliformis
+- id: t_L44_4
+  type: terminal
+  code: L44.4
+  description: Infantile papular acrodermatitis [Gianotti-Crosti]
+- id: t_L44_8
+  type: terminal
+  code: L44.8
+  description: Other specified papulosquamous disorders
+- id: t_L44_9
+  type: terminal
+  code: L44.9
+  description: Papulosquamous disorder, unspecified

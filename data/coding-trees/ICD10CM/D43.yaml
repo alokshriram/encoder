@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D43
+  title: Neoplasm of uncertain behavior of brain and central nervous system
+  description: Guided coding for neoplasm of uncertain behavior of brain and central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D43
+nodes:
+- id: q_D43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: brain, supratentorial
+    code: brain_supratentorial
+    next: t_D43_0
+  - text: brain, infratentorial
+    code: brain_infratentorial
+    next: t_D43_1
+  - text: brain, unspecified
+    code: brain_unspecified
+    next: t_D43_2
+  - text: cranial nerves
+    code: cranial_nerves
+    next: t_D43_3
+  - text: spinal cord
+    code: spinal_cord
+    next: t_D43_4
+  - text: other specified parts of central nervous system
+    code: other_specified_parts_of_centr
+    next: t_D43_8
+  - text: central nervous system, unspecified
+    code: central_nervous_system_unspeci
+    next: t_D43_9
+- id: t_D43_0
+  type: terminal
+  code: D43.0
+  description: Neoplasm of uncertain behavior of brain, supratentorial
+- id: t_D43_1
+  type: terminal
+  code: D43.1
+  description: Neoplasm of uncertain behavior of brain, infratentorial
+- id: t_D43_2
+  type: terminal
+  code: D43.2
+  description: Neoplasm of uncertain behavior of brain, unspecified
+- id: t_D43_3
+  type: terminal
+  code: D43.3
+  description: Neoplasm of uncertain behavior of cranial nerves
+- id: t_D43_4
+  type: terminal
+  code: D43.4
+  description: Neoplasm of uncertain behavior of spinal cord
+- id: t_D43_8
+  type: terminal
+  code: D43.8
+  description: Neoplasm of uncertain behavior of other specified parts of central nervous system
+- id: t_D43_9
+  type: terminal
+  code: D43.9
+  description: Neoplasm of uncertain behavior of central nervous system, unspecified

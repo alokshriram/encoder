@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K73
+  title: Chronic hepatitis, not elsewhere classified
+  description: Guided coding for chronic hepatitis, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K73
+nodes:
+- id: q_K73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: persistent hepatitis, not elsewhere classified
+    code: persistent_hepatitis_not_elsew
+    next: t_K73_0
+  - text: lobular hepatitis, not elsewhere classified
+    code: lobular_hepatitis_not_elsewher
+    next: t_K73_1
+  - text: active hepatitis, not elsewhere classified
+    code: active_hepatitis_not_elsewhere
+    next: t_K73_2
+  - text: Other chronic hepatitis, not elsewhere classified
+    code: other_chronic_hepatitis_not_el
+    next: t_K73_8
+  - text: unspecified
+    code: unspecified
+    next: t_K73_9
+- id: t_K73_0
+  type: terminal
+  code: K73.0
+  description: Chronic persistent hepatitis, not elsewhere classified
+- id: t_K73_1
+  type: terminal
+  code: K73.1
+  description: Chronic lobular hepatitis, not elsewhere classified
+- id: t_K73_2
+  type: terminal
+  code: K73.2
+  description: Chronic active hepatitis, not elsewhere classified
+- id: t_K73_8
+  type: terminal
+  code: K73.8
+  description: Other chronic hepatitis, not elsewhere classified
+- id: t_K73_9
+  type: terminal
+  code: K73.9
+  description: Chronic hepatitis, unspecified

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X78
+  title: Intentional self-harm by sharp object
+  description: Guided coding for intentional self-harm by sharp object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X78
+nodes:
+- id: q_X78
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: glass
+    code: glass
+    next: q_X78_0
+  - text: knife
+    code: knife
+    next: q_X78_1
+  - text: sword or dagger
+    code: sword_or_dagger
+    next: q_X78_2
+  - text: other sharp object
+    code: other_sharp_object
+    next: q_X78_8
+  - text: unspecified sharp object
+    code: unspecified_sharp_object
+    next: q_X78_9
+- id: q_X78_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X78_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X78_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X78_0XXS
+- id: q_X78_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X78_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X78_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X78_1XXS
+- id: q_X78_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X78_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X78_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X78_2XXS
+- id: q_X78_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X78_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X78_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X78_8XXS
+- id: q_X78_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X78_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X78_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X78_9XXS
+- id: t_X78_0XXA
+  type: terminal
+  code: X78.0XXA
+  description: Intentional self-harm by sharp glass, initial encounter
+- id: t_X78_0XXD
+  type: terminal
+  code: X78.0XXD
+  description: Intentional self-harm by sharp glass, subsequent encounter
+- id: t_X78_0XXS
+  type: terminal
+  code: X78.0XXS
+  description: Intentional self-harm by sharp glass, sequela
+- id: t_X78_1XXA
+  type: terminal
+  code: X78.1XXA
+  description: Intentional self-harm by knife, initial encounter
+- id: t_X78_1XXD
+  type: terminal
+  code: X78.1XXD
+  description: Intentional self-harm by knife, subsequent encounter
+- id: t_X78_1XXS
+  type: terminal
+  code: X78.1XXS
+  description: Intentional self-harm by knife, sequela
+- id: t_X78_2XXA
+  type: terminal
+  code: X78.2XXA
+  description: Intentional self-harm by sword or dagger, initial encounter
+- id: t_X78_2XXD
+  type: terminal
+  code: X78.2XXD
+  description: Intentional self-harm by sword or dagger, subsequent encounter
+- id: t_X78_2XXS
+  type: terminal
+  code: X78.2XXS
+  description: Intentional self-harm by sword or dagger, sequela
+- id: t_X78_8XXA
+  type: terminal
+  code: X78.8XXA
+  description: Intentional self-harm by other sharp object, initial encounter
+- id: t_X78_8XXD
+  type: terminal
+  code: X78.8XXD
+  description: Intentional self-harm by other sharp object, subsequent encounter
+- id: t_X78_8XXS
+  type: terminal
+  code: X78.8XXS
+  description: Intentional self-harm by other sharp object, sequela
+- id: t_X78_9XXA
+  type: terminal
+  code: X78.9XXA
+  description: Intentional self-harm by unspecified sharp object, initial encounter
+- id: t_X78_9XXD
+  type: terminal
+  code: X78.9XXD
+  description: Intentional self-harm by unspecified sharp object, subsequent encounter
+- id: t_X78_9XXS
+  type: terminal
+  code: X78.9XXS
+  description: Intentional self-harm by unspecified sharp object, sequela

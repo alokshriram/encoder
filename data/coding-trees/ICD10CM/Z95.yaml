@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z95
+  title: Presence of cardiac and vascular implants and grafts
+  description: Guided coding for presence of cardiac and vascular implants and grafts
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z95
+nodes:
+- id: q_Z95
+  type: question
+  question: 'Select the specific type of presence of cardiac and vascular implants and grafts:'
+  answers:
+  - text: pacemaker
+    code: pacemaker
+    next: t_Z95_0
+  - text: aortocoronary bypass graft
+    code: aortocoronary_bypass_graft
+    next: t_Z95_1
+  - text: prosthetic heart valve
+    code: prosthetic_heart_valve
+    next: t_Z95_2
+  - text: xenogenic heart valve
+    code: xenogenic_heart_valve
+    next: t_Z95_3
+  - text: other heart-valve replacement
+    code: other_heart_valve_replacement
+    next: t_Z95_4
+  - text: coronary angioplasty implant and graft
+    code: coronary_angioplasty_implant_a
+    next: t_Z95_5
+  - text: other cardiac and vascular implants and grafts
+    code: other_cardiac_and_vascular_imp
+    next: q_Z95_8
+  - text: implant and graft, unspecified
+    code: implant_and_graft_unspecified
+    next: t_Z95_9
+- id: q_Z95_81
+  type: question
+  question: 'Select the specific type of presence of other cardiac implants and grafts:'
+  answers:
+  - text: automatic (implantable) cardiac defibrillator
+    code: automatic_implantable_cardiac_
+    next: t_Z95_810
+  - text: heart assist device
+    code: heart_assist_device
+    next: t_Z95_811
+  - text: fully implantable artificial heart
+    code: fully_implantable_artificial_h
+    next: t_Z95_812
+  - text: Presence of other cardiac implants and grafts
+    code: presence_of_other_cardiac_impl
+    next: t_Z95_818
+- id: q_Z95_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Peripheral vascular angioplasty status with implants and grafts
+    code: peripheral_vascular_angioplast
+    next: t_Z95_820
+  - text: Presence of other vascular implants and grafts
+    code: presence_of_other_vascular_imp
+    next: t_Z95_828
+- id: q_Z95_8
+  type: question
+  question: 'Select the specific type of presence of other cardiac and vascular implants and grafts:'
+  answers:
+  - text: implants and grafts
+    code: implants_and_grafts
+    next: q_Z95_81
+  - text: vascular implants and grafts
+    code: vascular_implants_and_grafts
+    next: q_Z95_82
+- id: t_Z95_0
+  type: terminal
+  code: Z95.0
+  description: Presence of cardiac pacemaker
+- id: t_Z95_1
+  type: terminal
+  code: Z95.1
+  description: Presence of aortocoronary bypass graft
+- id: t_Z95_2
+  type: terminal
+  code: Z95.2
+  description: Presence of prosthetic heart valve
+- id: t_Z95_3
+  type: terminal
+  code: Z95.3
+  description: Presence of xenogenic heart valve
+- id: t_Z95_4
+  type: terminal
+  code: Z95.4
+  description: Presence of other heart-valve replacement
+- id: t_Z95_5
+  type: terminal
+  code: Z95.5
+  description: Presence of coronary angioplasty implant and graft
+- id: t_Z95_810
+  type: terminal
+  code: Z95.810
+  description: Presence of automatic (implantable) cardiac defibrillator
+- id: t_Z95_811
+  type: terminal
+  code: Z95.811
+  description: Presence of heart assist device
+- id: t_Z95_812
+  type: terminal
+  code: Z95.812
+  description: Presence of fully implantable artificial heart
+- id: t_Z95_818
+  type: terminal
+  code: Z95.818
+  description: Presence of other cardiac implants and grafts
+- id: t_Z95_820
+  type: terminal
+  code: Z95.820
+  description: Peripheral vascular angioplasty status with implants and grafts
+- id: t_Z95_828
+  type: terminal
+  code: Z95.828
+  description: Presence of other vascular implants and grafts
+- id: t_Z95_9
+  type: terminal
+  code: Z95.9
+  description: Presence of cardiac and vascular implant and graft, unspecified

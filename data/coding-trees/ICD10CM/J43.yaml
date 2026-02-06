@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J43
+  title: Emphysema
+  description: Guided coding for emphysema
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J43
+nodes:
+- id: q_J43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unilateral pulmonary emphysema [MacLeod's syndrome]
+    code: unilateral_pulmonary_emphysema
+    next: t_J43_0
+  - text: Panlobular emphysema
+    code: panlobular_emphysema
+    next: t_J43_1
+  - text: Centrilobular emphysema
+    code: centrilobular_emphysema
+    next: t_J43_2
+  - text: Other emphysema
+    code: other_emphysema
+    next: t_J43_8
+  - text: unspecified
+    code: unspecified
+    next: t_J43_9
+- id: t_J43_0
+  type: terminal
+  code: J43.0
+  description: Unilateral pulmonary emphysema [MacLeod's syndrome]
+- id: t_J43_1
+  type: terminal
+  code: J43.1
+  description: Panlobular emphysema
+- id: t_J43_2
+  type: terminal
+  code: J43.2
+  description: Centrilobular emphysema
+- id: t_J43_8
+  type: terminal
+  code: J43.8
+  description: Other emphysema
+- id: t_J43_9
+  type: terminal
+  code: J43.9
+  description: Emphysema, unspecified

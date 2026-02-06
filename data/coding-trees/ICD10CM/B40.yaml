@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B40
+  title: Blastomycosis
+  description: Guided coding for blastomycosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B40
+nodes:
+- id: q_B40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute pulmonary blastomycosis
+    code: acute_pulmonary_blastomycosis
+    next: t_B40_0
+  - text: Chronic pulmonary blastomycosis
+    code: chronic_pulmonary_blastomycosi
+    next: t_B40_1
+  - text: Pulmonary blastomycosis, unspecified
+    code: pulmonary_blastomycosis_unspec
+    next: t_B40_2
+  - text: Cutaneous blastomycosis
+    code: cutaneous_blastomycosis
+    next: t_B40_3
+  - text: Disseminated blastomycosis
+    code: disseminated_blastomycosis
+    next: t_B40_7
+  - text: Other forms of blastomycosis
+    code: other_forms_of_blastomycosis
+    next: q_B40_8
+  - text: unspecified
+    code: unspecified
+    next: t_B40_9
+- id: q_B40_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Blastomycotic meningoencephalitis
+    code: blastomycotic_meningoencephali
+    next: t_B40_81
+  - text: Other forms of blastomycosis
+    code: other_forms_of_blastomycosis
+    next: t_B40_89
+- id: t_B40_0
+  type: terminal
+  code: B40.0
+  description: Acute pulmonary blastomycosis
+- id: t_B40_1
+  type: terminal
+  code: B40.1
+  description: Chronic pulmonary blastomycosis
+- id: t_B40_2
+  type: terminal
+  code: B40.2
+  description: Pulmonary blastomycosis, unspecified
+- id: t_B40_3
+  type: terminal
+  code: B40.3
+  description: Cutaneous blastomycosis
+- id: t_B40_7
+  type: terminal
+  code: B40.7
+  description: Disseminated blastomycosis
+- id: t_B40_81
+  type: terminal
+  code: B40.81
+  description: Blastomycotic meningoencephalitis
+- id: t_B40_89
+  type: terminal
+  code: B40.89
+  description: Other forms of blastomycosis
+- id: t_B40_9
+  type: terminal
+  code: B40.9
+  description: Blastomycosis, unspecified

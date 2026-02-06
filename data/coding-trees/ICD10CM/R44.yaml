@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R44
+  title: Other symptoms and signs involving general sensations and perceptions
+  description: Guided coding for other symptoms and signs involving general sensations and perceptions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R44
+nodes:
+- id: q_R44
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Auditory hallucinations
+    code: auditory_hallucinations
+    next: t_R44_0
+  - text: Visual hallucinations
+    code: visual_hallucinations
+    next: t_R44_1
+  - text: hallucinations
+    code: hallucinations
+    next: t_R44_2
+  - text: Hallucinations, unspecified
+    code: hallucinations_unspecified
+    next: t_R44_3
+  - text: Other symptoms and signs involving general sensations and perceptions
+    code: other_symptoms_and_signs_invol
+    next: t_R44_8
+  - text: Unspecified symptoms and signs involving general sensations and perceptions
+    code: unspecified_symptoms_and_signs
+    next: t_R44_9
+- id: t_R44_0
+  type: terminal
+  code: R44.0
+  description: Auditory hallucinations
+- id: t_R44_1
+  type: terminal
+  code: R44.1
+  description: Visual hallucinations
+- id: t_R44_2
+  type: terminal
+  code: R44.2
+  description: Other hallucinations
+- id: t_R44_3
+  type: terminal
+  code: R44.3
+  description: Hallucinations, unspecified
+- id: t_R44_8
+  type: terminal
+  code: R44.8
+  description: Other symptoms and signs involving general sensations and perceptions
+- id: t_R44_9
+  type: terminal
+  code: R44.9
+  description: Unspecified symptoms and signs involving general sensations and perceptions

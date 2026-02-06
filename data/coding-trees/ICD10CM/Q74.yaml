@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q74
+  title: Other congenital malformations of limb(s)
+  description: Guided coding for other congenital malformations of limb(s)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q74
+nodes:
+- id: q_Q74
+  type: question
+  question: 'Select the specific type of other congenital malformations of limb(s):'
+  answers:
+  - text: upper limb(s), including shoulder girdle
+    code: upper_limb_s_including_shoulde
+    next: t_Q74_0
+  - text: Congenital malformation of knee
+    code: congenital_malformation_of_kne
+    next: t_Q74_1
+  - text: lower limb(s), including pelvic girdle
+    code: lower_limb_s_including_pelvic_
+    next: t_Q74_2
+  - text: Arthrogryposis multiplex congenita
+    code: arthrogryposis_multiplex_conge
+    next: t_Q74_3
+  - text: specified congenital malformations of limb(s)
+    code: specified_congenital_malformat
+    next: t_Q74_8
+  - text: Unspecified congenital malformation of limb(s)
+    code: unspecified_congenital_malform
+    next: t_Q74_9
+- id: t_Q74_0
+  type: terminal
+  code: Q74.0
+  description: Other congenital malformations of upper limb(s), including shoulder girdle
+- id: t_Q74_1
+  type: terminal
+  code: Q74.1
+  description: Congenital malformation of knee
+- id: t_Q74_2
+  type: terminal
+  code: Q74.2
+  description: Other congenital malformations of lower limb(s), including pelvic girdle
+- id: t_Q74_3
+  type: terminal
+  code: Q74.3
+  description: Arthrogryposis multiplex congenita
+- id: t_Q74_8
+  type: terminal
+  code: Q74.8
+  description: Other specified congenital malformations of limb(s)
+- id: t_Q74_9
+  type: terminal
+  code: Q74.9
+  description: Unspecified congenital malformation of limb(s)

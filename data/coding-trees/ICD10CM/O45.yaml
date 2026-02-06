@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O45
+  title: Premature separation of placenta [abruptio placentae]
+  description: Guided coding for premature separation of placenta [abruptio placentae]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O45
+nodes:
+- id: q_O45
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with coagulation defect
+    code: with_coagulation_defect
+    next: q_O45_0
+  - text: Other premature separation of placenta
+    code: other_premature_separation_of_
+    next: q_O45_8X
+  - text: placenta, unspecified
+    code: placenta_unspecified
+    next: q_O45_9
+- id: q_O45_00
+  type: question
+  question: 'Select the specific type of premature separation of placenta with coagulation defect, unspecified:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_001
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_002
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_003
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_009
+- id: q_O45_01
+  type: question
+  question: 'Select the specific type of premature separation of placenta with afibrinogenemia:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_019
+- id: q_O45_02
+  type: question
+  question: 'Select the specific type of premature separation of placenta with disseminated intravascular coagulation:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_021
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_022
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_023
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_029
+- id: q_O45_09
+  type: question
+  question: 'Select the specific type of premature separation of placenta with other coagulation defect:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_091
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_092
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_093
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_099
+- id: q_O45_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_O45_00
+  - text: afibrinogenemia
+    code: afibrinogenemia
+    next: q_O45_01
+  - text: disseminated intravascular coagulation
+    code: disseminated_intravascular_coa
+    next: q_O45_02
+  - text: other coagulation defect
+    code: other_coagulation_defect
+    next: q_O45_09
+- id: q_O45_8X
+  type: question
+  question: 'Select the specific type of other premature separation of placenta:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_8X1
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_8X2
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_8X3
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_8X9
+- id: q_O45_9
+  type: question
+  question: 'Select the specific type of premature separation of placenta, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O45_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O45_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O45_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O45_93
+- id: t_O45_001
+  type: terminal
+  code: O45.001
+  description: Premature separation of placenta with coagulation defect, unspecified, first trimester
+- id: t_O45_002
+  type: terminal
+  code: O45.002
+  description: Premature separation of placenta with coagulation defect, unspecified, second trimester
+- id: t_O45_003
+  type: terminal
+  code: O45.003
+  description: Premature separation of placenta with coagulation defect, unspecified, third trimester
+- id: t_O45_009
+  type: terminal
+  code: O45.009
+  description: Premature separation of placenta with coagulation defect, unspecified, unspecified trimester
+- id: t_O45_011
+  type: terminal
+  code: O45.011
+  description: Premature separation of placenta with afibrinogenemia, first trimester
+- id: t_O45_012
+  type: terminal
+  code: O45.012
+  description: Premature separation of placenta with afibrinogenemia, second trimester
+- id: t_O45_013
+  type: terminal
+  code: O45.013
+  description: Premature separation of placenta with afibrinogenemia, third trimester
+- id: t_O45_019
+  type: terminal
+  code: O45.019
+  description: Premature separation of placenta with afibrinogenemia, unspecified trimester
+- id: t_O45_021
+  type: terminal
+  code: O45.021
+  description: Premature separation of placenta with disseminated intravascular coagulation, first trimester
+- id: t_O45_022
+  type: terminal
+  code: O45.022
+  description: Premature separation of placenta with disseminated intravascular coagulation, second trimester
+- id: t_O45_023
+  type: terminal
+  code: O45.023
+  description: Premature separation of placenta with disseminated intravascular coagulation, third trimester
+- id: t_O45_029
+  type: terminal
+  code: O45.029
+  description: Premature separation of placenta with disseminated intravascular coagulation, unspecified trimester
+- id: t_O45_091
+  type: terminal
+  code: O45.091
+  description: Premature separation of placenta with other coagulation defect, first trimester
+- id: t_O45_092
+  type: terminal
+  code: O45.092
+  description: Premature separation of placenta with other coagulation defect, second trimester
+- id: t_O45_093
+  type: terminal
+  code: O45.093
+  description: Premature separation of placenta with other coagulation defect, third trimester
+- id: t_O45_099
+  type: terminal
+  code: O45.099
+  description: Premature separation of placenta with other coagulation defect, unspecified trimester
+- id: t_O45_8X1
+  type: terminal
+  code: O45.8X1
+  description: Other premature separation of placenta, first trimester
+- id: t_O45_8X2
+  type: terminal
+  code: O45.8X2
+  description: Other premature separation of placenta, second trimester
+- id: t_O45_8X3
+  type: terminal
+  code: O45.8X3
+  description: Other premature separation of placenta, third trimester
+- id: t_O45_8X9
+  type: terminal
+  code: O45.8X9
+  description: Other premature separation of placenta, unspecified trimester
+- id: t_O45_90
+  type: terminal
+  code: O45.90
+  description: Premature separation of placenta, unspecified, unspecified trimester
+- id: t_O45_91
+  type: terminal
+  code: O45.91
+  description: Premature separation of placenta, unspecified, first trimester
+- id: t_O45_92
+  type: terminal
+  code: O45.92
+  description: Premature separation of placenta, unspecified, second trimester
+- id: t_O45_93
+  type: terminal
+  code: O45.93
+  description: Premature separation of placenta, unspecified, third trimester

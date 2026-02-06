@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q96
+  title: Turner's syndrome
+  description: Guided coding for turner's syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q96
+nodes:
+- id: q_Q96
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Karyotype 45, X
+    code: karyotype_45_x
+    next: t_Q96_0
+  - text: Karyotype 46, X iso (Xq)
+    code: karyotype_46_x_iso_xq
+    next: t_Q96_1
+  - text: Karyotype 46, X with abnormal sex chromosome, except iso (Xq)
+    code: karyotype_46_x_with_abnormal_s
+    next: t_Q96_2
+  - text: Mosaicism, 45, X/46, XX or XY
+    code: mosaicism_45_x_46_xx_or_xy
+    next: t_Q96_3
+  - text: Mosaicism, 45, X/other cell line(s) with abnormal sex chromosome
+    code: mosaicism_45_x_other_cell_line
+    next: t_Q96_4
+  - text: Other variants of Turner's syndrome
+    code: other_variants_of_turner_s_syn
+    next: t_Q96_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q96_9
+- id: t_Q96_0
+  type: terminal
+  code: Q96.0
+  description: Karyotype 45, X
+- id: t_Q96_1
+  type: terminal
+  code: Q96.1
+  description: Karyotype 46, X iso (Xq)
+- id: t_Q96_2
+  type: terminal
+  code: Q96.2
+  description: Karyotype 46, X with abnormal sex chromosome, except iso (Xq)
+- id: t_Q96_3
+  type: terminal
+  code: Q96.3
+  description: Mosaicism, 45, X/46, XX or XY
+- id: t_Q96_4
+  type: terminal
+  code: Q96.4
+  description: Mosaicism, 45, X/other cell line(s) with abnormal sex chromosome
+- id: t_Q96_8
+  type: terminal
+  code: Q96.8
+  description: Other variants of Turner's syndrome
+- id: t_Q96_9
+  type: terminal
+  code: Q96.9
+  description: Turner's syndrome, unspecified

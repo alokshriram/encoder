@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J38
+  title: Diseases of vocal cords and larynx, not elsewhere classified
+  description: Guided coding for diseases of vocal cords and larynx, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J38
+nodes:
+- id: q_J38
+  type: question
+  question: 'Select the specific type of diseases of vocal cords and larynx, not elsewhere classified:'
+  answers:
+  - text: Paralysis of vocal cords and larynx
+    code: paralysis_of_vocal_cords_and_l
+    next: q_J38_0
+  - text: Polyp of vocal cord and larynx
+    code: polyp_of_vocal_cord_and_larynx
+    next: t_J38_1
+  - text: Nodules of vocal cords
+    code: nodules_of_vocal_cords
+    next: t_J38_2
+  - text: Other diseases of vocal cords
+    code: other_diseases_of_vocal_cords
+    next: t_J38_3
+  - text: Edema of larynx
+    code: edema_of_larynx
+    next: t_J38_4
+  - text: Laryngeal spasm
+    code: laryngeal_spasm
+    next: t_J38_5
+  - text: Stenosis of larynx
+    code: stenosis_of_larynx
+    next: t_J38_6
+  - text: Other diseases of larynx
+    code: other_diseases_of_larynx
+    next: t_J38_7
+- id: q_J38_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J38_00
+  - text: unilateral
+    code: unilateral
+    next: t_J38_01
+  - text: bilateral
+    code: bilateral
+    next: t_J38_02
+- id: t_J38_00
+  type: terminal
+  code: J38.00
+  description: Paralysis of vocal cords and larynx, unspecified
+- id: t_J38_01
+  type: terminal
+  code: J38.01
+  description: Paralysis of vocal cords and larynx, unilateral
+- id: t_J38_02
+  type: terminal
+  code: J38.02
+  description: Paralysis of vocal cords and larynx, bilateral
+- id: t_J38_1
+  type: terminal
+  code: J38.1
+  description: Polyp of vocal cord and larynx
+- id: t_J38_2
+  type: terminal
+  code: J38.2
+  description: Nodules of vocal cords
+- id: t_J38_3
+  type: terminal
+  code: J38.3
+  description: Other diseases of vocal cords
+- id: t_J38_4
+  type: terminal
+  code: J38.4
+  description: Edema of larynx
+- id: t_J38_5
+  type: terminal
+  code: J38.5
+  description: Laryngeal spasm
+- id: t_J38_6
+  type: terminal
+  code: J38.6
+  description: Stenosis of larynx
+- id: t_J38_7
+  type: terminal
+  code: J38.7
+  description: Other diseases of larynx

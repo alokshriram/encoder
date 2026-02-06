@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E07
+  title: Other disorders of thyroid
+  description: Guided coding for other disorders of thyroid
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E07
+nodes:
+- id: q_E07
+  type: question
+  question: 'Select the specific type of other disorders of thyroid:'
+  answers:
+  - text: Hypersecretion of calcitonin
+    code: hypersecretion_of_calcitonin
+    next: t_E07_0
+  - text: Dyshormogenetic goiter
+    code: dyshormogenetic_goiter
+    next: t_E07_1
+  - text: specified disorders of thyroid
+    code: specified_disorders_of_thyroid
+    next: q_E07_8
+  - text: Disorder of thyroid, unspecified
+    code: disorder_of_thyroid_unspecifie
+    next: t_E07_9
+- id: q_E07_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sick-euthyroid syndrome
+    code: sick_euthyroid_syndrome
+    next: t_E07_81
+  - text: Other specified disorders of thyroid
+    code: other_specified_disorders_of_t
+    next: t_E07_89
+- id: t_E07_0
+  type: terminal
+  code: E07.0
+  description: Hypersecretion of calcitonin
+- id: t_E07_1
+  type: terminal
+  code: E07.1
+  description: Dyshormogenetic goiter
+- id: t_E07_81
+  type: terminal
+  code: E07.81
+  description: Sick-euthyroid syndrome
+- id: t_E07_89
+  type: terminal
+  code: E07.89
+  description: Other specified disorders of thyroid
+- id: t_E07_9
+  type: terminal
+  code: E07.9
+  description: Disorder of thyroid, unspecified

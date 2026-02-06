@@ -1,0 +1,372 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F12
+  title: Cannabis related disorders
+  description: Guided coding for cannabis related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F12
+nodes:
+- id: q_F12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F12_1
+  - text: dependence
+    code: dependence
+    next: q_F12_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F12_9
+- id: q_F12_12
+  type: question
+  question: 'Select the specific type of cannabis abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_120
+  - text: delirium
+    code: delirium
+    next: t_F12_121
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F12_122
+  - text: unspecified
+    code: unspecified
+    next: t_F12_129
+- id: q_F12_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F12_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F12_151
+  - text: unspecified
+    code: unspecified
+    next: t_F12_159
+- id: q_F12_18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cannabis-induced anxiety disorder
+    code: cannabis_induced_anxiety_disor
+    next: t_F12_180
+  - text: Cannabis abuse with other cannabis-induced disorder
+    code: cannabis_abuse_with_other_cann
+    next: t_F12_188
+- id: q_F12_1
+  type: question
+  question: 'Select the specific type of cannabis abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_10
+  - text: in remission
+    code: in_remission
+    next: t_F12_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F12_12
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F12_13
+  - text: with psychotic disorder
+    code: with_psychotic_disorder
+    next: q_F12_15
+  - text: with other cannabis-induced disorder
+    code: with_other_cannabis_induced_di
+    next: q_F12_18
+  - text: with unspecified cannabis-induced disorder
+    code: with_unspecified_cannabis_indu
+    next: t_F12_19
+- id: q_F12_22
+  type: question
+  question: 'Select the specific type of cannabis dependence with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_220
+  - text: delirium
+    code: delirium
+    next: t_F12_221
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F12_222
+  - text: unspecified
+    code: unspecified
+    next: t_F12_229
+- id: q_F12_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F12_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F12_251
+  - text: unspecified
+    code: unspecified
+    next: t_F12_259
+- id: q_F12_28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cannabis-induced anxiety disorder
+    code: cannabis_induced_anxiety_disor
+    next: t_F12_280
+  - text: Cannabis dependence with other cannabis-induced disorder
+    code: cannabis_dependence_with_other
+    next: t_F12_288
+- id: q_F12_2
+  type: question
+  question: 'Select the specific type of cannabis dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_20
+  - text: in remission
+    code: in_remission
+    next: t_F12_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F12_22
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F12_23
+  - text: with psychotic disorder
+    code: with_psychotic_disorder
+    next: q_F12_25
+  - text: with other cannabis-induced disorder
+    code: with_other_cannabis_induced_di
+    next: q_F12_28
+  - text: with unspecified cannabis-induced disorder
+    code: with_unspecified_cannabis_indu
+    next: t_F12_29
+- id: q_F12_92
+  type: question
+  question: 'Select the specific type of cannabis use, unspecified with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_920
+  - text: delirium
+    code: delirium
+    next: t_F12_921
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F12_922
+  - text: unspecified
+    code: unspecified
+    next: t_F12_929
+- id: q_F12_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F12_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F12_951
+  - text: unspecified
+    code: unspecified
+    next: t_F12_959
+- id: q_F12_98
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: anxiety disorder
+    code: anxiety_disorder
+    next: t_F12_980
+  - text: Cannabis use, unspecified with other cannabis-induced disorder
+    code: cannabis_use_unspecified_with_
+    next: t_F12_988
+- id: q_F12_9
+  type: question
+  question: 'Select the specific type of cannabis use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F12_90
+  - text: in remission
+    code: in_remission
+    next: t_F12_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F12_92
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F12_93
+  - text: with psychotic disorder
+    code: with_psychotic_disorder
+    next: q_F12_95
+  - text: with other cannabis-induced disorder
+    code: with_other_cannabis_induced_di
+    next: q_F12_98
+  - text: with unspecified cannabis-induced disorder
+    code: with_unspecified_cannabis_indu
+    next: t_F12_99
+- id: t_F12_10
+  type: terminal
+  code: F12.10
+  description: Cannabis abuse, uncomplicated
+- id: t_F12_11
+  type: terminal
+  code: F12.11
+  description: Cannabis abuse, in remission
+- id: t_F12_120
+  type: terminal
+  code: F12.120
+  description: Cannabis abuse with intoxication, uncomplicated
+- id: t_F12_121
+  type: terminal
+  code: F12.121
+  description: Cannabis abuse with intoxication delirium
+- id: t_F12_122
+  type: terminal
+  code: F12.122
+  description: Cannabis abuse with intoxication with perceptual disturbance
+- id: t_F12_129
+  type: terminal
+  code: F12.129
+  description: Cannabis abuse with intoxication, unspecified
+- id: t_F12_13
+  type: terminal
+  code: F12.13
+  description: Cannabis abuse with withdrawal
+- id: t_F12_150
+  type: terminal
+  code: F12.150
+  description: Cannabis abuse with psychotic disorder with delusions
+- id: t_F12_151
+  type: terminal
+  code: F12.151
+  description: Cannabis abuse with psychotic disorder with hallucinations
+- id: t_F12_159
+  type: terminal
+  code: F12.159
+  description: Cannabis abuse with psychotic disorder, unspecified
+- id: t_F12_180
+  type: terminal
+  code: F12.180
+  description: Cannabis abuse with cannabis-induced anxiety disorder
+- id: t_F12_188
+  type: terminal
+  code: F12.188
+  description: Cannabis abuse with other cannabis-induced disorder
+- id: t_F12_19
+  type: terminal
+  code: F12.19
+  description: Cannabis abuse with unspecified cannabis-induced disorder
+- id: t_F12_20
+  type: terminal
+  code: F12.20
+  description: Cannabis dependence, uncomplicated
+- id: t_F12_21
+  type: terminal
+  code: F12.21
+  description: Cannabis dependence, in remission
+- id: t_F12_220
+  type: terminal
+  code: F12.220
+  description: Cannabis dependence with intoxication, uncomplicated
+- id: t_F12_221
+  type: terminal
+  code: F12.221
+  description: Cannabis dependence with intoxication delirium
+- id: t_F12_222
+  type: terminal
+  code: F12.222
+  description: Cannabis dependence with intoxication with perceptual disturbance
+- id: t_F12_229
+  type: terminal
+  code: F12.229
+  description: Cannabis dependence with intoxication, unspecified
+- id: t_F12_23
+  type: terminal
+  code: F12.23
+  description: Cannabis dependence with withdrawal
+- id: t_F12_250
+  type: terminal
+  code: F12.250
+  description: Cannabis dependence with psychotic disorder with delusions
+- id: t_F12_251
+  type: terminal
+  code: F12.251
+  description: Cannabis dependence with psychotic disorder with hallucinations
+- id: t_F12_259
+  type: terminal
+  code: F12.259
+  description: Cannabis dependence with psychotic disorder, unspecified
+- id: t_F12_280
+  type: terminal
+  code: F12.280
+  description: Cannabis dependence with cannabis-induced anxiety disorder
+- id: t_F12_288
+  type: terminal
+  code: F12.288
+  description: Cannabis dependence with other cannabis-induced disorder
+- id: t_F12_29
+  type: terminal
+  code: F12.29
+  description: Cannabis dependence with unspecified cannabis-induced disorder
+- id: t_F12_90
+  type: terminal
+  code: F12.90
+  description: Cannabis use, unspecified, uncomplicated
+- id: t_F12_91
+  type: terminal
+  code: F12.91
+  description: Cannabis use, unspecified, in remission
+- id: t_F12_920
+  type: terminal
+  code: F12.920
+  description: Cannabis use, unspecified with intoxication, uncomplicated
+- id: t_F12_921
+  type: terminal
+  code: F12.921
+  description: Cannabis use, unspecified with intoxication delirium
+- id: t_F12_922
+  type: terminal
+  code: F12.922
+  description: Cannabis use, unspecified with intoxication with perceptual disturbance
+- id: t_F12_929
+  type: terminal
+  code: F12.929
+  description: Cannabis use, unspecified with intoxication, unspecified
+- id: t_F12_93
+  type: terminal
+  code: F12.93
+  description: Cannabis use, unspecified with withdrawal
+- id: t_F12_950
+  type: terminal
+  code: F12.950
+  description: Cannabis use, unspecified with psychotic disorder with delusions
+- id: t_F12_951
+  type: terminal
+  code: F12.951
+  description: Cannabis use, unspecified with psychotic disorder with hallucinations
+- id: t_F12_959
+  type: terminal
+  code: F12.959
+  description: Cannabis use, unspecified with psychotic disorder, unspecified
+- id: t_F12_980
+  type: terminal
+  code: F12.980
+  description: Cannabis use, unspecified with anxiety disorder
+- id: t_F12_988
+  type: terminal
+  code: F12.988
+  description: Cannabis use, unspecified with other cannabis-induced disorder
+- id: t_F12_99
+  type: terminal
+  code: F12.99
+  description: Cannabis use, unspecified with unspecified cannabis-induced disorder

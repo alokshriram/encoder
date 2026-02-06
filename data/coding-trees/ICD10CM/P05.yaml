@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P05
+  title: Disorders of newborn related to slow fetal growth and fetal malnutrition
+  description: Guided coding for disorders of newborn related to slow fetal growth and fetal malnutrition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P05
+nodes:
+- id: q_P05
+  type: question
+  question: 'Select the specific type of disorders of newborn related to slow fetal growth and fetal malnutrition:'
+  answers:
+  - text: Newborn light for gestational age
+    code: newborn_light_for_gestational_
+    next: q_P05_0
+  - text: Newborn small for gestational age
+    code: newborn_small_for_gestational_
+    next: q_P05_1
+  - text: Newborn affected by fetal (intrauterine) malnutrition not light or small for gestational age
+    code: newborn_affected_by_fetal_intr
+    next: t_P05_2
+  - text: Newborn affected by slow intrauterine growth, unspecified
+    code: newborn_affected_by_slow_intra
+    next: t_P05_9
+- id: q_P05_0
+  type: question
+  question: 'Select the specific type of newborn light for gestational age:'
+  answers:
+  - text: unspecified weight
+    code: unspecified_weight
+    next: t_P05_00
+  - text: less than 500 grams
+    code: less_than_500_grams
+    next: t_P05_01
+  - text: 500-749 grams
+    code: 500_749_grams
+    next: t_P05_02
+  - text: 750-999 grams
+    code: 750_999_grams
+    next: t_P05_03
+  - text: 1000-1249 grams
+    code: 1000_1249_grams
+    next: t_P05_04
+  - text: 1250-1499 grams
+    code: 1250_1499_grams
+    next: t_P05_05
+  - text: 1500-1749 grams
+    code: 1500_1749_grams
+    next: t_P05_06
+  - text: 1750-1999 grams
+    code: 1750_1999_grams
+    next: t_P05_07
+  - text: 2000-2499 grams
+    code: 2000_2499_grams
+    next: t_P05_08
+  - text: 2500 grams and over
+    code: 2500_grams_and_over
+    next: t_P05_09
+- id: q_P05_1
+  type: question
+  question: 'Select the specific type of newborn small for gestational age:'
+  answers:
+  - text: unspecified weight
+    code: unspecified_weight
+    next: t_P05_10
+  - text: less than 500 grams
+    code: less_than_500_grams
+    next: t_P05_11
+  - text: 500-749 grams
+    code: 500_749_grams
+    next: t_P05_12
+  - text: 750-999 grams
+    code: 750_999_grams
+    next: t_P05_13
+  - text: 1000-1249 grams
+    code: 1000_1249_grams
+    next: t_P05_14
+  - text: 1250-1499 grams
+    code: 1250_1499_grams
+    next: t_P05_15
+  - text: 1500-1749 grams
+    code: 1500_1749_grams
+    next: t_P05_16
+  - text: 1750-1999 grams
+    code: 1750_1999_grams
+    next: t_P05_17
+  - text: 2000-2499 grams
+    code: 2000_2499_grams
+    next: t_P05_18
+  - text: other
+    code: other
+    next: t_P05_19
+- id: t_P05_00
+  type: terminal
+  code: P05.00
+  description: Newborn light for gestational age, unspecified weight
+- id: t_P05_01
+  type: terminal
+  code: P05.01
+  description: Newborn light for gestational age, less than 500 grams
+- id: t_P05_02
+  type: terminal
+  code: P05.02
+  description: Newborn light for gestational age, 500-749 grams
+- id: t_P05_03
+  type: terminal
+  code: P05.03
+  description: Newborn light for gestational age, 750-999 grams
+- id: t_P05_04
+  type: terminal
+  code: P05.04
+  description: Newborn light for gestational age, 1000-1249 grams
+- id: t_P05_05
+  type: terminal
+  code: P05.05
+  description: Newborn light for gestational age, 1250-1499 grams
+- id: t_P05_06
+  type: terminal
+  code: P05.06
+  description: Newborn light for gestational age, 1500-1749 grams
+- id: t_P05_07
+  type: terminal
+  code: P05.07
+  description: Newborn light for gestational age, 1750-1999 grams
+- id: t_P05_08
+  type: terminal
+  code: P05.08
+  description: Newborn light for gestational age, 2000-2499 grams
+- id: t_P05_09
+  type: terminal
+  code: P05.09
+  description: Newborn light for gestational age, 2500 grams and over
+- id: t_P05_10
+  type: terminal
+  code: P05.10
+  description: Newborn small for gestational age, unspecified weight
+- id: t_P05_11
+  type: terminal
+  code: P05.11
+  description: Newborn small for gestational age, less than 500 grams
+- id: t_P05_12
+  type: terminal
+  code: P05.12
+  description: Newborn small for gestational age, 500-749 grams
+- id: t_P05_13
+  type: terminal
+  code: P05.13
+  description: Newborn small for gestational age, 750-999 grams
+- id: t_P05_14
+  type: terminal
+  code: P05.14
+  description: Newborn small for gestational age, 1000-1249 grams
+- id: t_P05_15
+  type: terminal
+  code: P05.15
+  description: Newborn small for gestational age, 1250-1499 grams
+- id: t_P05_16
+  type: terminal
+  code: P05.16
+  description: Newborn small for gestational age, 1500-1749 grams
+- id: t_P05_17
+  type: terminal
+  code: P05.17
+  description: Newborn small for gestational age, 1750-1999 grams
+- id: t_P05_18
+  type: terminal
+  code: P05.18
+  description: Newborn small for gestational age, 2000-2499 grams
+- id: t_P05_19
+  type: terminal
+  code: P05.19
+  description: Newborn small for gestational age, other
+- id: t_P05_2
+  type: terminal
+  code: P05.2
+  description: Newborn affected by fetal (intrauterine) malnutrition not light or small for gestational age
+- id: t_P05_9
+  type: terminal
+  code: P05.9
+  description: Newborn affected by slow intrauterine growth, unspecified

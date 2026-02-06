@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B69
+  title: Cysticercosis
+  description: Guided coding for cysticercosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B69
+nodes:
+- id: q_B69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of central nervous system
+    code: of_central_nervous_system
+    next: t_B69_0
+  - text: of eye
+    code: of_eye
+    next: t_B69_1
+  - text: of other sites
+    code: of_other_sites
+    next: q_B69_8
+  - text: unspecified
+    code: unspecified
+    next: t_B69_9
+- id: q_B69_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Myositis in cysticercosis
+    code: myositis_in_cysticercosis
+    next: t_B69_81
+  - text: Cysticercosis of other sites
+    code: cysticercosis_of_other_sites
+    next: t_B69_89
+- id: t_B69_0
+  type: terminal
+  code: B69.0
+  description: Cysticercosis of central nervous system
+- id: t_B69_1
+  type: terminal
+  code: B69.1
+  description: Cysticercosis of eye
+- id: t_B69_81
+  type: terminal
+  code: B69.81
+  description: Myositis in cysticercosis
+- id: t_B69_89
+  type: terminal
+  code: B69.89
+  description: Cysticercosis of other sites
+- id: t_B69_9
+  type: terminal
+  code: B69.9
+  description: Cysticercosis, unspecified

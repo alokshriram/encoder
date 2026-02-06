@@ -1,0 +1,867 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E08
+  title: Diabetes mellitus due to underlying condition
+  description: Guided coding for diabetes mellitus due to underlying condition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E08
+nodes:
+- id: q_E08
+  type: question
+  question: 'Select the specific type of diabetes mellitus due to underlying condition:'
+  answers:
+  - text: with hyperosmolarity
+    code: with_hyperosmolarity
+    next: q_E08_0
+  - text: with ketoacidosis
+    code: with_ketoacidosis
+    next: q_E08_1
+  - text: with kidney complications
+    code: with_kidney_complications
+    next: q_E08_2
+  - text: with ophthalmic complications
+    code: with_ophthalmic_complications
+    next: q_E08_3
+  - text: with neurological complications
+    code: with_neurological_complication
+    next: q_E08_4
+  - text: with circulatory complications
+    code: with_circulatory_complications
+    next: q_E08_5
+  - text: with other specified complications
+    code: with_other_specified_complicat
+    next: q_E08_6
+  - text: with unspecified complications
+    code: with_unspecified_complications
+    next: t_E08_8
+  - text: without complications
+    code: without_complications
+    next: t_E08_9
+- id: q_E08_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+    code: without_nonketotic_hyperglycem
+    next: t_E08_00
+  - text: with coma
+    code: with_coma
+    next: t_E08_01
+- id: q_E08_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_E08_10
+  - text: with coma
+    code: with_coma
+    next: t_E08_11
+- id: q_E08_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: diabetic nephropathy
+    code: diabetic_nephropathy
+    next: t_E08_21
+  - text: diabetic chronic kidney disease
+    code: diabetic_chronic_kidney_diseas
+    next: t_E08_22
+  - text: other diabetic kidney complication
+    code: other_diabetic_kidney_complica
+    next: t_E08_29
+- id: q_E08_31
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_E08_311
+  - text: without macular edema
+    code: without_macular_edema
+    next: t_E08_319
+- id: q_E08_321
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3211
+  - text: left eye
+    code: left_eye
+    next: t_E08_3212
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3219
+- id: q_E08_329
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3291
+  - text: left eye
+    code: left_eye
+    next: t_E08_3292
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3293
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3299
+- id: q_E08_32
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E08_321
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E08_329
+- id: q_E08_331
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3311
+  - text: left eye
+    code: left_eye
+    next: t_E08_3312
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3313
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3319
+- id: q_E08_339
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3391
+  - text: left eye
+    code: left_eye
+    next: t_E08_3392
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3393
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3399
+- id: q_E08_33
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E08_331
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E08_339
+- id: q_E08_341
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3411
+  - text: left eye
+    code: left_eye
+    next: t_E08_3412
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3413
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3419
+- id: q_E08_349
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3491
+  - text: left eye
+    code: left_eye
+    next: t_E08_3492
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3493
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3499
+- id: q_E08_34
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E08_341
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E08_349
+- id: q_E08_351
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3511
+  - text: left eye
+    code: left_eye
+    next: t_E08_3512
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3513
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3519
+- id: q_E08_352
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3521
+  - text: left eye
+    code: left_eye
+    next: t_E08_3522
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3523
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3529
+- id: q_E08_353
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3531
+  - text: left eye
+    code: left_eye
+    next: t_E08_3532
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3533
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3539
+- id: q_E08_354
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3541
+  - text: left eye
+    code: left_eye
+    next: t_E08_3542
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3543
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3549
+- id: q_E08_355
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3551
+  - text: left eye
+    code: left_eye
+    next: t_E08_3552
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3553
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3559
+- id: q_E08_359
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_3591
+  - text: left eye
+    code: left_eye
+    next: t_E08_3592
+  - text: bilateral
+    code: bilateral
+    next: t_E08_3593
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_3599
+- id: q_E08_35
+  type: question
+  question: 'Select the specific type of diabetes mellitus due to underlying condition with proliferative diabetic retinopathy:'
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E08_351
+  - text: with traction retinal detachment involving the macula
+    code: with_traction_retinal_detachme
+    next: q_E08_352
+  - text: with traction retinal detachment not involving the macula
+    code: with_traction_retinal_detachme_2
+    next: q_E08_353
+  - text: with combined traction retinal detachment and rhegmatogenous retinal detachment
+    code: with_combined_traction_retinal
+    next: q_E08_354
+  - text: stable proliferative diabetic retinopathy
+    code: stable_proliferative_diabetic_
+    next: q_E08_355
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E08_359
+- id: q_E08_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E08_37X1
+  - text: left eye
+    code: left_eye
+    next: t_E08_37X2
+  - text: bilateral
+    code: bilateral
+    next: t_E08_37X3
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E08_37X9
+- id: q_E08_3
+  type: question
+  question: 'Select the specific type of diabetes mellitus due to underlying condition with ophthalmic complications:'
+  answers:
+  - text: unspecified diabetic retinopathy
+    code: unspecified_diabetic_retinopat
+    next: q_E08_31
+  - text: mild nonproliferative diabetic retinopathy
+    code: mild_nonproliferative_diabetic
+    next: q_E08_32
+  - text: moderate nonproliferative diabetic retinopathy
+    code: moderate_nonproliferative_diab
+    next: q_E08_33
+  - text: severe nonproliferative diabetic retinopathy
+    code: severe_nonproliferative_diabet
+    next: q_E08_34
+  - text: proliferative diabetic retinopathy
+    code: proliferative_diabetic_retinop
+    next: q_E08_35
+  - text: diabetic cataract
+    code: diabetic_cataract
+    next: t_E08_36
+  - text: diabetic macular edema, resolved following treatment
+    code: diabetic_macular_edema_resolve
+    next: q_E08_37
+  - text: other diabetic ophthalmic complication
+    code: other_diabetic_ophthalmic_comp
+    next: t_E08_39
+- id: q_E08_4
+  type: question
+  question: 'Select the specific type of diabetes mellitus due to underlying condition with neurological complications:'
+  answers:
+  - text: diabetic neuropathy, unspecified
+    code: diabetic_neuropathy_unspecifie
+    next: t_E08_40
+  - text: diabetic mononeuropathy
+    code: diabetic_mononeuropathy
+    next: t_E08_41
+  - text: diabetic polyneuropathy
+    code: diabetic_polyneuropathy
+    next: t_E08_42
+  - text: diabetic autonomic (poly)neuropathy
+    code: diabetic_autonomic_poly_neurop
+    next: t_E08_43
+  - text: diabetic amyotrophy
+    code: diabetic_amyotrophy
+    next: t_E08_44
+  - text: other diabetic neurological complication
+    code: other_diabetic_neurological_co
+    next: t_E08_49
+- id: q_E08_5
+  type: question
+  question: Are complications present?
+  answers:
+  - text: diabetic peripheral angiopathy without gangrene
+    code: diabetic_peripheral_angiopathy
+    next: t_E08_51
+  - text: diabetic peripheral angiopathy with gangrene
+    code: diabetic_peripheral_angiopathy_2
+    next: t_E08_52
+  - text: other circulatory complications
+    code: other_circulatory_complication
+    next: t_E08_59
+- id: q_E08_61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: neuropathic arthropathy
+    code: neuropathic_arthropathy
+    next: t_E08_610
+  - text: other diabetic arthropathy
+    code: other_diabetic_arthropathy
+    next: t_E08_618
+- id: q_E08_62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diabetic dermatitis
+    code: diabetic_dermatitis
+    next: t_E08_620
+  - text: foot ulcer
+    code: foot_ulcer
+    next: t_E08_621
+  - text: other skin ulcer
+    code: other_skin_ulcer
+    next: t_E08_622
+  - text: other skin complications
+    code: other_skin_complications
+    next: t_E08_628
+- id: q_E08_63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: periodontal disease
+    code: periodontal_disease
+    next: t_E08_630
+  - text: other oral complications
+    code: other_oral_complications
+    next: t_E08_638
+- id: q_E08_64
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with coma
+    code: with_coma
+    next: t_E08_641
+  - text: without coma
+    code: without_coma
+    next: t_E08_649
+- id: q_E08_6
+  type: question
+  question: 'Select the specific type of diabetes mellitus due to underlying condition with other specified complications:'
+  answers:
+  - text: diabetic arthropathy
+    code: diabetic_arthropathy
+    next: q_E08_61
+  - text: skin complications
+    code: skin_complications
+    next: q_E08_62
+  - text: oral complications
+    code: oral_complications
+    next: q_E08_63
+  - text: hypoglycemia
+    code: hypoglycemia
+    next: q_E08_64
+  - text: hyperglycemia
+    code: hyperglycemia
+    next: t_E08_65
+  - text: complication
+    code: complication
+    next: t_E08_69
+- id: t_E08_00
+  type: terminal
+  code: E08.00
+  description: Diabetes mellitus due to underlying condition with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar
+    coma (NKHHC)
+- id: t_E08_01
+  type: terminal
+  code: E08.01
+  description: Diabetes mellitus due to underlying condition with hyperosmolarity with coma
+- id: t_E08_10
+  type: terminal
+  code: E08.10
+  description: Diabetes mellitus due to underlying condition with ketoacidosis without coma
+- id: t_E08_11
+  type: terminal
+  code: E08.11
+  description: Diabetes mellitus due to underlying condition with ketoacidosis with coma
+- id: t_E08_21
+  type: terminal
+  code: E08.21
+  description: Diabetes mellitus due to underlying condition with diabetic nephropathy
+- id: t_E08_22
+  type: terminal
+  code: E08.22
+  description: Diabetes mellitus due to underlying condition with diabetic chronic kidney disease
+- id: t_E08_29
+  type: terminal
+  code: E08.29
+  description: Diabetes mellitus due to underlying condition with other diabetic kidney complication
+- id: t_E08_311
+  type: terminal
+  code: E08.311
+  description: Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy with macular edema
+- id: t_E08_319
+  type: terminal
+  code: E08.319
+  description: Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy without macular edema
+- id: t_E08_3211
+  type: terminal
+  code: E08.3211
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular
+    edema, right eye
+- id: t_E08_3212
+  type: terminal
+  code: E08.3212
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular
+    edema, left eye
+- id: t_E08_3213
+  type: terminal
+  code: E08.3213
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular
+    edema, bilateral
+- id: t_E08_3219
+  type: terminal
+  code: E08.3219
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular
+    edema, unspecified eye
+- id: t_E08_3291
+  type: terminal
+  code: E08.3291
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular
+    edema, right eye
+- id: t_E08_3292
+  type: terminal
+  code: E08.3292
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular
+    edema, left eye
+- id: t_E08_3293
+  type: terminal
+  code: E08.3293
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular
+    edema, bilateral
+- id: t_E08_3299
+  type: terminal
+  code: E08.3299
+  description: Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular
+    edema, unspecified eye
+- id: t_E08_3311
+  type: terminal
+  code: E08.3311
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular
+    edema, right eye
+- id: t_E08_3312
+  type: terminal
+  code: E08.3312
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular
+    edema, left eye
+- id: t_E08_3313
+  type: terminal
+  code: E08.3313
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular
+    edema, bilateral
+- id: t_E08_3319
+  type: terminal
+  code: E08.3319
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular
+    edema, unspecified eye
+- id: t_E08_3391
+  type: terminal
+  code: E08.3391
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular
+    edema, right eye
+- id: t_E08_3392
+  type: terminal
+  code: E08.3392
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular
+    edema, left eye
+- id: t_E08_3393
+  type: terminal
+  code: E08.3393
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular
+    edema, bilateral
+- id: t_E08_3399
+  type: terminal
+  code: E08.3399
+  description: Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular
+    edema, unspecified eye
+- id: t_E08_3411
+  type: terminal
+  code: E08.3411
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular
+    edema, right eye
+- id: t_E08_3412
+  type: terminal
+  code: E08.3412
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular
+    edema, left eye
+- id: t_E08_3413
+  type: terminal
+  code: E08.3413
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular
+    edema, bilateral
+- id: t_E08_3419
+  type: terminal
+  code: E08.3419
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular
+    edema, unspecified eye
+- id: t_E08_3491
+  type: terminal
+  code: E08.3491
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular
+    edema, right eye
+- id: t_E08_3492
+  type: terminal
+  code: E08.3492
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular
+    edema, left eye
+- id: t_E08_3493
+  type: terminal
+  code: E08.3493
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular
+    edema, bilateral
+- id: t_E08_3499
+  type: terminal
+  code: E08.3499
+  description: Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular
+    edema, unspecified eye
+- id: t_E08_3511
+  type: terminal
+  code: E08.3511
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, right
+    eye
+- id: t_E08_3512
+  type: terminal
+  code: E08.3512
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, left
+    eye
+- id: t_E08_3513
+  type: terminal
+  code: E08.3513
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E08_3519
+  type: terminal
+  code: E08.3519
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, unspecified
+    eye
+- id: t_E08_3521
+  type: terminal
+  code: E08.3521
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment involving the macula, right eye
+- id: t_E08_3522
+  type: terminal
+  code: E08.3522
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment involving the macula, left eye
+- id: t_E08_3523
+  type: terminal
+  code: E08.3523
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment involving the macula, bilateral
+- id: t_E08_3529
+  type: terminal
+  code: E08.3529
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment involving the macula, unspecified eye
+- id: t_E08_3531
+  type: terminal
+  code: E08.3531
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment not involving the macula, right eye
+- id: t_E08_3532
+  type: terminal
+  code: E08.3532
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment not involving the macula, left eye
+- id: t_E08_3533
+  type: terminal
+  code: E08.3533
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment not involving the macula, bilateral
+- id: t_E08_3539
+  type: terminal
+  code: E08.3539
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal
+    detachment not involving the macula, unspecified eye
+- id: t_E08_3541
+  type: terminal
+  code: E08.3541
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction
+    retinal detachment and rhegmatogenous retinal detachment, right eye
+- id: t_E08_3542
+  type: terminal
+  code: E08.3542
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction
+    retinal detachment and rhegmatogenous retinal detachment, left eye
+- id: t_E08_3543
+  type: terminal
+  code: E08.3543
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction
+    retinal detachment and rhegmatogenous retinal detachment, bilateral
+- id: t_E08_3549
+  type: terminal
+  code: E08.3549
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction
+    retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+- id: t_E08_3551
+  type: terminal
+  code: E08.3551
+  description: Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, right eye
+- id: t_E08_3552
+  type: terminal
+  code: E08.3552
+  description: Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, left eye
+- id: t_E08_3553
+  type: terminal
+  code: E08.3553
+  description: Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, bilateral
+- id: t_E08_3559
+  type: terminal
+  code: E08.3559
+  description: Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, unspecified eye
+- id: t_E08_3591
+  type: terminal
+  code: E08.3591
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema,
+    right eye
+- id: t_E08_3592
+  type: terminal
+  code: E08.3592
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema,
+    left eye
+- id: t_E08_3593
+  type: terminal
+  code: E08.3593
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema,
+    bilateral
+- id: t_E08_3599
+  type: terminal
+  code: E08.3599
+  description: Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema,
+    unspecified eye
+- id: t_E08_36
+  type: terminal
+  code: E08.36
+  description: Diabetes mellitus due to underlying condition with diabetic cataract
+- id: t_E08_37X1
+  type: terminal
+  code: E08.37X1
+  description: Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, right
+    eye
+- id: t_E08_37X2
+  type: terminal
+  code: E08.37X2
+  description: Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, left
+    eye
+- id: t_E08_37X3
+  type: terminal
+  code: E08.37X3
+  description: Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, bilateral
+- id: t_E08_37X9
+  type: terminal
+  code: E08.37X9
+  description: Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, unspecified
+    eye
+- id: t_E08_39
+  type: terminal
+  code: E08.39
+  description: Diabetes mellitus due to underlying condition with other diabetic ophthalmic complication
+- id: t_E08_40
+  type: terminal
+  code: E08.40
+  description: Diabetes mellitus due to underlying condition with diabetic neuropathy, unspecified
+- id: t_E08_41
+  type: terminal
+  code: E08.41
+  description: Diabetes mellitus due to underlying condition with diabetic mononeuropathy
+- id: t_E08_42
+  type: terminal
+  code: E08.42
+  description: Diabetes mellitus due to underlying condition with diabetic polyneuropathy
+- id: t_E08_43
+  type: terminal
+  code: E08.43
+  description: Diabetes mellitus due to underlying condition with diabetic autonomic (poly)neuropathy
+- id: t_E08_44
+  type: terminal
+  code: E08.44
+  description: Diabetes mellitus due to underlying condition with diabetic amyotrophy
+- id: t_E08_49
+  type: terminal
+  code: E08.49
+  description: Diabetes mellitus due to underlying condition with other diabetic neurological complication
+- id: t_E08_51
+  type: terminal
+  code: E08.51
+  description: Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy without gangrene
+- id: t_E08_52
+  type: terminal
+  code: E08.52
+  description: Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy with gangrene
+- id: t_E08_59
+  type: terminal
+  code: E08.59
+  description: Diabetes mellitus due to underlying condition with other circulatory complications
+- id: t_E08_610
+  type: terminal
+  code: E08.610
+  description: Diabetes mellitus due to underlying condition with diabetic neuropathic arthropathy
+- id: t_E08_618
+  type: terminal
+  code: E08.618
+  description: Diabetes mellitus due to underlying condition with other diabetic arthropathy
+- id: t_E08_620
+  type: terminal
+  code: E08.620
+  description: Diabetes mellitus due to underlying condition with diabetic dermatitis
+- id: t_E08_621
+  type: terminal
+  code: E08.621
+  description: Diabetes mellitus due to underlying condition with foot ulcer
+- id: t_E08_622
+  type: terminal
+  code: E08.622
+  description: Diabetes mellitus due to underlying condition with other skin ulcer
+- id: t_E08_628
+  type: terminal
+  code: E08.628
+  description: Diabetes mellitus due to underlying condition with other skin complications
+- id: t_E08_630
+  type: terminal
+  code: E08.630
+  description: Diabetes mellitus due to underlying condition with periodontal disease
+- id: t_E08_638
+  type: terminal
+  code: E08.638
+  description: Diabetes mellitus due to underlying condition with other oral complications
+- id: t_E08_641
+  type: terminal
+  code: E08.641
+  description: Diabetes mellitus due to underlying condition with hypoglycemia with coma
+- id: t_E08_649
+  type: terminal
+  code: E08.649
+  description: Diabetes mellitus due to underlying condition with hypoglycemia without coma
+- id: t_E08_65
+  type: terminal
+  code: E08.65
+  description: Diabetes mellitus due to underlying condition with hyperglycemia
+- id: t_E08_69
+  type: terminal
+  code: E08.69
+  description: Diabetes mellitus due to underlying condition with other specified complication
+- id: t_E08_8
+  type: terminal
+  code: E08.8
+  description: Diabetes mellitus due to underlying condition with unspecified complications
+- id: t_E08_9
+  type: terminal
+  code: E08.9
+  description: Diabetes mellitus due to underlying condition without complications

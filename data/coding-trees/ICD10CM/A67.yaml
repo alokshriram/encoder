@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A67
+  title: Pinta [carate]
+  description: Guided coding for pinta [carate]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A67
+nodes:
+- id: q_A67
+  type: question
+  question: 'Select the specific type of pinta [carate]:'
+  answers:
+  - text: Primary lesions of pinta
+    code: primary_lesions_of_pinta
+    next: t_A67_0
+  - text: Intermediate lesions of pinta
+    code: intermediate_lesions_of_pinta
+    next: t_A67_1
+  - text: Late lesions of pinta
+    code: late_lesions_of_pinta
+    next: t_A67_2
+  - text: Mixed lesions of pinta
+    code: mixed_lesions_of_pinta
+    next: t_A67_3
+  - text: Pinta, unspecified
+    code: pinta_unspecified
+    next: t_A67_9
+- id: t_A67_0
+  type: terminal
+  code: A67.0
+  description: Primary lesions of pinta
+- id: t_A67_1
+  type: terminal
+  code: A67.1
+  description: Intermediate lesions of pinta
+- id: t_A67_2
+  type: terminal
+  code: A67.2
+  description: Late lesions of pinta
+- id: t_A67_3
+  type: terminal
+  code: A67.3
+  description: Mixed lesions of pinta
+- id: t_A67_9
+  type: terminal
+  code: A67.9
+  description: Pinta, unspecified

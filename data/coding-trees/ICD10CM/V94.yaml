@@ -1,0 +1,414 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V94
+  title: Other and unspecified water transport accidents
+  description: Guided coding for other and unspecified water transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V94
+nodes:
+- id: q_V94
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hitting object or bottom of body of water due to fall from watercraft
+    code: hitting_object_or_bottom_of_bo
+    next: q_V94_0
+  - text: Bather struck by watercraft
+    code: bather_struck_by_watercraft
+    next: q_V94_1
+  - text: Rider of nonpowered watercraft struck by other watercraft
+    code: rider_of_nonpowered_watercraft
+    next: q_V94_2
+  - text: Injury to rider of (inflatable) watercraft being pulled behind other watercraft
+    code: injury_to_rider_of_inflatable_
+    next: q_V94_3
+  - text: Injury to barefoot water-skier
+    code: injury_to_barefoot_water_skier
+    next: q_V94_4
+  - text: water transport accident
+    code: water_transport_accident
+    next: q_V94_8
+  - text: Unspecified water transport accident
+    code: unspecified_water_transport_ac
+    next: q_V94_9
+- id: q_V94_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V94_0XXS
+- id: q_V94_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_11XD
+  - text: sequela
+    code: sequela
+    next: t_V94_11XS
+- id: q_V94_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_12XD
+  - text: sequela
+    code: sequela
+    next: t_V94_12XS
+- id: q_V94_1
+  type: question
+  question: 'Select the specific type of bather struck by watercraft:'
+  answers:
+  - text: powered watercraft
+    code: powered_watercraft
+    next: q_V94_11
+  - text: nonpowered watercraft
+    code: nonpowered_watercraft
+    next: q_V94_12
+- id: q_V94_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_21XD
+  - text: sequela
+    code: sequela
+    next: t_V94_21XS
+- id: q_V94_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_22XD
+  - text: sequela
+    code: sequela
+    next: t_V94_22XS
+- id: q_V94_2
+  type: question
+  question: 'Select the specific type of rider of nonpowered watercraft struck by other watercraft:'
+  answers:
+  - text: nonpowered watercraft
+    code: nonpowered_watercraft
+    next: q_V94_21
+  - text: powered watercraft
+    code: powered_watercraft
+    next: q_V94_22
+- id: q_V94_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_31XD
+  - text: sequela
+    code: sequela
+    next: t_V94_31XS
+- id: q_V94_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_32XD
+  - text: sequela
+    code: sequela
+    next: t_V94_32XS
+- id: q_V94_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: recreational watercraft being pulled behind other watercraft
+    code: recreational_watercraft_being_
+    next: q_V94_31
+  - text: non-recreational watercraft being pulled behind other watercraft
+    code: non_recreational_watercraft_be
+    next: q_V94_32
+- id: q_V94_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V94_4XXS
+- id: q_V94_810
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_810A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_810D
+  - text: sequela
+    code: sequela
+    next: t_V94_810S
+- id: q_V94_811
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_811A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_811D
+  - text: sequela
+    code: sequela
+    next: t_V94_811S
+- id: q_V94_818
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_818A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_818D
+  - text: sequela
+    code: sequela
+    next: t_V94_818S
+- id: q_V94_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Civilian watercraft involved in water transport accident with military watercraft
+    code: civilian_watercraft_involved_i
+    next: q_V94_810
+  - text: Civilian in water injured by military watercraft
+    code: civilian_in_water_injured_by_m
+    next: q_V94_811
+  - text: Other water transport accident involving military watercraft
+    code: other_water_transport_accident
+    next: q_V94_818
+- id: q_V94_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_89XD
+  - text: sequela
+    code: sequela
+    next: t_V94_89XS
+- id: q_V94_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Water transport accident involving military watercraft
+    code: water_transport_accident_invol
+    next: q_V94_81
+  - text: Other water transport accident
+    code: other_water_transport_accident
+    next: q_V94_89
+- id: q_V94_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V94_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V94_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V94_9XXS
+- id: t_V94_0XXA
+  type: terminal
+  code: V94.0XXA
+  description: Hitting object or bottom of body of water due to fall from watercraft, initial encounter
+- id: t_V94_0XXD
+  type: terminal
+  code: V94.0XXD
+  description: Hitting object or bottom of body of water due to fall from watercraft, subsequent encounter
+- id: t_V94_0XXS
+  type: terminal
+  code: V94.0XXS
+  description: Hitting object or bottom of body of water due to fall from watercraft, sequela
+- id: t_V94_11XA
+  type: terminal
+  code: V94.11XA
+  description: Bather struck by powered watercraft, initial encounter
+- id: t_V94_11XD
+  type: terminal
+  code: V94.11XD
+  description: Bather struck by powered watercraft, subsequent encounter
+- id: t_V94_11XS
+  type: terminal
+  code: V94.11XS
+  description: Bather struck by powered watercraft, sequela
+- id: t_V94_12XA
+  type: terminal
+  code: V94.12XA
+  description: Bather struck by nonpowered watercraft, initial encounter
+- id: t_V94_12XD
+  type: terminal
+  code: V94.12XD
+  description: Bather struck by nonpowered watercraft, subsequent encounter
+- id: t_V94_12XS
+  type: terminal
+  code: V94.12XS
+  description: Bather struck by nonpowered watercraft, sequela
+- id: t_V94_21XA
+  type: terminal
+  code: V94.21XA
+  description: Rider of nonpowered watercraft struck by other nonpowered watercraft, initial encounter
+- id: t_V94_21XD
+  type: terminal
+  code: V94.21XD
+  description: Rider of nonpowered watercraft struck by other nonpowered watercraft, subsequent encounter
+- id: t_V94_21XS
+  type: terminal
+  code: V94.21XS
+  description: Rider of nonpowered watercraft struck by other nonpowered watercraft, sequela
+- id: t_V94_22XA
+  type: terminal
+  code: V94.22XA
+  description: Rider of nonpowered watercraft struck by powered watercraft, initial encounter
+- id: t_V94_22XD
+  type: terminal
+  code: V94.22XD
+  description: Rider of nonpowered watercraft struck by powered watercraft, subsequent encounter
+- id: t_V94_22XS
+  type: terminal
+  code: V94.22XS
+  description: Rider of nonpowered watercraft struck by powered watercraft, sequela
+- id: t_V94_31XA
+  type: terminal
+  code: V94.31XA
+  description: Injury to rider of (inflatable) recreational watercraft being pulled behind other watercraft, initial encounter
+- id: t_V94_31XD
+  type: terminal
+  code: V94.31XD
+  description: Injury to rider of (inflatable) recreational watercraft being pulled behind other watercraft, subsequent encounter
+- id: t_V94_31XS
+  type: terminal
+  code: V94.31XS
+  description: Injury to rider of (inflatable) recreational watercraft being pulled behind other watercraft, sequela
+- id: t_V94_32XA
+  type: terminal
+  code: V94.32XA
+  description: Injury to rider of non-recreational watercraft being pulled behind other watercraft, initial encounter
+- id: t_V94_32XD
+  type: terminal
+  code: V94.32XD
+  description: Injury to rider of non-recreational watercraft being pulled behind other watercraft, subsequent encounter
+- id: t_V94_32XS
+  type: terminal
+  code: V94.32XS
+  description: Injury to rider of non-recreational watercraft being pulled behind other watercraft, sequela
+- id: t_V94_4XXA
+  type: terminal
+  code: V94.4XXA
+  description: Injury to barefoot water-skier, initial encounter
+- id: t_V94_4XXD
+  type: terminal
+  code: V94.4XXD
+  description: Injury to barefoot water-skier, subsequent encounter
+- id: t_V94_4XXS
+  type: terminal
+  code: V94.4XXS
+  description: Injury to barefoot water-skier, sequela
+- id: t_V94_810A
+  type: terminal
+  code: V94.810A
+  description: Civilian watercraft involved in water transport accident with military watercraft, initial encounter
+- id: t_V94_810D
+  type: terminal
+  code: V94.810D
+  description: Civilian watercraft involved in water transport accident with military watercraft, subsequent encounter
+- id: t_V94_810S
+  type: terminal
+  code: V94.810S
+  description: Civilian watercraft involved in water transport accident with military watercraft, sequela
+- id: t_V94_811A
+  type: terminal
+  code: V94.811A
+  description: Civilian in water injured by military watercraft, initial encounter
+- id: t_V94_811D
+  type: terminal
+  code: V94.811D
+  description: Civilian in water injured by military watercraft, subsequent encounter
+- id: t_V94_811S
+  type: terminal
+  code: V94.811S
+  description: Civilian in water injured by military watercraft, sequela
+- id: t_V94_818A
+  type: terminal
+  code: V94.818A
+  description: Other water transport accident involving military watercraft, initial encounter
+- id: t_V94_818D
+  type: terminal
+  code: V94.818D
+  description: Other water transport accident involving military watercraft, subsequent encounter
+- id: t_V94_818S
+  type: terminal
+  code: V94.818S
+  description: Other water transport accident involving military watercraft, sequela
+- id: t_V94_89XA
+  type: terminal
+  code: V94.89XA
+  description: Other water transport accident, initial encounter
+- id: t_V94_89XD
+  type: terminal
+  code: V94.89XD
+  description: Other water transport accident, subsequent encounter
+- id: t_V94_89XS
+  type: terminal
+  code: V94.89XS
+  description: Other water transport accident, sequela
+- id: t_V94_9XXA
+  type: terminal
+  code: V94.9XXA
+  description: Unspecified water transport accident, initial encounter
+- id: t_V94_9XXD
+  type: terminal
+  code: V94.9XXD
+  description: Unspecified water transport accident, subsequent encounter
+- id: t_V94_9XXS
+  type: terminal
+  code: V94.9XXS
+  description: Unspecified water transport accident, sequela

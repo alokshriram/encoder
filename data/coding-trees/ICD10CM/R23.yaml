@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R23
+  title: Other skin changes
+  description: Guided coding for other skin changes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R23
+nodes:
+- id: q_R23
+  type: question
+  question: 'Select the specific type of other skin changes:'
+  answers:
+  - text: Cyanosis
+    code: cyanosis
+    next: t_R23_0
+  - text: Pallor
+    code: pallor
+    next: t_R23_1
+  - text: Flushing
+    code: flushing
+    next: t_R23_2
+  - text: Spontaneous ecchymoses
+    code: spontaneous_ecchymoses
+    next: t_R23_3
+  - text: Changes in skin texture
+    code: changes_in_skin_texture
+    next: t_R23_4
+  - text: Other skin changes
+    code: other_skin_changes
+    next: t_R23_8
+  - text: Unspecified skin changes
+    code: unspecified_skin_changes
+    next: t_R23_9
+- id: t_R23_0
+  type: terminal
+  code: R23.0
+  description: Cyanosis
+- id: t_R23_1
+  type: terminal
+  code: R23.1
+  description: Pallor
+- id: t_R23_2
+  type: terminal
+  code: R23.2
+  description: Flushing
+- id: t_R23_3
+  type: terminal
+  code: R23.3
+  description: Spontaneous ecchymoses
+- id: t_R23_4
+  type: terminal
+  code: R23.4
+  description: Changes in skin texture
+- id: t_R23_8
+  type: terminal
+  code: R23.8
+  description: Other skin changes
+- id: t_R23_9
+  type: terminal
+  code: R23.9
+  description: Unspecified skin changes

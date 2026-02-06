@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B38
+  title: Coccidioidomycosis
+  description: Guided coding for coccidioidomycosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B38
+nodes:
+- id: q_B38
+  type: question
+  question: 'Select the specific type of coccidioidomycosis:'
+  answers:
+  - text: Acute pulmonary coccidioidomycosis
+    code: acute_pulmonary_coccidioidomyc
+    next: t_B38_0
+  - text: Chronic pulmonary coccidioidomycosis
+    code: chronic_pulmonary_coccidioidom
+    next: t_B38_1
+  - text: Pulmonary coccidioidomycosis, unspecified
+    code: pulmonary_coccidioidomycosis_u
+    next: t_B38_2
+  - text: Cutaneous coccidioidomycosis
+    code: cutaneous_coccidioidomycosis
+    next: t_B38_3
+  - text: meningitis
+    code: meningitis
+    next: t_B38_4
+  - text: Disseminated coccidioidomycosis
+    code: disseminated_coccidioidomycosi
+    next: t_B38_7
+  - text: Other forms of coccidioidomycosis
+    code: other_forms_of_coccidioidomyco
+    next: q_B38_8
+  - text: unspecified
+    code: unspecified
+    next: t_B38_9
+- id: q_B38_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Prostatic coccidioidomycosis
+    code: prostatic_coccidioidomycosis
+    next: t_B38_81
+  - text: Other forms of coccidioidomycosis
+    code: other_forms_of_coccidioidomyco
+    next: t_B38_89
+- id: t_B38_0
+  type: terminal
+  code: B38.0
+  description: Acute pulmonary coccidioidomycosis
+- id: t_B38_1
+  type: terminal
+  code: B38.1
+  description: Chronic pulmonary coccidioidomycosis
+- id: t_B38_2
+  type: terminal
+  code: B38.2
+  description: Pulmonary coccidioidomycosis, unspecified
+- id: t_B38_3
+  type: terminal
+  code: B38.3
+  description: Cutaneous coccidioidomycosis
+- id: t_B38_4
+  type: terminal
+  code: B38.4
+  description: Coccidioidomycosis meningitis
+- id: t_B38_7
+  type: terminal
+  code: B38.7
+  description: Disseminated coccidioidomycosis
+- id: t_B38_81
+  type: terminal
+  code: B38.81
+  description: Prostatic coccidioidomycosis
+- id: t_B38_89
+  type: terminal
+  code: B38.89
+  description: Other forms of coccidioidomycosis
+- id: t_B38_9
+  type: terminal
+  code: B38.9
+  description: Coccidioidomycosis, unspecified

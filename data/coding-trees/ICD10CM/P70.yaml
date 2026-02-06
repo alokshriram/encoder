@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P70
+  title: Transitory disorders of carbohydrate metabolism specific to newborn
+  description: Guided coding for transitory disorders of carbohydrate metabolism specific to newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P70
+nodes:
+- id: q_P70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Syndrome of infant of mother with gestational diabetes
+    code: syndrome_of_infant_of_mother_w
+    next: t_P70_0
+  - text: Syndrome of infant of a diabetic mother
+    code: syndrome_of_infant_of_a_diabet
+    next: t_P70_1
+  - text: Neonatal diabetes mellitus
+    code: neonatal_diabetes_mellitus
+    next: t_P70_2
+  - text: Iatrogenic neonatal hypoglycemia
+    code: iatrogenic_neonatal_hypoglycem
+    next: t_P70_3
+  - text: Other neonatal hypoglycemia
+    code: other_neonatal_hypoglycemia
+    next: t_P70_4
+  - text: Other transitory disorders of carbohydrate metabolism of newborn
+    code: other_transitory_disorders_of_
+    next: t_P70_8
+  - text: disorder of carbohydrate metabolism of newborn, unspecified
+    code: disorder_of_carbohydrate_metab
+    next: t_P70_9
+- id: t_P70_0
+  type: terminal
+  code: P70.0
+  description: Syndrome of infant of mother with gestational diabetes
+- id: t_P70_1
+  type: terminal
+  code: P70.1
+  description: Syndrome of infant of a diabetic mother
+- id: t_P70_2
+  type: terminal
+  code: P70.2
+  description: Neonatal diabetes mellitus
+- id: t_P70_3
+  type: terminal
+  code: P70.3
+  description: Iatrogenic neonatal hypoglycemia
+- id: t_P70_4
+  type: terminal
+  code: P70.4
+  description: Other neonatal hypoglycemia
+- id: t_P70_8
+  type: terminal
+  code: P70.8
+  description: Other transitory disorders of carbohydrate metabolism of newborn
+- id: t_P70_9
+  type: terminal
+  code: P70.9
+  description: Transitory disorder of carbohydrate metabolism of newborn, unspecified

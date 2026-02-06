@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E67
+  title: Other hyperalimentation
+  description: Guided coding for other hyperalimentation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E67
+nodes:
+- id: q_E67
+  type: question
+  question: 'Select the specific type of other hyperalimentation:'
+  answers:
+  - text: Hypervitaminosis A
+    code: hypervitaminosis_a
+    next: t_E67_0
+  - text: Hypercarotenemia
+    code: hypercarotenemia
+    next: t_E67_1
+  - text: Megavitamin-B6 syndrome
+    code: megavitamin_b6_syndrome
+    next: t_E67_2
+  - text: Hypervitaminosis D
+    code: hypervitaminosis_d
+    next: t_E67_3
+  - text: specified hyperalimentation
+    code: specified_hyperalimentation
+    next: t_E67_8
+- id: t_E67_0
+  type: terminal
+  code: E67.0
+  description: Hypervitaminosis A
+- id: t_E67_1
+  type: terminal
+  code: E67.1
+  description: Hypercarotenemia
+- id: t_E67_2
+  type: terminal
+  code: E67.2
+  description: Megavitamin-B6 syndrome
+- id: t_E67_3
+  type: terminal
+  code: E67.3
+  description: Hypervitaminosis D
+- id: t_E67_8
+  type: terminal
+  code: E67.8
+  description: Other specified hyperalimentation

@@ -1,0 +1,603 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O09
+  title: Supervision of high risk pregnancy
+  description: Guided coding for supervision of high risk pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O09
+nodes:
+- id: q_O09
+  type: question
+  question: 'Select the specific type of supervision of high risk pregnancy:'
+  answers:
+  - text: pregnancy with history of infertility
+    code: pregnancy_with_history_of_infe
+    next: q_O09_0
+  - text: pregnancy with history of ectopic pregnancy
+    code: pregnancy_with_history_of_ecto
+    next: q_O09_1
+  - text: pregnancy with other poor reproductive or obstetric history
+    code: pregnancy_with_other_poor_repr
+    next: q_O09_2
+  - text: pregnancy with insufficient antenatal care
+    code: pregnancy_with_insufficient_an
+    next: q_O09_3
+  - text: pregnancy with grand multiparity
+    code: pregnancy_with_grand_multipari
+    next: q_O09_4
+  - text: elderly primigravida and multigravida
+    code: elderly_primigravida_and_multi
+    next: q_O09_5
+  - text: young primigravida and multigravida
+    code: young_primigravida_and_multigr
+    next: q_O09_6
+  - text: due to social problems
+    code: due_to_social_problems
+    next: q_O09_7
+  - text: other high risk pregnancies
+    code: other_high_risk_pregnancies
+    next: q_O09_8
+  - text: unspecified
+    code: unspecified
+    next: q_O09_9
+  - text: pregnancy with history of molar pregnancy
+    code: pregnancy_with_history_of_mola
+    next: q_O09_A
+- id: q_O09_0
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with history of infertility:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_00
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_01
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_03
+- id: q_O09_1
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with history of ectopic pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_13
+- id: q_O09_21
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with history of pre-term labor:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_213
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_219
+- id: q_O09_29
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with other poor reproductive or obstetric history:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_291
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_292
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_293
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_299
+- id: q_O09_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: history of pre-term labor
+    code: history_of_pre_term_labor
+    next: q_O09_21
+  - text: Supervision of pregnancy with other poor reproductive or obstetric history
+    code: supervision_of_pregnancy_with_
+    next: q_O09_29
+- id: q_O09_3
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with insufficient antenatal care:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_30
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_31
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_32
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_33
+- id: q_O09_4
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with grand multiparity:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_40
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_41
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_42
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_43
+- id: q_O09_51
+  type: question
+  question: 'Select the specific type of supervision of elderly primigravida:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_511
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_512
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_513
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_519
+- id: q_O09_52
+  type: question
+  question: 'Select the specific type of supervision of elderly multigravida:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_521
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_522
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_523
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_529
+- id: q_O09_5
+  type: question
+  question: 'Select the specific type of supervision of elderly primigravida and multigravida:'
+  answers:
+  - text: Supervision of elderly primigravida
+    code: supervision_of_elderly_primigr
+    next: q_O09_51
+  - text: multigravida
+    code: multigravida
+    next: q_O09_52
+- id: q_O09_61
+  type: question
+  question: 'Select the specific type of supervision of young primigravida:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_611
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_612
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_613
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_619
+- id: q_O09_62
+  type: question
+  question: 'Select the specific type of supervision of young multigravida:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_621
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_622
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_623
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_629
+- id: q_O09_6
+  type: question
+  question: 'Select the specific type of supervision of young primigravida and multigravida:'
+  answers:
+  - text: Supervision of young primigravida
+    code: supervision_of_young_primigrav
+    next: q_O09_61
+  - text: multigravida
+    code: multigravida
+    next: q_O09_62
+- id: q_O09_7
+  type: question
+  question: 'Select the specific type of supervision of high risk pregnancy due to social problems:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_70
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_71
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_72
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_73
+- id: q_O09_81
+  type: question
+  question: 'Select the specific type of supervision of pregnancy resulting from assisted reproductive technology:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_811
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_812
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_813
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_819
+- id: q_O09_82
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with history of in utero procedure during previous pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_821
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_822
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_823
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_829
+- id: q_O09_89
+  type: question
+  question: 'Select the specific type of supervision of other high risk pregnancies:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_891
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_892
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_893
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_899
+- id: q_O09_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pregnancy resulting from assisted reproductive technology
+    code: pregnancy_resulting_from_assis
+    next: q_O09_81
+  - text: pregnancy with history of in utero procedure during previous pregnancy
+    code: pregnancy_with_history_of_in_u
+    next: q_O09_82
+  - text: Supervision of other high risk pregnancies
+    code: supervision_of_other_high_risk
+    next: q_O09_89
+- id: q_O09_9
+  type: question
+  question: 'Select the specific type of supervision of high risk pregnancy, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_93
+- id: q_O09_A
+  type: question
+  question: 'Select the specific type of supervision of pregnancy with history of molar pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O09_A0
+  - text: first trimester
+    code: first_trimester
+    next: t_O09_A1
+  - text: second trimester
+    code: second_trimester
+    next: t_O09_A2
+  - text: third trimester
+    code: third_trimester
+    next: t_O09_A3
+- id: t_O09_00
+  type: terminal
+  code: O09.00
+  description: Supervision of pregnancy with history of infertility, unspecified trimester
+- id: t_O09_01
+  type: terminal
+  code: O09.01
+  description: Supervision of pregnancy with history of infertility, first trimester
+- id: t_O09_02
+  type: terminal
+  code: O09.02
+  description: Supervision of pregnancy with history of infertility, second trimester
+- id: t_O09_03
+  type: terminal
+  code: O09.03
+  description: Supervision of pregnancy with history of infertility, third trimester
+- id: t_O09_10
+  type: terminal
+  code: O09.10
+  description: Supervision of pregnancy with history of ectopic pregnancy, unspecified trimester
+- id: t_O09_11
+  type: terminal
+  code: O09.11
+  description: Supervision of pregnancy with history of ectopic pregnancy, first trimester
+- id: t_O09_12
+  type: terminal
+  code: O09.12
+  description: Supervision of pregnancy with history of ectopic pregnancy, second trimester
+- id: t_O09_13
+  type: terminal
+  code: O09.13
+  description: Supervision of pregnancy with history of ectopic pregnancy, third trimester
+- id: t_O09_211
+  type: terminal
+  code: O09.211
+  description: Supervision of pregnancy with history of pre-term labor, first trimester
+- id: t_O09_212
+  type: terminal
+  code: O09.212
+  description: Supervision of pregnancy with history of pre-term labor, second trimester
+- id: t_O09_213
+  type: terminal
+  code: O09.213
+  description: Supervision of pregnancy with history of pre-term labor, third trimester
+- id: t_O09_219
+  type: terminal
+  code: O09.219
+  description: Supervision of pregnancy with history of pre-term labor, unspecified trimester
+- id: t_O09_291
+  type: terminal
+  code: O09.291
+  description: Supervision of pregnancy with other poor reproductive or obstetric history, first trimester
+- id: t_O09_292
+  type: terminal
+  code: O09.292
+  description: Supervision of pregnancy with other poor reproductive or obstetric history, second trimester
+- id: t_O09_293
+  type: terminal
+  code: O09.293
+  description: Supervision of pregnancy with other poor reproductive or obstetric history, third trimester
+- id: t_O09_299
+  type: terminal
+  code: O09.299
+  description: Supervision of pregnancy with other poor reproductive or obstetric history, unspecified trimester
+- id: t_O09_30
+  type: terminal
+  code: O09.30
+  description: Supervision of pregnancy with insufficient antenatal care, unspecified trimester
+- id: t_O09_31
+  type: terminal
+  code: O09.31
+  description: Supervision of pregnancy with insufficient antenatal care, first trimester
+- id: t_O09_32
+  type: terminal
+  code: O09.32
+  description: Supervision of pregnancy with insufficient antenatal care, second trimester
+- id: t_O09_33
+  type: terminal
+  code: O09.33
+  description: Supervision of pregnancy with insufficient antenatal care, third trimester
+- id: t_O09_40
+  type: terminal
+  code: O09.40
+  description: Supervision of pregnancy with grand multiparity, unspecified trimester
+- id: t_O09_41
+  type: terminal
+  code: O09.41
+  description: Supervision of pregnancy with grand multiparity, first trimester
+- id: t_O09_42
+  type: terminal
+  code: O09.42
+  description: Supervision of pregnancy with grand multiparity, second trimester
+- id: t_O09_43
+  type: terminal
+  code: O09.43
+  description: Supervision of pregnancy with grand multiparity, third trimester
+- id: t_O09_511
+  type: terminal
+  code: O09.511
+  description: Supervision of elderly primigravida, first trimester
+- id: t_O09_512
+  type: terminal
+  code: O09.512
+  description: Supervision of elderly primigravida, second trimester
+- id: t_O09_513
+  type: terminal
+  code: O09.513
+  description: Supervision of elderly primigravida, third trimester
+- id: t_O09_519
+  type: terminal
+  code: O09.519
+  description: Supervision of elderly primigravida, unspecified trimester
+- id: t_O09_521
+  type: terminal
+  code: O09.521
+  description: Supervision of elderly multigravida, first trimester
+- id: t_O09_522
+  type: terminal
+  code: O09.522
+  description: Supervision of elderly multigravida, second trimester
+- id: t_O09_523
+  type: terminal
+  code: O09.523
+  description: Supervision of elderly multigravida, third trimester
+- id: t_O09_529
+  type: terminal
+  code: O09.529
+  description: Supervision of elderly multigravida, unspecified trimester
+- id: t_O09_611
+  type: terminal
+  code: O09.611
+  description: Supervision of young primigravida, first trimester
+- id: t_O09_612
+  type: terminal
+  code: O09.612
+  description: Supervision of young primigravida, second trimester
+- id: t_O09_613
+  type: terminal
+  code: O09.613
+  description: Supervision of young primigravida, third trimester
+- id: t_O09_619
+  type: terminal
+  code: O09.619
+  description: Supervision of young primigravida, unspecified trimester
+- id: t_O09_621
+  type: terminal
+  code: O09.621
+  description: Supervision of young multigravida, first trimester
+- id: t_O09_622
+  type: terminal
+  code: O09.622
+  description: Supervision of young multigravida, second trimester
+- id: t_O09_623
+  type: terminal
+  code: O09.623
+  description: Supervision of young multigravida, third trimester
+- id: t_O09_629
+  type: terminal
+  code: O09.629
+  description: Supervision of young multigravida, unspecified trimester
+- id: t_O09_70
+  type: terminal
+  code: O09.70
+  description: Supervision of high risk pregnancy due to social problems, unspecified trimester
+- id: t_O09_71
+  type: terminal
+  code: O09.71
+  description: Supervision of high risk pregnancy due to social problems, first trimester
+- id: t_O09_72
+  type: terminal
+  code: O09.72
+  description: Supervision of high risk pregnancy due to social problems, second trimester
+- id: t_O09_73
+  type: terminal
+  code: O09.73
+  description: Supervision of high risk pregnancy due to social problems, third trimester
+- id: t_O09_811
+  type: terminal
+  code: O09.811
+  description: Supervision of pregnancy resulting from assisted reproductive technology, first trimester
+- id: t_O09_812
+  type: terminal
+  code: O09.812
+  description: Supervision of pregnancy resulting from assisted reproductive technology, second trimester
+- id: t_O09_813
+  type: terminal
+  code: O09.813
+  description: Supervision of pregnancy resulting from assisted reproductive technology, third trimester
+- id: t_O09_819
+  type: terminal
+  code: O09.819
+  description: Supervision of pregnancy resulting from assisted reproductive technology, unspecified trimester
+- id: t_O09_821
+  type: terminal
+  code: O09.821
+  description: Supervision of pregnancy with history of in utero procedure during previous pregnancy, first trimester
+- id: t_O09_822
+  type: terminal
+  code: O09.822
+  description: Supervision of pregnancy with history of in utero procedure during previous pregnancy, second trimester
+- id: t_O09_823
+  type: terminal
+  code: O09.823
+  description: Supervision of pregnancy with history of in utero procedure during previous pregnancy, third trimester
+- id: t_O09_829
+  type: terminal
+  code: O09.829
+  description: Supervision of pregnancy with history of in utero procedure during previous pregnancy, unspecified trimester
+- id: t_O09_891
+  type: terminal
+  code: O09.891
+  description: Supervision of other high risk pregnancies, first trimester
+- id: t_O09_892
+  type: terminal
+  code: O09.892
+  description: Supervision of other high risk pregnancies, second trimester
+- id: t_O09_893
+  type: terminal
+  code: O09.893
+  description: Supervision of other high risk pregnancies, third trimester
+- id: t_O09_899
+  type: terminal
+  code: O09.899
+  description: Supervision of other high risk pregnancies, unspecified trimester
+- id: t_O09_90
+  type: terminal
+  code: O09.90
+  description: Supervision of high risk pregnancy, unspecified, unspecified trimester
+- id: t_O09_91
+  type: terminal
+  code: O09.91
+  description: Supervision of high risk pregnancy, unspecified, first trimester
+- id: t_O09_92
+  type: terminal
+  code: O09.92
+  description: Supervision of high risk pregnancy, unspecified, second trimester
+- id: t_O09_93
+  type: terminal
+  code: O09.93
+  description: Supervision of high risk pregnancy, unspecified, third trimester
+- id: t_O09_A0
+  type: terminal
+  code: O09.A0
+  description: Supervision of pregnancy with history of molar pregnancy, unspecified trimester
+- id: t_O09_A1
+  type: terminal
+  code: O09.A1
+  description: Supervision of pregnancy with history of molar pregnancy, first trimester
+- id: t_O09_A2
+  type: terminal
+  code: O09.A2
+  description: Supervision of pregnancy with history of molar pregnancy, second trimester
+- id: t_O09_A3
+  type: terminal
+  code: O09.A3
+  description: Supervision of pregnancy with history of molar pregnancy, third trimester

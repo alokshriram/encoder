@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z93
+  title: Artificial opening status
+  description: Guided coding for artificial opening status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z93
+nodes:
+- id: q_Z93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Tracheostomy status
+    code: tracheostomy_status
+    next: t_Z93_0
+  - text: Gastrostomy status
+    code: gastrostomy_status
+    next: t_Z93_1
+  - text: Ileostomy status
+    code: ileostomy_status
+    next: t_Z93_2
+  - text: Colostomy status
+    code: colostomy_status
+    next: t_Z93_3
+  - text: Other artificial openings of gastrointestinal tract status
+    code: other_artificial_openings_of_g
+    next: t_Z93_4
+  - text: Cystostomy status
+    code: cystostomy_status
+    next: q_Z93_5
+  - text: Other artificial openings of urinary tract status
+    code: other_artificial_openings_of_u
+    next: t_Z93_6
+  - text: Other artificial opening status
+    code: other_artificial_opening_statu
+    next: t_Z93_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z93_9
+- id: q_Z93_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified cystostomy status
+    code: unspecified_cystostomy_status
+    next: t_Z93_50
+  - text: Cutaneous-vesicostomy status
+    code: cutaneous_vesicostomy_status
+    next: t_Z93_51
+  - text: Appendico-vesicostomy status
+    code: appendico_vesicostomy_status
+    next: t_Z93_52
+  - text: Other cystostomy status
+    code: other_cystostomy_status
+    next: t_Z93_59
+- id: t_Z93_0
+  type: terminal
+  code: Z93.0
+  description: Tracheostomy status
+- id: t_Z93_1
+  type: terminal
+  code: Z93.1
+  description: Gastrostomy status
+- id: t_Z93_2
+  type: terminal
+  code: Z93.2
+  description: Ileostomy status
+- id: t_Z93_3
+  type: terminal
+  code: Z93.3
+  description: Colostomy status
+- id: t_Z93_4
+  type: terminal
+  code: Z93.4
+  description: Other artificial openings of gastrointestinal tract status
+- id: t_Z93_50
+  type: terminal
+  code: Z93.50
+  description: Unspecified cystostomy status
+- id: t_Z93_51
+  type: terminal
+  code: Z93.51
+  description: Cutaneous-vesicostomy status
+- id: t_Z93_52
+  type: terminal
+  code: Z93.52
+  description: Appendico-vesicostomy status
+- id: t_Z93_59
+  type: terminal
+  code: Z93.59
+  description: Other cystostomy status
+- id: t_Z93_6
+  type: terminal
+  code: Z93.6
+  description: Other artificial openings of urinary tract status
+- id: t_Z93_8
+  type: terminal
+  code: Z93.8
+  description: Other artificial opening status
+- id: t_Z93_9
+  type: terminal
+  code: Z93.9
+  description: Artificial opening status, unspecified

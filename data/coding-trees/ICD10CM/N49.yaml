@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N49
+  title: Inflammatory disorders of male genital organs, not elsewhere classified
+  description: Guided coding for inflammatory disorders of male genital organs, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N49
+nodes:
+- id: q_N49
+  type: question
+  question: 'Select the specific type of inflammatory disorders of male genital organs, not elsewhere classified:'
+  answers:
+  - text: seminal vesicle
+    code: seminal_vesicle
+    next: t_N49_0
+  - text: spermatic cord, tunica vaginalis and vas deferens
+    code: spermatic_cord_tunica_vaginali
+    next: t_N49_1
+  - text: scrotum
+    code: scrotum
+    next: t_N49_2
+  - text: Fournier gangrene
+    code: fournier_gangrene
+    next: t_N49_3
+  - text: other specified male genital organs
+    code: other_specified_male_genital_o
+    next: t_N49_8
+  - text: disorder of unspecified male genital organ
+    code: disorder_of_unspecified_male_g
+    next: t_N49_9
+- id: t_N49_0
+  type: terminal
+  code: N49.0
+  description: Inflammatory disorders of seminal vesicle
+- id: t_N49_1
+  type: terminal
+  code: N49.1
+  description: Inflammatory disorders of spermatic cord, tunica vaginalis and vas deferens
+- id: t_N49_2
+  type: terminal
+  code: N49.2
+  description: Inflammatory disorders of scrotum
+- id: t_N49_3
+  type: terminal
+  code: N49.3
+  description: Fournier gangrene
+- id: t_N49_8
+  type: terminal
+  code: N49.8
+  description: Inflammatory disorders of other specified male genital organs
+- id: t_N49_9
+  type: terminal
+  code: N49.9
+  description: Inflammatory disorder of unspecified male genital organ

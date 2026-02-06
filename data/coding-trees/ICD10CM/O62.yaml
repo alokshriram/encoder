@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O62
+  title: Abnormalities of forces of labor
+  description: Guided coding for abnormalities of forces of labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O62
+nodes:
+- id: q_O62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary inadequate contractions
+    code: primary_inadequate_contraction
+    next: t_O62_0
+  - text: Secondary uterine inertia
+    code: secondary_uterine_inertia
+    next: t_O62_1
+  - text: Other uterine inertia
+    code: other_uterine_inertia
+    next: t_O62_2
+  - text: Precipitate labor
+    code: precipitate_labor
+    next: t_O62_3
+  - text: Hypertonic, incoordinate, and prolonged uterine contractions
+    code: hypertonic_incoordinate_and_pr
+    next: t_O62_4
+  - text: Other abnormalities of forces of labor
+    code: other_abnormalities_of_forces_
+    next: t_O62_8
+  - text: Abnormality of forces of labor, unspecified
+    code: abnormality_of_forces_of_labor
+    next: t_O62_9
+- id: t_O62_0
+  type: terminal
+  code: O62.0
+  description: Primary inadequate contractions
+- id: t_O62_1
+  type: terminal
+  code: O62.1
+  description: Secondary uterine inertia
+- id: t_O62_2
+  type: terminal
+  code: O62.2
+  description: Other uterine inertia
+- id: t_O62_3
+  type: terminal
+  code: O62.3
+  description: Precipitate labor
+- id: t_O62_4
+  type: terminal
+  code: O62.4
+  description: Hypertonic, incoordinate, and prolonged uterine contractions
+- id: t_O62_8
+  type: terminal
+  code: O62.8
+  description: Other abnormalities of forces of labor
+- id: t_O62_9
+  type: terminal
+  code: O62.9
+  description: Abnormality of forces of labor, unspecified

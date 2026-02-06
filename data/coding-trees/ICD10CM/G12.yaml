@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G12
+  title: Spinal muscular atrophy and related syndromes
+  description: Guided coding for spinal muscular atrophy and related syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G12
+nodes:
+- id: q_G12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infantile spinal muscular atrophy, type I [Werdnig-Hoffman]
+    code: infantile_spinal_muscular_atro
+    next: t_G12_0
+  - text: Other inherited spinal muscular atrophy
+    code: other_inherited_spinal_muscula
+    next: t_G12_1
+  - text: Motor neuron disease
+    code: motor_neuron_disease
+    next: q_G12_2
+  - text: Other spinal muscular atrophies and related syndromes
+    code: other_spinal_muscular_atrophie
+    next: t_G12_8
+  - text: atrophy, unspecified
+    code: atrophy_unspecified
+    next: t_G12_9
+- id: q_G12_2
+  type: question
+  question: 'Select the specific type of motor neuron disease:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G12_20
+  - text: Amyotrophic lateral sclerosis
+    code: amyotrophic_lateral_sclerosis
+    next: t_G12_21
+  - text: Progressive bulbar palsy
+    code: progressive_bulbar_palsy
+    next: t_G12_22
+  - text: Primary lateral sclerosis
+    code: primary_lateral_sclerosis
+    next: t_G12_23
+  - text: Familial motor neuron disease
+    code: familial_motor_neuron_disease
+    next: t_G12_24
+  - text: Progressive spinal muscle atrophy
+    code: progressive_spinal_muscle_atro
+    next: t_G12_25
+  - text: Other motor neuron disease
+    code: other_motor_neuron_disease
+    next: t_G12_29
+- id: t_G12_0
+  type: terminal
+  code: G12.0
+  description: Infantile spinal muscular atrophy, type I [Werdnig-Hoffman]
+- id: t_G12_1
+  type: terminal
+  code: G12.1
+  description: Other inherited spinal muscular atrophy
+- id: t_G12_20
+  type: terminal
+  code: G12.20
+  description: Motor neuron disease, unspecified
+- id: t_G12_21
+  type: terminal
+  code: G12.21
+  description: Amyotrophic lateral sclerosis
+- id: t_G12_22
+  type: terminal
+  code: G12.22
+  description: Progressive bulbar palsy
+- id: t_G12_23
+  type: terminal
+  code: G12.23
+  description: Primary lateral sclerosis
+- id: t_G12_24
+  type: terminal
+  code: G12.24
+  description: Familial motor neuron disease
+- id: t_G12_25
+  type: terminal
+  code: G12.25
+  description: Progressive spinal muscle atrophy
+- id: t_G12_29
+  type: terminal
+  code: G12.29
+  description: Other motor neuron disease
+- id: t_G12_8
+  type: terminal
+  code: G12.8
+  description: Other spinal muscular atrophies and related syndromes
+- id: t_G12_9
+  type: terminal
+  code: G12.9
+  description: Spinal muscular atrophy, unspecified

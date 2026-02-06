@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H55
+  title: Nystagmus and other irregular eye movements
+  description: Guided coding for nystagmus and other irregular eye movements
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H55
+nodes:
+- id: q_H55
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nystagmus
+    code: nystagmus
+    next: q_H55_0
+  - text: Other irregular eye movements
+    code: other_irregular_eye_movements
+    next: q_H55_8
+- id: q_H55_0
+  type: question
+  question: 'Select the specific type of nystagmus:'
+  answers:
+  - text: Unspecified nystagmus
+    code: unspecified_nystagmus
+    next: t_H55_00
+  - text: Congenital nystagmus
+    code: congenital_nystagmus
+    next: t_H55_01
+  - text: Latent nystagmus
+    code: latent_nystagmus
+    next: t_H55_02
+  - text: Visual deprivation nystagmus
+    code: visual_deprivation_nystagmus
+    next: t_H55_03
+  - text: Dissociated nystagmus
+    code: dissociated_nystagmus
+    next: t_H55_04
+  - text: Other forms of nystagmus
+    code: other_forms_of_nystagmus
+    next: t_H55_09
+- id: q_H55_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Deficient saccadic eye movements
+    code: deficient_saccadic_eye_movemen
+    next: t_H55_81
+  - text: Deficient smooth pursuit eye movements
+    code: deficient_smooth_pursuit_eye_m
+    next: t_H55_82
+  - text: Other irregular eye movements
+    code: other_irregular_eye_movements
+    next: t_H55_89
+- id: t_H55_00
+  type: terminal
+  code: H55.00
+  description: Unspecified nystagmus
+- id: t_H55_01
+  type: terminal
+  code: H55.01
+  description: Congenital nystagmus
+- id: t_H55_02
+  type: terminal
+  code: H55.02
+  description: Latent nystagmus
+- id: t_H55_03
+  type: terminal
+  code: H55.03
+  description: Visual deprivation nystagmus
+- id: t_H55_04
+  type: terminal
+  code: H55.04
+  description: Dissociated nystagmus
+- id: t_H55_09
+  type: terminal
+  code: H55.09
+  description: Other forms of nystagmus
+- id: t_H55_81
+  type: terminal
+  code: H55.81
+  description: Deficient saccadic eye movements
+- id: t_H55_82
+  type: terminal
+  code: H55.82
+  description: Deficient smooth pursuit eye movements
+- id: t_H55_89
+  type: terminal
+  code: H55.89
+  description: Other irregular eye movements

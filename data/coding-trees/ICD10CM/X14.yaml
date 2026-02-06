@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X14
+  title: Contact with hot air and other hot gases
+  description: Guided coding for contact with hot air and other hot gases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X14
+nodes:
+- id: q_X14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Inhalation of hot air and gases
+    code: inhalation_of_hot_air_and_gase
+    next: q_X14_0
+  - text: Other contact with hot air and other hot gases
+    code: other_contact_with_hot_air_and
+    next: q_X14_1
+- id: q_X14_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X14_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X14_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X14_0XXS
+- id: q_X14_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X14_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X14_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X14_1XXS
+- id: t_X14_0XXA
+  type: terminal
+  code: X14.0XXA
+  description: Inhalation of hot air and gases, initial encounter
+- id: t_X14_0XXD
+  type: terminal
+  code: X14.0XXD
+  description: Inhalation of hot air and gases, subsequent encounter
+- id: t_X14_0XXS
+  type: terminal
+  code: X14.0XXS
+  description: Inhalation of hot air and gases, sequela
+- id: t_X14_1XXA
+  type: terminal
+  code: X14.1XXA
+  description: Other contact with hot air and other hot gases, initial encounter
+- id: t_X14_1XXD
+  type: terminal
+  code: X14.1XXD
+  description: Other contact with hot air and other hot gases, subsequent encounter
+- id: t_X14_1XXS
+  type: terminal
+  code: X14.1XXS
+  description: Other contact with hot air and other hot gases, sequela

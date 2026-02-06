@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R65
+  title: Symptoms and signs specifically associated with systemic inflammation and infection
+  description: Guided coding for symptoms and signs specifically associated with systemic inflammation and infection
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R65
+nodes:
+- id: q_R65
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Systemic inflammatory response syndrome (SIRS) of non-infectious origin
+    code: systemic_inflammatory_response
+    next: q_R65_1
+  - text: Severe sepsis
+    code: severe_sepsis
+    next: q_R65_2
+- id: q_R65_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: without acute organ dysfunction
+    code: without_acute_organ_dysfunctio
+    next: t_R65_10
+  - text: with acute organ dysfunction
+    code: with_acute_organ_dysfunction
+    next: t_R65_11
+- id: q_R65_2
+  type: question
+  question: 'Select the specific type of severe sepsis:'
+  answers:
+  - text: without septic shock
+    code: without_septic_shock
+    next: t_R65_20
+  - text: with septic shock
+    code: with_septic_shock
+    next: t_R65_21
+- id: t_R65_10
+  type: terminal
+  code: R65.10
+  description: Systemic inflammatory response syndrome (SIRS) of non-infectious origin without acute organ dysfunction
+- id: t_R65_11
+  type: terminal
+  code: R65.11
+  description: Systemic inflammatory response syndrome (SIRS) of non-infectious origin with acute organ dysfunction
+- id: t_R65_20
+  type: terminal
+  code: R65.20
+  description: Severe sepsis without septic shock
+- id: t_R65_21
+  type: terminal
+  code: R65.21
+  description: Severe sepsis with septic shock

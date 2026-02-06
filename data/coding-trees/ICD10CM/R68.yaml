@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R68
+  title: Other general symptoms and signs
+  description: Guided coding for other general symptoms and signs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R68
+nodes:
+- id: q_R68
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hypothermia, not associated with low environmental temperature
+    code: hypothermia_not_associated_wit
+    next: t_R68_0
+  - text: Nonspecific symptoms peculiar to infancy
+    code: nonspecific_symptoms_peculiar_
+    next: q_R68_1
+  - text: Dry mouth, unspecified
+    code: dry_mouth_unspecified
+    next: t_R68_2
+  - text: Clubbing of fingers
+    code: clubbing_of_fingers
+    next: t_R68_3
+  - text: Other general symptoms and signs
+    code: other_general_symptoms_and_sig
+    next: q_R68_8
+- id: q_R68_1
+  type: question
+  question: 'Select the specific type of nonspecific symptoms peculiar to infancy:'
+  answers:
+  - text: Excessive crying of infant (baby)
+    code: excessive_crying_of_infant_bab
+    next: t_R68_11
+  - text: Fussy infant (baby)
+    code: fussy_infant_baby
+    next: t_R68_12
+  - text: Apparent life threatening event in infant (ALTE)
+    code: apparent_life_threatening_even
+    next: t_R68_13
+  - text: Other nonspecific symptoms peculiar to infancy
+    code: other_nonspecific_symptoms_pec
+    next: t_R68_19
+- id: q_R68_8
+  type: question
+  question: 'Select the specific type of other general symptoms and signs:'
+  answers:
+  - text: Early satiety
+    code: early_satiety
+    next: t_R68_81
+  - text: Decreased libido
+    code: decreased_libido
+    next: t_R68_82
+  - text: Chills (without fever)
+    code: chills_without_fever
+    next: t_R68_83
+  - text: Jaw pain
+    code: jaw_pain
+    next: t_R68_84
+  - text: Other general symptoms and signs
+    code: other_general_symptoms_and_sig
+    next: t_R68_89
+- id: t_R68_0
+  type: terminal
+  code: R68.0
+  description: Hypothermia, not associated with low environmental temperature
+- id: t_R68_11
+  type: terminal
+  code: R68.11
+  description: Excessive crying of infant (baby)
+- id: t_R68_12
+  type: terminal
+  code: R68.12
+  description: Fussy infant (baby)
+- id: t_R68_13
+  type: terminal
+  code: R68.13
+  description: Apparent life threatening event in infant (ALTE)
+- id: t_R68_19
+  type: terminal
+  code: R68.19
+  description: Other nonspecific symptoms peculiar to infancy
+- id: t_R68_2
+  type: terminal
+  code: R68.2
+  description: Dry mouth, unspecified
+- id: t_R68_3
+  type: terminal
+  code: R68.3
+  description: Clubbing of fingers
+- id: t_R68_81
+  type: terminal
+  code: R68.81
+  description: Early satiety
+- id: t_R68_82
+  type: terminal
+  code: R68.82
+  description: Decreased libido
+- id: t_R68_83
+  type: terminal
+  code: R68.83
+  description: Chills (without fever)
+- id: t_R68_84
+  type: terminal
+  code: R68.84
+  description: Jaw pain
+- id: t_R68_89
+  type: terminal
+  code: R68.89
+  description: Other general symptoms and signs

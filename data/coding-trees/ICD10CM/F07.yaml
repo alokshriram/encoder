@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F07
+  title: Personality and behavioral disorders due to known physiological condition
+  description: Guided coding for personality and behavioral disorders due to known physiological condition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F07
+nodes:
+- id: q_F07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: change due to known physiological condition
+    code: change_due_to_known_physiologi
+    next: t_F07_0
+  - text: Other personality and behavioral disorders due to known physiological condition
+    code: other_personality_and_behavior
+    next: q_F07_8
+  - text: Unspecified personality and behavioral disorder due to known physiological condition
+    code: unspecified_personality_and_be
+    next: t_F07_9
+- id: q_F07_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postconcussional syndrome
+    code: postconcussional_syndrome
+    next: t_F07_81
+  - text: Other personality and behavioral disorders due to known physiological condition
+    code: other_personality_and_behavior
+    next: t_F07_89
+- id: t_F07_0
+  type: terminal
+  code: F07.0
+  description: Personality change due to known physiological condition
+- id: t_F07_81
+  type: terminal
+  code: F07.81
+  description: Postconcussional syndrome
+- id: t_F07_89
+  type: terminal
+  code: F07.89
+  description: Other personality and behavioral disorders due to known physiological condition
+- id: t_F07_9
+  type: terminal
+  code: F07.9
+  description: Unspecified personality and behavioral disorder due to known physiological condition

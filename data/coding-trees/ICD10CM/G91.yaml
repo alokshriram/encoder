@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G91
+  title: Hydrocephalus
+  description: Guided coding for hydrocephalus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G91
+nodes:
+- id: q_G91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Communicating hydrocephalus
+    code: communicating_hydrocephalus
+    next: t_G91_0
+  - text: Obstructive hydrocephalus
+    code: obstructive_hydrocephalus
+    next: t_G91_1
+  - text: (Idiopathic) normal pressure hydrocephalus
+    code: idiopathic_normal_pressure_hyd
+    next: t_G91_2
+  - text: Post-traumatic hydrocephalus, unspecified
+    code: post_traumatic_hydrocephalus_u
+    next: t_G91_3
+  - text: in diseases classified elsewhere
+    code: in_diseases_classified_elsewhe
+    next: t_G91_4
+  - text: Other hydrocephalus
+    code: other_hydrocephalus
+    next: t_G91_8
+  - text: unspecified
+    code: unspecified
+    next: t_G91_9
+- id: t_G91_0
+  type: terminal
+  code: G91.0
+  description: Communicating hydrocephalus
+- id: t_G91_1
+  type: terminal
+  code: G91.1
+  description: Obstructive hydrocephalus
+- id: t_G91_2
+  type: terminal
+  code: G91.2
+  description: (Idiopathic) normal pressure hydrocephalus
+- id: t_G91_3
+  type: terminal
+  code: G91.3
+  description: Post-traumatic hydrocephalus, unspecified
+- id: t_G91_4
+  type: terminal
+  code: G91.4
+  description: Hydrocephalus in diseases classified elsewhere
+- id: t_G91_8
+  type: terminal
+  code: G91.8
+  description: Other hydrocephalus
+- id: t_G91_9
+  type: terminal
+  code: G91.9
+  description: Hydrocephalus, unspecified

@@ -1,0 +1,289 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z13
+  title: Encounter for screening for other diseases and disorders
+  description: Guided coding for encounter for screening for other diseases and disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z13
+nodes:
+- id: q_Z13
+  type: question
+  question: 'Select the specific type of encounter for screening for other diseases and disorders:'
+  answers:
+  - text: diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+    code: diseases_of_the_blood_and_bloo
+    next: t_Z13_0
+  - text: diabetes mellitus
+    code: diabetes_mellitus
+    next: t_Z13_1
+  - text: nutritional, metabolic and other endocrine disorders
+    code: nutritional_metabolic_and_othe
+    next: q_Z13_2
+  - text: examination for mental health and behavioral disorders
+    code: examination_for_mental_health_
+    next: q_Z13_3
+  - text: certain developmental disorders in childhood
+    code: certain_developmental_disorder
+    next: q_Z13_4
+  - text: eye and ear disorders
+    code: eye_and_ear_disorders
+    next: t_Z13_5
+  - text: cardiovascular disorders
+    code: cardiovascular_disorders
+    next: t_Z13_6
+  - text: genetic and chromosomal anomalies
+    code: genetic_and_chromosomal_anomal
+    next: q_Z13_7
+  - text: specified diseases and disorders
+    code: specified_diseases_and_disorde
+    next: q_Z13_8
+  - text: screening, unspecified
+    code: screening_unspecified
+    next: t_Z13_9
+- id: q_Z13_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: lipoid disorders
+    code: lipoid_disorders
+    next: t_Z13_220
+  - text: other metabolic disorders
+    code: other_metabolic_disorders
+    next: t_Z13_228
+- id: q_Z13_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nutritional disorder
+    code: nutritional_disorder
+    next: t_Z13_21
+  - text: metabolic disorder
+    code: metabolic_disorder
+    next: q_Z13_22
+  - text: other suspected endocrine disorder
+    code: other_suspected_endocrine_diso
+    next: t_Z13_29
+- id: q_Z13_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z13_30
+  - text: for depression
+    code: for_depression
+    next: t_Z13_31
+  - text: for maternal depression
+    code: for_maternal_depression
+    next: t_Z13_32
+  - text: other mental health and behavioral disorders
+    code: other_mental_health_and_behavi
+    next: t_Z13_39
+- id: q_Z13_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified developmental delays
+    code: unspecified_developmental_dela
+    next: t_Z13_40
+  - text: autism screening
+    code: autism_screening
+    next: t_Z13_41
+  - text: global developmental delays (milestones)
+    code: global_developmental_delays_mi
+    next: t_Z13_42
+  - text: other developmental delays
+    code: other_developmental_delays
+    next: t_Z13_49
+- id: q_Z13_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nonprocreative screening for genetic disease carrier status
+    code: nonprocreative_screening_for_g
+    next: t_Z13_71
+  - text: other screening for genetic and chromosomal anomalies
+    code: other_screening_for_genetic_an
+    next: t_Z13_79
+- id: q_Z13_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: upper gastrointestinal disorder
+    code: upper_gastrointestinal_disorde
+    next: t_Z13_810
+  - text: lower gastrointestinal disorder
+    code: lower_gastrointestinal_disorde
+    next: t_Z13_811
+  - text: other digestive system disorders
+    code: other_digestive_system_disorde
+    next: t_Z13_818
+- id: q_Z13_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: osteoporosis
+    code: osteoporosis
+    next: t_Z13_820
+  - text: other musculoskeletal disorder
+    code: other_musculoskeletal_disorder
+    next: t_Z13_828
+- id: q_Z13_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: traumatic brain injury
+    code: traumatic_brain_injury
+    next: t_Z13_850
+  - text: other nervous system disorders
+    code: other_nervous_system_disorders
+    next: t_Z13_858
+- id: q_Z13_8
+  type: question
+  question: 'Select the specific type of encounter for screening for other specified diseases and disorders:'
+  answers:
+  - text: digestive system disorders
+    code: digestive_system_disorders
+    next: q_Z13_81
+  - text: musculoskeletal disorder
+    code: musculoskeletal_disorder
+    next: q_Z13_82
+  - text: respiratory disorder NEC
+    code: respiratory_disorder_nec
+    next: t_Z13_83
+  - text: dental disorders
+    code: dental_disorders
+    next: t_Z13_84
+  - text: nervous system disorders
+    code: nervous_system_disorders
+    next: q_Z13_85
+  - text: disorder due to exposure to contaminants
+    code: disorder_due_to_exposure_to_co
+    next: t_Z13_88
+  - text: disorder
+    code: disorder
+    next: t_Z13_89
+- id: t_Z13_0
+  type: terminal
+  code: Z13.0
+  description: Encounter for screening for diseases of the blood and blood-forming organs and certain disorders involving
+    the immune mechanism
+- id: t_Z13_1
+  type: terminal
+  code: Z13.1
+  description: Encounter for screening for diabetes mellitus
+- id: t_Z13_21
+  type: terminal
+  code: Z13.21
+  description: Encounter for screening for nutritional disorder
+- id: t_Z13_220
+  type: terminal
+  code: Z13.220
+  description: Encounter for screening for lipoid disorders
+- id: t_Z13_228
+  type: terminal
+  code: Z13.228
+  description: Encounter for screening for other metabolic disorders
+- id: t_Z13_29
+  type: terminal
+  code: Z13.29
+  description: Encounter for screening for other suspected endocrine disorder
+- id: t_Z13_30
+  type: terminal
+  code: Z13.30
+  description: Encounter for screening examination for mental health and behavioral disorders, unspecified
+- id: t_Z13_31
+  type: terminal
+  code: Z13.31
+  description: Encounter for screening for depression
+- id: t_Z13_32
+  type: terminal
+  code: Z13.32
+  description: Encounter for screening for maternal depression
+- id: t_Z13_39
+  type: terminal
+  code: Z13.39
+  description: Encounter for screening examination for other mental health and behavioral disorders
+- id: t_Z13_40
+  type: terminal
+  code: Z13.40
+  description: Encounter for screening for unspecified developmental delays
+- id: t_Z13_41
+  type: terminal
+  code: Z13.41
+  description: Encounter for autism screening
+- id: t_Z13_42
+  type: terminal
+  code: Z13.42
+  description: Encounter for screening for global developmental delays (milestones)
+- id: t_Z13_49
+  type: terminal
+  code: Z13.49
+  description: Encounter for screening for other developmental delays
+- id: t_Z13_5
+  type: terminal
+  code: Z13.5
+  description: Encounter for screening for eye and ear disorders
+- id: t_Z13_6
+  type: terminal
+  code: Z13.6
+  description: Encounter for screening for cardiovascular disorders
+- id: t_Z13_71
+  type: terminal
+  code: Z13.71
+  description: Encounter for nonprocreative screening for genetic disease carrier status
+- id: t_Z13_79
+  type: terminal
+  code: Z13.79
+  description: Encounter for other screening for genetic and chromosomal anomalies
+- id: t_Z13_810
+  type: terminal
+  code: Z13.810
+  description: Encounter for screening for upper gastrointestinal disorder
+- id: t_Z13_811
+  type: terminal
+  code: Z13.811
+  description: Encounter for screening for lower gastrointestinal disorder
+- id: t_Z13_818
+  type: terminal
+  code: Z13.818
+  description: Encounter for screening for other digestive system disorders
+- id: t_Z13_820
+  type: terminal
+  code: Z13.820
+  description: Encounter for screening for osteoporosis
+- id: t_Z13_828
+  type: terminal
+  code: Z13.828
+  description: Encounter for screening for other musculoskeletal disorder
+- id: t_Z13_83
+  type: terminal
+  code: Z13.83
+  description: Encounter for screening for respiratory disorder NEC
+- id: t_Z13_84
+  type: terminal
+  code: Z13.84
+  description: Encounter for screening for dental disorders
+- id: t_Z13_850
+  type: terminal
+  code: Z13.850
+  description: Encounter for screening for traumatic brain injury
+- id: t_Z13_858
+  type: terminal
+  code: Z13.858
+  description: Encounter for screening for other nervous system disorders
+- id: t_Z13_88
+  type: terminal
+  code: Z13.88
+  description: Encounter for screening for disorder due to exposure to contaminants
+- id: t_Z13_89
+  type: terminal
+  code: Z13.89
+  description: Encounter for screening for other disorder
+- id: t_Z13_9
+  type: terminal
+  code: Z13.9
+  description: Encounter for screening, unspecified

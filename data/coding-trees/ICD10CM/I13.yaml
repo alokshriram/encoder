@@ -1,0 +1,54 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I13
+  title: Hypertensive heart and chronic kidney disease
+  description: Guided coding for hypertensive heart and chronic kidney disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I13
+nodes:
+- id: q_I13
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+    code: with_heart_failure_and_stage_1
+    next: t_I13_0
+  - text: without heart failure
+    code: without_heart_failure
+    next: q_I13_1
+  - text: with heart failure and with stage 5 chronic kidney disease, or end stage renal disease
+    code: with_heart_failure_and_with_st
+    next: t_I13_2
+- id: q_I13_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+    code: with_stage_1_through_stage_4_c
+    next: t_I13_10
+  - text: with stage 5 chronic kidney disease, or end stage renal disease
+    code: with_stage_5_chronic_kidney_di
+    next: t_I13_11
+- id: t_I13_0
+  type: terminal
+  code: I13.0
+  description: Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney
+    disease, or unspecified chronic kidney disease
+- id: t_I13_10
+  type: terminal
+  code: I13.10
+  description: Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney
+    disease, or unspecified chronic kidney disease
+- id: t_I13_11
+  type: terminal
+  code: I13.11
+  description: Hypertensive heart and chronic kidney disease without heart failure, with stage 5 chronic kidney disease, or
+    end stage renal disease
+- id: t_I13_2
+  type: terminal
+  code: I13.2
+  description: Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or
+    end stage renal disease

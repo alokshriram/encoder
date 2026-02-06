@@ -1,0 +1,736 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T61
+  title: Toxic effect of noxious substances eaten as seafood
+  description: Guided coding for toxic effect of noxious substances eaten as seafood
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T61
+nodes:
+- id: q_T61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ciguatera fish poisoning
+    code: ciguatera_fish_poisoning
+    next: q_T61_0
+  - text: Scombroid fish poisoning
+    code: scombroid_fish_poisoning
+    next: q_T61_1
+  - text: Other fish and shellfish poisoning
+    code: other_fish_and_shellfish_poiso
+    next: q_T61_7
+  - text: other seafood
+    code: other_seafood
+    next: q_T61_8X
+  - text: unspecified seafood
+    code: unspecified_seafood
+    next: q_T61_9
+- id: q_T61_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_01XD
+  - text: sequela
+    code: sequela
+    next: t_T61_01XS
+- id: q_T61_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_02XD
+  - text: sequela
+    code: sequela
+    next: t_T61_02XS
+- id: q_T61_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_03XD
+  - text: sequela
+    code: sequela
+    next: t_T61_03XS
+- id: q_T61_04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_04XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_04XD
+  - text: sequela
+    code: sequela
+    next: t_T61_04XS
+- id: q_T61_0
+  type: question
+  question: 'Select the specific type of ciguatera fish poisoning:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_01
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_02
+  - text: assault
+    code: assault
+    next: q_T61_03
+  - text: undetermined
+    code: undetermined
+    next: q_T61_04
+- id: q_T61_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_11XD
+  - text: sequela
+    code: sequela
+    next: t_T61_11XS
+- id: q_T61_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_12XD
+  - text: sequela
+    code: sequela
+    next: t_T61_12XS
+- id: q_T61_13
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_13XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_13XD
+  - text: sequela
+    code: sequela
+    next: t_T61_13XS
+- id: q_T61_14
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_14XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_14XD
+  - text: sequela
+    code: sequela
+    next: t_T61_14XS
+- id: q_T61_1
+  type: question
+  question: 'Select the specific type of scombroid fish poisoning:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_11
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_12
+  - text: assault
+    code: assault
+    next: q_T61_13
+  - text: undetermined
+    code: undetermined
+    next: q_T61_14
+- id: q_T61_771
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_771A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_771D
+  - text: sequela
+    code: sequela
+    next: t_T61_771S
+- id: q_T61_772
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_772A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_772D
+  - text: sequela
+    code: sequela
+    next: t_T61_772S
+- id: q_T61_773
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_773A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_773D
+  - text: sequela
+    code: sequela
+    next: t_T61_773S
+- id: q_T61_774
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_774A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_774D
+  - text: sequela
+    code: sequela
+    next: t_T61_774S
+- id: q_T61_77
+  type: question
+  question: 'Select the specific type of other fish poisoning:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_771
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_772
+  - text: assault
+    code: assault
+    next: q_T61_773
+  - text: undetermined
+    code: undetermined
+    next: q_T61_774
+- id: q_T61_781
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_781A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_781D
+  - text: sequela
+    code: sequela
+    next: t_T61_781S
+- id: q_T61_782
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_782A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_782D
+  - text: sequela
+    code: sequela
+    next: t_T61_782S
+- id: q_T61_783
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_783A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_783D
+  - text: sequela
+    code: sequela
+    next: t_T61_783S
+- id: q_T61_784
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_784A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_784D
+  - text: sequela
+    code: sequela
+    next: t_T61_784S
+- id: q_T61_78
+  type: question
+  question: 'Select the specific type of other shellfish poisoning:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_781
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_782
+  - text: assault
+    code: assault
+    next: q_T61_783
+  - text: undetermined
+    code: undetermined
+    next: q_T61_784
+- id: q_T61_7
+  type: question
+  question: 'Select the specific type of other fish and shellfish poisoning:'
+  answers:
+  - text: poisoning
+    code: poisoning
+    next: q_T61_77
+  - text: shellfish poisoning
+    code: shellfish_poisoning
+    next: q_T61_78
+- id: q_T61_8X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_8X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_8X1D
+  - text: sequela
+    code: sequela
+    next: t_T61_8X1S
+- id: q_T61_8X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_8X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_8X2D
+  - text: sequela
+    code: sequela
+    next: t_T61_8X2S
+- id: q_T61_8X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_8X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_8X3D
+  - text: sequela
+    code: sequela
+    next: t_T61_8X3S
+- id: q_T61_8X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_8X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_8X4D
+  - text: sequela
+    code: sequela
+    next: t_T61_8X4S
+- id: q_T61_8X
+  type: question
+  question: 'Select the specific type of toxic effect of other seafood:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_8X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_8X2
+  - text: assault
+    code: assault
+    next: q_T61_8X3
+  - text: undetermined
+    code: undetermined
+    next: q_T61_8X4
+- id: q_T61_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_91XD
+  - text: sequela
+    code: sequela
+    next: t_T61_91XS
+- id: q_T61_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_92XD
+  - text: sequela
+    code: sequela
+    next: t_T61_92XS
+- id: q_T61_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_93XD
+  - text: sequela
+    code: sequela
+    next: t_T61_93XS
+- id: q_T61_94
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T61_94XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T61_94XD
+  - text: sequela
+    code: sequela
+    next: t_T61_94XS
+- id: q_T61_9
+  type: question
+  question: 'Select the specific type of toxic effect of unspecified seafood:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T61_91
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T61_92
+  - text: assault
+    code: assault
+    next: q_T61_93
+  - text: undetermined
+    code: undetermined
+    next: q_T61_94
+- id: t_T61_01XA
+  type: terminal
+  code: T61.01XA
+  description: Ciguatera fish poisoning, accidental (unintentional), initial encounter
+- id: t_T61_01XD
+  type: terminal
+  code: T61.01XD
+  description: Ciguatera fish poisoning, accidental (unintentional), subsequent encounter
+- id: t_T61_01XS
+  type: terminal
+  code: T61.01XS
+  description: Ciguatera fish poisoning, accidental (unintentional), sequela
+- id: t_T61_02XA
+  type: terminal
+  code: T61.02XA
+  description: Ciguatera fish poisoning, intentional self-harm, initial encounter
+- id: t_T61_02XD
+  type: terminal
+  code: T61.02XD
+  description: Ciguatera fish poisoning, intentional self-harm, subsequent encounter
+- id: t_T61_02XS
+  type: terminal
+  code: T61.02XS
+  description: Ciguatera fish poisoning, intentional self-harm, sequela
+- id: t_T61_03XA
+  type: terminal
+  code: T61.03XA
+  description: Ciguatera fish poisoning, assault, initial encounter
+- id: t_T61_03XD
+  type: terminal
+  code: T61.03XD
+  description: Ciguatera fish poisoning, assault, subsequent encounter
+- id: t_T61_03XS
+  type: terminal
+  code: T61.03XS
+  description: Ciguatera fish poisoning, assault, sequela
+- id: t_T61_04XA
+  type: terminal
+  code: T61.04XA
+  description: Ciguatera fish poisoning, undetermined, initial encounter
+- id: t_T61_04XD
+  type: terminal
+  code: T61.04XD
+  description: Ciguatera fish poisoning, undetermined, subsequent encounter
+- id: t_T61_04XS
+  type: terminal
+  code: T61.04XS
+  description: Ciguatera fish poisoning, undetermined, sequela
+- id: t_T61_11XA
+  type: terminal
+  code: T61.11XA
+  description: Scombroid fish poisoning, accidental (unintentional), initial encounter
+- id: t_T61_11XD
+  type: terminal
+  code: T61.11XD
+  description: Scombroid fish poisoning, accidental (unintentional), subsequent encounter
+- id: t_T61_11XS
+  type: terminal
+  code: T61.11XS
+  description: Scombroid fish poisoning, accidental (unintentional), sequela
+- id: t_T61_12XA
+  type: terminal
+  code: T61.12XA
+  description: Scombroid fish poisoning, intentional self-harm, initial encounter
+- id: t_T61_12XD
+  type: terminal
+  code: T61.12XD
+  description: Scombroid fish poisoning, intentional self-harm, subsequent encounter
+- id: t_T61_12XS
+  type: terminal
+  code: T61.12XS
+  description: Scombroid fish poisoning, intentional self-harm, sequela
+- id: t_T61_13XA
+  type: terminal
+  code: T61.13XA
+  description: Scombroid fish poisoning, assault, initial encounter
+- id: t_T61_13XD
+  type: terminal
+  code: T61.13XD
+  description: Scombroid fish poisoning, assault, subsequent encounter
+- id: t_T61_13XS
+  type: terminal
+  code: T61.13XS
+  description: Scombroid fish poisoning, assault, sequela
+- id: t_T61_14XA
+  type: terminal
+  code: T61.14XA
+  description: Scombroid fish poisoning, undetermined, initial encounter
+- id: t_T61_14XD
+  type: terminal
+  code: T61.14XD
+  description: Scombroid fish poisoning, undetermined, subsequent encounter
+- id: t_T61_14XS
+  type: terminal
+  code: T61.14XS
+  description: Scombroid fish poisoning, undetermined, sequela
+- id: t_T61_771A
+  type: terminal
+  code: T61.771A
+  description: Other fish poisoning, accidental (unintentional), initial encounter
+- id: t_T61_771D
+  type: terminal
+  code: T61.771D
+  description: Other fish poisoning, accidental (unintentional), subsequent encounter
+- id: t_T61_771S
+  type: terminal
+  code: T61.771S
+  description: Other fish poisoning, accidental (unintentional), sequela
+- id: t_T61_772A
+  type: terminal
+  code: T61.772A
+  description: Other fish poisoning, intentional self-harm, initial encounter
+- id: t_T61_772D
+  type: terminal
+  code: T61.772D
+  description: Other fish poisoning, intentional self-harm, subsequent encounter
+- id: t_T61_772S
+  type: terminal
+  code: T61.772S
+  description: Other fish poisoning, intentional self-harm, sequela
+- id: t_T61_773A
+  type: terminal
+  code: T61.773A
+  description: Other fish poisoning, assault, initial encounter
+- id: t_T61_773D
+  type: terminal
+  code: T61.773D
+  description: Other fish poisoning, assault, subsequent encounter
+- id: t_T61_773S
+  type: terminal
+  code: T61.773S
+  description: Other fish poisoning, assault, sequela
+- id: t_T61_774A
+  type: terminal
+  code: T61.774A
+  description: Other fish poisoning, undetermined, initial encounter
+- id: t_T61_774D
+  type: terminal
+  code: T61.774D
+  description: Other fish poisoning, undetermined, subsequent encounter
+- id: t_T61_774S
+  type: terminal
+  code: T61.774S
+  description: Other fish poisoning, undetermined, sequela
+- id: t_T61_781A
+  type: terminal
+  code: T61.781A
+  description: Other shellfish poisoning, accidental (unintentional), initial encounter
+- id: t_T61_781D
+  type: terminal
+  code: T61.781D
+  description: Other shellfish poisoning, accidental (unintentional), subsequent encounter
+- id: t_T61_781S
+  type: terminal
+  code: T61.781S
+  description: Other shellfish poisoning, accidental (unintentional), sequela
+- id: t_T61_782A
+  type: terminal
+  code: T61.782A
+  description: Other shellfish poisoning, intentional self-harm, initial encounter
+- id: t_T61_782D
+  type: terminal
+  code: T61.782D
+  description: Other shellfish poisoning, intentional self-harm, subsequent encounter
+- id: t_T61_782S
+  type: terminal
+  code: T61.782S
+  description: Other shellfish poisoning, intentional self-harm, sequela
+- id: t_T61_783A
+  type: terminal
+  code: T61.783A
+  description: Other shellfish poisoning, assault, initial encounter
+- id: t_T61_783D
+  type: terminal
+  code: T61.783D
+  description: Other shellfish poisoning, assault, subsequent encounter
+- id: t_T61_783S
+  type: terminal
+  code: T61.783S
+  description: Other shellfish poisoning, assault, sequela
+- id: t_T61_784A
+  type: terminal
+  code: T61.784A
+  description: Other shellfish poisoning, undetermined, initial encounter
+- id: t_T61_784D
+  type: terminal
+  code: T61.784D
+  description: Other shellfish poisoning, undetermined, subsequent encounter
+- id: t_T61_784S
+  type: terminal
+  code: T61.784S
+  description: Other shellfish poisoning, undetermined, sequela
+- id: t_T61_8X1A
+  type: terminal
+  code: T61.8X1A
+  description: Toxic effect of other seafood, accidental (unintentional), initial encounter
+- id: t_T61_8X1D
+  type: terminal
+  code: T61.8X1D
+  description: Toxic effect of other seafood, accidental (unintentional), subsequent encounter
+- id: t_T61_8X1S
+  type: terminal
+  code: T61.8X1S
+  description: Toxic effect of other seafood, accidental (unintentional), sequela
+- id: t_T61_8X2A
+  type: terminal
+  code: T61.8X2A
+  description: Toxic effect of other seafood, intentional self-harm, initial encounter
+- id: t_T61_8X2D
+  type: terminal
+  code: T61.8X2D
+  description: Toxic effect of other seafood, intentional self-harm, subsequent encounter
+- id: t_T61_8X2S
+  type: terminal
+  code: T61.8X2S
+  description: Toxic effect of other seafood, intentional self-harm, sequela
+- id: t_T61_8X3A
+  type: terminal
+  code: T61.8X3A
+  description: Toxic effect of other seafood, assault, initial encounter
+- id: t_T61_8X3D
+  type: terminal
+  code: T61.8X3D
+  description: Toxic effect of other seafood, assault, subsequent encounter
+- id: t_T61_8X3S
+  type: terminal
+  code: T61.8X3S
+  description: Toxic effect of other seafood, assault, sequela
+- id: t_T61_8X4A
+  type: terminal
+  code: T61.8X4A
+  description: Toxic effect of other seafood, undetermined, initial encounter
+- id: t_T61_8X4D
+  type: terminal
+  code: T61.8X4D
+  description: Toxic effect of other seafood, undetermined, subsequent encounter
+- id: t_T61_8X4S
+  type: terminal
+  code: T61.8X4S
+  description: Toxic effect of other seafood, undetermined, sequela
+- id: t_T61_91XA
+  type: terminal
+  code: T61.91XA
+  description: Toxic effect of unspecified seafood, accidental (unintentional), initial encounter
+- id: t_T61_91XD
+  type: terminal
+  code: T61.91XD
+  description: Toxic effect of unspecified seafood, accidental (unintentional), subsequent encounter
+- id: t_T61_91XS
+  type: terminal
+  code: T61.91XS
+  description: Toxic effect of unspecified seafood, accidental (unintentional), sequela
+- id: t_T61_92XA
+  type: terminal
+  code: T61.92XA
+  description: Toxic effect of unspecified seafood, intentional self-harm, initial encounter
+- id: t_T61_92XD
+  type: terminal
+  code: T61.92XD
+  description: Toxic effect of unspecified seafood, intentional self-harm, subsequent encounter
+- id: t_T61_92XS
+  type: terminal
+  code: T61.92XS
+  description: Toxic effect of unspecified seafood, intentional self-harm, sequela
+- id: t_T61_93XA
+  type: terminal
+  code: T61.93XA
+  description: Toxic effect of unspecified seafood, assault, initial encounter
+- id: t_T61_93XD
+  type: terminal
+  code: T61.93XD
+  description: Toxic effect of unspecified seafood, assault, subsequent encounter
+- id: t_T61_93XS
+  type: terminal
+  code: T61.93XS
+  description: Toxic effect of unspecified seafood, assault, sequela
+- id: t_T61_94XA
+  type: terminal
+  code: T61.94XA
+  description: Toxic effect of unspecified seafood, undetermined, initial encounter
+- id: t_T61_94XD
+  type: terminal
+  code: T61.94XD
+  description: Toxic effect of unspecified seafood, undetermined, subsequent encounter
+- id: t_T61_94XS
+  type: terminal
+  code: T61.94XS
+  description: Toxic effect of unspecified seafood, undetermined, sequela

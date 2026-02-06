@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z53
+  title: Persons encountering health services for specific procedures and treatment, not carried out
+  description: Guided coding for persons encountering health services for specific procedures and treatment, not carried out
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z53
+nodes:
+- id: q_Z53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Procedure and treatment not carried out because of contraindication
+    code: procedure_and_treatment_not_ca
+    next: q_Z53_0
+  - text: Procedure and treatment not carried out because of patient's decision for reasons of belief and group pressure
+    code: procedure_and_treatment_not_ca_2
+    next: t_Z53_1
+  - text: Procedure and treatment not carried out because of patient's decision for other and unspecified reasons
+    code: procedure_and_treatment_not_ca_3
+    next: q_Z53_2
+  - text: Procedure converted to open procedure
+    code: procedure_converted_to_open_pr
+    next: q_Z53_3
+  - text: Procedure and treatment not carried out for other reasons
+    code: procedure_and_treatment_not_ca_4
+    next: t_Z53_8
+  - text: Procedure and treatment not carried out, unspecified reason
+    code: procedure_and_treatment_not_ca_5
+    next: t_Z53_9
+- id: q_Z53_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to patient smoking
+    code: due_to_patient_smoking
+    next: t_Z53_01
+  - text: other contraindication
+    code: other_contraindication
+    next: t_Z53_09
+- id: q_Z53_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified reasons
+    code: unspecified_reasons
+    next: t_Z53_20
+  - text: due to patient leaving prior to being seen by health care provider
+    code: due_to_patient_leaving_prior_t
+    next: t_Z53_21
+  - text: reasons
+    code: reasons
+    next: t_Z53_29
+- id: q_Z53_3
+  type: question
+  question: 'Select the specific type of procedure converted to open procedure:'
+  answers:
+  - text: Laparoscopic surgical procedure converted to open procedure
+    code: laparoscopic_surgical_procedur
+    next: t_Z53_31
+  - text: Thoracoscopic surgical procedure converted to open procedure
+    code: thoracoscopic_surgical_procedu
+    next: t_Z53_32
+  - text: Arthroscopic surgical procedure converted to open procedure
+    code: arthroscopic_surgical_procedur
+    next: t_Z53_33
+  - text: Other specified procedure converted to open procedure
+    code: other_specified_procedure_conv
+    next: t_Z53_39
+- id: t_Z53_01
+  type: terminal
+  code: Z53.01
+  description: Procedure and treatment not carried out due to patient smoking
+- id: t_Z53_09
+  type: terminal
+  code: Z53.09
+  description: Procedure and treatment not carried out because of other contraindication
+- id: t_Z53_1
+  type: terminal
+  code: Z53.1
+  description: Procedure and treatment not carried out because of patient's decision for reasons of belief and group pressure
+- id: t_Z53_20
+  type: terminal
+  code: Z53.20
+  description: Procedure and treatment not carried out because of patient's decision for unspecified reasons
+- id: t_Z53_21
+  type: terminal
+  code: Z53.21
+  description: Procedure and treatment not carried out due to patient leaving prior to being seen by health care provider
+- id: t_Z53_29
+  type: terminal
+  code: Z53.29
+  description: Procedure and treatment not carried out because of patient's decision for other reasons
+- id: t_Z53_31
+  type: terminal
+  code: Z53.31
+  description: Laparoscopic surgical procedure converted to open procedure
+- id: t_Z53_32
+  type: terminal
+  code: Z53.32
+  description: Thoracoscopic surgical procedure converted to open procedure
+- id: t_Z53_33
+  type: terminal
+  code: Z53.33
+  description: Arthroscopic surgical procedure converted to open procedure
+- id: t_Z53_39
+  type: terminal
+  code: Z53.39
+  description: Other specified procedure converted to open procedure
+- id: t_Z53_8
+  type: terminal
+  code: Z53.8
+  description: Procedure and treatment not carried out for other reasons
+- id: t_Z53_9
+  type: terminal
+  code: Z53.9
+  description: Procedure and treatment not carried out, unspecified reason

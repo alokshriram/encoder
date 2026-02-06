@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N43
+  title: Hydrocele and spermatocele
+  description: Guided coding for hydrocele and spermatocele
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N43
+nodes:
+- id: q_N43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Encysted hydrocele
+    code: encysted_hydrocele
+    next: t_N43_0
+  - text: Infected hydrocele
+    code: infected_hydrocele
+    next: t_N43_1
+  - text: Other hydrocele
+    code: other_hydrocele
+    next: t_N43_2
+  - text: Hydrocele, unspecified
+    code: hydrocele_unspecified
+    next: t_N43_3
+  - text: Spermatocele of epididymis
+    code: spermatocele_of_epididymis
+    next: q_N43_4
+- id: q_N43_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N43_40
+  - text: single
+    code: single
+    next: t_N43_41
+  - text: multiple
+    code: multiple
+    next: t_N43_42
+- id: t_N43_0
+  type: terminal
+  code: N43.0
+  description: Encysted hydrocele
+- id: t_N43_1
+  type: terminal
+  code: N43.1
+  description: Infected hydrocele
+- id: t_N43_2
+  type: terminal
+  code: N43.2
+  description: Other hydrocele
+- id: t_N43_3
+  type: terminal
+  code: N43.3
+  description: Hydrocele, unspecified
+- id: t_N43_40
+  type: terminal
+  code: N43.40
+  description: Spermatocele of epididymis, unspecified
+- id: t_N43_41
+  type: terminal
+  code: N43.41
+  description: Spermatocele of epididymis, single
+- id: t_N43_42
+  type: terminal
+  code: N43.42
+  description: Spermatocele of epididymis, multiple

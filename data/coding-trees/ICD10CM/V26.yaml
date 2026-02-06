@@ -1,0 +1,487 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V26
+  title: Motorcycle rider injured in collision with other nonmotor vehicle
+  description: Guided coding for motorcycle rider injured in collision with other nonmotor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V26
+nodes:
+- id: q_V26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: driver injured in collision with other nonmotor vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V26_0
+  - text: passenger injured in collision with other nonmotor vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V26_1
+  - text: Unspecified motorcycle rider injured in collision with other nonmotor vehicle in nontraffic accident
+    code: unspecified_motorcycle_rider_i
+    next: q_V26_2
+  - text: Person boarding or alighting a motorcycle injured in collision with other nonmotor vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V26_3
+  - text: driver injured in collision with other nonmotor vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V26_4
+  - text: passenger injured in collision with other nonmotor vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V26_5
+  - text: Unspecified motorcycle rider injured in collision with other nonmotor vehicle in traffic accident
+    code: unspecified_motorcycle_rider_i_2
+    next: q_V26_9
+- id: q_V26_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_01XD
+  - text: sequela
+    code: sequela
+    next: t_V26_01XS
+- id: q_V26_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_09XD
+  - text: sequela
+    code: sequela
+    next: t_V26_09XS
+- id: q_V26_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in nontraffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V26_01
+  - text: Other motorcycle driver injured in collision with other nonmotor vehicle in nontraffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V26_09
+- id: q_V26_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_11XD
+  - text: sequela
+    code: sequela
+    next: t_V26_11XS
+- id: q_V26_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_19XD
+  - text: sequela
+    code: sequela
+    next: t_V26_19XS
+- id: q_V26_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in nontraffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V26_11
+  - text: Other motorcycle passenger injured in collision with other nonmotor vehicle in nontraffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V26_19
+- id: q_V26_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_21XD
+  - text: sequela
+    code: sequela
+    next: t_V26_21XS
+- id: q_V26_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_29XD
+  - text: sequela
+    code: sequela
+    next: t_V26_29XS
+- id: q_V26_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in nontraffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V26_21
+  - text: rider of other motorcycle injured in collision with other nonmotor vehicle in nontraffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V26_29
+- id: q_V26_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_31XD
+  - text: sequela
+    code: sequela
+    next: t_V26_31XS
+- id: q_V26_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_39XD
+  - text: sequela
+    code: sequela
+    next: t_V26_39XS
+- id: q_V26_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an electric (assisted) bicycle injured in collision with other nonmotor vehicle
+    code: an_electric_assisted_bicycle_i
+    next: q_V26_31
+  - text: other motorcycle injured in collision with other nonmotor vehicle
+    code: other_motorcycle_injured_in_co
+    next: q_V26_39
+- id: q_V26_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_41XD
+  - text: sequela
+    code: sequela
+    next: t_V26_41XS
+- id: q_V26_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_49XD
+  - text: sequela
+    code: sequela
+    next: t_V26_49XS
+- id: q_V26_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in traffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V26_41
+  - text: Other motorcycle driver injured in collision with other nonmotor vehicle in traffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V26_49
+- id: q_V26_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_51XD
+  - text: sequela
+    code: sequela
+    next: t_V26_51XS
+- id: q_V26_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_59XD
+  - text: sequela
+    code: sequela
+    next: t_V26_59XS
+- id: q_V26_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in traffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V26_51
+  - text: Other motorcycle passenger injured in collision with other nonmotor vehicle in traffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V26_59
+- id: q_V26_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_91XD
+  - text: sequela
+    code: sequela
+    next: t_V26_91XS
+- id: q_V26_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V26_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V26_99XD
+  - text: sequela
+    code: sequela
+    next: t_V26_99XS
+- id: q_V26_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in traffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V26_91
+  - text: rider of other motorcycle injured in collision with other nonmotor vehicle in traffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V26_99
+- id: t_V26_01XA
+  type: terminal
+  code: V26.01XA
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V26_01XD
+  type: terminal
+  code: V26.01XD
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V26_01XS
+  type: terminal
+  code: V26.01XS
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in nontraffic accident,
+    sequela
+- id: t_V26_09XA
+  type: terminal
+  code: V26.09XA
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V26_09XD
+  type: terminal
+  code: V26.09XD
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V26_09XS
+  type: terminal
+  code: V26.09XS
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V26_11XA
+  type: terminal
+  code: V26.11XA
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V26_11XD
+  type: terminal
+  code: V26.11XD
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V26_11XS
+  type: terminal
+  code: V26.11XS
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in nontraffic accident,
+    sequela
+- id: t_V26_19XA
+  type: terminal
+  code: V26.19XA
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V26_19XD
+  type: terminal
+  code: V26.19XD
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V26_19XS
+  type: terminal
+  code: V26.19XS
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V26_21XA
+  type: terminal
+  code: V26.21XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in nontraffic
+    accident, initial encounter
+- id: t_V26_21XD
+  type: terminal
+  code: V26.21XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V26_21XS
+  type: terminal
+  code: V26.21XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in nontraffic
+    accident, sequela
+- id: t_V26_29XA
+  type: terminal
+  code: V26.29XA
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V26_29XD
+  type: terminal
+  code: V26.29XD
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V26_29XS
+  type: terminal
+  code: V26.29XS
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in nontraffic accident,
+    sequela
+- id: t_V26_31XA
+  type: terminal
+  code: V26.31XA
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with other nonmotor vehicle,
+    initial encounter
+- id: t_V26_31XD
+  type: terminal
+  code: V26.31XD
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with other nonmotor vehicle,
+    subsequent encounter
+- id: t_V26_31XS
+  type: terminal
+  code: V26.31XS
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with other nonmotor vehicle,
+    sequela
+- id: t_V26_39XA
+  type: terminal
+  code: V26.39XA
+  description: Person boarding or alighting other motorcycle injured in collision with other nonmotor vehicle, initial encounter
+- id: t_V26_39XD
+  type: terminal
+  code: V26.39XD
+  description: Person boarding or alighting other motorcycle injured in collision with other nonmotor vehicle, subsequent
+    encounter
+- id: t_V26_39XS
+  type: terminal
+  code: V26.39XS
+  description: Person boarding or alighting other motorcycle injured in collision with other nonmotor vehicle, sequela
+- id: t_V26_41XA
+  type: terminal
+  code: V26.41XA
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in traffic accident, initial
+    encounter
+- id: t_V26_41XD
+  type: terminal
+  code: V26.41XD
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V26_41XS
+  type: terminal
+  code: V26.41XS
+  description: Electric (assisted) bicycle driver injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V26_49XA
+  type: terminal
+  code: V26.49XA
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V26_49XD
+  type: terminal
+  code: V26.49XD
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V26_49XS
+  type: terminal
+  code: V26.49XS
+  description: Other motorcycle driver injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V26_51XA
+  type: terminal
+  code: V26.51XA
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in traffic accident,
+    initial encounter
+- id: t_V26_51XD
+  type: terminal
+  code: V26.51XD
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V26_51XS
+  type: terminal
+  code: V26.51XS
+  description: Electric (assisted) bicycle passenger injured in collision with other nonmotor vehicle in traffic accident,
+    sequela
+- id: t_V26_59XA
+  type: terminal
+  code: V26.59XA
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V26_59XD
+  type: terminal
+  code: V26.59XD
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V26_59XS
+  type: terminal
+  code: V26.59XS
+  description: Other motorcycle passenger injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V26_91XA
+  type: terminal
+  code: V26.91XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in traffic accident,
+    initial encounter
+- id: t_V26_91XD
+  type: terminal
+  code: V26.91XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V26_91XS
+  type: terminal
+  code: V26.91XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with other nonmotor vehicle in traffic accident,
+    sequela
+- id: t_V26_99XA
+  type: terminal
+  code: V26.99XA
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in traffic accident,
+    initial encounter
+- id: t_V26_99XD
+  type: terminal
+  code: V26.99XD
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V26_99XS
+  type: terminal
+  code: V26.99XS
+  description: Unspecified rider of other motorcycle injured in collision with other nonmotor vehicle in traffic accident,
+    sequela

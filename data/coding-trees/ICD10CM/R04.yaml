@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R04
+  title: Hemorrhage from respiratory passages
+  description: Guided coding for hemorrhage from respiratory passages
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R04
+nodes:
+- id: q_R04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Epistaxis
+    code: epistaxis
+    next: t_R04_0
+  - text: throat
+    code: throat
+    next: t_R04_1
+  - text: Hemoptysis
+    code: hemoptysis
+    next: t_R04_2
+  - text: other sites in respiratory passages
+    code: other_sites_in_respiratory_pas
+    next: q_R04_8
+  - text: unspecified
+    code: unspecified
+    next: t_R04_9
+- id: q_R04_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute idiopathic pulmonary hemorrhage in infants
+    code: acute_idiopathic_pulmonary_hem
+    next: t_R04_81
+  - text: Hemorrhage from other sites in respiratory passages
+    code: hemorrhage_from_other_sites_in
+    next: t_R04_89
+- id: t_R04_0
+  type: terminal
+  code: R04.0
+  description: Epistaxis
+- id: t_R04_1
+  type: terminal
+  code: R04.1
+  description: Hemorrhage from throat
+- id: t_R04_2
+  type: terminal
+  code: R04.2
+  description: Hemoptysis
+- id: t_R04_81
+  type: terminal
+  code: R04.81
+  description: Acute idiopathic pulmonary hemorrhage in infants
+- id: t_R04_89
+  type: terminal
+  code: R04.89
+  description: Hemorrhage from other sites in respiratory passages
+- id: t_R04_9
+  type: terminal
+  code: R04.9
+  description: Hemorrhage from respiratory passages, unspecified

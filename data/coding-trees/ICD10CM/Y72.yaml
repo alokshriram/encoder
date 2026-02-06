@@ -1,0 +1,52 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y72
+  title: Otorhinolaryngological devices associated with adverse incidents
+  description: Guided coding for otorhinolaryngological devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y72
+nodes:
+- id: q_Y72
+  type: question
+  question: 'Select the specific type of otorhinolaryngological devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring otorhinolaryngological devices associated with adverse incidents
+    code: diagnostic_and_monitoring_otor
+    next: t_Y72_0
+  - text: Therapeutic (nonsurgical) and rehabilitative otorhinolaryngological devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y72_1
+  - text: Prosthetic and other implants, materials and accessory otorhinolaryngological devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y72_2
+  - text: Surgical instruments, materials and otorhinolaryngological devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y72_3
+  - text: Miscellaneous otorhinolaryngological devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_otorhinolaryngol
+    next: t_Y72_8
+- id: t_Y72_0
+  type: terminal
+  code: Y72.0
+  description: Diagnostic and monitoring otorhinolaryngological devices associated with adverse incidents
+- id: t_Y72_1
+  type: terminal
+  code: Y72.1
+  description: Therapeutic (nonsurgical) and rehabilitative otorhinolaryngological devices associated with adverse incidents
+- id: t_Y72_2
+  type: terminal
+  code: Y72.2
+  description: Prosthetic and other implants, materials and accessory otorhinolaryngological devices associated with adverse
+    incidents
+- id: t_Y72_3
+  type: terminal
+  code: Y72.3
+  description: Surgical instruments, materials and otorhinolaryngological devices (including sutures) associated with adverse
+    incidents
+- id: t_Y72_8
+  type: terminal
+  code: Y72.8
+  description: Miscellaneous otorhinolaryngological devices associated with adverse incidents, not elsewhere classified

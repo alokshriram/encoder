@@ -1,0 +1,268 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z68
+  title: Body mass index [BMI]
+  description: Guided coding for body mass index [bmi]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z68
+nodes:
+- id: q_Z68
+  type: question
+  question: 'Select the specific type of body mass index [bmi]:'
+  answers:
+  - text: 19.9 or less, adult
+    code: 19_9_or_less_adult
+    next: t_Z68_1
+  - text: 20-29, adult
+    code: 20_29_adult
+    next: q_Z68_2
+  - text: 30-39, adult
+    code: 30_39_adult
+    next: q_Z68_3
+  - text: 40 or greater, adult
+    code: 40_or_greater_adult
+    next: q_Z68_4
+  - text: pediatric
+    code: pediatric
+    next: q_Z68_5
+- id: q_Z68_2
+  type: question
+  question: 'Select the specific type of body mass index [bmi] 20-29, adult:'
+  answers:
+  - text: 20.0-20.9, adult
+    code: 20_0_20_9_adult
+    next: t_Z68_20
+  - text: 21.0-21.9, adult
+    code: 21_0_21_9_adult
+    next: t_Z68_21
+  - text: 22.0-22.9, adult
+    code: 22_0_22_9_adult
+    next: t_Z68_22
+  - text: 23.0-23.9, adult
+    code: 23_0_23_9_adult
+    next: t_Z68_23
+  - text: 24.0-24.9, adult
+    code: 24_0_24_9_adult
+    next: t_Z68_24
+  - text: 25.0-25.9, adult
+    code: 25_0_25_9_adult
+    next: t_Z68_25
+  - text: 26.0-26.9, adult
+    code: 26_0_26_9_adult
+    next: t_Z68_26
+  - text: 27.0-27.9, adult
+    code: 27_0_27_9_adult
+    next: t_Z68_27
+  - text: 28.0-28.9, adult
+    code: 28_0_28_9_adult
+    next: t_Z68_28
+  - text: 29.0-29.9, adult
+    code: 29_0_29_9_adult
+    next: t_Z68_29
+- id: q_Z68_3
+  type: question
+  question: 'Select the specific type of body mass index [bmi] 30-39, adult:'
+  answers:
+  - text: 30.0-30.9, adult
+    code: 30_0_30_9_adult
+    next: t_Z68_30
+  - text: 31.0-31.9, adult
+    code: 31_0_31_9_adult
+    next: t_Z68_31
+  - text: 32.0-32.9, adult
+    code: 32_0_32_9_adult
+    next: t_Z68_32
+  - text: 33.0-33.9, adult
+    code: 33_0_33_9_adult
+    next: t_Z68_33
+  - text: 34.0-34.9, adult
+    code: 34_0_34_9_adult
+    next: t_Z68_34
+  - text: 35.0-35.9, adult
+    code: 35_0_35_9_adult
+    next: t_Z68_35
+  - text: 36.0-36.9, adult
+    code: 36_0_36_9_adult
+    next: t_Z68_36
+  - text: 37.0-37.9, adult
+    code: 37_0_37_9_adult
+    next: t_Z68_37
+  - text: 38.0-38.9, adult
+    code: 38_0_38_9_adult
+    next: t_Z68_38
+  - text: 39.0-39.9, adult
+    code: 39_0_39_9_adult
+    next: t_Z68_39
+- id: q_Z68_4
+  type: question
+  question: 'Select the specific type of body mass index [bmi] 40 or greater, adult:'
+  answers:
+  - text: 40.0-44.9, adult
+    code: 40_0_44_9_adult
+    next: t_Z68_41
+  - text: 45.0-49.9, adult
+    code: 45_0_49_9_adult
+    next: t_Z68_42
+  - text: 50.0-59.9, adult
+    code: 50_0_59_9_adult
+    next: t_Z68_43
+  - text: 60.0-69.9, adult
+    code: 60_0_69_9_adult
+    next: t_Z68_44
+  - text: 70 or greater, adult
+    code: 70_or_greater_adult
+    next: t_Z68_45
+- id: q_Z68_5
+  type: question
+  question: 'Select the specific type of body mass index [bmi] pediatric:'
+  answers:
+  - text: less than 5th percentile for age
+    code: less_than_5th_percentile_for_a
+    next: t_Z68_51
+  - text: 5th percentile to less than 85th percentile for age
+    code: 5th_percentile_to_less_than_85
+    next: t_Z68_52
+  - text: 85th percentile to less than 95th percentile for age
+    code: 85th_percentile_to_less_than_9
+    next: t_Z68_53
+  - text: 95th percentile for age to less than 120% of the 95th percentile for age
+    code: 95th_percentile_for_age_to_les
+    next: t_Z68_54
+  - text: 120% of the 95th percentile for age to less than 140% of the 95th percentile for age
+    code: 120_of_the_95th_percentile_for
+    next: t_Z68_55
+  - text: greater than or equal to 140% of the 95th percentile for age
+    code: greater_than_or_equal_to_140_o
+    next: t_Z68_56
+- id: t_Z68_1
+  type: terminal
+  code: Z68.1
+  description: Body mass index [BMI] 19.9 or less, adult
+- id: t_Z68_20
+  type: terminal
+  code: Z68.20
+  description: Body mass index [BMI] 20.0-20.9, adult
+- id: t_Z68_21
+  type: terminal
+  code: Z68.21
+  description: Body mass index [BMI] 21.0-21.9, adult
+- id: t_Z68_22
+  type: terminal
+  code: Z68.22
+  description: Body mass index [BMI] 22.0-22.9, adult
+- id: t_Z68_23
+  type: terminal
+  code: Z68.23
+  description: Body mass index [BMI] 23.0-23.9, adult
+- id: t_Z68_24
+  type: terminal
+  code: Z68.24
+  description: Body mass index [BMI] 24.0-24.9, adult
+- id: t_Z68_25
+  type: terminal
+  code: Z68.25
+  description: Body mass index [BMI] 25.0-25.9, adult
+- id: t_Z68_26
+  type: terminal
+  code: Z68.26
+  description: Body mass index [BMI] 26.0-26.9, adult
+- id: t_Z68_27
+  type: terminal
+  code: Z68.27
+  description: Body mass index [BMI] 27.0-27.9, adult
+- id: t_Z68_28
+  type: terminal
+  code: Z68.28
+  description: Body mass index [BMI] 28.0-28.9, adult
+- id: t_Z68_29
+  type: terminal
+  code: Z68.29
+  description: Body mass index [BMI] 29.0-29.9, adult
+- id: t_Z68_30
+  type: terminal
+  code: Z68.30
+  description: Body mass index [BMI] 30.0-30.9, adult
+- id: t_Z68_31
+  type: terminal
+  code: Z68.31
+  description: Body mass index [BMI] 31.0-31.9, adult
+- id: t_Z68_32
+  type: terminal
+  code: Z68.32
+  description: Body mass index [BMI] 32.0-32.9, adult
+- id: t_Z68_33
+  type: terminal
+  code: Z68.33
+  description: Body mass index [BMI] 33.0-33.9, adult
+- id: t_Z68_34
+  type: terminal
+  code: Z68.34
+  description: Body mass index [BMI] 34.0-34.9, adult
+- id: t_Z68_35
+  type: terminal
+  code: Z68.35
+  description: Body mass index [BMI] 35.0-35.9, adult
+- id: t_Z68_36
+  type: terminal
+  code: Z68.36
+  description: Body mass index [BMI] 36.0-36.9, adult
+- id: t_Z68_37
+  type: terminal
+  code: Z68.37
+  description: Body mass index [BMI] 37.0-37.9, adult
+- id: t_Z68_38
+  type: terminal
+  code: Z68.38
+  description: Body mass index [BMI] 38.0-38.9, adult
+- id: t_Z68_39
+  type: terminal
+  code: Z68.39
+  description: Body mass index [BMI] 39.0-39.9, adult
+- id: t_Z68_41
+  type: terminal
+  code: Z68.41
+  description: Body mass index [BMI] 40.0-44.9, adult
+- id: t_Z68_42
+  type: terminal
+  code: Z68.42
+  description: Body mass index [BMI] 45.0-49.9, adult
+- id: t_Z68_43
+  type: terminal
+  code: Z68.43
+  description: Body mass index [BMI] 50.0-59.9, adult
+- id: t_Z68_44
+  type: terminal
+  code: Z68.44
+  description: Body mass index [BMI] 60.0-69.9, adult
+- id: t_Z68_45
+  type: terminal
+  code: Z68.45
+  description: Body mass index [BMI] 70 or greater, adult
+- id: t_Z68_51
+  type: terminal
+  code: Z68.51
+  description: Body mass index [BMI] pediatric, less than 5th percentile for age
+- id: t_Z68_52
+  type: terminal
+  code: Z68.52
+  description: Body mass index [BMI] pediatric, 5th percentile to less than 85th percentile for age
+- id: t_Z68_53
+  type: terminal
+  code: Z68.53
+  description: Body mass index [BMI] pediatric, 85th percentile to less than 95th percentile for age
+- id: t_Z68_54
+  type: terminal
+  code: Z68.54
+  description: Body mass index [BMI] pediatric, 95th percentile for age to less than 120% of the 95th percentile for age
+- id: t_Z68_55
+  type: terminal
+  code: Z68.55
+  description: Body mass index [BMI] pediatric, 120% of the 95th percentile for age to less than 140% of the 95th percentile
+    for age
+- id: t_Z68_56
+  type: terminal
+  code: Z68.56
+  description: Body mass index [BMI] pediatric, greater than or equal to 140% of the 95th percentile for age

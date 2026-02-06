@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C94
+  title: Other leukemias of specified cell type
+  description: Guided coding for other leukemias of specified cell type
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C94
+nodes:
+- id: q_C94
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute erythroid leukemia
+    code: acute_erythroid_leukemia
+    next: q_C94_0
+  - text: Acute megakaryoblastic leukemia
+    code: acute_megakaryoblastic_leukemi
+    next: q_C94_2
+  - text: Mast cell leukemia
+    code: mast_cell_leukemia
+    next: q_C94_3
+  - text: Acute panmyelosis with myelofibrosis
+    code: acute_panmyelosis_with_myelofi
+    next: q_C94_4
+  - text: Myelodysplastic disease, not elsewhere classified
+    code: myelodysplastic_disease_not_el
+    next: t_C94_6
+  - text: specified leukemias
+    code: specified_leukemias
+    next: q_C94_8
+- id: q_C94_0
+  type: question
+  question: 'Select the specific type of acute erythroid leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C94_00
+  - text: in remission
+    code: in_remission
+    next: t_C94_01
+  - text: in relapse
+    code: in_relapse
+    next: t_C94_02
+- id: q_C94_2
+  type: question
+  question: 'Select the specific type of acute megakaryoblastic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C94_20
+  - text: in remission
+    code: in_remission
+    next: t_C94_21
+  - text: in relapse
+    code: in_relapse
+    next: t_C94_22
+- id: q_C94_3
+  type: question
+  question: 'Select the specific type of mast cell leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C94_30
+  - text: in remission
+    code: in_remission
+    next: t_C94_31
+  - text: in relapse
+    code: in_relapse
+    next: t_C94_32
+- id: q_C94_4
+  type: question
+  question: 'Select the specific type of acute panmyelosis with myelofibrosis:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C94_40
+  - text: in remission
+    code: in_remission
+    next: t_C94_41
+  - text: in relapse
+    code: in_relapse
+    next: t_C94_42
+- id: q_C94_8
+  type: question
+  question: 'Select the specific type of other specified leukemias:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C94_80
+  - text: in remission
+    code: in_remission
+    next: t_C94_81
+  - text: in relapse
+    code: in_relapse
+    next: t_C94_82
+- id: t_C94_00
+  type: terminal
+  code: C94.00
+  description: Acute erythroid leukemia, not having achieved remission
+- id: t_C94_01
+  type: terminal
+  code: C94.01
+  description: Acute erythroid leukemia, in remission
+- id: t_C94_02
+  type: terminal
+  code: C94.02
+  description: Acute erythroid leukemia, in relapse
+- id: t_C94_20
+  type: terminal
+  code: C94.20
+  description: Acute megakaryoblastic leukemia not having achieved remission
+- id: t_C94_21
+  type: terminal
+  code: C94.21
+  description: Acute megakaryoblastic leukemia, in remission
+- id: t_C94_22
+  type: terminal
+  code: C94.22
+  description: Acute megakaryoblastic leukemia, in relapse
+- id: t_C94_30
+  type: terminal
+  code: C94.30
+  description: Mast cell leukemia not having achieved remission
+- id: t_C94_31
+  type: terminal
+  code: C94.31
+  description: Mast cell leukemia, in remission
+- id: t_C94_32
+  type: terminal
+  code: C94.32
+  description: Mast cell leukemia, in relapse
+- id: t_C94_40
+  type: terminal
+  code: C94.40
+  description: Acute panmyelosis with myelofibrosis not having achieved remission
+- id: t_C94_41
+  type: terminal
+  code: C94.41
+  description: Acute panmyelosis with myelofibrosis, in remission
+- id: t_C94_42
+  type: terminal
+  code: C94.42
+  description: Acute panmyelosis with myelofibrosis, in relapse
+- id: t_C94_6
+  type: terminal
+  code: C94.6
+  description: Myelodysplastic disease, not elsewhere classified
+- id: t_C94_80
+  type: terminal
+  code: C94.80
+  description: Other specified leukemias not having achieved remission
+- id: t_C94_81
+  type: terminal
+  code: C94.81
+  description: Other specified leukemias, in remission
+- id: t_C94_82
+  type: terminal
+  code: C94.82
+  description: Other specified leukemias, in relapse

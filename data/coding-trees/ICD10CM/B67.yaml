@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B67
+  title: Echinococcosis
+  description: Guided coding for echinococcosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B67
+nodes:
+- id: q_B67
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Echinococcus granulosus infection of liver
+    code: echinococcus_granulosus_infect
+    next: t_B67_0
+  - text: Echinococcus granulosus infection of lung
+    code: echinococcus_granulosus_infect_2
+    next: t_B67_1
+  - text: Echinococcus granulosus infection of bone
+    code: echinococcus_granulosus_infect_3
+    next: t_B67_2
+  - text: Echinococcus granulosus infection, other and multiple sites
+    code: echinococcus_granulosus_infect_4
+    next: q_B67_3
+  - text: Echinococcus granulosus infection, unspecified
+    code: echinococcus_granulosus_infect_5
+    next: t_B67_4
+  - text: Echinococcus multilocularis infection of liver
+    code: echinococcus_multilocularis_in
+    next: t_B67_5
+  - text: Echinococcus multilocularis infection, other and multiple sites
+    code: echinococcus_multilocularis_in_2
+    next: q_B67_6
+  - text: Echinococcus multilocularis infection, unspecified
+    code: echinococcus_multilocularis_in_3
+    next: t_B67_7
+  - text: unspecified, of liver
+    code: unspecified_of_liver
+    next: t_B67_8
+  - text: other and unspecified
+    code: other_and_unspecified
+    next: q_B67_9
+- id: q_B67_3
+  type: question
+  question: 'Select the specific type of echinococcus granulosus infection, other and multiple sites:'
+  answers:
+  - text: thyroid gland
+    code: thyroid_gland
+    next: t_B67_31
+  - text: multiple sites
+    code: multiple_sites
+    next: t_B67_32
+  - text: sites
+    code: sites
+    next: t_B67_39
+- id: q_B67_6
+  type: question
+  question: 'Select the specific type of echinococcus multilocularis infection, other and multiple sites:'
+  answers:
+  - text: multiple sites
+    code: multiple_sites
+    next: t_B67_61
+  - text: sites
+    code: sites
+    next: t_B67_69
+- id: q_B67_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B67_90
+  - text: Other echinococcosis
+    code: other_echinococcosis
+    next: t_B67_99
+- id: t_B67_0
+  type: terminal
+  code: B67.0
+  description: Echinococcus granulosus infection of liver
+- id: t_B67_1
+  type: terminal
+  code: B67.1
+  description: Echinococcus granulosus infection of lung
+- id: t_B67_2
+  type: terminal
+  code: B67.2
+  description: Echinococcus granulosus infection of bone
+- id: t_B67_31
+  type: terminal
+  code: B67.31
+  description: Echinococcus granulosus infection, thyroid gland
+- id: t_B67_32
+  type: terminal
+  code: B67.32
+  description: Echinococcus granulosus infection, multiple sites
+- id: t_B67_39
+  type: terminal
+  code: B67.39
+  description: Echinococcus granulosus infection, other sites
+- id: t_B67_4
+  type: terminal
+  code: B67.4
+  description: Echinococcus granulosus infection, unspecified
+- id: t_B67_5
+  type: terminal
+  code: B67.5
+  description: Echinococcus multilocularis infection of liver
+- id: t_B67_61
+  type: terminal
+  code: B67.61
+  description: Echinococcus multilocularis infection, multiple sites
+- id: t_B67_69
+  type: terminal
+  code: B67.69
+  description: Echinococcus multilocularis infection, other sites
+- id: t_B67_7
+  type: terminal
+  code: B67.7
+  description: Echinococcus multilocularis infection, unspecified
+- id: t_B67_8
+  type: terminal
+  code: B67.8
+  description: Echinococcosis, unspecified, of liver
+- id: t_B67_90
+  type: terminal
+  code: B67.90
+  description: Echinococcosis, unspecified
+- id: t_B67_99
+  type: terminal
+  code: B67.99
+  description: Other echinococcosis

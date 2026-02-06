@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C63
+  title: Malignant neoplasm of other and unspecified male genital organs
+  description: Guided coding for malignant neoplasm of other and unspecified male genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C63
+nodes:
+- id: q_C63
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and unspecified male genital organs:'
+  answers:
+  - text: epididymis
+    code: epididymis
+    next: q_C63_0
+  - text: spermatic cord
+    code: spermatic_cord
+    next: q_C63_1
+  - text: scrotum
+    code: scrotum
+    next: t_C63_2
+  - text: specified male genital organs
+    code: specified_male_genital_organs
+    next: t_C63_7
+  - text: overlapping sites of male genital organs
+    code: overlapping_sites_of_male_geni
+    next: t_C63_8
+  - text: male genital organ, unspecified
+    code: male_genital_organ_unspecified
+    next: t_C63_9
+- id: q_C63_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified epididymis
+    code: unspecified_epididymis
+    next: t_C63_00
+  - text: right epididymis
+    code: right_epididymis
+    next: t_C63_01
+  - text: left epididymis
+    code: left_epididymis
+    next: t_C63_02
+- id: q_C63_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified spermatic cord
+    code: unspecified_spermatic_cord
+    next: t_C63_10
+  - text: right spermatic cord
+    code: right_spermatic_cord
+    next: t_C63_11
+  - text: left spermatic cord
+    code: left_spermatic_cord
+    next: t_C63_12
+- id: t_C63_00
+  type: terminal
+  code: C63.00
+  description: Malignant neoplasm of unspecified epididymis
+- id: t_C63_01
+  type: terminal
+  code: C63.01
+  description: Malignant neoplasm of right epididymis
+- id: t_C63_02
+  type: terminal
+  code: C63.02
+  description: Malignant neoplasm of left epididymis
+- id: t_C63_10
+  type: terminal
+  code: C63.10
+  description: Malignant neoplasm of unspecified spermatic cord
+- id: t_C63_11
+  type: terminal
+  code: C63.11
+  description: Malignant neoplasm of right spermatic cord
+- id: t_C63_12
+  type: terminal
+  code: C63.12
+  description: Malignant neoplasm of left spermatic cord
+- id: t_C63_2
+  type: terminal
+  code: C63.2
+  description: Malignant neoplasm of scrotum
+- id: t_C63_7
+  type: terminal
+  code: C63.7
+  description: Malignant neoplasm of other specified male genital organs
+- id: t_C63_8
+  type: terminal
+  code: C63.8
+  description: Malignant neoplasm of overlapping sites of male genital organs
+- id: t_C63_9
+  type: terminal
+  code: C63.9
+  description: Malignant neoplasm of male genital organ, unspecified

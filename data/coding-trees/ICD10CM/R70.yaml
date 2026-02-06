@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R70
+  title: Elevated erythrocyte sedimentation rate and abnormality of plasma viscosity
+  description: Guided coding for elevated erythrocyte sedimentation rate and abnormality of plasma viscosity
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R70
+nodes:
+- id: q_R70
+  type: question
+  question: 'Select the specific type of elevated erythrocyte sedimentation rate and abnormality of plasma viscosity:'
+  answers:
+  - text: Elevated erythrocyte sedimentation rate
+    code: elevated_erythrocyte_sedimenta
+    next: t_R70_0
+  - text: Abnormal plasma viscosity
+    code: abnormal_plasma_viscosity
+    next: t_R70_1
+- id: t_R70_0
+  type: terminal
+  code: R70.0
+  description: Elevated erythrocyte sedimentation rate
+- id: t_R70_1
+  type: terminal
+  code: R70.1
+  description: Abnormal plasma viscosity

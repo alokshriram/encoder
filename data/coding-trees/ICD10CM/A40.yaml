@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A40
+  title: Streptococcal sepsis
+  description: Guided coding for streptococcal sepsis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A40
+nodes:
+- id: q_A40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sepsis due to streptococcus, group A
+    code: sepsis_due_to_streptococcus_gr
+    next: t_A40_0
+  - text: Sepsis due to streptococcus, group B
+    code: sepsis_due_to_streptococcus_gr_2
+    next: t_A40_1
+  - text: Sepsis due to Streptococcus pneumoniae
+    code: sepsis_due_to_streptococcus_pn
+    next: t_A40_3
+  - text: Other streptococcal sepsis
+    code: other_streptococcal_sepsis
+    next: t_A40_8
+  - text: unspecified
+    code: unspecified
+    next: t_A40_9
+- id: t_A40_0
+  type: terminal
+  code: A40.0
+  description: Sepsis due to streptococcus, group A
+- id: t_A40_1
+  type: terminal
+  code: A40.1
+  description: Sepsis due to streptococcus, group B
+- id: t_A40_3
+  type: terminal
+  code: A40.3
+  description: Sepsis due to Streptococcus pneumoniae
+- id: t_A40_8
+  type: terminal
+  code: A40.8
+  description: Other streptococcal sepsis
+- id: t_A40_9
+  type: terminal
+  code: A40.9
+  description: Streptococcal sepsis, unspecified

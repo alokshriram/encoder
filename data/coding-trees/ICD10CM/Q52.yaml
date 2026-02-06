@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q52
+  title: Other congenital malformations of female genitalia
+  description: Guided coding for other congenital malformations of female genitalia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q52
+nodes:
+- id: q_Q52
+  type: question
+  question: 'Select the specific type of other congenital malformations of female genitalia:'
+  answers:
+  - text: Congenital absence of vagina
+    code: congenital_absence_of_vagina
+    next: t_Q52_0
+  - text: Doubling of vagina
+    code: doubling_of_vagina
+    next: q_Q52_1
+  - text: Congenital rectovaginal fistula
+    code: congenital_rectovaginal_fistul
+    next: t_Q52_2
+  - text: Imperforate hymen
+    code: imperforate_hymen
+    next: t_Q52_3
+  - text: vagina
+    code: vagina
+    next: t_Q52_4
+  - text: Fusion of labia
+    code: fusion_of_labia
+    next: t_Q52_5
+  - text: Congenital malformation of clitoris
+    code: congenital_malformation_of_cli
+    next: t_Q52_6
+  - text: and unspecified congenital malformations of vulva
+    code: and_unspecified_congenital_mal
+    next: q_Q52_7
+  - text: specified congenital malformations of female genitalia
+    code: specified_congenital_malformat
+    next: t_Q52_8
+  - text: Congenital malformation of female genitalia, unspecified
+    code: congenital_malformation_of_fem
+    next: t_Q52_9
+- id: q_Q52_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: nonobstructing
+    code: nonobstructing
+    next: t_Q52_120
+  - text: obstructing, right side
+    code: obstructing_right_side
+    next: t_Q52_121
+  - text: obstructing, left side
+    code: obstructing_left_side
+    next: t_Q52_122
+  - text: microperforate, right side
+    code: microperforate_right_side
+    next: t_Q52_123
+  - text: microperforate, left side
+    code: microperforate_left_side
+    next: t_Q52_124
+  - text: Other and unspecified longitudinal vaginal septum
+    code: other_and_unspecified_longitud
+    next: t_Q52_129
+- id: q_Q52_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q52_10
+  - text: Transverse vaginal septum
+    code: transverse_vaginal_septum
+    next: t_Q52_11
+  - text: Longitudinal vaginal septum
+    code: longitudinal_vaginal_septum
+    next: q_Q52_12
+- id: q_Q52_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified congenital malformations of vulva
+    code: unspecified_congenital_malform
+    next: t_Q52_70
+  - text: Congenital absence of vulva
+    code: congenital_absence_of_vulva
+    next: t_Q52_71
+  - text: congenital malformations of vulva
+    code: congenital_malformations_of_vu
+    next: t_Q52_79
+- id: t_Q52_0
+  type: terminal
+  code: Q52.0
+  description: Congenital absence of vagina
+- id: t_Q52_10
+  type: terminal
+  code: Q52.10
+  description: Doubling of vagina, unspecified
+- id: t_Q52_11
+  type: terminal
+  code: Q52.11
+  description: Transverse vaginal septum
+- id: t_Q52_120
+  type: terminal
+  code: Q52.120
+  description: Longitudinal vaginal septum, nonobstructing
+- id: t_Q52_121
+  type: terminal
+  code: Q52.121
+  description: Longitudinal vaginal septum, obstructing, right side
+- id: t_Q52_122
+  type: terminal
+  code: Q52.122
+  description: Longitudinal vaginal septum, obstructing, left side
+- id: t_Q52_123
+  type: terminal
+  code: Q52.123
+  description: Longitudinal vaginal septum, microperforate, right side
+- id: t_Q52_124
+  type: terminal
+  code: Q52.124
+  description: Longitudinal vaginal septum, microperforate, left side
+- id: t_Q52_129
+  type: terminal
+  code: Q52.129
+  description: Other and unspecified longitudinal vaginal septum
+- id: t_Q52_2
+  type: terminal
+  code: Q52.2
+  description: Congenital rectovaginal fistula
+- id: t_Q52_3
+  type: terminal
+  code: Q52.3
+  description: Imperforate hymen
+- id: t_Q52_4
+  type: terminal
+  code: Q52.4
+  description: Other congenital malformations of vagina
+- id: t_Q52_5
+  type: terminal
+  code: Q52.5
+  description: Fusion of labia
+- id: t_Q52_6
+  type: terminal
+  code: Q52.6
+  description: Congenital malformation of clitoris
+- id: t_Q52_70
+  type: terminal
+  code: Q52.70
+  description: Unspecified congenital malformations of vulva
+- id: t_Q52_71
+  type: terminal
+  code: Q52.71
+  description: Congenital absence of vulva
+- id: t_Q52_79
+  type: terminal
+  code: Q52.79
+  description: Other congenital malformations of vulva
+- id: t_Q52_8
+  type: terminal
+  code: Q52.8
+  description: Other specified congenital malformations of female genitalia
+- id: t_Q52_9
+  type: terminal
+  code: Q52.9
+  description: Congenital malformation of female genitalia, unspecified

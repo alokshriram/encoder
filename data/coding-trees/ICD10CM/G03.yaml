@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G03
+  title: Meningitis due to other and unspecified causes
+  description: Guided coding for meningitis due to other and unspecified causes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G03
+nodes:
+- id: q_G03
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Nonpyogenic meningitis
+    code: nonpyogenic_meningitis
+    next: t_G03_0
+  - text: Chronic meningitis
+    code: chronic_meningitis
+    next: t_G03_1
+  - text: Benign recurrent meningitis [Mollaret]
+    code: benign_recurrent_meningitis_mo
+    next: t_G03_2
+  - text: specified causes
+    code: specified_causes
+    next: t_G03_8
+  - text: Meningitis, unspecified
+    code: meningitis_unspecified
+    next: t_G03_9
+- id: t_G03_0
+  type: terminal
+  code: G03.0
+  description: Nonpyogenic meningitis
+- id: t_G03_1
+  type: terminal
+  code: G03.1
+  description: Chronic meningitis
+- id: t_G03_2
+  type: terminal
+  code: G03.2
+  description: Benign recurrent meningitis [Mollaret]
+- id: t_G03_8
+  type: terminal
+  code: G03.8
+  description: Meningitis due to other specified causes
+- id: t_G03_9
+  type: terminal
+  code: G03.9
+  description: Meningitis, unspecified

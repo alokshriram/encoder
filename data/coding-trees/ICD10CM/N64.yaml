@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N64
+  title: Other disorders of breast
+  description: Guided coding for other disorders of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N64
+nodes:
+- id: q_N64
+  type: question
+  question: 'Select the specific type of other disorders of breast:'
+  answers:
+  - text: Fissure and fistula of nipple
+    code: fissure_and_fistula_of_nipple
+    next: t_N64_0
+  - text: Fat necrosis of breast
+    code: fat_necrosis_of_breast
+    next: t_N64_1
+  - text: Atrophy of breast
+    code: atrophy_of_breast
+    next: t_N64_2
+  - text: Galactorrhea not associated with childbirth
+    code: galactorrhea_not_associated_wi
+    next: t_N64_3
+  - text: Mastodynia
+    code: mastodynia
+    next: t_N64_4
+  - text: signs and symptoms in breast
+    code: signs_and_symptoms_in_breast
+    next: q_N64_5
+  - text: specified disorders of breast
+    code: specified_disorders_of_breast
+    next: q_N64_8
+  - text: Disorder of breast, unspecified
+    code: disorder_of_breast_unspecified
+    next: t_N64_9
+- id: q_N64_5
+  type: question
+  question: 'Select the specific type of other signs and symptoms in breast:'
+  answers:
+  - text: Induration of breast
+    code: induration_of_breast
+    next: t_N64_51
+  - text: Nipple discharge
+    code: nipple_discharge
+    next: t_N64_52
+  - text: Retraction of nipple
+    code: retraction_of_nipple
+    next: t_N64_53
+  - text: Other signs and symptoms in breast
+    code: other_signs_and_symptoms_in_br
+    next: t_N64_59
+- id: q_N64_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ptosis of breast
+    code: ptosis_of_breast
+    next: t_N64_81
+  - text: Hypoplasia of breast
+    code: hypoplasia_of_breast
+    next: t_N64_82
+  - text: Other specified disorders of breast
+    code: other_specified_disorders_of_b
+    next: t_N64_89
+- id: t_N64_0
+  type: terminal
+  code: N64.0
+  description: Fissure and fistula of nipple
+- id: t_N64_1
+  type: terminal
+  code: N64.1
+  description: Fat necrosis of breast
+- id: t_N64_2
+  type: terminal
+  code: N64.2
+  description: Atrophy of breast
+- id: t_N64_3
+  type: terminal
+  code: N64.3
+  description: Galactorrhea not associated with childbirth
+- id: t_N64_4
+  type: terminal
+  code: N64.4
+  description: Mastodynia
+- id: t_N64_51
+  type: terminal
+  code: N64.51
+  description: Induration of breast
+- id: t_N64_52
+  type: terminal
+  code: N64.52
+  description: Nipple discharge
+- id: t_N64_53
+  type: terminal
+  code: N64.53
+  description: Retraction of nipple
+- id: t_N64_59
+  type: terminal
+  code: N64.59
+  description: Other signs and symptoms in breast
+- id: t_N64_81
+  type: terminal
+  code: N64.81
+  description: Ptosis of breast
+- id: t_N64_82
+  type: terminal
+  code: N64.82
+  description: Hypoplasia of breast
+- id: t_N64_89
+  type: terminal
+  code: N64.89
+  description: Other specified disorders of breast
+- id: t_N64_9
+  type: terminal
+  code: N64.9
+  description: Disorder of breast, unspecified

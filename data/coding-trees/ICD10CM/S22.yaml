@@ -1,0 +1,2999 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S22
+  title: Fracture of rib(s), sternum and thoracic spine
+  description: Guided coding for fracture of rib(s), sternum and thoracic spine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S22
+nodes:
+- id: q_S22
+  type: question
+  question: 'Select the specific type of fracture of rib(s), sternum and thoracic spine:'
+  answers:
+  - text: thoracic vertebra
+    code: thoracic_vertebra
+    next: q_S22_0
+  - text: sternum
+    code: sternum
+    next: q_S22_2
+  - text: one rib
+    code: one_rib
+    next: q_S22_3
+  - text: Multiple fractures of ribs
+    code: multiple_fractures_of_ribs
+    next: q_S22_4
+  - text: Flail chest
+    code: flail_chest
+    next: q_S22_5
+  - text: bony thorax, part unspecified
+    code: bony_thorax_part_unspecified
+    next: q_S22_9
+- id: q_S22_000
+  type: question
+  question: 'Select the specific type of wedge compression fracture of unspecified thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_000A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_000B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_000D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_000G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_000K
+  - text: sequela
+    code: sequela
+    next: t_S22_000S
+- id: q_S22_001
+  type: question
+  question: 'Select the specific type of stable burst fracture of unspecified thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_001A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_001B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_001D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_001G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_001K
+  - text: sequela
+    code: sequela
+    next: t_S22_001S
+- id: q_S22_002
+  type: question
+  question: 'Select the specific type of unstable burst fracture of unspecified thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_002A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_002B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_002D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_002G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_002K
+  - text: sequela
+    code: sequela
+    next: t_S22_002S
+- id: q_S22_008
+  type: question
+  question: 'Select the specific type of other fracture of unspecified thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_008A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_008B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_008D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_008G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_008K
+  - text: sequela
+    code: sequela
+    next: t_S22_008S
+- id: q_S22_009
+  type: question
+  question: 'Select the specific type of unspecified fracture of unspecified thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_009A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_009B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_009D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_009G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_009K
+  - text: sequela
+    code: sequela
+    next: t_S22_009S
+- id: q_S22_00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of unspecified thoracic vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_000
+  - text: Stable burst fracture of unspecified thoracic vertebra
+    code: stable_burst_fracture_of_unspe
+    next: q_S22_001
+  - text: Unstable burst fracture of unspecified thoracic vertebra
+    code: unstable_burst_fracture_of_uns
+    next: q_S22_002
+  - text: Other fracture of unspecified thoracic vertebra
+    code: other_fracture_of_unspecified_
+    next: q_S22_008
+  - text: Unspecified fracture of unspecified thoracic vertebra
+    code: unspecified_fracture_of_unspec
+    next: q_S22_009
+- id: q_S22_010
+  type: question
+  question: 'Select the specific type of wedge compression fracture of first thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_010A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_010B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_010D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_010G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_010K
+  - text: sequela
+    code: sequela
+    next: t_S22_010S
+- id: q_S22_011
+  type: question
+  question: 'Select the specific type of stable burst fracture of first thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_011A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_011B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_011D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_011G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_011K
+  - text: sequela
+    code: sequela
+    next: t_S22_011S
+- id: q_S22_012
+  type: question
+  question: 'Select the specific type of unstable burst fracture of first thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_012A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_012B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_012D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_012G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_012K
+  - text: sequela
+    code: sequela
+    next: t_S22_012S
+- id: q_S22_018
+  type: question
+  question: 'Select the specific type of other fracture of first thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_018A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_018B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_018D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_018G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_018K
+  - text: sequela
+    code: sequela
+    next: t_S22_018S
+- id: q_S22_019
+  type: question
+  question: 'Select the specific type of unspecified fracture of first thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_019A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_019B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_019D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_019G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_019K
+  - text: sequela
+    code: sequela
+    next: t_S22_019S
+- id: q_S22_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of first thoracic vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_010
+  - text: Stable burst fracture of first thoracic vertebra
+    code: stable_burst_fracture_of_first
+    next: q_S22_011
+  - text: Unstable burst fracture of first thoracic vertebra
+    code: unstable_burst_fracture_of_fir
+    next: q_S22_012
+  - text: Other fracture of first thoracic vertebra
+    code: other_fracture_of_first_thorac
+    next: q_S22_018
+  - text: Unspecified fracture of first thoracic vertebra
+    code: unspecified_fracture_of_first_
+    next: q_S22_019
+- id: q_S22_020
+  type: question
+  question: 'Select the specific type of wedge compression fracture of second thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_020A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_020B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_020D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_020G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_020K
+  - text: sequela
+    code: sequela
+    next: t_S22_020S
+- id: q_S22_021
+  type: question
+  question: 'Select the specific type of stable burst fracture of second thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_021A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_021B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_021D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_021G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_021K
+  - text: sequela
+    code: sequela
+    next: t_S22_021S
+- id: q_S22_022
+  type: question
+  question: 'Select the specific type of unstable burst fracture of second thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_022A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_022B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_022D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_022G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_022K
+  - text: sequela
+    code: sequela
+    next: t_S22_022S
+- id: q_S22_028
+  type: question
+  question: 'Select the specific type of other fracture of second thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_028A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_028B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_028D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_028G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_028K
+  - text: sequela
+    code: sequela
+    next: t_S22_028S
+- id: q_S22_029
+  type: question
+  question: 'Select the specific type of unspecified fracture of second thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_029A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_029B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_029D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_029G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_029K
+  - text: sequela
+    code: sequela
+    next: t_S22_029S
+- id: q_S22_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of second thoracic vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_020
+  - text: Stable burst fracture of second thoracic vertebra
+    code: stable_burst_fracture_of_secon
+    next: q_S22_021
+  - text: Unstable burst fracture of second thoracic vertebra
+    code: unstable_burst_fracture_of_sec
+    next: q_S22_022
+  - text: Other fracture of second thoracic vertebra
+    code: other_fracture_of_second_thora
+    next: q_S22_028
+  - text: Unspecified fracture of second thoracic vertebra
+    code: unspecified_fracture_of_second
+    next: q_S22_029
+- id: q_S22_030
+  type: question
+  question: 'Select the specific type of wedge compression fracture of third thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_030A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_030B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_030D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_030G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_030K
+  - text: sequela
+    code: sequela
+    next: t_S22_030S
+- id: q_S22_031
+  type: question
+  question: 'Select the specific type of stable burst fracture of third thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_031A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_031B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_031D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_031G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_031K
+  - text: sequela
+    code: sequela
+    next: t_S22_031S
+- id: q_S22_032
+  type: question
+  question: 'Select the specific type of unstable burst fracture of third thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_032A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_032B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_032D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_032G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_032K
+  - text: sequela
+    code: sequela
+    next: t_S22_032S
+- id: q_S22_038
+  type: question
+  question: 'Select the specific type of other fracture of third thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_038A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_038B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_038D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_038G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_038K
+  - text: sequela
+    code: sequela
+    next: t_S22_038S
+- id: q_S22_039
+  type: question
+  question: 'Select the specific type of unspecified fracture of third thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_039A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_039B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_039D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_039G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_039K
+  - text: sequela
+    code: sequela
+    next: t_S22_039S
+- id: q_S22_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of third thoracic vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_030
+  - text: Stable burst fracture of third thoracic vertebra
+    code: stable_burst_fracture_of_third
+    next: q_S22_031
+  - text: Unstable burst fracture of third thoracic vertebra
+    code: unstable_burst_fracture_of_thi
+    next: q_S22_032
+  - text: Other fracture of third thoracic vertebra
+    code: other_fracture_of_third_thorac
+    next: q_S22_038
+  - text: Unspecified fracture of third thoracic vertebra
+    code: unspecified_fracture_of_third_
+    next: q_S22_039
+- id: q_S22_040
+  type: question
+  question: 'Select the specific type of wedge compression fracture of fourth thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_040A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_040B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_040D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_040G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_040K
+  - text: sequela
+    code: sequela
+    next: t_S22_040S
+- id: q_S22_041
+  type: question
+  question: 'Select the specific type of stable burst fracture of fourth thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_041A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_041B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_041D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_041G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_041K
+  - text: sequela
+    code: sequela
+    next: t_S22_041S
+- id: q_S22_042
+  type: question
+  question: 'Select the specific type of unstable burst fracture of fourth thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_042A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_042B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_042D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_042G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_042K
+  - text: sequela
+    code: sequela
+    next: t_S22_042S
+- id: q_S22_048
+  type: question
+  question: 'Select the specific type of other fracture of fourth thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_048A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_048B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_048D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_048G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_048K
+  - text: sequela
+    code: sequela
+    next: t_S22_048S
+- id: q_S22_049
+  type: question
+  question: 'Select the specific type of unspecified fracture of fourth thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_049A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_049B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_049D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_049G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_049K
+  - text: sequela
+    code: sequela
+    next: t_S22_049S
+- id: q_S22_04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of fourth thoracic vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_040
+  - text: Stable burst fracture of fourth thoracic vertebra
+    code: stable_burst_fracture_of_fourt
+    next: q_S22_041
+  - text: Unstable burst fracture of fourth thoracic vertebra
+    code: unstable_burst_fracture_of_fou
+    next: q_S22_042
+  - text: Other fracture of fourth thoracic vertebra
+    code: other_fracture_of_fourth_thora
+    next: q_S22_048
+  - text: Unspecified fracture of fourth thoracic vertebra
+    code: unspecified_fracture_of_fourth
+    next: q_S22_049
+- id: q_S22_050
+  type: question
+  question: 'Select the specific type of wedge compression fracture of t5-t6 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_050A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_050B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_050D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_050G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_050K
+  - text: sequela
+    code: sequela
+    next: t_S22_050S
+- id: q_S22_051
+  type: question
+  question: 'Select the specific type of stable burst fracture of t5-t6 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_051A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_051B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_051D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_051G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_051K
+  - text: sequela
+    code: sequela
+    next: t_S22_051S
+- id: q_S22_052
+  type: question
+  question: 'Select the specific type of unstable burst fracture of t5-t6 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_052A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_052B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_052D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_052G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_052K
+  - text: sequela
+    code: sequela
+    next: t_S22_052S
+- id: q_S22_058
+  type: question
+  question: 'Select the specific type of other fracture of t5-t6 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_058A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_058B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_058D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_058G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_058K
+  - text: sequela
+    code: sequela
+    next: t_S22_058S
+- id: q_S22_059
+  type: question
+  question: 'Select the specific type of unspecified fracture of t5-t6 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_059A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_059B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_059D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_059G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_059K
+  - text: sequela
+    code: sequela
+    next: t_S22_059S
+- id: q_S22_05
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of T5-T6 vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_050
+  - text: Stable burst fracture of T5-T6 vertebra
+    code: stable_burst_fracture_of_t5_t6
+    next: q_S22_051
+  - text: Unstable burst fracture of T5-T6 vertebra
+    code: unstable_burst_fracture_of_t5_
+    next: q_S22_052
+  - text: Other fracture of T5-T6 vertebra
+    code: other_fracture_of_t5_t6_verteb
+    next: q_S22_058
+  - text: Unspecified fracture of T5-T6 vertebra
+    code: unspecified_fracture_of_t5_t6_
+    next: q_S22_059
+- id: q_S22_060
+  type: question
+  question: 'Select the specific type of wedge compression fracture of t7-t8 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_060A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_060B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_060D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_060G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_060K
+  - text: sequela
+    code: sequela
+    next: t_S22_060S
+- id: q_S22_061
+  type: question
+  question: 'Select the specific type of stable burst fracture of t7-t8 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_061A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_061B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_061D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_061G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_061K
+  - text: sequela
+    code: sequela
+    next: t_S22_061S
+- id: q_S22_062
+  type: question
+  question: 'Select the specific type of unstable burst fracture of t7-t8 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_062A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_062B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_062D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_062G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_062K
+  - text: sequela
+    code: sequela
+    next: t_S22_062S
+- id: q_S22_068
+  type: question
+  question: 'Select the specific type of other fracture of t7-t8 thoracic vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_068A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_068B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_068D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_068G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_068K
+  - text: sequela
+    code: sequela
+    next: t_S22_068S
+- id: q_S22_069
+  type: question
+  question: 'Select the specific type of unspecified fracture of t7-t8 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_069A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_069B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_069D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_069G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_069K
+  - text: sequela
+    code: sequela
+    next: t_S22_069S
+- id: q_S22_06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of T7-T8 vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_060
+  - text: Stable burst fracture of T7-T8 vertebra
+    code: stable_burst_fracture_of_t7_t8
+    next: q_S22_061
+  - text: Unstable burst fracture of T7-T8 vertebra
+    code: unstable_burst_fracture_of_t7_
+    next: q_S22_062
+  - text: Other fracture of T7-T8 thoracic vertebra
+    code: other_fracture_of_t7_t8_thorac
+    next: q_S22_068
+  - text: Unspecified fracture of T7-T8 vertebra
+    code: unspecified_fracture_of_t7_t8_
+    next: q_S22_069
+- id: q_S22_070
+  type: question
+  question: 'Select the specific type of wedge compression fracture of t9-t10 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_070A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_070B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_070D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_070G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_070K
+  - text: sequela
+    code: sequela
+    next: t_S22_070S
+- id: q_S22_071
+  type: question
+  question: 'Select the specific type of stable burst fracture of t9-t10 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_071A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_071B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_071D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_071G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_071K
+  - text: sequela
+    code: sequela
+    next: t_S22_071S
+- id: q_S22_072
+  type: question
+  question: 'Select the specific type of unstable burst fracture of t9-t10 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_072A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_072B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_072D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_072G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_072K
+  - text: sequela
+    code: sequela
+    next: t_S22_072S
+- id: q_S22_078
+  type: question
+  question: 'Select the specific type of other fracture of t9-t10 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_078A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_078B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_078D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_078G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_078K
+  - text: sequela
+    code: sequela
+    next: t_S22_078S
+- id: q_S22_079
+  type: question
+  question: 'Select the specific type of unspecified fracture of t9-t10 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_079A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_079B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_079D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_079G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_079K
+  - text: sequela
+    code: sequela
+    next: t_S22_079S
+- id: q_S22_07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of T9-T10 vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_070
+  - text: Stable burst fracture of T9-T10 vertebra
+    code: stable_burst_fracture_of_t9_t1
+    next: q_S22_071
+  - text: Unstable burst fracture of T9-T10 vertebra
+    code: unstable_burst_fracture_of_t9_
+    next: q_S22_072
+  - text: Other fracture of T9-T10 vertebra
+    code: other_fracture_of_t9_t10_verte
+    next: q_S22_078
+  - text: Unspecified fracture of T9-T10 vertebra
+    code: unspecified_fracture_of_t9_t10
+    next: q_S22_079
+- id: q_S22_080
+  type: question
+  question: 'Select the specific type of wedge compression fracture of t11-t12 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_080A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_080B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_080D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_080G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_080K
+  - text: sequela
+    code: sequela
+    next: t_S22_080S
+- id: q_S22_081
+  type: question
+  question: 'Select the specific type of stable burst fracture of t11-t12 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_081A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_081B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_081D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_081G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_081K
+  - text: sequela
+    code: sequela
+    next: t_S22_081S
+- id: q_S22_082
+  type: question
+  question: 'Select the specific type of unstable burst fracture of t11-t12 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_082A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_082B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_082D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_082G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_082K
+  - text: sequela
+    code: sequela
+    next: t_S22_082S
+- id: q_S22_088
+  type: question
+  question: 'Select the specific type of other fracture of t11-t12 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_088A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_088B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_088D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_088G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_088K
+  - text: sequela
+    code: sequela
+    next: t_S22_088S
+- id: q_S22_089
+  type: question
+  question: 'Select the specific type of unspecified fracture of t11-t12 vertebra:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_089A
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_089B
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_089D
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_089G
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_089K
+  - text: sequela
+    code: sequela
+    next: t_S22_089S
+- id: q_S22_08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Wedge compression fracture of T11-T12 vertebra
+    code: wedge_compression_fracture_of_
+    next: q_S22_080
+  - text: Stable burst fracture of T11-T12 vertebra
+    code: stable_burst_fracture_of_t11_t
+    next: q_S22_081
+  - text: Unstable burst fracture of T11-T12 vertebra
+    code: unstable_burst_fracture_of_t11
+    next: q_S22_082
+  - text: Other fracture of T11-T12 vertebra
+    code: other_fracture_of_t11_t12_vert
+    next: q_S22_088
+  - text: Unspecified fracture of T11-T12 vertebra
+    code: unspecified_fracture_of_t11_t1
+    next: q_S22_089
+- id: q_S22_0
+  type: question
+  question: 'Select the specific type of fracture of thoracic vertebra:'
+  answers:
+  - text: unspecified thoracic vertebra
+    code: unspecified_thoracic_vertebra
+    next: q_S22_00
+  - text: first thoracic vertebra
+    code: first_thoracic_vertebra
+    next: q_S22_01
+  - text: second thoracic vertebra
+    code: second_thoracic_vertebra
+    next: q_S22_02
+  - text: third thoracic vertebra
+    code: third_thoracic_vertebra
+    next: q_S22_03
+  - text: fourth thoracic vertebra
+    code: fourth_thoracic_vertebra
+    next: q_S22_04
+  - text: T5-T6 vertebra
+    code: t5_t6_vertebra
+    next: q_S22_05
+  - text: T7-T8 vertebra
+    code: t7_t8_vertebra
+    next: q_S22_06
+  - text: T9-T10 vertebra
+    code: t9_t10_vertebra
+    next: q_S22_07
+  - text: T11-T12 vertebra
+    code: t11_t12_vertebra
+    next: q_S22_08
+- id: q_S22_20
+  type: question
+  question: 'Select the specific type of unspecified fracture of sternum:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_20XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_20XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_20XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_20XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_20XK
+  - text: sequela
+    code: sequela
+    next: t_S22_20XS
+- id: q_S22_21
+  type: question
+  question: 'Select the specific type of fracture of manubrium:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_21XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_21XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_21XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_21XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_21XK
+  - text: sequela
+    code: sequela
+    next: t_S22_21XS
+- id: q_S22_22
+  type: question
+  question: 'Select the specific type of fracture of body of sternum:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_22XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_22XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_22XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_22XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_22XK
+  - text: sequela
+    code: sequela
+    next: t_S22_22XS
+- id: q_S22_23
+  type: question
+  question: 'Select the specific type of sternal manubrial dissociation:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_23XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_23XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_23XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_23XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_23XK
+  - text: sequela
+    code: sequela
+    next: t_S22_23XS
+- id: q_S22_24
+  type: question
+  question: 'Select the specific type of fracture of xiphoid process:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_24XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_24XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_24XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_24XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_24XK
+  - text: sequela
+    code: sequela
+    next: t_S22_24XS
+- id: q_S22_2
+  type: question
+  question: 'Select the specific type of fracture of sternum:'
+  answers:
+  - text: Unspecified fracture of sternum
+    code: unspecified_fracture_of_sternu
+    next: q_S22_20
+  - text: manubrium
+    code: manubrium
+    next: q_S22_21
+  - text: body of sternum
+    code: body_of_sternum
+    next: q_S22_22
+  - text: Sternal manubrial dissociation
+    code: sternal_manubrial_dissociation
+    next: q_S22_23
+  - text: xiphoid process
+    code: xiphoid_process
+    next: q_S22_24
+- id: q_S22_31
+  type: question
+  question: 'Select the specific type of fracture of one rib, right side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_31XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_31XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_31XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_31XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_31XK
+  - text: sequela
+    code: sequela
+    next: t_S22_31XS
+- id: q_S22_32
+  type: question
+  question: 'Select the specific type of fracture of one rib, left side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_32XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_32XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_32XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_32XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_32XK
+  - text: sequela
+    code: sequela
+    next: t_S22_32XS
+- id: q_S22_39
+  type: question
+  question: 'Select the specific type of fracture of one rib, unspecified side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_39XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_39XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_39XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_39XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_39XK
+  - text: sequela
+    code: sequela
+    next: t_S22_39XS
+- id: q_S22_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right side
+    code: right_side
+    next: q_S22_31
+  - text: left side
+    code: left_side
+    next: q_S22_32
+  - text: unspecified side
+    code: unspecified_side
+    next: q_S22_39
+- id: q_S22_41
+  type: question
+  question: 'Select the specific type of multiple fractures of ribs, right side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_41XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_41XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_41XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_41XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_41XK
+  - text: sequela
+    code: sequela
+    next: t_S22_41XS
+- id: q_S22_42
+  type: question
+  question: 'Select the specific type of multiple fractures of ribs, left side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_42XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_42XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_42XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_42XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_42XK
+  - text: sequela
+    code: sequela
+    next: t_S22_42XS
+- id: q_S22_43
+  type: question
+  question: 'Select the specific type of multiple fractures of ribs, bilateral:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_43XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_43XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_43XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_43XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_43XK
+  - text: sequela
+    code: sequela
+    next: t_S22_43XS
+- id: q_S22_49
+  type: question
+  question: 'Select the specific type of multiple fractures of ribs, unspecified side:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_49XA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_49XB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_49XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_49XG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_49XK
+  - text: sequela
+    code: sequela
+    next: t_S22_49XS
+- id: q_S22_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right side
+    code: right_side
+    next: q_S22_41
+  - text: left side
+    code: left_side
+    next: q_S22_42
+  - text: bilateral
+    code: bilateral
+    next: q_S22_43
+  - text: unspecified side
+    code: unspecified_side
+    next: q_S22_49
+- id: q_S22_5
+  type: question
+  question: 'Select the specific type of flail chest:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_5XXA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_5XXB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_5XXD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_5XXG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_5XXK
+  - text: sequela
+    code: sequela
+    next: t_S22_5XXS
+- id: q_S22_9
+  type: question
+  question: 'Select the specific type of fracture of bony thorax, part unspecified:'
+  answers:
+  - text: initial encounter for closed fracture
+    code: initial_encounter_for_closed_f
+    next: t_S22_9XXA
+  - text: initial encounter for open fracture
+    code: initial_encounter_for_open_fra
+    next: t_S22_9XXB
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_S22_9XXD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_S22_9XXG
+  - text: subsequent encounter for fracture with nonunion
+    code: subsequent_encounter_for_fract_3
+    next: t_S22_9XXK
+  - text: sequela
+    code: sequela
+    next: t_S22_9XXS
+- id: t_S22_000A
+  type: terminal
+  code: S22.000A
+  description: Wedge compression fracture of unspecified thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_000B
+  type: terminal
+  code: S22.000B
+  description: Wedge compression fracture of unspecified thoracic vertebra, initial encounter for open fracture
+- id: t_S22_000D
+  type: terminal
+  code: S22.000D
+  description: Wedge compression fracture of unspecified thoracic vertebra, subsequent encounter for fracture with routine
+    healing
+- id: t_S22_000G
+  type: terminal
+  code: S22.000G
+  description: Wedge compression fracture of unspecified thoracic vertebra, subsequent encounter for fracture with delayed
+    healing
+- id: t_S22_000K
+  type: terminal
+  code: S22.000K
+  description: Wedge compression fracture of unspecified thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_000S
+  type: terminal
+  code: S22.000S
+  description: Wedge compression fracture of unspecified thoracic vertebra, sequela
+- id: t_S22_001A
+  type: terminal
+  code: S22.001A
+  description: Stable burst fracture of unspecified thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_001B
+  type: terminal
+  code: S22.001B
+  description: Stable burst fracture of unspecified thoracic vertebra, initial encounter for open fracture
+- id: t_S22_001D
+  type: terminal
+  code: S22.001D
+  description: Stable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_001G
+  type: terminal
+  code: S22.001G
+  description: Stable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_001K
+  type: terminal
+  code: S22.001K
+  description: Stable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_001S
+  type: terminal
+  code: S22.001S
+  description: Stable burst fracture of unspecified thoracic vertebra, sequela
+- id: t_S22_002A
+  type: terminal
+  code: S22.002A
+  description: Unstable burst fracture of unspecified thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_002B
+  type: terminal
+  code: S22.002B
+  description: Unstable burst fracture of unspecified thoracic vertebra, initial encounter for open fracture
+- id: t_S22_002D
+  type: terminal
+  code: S22.002D
+  description: Unstable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_002G
+  type: terminal
+  code: S22.002G
+  description: Unstable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_002K
+  type: terminal
+  code: S22.002K
+  description: Unstable burst fracture of unspecified thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_002S
+  type: terminal
+  code: S22.002S
+  description: Unstable burst fracture of unspecified thoracic vertebra, sequela
+- id: t_S22_008A
+  type: terminal
+  code: S22.008A
+  description: Other fracture of unspecified thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_008B
+  type: terminal
+  code: S22.008B
+  description: Other fracture of unspecified thoracic vertebra, initial encounter for open fracture
+- id: t_S22_008D
+  type: terminal
+  code: S22.008D
+  description: Other fracture of unspecified thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_008G
+  type: terminal
+  code: S22.008G
+  description: Other fracture of unspecified thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_008K
+  type: terminal
+  code: S22.008K
+  description: Other fracture of unspecified thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_008S
+  type: terminal
+  code: S22.008S
+  description: Other fracture of unspecified thoracic vertebra, sequela
+- id: t_S22_009A
+  type: terminal
+  code: S22.009A
+  description: Unspecified fracture of unspecified thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_009B
+  type: terminal
+  code: S22.009B
+  description: Unspecified fracture of unspecified thoracic vertebra, initial encounter for open fracture
+- id: t_S22_009D
+  type: terminal
+  code: S22.009D
+  description: Unspecified fracture of unspecified thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_009G
+  type: terminal
+  code: S22.009G
+  description: Unspecified fracture of unspecified thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_009K
+  type: terminal
+  code: S22.009K
+  description: Unspecified fracture of unspecified thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_009S
+  type: terminal
+  code: S22.009S
+  description: Unspecified fracture of unspecified thoracic vertebra, sequela
+- id: t_S22_010A
+  type: terminal
+  code: S22.010A
+  description: Wedge compression fracture of first thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_010B
+  type: terminal
+  code: S22.010B
+  description: Wedge compression fracture of first thoracic vertebra, initial encounter for open fracture
+- id: t_S22_010D
+  type: terminal
+  code: S22.010D
+  description: Wedge compression fracture of first thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_010G
+  type: terminal
+  code: S22.010G
+  description: Wedge compression fracture of first thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_010K
+  type: terminal
+  code: S22.010K
+  description: Wedge compression fracture of first thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_010S
+  type: terminal
+  code: S22.010S
+  description: Wedge compression fracture of first thoracic vertebra, sequela
+- id: t_S22_011A
+  type: terminal
+  code: S22.011A
+  description: Stable burst fracture of first thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_011B
+  type: terminal
+  code: S22.011B
+  description: Stable burst fracture of first thoracic vertebra, initial encounter for open fracture
+- id: t_S22_011D
+  type: terminal
+  code: S22.011D
+  description: Stable burst fracture of first thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_011G
+  type: terminal
+  code: S22.011G
+  description: Stable burst fracture of first thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_011K
+  type: terminal
+  code: S22.011K
+  description: Stable burst fracture of first thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_011S
+  type: terminal
+  code: S22.011S
+  description: Stable burst fracture of first thoracic vertebra, sequela
+- id: t_S22_012A
+  type: terminal
+  code: S22.012A
+  description: Unstable burst fracture of first thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_012B
+  type: terminal
+  code: S22.012B
+  description: Unstable burst fracture of first thoracic vertebra, initial encounter for open fracture
+- id: t_S22_012D
+  type: terminal
+  code: S22.012D
+  description: Unstable burst fracture of first thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_012G
+  type: terminal
+  code: S22.012G
+  description: Unstable burst fracture of first thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_012K
+  type: terminal
+  code: S22.012K
+  description: Unstable burst fracture of first thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_012S
+  type: terminal
+  code: S22.012S
+  description: Unstable burst fracture of first thoracic vertebra, sequela
+- id: t_S22_018A
+  type: terminal
+  code: S22.018A
+  description: Other fracture of first thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_018B
+  type: terminal
+  code: S22.018B
+  description: Other fracture of first thoracic vertebra, initial encounter for open fracture
+- id: t_S22_018D
+  type: terminal
+  code: S22.018D
+  description: Other fracture of first thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_018G
+  type: terminal
+  code: S22.018G
+  description: Other fracture of first thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_018K
+  type: terminal
+  code: S22.018K
+  description: Other fracture of first thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_018S
+  type: terminal
+  code: S22.018S
+  description: Other fracture of first thoracic vertebra, sequela
+- id: t_S22_019A
+  type: terminal
+  code: S22.019A
+  description: Unspecified fracture of first thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_019B
+  type: terminal
+  code: S22.019B
+  description: Unspecified fracture of first thoracic vertebra, initial encounter for open fracture
+- id: t_S22_019D
+  type: terminal
+  code: S22.019D
+  description: Unspecified fracture of first thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_019G
+  type: terminal
+  code: S22.019G
+  description: Unspecified fracture of first thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_019K
+  type: terminal
+  code: S22.019K
+  description: Unspecified fracture of first thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_019S
+  type: terminal
+  code: S22.019S
+  description: Unspecified fracture of first thoracic vertebra, sequela
+- id: t_S22_020A
+  type: terminal
+  code: S22.020A
+  description: Wedge compression fracture of second thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_020B
+  type: terminal
+  code: S22.020B
+  description: Wedge compression fracture of second thoracic vertebra, initial encounter for open fracture
+- id: t_S22_020D
+  type: terminal
+  code: S22.020D
+  description: Wedge compression fracture of second thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_020G
+  type: terminal
+  code: S22.020G
+  description: Wedge compression fracture of second thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_020K
+  type: terminal
+  code: S22.020K
+  description: Wedge compression fracture of second thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_020S
+  type: terminal
+  code: S22.020S
+  description: Wedge compression fracture of second thoracic vertebra, sequela
+- id: t_S22_021A
+  type: terminal
+  code: S22.021A
+  description: Stable burst fracture of second thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_021B
+  type: terminal
+  code: S22.021B
+  description: Stable burst fracture of second thoracic vertebra, initial encounter for open fracture
+- id: t_S22_021D
+  type: terminal
+  code: S22.021D
+  description: Stable burst fracture of second thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_021G
+  type: terminal
+  code: S22.021G
+  description: Stable burst fracture of second thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_021K
+  type: terminal
+  code: S22.021K
+  description: Stable burst fracture of second thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_021S
+  type: terminal
+  code: S22.021S
+  description: Stable burst fracture of second thoracic vertebra, sequela
+- id: t_S22_022A
+  type: terminal
+  code: S22.022A
+  description: Unstable burst fracture of second thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_022B
+  type: terminal
+  code: S22.022B
+  description: Unstable burst fracture of second thoracic vertebra, initial encounter for open fracture
+- id: t_S22_022D
+  type: terminal
+  code: S22.022D
+  description: Unstable burst fracture of second thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_022G
+  type: terminal
+  code: S22.022G
+  description: Unstable burst fracture of second thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_022K
+  type: terminal
+  code: S22.022K
+  description: Unstable burst fracture of second thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_022S
+  type: terminal
+  code: S22.022S
+  description: Unstable burst fracture of second thoracic vertebra, sequela
+- id: t_S22_028A
+  type: terminal
+  code: S22.028A
+  description: Other fracture of second thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_028B
+  type: terminal
+  code: S22.028B
+  description: Other fracture of second thoracic vertebra, initial encounter for open fracture
+- id: t_S22_028D
+  type: terminal
+  code: S22.028D
+  description: Other fracture of second thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_028G
+  type: terminal
+  code: S22.028G
+  description: Other fracture of second thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_028K
+  type: terminal
+  code: S22.028K
+  description: Other fracture of second thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_028S
+  type: terminal
+  code: S22.028S
+  description: Other fracture of second thoracic vertebra, sequela
+- id: t_S22_029A
+  type: terminal
+  code: S22.029A
+  description: Unspecified fracture of second thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_029B
+  type: terminal
+  code: S22.029B
+  description: Unspecified fracture of second thoracic vertebra, initial encounter for open fracture
+- id: t_S22_029D
+  type: terminal
+  code: S22.029D
+  description: Unspecified fracture of second thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_029G
+  type: terminal
+  code: S22.029G
+  description: Unspecified fracture of second thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_029K
+  type: terminal
+  code: S22.029K
+  description: Unspecified fracture of second thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_029S
+  type: terminal
+  code: S22.029S
+  description: Unspecified fracture of second thoracic vertebra, sequela
+- id: t_S22_030A
+  type: terminal
+  code: S22.030A
+  description: Wedge compression fracture of third thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_030B
+  type: terminal
+  code: S22.030B
+  description: Wedge compression fracture of third thoracic vertebra, initial encounter for open fracture
+- id: t_S22_030D
+  type: terminal
+  code: S22.030D
+  description: Wedge compression fracture of third thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_030G
+  type: terminal
+  code: S22.030G
+  description: Wedge compression fracture of third thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_030K
+  type: terminal
+  code: S22.030K
+  description: Wedge compression fracture of third thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_030S
+  type: terminal
+  code: S22.030S
+  description: Wedge compression fracture of third thoracic vertebra, sequela
+- id: t_S22_031A
+  type: terminal
+  code: S22.031A
+  description: Stable burst fracture of third thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_031B
+  type: terminal
+  code: S22.031B
+  description: Stable burst fracture of third thoracic vertebra, initial encounter for open fracture
+- id: t_S22_031D
+  type: terminal
+  code: S22.031D
+  description: Stable burst fracture of third thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_031G
+  type: terminal
+  code: S22.031G
+  description: Stable burst fracture of third thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_031K
+  type: terminal
+  code: S22.031K
+  description: Stable burst fracture of third thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_031S
+  type: terminal
+  code: S22.031S
+  description: Stable burst fracture of third thoracic vertebra, sequela
+- id: t_S22_032A
+  type: terminal
+  code: S22.032A
+  description: Unstable burst fracture of third thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_032B
+  type: terminal
+  code: S22.032B
+  description: Unstable burst fracture of third thoracic vertebra, initial encounter for open fracture
+- id: t_S22_032D
+  type: terminal
+  code: S22.032D
+  description: Unstable burst fracture of third thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_032G
+  type: terminal
+  code: S22.032G
+  description: Unstable burst fracture of third thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_032K
+  type: terminal
+  code: S22.032K
+  description: Unstable burst fracture of third thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_032S
+  type: terminal
+  code: S22.032S
+  description: Unstable burst fracture of third thoracic vertebra, sequela
+- id: t_S22_038A
+  type: terminal
+  code: S22.038A
+  description: Other fracture of third thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_038B
+  type: terminal
+  code: S22.038B
+  description: Other fracture of third thoracic vertebra, initial encounter for open fracture
+- id: t_S22_038D
+  type: terminal
+  code: S22.038D
+  description: Other fracture of third thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_038G
+  type: terminal
+  code: S22.038G
+  description: Other fracture of third thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_038K
+  type: terminal
+  code: S22.038K
+  description: Other fracture of third thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_038S
+  type: terminal
+  code: S22.038S
+  description: Other fracture of third thoracic vertebra, sequela
+- id: t_S22_039A
+  type: terminal
+  code: S22.039A
+  description: Unspecified fracture of third thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_039B
+  type: terminal
+  code: S22.039B
+  description: Unspecified fracture of third thoracic vertebra, initial encounter for open fracture
+- id: t_S22_039D
+  type: terminal
+  code: S22.039D
+  description: Unspecified fracture of third thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_039G
+  type: terminal
+  code: S22.039G
+  description: Unspecified fracture of third thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_039K
+  type: terminal
+  code: S22.039K
+  description: Unspecified fracture of third thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_039S
+  type: terminal
+  code: S22.039S
+  description: Unspecified fracture of third thoracic vertebra, sequela
+- id: t_S22_040A
+  type: terminal
+  code: S22.040A
+  description: Wedge compression fracture of fourth thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_040B
+  type: terminal
+  code: S22.040B
+  description: Wedge compression fracture of fourth thoracic vertebra, initial encounter for open fracture
+- id: t_S22_040D
+  type: terminal
+  code: S22.040D
+  description: Wedge compression fracture of fourth thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_040G
+  type: terminal
+  code: S22.040G
+  description: Wedge compression fracture of fourth thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_040K
+  type: terminal
+  code: S22.040K
+  description: Wedge compression fracture of fourth thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_040S
+  type: terminal
+  code: S22.040S
+  description: Wedge compression fracture of fourth thoracic vertebra, sequela
+- id: t_S22_041A
+  type: terminal
+  code: S22.041A
+  description: Stable burst fracture of fourth thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_041B
+  type: terminal
+  code: S22.041B
+  description: Stable burst fracture of fourth thoracic vertebra, initial encounter for open fracture
+- id: t_S22_041D
+  type: terminal
+  code: S22.041D
+  description: Stable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_041G
+  type: terminal
+  code: S22.041G
+  description: Stable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_041K
+  type: terminal
+  code: S22.041K
+  description: Stable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_041S
+  type: terminal
+  code: S22.041S
+  description: Stable burst fracture of fourth thoracic vertebra, sequela
+- id: t_S22_042A
+  type: terminal
+  code: S22.042A
+  description: Unstable burst fracture of fourth thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_042B
+  type: terminal
+  code: S22.042B
+  description: Unstable burst fracture of fourth thoracic vertebra, initial encounter for open fracture
+- id: t_S22_042D
+  type: terminal
+  code: S22.042D
+  description: Unstable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_042G
+  type: terminal
+  code: S22.042G
+  description: Unstable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_042K
+  type: terminal
+  code: S22.042K
+  description: Unstable burst fracture of fourth thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_042S
+  type: terminal
+  code: S22.042S
+  description: Unstable burst fracture of fourth thoracic vertebra, sequela
+- id: t_S22_048A
+  type: terminal
+  code: S22.048A
+  description: Other fracture of fourth thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_048B
+  type: terminal
+  code: S22.048B
+  description: Other fracture of fourth thoracic vertebra, initial encounter for open fracture
+- id: t_S22_048D
+  type: terminal
+  code: S22.048D
+  description: Other fracture of fourth thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_048G
+  type: terminal
+  code: S22.048G
+  description: Other fracture of fourth thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_048K
+  type: terminal
+  code: S22.048K
+  description: Other fracture of fourth thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_048S
+  type: terminal
+  code: S22.048S
+  description: Other fracture of fourth thoracic vertebra, sequela
+- id: t_S22_049A
+  type: terminal
+  code: S22.049A
+  description: Unspecified fracture of fourth thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_049B
+  type: terminal
+  code: S22.049B
+  description: Unspecified fracture of fourth thoracic vertebra, initial encounter for open fracture
+- id: t_S22_049D
+  type: terminal
+  code: S22.049D
+  description: Unspecified fracture of fourth thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_049G
+  type: terminal
+  code: S22.049G
+  description: Unspecified fracture of fourth thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_049K
+  type: terminal
+  code: S22.049K
+  description: Unspecified fracture of fourth thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_049S
+  type: terminal
+  code: S22.049S
+  description: Unspecified fracture of fourth thoracic vertebra, sequela
+- id: t_S22_050A
+  type: terminal
+  code: S22.050A
+  description: Wedge compression fracture of T5-T6 vertebra, initial encounter for closed fracture
+- id: t_S22_050B
+  type: terminal
+  code: S22.050B
+  description: Wedge compression fracture of T5-T6 vertebra, initial encounter for open fracture
+- id: t_S22_050D
+  type: terminal
+  code: S22.050D
+  description: Wedge compression fracture of T5-T6 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_050G
+  type: terminal
+  code: S22.050G
+  description: Wedge compression fracture of T5-T6 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_050K
+  type: terminal
+  code: S22.050K
+  description: Wedge compression fracture of T5-T6 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_050S
+  type: terminal
+  code: S22.050S
+  description: Wedge compression fracture of T5-T6 vertebra, sequela
+- id: t_S22_051A
+  type: terminal
+  code: S22.051A
+  description: Stable burst fracture of T5-T6 vertebra, initial encounter for closed fracture
+- id: t_S22_051B
+  type: terminal
+  code: S22.051B
+  description: Stable burst fracture of T5-T6 vertebra, initial encounter for open fracture
+- id: t_S22_051D
+  type: terminal
+  code: S22.051D
+  description: Stable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_051G
+  type: terminal
+  code: S22.051G
+  description: Stable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_051K
+  type: terminal
+  code: S22.051K
+  description: Stable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_051S
+  type: terminal
+  code: S22.051S
+  description: Stable burst fracture of T5-T6 vertebra, sequela
+- id: t_S22_052A
+  type: terminal
+  code: S22.052A
+  description: Unstable burst fracture of T5-T6 vertebra, initial encounter for closed fracture
+- id: t_S22_052B
+  type: terminal
+  code: S22.052B
+  description: Unstable burst fracture of T5-T6 vertebra, initial encounter for open fracture
+- id: t_S22_052D
+  type: terminal
+  code: S22.052D
+  description: Unstable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_052G
+  type: terminal
+  code: S22.052G
+  description: Unstable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_052K
+  type: terminal
+  code: S22.052K
+  description: Unstable burst fracture of T5-T6 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_052S
+  type: terminal
+  code: S22.052S
+  description: Unstable burst fracture of T5-T6 vertebra, sequela
+- id: t_S22_058A
+  type: terminal
+  code: S22.058A
+  description: Other fracture of T5-T6 vertebra, initial encounter for closed fracture
+- id: t_S22_058B
+  type: terminal
+  code: S22.058B
+  description: Other fracture of T5-T6 vertebra, initial encounter for open fracture
+- id: t_S22_058D
+  type: terminal
+  code: S22.058D
+  description: Other fracture of T5-T6 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_058G
+  type: terminal
+  code: S22.058G
+  description: Other fracture of T5-T6 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_058K
+  type: terminal
+  code: S22.058K
+  description: Other fracture of T5-T6 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_058S
+  type: terminal
+  code: S22.058S
+  description: Other fracture of T5-T6 vertebra, sequela
+- id: t_S22_059A
+  type: terminal
+  code: S22.059A
+  description: Unspecified fracture of T5-T6 vertebra, initial encounter for closed fracture
+- id: t_S22_059B
+  type: terminal
+  code: S22.059B
+  description: Unspecified fracture of T5-T6 vertebra, initial encounter for open fracture
+- id: t_S22_059D
+  type: terminal
+  code: S22.059D
+  description: Unspecified fracture of T5-T6 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_059G
+  type: terminal
+  code: S22.059G
+  description: Unspecified fracture of T5-T6 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_059K
+  type: terminal
+  code: S22.059K
+  description: Unspecified fracture of T5-T6 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_059S
+  type: terminal
+  code: S22.059S
+  description: Unspecified fracture of T5-T6 vertebra, sequela
+- id: t_S22_060A
+  type: terminal
+  code: S22.060A
+  description: Wedge compression fracture of T7-T8 vertebra, initial encounter for closed fracture
+- id: t_S22_060B
+  type: terminal
+  code: S22.060B
+  description: Wedge compression fracture of T7-T8 vertebra, initial encounter for open fracture
+- id: t_S22_060D
+  type: terminal
+  code: S22.060D
+  description: Wedge compression fracture of T7-T8 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_060G
+  type: terminal
+  code: S22.060G
+  description: Wedge compression fracture of T7-T8 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_060K
+  type: terminal
+  code: S22.060K
+  description: Wedge compression fracture of T7-T8 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_060S
+  type: terminal
+  code: S22.060S
+  description: Wedge compression fracture of T7-T8 vertebra, sequela
+- id: t_S22_061A
+  type: terminal
+  code: S22.061A
+  description: Stable burst fracture of T7-T8 vertebra, initial encounter for closed fracture
+- id: t_S22_061B
+  type: terminal
+  code: S22.061B
+  description: Stable burst fracture of T7-T8 vertebra, initial encounter for open fracture
+- id: t_S22_061D
+  type: terminal
+  code: S22.061D
+  description: Stable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_061G
+  type: terminal
+  code: S22.061G
+  description: Stable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_061K
+  type: terminal
+  code: S22.061K
+  description: Stable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_061S
+  type: terminal
+  code: S22.061S
+  description: Stable burst fracture of T7-T8 vertebra, sequela
+- id: t_S22_062A
+  type: terminal
+  code: S22.062A
+  description: Unstable burst fracture of T7-T8 vertebra, initial encounter for closed fracture
+- id: t_S22_062B
+  type: terminal
+  code: S22.062B
+  description: Unstable burst fracture of T7-T8 vertebra, initial encounter for open fracture
+- id: t_S22_062D
+  type: terminal
+  code: S22.062D
+  description: Unstable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_062G
+  type: terminal
+  code: S22.062G
+  description: Unstable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_062K
+  type: terminal
+  code: S22.062K
+  description: Unstable burst fracture of T7-T8 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_062S
+  type: terminal
+  code: S22.062S
+  description: Unstable burst fracture of T7-T8 vertebra, sequela
+- id: t_S22_068A
+  type: terminal
+  code: S22.068A
+  description: Other fracture of T7-T8 thoracic vertebra, initial encounter for closed fracture
+- id: t_S22_068B
+  type: terminal
+  code: S22.068B
+  description: Other fracture of T7-T8 thoracic vertebra, initial encounter for open fracture
+- id: t_S22_068D
+  type: terminal
+  code: S22.068D
+  description: Other fracture of T7-T8 thoracic vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_068G
+  type: terminal
+  code: S22.068G
+  description: Other fracture of T7-T8 thoracic vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_068K
+  type: terminal
+  code: S22.068K
+  description: Other fracture of T7-T8 thoracic vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_068S
+  type: terminal
+  code: S22.068S
+  description: Other fracture of T7-T8 thoracic vertebra, sequela
+- id: t_S22_069A
+  type: terminal
+  code: S22.069A
+  description: Unspecified fracture of T7-T8 vertebra, initial encounter for closed fracture
+- id: t_S22_069B
+  type: terminal
+  code: S22.069B
+  description: Unspecified fracture of T7-T8 vertebra, initial encounter for open fracture
+- id: t_S22_069D
+  type: terminal
+  code: S22.069D
+  description: Unspecified fracture of T7-T8 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_069G
+  type: terminal
+  code: S22.069G
+  description: Unspecified fracture of T7-T8 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_069K
+  type: terminal
+  code: S22.069K
+  description: Unspecified fracture of T7-T8 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_069S
+  type: terminal
+  code: S22.069S
+  description: Unspecified fracture of T7-T8 vertebra, sequela
+- id: t_S22_070A
+  type: terminal
+  code: S22.070A
+  description: Wedge compression fracture of T9-T10 vertebra, initial encounter for closed fracture
+- id: t_S22_070B
+  type: terminal
+  code: S22.070B
+  description: Wedge compression fracture of T9-T10 vertebra, initial encounter for open fracture
+- id: t_S22_070D
+  type: terminal
+  code: S22.070D
+  description: Wedge compression fracture of T9-T10 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_070G
+  type: terminal
+  code: S22.070G
+  description: Wedge compression fracture of T9-T10 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_070K
+  type: terminal
+  code: S22.070K
+  description: Wedge compression fracture of T9-T10 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_070S
+  type: terminal
+  code: S22.070S
+  description: Wedge compression fracture of T9-T10 vertebra, sequela
+- id: t_S22_071A
+  type: terminal
+  code: S22.071A
+  description: Stable burst fracture of T9-T10 vertebra, initial encounter for closed fracture
+- id: t_S22_071B
+  type: terminal
+  code: S22.071B
+  description: Stable burst fracture of T9-T10 vertebra, initial encounter for open fracture
+- id: t_S22_071D
+  type: terminal
+  code: S22.071D
+  description: Stable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_071G
+  type: terminal
+  code: S22.071G
+  description: Stable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_071K
+  type: terminal
+  code: S22.071K
+  description: Stable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_071S
+  type: terminal
+  code: S22.071S
+  description: Stable burst fracture of T9-T10 vertebra, sequela
+- id: t_S22_072A
+  type: terminal
+  code: S22.072A
+  description: Unstable burst fracture of T9-T10 vertebra, initial encounter for closed fracture
+- id: t_S22_072B
+  type: terminal
+  code: S22.072B
+  description: Unstable burst fracture of T9-T10 vertebra, initial encounter for open fracture
+- id: t_S22_072D
+  type: terminal
+  code: S22.072D
+  description: Unstable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_072G
+  type: terminal
+  code: S22.072G
+  description: Unstable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_072K
+  type: terminal
+  code: S22.072K
+  description: Unstable burst fracture of T9-T10 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_072S
+  type: terminal
+  code: S22.072S
+  description: Unstable burst fracture of T9-T10 vertebra, sequela
+- id: t_S22_078A
+  type: terminal
+  code: S22.078A
+  description: Other fracture of T9-T10 vertebra, initial encounter for closed fracture
+- id: t_S22_078B
+  type: terminal
+  code: S22.078B
+  description: Other fracture of T9-T10 vertebra, initial encounter for open fracture
+- id: t_S22_078D
+  type: terminal
+  code: S22.078D
+  description: Other fracture of T9-T10 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_078G
+  type: terminal
+  code: S22.078G
+  description: Other fracture of T9-T10 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_078K
+  type: terminal
+  code: S22.078K
+  description: Other fracture of T9-T10 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_078S
+  type: terminal
+  code: S22.078S
+  description: Other fracture of T9-T10 vertebra, sequela
+- id: t_S22_079A
+  type: terminal
+  code: S22.079A
+  description: Unspecified fracture of T9-T10 vertebra, initial encounter for closed fracture
+- id: t_S22_079B
+  type: terminal
+  code: S22.079B
+  description: Unspecified fracture of T9-T10 vertebra, initial encounter for open fracture
+- id: t_S22_079D
+  type: terminal
+  code: S22.079D
+  description: Unspecified fracture of T9-T10 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_079G
+  type: terminal
+  code: S22.079G
+  description: Unspecified fracture of T9-T10 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_079K
+  type: terminal
+  code: S22.079K
+  description: Unspecified fracture of T9-T10 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_079S
+  type: terminal
+  code: S22.079S
+  description: Unspecified fracture of T9-T10 vertebra, sequela
+- id: t_S22_080A
+  type: terminal
+  code: S22.080A
+  description: Wedge compression fracture of T11-T12 vertebra, initial encounter for closed fracture
+- id: t_S22_080B
+  type: terminal
+  code: S22.080B
+  description: Wedge compression fracture of T11-T12 vertebra, initial encounter for open fracture
+- id: t_S22_080D
+  type: terminal
+  code: S22.080D
+  description: Wedge compression fracture of T11-T12 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_080G
+  type: terminal
+  code: S22.080G
+  description: Wedge compression fracture of T11-T12 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_080K
+  type: terminal
+  code: S22.080K
+  description: Wedge compression fracture of T11-T12 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_080S
+  type: terminal
+  code: S22.080S
+  description: Wedge compression fracture of T11-T12 vertebra, sequela
+- id: t_S22_081A
+  type: terminal
+  code: S22.081A
+  description: Stable burst fracture of T11-T12 vertebra, initial encounter for closed fracture
+- id: t_S22_081B
+  type: terminal
+  code: S22.081B
+  description: Stable burst fracture of T11-T12 vertebra, initial encounter for open fracture
+- id: t_S22_081D
+  type: terminal
+  code: S22.081D
+  description: Stable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_081G
+  type: terminal
+  code: S22.081G
+  description: Stable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_081K
+  type: terminal
+  code: S22.081K
+  description: Stable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_081S
+  type: terminal
+  code: S22.081S
+  description: Stable burst fracture of T11-T12 vertebra, sequela
+- id: t_S22_082A
+  type: terminal
+  code: S22.082A
+  description: Unstable burst fracture of T11-T12 vertebra, initial encounter for closed fracture
+- id: t_S22_082B
+  type: terminal
+  code: S22.082B
+  description: Unstable burst fracture of T11-T12 vertebra, initial encounter for open fracture
+- id: t_S22_082D
+  type: terminal
+  code: S22.082D
+  description: Unstable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_082G
+  type: terminal
+  code: S22.082G
+  description: Unstable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_082K
+  type: terminal
+  code: S22.082K
+  description: Unstable burst fracture of T11-T12 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_082S
+  type: terminal
+  code: S22.082S
+  description: Unstable burst fracture of T11-T12 vertebra, sequela
+- id: t_S22_088A
+  type: terminal
+  code: S22.088A
+  description: Other fracture of T11-T12 vertebra, initial encounter for closed fracture
+- id: t_S22_088B
+  type: terminal
+  code: S22.088B
+  description: Other fracture of T11-T12 vertebra, initial encounter for open fracture
+- id: t_S22_088D
+  type: terminal
+  code: S22.088D
+  description: Other fracture of T11-T12 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_088G
+  type: terminal
+  code: S22.088G
+  description: Other fracture of T11-T12 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_088K
+  type: terminal
+  code: S22.088K
+  description: Other fracture of T11-T12 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_088S
+  type: terminal
+  code: S22.088S
+  description: Other fracture of T11-T12 vertebra, sequela
+- id: t_S22_089A
+  type: terminal
+  code: S22.089A
+  description: Unspecified fracture of T11-T12 vertebra, initial encounter for closed fracture
+- id: t_S22_089B
+  type: terminal
+  code: S22.089B
+  description: Unspecified fracture of T11-T12 vertebra, initial encounter for open fracture
+- id: t_S22_089D
+  type: terminal
+  code: S22.089D
+  description: Unspecified fracture of T11-T12 vertebra, subsequent encounter for fracture with routine healing
+- id: t_S22_089G
+  type: terminal
+  code: S22.089G
+  description: Unspecified fracture of T11-T12 vertebra, subsequent encounter for fracture with delayed healing
+- id: t_S22_089K
+  type: terminal
+  code: S22.089K
+  description: Unspecified fracture of T11-T12 vertebra, subsequent encounter for fracture with nonunion
+- id: t_S22_089S
+  type: terminal
+  code: S22.089S
+  description: Unspecified fracture of T11-T12 vertebra, sequela
+- id: t_S22_20XA
+  type: terminal
+  code: S22.20XA
+  description: Unspecified fracture of sternum, initial encounter for closed fracture
+- id: t_S22_20XB
+  type: terminal
+  code: S22.20XB
+  description: Unspecified fracture of sternum, initial encounter for open fracture
+- id: t_S22_20XD
+  type: terminal
+  code: S22.20XD
+  description: Unspecified fracture of sternum, subsequent encounter for fracture with routine healing
+- id: t_S22_20XG
+  type: terminal
+  code: S22.20XG
+  description: Unspecified fracture of sternum, subsequent encounter for fracture with delayed healing
+- id: t_S22_20XK
+  type: terminal
+  code: S22.20XK
+  description: Unspecified fracture of sternum, subsequent encounter for fracture with nonunion
+- id: t_S22_20XS
+  type: terminal
+  code: S22.20XS
+  description: Unspecified fracture of sternum, sequela
+- id: t_S22_21XA
+  type: terminal
+  code: S22.21XA
+  description: Fracture of manubrium, initial encounter for closed fracture
+- id: t_S22_21XB
+  type: terminal
+  code: S22.21XB
+  description: Fracture of manubrium, initial encounter for open fracture
+- id: t_S22_21XD
+  type: terminal
+  code: S22.21XD
+  description: Fracture of manubrium, subsequent encounter for fracture with routine healing
+- id: t_S22_21XG
+  type: terminal
+  code: S22.21XG
+  description: Fracture of manubrium, subsequent encounter for fracture with delayed healing
+- id: t_S22_21XK
+  type: terminal
+  code: S22.21XK
+  description: Fracture of manubrium, subsequent encounter for fracture with nonunion
+- id: t_S22_21XS
+  type: terminal
+  code: S22.21XS
+  description: Fracture of manubrium, sequela
+- id: t_S22_22XA
+  type: terminal
+  code: S22.22XA
+  description: Fracture of body of sternum, initial encounter for closed fracture
+- id: t_S22_22XB
+  type: terminal
+  code: S22.22XB
+  description: Fracture of body of sternum, initial encounter for open fracture
+- id: t_S22_22XD
+  type: terminal
+  code: S22.22XD
+  description: Fracture of body of sternum, subsequent encounter for fracture with routine healing
+- id: t_S22_22XG
+  type: terminal
+  code: S22.22XG
+  description: Fracture of body of sternum, subsequent encounter for fracture with delayed healing
+- id: t_S22_22XK
+  type: terminal
+  code: S22.22XK
+  description: Fracture of body of sternum, subsequent encounter for fracture with nonunion
+- id: t_S22_22XS
+  type: terminal
+  code: S22.22XS
+  description: Fracture of body of sternum, sequela
+- id: t_S22_23XA
+  type: terminal
+  code: S22.23XA
+  description: Sternal manubrial dissociation, initial encounter for closed fracture
+- id: t_S22_23XB
+  type: terminal
+  code: S22.23XB
+  description: Sternal manubrial dissociation, initial encounter for open fracture
+- id: t_S22_23XD
+  type: terminal
+  code: S22.23XD
+  description: Sternal manubrial dissociation, subsequent encounter for fracture with routine healing
+- id: t_S22_23XG
+  type: terminal
+  code: S22.23XG
+  description: Sternal manubrial dissociation, subsequent encounter for fracture with delayed healing
+- id: t_S22_23XK
+  type: terminal
+  code: S22.23XK
+  description: Sternal manubrial dissociation, subsequent encounter for fracture with nonunion
+- id: t_S22_23XS
+  type: terminal
+  code: S22.23XS
+  description: Sternal manubrial dissociation, sequela
+- id: t_S22_24XA
+  type: terminal
+  code: S22.24XA
+  description: Fracture of xiphoid process, initial encounter for closed fracture
+- id: t_S22_24XB
+  type: terminal
+  code: S22.24XB
+  description: Fracture of xiphoid process, initial encounter for open fracture
+- id: t_S22_24XD
+  type: terminal
+  code: S22.24XD
+  description: Fracture of xiphoid process, subsequent encounter for fracture with routine healing
+- id: t_S22_24XG
+  type: terminal
+  code: S22.24XG
+  description: Fracture of xiphoid process, subsequent encounter for fracture with delayed healing
+- id: t_S22_24XK
+  type: terminal
+  code: S22.24XK
+  description: Fracture of xiphoid process, subsequent encounter for fracture with nonunion
+- id: t_S22_24XS
+  type: terminal
+  code: S22.24XS
+  description: Fracture of xiphoid process, sequela
+- id: t_S22_31XA
+  type: terminal
+  code: S22.31XA
+  description: Fracture of one rib, right side, initial encounter for closed fracture
+- id: t_S22_31XB
+  type: terminal
+  code: S22.31XB
+  description: Fracture of one rib, right side, initial encounter for open fracture
+- id: t_S22_31XD
+  type: terminal
+  code: S22.31XD
+  description: Fracture of one rib, right side, subsequent encounter for fracture with routine healing
+- id: t_S22_31XG
+  type: terminal
+  code: S22.31XG
+  description: Fracture of one rib, right side, subsequent encounter for fracture with delayed healing
+- id: t_S22_31XK
+  type: terminal
+  code: S22.31XK
+  description: Fracture of one rib, right side, subsequent encounter for fracture with nonunion
+- id: t_S22_31XS
+  type: terminal
+  code: S22.31XS
+  description: Fracture of one rib, right side, sequela
+- id: t_S22_32XA
+  type: terminal
+  code: S22.32XA
+  description: Fracture of one rib, left side, initial encounter for closed fracture
+- id: t_S22_32XB
+  type: terminal
+  code: S22.32XB
+  description: Fracture of one rib, left side, initial encounter for open fracture
+- id: t_S22_32XD
+  type: terminal
+  code: S22.32XD
+  description: Fracture of one rib, left side, subsequent encounter for fracture with routine healing
+- id: t_S22_32XG
+  type: terminal
+  code: S22.32XG
+  description: Fracture of one rib, left side, subsequent encounter for fracture with delayed healing
+- id: t_S22_32XK
+  type: terminal
+  code: S22.32XK
+  description: Fracture of one rib, left side, subsequent encounter for fracture with nonunion
+- id: t_S22_32XS
+  type: terminal
+  code: S22.32XS
+  description: Fracture of one rib, left side, sequela
+- id: t_S22_39XA
+  type: terminal
+  code: S22.39XA
+  description: Fracture of one rib, unspecified side, initial encounter for closed fracture
+- id: t_S22_39XB
+  type: terminal
+  code: S22.39XB
+  description: Fracture of one rib, unspecified side, initial encounter for open fracture
+- id: t_S22_39XD
+  type: terminal
+  code: S22.39XD
+  description: Fracture of one rib, unspecified side, subsequent encounter for fracture with routine healing
+- id: t_S22_39XG
+  type: terminal
+  code: S22.39XG
+  description: Fracture of one rib, unspecified side, subsequent encounter for fracture with delayed healing
+- id: t_S22_39XK
+  type: terminal
+  code: S22.39XK
+  description: Fracture of one rib, unspecified side, subsequent encounter for fracture with nonunion
+- id: t_S22_39XS
+  type: terminal
+  code: S22.39XS
+  description: Fracture of one rib, unspecified side, sequela
+- id: t_S22_41XA
+  type: terminal
+  code: S22.41XA
+  description: Multiple fractures of ribs, right side, initial encounter for closed fracture
+- id: t_S22_41XB
+  type: terminal
+  code: S22.41XB
+  description: Multiple fractures of ribs, right side, initial encounter for open fracture
+- id: t_S22_41XD
+  type: terminal
+  code: S22.41XD
+  description: Multiple fractures of ribs, right side, subsequent encounter for fracture with routine healing
+- id: t_S22_41XG
+  type: terminal
+  code: S22.41XG
+  description: Multiple fractures of ribs, right side, subsequent encounter for fracture with delayed healing
+- id: t_S22_41XK
+  type: terminal
+  code: S22.41XK
+  description: Multiple fractures of ribs, right side, subsequent encounter for fracture with nonunion
+- id: t_S22_41XS
+  type: terminal
+  code: S22.41XS
+  description: Multiple fractures of ribs, right side, sequela
+- id: t_S22_42XA
+  type: terminal
+  code: S22.42XA
+  description: Multiple fractures of ribs, left side, initial encounter for closed fracture
+- id: t_S22_42XB
+  type: terminal
+  code: S22.42XB
+  description: Multiple fractures of ribs, left side, initial encounter for open fracture
+- id: t_S22_42XD
+  type: terminal
+  code: S22.42XD
+  description: Multiple fractures of ribs, left side, subsequent encounter for fracture with routine healing
+- id: t_S22_42XG
+  type: terminal
+  code: S22.42XG
+  description: Multiple fractures of ribs, left side, subsequent encounter for fracture with delayed healing
+- id: t_S22_42XK
+  type: terminal
+  code: S22.42XK
+  description: Multiple fractures of ribs, left side, subsequent encounter for fracture with nonunion
+- id: t_S22_42XS
+  type: terminal
+  code: S22.42XS
+  description: Multiple fractures of ribs, left side, sequela
+- id: t_S22_43XA
+  type: terminal
+  code: S22.43XA
+  description: Multiple fractures of ribs, bilateral, initial encounter for closed fracture
+- id: t_S22_43XB
+  type: terminal
+  code: S22.43XB
+  description: Multiple fractures of ribs, bilateral, initial encounter for open fracture
+- id: t_S22_43XD
+  type: terminal
+  code: S22.43XD
+  description: Multiple fractures of ribs, bilateral, subsequent encounter for fracture with routine healing
+- id: t_S22_43XG
+  type: terminal
+  code: S22.43XG
+  description: Multiple fractures of ribs, bilateral, subsequent encounter for fracture with delayed healing
+- id: t_S22_43XK
+  type: terminal
+  code: S22.43XK
+  description: Multiple fractures of ribs, bilateral, subsequent encounter for fracture with nonunion
+- id: t_S22_43XS
+  type: terminal
+  code: S22.43XS
+  description: Multiple fractures of ribs, bilateral, sequela
+- id: t_S22_49XA
+  type: terminal
+  code: S22.49XA
+  description: Multiple fractures of ribs, unspecified side, initial encounter for closed fracture
+- id: t_S22_49XB
+  type: terminal
+  code: S22.49XB
+  description: Multiple fractures of ribs, unspecified side, initial encounter for open fracture
+- id: t_S22_49XD
+  type: terminal
+  code: S22.49XD
+  description: Multiple fractures of ribs, unspecified side, subsequent encounter for fracture with routine healing
+- id: t_S22_49XG
+  type: terminal
+  code: S22.49XG
+  description: Multiple fractures of ribs, unspecified side, subsequent encounter for fracture with delayed healing
+- id: t_S22_49XK
+  type: terminal
+  code: S22.49XK
+  description: Multiple fractures of ribs, unspecified side, subsequent encounter for fracture with nonunion
+- id: t_S22_49XS
+  type: terminal
+  code: S22.49XS
+  description: Multiple fractures of ribs, unspecified side, sequela
+- id: t_S22_5XXA
+  type: terminal
+  code: S22.5XXA
+  description: Flail chest, initial encounter for closed fracture
+- id: t_S22_5XXB
+  type: terminal
+  code: S22.5XXB
+  description: Flail chest, initial encounter for open fracture
+- id: t_S22_5XXD
+  type: terminal
+  code: S22.5XXD
+  description: Flail chest, subsequent encounter for fracture with routine healing
+- id: t_S22_5XXG
+  type: terminal
+  code: S22.5XXG
+  description: Flail chest, subsequent encounter for fracture with delayed healing
+- id: t_S22_5XXK
+  type: terminal
+  code: S22.5XXK
+  description: Flail chest, subsequent encounter for fracture with nonunion
+- id: t_S22_5XXS
+  type: terminal
+  code: S22.5XXS
+  description: Flail chest, sequela
+- id: t_S22_9XXA
+  type: terminal
+  code: S22.9XXA
+  description: Fracture of bony thorax, part unspecified, initial encounter for closed fracture
+- id: t_S22_9XXB
+  type: terminal
+  code: S22.9XXB
+  description: Fracture of bony thorax, part unspecified, initial encounter for open fracture
+- id: t_S22_9XXD
+  type: terminal
+  code: S22.9XXD
+  description: Fracture of bony thorax, part unspecified, subsequent encounter for fracture with routine healing
+- id: t_S22_9XXG
+  type: terminal
+  code: S22.9XXG
+  description: Fracture of bony thorax, part unspecified, subsequent encounter for fracture with delayed healing
+- id: t_S22_9XXK
+  type: terminal
+  code: S22.9XXK
+  description: Fracture of bony thorax, part unspecified, subsequent encounter for fracture with nonunion
+- id: t_S22_9XXS
+  type: terminal
+  code: S22.9XXS
+  description: Fracture of bony thorax, part unspecified, sequela

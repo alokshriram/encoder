@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A77
+  title: Spotted fever [tick-borne rickettsioses]
+  description: Guided coding for spotted fever [tick-borne rickettsioses]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A77
+nodes:
+- id: q_A77
+  type: question
+  question: 'Select the specific type of spotted fever [tick-borne rickettsioses]:'
+  answers:
+  - text: due to Rickettsia rickettsii
+    code: due_to_rickettsia_rickettsii
+    next: t_A77_0
+  - text: due to Rickettsia conorii
+    code: due_to_rickettsia_conorii
+    next: t_A77_1
+  - text: due to Rickettsia siberica
+    code: due_to_rickettsia_siberica
+    next: t_A77_2
+  - text: due to Rickettsia australis
+    code: due_to_rickettsia_australis
+    next: t_A77_3
+  - text: Ehrlichiosis
+    code: ehrlichiosis
+    next: q_A77_4
+  - text: Other spotted fevers
+    code: other_spotted_fevers
+    next: t_A77_8
+  - text: fever, unspecified
+    code: fever_unspecified
+    next: t_A77_9
+- id: q_A77_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A77_40
+  - text: chaffeensis [E. chaffeensis]
+    code: chaffeensis_e_chaffeensis
+    next: t_A77_41
+  - text: Other ehrlichiosis
+    code: other_ehrlichiosis
+    next: t_A77_49
+- id: t_A77_0
+  type: terminal
+  code: A77.0
+  description: Spotted fever due to Rickettsia rickettsii
+- id: t_A77_1
+  type: terminal
+  code: A77.1
+  description: Spotted fever due to Rickettsia conorii
+- id: t_A77_2
+  type: terminal
+  code: A77.2
+  description: Spotted fever due to Rickettsia siberica
+- id: t_A77_3
+  type: terminal
+  code: A77.3
+  description: Spotted fever due to Rickettsia australis
+- id: t_A77_40
+  type: terminal
+  code: A77.40
+  description: Ehrlichiosis, unspecified
+- id: t_A77_41
+  type: terminal
+  code: A77.41
+  description: Ehrlichiosis chaffeensis [E. chaffeensis]
+- id: t_A77_49
+  type: terminal
+  code: A77.49
+  description: Other ehrlichiosis
+- id: t_A77_8
+  type: terminal
+  code: A77.8
+  description: Other spotted fevers
+- id: t_A77_9
+  type: terminal
+  code: A77.9
+  description: Spotted fever, unspecified

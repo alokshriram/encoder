@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B76
+  title: Hookworm diseases
+  description: Guided coding for hookworm diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B76
+nodes:
+- id: q_B76
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ancylostomiasis
+    code: ancylostomiasis
+    next: t_B76_0
+  - text: Necatoriasis
+    code: necatoriasis
+    next: t_B76_1
+  - text: Other hookworm diseases
+    code: other_hookworm_diseases
+    next: t_B76_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_B76_9
+- id: t_B76_0
+  type: terminal
+  code: B76.0
+  description: Ancylostomiasis
+- id: t_B76_1
+  type: terminal
+  code: B76.1
+  description: Necatoriasis
+- id: t_B76_8
+  type: terminal
+  code: B76.8
+  description: Other hookworm diseases
+- id: t_B76_9
+  type: terminal
+  code: B76.9
+  description: Hookworm disease, unspecified

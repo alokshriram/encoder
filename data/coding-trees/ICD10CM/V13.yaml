@@ -1,0 +1,217 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V13
+  title: Pedal cycle rider injured in collision with car, pick-up truck or van
+  description: Guided coding for pedal cycle rider injured in collision with car, pick-up truck or van
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V13
+nodes:
+- id: q_V13
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in collision with car, pick-up truck or van:'
+  answers:
+  - text: driver injured in collision with car, pick-up truck or van in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V13_0
+  - text: passenger injured in collision with car, pick-up truck or van in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V13_1
+  - text: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V13_2
+  - text: Person boarding or alighting a pedal cycle injured in collision with car, pick-up truck or van
+    code: person_boarding_or_alighting_a
+    next: q_V13_3
+  - text: driver injured in collision with car, pick-up truck or van in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V13_4
+  - text: passenger injured in collision with car, pick-up truck or van in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V13_5
+  - text: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V13_9
+- id: q_V13_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_0XXS
+- id: q_V13_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_1XXS
+- id: q_V13_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_2XXS
+- id: q_V13_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_3XXS
+- id: q_V13_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_4XXS
+- id: q_V13_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_5XXS
+- id: q_V13_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V13_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V13_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V13_9XXS
+- id: t_V13_0XXA
+  type: terminal
+  code: V13.0XXA
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in nontraffic accident, initial encounter
+- id: t_V13_0XXD
+  type: terminal
+  code: V13.0XXD
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in nontraffic accident, subsequent encounter
+- id: t_V13_0XXS
+  type: terminal
+  code: V13.0XXS
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V13_1XXA
+  type: terminal
+  code: V13.1XXA
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, initial encounter
+- id: t_V13_1XXD
+  type: terminal
+  code: V13.1XXD
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V13_1XXS
+  type: terminal
+  code: V13.1XXS
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V13_2XXA
+  type: terminal
+  code: V13.2XXA
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in nontraffic accident, initial
+    encounter
+- id: t_V13_2XXD
+  type: terminal
+  code: V13.2XXD
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V13_2XXS
+  type: terminal
+  code: V13.2XXS
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V13_3XXA
+  type: terminal
+  code: V13.3XXA
+  description: Person boarding or alighting a pedal cycle injured in collision with car, pick-up truck or van, initial encounter
+- id: t_V13_3XXD
+  type: terminal
+  code: V13.3XXD
+  description: Person boarding or alighting a pedal cycle injured in collision with car, pick-up truck or van, subsequent
+    encounter
+- id: t_V13_3XXS
+  type: terminal
+  code: V13.3XXS
+  description: Person boarding or alighting a pedal cycle injured in collision with car, pick-up truck or van, sequela
+- id: t_V13_4XXA
+  type: terminal
+  code: V13.4XXA
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in traffic accident, initial encounter
+- id: t_V13_4XXD
+  type: terminal
+  code: V13.4XXD
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in traffic accident, subsequent encounter
+- id: t_V13_4XXS
+  type: terminal
+  code: V13.4XXS
+  description: Pedal cycle driver injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V13_5XXA
+  type: terminal
+  code: V13.5XXA
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in traffic accident, initial encounter
+- id: t_V13_5XXD
+  type: terminal
+  code: V13.5XXD
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in traffic accident, subsequent encounter
+- id: t_V13_5XXS
+  type: terminal
+  code: V13.5XXS
+  description: Pedal cycle passenger injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V13_9XXA
+  type: terminal
+  code: V13.9XXA
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in traffic accident, initial
+    encounter
+- id: t_V13_9XXD
+  type: terminal
+  code: V13.9XXD
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V13_9XXS
+  type: terminal
+  code: V13.9XXS
+  description: Unspecified pedal cyclist injured in collision with car, pick-up truck or van in traffic accident, sequela

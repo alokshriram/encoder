@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z17
+  title: Estrogen, and other hormones and factors receptor status
+  description: Guided coding for estrogen, and other hormones and factors receptor status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z17
+nodes:
+- id: q_Z17
+  type: question
+  question: 'Select the specific type of estrogen, and other hormones and factors receptor status:'
+  answers:
+  - text: Estrogen receptor positive status [ER+]
+    code: estrogen_receptor_positive_sta
+    next: t_Z17_0
+  - text: Estrogen receptor negative status [ER-]
+    code: estrogen_receptor_negative_sta
+    next: t_Z17_1
+  - text: Progesterone receptor status
+    code: progesterone_receptor_status
+    next: q_Z17_2
+  - text: Human epidermal growth factor 2 receptor
+    code: human_epidermal_growth_factor_
+    next: q_Z17_3
+  - text: Combined receptor status
+    code: combined_receptor_status
+    next: q_Z17_4
+- id: q_Z17_2
+  type: question
+  question: 'Select the specific type of progesterone receptor status:'
+  answers:
+  - text: positive status
+    code: positive_status
+    next: t_Z17_21
+  - text: negative status
+    code: negative_status
+    next: t_Z17_22
+- id: q_Z17_3
+  type: question
+  question: 'Select the specific type of human epidermal growth factor 2 receptor:'
+  answers:
+  - text: receptor 2 positive status
+    code: receptor_2_positive_status
+    next: t_Z17_31
+  - text: receptor 2 negative status
+    code: receptor_2_negative_status
+    next: t_Z17_32
+- id: q_Z17_41
+  type: question
+  question: 'Select the specific type of hormone receptor positive:'
+  answers:
+  - text: with human epidermal growth factor receptor 2 positive status
+    code: with_human_epidermal_growth_fa
+    next: t_Z17_410
+  - text: with human epidermal growth factor receptor 2 negative status
+    code: with_human_epidermal_growth_fa_2
+    next: t_Z17_411
+- id: q_Z17_42
+  type: question
+  question: 'Select the specific type of hormone receptor negative:'
+  answers:
+  - text: with human epidermal growth factor receptor 2 positive status
+    code: with_human_epidermal_growth_fa
+    next: t_Z17_420
+  - text: with human epidermal growth factor receptor 2 negative status
+    code: with_human_epidermal_growth_fa_2
+    next: t_Z17_421
+- id: q_Z17_4
+  type: question
+  question: 'Select the specific type of combined receptor status:'
+  answers:
+  - text: Hormone receptor positive
+    code: hormone_receptor_positive
+    next: q_Z17_41
+  - text: Hormone receptor negative
+    code: hormone_receptor_negative
+    next: q_Z17_42
+- id: t_Z17_0
+  type: terminal
+  code: Z17.0
+  description: Estrogen receptor positive status [ER+]
+- id: t_Z17_1
+  type: terminal
+  code: Z17.1
+  description: Estrogen receptor negative status [ER-]
+- id: t_Z17_21
+  type: terminal
+  code: Z17.21
+  description: Progesterone receptor positive status
+- id: t_Z17_22
+  type: terminal
+  code: Z17.22
+  description: Progesterone receptor negative status
+- id: t_Z17_31
+  type: terminal
+  code: Z17.31
+  description: Human epidermal growth factor receptor 2 positive status
+- id: t_Z17_32
+  type: terminal
+  code: Z17.32
+  description: Human epidermal growth factor receptor 2 negative status
+- id: t_Z17_410
+  type: terminal
+  code: Z17.410
+  description: Hormone receptor positive with human epidermal growth factor receptor 2 positive status
+- id: t_Z17_411
+  type: terminal
+  code: Z17.411
+  description: Hormone receptor positive with human epidermal growth factor receptor 2 negative status
+- id: t_Z17_420
+  type: terminal
+  code: Z17.420
+  description: Hormone receptor negative with human epidermal growth factor receptor 2 positive status
+- id: t_Z17_421
+  type: terminal
+  code: Z17.421
+  description: Hormone receptor negative with human epidermal growth factor receptor 2 negative status

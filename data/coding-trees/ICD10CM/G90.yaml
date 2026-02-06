@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G90
+  title: Disorders of autonomic nervous system
+  description: Guided coding for disorders of autonomic nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G90
+nodes:
+- id: q_G90
+  type: question
+  question: 'Select the specific type of disorders of autonomic nervous system:'
+  answers:
+  - text: Idiopathic peripheral autonomic neuropathy
+    code: idiopathic_peripheral_autonomi
+    next: q_G90_0
+  - text: Familial dysautonomia [Riley-Day]
+    code: familial_dysautonomia_riley_da
+    next: t_G90_1
+  - text: Horner's syndrome
+    code: horner_s_syndrome
+    next: t_G90_2
+  - text: Multi-system degeneration of the autonomic nervous system
+    code: multi_system_degeneration_of_t
+    next: t_G90_3
+  - text: Autonomic dysreflexia
+    code: autonomic_dysreflexia
+    next: t_G90_4
+  - text: Complex regional pain syndrome I (CRPS I)
+    code: complex_regional_pain_syndrome
+    next: q_G90_5
+  - text: Other disorders of autonomic nervous system
+    code: other_disorders_of_autonomic_n
+    next: q_G90_8
+  - text: Disorder of the autonomic nervous system, unspecified
+    code: disorder_of_the_autonomic_nerv
+    next: t_G90_9
+  - text: Postural orthostatic tachycardia syndrome [POTS]
+    code: postural_orthostatic_tachycard
+    next: t_G90_A
+  - text: LMNB1-related autosomal dominant leukodystrophy
+    code: lmnb1_related_autosomal_domina
+    next: t_G90_B
+- id: q_G90_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Carotid sinus syncope
+    code: carotid_sinus_syncope
+    next: t_G90_01
+  - text: Other idiopathic peripheral autonomic neuropathy
+    code: other_idiopathic_peripheral_au
+    next: t_G90_09
+- id: q_G90_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G90_511
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G90_512
+  - text: bilateral
+    code: bilateral
+    next: t_G90_513
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G90_519
+- id: q_G90_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_G90_521
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_G90_522
+  - text: bilateral
+    code: bilateral
+    next: t_G90_523
+  - text: unspecified lower limb
+    code: unspecified_lower_limb
+    next: t_G90_529
+- id: q_G90_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: I, unspecified
+    code: i_unspecified
+    next: t_G90_50
+  - text: of upper limb
+    code: of_upper_limb
+    next: q_G90_51
+  - text: of lower limb
+    code: of_lower_limb
+    next: q_G90_52
+  - text: of other specified site
+    code: of_other_specified_site
+    next: t_G90_59
+- id: q_G90_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Serotonin syndrome
+    code: serotonin_syndrome
+    next: t_G90_81
+  - text: Other disorders of autonomic nervous system
+    code: other_disorders_of_autonomic_n
+    next: t_G90_89
+- id: t_G90_01
+  type: terminal
+  code: G90.01
+  description: Carotid sinus syncope
+- id: t_G90_09
+  type: terminal
+  code: G90.09
+  description: Other idiopathic peripheral autonomic neuropathy
+- id: t_G90_1
+  type: terminal
+  code: G90.1
+  description: Familial dysautonomia [Riley-Day]
+- id: t_G90_2
+  type: terminal
+  code: G90.2
+  description: Horner's syndrome
+- id: t_G90_3
+  type: terminal
+  code: G90.3
+  description: Multi-system degeneration of the autonomic nervous system
+- id: t_G90_4
+  type: terminal
+  code: G90.4
+  description: Autonomic dysreflexia
+- id: t_G90_50
+  type: terminal
+  code: G90.50
+  description: Complex regional pain syndrome I, unspecified
+- id: t_G90_511
+  type: terminal
+  code: G90.511
+  description: Complex regional pain syndrome I of right upper limb
+- id: t_G90_512
+  type: terminal
+  code: G90.512
+  description: Complex regional pain syndrome I of left upper limb
+- id: t_G90_513
+  type: terminal
+  code: G90.513
+  description: Complex regional pain syndrome I of upper limb, bilateral
+- id: t_G90_519
+  type: terminal
+  code: G90.519
+  description: Complex regional pain syndrome I of unspecified upper limb
+- id: t_G90_521
+  type: terminal
+  code: G90.521
+  description: Complex regional pain syndrome I of right lower limb
+- id: t_G90_522
+  type: terminal
+  code: G90.522
+  description: Complex regional pain syndrome I of left lower limb
+- id: t_G90_523
+  type: terminal
+  code: G90.523
+  description: Complex regional pain syndrome I of lower limb, bilateral
+- id: t_G90_529
+  type: terminal
+  code: G90.529
+  description: Complex regional pain syndrome I of unspecified lower limb
+- id: t_G90_59
+  type: terminal
+  code: G90.59
+  description: Complex regional pain syndrome I of other specified site
+- id: t_G90_81
+  type: terminal
+  code: G90.81
+  description: Serotonin syndrome
+- id: t_G90_89
+  type: terminal
+  code: G90.89
+  description: Other disorders of autonomic nervous system
+- id: t_G90_9
+  type: terminal
+  code: G90.9
+  description: Disorder of the autonomic nervous system, unspecified
+- id: t_G90_A
+  type: terminal
+  code: G90.A
+  description: Postural orthostatic tachycardia syndrome [POTS]
+- id: t_G90_B
+  type: terminal
+  code: G90.B
+  description: LMNB1-related autosomal dominant leukodystrophy

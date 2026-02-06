@@ -1,0 +1,86 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F98
+  title: Other behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+  description: Guided coding for other behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F98
+nodes:
+- id: q_F98
+  type: question
+  question: 'Select the specific type of other behavioral and emotional disorders with onset usually occurring in childhood
+    and adolescence:'
+  answers:
+  - text: Enuresis not due to a substance or known physiological condition
+    code: enuresis_not_due_to_a_substanc
+    next: t_F98_0
+  - text: Encopresis not due to a substance or known physiological condition
+    code: encopresis_not_due_to_a_substa
+    next: t_F98_1
+  - text: feeding disorders of infancy and childhood
+    code: feeding_disorders_of_infancy_a
+    next: q_F98_2
+  - text: Pica of infancy and childhood
+    code: pica_of_infancy_and_childhood
+    next: t_F98_3
+  - text: Stereotyped movement disorders
+    code: stereotyped_movement_disorders
+    next: t_F98_4
+  - text: Adult onset fluency disorder
+    code: adult_onset_fluency_disorder
+    next: t_F98_5
+  - text: specified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+    code: specified_behavioral_and_emoti
+    next: t_F98_8
+  - text: Unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+    code: unspecified_behavioral_and_emo
+    next: t_F98_9
+- id: q_F98_2
+  type: question
+  question: 'Select the specific type of other feeding disorders of infancy and childhood:'
+  answers:
+  - text: Rumination disorder of infancy and childhood
+    code: rumination_disorder_of_infancy
+    next: t_F98_21
+  - text: early childhood
+    code: early_childhood
+    next: t_F98_29
+- id: t_F98_0
+  type: terminal
+  code: F98.0
+  description: Enuresis not due to a substance or known physiological condition
+- id: t_F98_1
+  type: terminal
+  code: F98.1
+  description: Encopresis not due to a substance or known physiological condition
+- id: t_F98_21
+  type: terminal
+  code: F98.21
+  description: Rumination disorder of infancy and childhood
+- id: t_F98_29
+  type: terminal
+  code: F98.29
+  description: Other feeding disorders of infancy and early childhood
+- id: t_F98_3
+  type: terminal
+  code: F98.3
+  description: Pica of infancy and childhood
+- id: t_F98_4
+  type: terminal
+  code: F98.4
+  description: Stereotyped movement disorders
+- id: t_F98_5
+  type: terminal
+  code: F98.5
+  description: Adult onset fluency disorder
+- id: t_F98_8
+  type: terminal
+  code: F98.8
+  description: Other specified behavioral and emotional disorders with onset usually occurring in childhood and adolescence
+- id: t_F98_9
+  type: terminal
+  code: F98.9
+  description: Unspecified behavioral and emotional disorders with onset usually occurring in childhood and adolescence

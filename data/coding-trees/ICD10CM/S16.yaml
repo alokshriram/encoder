@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S16
+  title: Injury of muscle, fascia and tendon at neck level
+  description: Guided coding for injury of muscle, fascia and tendon at neck level
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S16
+nodes:
+- id: q_S16
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Strain of muscle, fascia and tendon at neck level
+    code: strain_of_muscle_fascia_and_te
+    next: q_S16_1
+  - text: Laceration of muscle, fascia and tendon at neck level
+    code: laceration_of_muscle_fascia_an
+    next: q_S16_2
+  - text: Other specified injury of muscle, fascia and tendon at neck level
+    code: other_specified_injury_of_musc
+    next: q_S16_8
+  - text: Unspecified injury of muscle, fascia and tendon at neck level
+    code: unspecified_injury_of_muscle_f
+    next: q_S16_9
+- id: q_S16_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S16_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S16_1XXD
+  - text: sequela
+    code: sequela
+    next: t_S16_1XXS
+- id: q_S16_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S16_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S16_2XXD
+  - text: sequela
+    code: sequela
+    next: t_S16_2XXS
+- id: q_S16_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S16_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S16_8XXD
+  - text: sequela
+    code: sequela
+    next: t_S16_8XXS
+- id: q_S16_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S16_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S16_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S16_9XXS
+- id: t_S16_1XXA
+  type: terminal
+  code: S16.1XXA
+  description: Strain of muscle, fascia and tendon at neck level, initial encounter
+- id: t_S16_1XXD
+  type: terminal
+  code: S16.1XXD
+  description: Strain of muscle, fascia and tendon at neck level, subsequent encounter
+- id: t_S16_1XXS
+  type: terminal
+  code: S16.1XXS
+  description: Strain of muscle, fascia and tendon at neck level, sequela
+- id: t_S16_2XXA
+  type: terminal
+  code: S16.2XXA
+  description: Laceration of muscle, fascia and tendon at neck level, initial encounter
+- id: t_S16_2XXD
+  type: terminal
+  code: S16.2XXD
+  description: Laceration of muscle, fascia and tendon at neck level, subsequent encounter
+- id: t_S16_2XXS
+  type: terminal
+  code: S16.2XXS
+  description: Laceration of muscle, fascia and tendon at neck level, sequela
+- id: t_S16_8XXA
+  type: terminal
+  code: S16.8XXA
+  description: Other specified injury of muscle, fascia and tendon at neck level, initial encounter
+- id: t_S16_8XXD
+  type: terminal
+  code: S16.8XXD
+  description: Other specified injury of muscle, fascia and tendon at neck level, subsequent encounter
+- id: t_S16_8XXS
+  type: terminal
+  code: S16.8XXS
+  description: Other specified injury of muscle, fascia and tendon at neck level, sequela
+- id: t_S16_9XXA
+  type: terminal
+  code: S16.9XXA
+  description: Unspecified injury of muscle, fascia and tendon at neck level, initial encounter
+- id: t_S16_9XXD
+  type: terminal
+  code: S16.9XXD
+  description: Unspecified injury of muscle, fascia and tendon at neck level, subsequent encounter
+- id: t_S16_9XXS
+  type: terminal
+  code: S16.9XXS
+  description: Unspecified injury of muscle, fascia and tendon at neck level, sequela

@@ -1,0 +1,435 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S26
+  title: Injury of heart
+  description: Guided coding for injury of heart
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S26
+nodes:
+- id: q_S26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with hemopericardium
+    code: with_hemopericardium
+    next: q_S26_0
+  - text: without hemopericardium
+    code: without_hemopericardium
+    next: q_S26_1
+  - text: unspecified with or without hemopericardium
+    code: unspecified_with_or_without_he
+    next: q_S26_9
+- id: q_S26_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_00XD
+  - text: sequela
+    code: sequela
+    next: t_S26_00XS
+- id: q_S26_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_01XD
+  - text: sequela
+    code: sequela
+    next: t_S26_01XS
+- id: q_S26_020
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_020A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_020D
+  - text: sequela
+    code: sequela
+    next: t_S26_020S
+- id: q_S26_021
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_021A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_021D
+  - text: sequela
+    code: sequela
+    next: t_S26_021S
+- id: q_S26_022
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_022A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_022D
+  - text: sequela
+    code: sequela
+    next: t_S26_022S
+- id: q_S26_02
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Mild laceration of heart with hemopericardium
+    code: mild_laceration_of_heart_with_
+    next: q_S26_020
+  - text: Moderate laceration of heart with hemopericardium
+    code: moderate_laceration_of_heart_w
+    next: q_S26_021
+  - text: Major laceration of heart with hemopericardium
+    code: major_laceration_of_heart_with
+    next: q_S26_022
+- id: q_S26_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_09XD
+  - text: sequela
+    code: sequela
+    next: t_S26_09XS
+- id: q_S26_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of heart with hemopericardium
+    code: unspecified_injury_of_heart_wi
+    next: q_S26_00
+  - text: Contusion of heart with hemopericardium
+    code: contusion_of_heart_with_hemope
+    next: q_S26_01
+  - text: Laceration of heart with hemopericardium
+    code: laceration_of_heart_with_hemop
+    next: q_S26_02
+  - text: Other injury of heart with hemopericardium
+    code: other_injury_of_heart_with_hem
+    next: q_S26_09
+- id: q_S26_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_10XD
+  - text: sequela
+    code: sequela
+    next: t_S26_10XS
+- id: q_S26_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_11XD
+  - text: sequela
+    code: sequela
+    next: t_S26_11XS
+- id: q_S26_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_12XD
+  - text: sequela
+    code: sequela
+    next: t_S26_12XS
+- id: q_S26_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_19XD
+  - text: sequela
+    code: sequela
+    next: t_S26_19XS
+- id: q_S26_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of heart without hemopericardium
+    code: unspecified_injury_of_heart_wi
+    next: q_S26_10
+  - text: Contusion of heart without hemopericardium
+    code: contusion_of_heart_without_hem
+    next: q_S26_11
+  - text: Laceration of heart without hemopericardium
+    code: laceration_of_heart_without_he
+    next: q_S26_12
+  - text: Other injury of heart without hemopericardium
+    code: other_injury_of_heart_without_
+    next: q_S26_19
+- id: q_S26_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_90XD
+  - text: sequela
+    code: sequela
+    next: t_S26_90XS
+- id: q_S26_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_91XD
+  - text: sequela
+    code: sequela
+    next: t_S26_91XS
+- id: q_S26_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_92XD
+  - text: sequela
+    code: sequela
+    next: t_S26_92XS
+- id: q_S26_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S26_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S26_99XD
+  - text: sequela
+    code: sequela
+    next: t_S26_99XS
+- id: q_S26_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of heart, unspecified with or without hemopericardium
+    code: unspecified_injury_of_heart_un
+    next: q_S26_90
+  - text: Contusion of heart, unspecified with or without hemopericardium
+    code: contusion_of_heart_unspecified
+    next: q_S26_91
+  - text: Laceration of heart, unspecified with or without hemopericardium
+    code: laceration_of_heart_unspecifie
+    next: q_S26_92
+  - text: Other injury of heart, unspecified with or without hemopericardium
+    code: other_injury_of_heart_unspecif
+    next: q_S26_99
+- id: t_S26_00XA
+  type: terminal
+  code: S26.00XA
+  description: Unspecified injury of heart with hemopericardium, initial encounter
+- id: t_S26_00XD
+  type: terminal
+  code: S26.00XD
+  description: Unspecified injury of heart with hemopericardium, subsequent encounter
+- id: t_S26_00XS
+  type: terminal
+  code: S26.00XS
+  description: Unspecified injury of heart with hemopericardium, sequela
+- id: t_S26_01XA
+  type: terminal
+  code: S26.01XA
+  description: Contusion of heart with hemopericardium, initial encounter
+- id: t_S26_01XD
+  type: terminal
+  code: S26.01XD
+  description: Contusion of heart with hemopericardium, subsequent encounter
+- id: t_S26_01XS
+  type: terminal
+  code: S26.01XS
+  description: Contusion of heart with hemopericardium, sequela
+- id: t_S26_020A
+  type: terminal
+  code: S26.020A
+  description: Mild laceration of heart with hemopericardium, initial encounter
+- id: t_S26_020D
+  type: terminal
+  code: S26.020D
+  description: Mild laceration of heart with hemopericardium, subsequent encounter
+- id: t_S26_020S
+  type: terminal
+  code: S26.020S
+  description: Mild laceration of heart with hemopericardium, sequela
+- id: t_S26_021A
+  type: terminal
+  code: S26.021A
+  description: Moderate laceration of heart with hemopericardium, initial encounter
+- id: t_S26_021D
+  type: terminal
+  code: S26.021D
+  description: Moderate laceration of heart with hemopericardium, subsequent encounter
+- id: t_S26_021S
+  type: terminal
+  code: S26.021S
+  description: Moderate laceration of heart with hemopericardium, sequela
+- id: t_S26_022A
+  type: terminal
+  code: S26.022A
+  description: Major laceration of heart with hemopericardium, initial encounter
+- id: t_S26_022D
+  type: terminal
+  code: S26.022D
+  description: Major laceration of heart with hemopericardium, subsequent encounter
+- id: t_S26_022S
+  type: terminal
+  code: S26.022S
+  description: Major laceration of heart with hemopericardium, sequela
+- id: t_S26_09XA
+  type: terminal
+  code: S26.09XA
+  description: Other injury of heart with hemopericardium, initial encounter
+- id: t_S26_09XD
+  type: terminal
+  code: S26.09XD
+  description: Other injury of heart with hemopericardium, subsequent encounter
+- id: t_S26_09XS
+  type: terminal
+  code: S26.09XS
+  description: Other injury of heart with hemopericardium, sequela
+- id: t_S26_10XA
+  type: terminal
+  code: S26.10XA
+  description: Unspecified injury of heart without hemopericardium, initial encounter
+- id: t_S26_10XD
+  type: terminal
+  code: S26.10XD
+  description: Unspecified injury of heart without hemopericardium, subsequent encounter
+- id: t_S26_10XS
+  type: terminal
+  code: S26.10XS
+  description: Unspecified injury of heart without hemopericardium, sequela
+- id: t_S26_11XA
+  type: terminal
+  code: S26.11XA
+  description: Contusion of heart without hemopericardium, initial encounter
+- id: t_S26_11XD
+  type: terminal
+  code: S26.11XD
+  description: Contusion of heart without hemopericardium, subsequent encounter
+- id: t_S26_11XS
+  type: terminal
+  code: S26.11XS
+  description: Contusion of heart without hemopericardium, sequela
+- id: t_S26_12XA
+  type: terminal
+  code: S26.12XA
+  description: Laceration of heart without hemopericardium, initial encounter
+- id: t_S26_12XD
+  type: terminal
+  code: S26.12XD
+  description: Laceration of heart without hemopericardium, subsequent encounter
+- id: t_S26_12XS
+  type: terminal
+  code: S26.12XS
+  description: Laceration of heart without hemopericardium, sequela
+- id: t_S26_19XA
+  type: terminal
+  code: S26.19XA
+  description: Other injury of heart without hemopericardium, initial encounter
+- id: t_S26_19XD
+  type: terminal
+  code: S26.19XD
+  description: Other injury of heart without hemopericardium, subsequent encounter
+- id: t_S26_19XS
+  type: terminal
+  code: S26.19XS
+  description: Other injury of heart without hemopericardium, sequela
+- id: t_S26_90XA
+  type: terminal
+  code: S26.90XA
+  description: Unspecified injury of heart, unspecified with or without hemopericardium, initial encounter
+- id: t_S26_90XD
+  type: terminal
+  code: S26.90XD
+  description: Unspecified injury of heart, unspecified with or without hemopericardium, subsequent encounter
+- id: t_S26_90XS
+  type: terminal
+  code: S26.90XS
+  description: Unspecified injury of heart, unspecified with or without hemopericardium, sequela
+- id: t_S26_91XA
+  type: terminal
+  code: S26.91XA
+  description: Contusion of heart, unspecified with or without hemopericardium, initial encounter
+- id: t_S26_91XD
+  type: terminal
+  code: S26.91XD
+  description: Contusion of heart, unspecified with or without hemopericardium, subsequent encounter
+- id: t_S26_91XS
+  type: terminal
+  code: S26.91XS
+  description: Contusion of heart, unspecified with or without hemopericardium, sequela
+- id: t_S26_92XA
+  type: terminal
+  code: S26.92XA
+  description: Laceration of heart, unspecified with or without hemopericardium, initial encounter
+- id: t_S26_92XD
+  type: terminal
+  code: S26.92XD
+  description: Laceration of heart, unspecified with or without hemopericardium, subsequent encounter
+- id: t_S26_92XS
+  type: terminal
+  code: S26.92XS
+  description: Laceration of heart, unspecified with or without hemopericardium, sequela
+- id: t_S26_99XA
+  type: terminal
+  code: S26.99XA
+  description: Other injury of heart, unspecified with or without hemopericardium, initial encounter
+- id: t_S26_99XD
+  type: terminal
+  code: S26.99XD
+  description: Other injury of heart, unspecified with or without hemopericardium, subsequent encounter
+- id: t_S26_99XS
+  type: terminal
+  code: S26.99XS
+  description: Other injury of heart, unspecified with or without hemopericardium, sequela

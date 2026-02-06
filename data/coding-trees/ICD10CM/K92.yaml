@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K92
+  title: Other diseases of digestive system
+  description: Guided coding for other diseases of digestive system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K92
+nodes:
+- id: q_K92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hematemesis
+    code: hematemesis
+    next: t_K92_0
+  - text: Melena
+    code: melena
+    next: t_K92_1
+  - text: Gastrointestinal hemorrhage, unspecified
+    code: gastrointestinal_hemorrhage_un
+    next: t_K92_2
+  - text: specified diseases of the digestive system
+    code: specified_diseases_of_the_dige
+    next: q_K92_8
+  - text: Disease of digestive system, unspecified
+    code: disease_of_digestive_system_un
+    next: t_K92_9
+- id: q_K92_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Gastrointestinal mucositis (ulcerative)
+    code: gastrointestinal_mucositis_ulc
+    next: t_K92_81
+  - text: Other specified diseases of the digestive system
+    code: other_specified_diseases_of_th
+    next: t_K92_89
+- id: t_K92_0
+  type: terminal
+  code: K92.0
+  description: Hematemesis
+- id: t_K92_1
+  type: terminal
+  code: K92.1
+  description: Melena
+- id: t_K92_2
+  type: terminal
+  code: K92.2
+  description: Gastrointestinal hemorrhage, unspecified
+- id: t_K92_81
+  type: terminal
+  code: K92.81
+  description: Gastrointestinal mucositis (ulcerative)
+- id: t_K92_89
+  type: terminal
+  code: K92.89
+  description: Other specified diseases of the digestive system
+- id: t_K92_9
+  type: terminal
+  code: K92.9
+  description: Disease of digestive system, unspecified

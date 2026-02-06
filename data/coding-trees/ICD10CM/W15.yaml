@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W15
+  title: Fall from cliff
+  description: Guided coding for fall from cliff
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W15
+nodes:
+- id: q_W15
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W15_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W15_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W15_XXXS
+- id: t_W15_XXXA
+  type: terminal
+  code: W15.XXXA
+  description: Fall from cliff, initial encounter
+- id: t_W15_XXXD
+  type: terminal
+  code: W15.XXXD
+  description: Fall from cliff, subsequent encounter
+- id: t_W15_XXXS
+  type: terminal
+  code: W15.XXXS
+  description: Fall from cliff, sequela

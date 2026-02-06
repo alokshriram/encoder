@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G13
+  title: Systemic atrophies primarily affecting central nervous system in diseases classified elsewhere
+  description: Guided coding for systemic atrophies primarily affecting central nervous system in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G13
+nodes:
+- id: q_G13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Paraneoplastic neuromyopathy and neuropathy
+    code: paraneoplastic_neuromyopathy_a
+    next: t_G13_0
+  - text: Other systemic atrophy primarily affecting central nervous system in neoplastic disease
+    code: other_systemic_atrophy_primari
+    next: t_G13_1
+  - text: atrophy primarily affecting the central nervous system in myxedema
+    code: atrophy_primarily_affecting_th
+    next: t_G13_2
+  - text: atrophy primarily affecting central nervous system in other diseases classified elsewhere
+    code: atrophy_primarily_affecting_ce
+    next: t_G13_8
+- id: t_G13_0
+  type: terminal
+  code: G13.0
+  description: Paraneoplastic neuromyopathy and neuropathy
+- id: t_G13_1
+  type: terminal
+  code: G13.1
+  description: Other systemic atrophy primarily affecting central nervous system in neoplastic disease
+- id: t_G13_2
+  type: terminal
+  code: G13.2
+  description: Systemic atrophy primarily affecting the central nervous system in myxedema
+- id: t_G13_8
+  type: terminal
+  code: G13.8
+  description: Systemic atrophy primarily affecting central nervous system in other diseases classified elsewhere

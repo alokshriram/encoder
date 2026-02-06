@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G70
+  title: Myasthenia gravis and other myoneural disorders
+  description: Guided coding for myasthenia gravis and other myoneural disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G70
+nodes:
+- id: q_G70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Myasthenia gravis
+    code: myasthenia_gravis
+    next: q_G70_0
+  - text: Toxic myoneural disorders
+    code: toxic_myoneural_disorders
+    next: t_G70_1
+  - text: Congenital and developmental myasthenia
+    code: congenital_and_developmental_m
+    next: t_G70_2
+  - text: Other specified myoneural disorders
+    code: other_specified_myoneural_diso
+    next: q_G70_8
+  - text: Myoneural disorder, unspecified
+    code: myoneural_disorder_unspecified
+    next: t_G70_9
+- id: q_G70_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: without (acute) exacerbation
+    code: without_acute_exacerbation
+    next: t_G70_00
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_G70_01
+- id: q_G70_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lambert-Eaton syndrome, unspecified
+    code: lambert_eaton_syndrome_unspeci
+    next: t_G70_80
+  - text: Lambert-Eaton syndrome in disease classified elsewhere
+    code: lambert_eaton_syndrome_in_dise
+    next: t_G70_81
+  - text: Other specified myoneural disorders
+    code: other_specified_myoneural_diso
+    next: t_G70_89
+- id: t_G70_00
+  type: terminal
+  code: G70.00
+  description: Myasthenia gravis without (acute) exacerbation
+- id: t_G70_01
+  type: terminal
+  code: G70.01
+  description: Myasthenia gravis with (acute) exacerbation
+- id: t_G70_1
+  type: terminal
+  code: G70.1
+  description: Toxic myoneural disorders
+- id: t_G70_2
+  type: terminal
+  code: G70.2
+  description: Congenital and developmental myasthenia
+- id: t_G70_80
+  type: terminal
+  code: G70.80
+  description: Lambert-Eaton syndrome, unspecified
+- id: t_G70_81
+  type: terminal
+  code: G70.81
+  description: Lambert-Eaton syndrome in disease classified elsewhere
+- id: t_G70_89
+  type: terminal
+  code: G70.89
+  description: Other specified myoneural disorders
+- id: t_G70_9
+  type: terminal
+  code: G70.9
+  description: Myoneural disorder, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R59
+  title: Enlarged lymph nodes
+  description: Guided coding for enlarged lymph nodes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R59
+nodes:
+- id: q_R59
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Localized enlarged lymph nodes
+    code: localized_enlarged_lymph_nodes
+    next: t_R59_0
+  - text: Generalized enlarged lymph nodes
+    code: generalized_enlarged_lymph_nod
+    next: t_R59_1
+  - text: unspecified
+    code: unspecified
+    next: t_R59_9
+- id: t_R59_0
+  type: terminal
+  code: R59.0
+  description: Localized enlarged lymph nodes
+- id: t_R59_1
+  type: terminal
+  code: R59.1
+  description: Generalized enlarged lymph nodes
+- id: t_R59_9
+  type: terminal
+  code: R59.9
+  description: Enlarged lymph nodes, unspecified

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D30
+  title: Benign neoplasm of urinary organs
+  description: Guided coding for benign neoplasm of urinary organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D30
+nodes:
+- id: q_D30
+  type: question
+  question: 'Select the specific type of benign neoplasm of urinary organs:'
+  answers:
+  - text: kidney
+    code: kidney
+    next: q_D30_0
+  - text: renal pelvis
+    code: renal_pelvis
+    next: q_D30_1
+  - text: ureter
+    code: ureter
+    next: q_D30_2
+  - text: bladder
+    code: bladder
+    next: t_D30_3
+  - text: urethra
+    code: urethra
+    next: t_D30_4
+  - text: other specified urinary organs
+    code: other_specified_urinary_organs
+    next: t_D30_8
+  - text: organ, unspecified
+    code: organ_unspecified
+    next: t_D30_9
+- id: q_D30_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified kidney
+    code: unspecified_kidney
+    next: t_D30_00
+  - text: right kidney
+    code: right_kidney
+    next: t_D30_01
+  - text: left kidney
+    code: left_kidney
+    next: t_D30_02
+- id: q_D30_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified renal pelvis
+    code: unspecified_renal_pelvis
+    next: t_D30_10
+  - text: right renal pelvis
+    code: right_renal_pelvis
+    next: t_D30_11
+  - text: left renal pelvis
+    code: left_renal_pelvis
+    next: t_D30_12
+- id: q_D30_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ureter
+    code: unspecified_ureter
+    next: t_D30_20
+  - text: right ureter
+    code: right_ureter
+    next: t_D30_21
+  - text: left ureter
+    code: left_ureter
+    next: t_D30_22
+- id: t_D30_00
+  type: terminal
+  code: D30.00
+  description: Benign neoplasm of unspecified kidney
+- id: t_D30_01
+  type: terminal
+  code: D30.01
+  description: Benign neoplasm of right kidney
+- id: t_D30_02
+  type: terminal
+  code: D30.02
+  description: Benign neoplasm of left kidney
+- id: t_D30_10
+  type: terminal
+  code: D30.10
+  description: Benign neoplasm of unspecified renal pelvis
+- id: t_D30_11
+  type: terminal
+  code: D30.11
+  description: Benign neoplasm of right renal pelvis
+- id: t_D30_12
+  type: terminal
+  code: D30.12
+  description: Benign neoplasm of left renal pelvis
+- id: t_D30_20
+  type: terminal
+  code: D30.20
+  description: Benign neoplasm of unspecified ureter
+- id: t_D30_21
+  type: terminal
+  code: D30.21
+  description: Benign neoplasm of right ureter
+- id: t_D30_22
+  type: terminal
+  code: D30.22
+  description: Benign neoplasm of left ureter
+- id: t_D30_3
+  type: terminal
+  code: D30.3
+  description: Benign neoplasm of bladder
+- id: t_D30_4
+  type: terminal
+  code: D30.4
+  description: Benign neoplasm of urethra
+- id: t_D30_8
+  type: terminal
+  code: D30.8
+  description: Benign neoplasm of other specified urinary organs
+- id: t_D30_9
+  type: terminal
+  code: D30.9
+  description: Benign neoplasm of urinary organ, unspecified

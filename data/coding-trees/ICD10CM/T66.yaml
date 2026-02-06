@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T66
+  title: Radiation sickness, unspecified
+  description: Guided coding for radiation sickness, unspecified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T66
+nodes:
+- id: q_T66
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T66_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T66_XXXD
+  - text: sequela
+    code: sequela
+    next: t_T66_XXXS
+- id: t_T66_XXXA
+  type: terminal
+  code: T66.XXXA
+  description: Radiation sickness, unspecified, initial encounter
+- id: t_T66_XXXD
+  type: terminal
+  code: T66.XXXD
+  description: Radiation sickness, unspecified, subsequent encounter
+- id: t_T66_XXXS
+  type: terminal
+  code: T66.XXXS
+  description: Radiation sickness, unspecified, sequela

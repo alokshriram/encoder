@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D01
+  title: Carcinoma in situ of other and unspecified digestive organs
+  description: Guided coding for carcinoma in situ of other and unspecified digestive organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D01
+nodes:
+- id: q_D01
+  type: question
+  question: 'Select the specific type of carcinoma in situ of other and unspecified digestive organs:'
+  answers:
+  - text: colon
+    code: colon
+    next: t_D01_0
+  - text: rectosigmoid junction
+    code: rectosigmoid_junction
+    next: t_D01_1
+  - text: rectum
+    code: rectum
+    next: t_D01_2
+  - text: anus and anal canal
+    code: anus_and_anal_canal
+    next: t_D01_3
+  - text: parts of intestine
+    code: parts_of_intestine
+    next: q_D01_4
+  - text: liver, gallbladder and bile ducts
+    code: liver_gallbladder_and_bile_duc
+    next: t_D01_5
+  - text: specified digestive organs
+    code: specified_digestive_organs
+    next: t_D01_7
+  - text: digestive organ, unspecified
+    code: digestive_organ_unspecified
+    next: t_D01_9
+- id: q_D01_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of intestine
+    code: unspecified_part_of_intestine
+    next: t_D01_40
+  - text: parts of intestine
+    code: parts_of_intestine
+    next: t_D01_49
+- id: t_D01_0
+  type: terminal
+  code: D01.0
+  description: Carcinoma in situ of colon
+- id: t_D01_1
+  type: terminal
+  code: D01.1
+  description: Carcinoma in situ of rectosigmoid junction
+- id: t_D01_2
+  type: terminal
+  code: D01.2
+  description: Carcinoma in situ of rectum
+- id: t_D01_3
+  type: terminal
+  code: D01.3
+  description: Carcinoma in situ of anus and anal canal
+- id: t_D01_40
+  type: terminal
+  code: D01.40
+  description: Carcinoma in situ of unspecified part of intestine
+- id: t_D01_49
+  type: terminal
+  code: D01.49
+  description: Carcinoma in situ of other parts of intestine
+- id: t_D01_5
+  type: terminal
+  code: D01.5
+  description: Carcinoma in situ of liver, gallbladder and bile ducts
+- id: t_D01_7
+  type: terminal
+  code: D01.7
+  description: Carcinoma in situ of other specified digestive organs
+- id: t_D01_9
+  type: terminal
+  code: D01.9
+  description: Carcinoma in situ of digestive organ, unspecified

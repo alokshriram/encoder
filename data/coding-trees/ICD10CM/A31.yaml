@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A31
+  title: Infection due to other mycobacteria
+  description: Guided coding for infection due to other mycobacteria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A31
+nodes:
+- id: q_A31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pulmonary mycobacterial infection
+    code: pulmonary_mycobacterial_infect
+    next: t_A31_0
+  - text: Cutaneous mycobacterial infection
+    code: cutaneous_mycobacterial_infect
+    next: t_A31_1
+  - text: Disseminated mycobacterium avium-intracellulare complex (DMAC)
+    code: disseminated_mycobacterium_avi
+    next: t_A31_2
+  - text: Other mycobacterial infections
+    code: other_mycobacterial_infections
+    next: t_A31_8
+  - text: Mycobacterial infection, unspecified
+    code: mycobacterial_infection_unspec
+    next: t_A31_9
+- id: t_A31_0
+  type: terminal
+  code: A31.0
+  description: Pulmonary mycobacterial infection
+- id: t_A31_1
+  type: terminal
+  code: A31.1
+  description: Cutaneous mycobacterial infection
+- id: t_A31_2
+  type: terminal
+  code: A31.2
+  description: Disseminated mycobacterium avium-intracellulare complex (DMAC)
+- id: t_A31_8
+  type: terminal
+  code: A31.8
+  description: Other mycobacterial infections
+- id: t_A31_9
+  type: terminal
+  code: A31.9
+  description: Mycobacterial infection, unspecified

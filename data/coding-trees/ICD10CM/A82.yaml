@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A82
+  title: Rabies
+  description: Guided coding for rabies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A82
+nodes:
+- id: q_A82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sylvatic rabies
+    code: sylvatic_rabies
+    next: t_A82_0
+  - text: Urban rabies
+    code: urban_rabies
+    next: t_A82_1
+  - text: unspecified
+    code: unspecified
+    next: t_A82_9
+- id: t_A82_0
+  type: terminal
+  code: A82.0
+  description: Sylvatic rabies
+- id: t_A82_1
+  type: terminal
+  code: A82.1
+  description: Urban rabies
+- id: t_A82_9
+  type: terminal
+  code: A82.9
+  description: Rabies, unspecified

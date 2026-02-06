@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P23
+  title: Congenital pneumonia
+  description: Guided coding for congenital pneumonia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P23
+nodes:
+- id: q_P23
+  type: question
+  question: 'Select the specific type of congenital pneumonia:'
+  answers:
+  - text: due to viral agent
+    code: due_to_viral_agent
+    next: t_P23_0
+  - text: due to Chlamydia
+    code: due_to_chlamydia
+    next: t_P23_1
+  - text: due to staphylococcus
+    code: due_to_staphylococcus
+    next: t_P23_2
+  - text: due to streptococcus, group B
+    code: due_to_streptococcus_group_b
+    next: t_P23_3
+  - text: due to Escherichia coli
+    code: due_to_escherichia_coli
+    next: t_P23_4
+  - text: due to Pseudomonas
+    code: due_to_pseudomonas
+    next: t_P23_5
+  - text: due to other bacterial agents
+    code: due_to_other_bacterial_agents
+    next: t_P23_6
+  - text: due to other organisms
+    code: due_to_other_organisms
+    next: t_P23_8
+  - text: unspecified
+    code: unspecified
+    next: t_P23_9
+- id: t_P23_0
+  type: terminal
+  code: P23.0
+  description: Congenital pneumonia due to viral agent
+- id: t_P23_1
+  type: terminal
+  code: P23.1
+  description: Congenital pneumonia due to Chlamydia
+- id: t_P23_2
+  type: terminal
+  code: P23.2
+  description: Congenital pneumonia due to staphylococcus
+- id: t_P23_3
+  type: terminal
+  code: P23.3
+  description: Congenital pneumonia due to streptococcus, group B
+- id: t_P23_4
+  type: terminal
+  code: P23.4
+  description: Congenital pneumonia due to Escherichia coli
+- id: t_P23_5
+  type: terminal
+  code: P23.5
+  description: Congenital pneumonia due to Pseudomonas
+- id: t_P23_6
+  type: terminal
+  code: P23.6
+  description: Congenital pneumonia due to other bacterial agents
+- id: t_P23_8
+  type: terminal
+  code: P23.8
+  description: Congenital pneumonia due to other organisms
+- id: t_P23_9
+  type: terminal
+  code: P23.9
+  description: Congenital pneumonia, unspecified

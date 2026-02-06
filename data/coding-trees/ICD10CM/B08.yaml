@@ -1,0 +1,205 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B08
+  title: Other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified
+  description: Guided coding for other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B08
+nodes:
+- id: q_B08
+  type: question
+  question: 'Select the specific type of other viral infections characterized by skin and mucous membrane lesions, not elsewhere
+    classified:'
+  answers:
+  - text: orthopoxvirus infections
+    code: orthopoxvirus_infections
+    next: q_B08_0
+  - text: Molluscum contagiosum
+    code: molluscum_contagiosum
+    next: t_B08_1
+  - text: Exanthema subitum [sixth disease]
+    code: exanthema_subitum_sixth_diseas
+    next: q_B08_2
+  - text: Erythema infectiosum [fifth disease]
+    code: erythema_infectiosum_fifth_dis
+    next: t_B08_3
+  - text: Enteroviral vesicular stomatitis with exanthem
+    code: enteroviral_vesicular_stomatit
+    next: t_B08_4
+  - text: Enteroviral vesicular pharyngitis
+    code: enteroviral_vesicular_pharyngi
+    next: t_B08_5
+  - text: Parapoxvirus infections
+    code: parapoxvirus_infections
+    next: q_B08_6
+  - text: Yatapoxvirus infections
+    code: yatapoxvirus_infections
+    next: q_B08_7
+  - text: specified viral infections characterized by skin and mucous membrane lesions
+    code: specified_viral_infections_cha
+    next: t_B08_8
+- id: q_B08_01
+  type: question
+  question: 'Select the specific type of cowpox and vaccinia not from vaccine:'
+  answers:
+  - text: Cowpox
+    code: cowpox
+    next: t_B08_010
+  - text: Vaccinia not from vaccine
+    code: vaccinia_not_from_vaccine
+    next: t_B08_011
+- id: q_B08_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cowpox and vaccinia not from vaccine
+    code: cowpox_and_vaccinia_not_from_v
+    next: q_B08_01
+  - text: Orf virus disease
+    code: orf_virus_disease
+    next: t_B08_02
+  - text: Pseudocowpox [milker's node]
+    code: pseudocowpox_milker_s_node
+    next: t_B08_03
+  - text: Paravaccinia, unspecified
+    code: paravaccinia_unspecified
+    next: t_B08_04
+  - text: Other orthopoxvirus infections
+    code: other_orthopoxvirus_infections
+    next: t_B08_09
+- id: q_B08_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B08_20
+  - text: due to human herpesvirus 6
+    code: due_to_human_herpesvirus_6
+    next: t_B08_21
+  - text: due to human herpesvirus 7
+    code: due_to_human_herpesvirus_7
+    next: t_B08_22
+- id: q_B08_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_B08_60
+  - text: Bovine stomatitis
+    code: bovine_stomatitis
+    next: t_B08_61
+  - text: Sealpox
+    code: sealpox
+    next: t_B08_62
+  - text: Other parapoxvirus infections
+    code: other_parapoxvirus_infections
+    next: t_B08_69
+- id: q_B08_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_B08_70
+  - text: Tanapox virus disease
+    code: tanapox_virus_disease
+    next: t_B08_71
+  - text: Yaba pox virus disease
+    code: yaba_pox_virus_disease
+    next: t_B08_72
+  - text: Other yatapoxvirus infections
+    code: other_yatapoxvirus_infections
+    next: t_B08_79
+- id: t_B08_010
+  type: terminal
+  code: B08.010
+  description: Cowpox
+- id: t_B08_011
+  type: terminal
+  code: B08.011
+  description: Vaccinia not from vaccine
+- id: t_B08_02
+  type: terminal
+  code: B08.02
+  description: Orf virus disease
+- id: t_B08_03
+  type: terminal
+  code: B08.03
+  description: Pseudocowpox [milker's node]
+- id: t_B08_04
+  type: terminal
+  code: B08.04
+  description: Paravaccinia, unspecified
+- id: t_B08_09
+  type: terminal
+  code: B08.09
+  description: Other orthopoxvirus infections
+- id: t_B08_1
+  type: terminal
+  code: B08.1
+  description: Molluscum contagiosum
+- id: t_B08_20
+  type: terminal
+  code: B08.20
+  description: Exanthema subitum [sixth disease], unspecified
+- id: t_B08_21
+  type: terminal
+  code: B08.21
+  description: Exanthema subitum [sixth disease] due to human herpesvirus 6
+- id: t_B08_22
+  type: terminal
+  code: B08.22
+  description: Exanthema subitum [sixth disease] due to human herpesvirus 7
+- id: t_B08_3
+  type: terminal
+  code: B08.3
+  description: Erythema infectiosum [fifth disease]
+- id: t_B08_4
+  type: terminal
+  code: B08.4
+  description: Enteroviral vesicular stomatitis with exanthem
+- id: t_B08_5
+  type: terminal
+  code: B08.5
+  description: Enteroviral vesicular pharyngitis
+- id: t_B08_60
+  type: terminal
+  code: B08.60
+  description: Parapoxvirus infection, unspecified
+- id: t_B08_61
+  type: terminal
+  code: B08.61
+  description: Bovine stomatitis
+- id: t_B08_62
+  type: terminal
+  code: B08.62
+  description: Sealpox
+- id: t_B08_69
+  type: terminal
+  code: B08.69
+  description: Other parapoxvirus infections
+- id: t_B08_70
+  type: terminal
+  code: B08.70
+  description: Yatapoxvirus infection, unspecified
+- id: t_B08_71
+  type: terminal
+  code: B08.71
+  description: Tanapox virus disease
+- id: t_B08_72
+  type: terminal
+  code: B08.72
+  description: Yaba pox virus disease
+- id: t_B08_79
+  type: terminal
+  code: B08.79
+  description: Other yatapoxvirus infections
+- id: t_B08_8
+  type: terminal
+  code: B08.8
+  description: Other specified viral infections characterized by skin and mucous membrane lesions

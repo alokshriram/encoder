@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J05
+  title: Acute obstructive laryngitis [croup] and epiglottitis
+  description: Guided coding for acute obstructive laryngitis [croup] and epiglottitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J05
+nodes:
+- id: q_J05
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute obstructive laryngitis [croup]
+    code: acute_obstructive_laryngitis_c
+    next: t_J05_0
+  - text: epiglottitis
+    code: epiglottitis
+    next: q_J05_1
+- id: q_J05_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_J05_10
+  - text: with obstruction
+    code: with_obstruction
+    next: t_J05_11
+- id: t_J05_0
+  type: terminal
+  code: J05.0
+  description: Acute obstructive laryngitis [croup]
+- id: t_J05_10
+  type: terminal
+  code: J05.10
+  description: Acute epiglottitis without obstruction
+- id: t_J05_11
+  type: terminal
+  code: J05.11
+  description: Acute epiglottitis with obstruction

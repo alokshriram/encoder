@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J20
+  title: Acute bronchitis
+  description: Guided coding for acute bronchitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J20
+nodes:
+- id: q_J20
+  type: question
+  question: 'Select the specific type of acute bronchitis:'
+  answers:
+  - text: due to Mycoplasma pneumoniae
+    code: due_to_mycoplasma_pneumoniae
+    next: t_J20_0
+  - text: due to Hemophilus influenzae
+    code: due_to_hemophilus_influenzae
+    next: t_J20_1
+  - text: due to streptococcus
+    code: due_to_streptococcus
+    next: t_J20_2
+  - text: due to coxsackievirus
+    code: due_to_coxsackievirus
+    next: t_J20_3
+  - text: due to parainfluenza virus
+    code: due_to_parainfluenza_virus
+    next: t_J20_4
+  - text: due to respiratory syncytial virus
+    code: due_to_respiratory_syncytial_v
+    next: t_J20_5
+  - text: due to rhinovirus
+    code: due_to_rhinovirus
+    next: t_J20_6
+  - text: due to echovirus
+    code: due_to_echovirus
+    next: t_J20_7
+  - text: due to other specified organisms
+    code: due_to_other_specified_organis
+    next: t_J20_8
+  - text: unspecified
+    code: unspecified
+    next: t_J20_9
+- id: t_J20_0
+  type: terminal
+  code: J20.0
+  description: Acute bronchitis due to Mycoplasma pneumoniae
+- id: t_J20_1
+  type: terminal
+  code: J20.1
+  description: Acute bronchitis due to Hemophilus influenzae
+- id: t_J20_2
+  type: terminal
+  code: J20.2
+  description: Acute bronchitis due to streptococcus
+- id: t_J20_3
+  type: terminal
+  code: J20.3
+  description: Acute bronchitis due to coxsackievirus
+- id: t_J20_4
+  type: terminal
+  code: J20.4
+  description: Acute bronchitis due to parainfluenza virus
+- id: t_J20_5
+  type: terminal
+  code: J20.5
+  description: Acute bronchitis due to respiratory syncytial virus
+- id: t_J20_6
+  type: terminal
+  code: J20.6
+  description: Acute bronchitis due to rhinovirus
+- id: t_J20_7
+  type: terminal
+  code: J20.7
+  description: Acute bronchitis due to echovirus
+- id: t_J20_8
+  type: terminal
+  code: J20.8
+  description: Acute bronchitis due to other specified organisms
+- id: t_J20_9
+  type: terminal
+  code: J20.9
+  description: Acute bronchitis, unspecified

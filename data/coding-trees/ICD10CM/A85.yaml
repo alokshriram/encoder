@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A85
+  title: Other viral encephalitis, not elsewhere classified
+  description: Guided coding for other viral encephalitis, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A85
+nodes:
+- id: q_A85
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: Enteroviral encephalitis
+    code: enteroviral_encephalitis
+    next: t_A85_0
+  - text: Adenoviral encephalitis
+    code: adenoviral_encephalitis
+    next: t_A85_1
+  - text: Arthropod-borne viral encephalitis, unspecified
+    code: arthropod_borne_viral_encephal
+    next: t_A85_2
+  - text: specified viral encephalitis
+    code: specified_viral_encephalitis
+    next: t_A85_8
+- id: t_A85_0
+  type: terminal
+  code: A85.0
+  description: Enteroviral encephalitis
+- id: t_A85_1
+  type: terminal
+  code: A85.1
+  description: Adenoviral encephalitis
+- id: t_A85_2
+  type: terminal
+  code: A85.2
+  description: Arthropod-borne viral encephalitis, unspecified
+- id: t_A85_8
+  type: terminal
+  code: A85.8
+  description: Other specified viral encephalitis

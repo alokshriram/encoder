@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z12
+  title: Encounter for screening for malignant neoplasms
+  description: Guided coding for encounter for screening for malignant neoplasms
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z12
+nodes:
+- id: q_Z12
+  type: question
+  question: 'Select the specific type of encounter for screening for malignant neoplasms:'
+  answers:
+  - text: neoplasm of stomach
+    code: neoplasm_of_stomach
+    next: t_Z12_0
+  - text: neoplasm of intestinal tract
+    code: neoplasm_of_intestinal_tract
+    next: q_Z12_1
+  - text: neoplasm of respiratory organs
+    code: neoplasm_of_respiratory_organs
+    next: t_Z12_2
+  - text: neoplasm of breast
+    code: neoplasm_of_breast
+    next: q_Z12_3
+  - text: neoplasm of cervix
+    code: neoplasm_of_cervix
+    next: t_Z12_4
+  - text: neoplasm of prostate
+    code: neoplasm_of_prostate
+    next: t_Z12_5
+  - text: neoplasm of bladder
+    code: neoplasm_of_bladder
+    next: t_Z12_6
+  - text: neoplasm of other genitourinary organs
+    code: neoplasm_of_other_genitourinar
+    next: q_Z12_7
+  - text: neoplasm of other sites
+    code: neoplasm_of_other_sites
+    next: q_Z12_8
+  - text: neoplasm, site unspecified
+    code: neoplasm_site_unspecified
+    next: t_Z12_9
+- id: q_Z12_1
+  type: question
+  question: 'Select the specific type of encounter for screening for malignant neoplasm of intestinal tract:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z12_10
+  - text: colon
+    code: colon
+    next: t_Z12_11
+  - text: rectum
+    code: rectum
+    next: t_Z12_12
+  - text: small intestine
+    code: small_intestine
+    next: t_Z12_13
+- id: q_Z12_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: mammogram for malignant neoplasm of breast
+    code: mammogram_for_malignant_neopla
+    next: t_Z12_31
+  - text: other screening for malignant neoplasm of breast
+    code: other_screening_for_malignant_
+    next: t_Z12_39
+- id: q_Z12_7
+  type: question
+  question: 'Select the specific type of encounter for screening for malignant neoplasm of other genitourinary organs:'
+  answers:
+  - text: testis
+    code: testis
+    next: t_Z12_71
+  - text: vagina
+    code: vagina
+    next: t_Z12_72
+  - text: ovary
+    code: ovary
+    next: t_Z12_73
+  - text: Encounter for screening for malignant neoplasm of other genitourinary organs
+    code: encounter_for_screening_for_ma
+    next: t_Z12_79
+- id: q_Z12_8
+  type: question
+  question: 'Select the specific type of encounter for screening for malignant neoplasm of other sites:'
+  answers:
+  - text: oral cavity
+    code: oral_cavity
+    next: t_Z12_81
+  - text: nervous system
+    code: nervous_system
+    next: t_Z12_82
+  - text: skin
+    code: skin
+    next: t_Z12_83
+  - text: Encounter for screening for malignant neoplasm of other sites
+    code: encounter_for_screening_for_ma
+    next: t_Z12_89
+- id: t_Z12_0
+  type: terminal
+  code: Z12.0
+  description: Encounter for screening for malignant neoplasm of stomach
+- id: t_Z12_10
+  type: terminal
+  code: Z12.10
+  description: Encounter for screening for malignant neoplasm of intestinal tract, unspecified
+- id: t_Z12_11
+  type: terminal
+  code: Z12.11
+  description: Encounter for screening for malignant neoplasm of colon
+- id: t_Z12_12
+  type: terminal
+  code: Z12.12
+  description: Encounter for screening for malignant neoplasm of rectum
+- id: t_Z12_13
+  type: terminal
+  code: Z12.13
+  description: Encounter for screening for malignant neoplasm of small intestine
+- id: t_Z12_2
+  type: terminal
+  code: Z12.2
+  description: Encounter for screening for malignant neoplasm of respiratory organs
+- id: t_Z12_31
+  type: terminal
+  code: Z12.31
+  description: Encounter for screening mammogram for malignant neoplasm of breast
+- id: t_Z12_39
+  type: terminal
+  code: Z12.39
+  description: Encounter for other screening for malignant neoplasm of breast
+- id: t_Z12_4
+  type: terminal
+  code: Z12.4
+  description: Encounter for screening for malignant neoplasm of cervix
+- id: t_Z12_5
+  type: terminal
+  code: Z12.5
+  description: Encounter for screening for malignant neoplasm of prostate
+- id: t_Z12_6
+  type: terminal
+  code: Z12.6
+  description: Encounter for screening for malignant neoplasm of bladder
+- id: t_Z12_71
+  type: terminal
+  code: Z12.71
+  description: Encounter for screening for malignant neoplasm of testis
+- id: t_Z12_72
+  type: terminal
+  code: Z12.72
+  description: Encounter for screening for malignant neoplasm of vagina
+- id: t_Z12_73
+  type: terminal
+  code: Z12.73
+  description: Encounter for screening for malignant neoplasm of ovary
+- id: t_Z12_79
+  type: terminal
+  code: Z12.79
+  description: Encounter for screening for malignant neoplasm of other genitourinary organs
+- id: t_Z12_81
+  type: terminal
+  code: Z12.81
+  description: Encounter for screening for malignant neoplasm of oral cavity
+- id: t_Z12_82
+  type: terminal
+  code: Z12.82
+  description: Encounter for screening for malignant neoplasm of nervous system
+- id: t_Z12_83
+  type: terminal
+  code: Z12.83
+  description: Encounter for screening for malignant neoplasm of skin
+- id: t_Z12_89
+  type: terminal
+  code: Z12.89
+  description: Encounter for screening for malignant neoplasm of other sites
+- id: t_Z12_9
+  type: terminal
+  code: Z12.9
+  description: Encounter for screening for malignant neoplasm, site unspecified

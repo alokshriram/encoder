@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P93
+  title: Reactions and intoxications due to drugs administered to newborn
+  description: Guided coding for reactions and intoxications due to drugs administered to newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P93
+nodes:
+- id: q_P93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Grey baby syndrome
+    code: grey_baby_syndrome
+    next: t_P93_0
+  - text: Other reactions and intoxications due to drugs administered to newborn
+    code: other_reactions_and_intoxicati
+    next: t_P93_8
+- id: t_P93_0
+  type: terminal
+  code: P93.0
+  description: Grey baby syndrome
+- id: t_P93_8
+  type: terminal
+  code: P93.8
+  description: Other reactions and intoxications due to drugs administered to newborn

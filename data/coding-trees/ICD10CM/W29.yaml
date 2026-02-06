@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W29
+  title: Contact with other powered hand tools and household machinery
+  description: Guided coding for contact with other powered hand tools and household machinery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W29
+nodes:
+- id: q_W29
+  type: question
+  question: 'Select the specific type of contact with other powered hand tools and household machinery:'
+  answers:
+  - text: powered kitchen appliance
+    code: powered_kitchen_appliance
+    next: q_W29_0
+  - text: electric knife
+    code: electric_knife
+    next: q_W29_1
+  - text: household machinery
+    code: household_machinery
+    next: q_W29_2
+  - text: powered garden and outdoor hand tools and machinery
+    code: powered_garden_and_outdoor_han
+    next: q_W29_3
+  - text: nail gun
+    code: nail_gun
+    next: q_W29_4
+  - text: Contact with other powered hand tools and household machinery
+    code: contact_with_other_powered_han
+    next: q_W29_8
+- id: q_W29_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_0XXS
+- id: q_W29_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_1XXS
+- id: q_W29_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_2XXS
+- id: q_W29_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_3XXS
+- id: q_W29_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_4XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_4XXS
+- id: q_W29_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W29_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W29_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W29_8XXS
+- id: t_W29_0XXA
+  type: terminal
+  code: W29.0XXA
+  description: Contact with powered kitchen appliance, initial encounter
+- id: t_W29_0XXD
+  type: terminal
+  code: W29.0XXD
+  description: Contact with powered kitchen appliance, subsequent encounter
+- id: t_W29_0XXS
+  type: terminal
+  code: W29.0XXS
+  description: Contact with powered kitchen appliance, sequela
+- id: t_W29_1XXA
+  type: terminal
+  code: W29.1XXA
+  description: Contact with electric knife, initial encounter
+- id: t_W29_1XXD
+  type: terminal
+  code: W29.1XXD
+  description: Contact with electric knife, subsequent encounter
+- id: t_W29_1XXS
+  type: terminal
+  code: W29.1XXS
+  description: Contact with electric knife, sequela
+- id: t_W29_2XXA
+  type: terminal
+  code: W29.2XXA
+  description: Contact with other powered household machinery, initial encounter
+- id: t_W29_2XXD
+  type: terminal
+  code: W29.2XXD
+  description: Contact with other powered household machinery, subsequent encounter
+- id: t_W29_2XXS
+  type: terminal
+  code: W29.2XXS
+  description: Contact with other powered household machinery, sequela
+- id: t_W29_3XXA
+  type: terminal
+  code: W29.3XXA
+  description: Contact with powered garden and outdoor hand tools and machinery, initial encounter
+- id: t_W29_3XXD
+  type: terminal
+  code: W29.3XXD
+  description: Contact with powered garden and outdoor hand tools and machinery, subsequent encounter
+- id: t_W29_3XXS
+  type: terminal
+  code: W29.3XXS
+  description: Contact with powered garden and outdoor hand tools and machinery, sequela
+- id: t_W29_4XXA
+  type: terminal
+  code: W29.4XXA
+  description: Contact with nail gun, initial encounter
+- id: t_W29_4XXD
+  type: terminal
+  code: W29.4XXD
+  description: Contact with nail gun, subsequent encounter
+- id: t_W29_4XXS
+  type: terminal
+  code: W29.4XXS
+  description: Contact with nail gun, sequela
+- id: t_W29_8XXA
+  type: terminal
+  code: W29.8XXA
+  description: Contact with other powered hand tools and household machinery, initial encounter
+- id: t_W29_8XXD
+  type: terminal
+  code: W29.8XXD
+  description: Contact with other powered hand tools and household machinery, subsequent encounter
+- id: t_W29_8XXS
+  type: terminal
+  code: W29.8XXS
+  description: Contact with other powered hand tools and household machinery, sequela

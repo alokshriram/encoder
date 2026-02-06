@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q44
+  title: Congenital malformations of gallbladder, bile ducts and liver
+  description: Guided coding for congenital malformations of gallbladder, bile ducts and liver
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q44
+nodes:
+- id: q_Q44
+  type: question
+  question: 'Select the specific type of congenital malformations of gallbladder, bile ducts and liver:'
+  answers:
+  - text: Agenesis, aplasia and hypoplasia of gallbladder
+    code: agenesis_aplasia_and_hypoplasi
+    next: t_Q44_0
+  - text: Other congenital malformations of gallbladder
+    code: other_congenital_malformations
+    next: t_Q44_1
+  - text: Atresia of bile ducts
+    code: atresia_of_bile_ducts
+    next: t_Q44_2
+  - text: stenosis and stricture of bile ducts
+    code: stenosis_and_stricture_of_bile
+    next: t_Q44_3
+  - text: Choledochal cyst
+    code: choledochal_cyst
+    next: t_Q44_4
+  - text: Other congenital malformations of bile ducts
+    code: other_congenital_malformations_2
+    next: t_Q44_5
+  - text: Cystic disease of liver
+    code: cystic_disease_of_liver
+    next: t_Q44_6
+  - text: Other congenital malformations of liver
+    code: other_congenital_malformations_3
+    next: q_Q44_7
+- id: q_Q44_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: malformation of liver, unspecified
+    code: malformation_of_liver_unspecif
+    next: t_Q44_70
+  - text: Alagille syndrome
+    code: alagille_syndrome
+    next: t_Q44_71
+  - text: Other congenital malformations of liver
+    code: other_congenital_malformations
+    next: t_Q44_79
+- id: t_Q44_0
+  type: terminal
+  code: Q44.0
+  description: Agenesis, aplasia and hypoplasia of gallbladder
+- id: t_Q44_1
+  type: terminal
+  code: Q44.1
+  description: Other congenital malformations of gallbladder
+- id: t_Q44_2
+  type: terminal
+  code: Q44.2
+  description: Atresia of bile ducts
+- id: t_Q44_3
+  type: terminal
+  code: Q44.3
+  description: Congenital stenosis and stricture of bile ducts
+- id: t_Q44_4
+  type: terminal
+  code: Q44.4
+  description: Choledochal cyst
+- id: t_Q44_5
+  type: terminal
+  code: Q44.5
+  description: Other congenital malformations of bile ducts
+- id: t_Q44_6
+  type: terminal
+  code: Q44.6
+  description: Cystic disease of liver
+- id: t_Q44_70
+  type: terminal
+  code: Q44.70
+  description: Other congenital malformation of liver, unspecified
+- id: t_Q44_71
+  type: terminal
+  code: Q44.71
+  description: Alagille syndrome
+- id: t_Q44_79
+  type: terminal
+  code: Q44.79
+  description: Other congenital malformations of liver

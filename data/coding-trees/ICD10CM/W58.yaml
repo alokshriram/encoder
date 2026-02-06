@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W58
+  title: Contact with crocodile or alligator
+  description: Guided coding for contact with crocodile or alligator
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W58
+nodes:
+- id: q_W58
+  type: question
+  question: 'Select the specific type of contact with crocodile or alligator:'
+  answers:
+  - text: alligator
+    code: alligator
+    next: q_W58_0
+  - text: Contact with crocodile
+    code: contact_with_crocodile
+    next: q_W58_1
+- id: q_W58_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_01XD
+  - text: sequela
+    code: sequela
+    next: t_W58_01XS
+- id: q_W58_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_02XD
+  - text: sequela
+    code: sequela
+    next: t_W58_02XS
+- id: q_W58_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_03XD
+  - text: sequela
+    code: sequela
+    next: t_W58_03XS
+- id: q_W58_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_09XD
+  - text: sequela
+    code: sequela
+    next: t_W58_09XS
+- id: q_W58_0
+  type: question
+  question: 'Select the specific type of contact with alligator:'
+  answers:
+  - text: Bitten by alligator
+    code: bitten_by_alligator
+    next: q_W58_01
+  - text: Struck by alligator
+    code: struck_by_alligator
+    next: q_W58_02
+  - text: Crushed by alligator
+    code: crushed_by_alligator
+    next: q_W58_03
+  - text: Other contact with alligator
+    code: other_contact_with_alligator
+    next: q_W58_09
+- id: q_W58_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_11XD
+  - text: sequela
+    code: sequela
+    next: t_W58_11XS
+- id: q_W58_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_12XD
+  - text: sequela
+    code: sequela
+    next: t_W58_12XS
+- id: q_W58_13
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_13XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_13XD
+  - text: sequela
+    code: sequela
+    next: t_W58_13XS
+- id: q_W58_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W58_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W58_19XD
+  - text: sequela
+    code: sequela
+    next: t_W58_19XS
+- id: q_W58_1
+  type: question
+  question: 'Select the specific type of contact with crocodile:'
+  answers:
+  - text: Bitten by crocodile
+    code: bitten_by_crocodile
+    next: q_W58_11
+  - text: Struck by crocodile
+    code: struck_by_crocodile
+    next: q_W58_12
+  - text: Crushed by crocodile
+    code: crushed_by_crocodile
+    next: q_W58_13
+  - text: Other contact with crocodile
+    code: other_contact_with_crocodile
+    next: q_W58_19
+- id: t_W58_01XA
+  type: terminal
+  code: W58.01XA
+  description: Bitten by alligator, initial encounter
+- id: t_W58_01XD
+  type: terminal
+  code: W58.01XD
+  description: Bitten by alligator, subsequent encounter
+- id: t_W58_01XS
+  type: terminal
+  code: W58.01XS
+  description: Bitten by alligator, sequela
+- id: t_W58_02XA
+  type: terminal
+  code: W58.02XA
+  description: Struck by alligator, initial encounter
+- id: t_W58_02XD
+  type: terminal
+  code: W58.02XD
+  description: Struck by alligator, subsequent encounter
+- id: t_W58_02XS
+  type: terminal
+  code: W58.02XS
+  description: Struck by alligator, sequela
+- id: t_W58_03XA
+  type: terminal
+  code: W58.03XA
+  description: Crushed by alligator, initial encounter
+- id: t_W58_03XD
+  type: terminal
+  code: W58.03XD
+  description: Crushed by alligator, subsequent encounter
+- id: t_W58_03XS
+  type: terminal
+  code: W58.03XS
+  description: Crushed by alligator, sequela
+- id: t_W58_09XA
+  type: terminal
+  code: W58.09XA
+  description: Other contact with alligator, initial encounter
+- id: t_W58_09XD
+  type: terminal
+  code: W58.09XD
+  description: Other contact with alligator, subsequent encounter
+- id: t_W58_09XS
+  type: terminal
+  code: W58.09XS
+  description: Other contact with alligator, sequela
+- id: t_W58_11XA
+  type: terminal
+  code: W58.11XA
+  description: Bitten by crocodile, initial encounter
+- id: t_W58_11XD
+  type: terminal
+  code: W58.11XD
+  description: Bitten by crocodile, subsequent encounter
+- id: t_W58_11XS
+  type: terminal
+  code: W58.11XS
+  description: Bitten by crocodile, sequela
+- id: t_W58_12XA
+  type: terminal
+  code: W58.12XA
+  description: Struck by crocodile, initial encounter
+- id: t_W58_12XD
+  type: terminal
+  code: W58.12XD
+  description: Struck by crocodile, subsequent encounter
+- id: t_W58_12XS
+  type: terminal
+  code: W58.12XS
+  description: Struck by crocodile, sequela
+- id: t_W58_13XA
+  type: terminal
+  code: W58.13XA
+  description: Crushed by crocodile, initial encounter
+- id: t_W58_13XD
+  type: terminal
+  code: W58.13XD
+  description: Crushed by crocodile, subsequent encounter
+- id: t_W58_13XS
+  type: terminal
+  code: W58.13XS
+  description: Crushed by crocodile, sequela
+- id: t_W58_19XA
+  type: terminal
+  code: W58.19XA
+  description: Other contact with crocodile, initial encounter
+- id: t_W58_19XD
+  type: terminal
+  code: W58.19XD
+  description: Other contact with crocodile, subsequent encounter
+- id: t_W58_19XS
+  type: terminal
+  code: W58.19XS
+  description: Other contact with crocodile, sequela

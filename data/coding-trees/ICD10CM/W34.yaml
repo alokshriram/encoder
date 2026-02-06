@@ -1,0 +1,323 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W34
+  title: Accidental discharge and malfunction from other and unspecified firearms and guns
+  description: Guided coding for accidental discharge and malfunction from other and unspecified firearms and guns
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W34
+nodes:
+- id: q_W34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: from other and unspecified firearms and guns
+    code: from_other_and_unspecified_fir
+    next: q_W34_0
+  - text: malfunction from other and unspecified firearms and guns
+    code: malfunction_from_other_and_uns
+    next: q_W34_1
+- id: q_W34_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_00XD
+  - text: sequela
+    code: sequela
+    next: t_W34_00XS
+- id: q_W34_010
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_010A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_010D
+  - text: sequela
+    code: sequela
+    next: t_W34_010S
+- id: q_W34_011
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_011A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_011D
+  - text: sequela
+    code: sequela
+    next: t_W34_011S
+- id: q_W34_018
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_018A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_018D
+  - text: sequela
+    code: sequela
+    next: t_W34_018S
+- id: q_W34_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: airgun
+    code: airgun
+    next: q_W34_010
+  - text: paintball gun
+    code: paintball_gun
+    next: q_W34_011
+  - text: other gas, air or spring-operated gun
+    code: other_gas_air_or_spring_operat
+    next: q_W34_018
+- id: q_W34_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_09XD
+  - text: sequela
+    code: sequela
+    next: t_W34_09XS
+- id: q_W34_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified firearms or gun
+    code: unspecified_firearms_or_gun
+    next: q_W34_00
+  - text: of gas, air or spring-operated guns
+    code: of_gas_air_or_spring_operated_
+    next: q_W34_01
+  - text: specified firearms
+    code: specified_firearms
+    next: q_W34_09
+- id: q_W34_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_10XD
+  - text: sequela
+    code: sequela
+    next: t_W34_10XS
+- id: q_W34_110
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_110A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_110D
+  - text: sequela
+    code: sequela
+    next: t_W34_110S
+- id: q_W34_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_111D
+  - text: sequela
+    code: sequela
+    next: t_W34_111S
+- id: q_W34_118
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_118A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_118D
+  - text: sequela
+    code: sequela
+    next: t_W34_118S
+- id: q_W34_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: airgun
+    code: airgun
+    next: q_W34_110
+  - text: paintball gun
+    code: paintball_gun
+    next: q_W34_111
+  - text: other gas, air or spring-operated gun
+    code: other_gas_air_or_spring_operat
+    next: q_W34_118
+- id: q_W34_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W34_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W34_19XD
+  - text: sequela
+    code: sequela
+    next: t_W34_19XS
+- id: q_W34_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified firearms or gun
+    code: unspecified_firearms_or_gun
+    next: q_W34_10
+  - text: of gas, air or spring-operated guns
+    code: of_gas_air_or_spring_operated_
+    next: q_W34_11
+  - text: specified firearms
+    code: specified_firearms
+    next: q_W34_19
+- id: t_W34_00XA
+  type: terminal
+  code: W34.00XA
+  description: Accidental discharge from unspecified firearms or gun, initial encounter
+- id: t_W34_00XD
+  type: terminal
+  code: W34.00XD
+  description: Accidental discharge from unspecified firearms or gun, subsequent encounter
+- id: t_W34_00XS
+  type: terminal
+  code: W34.00XS
+  description: Accidental discharge from unspecified firearms or gun, sequela
+- id: t_W34_010A
+  type: terminal
+  code: W34.010A
+  description: Accidental discharge of airgun, initial encounter
+- id: t_W34_010D
+  type: terminal
+  code: W34.010D
+  description: Accidental discharge of airgun, subsequent encounter
+- id: t_W34_010S
+  type: terminal
+  code: W34.010S
+  description: Accidental discharge of airgun, sequela
+- id: t_W34_011A
+  type: terminal
+  code: W34.011A
+  description: Accidental discharge of paintball gun, initial encounter
+- id: t_W34_011D
+  type: terminal
+  code: W34.011D
+  description: Accidental discharge of paintball gun, subsequent encounter
+- id: t_W34_011S
+  type: terminal
+  code: W34.011S
+  description: Accidental discharge of paintball gun, sequela
+- id: t_W34_018A
+  type: terminal
+  code: W34.018A
+  description: Accidental discharge of other gas, air or spring-operated gun, initial encounter
+- id: t_W34_018D
+  type: terminal
+  code: W34.018D
+  description: Accidental discharge of other gas, air or spring-operated gun, subsequent encounter
+- id: t_W34_018S
+  type: terminal
+  code: W34.018S
+  description: Accidental discharge of other gas, air or spring-operated gun, sequela
+- id: t_W34_09XA
+  type: terminal
+  code: W34.09XA
+  description: Accidental discharge from other specified firearms, initial encounter
+- id: t_W34_09XD
+  type: terminal
+  code: W34.09XD
+  description: Accidental discharge from other specified firearms, subsequent encounter
+- id: t_W34_09XS
+  type: terminal
+  code: W34.09XS
+  description: Accidental discharge from other specified firearms, sequela
+- id: t_W34_10XA
+  type: terminal
+  code: W34.10XA
+  description: Accidental malfunction from unspecified firearms or gun, initial encounter
+- id: t_W34_10XD
+  type: terminal
+  code: W34.10XD
+  description: Accidental malfunction from unspecified firearms or gun, subsequent encounter
+- id: t_W34_10XS
+  type: terminal
+  code: W34.10XS
+  description: Accidental malfunction from unspecified firearms or gun, sequela
+- id: t_W34_110A
+  type: terminal
+  code: W34.110A
+  description: Accidental malfunction of airgun, initial encounter
+- id: t_W34_110D
+  type: terminal
+  code: W34.110D
+  description: Accidental malfunction of airgun, subsequent encounter
+- id: t_W34_110S
+  type: terminal
+  code: W34.110S
+  description: Accidental malfunction of airgun, sequela
+- id: t_W34_111A
+  type: terminal
+  code: W34.111A
+  description: Accidental malfunction of paintball gun, initial encounter
+- id: t_W34_111D
+  type: terminal
+  code: W34.111D
+  description: Accidental malfunction of paintball gun, subsequent encounter
+- id: t_W34_111S
+  type: terminal
+  code: W34.111S
+  description: Accidental malfunction of paintball gun, sequela
+- id: t_W34_118A
+  type: terminal
+  code: W34.118A
+  description: Accidental malfunction of other gas, air or spring-operated gun, initial encounter
+- id: t_W34_118D
+  type: terminal
+  code: W34.118D
+  description: Accidental malfunction of other gas, air or spring-operated gun, subsequent encounter
+- id: t_W34_118S
+  type: terminal
+  code: W34.118S
+  description: Accidental malfunction of other gas, air or spring-operated gun, sequela
+- id: t_W34_19XA
+  type: terminal
+  code: W34.19XA
+  description: Accidental malfunction from other specified firearms, initial encounter
+- id: t_W34_19XD
+  type: terminal
+  code: W34.19XD
+  description: Accidental malfunction from other specified firearms, subsequent encounter
+- id: t_W34_19XS
+  type: terminal
+  code: W34.19XS
+  description: Accidental malfunction from other specified firearms, sequela

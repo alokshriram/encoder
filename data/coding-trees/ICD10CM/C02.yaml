@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C02
+  title: Malignant neoplasm of other and unspecified parts of tongue
+  description: Guided coding for malignant neoplasm of other and unspecified parts of tongue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C02
+nodes:
+- id: q_C02
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and unspecified parts of tongue:'
+  answers:
+  - text: dorsal surface of tongue
+    code: dorsal_surface_of_tongue
+    next: t_C02_0
+  - text: border of tongue
+    code: border_of_tongue
+    next: t_C02_1
+  - text: ventral surface of tongue
+    code: ventral_surface_of_tongue
+    next: t_C02_2
+  - text: anterior two-thirds of tongue, part unspecified
+    code: anterior_two_thirds_of_tongue_
+    next: t_C02_3
+  - text: lingual tonsil
+    code: lingual_tonsil
+    next: t_C02_4
+  - text: overlapping sites of tongue
+    code: overlapping_sites_of_tongue
+    next: t_C02_8
+  - text: tongue, unspecified
+    code: tongue_unspecified
+    next: t_C02_9
+- id: t_C02_0
+  type: terminal
+  code: C02.0
+  description: Malignant neoplasm of dorsal surface of tongue
+- id: t_C02_1
+  type: terminal
+  code: C02.1
+  description: Malignant neoplasm of border of tongue
+- id: t_C02_2
+  type: terminal
+  code: C02.2
+  description: Malignant neoplasm of ventral surface of tongue
+- id: t_C02_3
+  type: terminal
+  code: C02.3
+  description: Malignant neoplasm of anterior two-thirds of tongue, part unspecified
+- id: t_C02_4
+  type: terminal
+  code: C02.4
+  description: Malignant neoplasm of lingual tonsil
+- id: t_C02_8
+  type: terminal
+  code: C02.8
+  description: Malignant neoplasm of overlapping sites of tongue
+- id: t_C02_9
+  type: terminal
+  code: C02.9
+  description: Malignant neoplasm of tongue, unspecified

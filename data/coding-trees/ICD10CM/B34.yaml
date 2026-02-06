@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B34
+  title: Viral infection of unspecified site
+  description: Guided coding for viral infection of unspecified site
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B34
+nodes:
+- id: q_B34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Adenovirus infection, unspecified
+    code: adenovirus_infection_unspecifi
+    next: t_B34_0
+  - text: Enterovirus infection, unspecified
+    code: enterovirus_infection_unspecif
+    next: t_B34_1
+  - text: Coronavirus infection, unspecified
+    code: coronavirus_infection_unspecif
+    next: t_B34_2
+  - text: Parvovirus infection, unspecified
+    code: parvovirus_infection_unspecifi
+    next: t_B34_3
+  - text: Papovavirus infection, unspecified
+    code: papovavirus_infection_unspecif
+    next: t_B34_4
+  - text: Other viral infections of unspecified site
+    code: other_viral_infections_of_unsp
+    next: t_B34_8
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_B34_9
+- id: t_B34_0
+  type: terminal
+  code: B34.0
+  description: Adenovirus infection, unspecified
+- id: t_B34_1
+  type: terminal
+  code: B34.1
+  description: Enterovirus infection, unspecified
+- id: t_B34_2
+  type: terminal
+  code: B34.2
+  description: Coronavirus infection, unspecified
+- id: t_B34_3
+  type: terminal
+  code: B34.3
+  description: Parvovirus infection, unspecified
+- id: t_B34_4
+  type: terminal
+  code: B34.4
+  description: Papovavirus infection, unspecified
+- id: t_B34_8
+  type: terminal
+  code: B34.8
+  description: Other viral infections of unspecified site
+- id: t_B34_9
+  type: terminal
+  code: B34.9
+  description: Viral infection, unspecified

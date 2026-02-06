@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z58
+  title: Problems related to physical environment
+  description: Guided coding for problems related to physical environment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z58
+nodes:
+- id: q_Z58
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Inadequate drinking-water supply
+    code: inadequate_drinking_water_supp
+    next: t_Z58_6
+  - text: Other problems related to physical environment
+    code: other_problems_related_to_phys
+    next: q_Z58_8
+- id: q_Z58_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Basic services unavailable in physical environment
+    code: basic_services_unavailable_in_
+    next: t_Z58_81
+  - text: Other problems related to physical environment
+    code: other_problems_related_to_phys
+    next: t_Z58_89
+- id: t_Z58_6
+  type: terminal
+  code: Z58.6
+  description: Inadequate drinking-water supply
+- id: t_Z58_81
+  type: terminal
+  code: Z58.81
+  description: Basic services unavailable in physical environment
+- id: t_Z58_89
+  type: terminal
+  code: Z58.89
+  description: Other problems related to physical environment

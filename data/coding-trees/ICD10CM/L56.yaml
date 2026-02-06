@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L56
+  title: Other acute skin changes due to ultraviolet radiation
+  description: Guided coding for other acute skin changes due to ultraviolet radiation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L56
+nodes:
+- id: q_L56
+  type: question
+  question: 'Select the specific type of other acute skin changes due to ultraviolet radiation:'
+  answers:
+  - text: Drug phototoxic response
+    code: drug_phototoxic_response
+    next: t_L56_0
+  - text: Drug photoallergic response
+    code: drug_photoallergic_response
+    next: t_L56_1
+  - text: Photocontact dermatitis [berloque dermatitis]
+    code: photocontact_dermatitis_berloq
+    next: t_L56_2
+  - text: Solar urticaria
+    code: solar_urticaria
+    next: t_L56_3
+  - text: Polymorphous light eruption
+    code: polymorphous_light_eruption
+    next: t_L56_4
+  - text: Disseminated superficial actinic porokeratosis (DSAP)
+    code: disseminated_superficial_actin
+    next: t_L56_5
+  - text: specified acute skin changes due to ultraviolet radiation
+    code: specified_acute_skin_changes_d
+    next: t_L56_8
+  - text: Acute skin change due to ultraviolet radiation, unspecified
+    code: acute_skin_change_due_to_ultra
+    next: t_L56_9
+- id: t_L56_0
+  type: terminal
+  code: L56.0
+  description: Drug phototoxic response
+- id: t_L56_1
+  type: terminal
+  code: L56.1
+  description: Drug photoallergic response
+- id: t_L56_2
+  type: terminal
+  code: L56.2
+  description: Photocontact dermatitis [berloque dermatitis]
+- id: t_L56_3
+  type: terminal
+  code: L56.3
+  description: Solar urticaria
+- id: t_L56_4
+  type: terminal
+  code: L56.4
+  description: Polymorphous light eruption
+- id: t_L56_5
+  type: terminal
+  code: L56.5
+  description: Disseminated superficial actinic porokeratosis (DSAP)
+- id: t_L56_8
+  type: terminal
+  code: L56.8
+  description: Other specified acute skin changes due to ultraviolet radiation
+- id: t_L56_9
+  type: terminal
+  code: L56.9
+  description: Acute skin change due to ultraviolet radiation, unspecified

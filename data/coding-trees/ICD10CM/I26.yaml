@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I26
+  title: Pulmonary embolism
+  description: Guided coding for pulmonary embolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I26
+nodes:
+- id: q_I26
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with acute cor pulmonale
+    code: with_acute_cor_pulmonale
+    next: q_I26_0
+  - text: without acute cor pulmonale
+    code: without_acute_cor_pulmonale
+    next: q_I26_9
+- id: q_I26_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Septic pulmonary embolism with acute cor pulmonale
+    code: septic_pulmonary_embolism_with
+    next: t_I26_01
+  - text: Saddle embolus of pulmonary artery with acute cor pulmonale
+    code: saddle_embolus_of_pulmonary_ar
+    next: t_I26_02
+  - text: Cement embolism of pulmonary artery with acute cor pulmonale
+    code: cement_embolism_of_pulmonary_a
+    next: t_I26_03
+  - text: Fat embolism of pulmonary artery with acute cor pulmonale
+    code: fat_embolism_of_pulmonary_arte
+    next: t_I26_04
+  - text: Other pulmonary embolism with acute cor pulmonale
+    code: other_pulmonary_embolism_with_
+    next: t_I26_09
+- id: q_I26_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Septic pulmonary embolism without acute cor pulmonale
+    code: septic_pulmonary_embolism_with
+    next: t_I26_90
+  - text: Saddle embolus of pulmonary artery without acute cor pulmonale
+    code: saddle_embolus_of_pulmonary_ar
+    next: t_I26_92
+  - text: Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale
+    code: single_subsegmental_thrombotic
+    next: t_I26_93
+  - text: Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale
+    code: multiple_subsegmental_thrombot
+    next: t_I26_94
+  - text: Cement embolism of pulmonary artery without acute cor pulmonale
+    code: cement_embolism_of_pulmonary_a
+    next: t_I26_95
+  - text: Fat embolism of pulmonary artery without acute cor pulmonale
+    code: fat_embolism_of_pulmonary_arte
+    next: t_I26_96
+  - text: Other pulmonary embolism without acute cor pulmonale
+    code: other_pulmonary_embolism_witho
+    next: t_I26_99
+- id: t_I26_01
+  type: terminal
+  code: I26.01
+  description: Septic pulmonary embolism with acute cor pulmonale
+- id: t_I26_02
+  type: terminal
+  code: I26.02
+  description: Saddle embolus of pulmonary artery with acute cor pulmonale
+- id: t_I26_03
+  type: terminal
+  code: I26.03
+  description: Cement embolism of pulmonary artery with acute cor pulmonale
+- id: t_I26_04
+  type: terminal
+  code: I26.04
+  description: Fat embolism of pulmonary artery with acute cor pulmonale
+- id: t_I26_09
+  type: terminal
+  code: I26.09
+  description: Other pulmonary embolism with acute cor pulmonale
+- id: t_I26_90
+  type: terminal
+  code: I26.90
+  description: Septic pulmonary embolism without acute cor pulmonale
+- id: t_I26_92
+  type: terminal
+  code: I26.92
+  description: Saddle embolus of pulmonary artery without acute cor pulmonale
+- id: t_I26_93
+  type: terminal
+  code: I26.93
+  description: Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale
+- id: t_I26_94
+  type: terminal
+  code: I26.94
+  description: Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale
+- id: t_I26_95
+  type: terminal
+  code: I26.95
+  description: Cement embolism of pulmonary artery without acute cor pulmonale
+- id: t_I26_96
+  type: terminal
+  code: I26.96
+  description: Fat embolism of pulmonary artery without acute cor pulmonale
+- id: t_I26_99
+  type: terminal
+  code: I26.99
+  description: Other pulmonary embolism without acute cor pulmonale

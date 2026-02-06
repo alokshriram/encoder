@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K45
+  title: Other abdominal hernia
+  description: Guided coding for other abdominal hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K45
+nodes:
+- id: q_K45
+  type: question
+  question: Are complications present?
+  answers:
+  - text: specified abdominal hernia with obstruction, without gangrene
+    code: specified_abdominal_hernia_wit
+    next: t_K45_0
+  - text: specified abdominal hernia with gangrene
+    code: specified_abdominal_hernia_wit_2
+    next: t_K45_1
+  - text: specified abdominal hernia without obstruction or gangrene
+    code: specified_abdominal_hernia_wit_3
+    next: t_K45_8
+- id: t_K45_0
+  type: terminal
+  code: K45.0
+  description: Other specified abdominal hernia with obstruction, without gangrene
+- id: t_K45_1
+  type: terminal
+  code: K45.1
+  description: Other specified abdominal hernia with gangrene
+- id: t_K45_8
+  type: terminal
+  code: K45.8
+  description: Other specified abdominal hernia without obstruction or gangrene

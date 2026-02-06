@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D39
+  title: Neoplasm of uncertain behavior of female genital organs
+  description: Guided coding for neoplasm of uncertain behavior of female genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D39
+nodes:
+- id: q_D39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uterus
+    code: uterus
+    next: t_D39_0
+  - text: ovary
+    code: ovary
+    next: q_D39_1
+  - text: placenta
+    code: placenta
+    next: t_D39_2
+  - text: other specified female genital organs
+    code: other_specified_female_genital
+    next: t_D39_8
+  - text: organ, unspecified
+    code: organ_unspecified
+    next: t_D39_9
+- id: q_D39_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ovary
+    code: unspecified_ovary
+    next: t_D39_10
+  - text: right ovary
+    code: right_ovary
+    next: t_D39_11
+  - text: left ovary
+    code: left_ovary
+    next: t_D39_12
+- id: t_D39_0
+  type: terminal
+  code: D39.0
+  description: Neoplasm of uncertain behavior of uterus
+- id: t_D39_10
+  type: terminal
+  code: D39.10
+  description: Neoplasm of uncertain behavior of unspecified ovary
+- id: t_D39_11
+  type: terminal
+  code: D39.11
+  description: Neoplasm of uncertain behavior of right ovary
+- id: t_D39_12
+  type: terminal
+  code: D39.12
+  description: Neoplasm of uncertain behavior of left ovary
+- id: t_D39_2
+  type: terminal
+  code: D39.2
+  description: Neoplasm of uncertain behavior of placenta
+- id: t_D39_8
+  type: terminal
+  code: D39.8
+  description: Neoplasm of uncertain behavior of other specified female genital organs
+- id: t_D39_9
+  type: terminal
+  code: D39.9
+  description: Neoplasm of uncertain behavior of female genital organ, unspecified

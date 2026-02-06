@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A26
+  title: Erysipeloid
+  description: Guided coding for erysipeloid
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A26
+nodes:
+- id: q_A26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cutaneous erysipeloid
+    code: cutaneous_erysipeloid
+    next: t_A26_0
+  - text: Erysipelothrix sepsis
+    code: erysipelothrix_sepsis
+    next: t_A26_7
+  - text: Other forms of erysipeloid
+    code: other_forms_of_erysipeloid
+    next: t_A26_8
+  - text: unspecified
+    code: unspecified
+    next: t_A26_9
+- id: t_A26_0
+  type: terminal
+  code: A26.0
+  description: Cutaneous erysipeloid
+- id: t_A26_7
+  type: terminal
+  code: A26.7
+  description: Erysipelothrix sepsis
+- id: t_A26_8
+  type: terminal
+  code: A26.8
+  description: Other forms of erysipeloid
+- id: t_A26_9
+  type: terminal
+  code: A26.9
+  description: Erysipeloid, unspecified

@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N81
+  title: Female genital prolapse
+  description: Guided coding for female genital prolapse
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N81
+nodes:
+- id: q_N81
+  type: question
+  question: 'Select the specific type of female genital prolapse:'
+  answers:
+  - text: Urethrocele
+    code: urethrocele
+    next: t_N81_0
+  - text: Cystocele
+    code: cystocele
+    next: q_N81_1
+  - text: Incomplete uterovaginal prolapse
+    code: incomplete_uterovaginal_prolap
+    next: t_N81_2
+  - text: Complete uterovaginal prolapse
+    code: complete_uterovaginal_prolapse
+    next: t_N81_3
+  - text: Uterovaginal prolapse, unspecified
+    code: uterovaginal_prolapse_unspecif
+    next: t_N81_4
+  - text: Vaginal enterocele
+    code: vaginal_enterocele
+    next: t_N81_5
+  - text: Rectocele
+    code: rectocele
+    next: t_N81_6
+  - text: Other female genital prolapse
+    code: other_female_genital_prolapse
+    next: q_N81_8
+  - text: unspecified
+    code: unspecified
+    next: t_N81_9
+- id: q_N81_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N81_10
+  - text: midline
+    code: midline
+    next: t_N81_11
+  - text: lateral
+    code: lateral
+    next: t_N81_12
+- id: q_N81_8
+  type: question
+  question: 'Select the specific type of other female genital prolapse:'
+  answers:
+  - text: Perineocele
+    code: perineocele
+    next: t_N81_81
+  - text: Incompetence or weakening of pubocervical tissue
+    code: incompetence_or_weakening_of_p
+    next: t_N81_82
+  - text: Incompetence or weakening of rectovaginal tissue
+    code: incompetence_or_weakening_of_r
+    next: t_N81_83
+  - text: Pelvic muscle wasting
+    code: pelvic_muscle_wasting
+    next: t_N81_84
+  - text: Cervical stump prolapse
+    code: cervical_stump_prolapse
+    next: t_N81_85
+  - text: Other female genital prolapse
+    code: other_female_genital_prolapse
+    next: t_N81_89
+- id: t_N81_0
+  type: terminal
+  code: N81.0
+  description: Urethrocele
+- id: t_N81_10
+  type: terminal
+  code: N81.10
+  description: Cystocele, unspecified
+- id: t_N81_11
+  type: terminal
+  code: N81.11
+  description: Cystocele, midline
+- id: t_N81_12
+  type: terminal
+  code: N81.12
+  description: Cystocele, lateral
+- id: t_N81_2
+  type: terminal
+  code: N81.2
+  description: Incomplete uterovaginal prolapse
+- id: t_N81_3
+  type: terminal
+  code: N81.3
+  description: Complete uterovaginal prolapse
+- id: t_N81_4
+  type: terminal
+  code: N81.4
+  description: Uterovaginal prolapse, unspecified
+- id: t_N81_5
+  type: terminal
+  code: N81.5
+  description: Vaginal enterocele
+- id: t_N81_6
+  type: terminal
+  code: N81.6
+  description: Rectocele
+- id: t_N81_81
+  type: terminal
+  code: N81.81
+  description: Perineocele
+- id: t_N81_82
+  type: terminal
+  code: N81.82
+  description: Incompetence or weakening of pubocervical tissue
+- id: t_N81_83
+  type: terminal
+  code: N81.83
+  description: Incompetence or weakening of rectovaginal tissue
+- id: t_N81_84
+  type: terminal
+  code: N81.84
+  description: Pelvic muscle wasting
+- id: t_N81_85
+  type: terminal
+  code: N81.85
+  description: Cervical stump prolapse
+- id: t_N81_89
+  type: terminal
+  code: N81.89
+  description: Other female genital prolapse
+- id: t_N81_9
+  type: terminal
+  code: N81.9
+  description: Female genital prolapse, unspecified

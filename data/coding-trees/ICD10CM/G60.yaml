@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G60
+  title: Hereditary and idiopathic neuropathy
+  description: Guided coding for hereditary and idiopathic neuropathy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G60
+nodes:
+- id: q_G60
+  type: question
+  question: 'Select the specific type of hereditary and idiopathic neuropathy:'
+  answers:
+  - text: motor and sensory neuropathy
+    code: motor_and_sensory_neuropathy
+    next: t_G60_0
+  - text: Refsum's disease
+    code: refsum_s_disease
+    next: t_G60_1
+  - text: Neuropathy in association with hereditary ataxia
+    code: neuropathy_in_association_with
+    next: t_G60_2
+  - text: Idiopathic progressive neuropathy
+    code: idiopathic_progressive_neuropa
+    next: t_G60_3
+  - text: Other hereditary and idiopathic neuropathies
+    code: other_hereditary_and_idiopathi
+    next: t_G60_8
+  - text: unspecified
+    code: unspecified
+    next: t_G60_9
+- id: t_G60_0
+  type: terminal
+  code: G60.0
+  description: Hereditary motor and sensory neuropathy
+- id: t_G60_1
+  type: terminal
+  code: G60.1
+  description: Refsum's disease
+- id: t_G60_2
+  type: terminal
+  code: G60.2
+  description: Neuropathy in association with hereditary ataxia
+- id: t_G60_3
+  type: terminal
+  code: G60.3
+  description: Idiopathic progressive neuropathy
+- id: t_G60_8
+  type: terminal
+  code: G60.8
+  description: Other hereditary and idiopathic neuropathies
+- id: t_G60_9
+  type: terminal
+  code: G60.9
+  description: Hereditary and idiopathic neuropathy, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N34
+  title: Urethritis and urethral syndrome
+  description: Guided coding for urethritis and urethral syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N34
+nodes:
+- id: q_N34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Urethral abscess
+    code: urethral_abscess
+    next: t_N34_0
+  - text: Nonspecific urethritis
+    code: nonspecific_urethritis
+    next: t_N34_1
+  - text: Other urethritis
+    code: other_urethritis
+    next: t_N34_2
+  - text: Urethral syndrome, unspecified
+    code: urethral_syndrome_unspecified
+    next: t_N34_3
+- id: t_N34_0
+  type: terminal
+  code: N34.0
+  description: Urethral abscess
+- id: t_N34_1
+  type: terminal
+  code: N34.1
+  description: Nonspecific urethritis
+- id: t_N34_2
+  type: terminal
+  code: N34.2
+  description: Other urethritis
+- id: t_N34_3
+  type: terminal
+  code: N34.3
+  description: Urethral syndrome, unspecified

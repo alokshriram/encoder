@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M95
+  title: Other acquired deformities of musculoskeletal system and connective tissue
+  description: Guided coding for other acquired deformities of musculoskeletal system and connective tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M95
+nodes:
+- id: q_M95
+  type: question
+  question: 'Select the specific type of other acquired deformities of musculoskeletal system and connective tissue:'
+  answers:
+  - text: Acquired deformity of nose
+    code: acquired_deformity_of_nose
+    next: t_M95_0
+  - text: Cauliflower ear
+    code: cauliflower_ear
+    next: q_M95_1
+  - text: deformity of head
+    code: deformity_of_head
+    next: t_M95_2
+  - text: Acquired deformity of neck
+    code: acquired_deformity_of_neck
+    next: t_M95_3
+  - text: Acquired deformity of chest and rib
+    code: acquired_deformity_of_chest_an
+    next: t_M95_4
+  - text: Acquired deformity of pelvis
+    code: acquired_deformity_of_pelvis
+    next: t_M95_5
+  - text: specified acquired deformities of musculoskeletal system
+    code: specified_acquired_deformities
+    next: t_M95_8
+  - text: Acquired deformity of musculoskeletal system, unspecified
+    code: acquired_deformity_of_musculos
+    next: t_M95_9
+- id: q_M95_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_M95_10
+  - text: right ear
+    code: right_ear
+    next: t_M95_11
+  - text: left ear
+    code: left_ear
+    next: t_M95_12
+- id: t_M95_0
+  type: terminal
+  code: M95.0
+  description: Acquired deformity of nose
+- id: t_M95_10
+  type: terminal
+  code: M95.10
+  description: Cauliflower ear, unspecified ear
+- id: t_M95_11
+  type: terminal
+  code: M95.11
+  description: Cauliflower ear, right ear
+- id: t_M95_12
+  type: terminal
+  code: M95.12
+  description: Cauliflower ear, left ear
+- id: t_M95_2
+  type: terminal
+  code: M95.2
+  description: Other acquired deformity of head
+- id: t_M95_3
+  type: terminal
+  code: M95.3
+  description: Acquired deformity of neck
+- id: t_M95_4
+  type: terminal
+  code: M95.4
+  description: Acquired deformity of chest and rib
+- id: t_M95_5
+  type: terminal
+  code: M95.5
+  description: Acquired deformity of pelvis
+- id: t_M95_8
+  type: terminal
+  code: M95.8
+  description: Other specified acquired deformities of musculoskeletal system
+- id: t_M95_9
+  type: terminal
+  code: M95.9
+  description: Acquired deformity of musculoskeletal system, unspecified

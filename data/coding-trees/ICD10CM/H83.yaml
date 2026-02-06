@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H83
+  title: Other diseases of inner ear
+  description: Guided coding for other diseases of inner ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H83
+nodes:
+- id: q_H83
+  type: question
+  question: 'Select the specific type of other diseases of inner ear:'
+  answers:
+  - text: Labyrinthitis
+    code: labyrinthitis
+    next: q_H83_0
+  - text: Labyrinthine fistula
+    code: labyrinthine_fistula
+    next: q_H83_1
+  - text: Labyrinthine dysfunction
+    code: labyrinthine_dysfunction
+    next: q_H83_2X
+  - text: Noise effects on inner ear
+    code: noise_effects_on_inner_ear
+    next: q_H83_3X
+  - text: specified diseases of inner ear
+    code: specified_diseases_of_inner_ea
+    next: q_H83_8X
+  - text: Unspecified disease of inner ear
+    code: unspecified_disease_of_inner_e
+    next: q_H83_9
+- id: q_H83_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H83_01
+  - text: left ear
+    code: left_ear
+    next: t_H83_02
+  - text: bilateral
+    code: bilateral
+    next: t_H83_03
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_09
+- id: q_H83_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H83_11
+  - text: left ear
+    code: left_ear
+    next: t_H83_12
+  - text: bilateral
+    code: bilateral
+    next: t_H83_13
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_19
+- id: q_H83_2X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H83_2X1
+  - text: left ear
+    code: left_ear
+    next: t_H83_2X2
+  - text: bilateral
+    code: bilateral
+    next: t_H83_2X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_2X9
+- id: q_H83_3X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right inner ear
+    code: right_inner_ear
+    next: t_H83_3X1
+  - text: left inner ear
+    code: left_inner_ear
+    next: t_H83_3X2
+  - text: bilateral
+    code: bilateral
+    next: t_H83_3X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_3X9
+- id: q_H83_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right inner ear
+    code: right_inner_ear
+    next: t_H83_8X1
+  - text: left inner ear
+    code: left_inner_ear
+    next: t_H83_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H83_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_8X9
+- id: q_H83_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H83_90
+  - text: right inner ear
+    code: right_inner_ear
+    next: t_H83_91
+  - text: left inner ear
+    code: left_inner_ear
+    next: t_H83_92
+  - text: bilateral
+    code: bilateral
+    next: t_H83_93
+- id: t_H83_01
+  type: terminal
+  code: H83.01
+  description: Labyrinthitis, right ear
+- id: t_H83_02
+  type: terminal
+  code: H83.02
+  description: Labyrinthitis, left ear
+- id: t_H83_03
+  type: terminal
+  code: H83.03
+  description: Labyrinthitis, bilateral
+- id: t_H83_09
+  type: terminal
+  code: H83.09
+  description: Labyrinthitis, unspecified ear
+- id: t_H83_11
+  type: terminal
+  code: H83.11
+  description: Labyrinthine fistula, right ear
+- id: t_H83_12
+  type: terminal
+  code: H83.12
+  description: Labyrinthine fistula, left ear
+- id: t_H83_13
+  type: terminal
+  code: H83.13
+  description: Labyrinthine fistula, bilateral
+- id: t_H83_19
+  type: terminal
+  code: H83.19
+  description: Labyrinthine fistula, unspecified ear
+- id: t_H83_2X1
+  type: terminal
+  code: H83.2X1
+  description: Labyrinthine dysfunction, right ear
+- id: t_H83_2X2
+  type: terminal
+  code: H83.2X2
+  description: Labyrinthine dysfunction, left ear
+- id: t_H83_2X3
+  type: terminal
+  code: H83.2X3
+  description: Labyrinthine dysfunction, bilateral
+- id: t_H83_2X9
+  type: terminal
+  code: H83.2X9
+  description: Labyrinthine dysfunction, unspecified ear
+- id: t_H83_3X1
+  type: terminal
+  code: H83.3X1
+  description: Noise effects on right inner ear
+- id: t_H83_3X2
+  type: terminal
+  code: H83.3X2
+  description: Noise effects on left inner ear
+- id: t_H83_3X3
+  type: terminal
+  code: H83.3X3
+  description: Noise effects on inner ear, bilateral
+- id: t_H83_3X9
+  type: terminal
+  code: H83.3X9
+  description: Noise effects on inner ear, unspecified ear
+- id: t_H83_8X1
+  type: terminal
+  code: H83.8X1
+  description: Other specified diseases of right inner ear
+- id: t_H83_8X2
+  type: terminal
+  code: H83.8X2
+  description: Other specified diseases of left inner ear
+- id: t_H83_8X3
+  type: terminal
+  code: H83.8X3
+  description: Other specified diseases of inner ear, bilateral
+- id: t_H83_8X9
+  type: terminal
+  code: H83.8X9
+  description: Other specified diseases of inner ear, unspecified ear
+- id: t_H83_90
+  type: terminal
+  code: H83.90
+  description: Unspecified disease of inner ear, unspecified ear
+- id: t_H83_91
+  type: terminal
+  code: H83.91
+  description: Unspecified disease of right inner ear
+- id: t_H83_92
+  type: terminal
+  code: H83.92
+  description: Unspecified disease of left inner ear
+- id: t_H83_93
+  type: terminal
+  code: H83.93
+  description: Unspecified disease of inner ear, bilateral

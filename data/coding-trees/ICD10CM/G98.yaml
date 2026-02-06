@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G98
+  title: Other disorders of nervous system not elsewhere classified
+  description: Guided coding for other disorders of nervous system not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G98
+nodes:
+- id: q_G98
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neurogenic arthritis, not elsewhere classified
+    code: neurogenic_arthritis_not_elsew
+    next: t_G98_0
+  - text: Other disorders of nervous system
+    code: other_disorders_of_nervous_sys
+    next: t_G98_8
+- id: t_G98_0
+  type: terminal
+  code: G98.0
+  description: Neurogenic arthritis, not elsewhere classified
+- id: t_G98_8
+  type: terminal
+  code: G98.8
+  description: Other disorders of nervous system

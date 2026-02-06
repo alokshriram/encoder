@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F50
+  title: Eating disorders
+  description: Guided coding for eating disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F50
+nodes:
+- id: q_F50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anorexia nervosa
+    code: anorexia_nervosa
+    next: q_F50_0
+  - text: Bulimia nervosa
+    code: bulimia_nervosa
+    next: q_F50_2
+  - text: Other eating disorders
+    code: other_eating_disorders
+    next: q_F50_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F50_9
+- id: q_F50_01
+  type: question
+  question: What is the severity?
+  answers:
+  - text: mild
+    code: mild
+    next: t_F50_010
+  - text: moderate
+    code: moderate
+    next: t_F50_011
+  - text: severe
+    code: severe
+    next: t_F50_012
+  - text: extreme
+    code: extreme
+    next: t_F50_013
+  - text: in remission
+    code: in_remission
+    next: t_F50_014
+  - text: unspecified
+    code: unspecified
+    next: t_F50_019
+- id: q_F50_02
+  type: question
+  question: What is the severity?
+  answers:
+  - text: mild
+    code: mild
+    next: t_F50_020
+  - text: moderate
+    code: moderate
+    next: t_F50_021
+  - text: severe
+    code: severe
+    next: t_F50_022
+  - text: extreme
+    code: extreme
+    next: t_F50_023
+  - text: in remission
+    code: in_remission
+    next: t_F50_024
+  - text: unspecified
+    code: unspecified
+    next: t_F50_029
+- id: q_F50_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F50_00
+  - text: restricting type
+    code: restricting_type
+    next: q_F50_01
+  - text: binge eating/purging type
+    code: binge_eating_purging_type
+    next: q_F50_02
+- id: q_F50_2
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F50_20
+  - text: mild
+    code: mild
+    next: t_F50_21
+  - text: moderate
+    code: moderate
+    next: t_F50_22
+  - text: severe
+    code: severe
+    next: t_F50_23
+  - text: extreme
+    code: extreme
+    next: t_F50_24
+  - text: in remission
+    code: in_remission
+    next: t_F50_25
+- id: q_F50_81
+  type: question
+  question: What is the severity?
+  answers:
+  - text: mild
+    code: mild
+    next: t_F50_810
+  - text: moderate
+    code: moderate
+    next: t_F50_811
+  - text: severe
+    code: severe
+    next: t_F50_812
+  - text: extreme
+    code: extreme
+    next: t_F50_813
+  - text: in remission
+    code: in_remission
+    next: t_F50_814
+  - text: unspecified
+    code: unspecified
+    next: t_F50_819
+- id: q_F50_8
+  type: question
+  question: 'Select the specific type of other eating disorders:'
+  answers:
+  - text: Binge eating disorder
+    code: binge_eating_disorder
+    next: q_F50_81
+  - text: Avoidant/restrictive food intake disorder
+    code: avoidant_restrictive_food_inta
+    next: t_F50_82
+  - text: Pica in adults
+    code: pica_in_adults
+    next: t_F50_83
+  - text: Rumination disorder in adults
+    code: rumination_disorder_in_adults
+    next: t_F50_84
+  - text: specified eating disorder
+    code: specified_eating_disorder
+    next: t_F50_89
+- id: t_F50_00
+  type: terminal
+  code: F50.00
+  description: Anorexia nervosa, unspecified
+- id: t_F50_010
+  type: terminal
+  code: F50.010
+  description: Anorexia nervosa, restricting type, mild
+- id: t_F50_011
+  type: terminal
+  code: F50.011
+  description: Anorexia nervosa, restricting type, moderate
+- id: t_F50_012
+  type: terminal
+  code: F50.012
+  description: Anorexia nervosa, restricting type, severe
+- id: t_F50_013
+  type: terminal
+  code: F50.013
+  description: Anorexia nervosa, restricting type, extreme
+- id: t_F50_014
+  type: terminal
+  code: F50.014
+  description: Anorexia nervosa, restricting type, in remission
+- id: t_F50_019
+  type: terminal
+  code: F50.019
+  description: Anorexia nervosa, restricting type, unspecified
+- id: t_F50_020
+  type: terminal
+  code: F50.020
+  description: Anorexia nervosa, binge eating/purging type, mild
+- id: t_F50_021
+  type: terminal
+  code: F50.021
+  description: Anorexia nervosa, binge eating/purging type, moderate
+- id: t_F50_022
+  type: terminal
+  code: F50.022
+  description: Anorexia nervosa, binge eating/purging type, severe
+- id: t_F50_023
+  type: terminal
+  code: F50.023
+  description: Anorexia nervosa, binge eating/purging type, extreme
+- id: t_F50_024
+  type: terminal
+  code: F50.024
+  description: Anorexia nervosa, binge eating/purging type, in remission
+- id: t_F50_029
+  type: terminal
+  code: F50.029
+  description: Anorexia nervosa, binge eating/purging type, unspecified
+- id: t_F50_20
+  type: terminal
+  code: F50.20
+  description: Bulimia nervosa, unspecified
+- id: t_F50_21
+  type: terminal
+  code: F50.21
+  description: Bulimia nervosa, mild
+- id: t_F50_22
+  type: terminal
+  code: F50.22
+  description: Bulimia nervosa, moderate
+- id: t_F50_23
+  type: terminal
+  code: F50.23
+  description: Bulimia nervosa, severe
+- id: t_F50_24
+  type: terminal
+  code: F50.24
+  description: Bulimia nervosa, extreme
+- id: t_F50_25
+  type: terminal
+  code: F50.25
+  description: Bulimia nervosa, in remission
+- id: t_F50_810
+  type: terminal
+  code: F50.810
+  description: Binge eating disorder, mild
+- id: t_F50_811
+  type: terminal
+  code: F50.811
+  description: Binge eating disorder, moderate
+- id: t_F50_812
+  type: terminal
+  code: F50.812
+  description: Binge eating disorder, severe
+- id: t_F50_813
+  type: terminal
+  code: F50.813
+  description: Binge eating disorder, extreme
+- id: t_F50_814
+  type: terminal
+  code: F50.814
+  description: Binge eating disorder, in remission
+- id: t_F50_819
+  type: terminal
+  code: F50.819
+  description: Binge eating disorder, unspecified
+- id: t_F50_82
+  type: terminal
+  code: F50.82
+  description: Avoidant/restrictive food intake disorder
+- id: t_F50_83
+  type: terminal
+  code: F50.83
+  description: Pica in adults
+- id: t_F50_84
+  type: terminal
+  code: F50.84
+  description: Rumination disorder in adults
+- id: t_F50_89
+  type: terminal
+  code: F50.89
+  description: Other specified eating disorder
+- id: t_F50_9
+  type: terminal
+  code: F50.9
+  description: Eating disorder, unspecified

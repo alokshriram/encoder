@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z36
+  title: Encounter for antenatal screening of mother
+  description: Guided coding for encounter for antenatal screening of mother
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z36
+nodes:
+- id: q_Z36
+  type: question
+  question: 'Select the specific type of encounter for antenatal screening of mother:'
+  answers:
+  - text: for chromosomal anomalies
+    code: for_chromosomal_anomalies
+    next: t_Z36_0
+  - text: for raised alphafetoprotein level
+    code: for_raised_alphafetoprotein_le
+    next: t_Z36_1
+  - text: other antenatal screening follow-up
+    code: other_antenatal_screening_foll
+    next: t_Z36_2
+  - text: for malformations
+    code: for_malformations
+    next: t_Z36_3
+  - text: for fetal growth retardation
+    code: for_fetal_growth_retardation
+    next: t_Z36_4
+  - text: for isoimmunization
+    code: for_isoimmunization
+    next: t_Z36_5
+  - text: other antenatal screening
+    code: other_antenatal_screening
+    next: q_Z36_8
+  - text: screening, unspecified
+    code: screening_unspecified
+    next: t_Z36_9
+- id: q_Z36_8
+  type: question
+  question: 'Select the specific type of encounter for other antenatal screening:'
+  answers:
+  - text: antenatal screening for hydrops fetalis
+    code: antenatal_screening_for_hydrop
+    next: t_Z36_81
+  - text: antenatal screening for nuchal translucency
+    code: antenatal_screening_for_nuchal
+    next: t_Z36_82
+  - text: fetal screening for congenital cardiac abnormalities
+    code: fetal_screening_for_congenital
+    next: t_Z36_83
+  - text: antenatal screening for fetal lung maturity
+    code: antenatal_screening_for_fetal_
+    next: t_Z36_84
+  - text: antenatal screening for Streptococcus B
+    code: antenatal_screening_for_strept
+    next: t_Z36_85
+  - text: antenatal screening for cervical length
+    code: antenatal_screening_for_cervic
+    next: t_Z36_86
+  - text: antenatal screening for uncertain dates
+    code: antenatal_screening_for_uncert
+    next: t_Z36_87
+  - text: antenatal screening for fetal macrosomia
+    code: antenatal_screening_for_fetal__2
+    next: t_Z36_88
+  - text: specified antenatal screening
+    code: specified_antenatal_screening
+    next: t_Z36_89
+  - text: antenatal screening for other genetic defects
+    code: antenatal_screening_for_other_
+    next: t_Z36_8A
+- id: t_Z36_0
+  type: terminal
+  code: Z36.0
+  description: Encounter for antenatal screening for chromosomal anomalies
+- id: t_Z36_1
+  type: terminal
+  code: Z36.1
+  description: Encounter for antenatal screening for raised alphafetoprotein level
+- id: t_Z36_2
+  type: terminal
+  code: Z36.2
+  description: Encounter for other antenatal screening follow-up
+- id: t_Z36_3
+  type: terminal
+  code: Z36.3
+  description: Encounter for antenatal screening for malformations
+- id: t_Z36_4
+  type: terminal
+  code: Z36.4
+  description: Encounter for antenatal screening for fetal growth retardation
+- id: t_Z36_5
+  type: terminal
+  code: Z36.5
+  description: Encounter for antenatal screening for isoimmunization
+- id: t_Z36_81
+  type: terminal
+  code: Z36.81
+  description: Encounter for antenatal screening for hydrops fetalis
+- id: t_Z36_82
+  type: terminal
+  code: Z36.82
+  description: Encounter for antenatal screening for nuchal translucency
+- id: t_Z36_83
+  type: terminal
+  code: Z36.83
+  description: Encounter for fetal screening for congenital cardiac abnormalities
+- id: t_Z36_84
+  type: terminal
+  code: Z36.84
+  description: Encounter for antenatal screening for fetal lung maturity
+- id: t_Z36_85
+  type: terminal
+  code: Z36.85
+  description: Encounter for antenatal screening for Streptococcus B
+- id: t_Z36_86
+  type: terminal
+  code: Z36.86
+  description: Encounter for antenatal screening for cervical length
+- id: t_Z36_87
+  type: terminal
+  code: Z36.87
+  description: Encounter for antenatal screening for uncertain dates
+- id: t_Z36_88
+  type: terminal
+  code: Z36.88
+  description: Encounter for antenatal screening for fetal macrosomia
+- id: t_Z36_89
+  type: terminal
+  code: Z36.89
+  description: Encounter for other specified antenatal screening
+- id: t_Z36_8A
+  type: terminal
+  code: Z36.8A
+  description: Encounter for antenatal screening for other genetic defects
+- id: t_Z36_9
+  type: terminal
+  code: Z36.9
+  description: Encounter for antenatal screening, unspecified

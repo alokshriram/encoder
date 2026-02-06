@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E04
+  title: Other nontoxic goiter
+  description: Guided coding for other nontoxic goiter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E04
+nodes:
+- id: q_E04
+  type: question
+  question: 'Select the specific type of other nontoxic goiter:'
+  answers:
+  - text: Nontoxic diffuse goiter
+    code: nontoxic_diffuse_goiter
+    next: t_E04_0
+  - text: Nontoxic single thyroid nodule
+    code: nontoxic_single_thyroid_nodule
+    next: t_E04_1
+  - text: Nontoxic multinodular goiter
+    code: nontoxic_multinodular_goiter
+    next: t_E04_2
+  - text: specified nontoxic goiter
+    code: specified_nontoxic_goiter
+    next: t_E04_8
+  - text: Nontoxic goiter, unspecified
+    code: nontoxic_goiter_unspecified
+    next: t_E04_9
+- id: t_E04_0
+  type: terminal
+  code: E04.0
+  description: Nontoxic diffuse goiter
+- id: t_E04_1
+  type: terminal
+  code: E04.1
+  description: Nontoxic single thyroid nodule
+- id: t_E04_2
+  type: terminal
+  code: E04.2
+  description: Nontoxic multinodular goiter
+- id: t_E04_8
+  type: terminal
+  code: E04.8
+  description: Other specified nontoxic goiter
+- id: t_E04_9
+  type: terminal
+  code: E04.9
+  description: Nontoxic goiter, unspecified

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A80
+  title: Acute poliomyelitis
+  description: Guided coding for acute poliomyelitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A80
+nodes:
+- id: q_A80
+  type: question
+  question: 'Select the specific type of acute poliomyelitis:'
+  answers:
+  - text: paralytic poliomyelitis, vaccine-associated
+    code: paralytic_poliomyelitis_vaccin
+    next: t_A80_0
+  - text: paralytic poliomyelitis, wild virus, imported
+    code: paralytic_poliomyelitis_wild_v
+    next: t_A80_1
+  - text: paralytic poliomyelitis, wild virus, indigenous
+    code: paralytic_poliomyelitis_wild_v_2
+    next: t_A80_2
+  - text: paralytic poliomyelitis, other and unspecified
+    code: paralytic_poliomyelitis_other_
+    next: q_A80_3
+  - text: nonparalytic poliomyelitis
+    code: nonparalytic_poliomyelitis
+    next: t_A80_4
+  - text: unspecified
+    code: unspecified
+    next: t_A80_9
+- id: q_A80_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A80_30
+  - text: Other acute paralytic poliomyelitis
+    code: other_acute_paralytic_poliomye
+    next: t_A80_39
+- id: t_A80_0
+  type: terminal
+  code: A80.0
+  description: Acute paralytic poliomyelitis, vaccine-associated
+- id: t_A80_1
+  type: terminal
+  code: A80.1
+  description: Acute paralytic poliomyelitis, wild virus, imported
+- id: t_A80_2
+  type: terminal
+  code: A80.2
+  description: Acute paralytic poliomyelitis, wild virus, indigenous
+- id: t_A80_30
+  type: terminal
+  code: A80.30
+  description: Acute paralytic poliomyelitis, unspecified
+- id: t_A80_39
+  type: terminal
+  code: A80.39
+  description: Other acute paralytic poliomyelitis
+- id: t_A80_4
+  type: terminal
+  code: A80.4
+  description: Acute nonparalytic poliomyelitis
+- id: t_A80_9
+  type: terminal
+  code: A80.9
+  description: Acute poliomyelitis, unspecified

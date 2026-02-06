@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W88
+  title: Exposure to ionizing radiation
+  description: Guided coding for exposure to ionizing radiation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W88
+nodes:
+- id: q_W88
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: X-rays
+    code: x_rays
+    next: q_W88_0
+  - text: radioactive isotopes
+    code: radioactive_isotopes
+    next: q_W88_1
+  - text: other ionizing radiation
+    code: other_ionizing_radiation
+    next: q_W88_8
+- id: q_W88_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W88_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W88_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W88_0XXS
+- id: q_W88_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W88_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W88_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W88_1XXS
+- id: q_W88_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W88_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W88_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W88_8XXS
+- id: t_W88_0XXA
+  type: terminal
+  code: W88.0XXA
+  description: Exposure to X-rays, initial encounter
+- id: t_W88_0XXD
+  type: terminal
+  code: W88.0XXD
+  description: Exposure to X-rays, subsequent encounter
+- id: t_W88_0XXS
+  type: terminal
+  code: W88.0XXS
+  description: Exposure to X-rays, sequela
+- id: t_W88_1XXA
+  type: terminal
+  code: W88.1XXA
+  description: Exposure to radioactive isotopes, initial encounter
+- id: t_W88_1XXD
+  type: terminal
+  code: W88.1XXD
+  description: Exposure to radioactive isotopes, subsequent encounter
+- id: t_W88_1XXS
+  type: terminal
+  code: W88.1XXS
+  description: Exposure to radioactive isotopes, sequela
+- id: t_W88_8XXA
+  type: terminal
+  code: W88.8XXA
+  description: Exposure to other ionizing radiation, initial encounter
+- id: t_W88_8XXD
+  type: terminal
+  code: W88.8XXD
+  description: Exposure to other ionizing radiation, subsequent encounter
+- id: t_W88_8XXS
+  type: terminal
+  code: W88.8XXS
+  description: Exposure to other ionizing radiation, sequela

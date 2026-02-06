@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O73
+  title: Retained placenta and membranes, without hemorrhage
+  description: Guided coding for retained placenta and membranes, without hemorrhage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O73
+nodes:
+- id: q_O73
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without hemorrhage
+    code: without_hemorrhage
+    next: t_O73_0
+  - text: portions of placenta and membranes, without hemorrhage
+    code: portions_of_placenta_and_membr
+    next: t_O73_1
+- id: t_O73_0
+  type: terminal
+  code: O73.0
+  description: Retained placenta without hemorrhage
+- id: t_O73_1
+  type: terminal
+  code: O73.1
+  description: Retained portions of placenta and membranes, without hemorrhage

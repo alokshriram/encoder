@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A92
+  title: Other mosquito-borne viral fevers
+  description: Guided coding for other mosquito-borne viral fevers
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A92
+nodes:
+- id: q_A92
+  type: question
+  question: 'Select the specific type of other mosquito-borne viral fevers:'
+  answers:
+  - text: Chikungunya virus disease
+    code: chikungunya_virus_disease
+    next: t_A92_0
+  - text: O'nyong-nyong fever
+    code: o_nyong_nyong_fever
+    next: t_A92_1
+  - text: Venezuelan equine fever
+    code: venezuelan_equine_fever
+    next: t_A92_2
+  - text: West Nile virus infection
+    code: west_nile_virus_infection
+    next: q_A92_3
+  - text: Rift Valley fever
+    code: rift_valley_fever
+    next: t_A92_4
+  - text: Zika virus disease
+    code: zika_virus_disease
+    next: t_A92_5
+  - text: specified mosquito-borne viral fevers
+    code: specified_mosquito_borne_viral
+    next: t_A92_8
+  - text: Mosquito-borne viral fever, unspecified
+    code: mosquito_borne_viral_fever_uns
+    next: t_A92_9
+- id: q_A92_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A92_30
+  - text: with encephalitis
+    code: with_encephalitis
+    next: t_A92_31
+  - text: with other neurologic manifestation
+    code: with_other_neurologic_manifest
+    next: t_A92_32
+  - text: with other complications
+    code: with_other_complications
+    next: t_A92_39
+- id: t_A92_0
+  type: terminal
+  code: A92.0
+  description: Chikungunya virus disease
+- id: t_A92_1
+  type: terminal
+  code: A92.1
+  description: O'nyong-nyong fever
+- id: t_A92_2
+  type: terminal
+  code: A92.2
+  description: Venezuelan equine fever
+- id: t_A92_30
+  type: terminal
+  code: A92.30
+  description: West Nile virus infection, unspecified
+- id: t_A92_31
+  type: terminal
+  code: A92.31
+  description: West Nile virus infection with encephalitis
+- id: t_A92_32
+  type: terminal
+  code: A92.32
+  description: West Nile virus infection with other neurologic manifestation
+- id: t_A92_39
+  type: terminal
+  code: A92.39
+  description: West Nile virus infection with other complications
+- id: t_A92_4
+  type: terminal
+  code: A92.4
+  description: Rift Valley fever
+- id: t_A92_5
+  type: terminal
+  code: A92.5
+  description: Zika virus disease
+- id: t_A92_8
+  type: terminal
+  code: A92.8
+  description: Other specified mosquito-borne viral fevers
+- id: t_A92_9
+  type: terminal
+  code: A92.9
+  description: Mosquito-borne viral fever, unspecified

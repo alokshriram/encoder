@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q79
+  title: Congenital malformations of musculoskeletal system, not elsewhere classified
+  description: Guided coding for congenital malformations of musculoskeletal system, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q79
+nodes:
+- id: q_Q79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diaphragmatic hernia
+    code: diaphragmatic_hernia
+    next: t_Q79_0
+  - text: Other congenital malformations of diaphragm
+    code: other_congenital_malformations
+    next: t_Q79_1
+  - text: Exomphalos
+    code: exomphalos
+    next: t_Q79_2
+  - text: Gastroschisis
+    code: gastroschisis
+    next: t_Q79_3
+  - text: Prune belly syndrome
+    code: prune_belly_syndrome
+    next: t_Q79_4
+  - text: Other congenital malformations of abdominal wall
+    code: other_congenital_malformations_2
+    next: q_Q79_5
+  - text: Ehlers-Danlos syndromes
+    code: ehlers_danlos_syndromes
+    next: q_Q79_6
+  - text: Other congenital malformations of musculoskeletal system
+    code: other_congenital_malformations_3
+    next: t_Q79_8
+  - text: malformation of musculoskeletal system, unspecified
+    code: malformation_of_musculoskeleta
+    next: t_Q79_9
+- id: q_Q79_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital hernia of bladder
+    code: congenital_hernia_of_bladder
+    next: t_Q79_51
+  - text: Other congenital malformations of abdominal wall
+    code: other_congenital_malformations
+    next: t_Q79_59
+- id: q_Q79_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: syndrome, unspecified
+    code: syndrome_unspecified
+    next: t_Q79_60
+  - text: Classical Ehlers-Danlos syndrome
+    code: classical_ehlers_danlos_syndro
+    next: t_Q79_61
+  - text: Hypermobile Ehlers-Danlos syndrome
+    code: hypermobile_ehlers_danlos_synd
+    next: t_Q79_62
+  - text: Vascular Ehlers-Danlos syndrome
+    code: vascular_ehlers_danlos_syndrom
+    next: t_Q79_63
+  - text: Other Ehlers-Danlos syndromes
+    code: other_ehlers_danlos_syndromes
+    next: t_Q79_69
+- id: t_Q79_0
+  type: terminal
+  code: Q79.0
+  description: Congenital diaphragmatic hernia
+- id: t_Q79_1
+  type: terminal
+  code: Q79.1
+  description: Other congenital malformations of diaphragm
+- id: t_Q79_2
+  type: terminal
+  code: Q79.2
+  description: Exomphalos
+- id: t_Q79_3
+  type: terminal
+  code: Q79.3
+  description: Gastroschisis
+- id: t_Q79_4
+  type: terminal
+  code: Q79.4
+  description: Prune belly syndrome
+- id: t_Q79_51
+  type: terminal
+  code: Q79.51
+  description: Congenital hernia of bladder
+- id: t_Q79_59
+  type: terminal
+  code: Q79.59
+  description: Other congenital malformations of abdominal wall
+- id: t_Q79_60
+  type: terminal
+  code: Q79.60
+  description: Ehlers-Danlos syndrome, unspecified
+- id: t_Q79_61
+  type: terminal
+  code: Q79.61
+  description: Classical Ehlers-Danlos syndrome
+- id: t_Q79_62
+  type: terminal
+  code: Q79.62
+  description: Hypermobile Ehlers-Danlos syndrome
+- id: t_Q79_63
+  type: terminal
+  code: Q79.63
+  description: Vascular Ehlers-Danlos syndrome
+- id: t_Q79_69
+  type: terminal
+  code: Q79.69
+  description: Other Ehlers-Danlos syndromes
+- id: t_Q79_8
+  type: terminal
+  code: Q79.8
+  description: Other congenital malformations of musculoskeletal system
+- id: t_Q79_9
+  type: terminal
+  code: Q79.9
+  description: Congenital malformation of musculoskeletal system, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G99
+  title: Other disorders of nervous system in diseases classified elsewhere
+  description: Guided coding for other disorders of nervous system in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G99
+nodes:
+- id: q_G99
+  type: question
+  question: 'Select the specific type of other disorders of nervous system in diseases classified elsewhere:'
+  answers:
+  - text: Autonomic neuropathy in diseases classified elsewhere
+    code: autonomic_neuropathy_in_diseas
+    next: t_G99_0
+  - text: Myelopathy in diseases classified elsewhere
+    code: myelopathy_in_diseases_classif
+    next: t_G99_2
+  - text: specified disorders of nervous system in diseases classified elsewhere
+    code: specified_disorders_of_nervous
+    next: t_G99_8
+- id: t_G99_0
+  type: terminal
+  code: G99.0
+  description: Autonomic neuropathy in diseases classified elsewhere
+- id: t_G99_2
+  type: terminal
+  code: G99.2
+  description: Myelopathy in diseases classified elsewhere
+- id: t_G99_8
+  type: terminal
+  code: G99.8
+  description: Other specified disorders of nervous system in diseases classified elsewhere

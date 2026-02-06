@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K44
+  title: Diaphragmatic hernia
+  description: Guided coding for diaphragmatic hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K44
+nodes:
+- id: q_K44
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with obstruction, without gangrene
+    code: with_obstruction_without_gangr
+    next: t_K44_0
+  - text: with gangrene
+    code: with_gangrene
+    next: t_K44_1
+  - text: without obstruction or gangrene
+    code: without_obstruction_or_gangren
+    next: t_K44_9
+- id: t_K44_0
+  type: terminal
+  code: K44.0
+  description: Diaphragmatic hernia with obstruction, without gangrene
+- id: t_K44_1
+  type: terminal
+  code: K44.1
+  description: Diaphragmatic hernia with gangrene
+- id: t_K44_9
+  type: terminal
+  code: K44.9
+  description: Diaphragmatic hernia without obstruction or gangrene

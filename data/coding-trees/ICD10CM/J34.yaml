@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J34
+  title: Other and unspecified disorders of nose and nasal sinuses
+  description: Guided coding for other and unspecified disorders of nose and nasal sinuses
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J34
+nodes:
+- id: q_J34
+  type: question
+  question: 'Select the specific type of other and unspecified disorders of nose and nasal sinuses:'
+  answers:
+  - text: Abscess, furuncle and carbuncle of nose
+    code: abscess_furuncle_and_carbuncle
+    next: t_J34_0
+  - text: Cyst and mucocele of nose and nasal sinus
+    code: cyst_and_mucocele_of_nose_and_
+    next: t_J34_1
+  - text: Deviated nasal septum
+    code: deviated_nasal_septum
+    next: t_J34_2
+  - text: Hypertrophy of nasal turbinates
+    code: hypertrophy_of_nasal_turbinate
+    next: t_J34_3
+  - text: specified disorders of nose and nasal sinuses
+    code: specified_disorders_of_nose_an
+    next: q_J34_8
+  - text: Unspecified disorder of nose and nasal sinuses
+    code: unspecified_disorder_of_nose_a
+    next: t_J34_9
+- id: q_J34_820
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J34_8200
+  - text: static
+    code: static
+    next: t_J34_8201
+  - text: dynamic
+    code: dynamic
+    next: t_J34_8202
+- id: q_J34_821
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J34_8210
+  - text: static
+    code: static
+    next: t_J34_8211
+  - text: dynamic
+    code: dynamic
+    next: t_J34_8212
+- id: q_J34_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Internal nasal valve collapse
+    code: internal_nasal_valve_collapse
+    next: q_J34_820
+  - text: External nasal valve collapse
+    code: external_nasal_valve_collapse
+    next: q_J34_821
+  - text: unspecified
+    code: unspecified
+    next: t_J34_829
+- id: q_J34_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nasal mucositis (ulcerative)
+    code: nasal_mucositis_ulcerative
+    next: t_J34_81
+  - text: Nasal valve collapse
+    code: nasal_valve_collapse
+    next: q_J34_82
+  - text: Other specified disorders of nose and nasal sinuses
+    code: other_specified_disorders_of_n
+    next: t_J34_89
+- id: t_J34_0
+  type: terminal
+  code: J34.0
+  description: Abscess, furuncle and carbuncle of nose
+- id: t_J34_1
+  type: terminal
+  code: J34.1
+  description: Cyst and mucocele of nose and nasal sinus
+- id: t_J34_2
+  type: terminal
+  code: J34.2
+  description: Deviated nasal septum
+- id: t_J34_3
+  type: terminal
+  code: J34.3
+  description: Hypertrophy of nasal turbinates
+- id: t_J34_81
+  type: terminal
+  code: J34.81
+  description: Nasal mucositis (ulcerative)
+- id: t_J34_8200
+  type: terminal
+  code: J34.8200
+  description: Internal nasal valve collapse, unspecified
+- id: t_J34_8201
+  type: terminal
+  code: J34.8201
+  description: Internal nasal valve collapse, static
+- id: t_J34_8202
+  type: terminal
+  code: J34.8202
+  description: Internal nasal valve collapse, dynamic
+- id: t_J34_8210
+  type: terminal
+  code: J34.8210
+  description: External nasal valve collapse, unspecified
+- id: t_J34_8211
+  type: terminal
+  code: J34.8211
+  description: External nasal valve collapse, static
+- id: t_J34_8212
+  type: terminal
+  code: J34.8212
+  description: External nasal valve collapse, dynamic
+- id: t_J34_829
+  type: terminal
+  code: J34.829
+  description: Nasal valve collapse, unspecified
+- id: t_J34_89
+  type: terminal
+  code: J34.89
+  description: Other specified disorders of nose and nasal sinuses
+- id: t_J34_9
+  type: terminal
+  code: J34.9
+  description: Unspecified disorder of nose and nasal sinuses

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D19
+  title: Benign neoplasm of mesothelial tissue
+  description: Guided coding for benign neoplasm of mesothelial tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D19
+nodes:
+- id: q_D19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of pleura
+    code: of_pleura
+    next: t_D19_0
+  - text: of peritoneum
+    code: of_peritoneum
+    next: t_D19_1
+  - text: of other sites
+    code: of_other_sites
+    next: t_D19_7
+  - text: unspecified
+    code: unspecified
+    next: t_D19_9
+- id: t_D19_0
+  type: terminal
+  code: D19.0
+  description: Benign neoplasm of mesothelial tissue of pleura
+- id: t_D19_1
+  type: terminal
+  code: D19.1
+  description: Benign neoplasm of mesothelial tissue of peritoneum
+- id: t_D19_7
+  type: terminal
+  code: D19.7
+  description: Benign neoplasm of mesothelial tissue of other sites
+- id: t_D19_9
+  type: terminal
+  code: D19.9
+  description: Benign neoplasm of mesothelial tissue, unspecified

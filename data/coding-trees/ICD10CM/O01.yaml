@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O01
+  title: Hydatidiform mole
+  description: Guided coding for hydatidiform mole
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O01
+nodes:
+- id: q_O01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Classical hydatidiform mole
+    code: classical_hydatidiform_mole
+    next: t_O01_0
+  - text: Incomplete and partial hydatidiform mole
+    code: incomplete_and_partial_hydatid
+    next: t_O01_1
+  - text: unspecified
+    code: unspecified
+    next: t_O01_9
+- id: t_O01_0
+  type: terminal
+  code: O01.0
+  description: Classical hydatidiform mole
+- id: t_O01_1
+  type: terminal
+  code: O01.1
+  description: Incomplete and partial hydatidiform mole
+- id: t_O01_9
+  type: terminal
+  code: O01.9
+  description: Hydatidiform mole, unspecified

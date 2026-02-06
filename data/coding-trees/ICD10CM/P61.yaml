@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P61
+  title: Other perinatal hematological disorders
+  description: Guided coding for other perinatal hematological disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P61
+nodes:
+- id: q_P61
+  type: question
+  question: 'Select the specific type of other perinatal hematological disorders:'
+  answers:
+  - text: Transient neonatal thrombocytopenia
+    code: transient_neonatal_thrombocyto
+    next: t_P61_0
+  - text: Polycythemia neonatorum
+    code: polycythemia_neonatorum
+    next: t_P61_1
+  - text: Anemia of prematurity
+    code: anemia_of_prematurity
+    next: t_P61_2
+  - text: Congenital anemia from fetal blood loss
+    code: congenital_anemia_from_fetal_b
+    next: t_P61_3
+  - text: congenital anemias, not elsewhere classified
+    code: congenital_anemias_not_elsewhe
+    next: t_P61_4
+  - text: Transient neonatal neutropenia
+    code: transient_neonatal_neutropenia
+    next: t_P61_5
+  - text: transient neonatal disorders of coagulation
+    code: transient_neonatal_disorders_o
+    next: t_P61_6
+  - text: specified perinatal hematological disorders
+    code: specified_perinatal_hematologi
+    next: t_P61_8
+  - text: Perinatal hematological disorder, unspecified
+    code: perinatal_hematological_disord
+    next: t_P61_9
+- id: t_P61_0
+  type: terminal
+  code: P61.0
+  description: Transient neonatal thrombocytopenia
+- id: t_P61_1
+  type: terminal
+  code: P61.1
+  description: Polycythemia neonatorum
+- id: t_P61_2
+  type: terminal
+  code: P61.2
+  description: Anemia of prematurity
+- id: t_P61_3
+  type: terminal
+  code: P61.3
+  description: Congenital anemia from fetal blood loss
+- id: t_P61_4
+  type: terminal
+  code: P61.4
+  description: Other congenital anemias, not elsewhere classified
+- id: t_P61_5
+  type: terminal
+  code: P61.5
+  description: Transient neonatal neutropenia
+- id: t_P61_6
+  type: terminal
+  code: P61.6
+  description: Other transient neonatal disorders of coagulation
+- id: t_P61_8
+  type: terminal
+  code: P61.8
+  description: Other specified perinatal hematological disorders
+- id: t_P61_9
+  type: terminal
+  code: P61.9
+  description: Perinatal hematological disorder, unspecified

@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N30
+  title: Cystitis
+  description: Guided coding for cystitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N30
+nodes:
+- id: q_N30
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute cystitis
+    code: acute_cystitis
+    next: q_N30_0
+  - text: Interstitial cystitis (chronic)
+    code: interstitial_cystitis_chronic
+    next: q_N30_1
+  - text: Other chronic cystitis
+    code: other_chronic_cystitis
+    next: q_N30_2
+  - text: Trigonitis
+    code: trigonitis
+    next: q_N30_3
+  - text: Irradiation cystitis
+    code: irradiation_cystitis
+    next: q_N30_4
+  - text: Other cystitis
+    code: other_cystitis
+    next: q_N30_8
+  - text: unspecified
+    code: unspecified
+    next: q_N30_9
+- id: q_N30_0
+  type: question
+  question: 'Select the specific type of acute cystitis:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_00
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_01
+- id: q_N30_1
+  type: question
+  question: 'Select the specific type of interstitial cystitis (chronic):'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_10
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_11
+- id: q_N30_2
+  type: question
+  question: 'Select the specific type of other chronic cystitis:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_20
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_21
+- id: q_N30_3
+  type: question
+  question: 'Select the specific type of trigonitis:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_30
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_31
+- id: q_N30_4
+  type: question
+  question: 'Select the specific type of irradiation cystitis:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_40
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_41
+- id: q_N30_8
+  type: question
+  question: 'Select the specific type of other cystitis:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_80
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_81
+- id: q_N30_9
+  type: question
+  question: 'Select the specific type of cystitis, unspecified:'
+  answers:
+  - text: without hematuria
+    code: without_hematuria
+    next: t_N30_90
+  - text: with hematuria
+    code: with_hematuria
+    next: t_N30_91
+- id: t_N30_00
+  type: terminal
+  code: N30.00
+  description: Acute cystitis without hematuria
+- id: t_N30_01
+  type: terminal
+  code: N30.01
+  description: Acute cystitis with hematuria
+- id: t_N30_10
+  type: terminal
+  code: N30.10
+  description: Interstitial cystitis (chronic) without hematuria
+- id: t_N30_11
+  type: terminal
+  code: N30.11
+  description: Interstitial cystitis (chronic) with hematuria
+- id: t_N30_20
+  type: terminal
+  code: N30.20
+  description: Other chronic cystitis without hematuria
+- id: t_N30_21
+  type: terminal
+  code: N30.21
+  description: Other chronic cystitis with hematuria
+- id: t_N30_30
+  type: terminal
+  code: N30.30
+  description: Trigonitis without hematuria
+- id: t_N30_31
+  type: terminal
+  code: N30.31
+  description: Trigonitis with hematuria
+- id: t_N30_40
+  type: terminal
+  code: N30.40
+  description: Irradiation cystitis without hematuria
+- id: t_N30_41
+  type: terminal
+  code: N30.41
+  description: Irradiation cystitis with hematuria
+- id: t_N30_80
+  type: terminal
+  code: N30.80
+  description: Other cystitis without hematuria
+- id: t_N30_81
+  type: terminal
+  code: N30.81
+  description: Other cystitis with hematuria
+- id: t_N30_90
+  type: terminal
+  code: N30.90
+  description: Cystitis, unspecified without hematuria
+- id: t_N30_91
+  type: terminal
+  code: N30.91
+  description: Cystitis, unspecified with hematuria

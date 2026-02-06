@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W07
+  title: Fall from chair
+  description: Guided coding for fall from chair
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W07
+nodes:
+- id: q_W07
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W07_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W07_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W07_XXXS
+- id: t_W07_XXXA
+  type: terminal
+  code: W07.XXXA
+  description: Fall from chair, initial encounter
+- id: t_W07_XXXD
+  type: terminal
+  code: W07.XXXD
+  description: Fall from chair, subsequent encounter
+- id: t_W07_XXXS
+  type: terminal
+  code: W07.XXXS
+  description: Fall from chair, sequela

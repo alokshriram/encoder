@@ -1,0 +1,260 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G56
+  title: Mononeuropathies of upper limb
+  description: Guided coding for mononeuropathies of upper limb
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G56
+nodes:
+- id: q_G56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Carpal tunnel syndrome
+    code: carpal_tunnel_syndrome
+    next: q_G56_0
+  - text: Other lesions of median nerve
+    code: other_lesions_of_median_nerve
+    next: q_G56_1
+  - text: Lesion of ulnar nerve
+    code: lesion_of_ulnar_nerve
+    next: q_G56_2
+  - text: Lesion of radial nerve
+    code: lesion_of_radial_nerve
+    next: q_G56_3
+  - text: Causalgia of upper limb
+    code: causalgia_of_upper_limb
+    next: q_G56_4
+  - text: Other specified mononeuropathies of upper limb
+    code: other_specified_mononeuropathi
+    next: q_G56_8
+  - text: Unspecified mononeuropathy of upper limb
+    code: unspecified_mononeuropathy_of_
+    next: q_G56_9
+- id: q_G56_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_00
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_01
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_02
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_03
+- id: q_G56_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_10
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_11
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_12
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_13
+- id: q_G56_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_20
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_21
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_22
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_23
+- id: q_G56_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_30
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_31
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_32
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_33
+- id: q_G56_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_40
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_41
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_42
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_43
+- id: q_G56_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_80
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_81
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_82
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_83
+- id: q_G56_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_G56_90
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_G56_91
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_G56_92
+  - text: bilateral upper limbs
+    code: bilateral_upper_limbs
+    next: t_G56_93
+- id: t_G56_00
+  type: terminal
+  code: G56.00
+  description: Carpal tunnel syndrome, unspecified upper limb
+- id: t_G56_01
+  type: terminal
+  code: G56.01
+  description: Carpal tunnel syndrome, right upper limb
+- id: t_G56_02
+  type: terminal
+  code: G56.02
+  description: Carpal tunnel syndrome, left upper limb
+- id: t_G56_03
+  type: terminal
+  code: G56.03
+  description: Carpal tunnel syndrome, bilateral upper limbs
+- id: t_G56_10
+  type: terminal
+  code: G56.10
+  description: Other lesions of median nerve, unspecified upper limb
+- id: t_G56_11
+  type: terminal
+  code: G56.11
+  description: Other lesions of median nerve, right upper limb
+- id: t_G56_12
+  type: terminal
+  code: G56.12
+  description: Other lesions of median nerve, left upper limb
+- id: t_G56_13
+  type: terminal
+  code: G56.13
+  description: Other lesions of median nerve, bilateral upper limbs
+- id: t_G56_20
+  type: terminal
+  code: G56.20
+  description: Lesion of ulnar nerve, unspecified upper limb
+- id: t_G56_21
+  type: terminal
+  code: G56.21
+  description: Lesion of ulnar nerve, right upper limb
+- id: t_G56_22
+  type: terminal
+  code: G56.22
+  description: Lesion of ulnar nerve, left upper limb
+- id: t_G56_23
+  type: terminal
+  code: G56.23
+  description: Lesion of ulnar nerve, bilateral upper limbs
+- id: t_G56_30
+  type: terminal
+  code: G56.30
+  description: Lesion of radial nerve, unspecified upper limb
+- id: t_G56_31
+  type: terminal
+  code: G56.31
+  description: Lesion of radial nerve, right upper limb
+- id: t_G56_32
+  type: terminal
+  code: G56.32
+  description: Lesion of radial nerve, left upper limb
+- id: t_G56_33
+  type: terminal
+  code: G56.33
+  description: Lesion of radial nerve, bilateral upper limbs
+- id: t_G56_40
+  type: terminal
+  code: G56.40
+  description: Causalgia of unspecified upper limb
+- id: t_G56_41
+  type: terminal
+  code: G56.41
+  description: Causalgia of right upper limb
+- id: t_G56_42
+  type: terminal
+  code: G56.42
+  description: Causalgia of left upper limb
+- id: t_G56_43
+  type: terminal
+  code: G56.43
+  description: Causalgia of bilateral upper limbs
+- id: t_G56_80
+  type: terminal
+  code: G56.80
+  description: Other specified mononeuropathies of unspecified upper limb
+- id: t_G56_81
+  type: terminal
+  code: G56.81
+  description: Other specified mononeuropathies of right upper limb
+- id: t_G56_82
+  type: terminal
+  code: G56.82
+  description: Other specified mononeuropathies of left upper limb
+- id: t_G56_83
+  type: terminal
+  code: G56.83
+  description: Other specified mononeuropathies of bilateral upper limbs
+- id: t_G56_90
+  type: terminal
+  code: G56.90
+  description: Unspecified mononeuropathy of unspecified upper limb
+- id: t_G56_91
+  type: terminal
+  code: G56.91
+  description: Unspecified mononeuropathy of right upper limb
+- id: t_G56_92
+  type: terminal
+  code: G56.92
+  description: Unspecified mononeuropathy of left upper limb
+- id: t_G56_93
+  type: terminal
+  code: G56.93
+  description: Unspecified mononeuropathy of bilateral upper limbs

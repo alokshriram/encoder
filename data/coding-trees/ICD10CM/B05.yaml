@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B05
+  title: Measles
+  description: Guided coding for measles
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B05
+nodes:
+- id: q_B05
+  type: question
+  question: 'Select the specific type of measles:'
+  answers:
+  - text: complicated by encephalitis
+    code: complicated_by_encephalitis
+    next: t_B05_0
+  - text: complicated by meningitis
+    code: complicated_by_meningitis
+    next: t_B05_1
+  - text: complicated by pneumonia
+    code: complicated_by_pneumonia
+    next: t_B05_2
+  - text: complicated by otitis media
+    code: complicated_by_otitis_media
+    next: t_B05_3
+  - text: with intestinal complications
+    code: with_intestinal_complications
+    next: t_B05_4
+  - text: with other complications
+    code: with_other_complications
+    next: q_B05_8
+  - text: without complication
+    code: without_complication
+    next: t_B05_9
+- id: q_B05_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: keratitis and keratoconjunctivitis
+    code: keratitis_and_keratoconjunctiv
+    next: t_B05_81
+  - text: Other measles complications
+    code: other_measles_complications
+    next: t_B05_89
+- id: t_B05_0
+  type: terminal
+  code: B05.0
+  description: Measles complicated by encephalitis
+- id: t_B05_1
+  type: terminal
+  code: B05.1
+  description: Measles complicated by meningitis
+- id: t_B05_2
+  type: terminal
+  code: B05.2
+  description: Measles complicated by pneumonia
+- id: t_B05_3
+  type: terminal
+  code: B05.3
+  description: Measles complicated by otitis media
+- id: t_B05_4
+  type: terminal
+  code: B05.4
+  description: Measles with intestinal complications
+- id: t_B05_81
+  type: terminal
+  code: B05.81
+  description: Measles keratitis and keratoconjunctivitis
+- id: t_B05_89
+  type: terminal
+  code: B05.89
+  description: Other measles complications
+- id: t_B05_9
+  type: terminal
+  code: B05.9
+  description: Measles without complication

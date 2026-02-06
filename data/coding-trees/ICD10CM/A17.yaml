@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A17
+  title: Tuberculosis of nervous system
+  description: Guided coding for tuberculosis of nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A17
+nodes:
+- id: q_A17
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Tuberculous meningitis
+    code: tuberculous_meningitis
+    next: t_A17_0
+  - text: Meningeal tuberculoma
+    code: meningeal_tuberculoma
+    next: t_A17_1
+  - text: Other tuberculosis of nervous system
+    code: other_tuberculosis_of_nervous_
+    next: q_A17_8
+  - text: unspecified
+    code: unspecified
+    next: t_A17_9
+- id: q_A17_8
+  type: question
+  question: 'Select the specific type of other tuberculosis of nervous system:'
+  answers:
+  - text: Tuberculoma of brain and spinal cord
+    code: tuberculoma_of_brain_and_spina
+    next: t_A17_81
+  - text: Tuberculous meningoencephalitis
+    code: tuberculous_meningoencephaliti
+    next: t_A17_82
+  - text: Tuberculous neuritis
+    code: tuberculous_neuritis
+    next: t_A17_83
+  - text: Other tuberculosis of nervous system
+    code: other_tuberculosis_of_nervous_
+    next: t_A17_89
+- id: t_A17_0
+  type: terminal
+  code: A17.0
+  description: Tuberculous meningitis
+- id: t_A17_1
+  type: terminal
+  code: A17.1
+  description: Meningeal tuberculoma
+- id: t_A17_81
+  type: terminal
+  code: A17.81
+  description: Tuberculoma of brain and spinal cord
+- id: t_A17_82
+  type: terminal
+  code: A17.82
+  description: Tuberculous meningoencephalitis
+- id: t_A17_83
+  type: terminal
+  code: A17.83
+  description: Tuberculous neuritis
+- id: t_A17_89
+  type: terminal
+  code: A17.89
+  description: Other tuberculosis of nervous system
+- id: t_A17_9
+  type: terminal
+  code: A17.9
+  description: Tuberculosis of nervous system, unspecified

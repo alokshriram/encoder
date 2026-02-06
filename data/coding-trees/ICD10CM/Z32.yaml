@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z32
+  title: Encounter for pregnancy test and childbirth and childcare instruction
+  description: Guided coding for encounter for pregnancy test and childbirth and childcare instruction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z32
+nodes:
+- id: q_Z32
+  type: question
+  question: 'Select the specific type of encounter for pregnancy test and childbirth and childcare instruction:'
+  answers:
+  - text: Encounter for pregnancy test
+    code: encounter_for_pregnancy_test
+    next: q_Z32_0
+  - text: childbirth instruction
+    code: childbirth_instruction
+    next: t_Z32_2
+  - text: childcare instruction
+    code: childcare_instruction
+    next: t_Z32_3
+- id: q_Z32_0
+  type: question
+  question: 'Select the specific type of encounter for pregnancy test:'
+  answers:
+  - text: result unknown
+    code: result_unknown
+    next: t_Z32_00
+  - text: result positive
+    code: result_positive
+    next: t_Z32_01
+  - text: result negative
+    code: result_negative
+    next: t_Z32_02
+- id: t_Z32_00
+  type: terminal
+  code: Z32.00
+  description: Encounter for pregnancy test, result unknown
+- id: t_Z32_01
+  type: terminal
+  code: Z32.01
+  description: Encounter for pregnancy test, result positive
+- id: t_Z32_02
+  type: terminal
+  code: Z32.02
+  description: Encounter for pregnancy test, result negative
+- id: t_Z32_2
+  type: terminal
+  code: Z32.2
+  description: Encounter for childbirth instruction
+- id: t_Z32_3
+  type: terminal
+  code: Z32.3
+  description: Encounter for childcare instruction

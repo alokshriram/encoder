@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A24
+  title: Glanders and melioidosis
+  description: Guided coding for glanders and melioidosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A24
+nodes:
+- id: q_A24
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Glanders
+    code: glanders
+    next: t_A24_0
+  - text: Acute and fulminating melioidosis
+    code: acute_and_fulminating_melioido
+    next: t_A24_1
+  - text: Subacute and chronic melioidosis
+    code: subacute_and_chronic_melioidos
+    next: t_A24_2
+  - text: Other melioidosis
+    code: other_melioidosis
+    next: t_A24_3
+  - text: Melioidosis, unspecified
+    code: melioidosis_unspecified
+    next: t_A24_9
+- id: t_A24_0
+  type: terminal
+  code: A24.0
+  description: Glanders
+- id: t_A24_1
+  type: terminal
+  code: A24.1
+  description: Acute and fulminating melioidosis
+- id: t_A24_2
+  type: terminal
+  code: A24.2
+  description: Subacute and chronic melioidosis
+- id: t_A24_3
+  type: terminal
+  code: A24.3
+  description: Other melioidosis
+- id: t_A24_9
+  type: terminal
+  code: A24.9
+  description: Melioidosis, unspecified

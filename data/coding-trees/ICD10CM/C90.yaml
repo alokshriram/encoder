@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C90
+  title: Multiple myeloma and malignant plasma cell neoplasms
+  description: Guided coding for multiple myeloma and malignant plasma cell neoplasms
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C90
+nodes:
+- id: q_C90
+  type: question
+  question: 'Select the specific type of multiple myeloma and malignant plasma cell neoplasms:'
+  answers:
+  - text: Multiple myeloma
+    code: multiple_myeloma
+    next: q_C90_0
+  - text: Plasma cell leukemia
+    code: plasma_cell_leukemia
+    next: q_C90_1
+  - text: Extramedullary plasmacytoma
+    code: extramedullary_plasmacytoma
+    next: q_C90_2
+  - text: Solitary plasmacytoma
+    code: solitary_plasmacytoma
+    next: q_C90_3
+- id: q_C90_0
+  type: question
+  question: 'Select the specific type of multiple myeloma:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C90_00
+  - text: in remission
+    code: in_remission
+    next: t_C90_01
+  - text: in relapse
+    code: in_relapse
+    next: t_C90_02
+- id: q_C90_1
+  type: question
+  question: 'Select the specific type of plasma cell leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C90_10
+  - text: in remission
+    code: in_remission
+    next: t_C90_11
+  - text: in relapse
+    code: in_relapse
+    next: t_C90_12
+- id: q_C90_2
+  type: question
+  question: 'Select the specific type of extramedullary plasmacytoma:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C90_20
+  - text: in remission
+    code: in_remission
+    next: t_C90_21
+  - text: in relapse
+    code: in_relapse
+    next: t_C90_22
+- id: q_C90_3
+  type: question
+  question: 'Select the specific type of solitary plasmacytoma:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C90_30
+  - text: in remission
+    code: in_remission
+    next: t_C90_31
+  - text: in relapse
+    code: in_relapse
+    next: t_C90_32
+- id: t_C90_00
+  type: terminal
+  code: C90.00
+  description: Multiple myeloma not having achieved remission
+- id: t_C90_01
+  type: terminal
+  code: C90.01
+  description: Multiple myeloma in remission
+- id: t_C90_02
+  type: terminal
+  code: C90.02
+  description: Multiple myeloma in relapse
+- id: t_C90_10
+  type: terminal
+  code: C90.10
+  description: Plasma cell leukemia not having achieved remission
+- id: t_C90_11
+  type: terminal
+  code: C90.11
+  description: Plasma cell leukemia in remission
+- id: t_C90_12
+  type: terminal
+  code: C90.12
+  description: Plasma cell leukemia in relapse
+- id: t_C90_20
+  type: terminal
+  code: C90.20
+  description: Extramedullary plasmacytoma not having achieved remission
+- id: t_C90_21
+  type: terminal
+  code: C90.21
+  description: Extramedullary plasmacytoma in remission
+- id: t_C90_22
+  type: terminal
+  code: C90.22
+  description: Extramedullary plasmacytoma in relapse
+- id: t_C90_30
+  type: terminal
+  code: C90.30
+  description: Solitary plasmacytoma not having achieved remission
+- id: t_C90_31
+  type: terminal
+  code: C90.31
+  description: Solitary plasmacytoma in remission
+- id: t_C90_32
+  type: terminal
+  code: C90.32
+  description: Solitary plasmacytoma in relapse

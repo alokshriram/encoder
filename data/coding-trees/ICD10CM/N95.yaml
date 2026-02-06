@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N95
+  title: Menopausal and other perimenopausal disorders
+  description: Guided coding for menopausal and other perimenopausal disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N95
+nodes:
+- id: q_N95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postmenopausal bleeding
+    code: postmenopausal_bleeding
+    next: t_N95_0
+  - text: female climacteric states
+    code: female_climacteric_states
+    next: t_N95_1
+  - text: Postmenopausal atrophic vaginitis
+    code: postmenopausal_atrophic_vagini
+    next: t_N95_2
+  - text: Other specified menopausal and perimenopausal disorders
+    code: other_specified_menopausal_and
+    next: t_N95_8
+  - text: Unspecified menopausal and perimenopausal disorder
+    code: unspecified_menopausal_and_per
+    next: t_N95_9
+- id: t_N95_0
+  type: terminal
+  code: N95.0
+  description: Postmenopausal bleeding
+- id: t_N95_1
+  type: terminal
+  code: N95.1
+  description: Menopausal and female climacteric states
+- id: t_N95_2
+  type: terminal
+  code: N95.2
+  description: Postmenopausal atrophic vaginitis
+- id: t_N95_8
+  type: terminal
+  code: N95.8
+  description: Other specified menopausal and perimenopausal disorders
+- id: t_N95_9
+  type: terminal
+  code: N95.9
+  description: Unspecified menopausal and perimenopausal disorder

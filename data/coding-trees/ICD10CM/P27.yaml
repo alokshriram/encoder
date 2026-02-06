@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P27
+  title: Chronic respiratory disease originating in the perinatal period
+  description: Guided coding for chronic respiratory disease originating in the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P27
+nodes:
+- id: q_P27
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Wilson-Mikity syndrome
+    code: wilson_mikity_syndrome
+    next: t_P27_0
+  - text: Bronchopulmonary dysplasia originating in the perinatal period
+    code: bronchopulmonary_dysplasia_ori
+    next: t_P27_1
+  - text: Other chronic respiratory diseases originating in the perinatal period
+    code: other_chronic_respiratory_dise
+    next: t_P27_8
+  - text: Unspecified chronic respiratory disease originating in the perinatal period
+    code: unspecified_chronic_respirator
+    next: t_P27_9
+- id: t_P27_0
+  type: terminal
+  code: P27.0
+  description: Wilson-Mikity syndrome
+- id: t_P27_1
+  type: terminal
+  code: P27.1
+  description: Bronchopulmonary dysplasia originating in the perinatal period
+- id: t_P27_8
+  type: terminal
+  code: P27.8
+  description: Other chronic respiratory diseases originating in the perinatal period
+- id: t_P27_9
+  type: terminal
+  code: P27.9
+  description: Unspecified chronic respiratory disease originating in the perinatal period

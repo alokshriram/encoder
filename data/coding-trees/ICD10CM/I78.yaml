@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I78
+  title: Diseases of capillaries
+  description: Guided coding for diseases of capillaries
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I78
+nodes:
+- id: q_I78
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hereditary hemorrhagic telangiectasia
+    code: hereditary_hemorrhagic_telangi
+    next: t_I78_0
+  - text: Nevus, non-neoplastic
+    code: nevus_non_neoplastic
+    next: t_I78_1
+  - text: Other diseases of capillaries
+    code: other_diseases_of_capillaries
+    next: t_I78_8
+  - text: Disease of capillaries, unspecified
+    code: disease_of_capillaries_unspeci
+    next: t_I78_9
+- id: t_I78_0
+  type: terminal
+  code: I78.0
+  description: Hereditary hemorrhagic telangiectasia
+- id: t_I78_1
+  type: terminal
+  code: I78.1
+  description: Nevus, non-neoplastic
+- id: t_I78_8
+  type: terminal
+  code: I78.8
+  description: Other diseases of capillaries
+- id: t_I78_9
+  type: terminal
+  code: I78.9
+  description: Disease of capillaries, unspecified

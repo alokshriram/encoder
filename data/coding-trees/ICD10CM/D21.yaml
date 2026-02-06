@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D21
+  title: Other benign neoplasms of connective and other soft tissue
+  description: Guided coding for other benign neoplasms of connective and other soft tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D21
+nodes:
+- id: q_D21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Benign neoplasm of connective and other soft tissue of head, face and neck
+    code: benign_neoplasm_of_connective_
+    next: t_D21_0
+  - text: Benign neoplasm of connective and other soft tissue of upper limb, including shoulder
+    code: benign_neoplasm_of_connective__2
+    next: q_D21_1
+  - text: Benign neoplasm of connective and other soft tissue of lower limb, including hip
+    code: benign_neoplasm_of_connective__3
+    next: q_D21_2
+  - text: Benign neoplasm of connective and other soft tissue of thorax
+    code: benign_neoplasm_of_connective__4
+    next: t_D21_3
+  - text: Benign neoplasm of connective and other soft tissue of abdomen
+    code: benign_neoplasm_of_connective__5
+    next: t_D21_4
+  - text: Benign neoplasm of connective and other soft tissue of pelvis
+    code: benign_neoplasm_of_connective__6
+    next: t_D21_5
+  - text: Benign neoplasm of connective and other soft tissue of trunk, unspecified
+    code: benign_neoplasm_of_connective__7
+    next: t_D21_6
+  - text: Benign neoplasm of connective and other soft tissue, unspecified
+    code: benign_neoplasm_of_connective__8
+    next: t_D21_9
+- id: q_D21_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_D21_10
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_D21_11
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_D21_12
+- id: q_D21_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_D21_20
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_D21_21
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_D21_22
+- id: t_D21_0
+  type: terminal
+  code: D21.0
+  description: Benign neoplasm of connective and other soft tissue of head, face and neck
+- id: t_D21_10
+  type: terminal
+  code: D21.10
+  description: Benign neoplasm of connective and other soft tissue of unspecified upper limb, including shoulder
+- id: t_D21_11
+  type: terminal
+  code: D21.11
+  description: Benign neoplasm of connective and other soft tissue of right upper limb, including shoulder
+- id: t_D21_12
+  type: terminal
+  code: D21.12
+  description: Benign neoplasm of connective and other soft tissue of left upper limb, including shoulder
+- id: t_D21_20
+  type: terminal
+  code: D21.20
+  description: Benign neoplasm of connective and other soft tissue of unspecified lower limb, including hip
+- id: t_D21_21
+  type: terminal
+  code: D21.21
+  description: Benign neoplasm of connective and other soft tissue of right lower limb, including hip
+- id: t_D21_22
+  type: terminal
+  code: D21.22
+  description: Benign neoplasm of connective and other soft tissue of left lower limb, including hip
+- id: t_D21_3
+  type: terminal
+  code: D21.3
+  description: Benign neoplasm of connective and other soft tissue of thorax
+- id: t_D21_4
+  type: terminal
+  code: D21.4
+  description: Benign neoplasm of connective and other soft tissue of abdomen
+- id: t_D21_5
+  type: terminal
+  code: D21.5
+  description: Benign neoplasm of connective and other soft tissue of pelvis
+- id: t_D21_6
+  type: terminal
+  code: D21.6
+  description: Benign neoplasm of connective and other soft tissue of trunk, unspecified
+- id: t_D21_9
+  type: terminal
+  code: D21.9
+  description: Benign neoplasm of connective and other soft tissue, unspecified

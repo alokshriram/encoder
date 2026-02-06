@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W00
+  title: Fall due to ice and snow
+  description: Guided coding for fall due to ice and snow
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W00
+nodes:
+- id: q_W00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on same level due to ice and snow
+    code: on_same_level_due_to_ice_and_s
+    next: q_W00_0
+  - text: from stairs and steps due to ice and snow
+    code: from_stairs_and_steps_due_to_i
+    next: q_W00_1
+  - text: Other fall from one level to another due to ice and snow
+    code: other_fall_from_one_level_to_a
+    next: q_W00_2
+  - text: Unspecified fall due to ice and snow
+    code: unspecified_fall_due_to_ice_an
+    next: q_W00_9
+- id: q_W00_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W00_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W00_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W00_0XXS
+- id: q_W00_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W00_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W00_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W00_1XXS
+- id: q_W00_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W00_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W00_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W00_2XXS
+- id: q_W00_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W00_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W00_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W00_9XXS
+- id: t_W00_0XXA
+  type: terminal
+  code: W00.0XXA
+  description: Fall on same level due to ice and snow, initial encounter
+- id: t_W00_0XXD
+  type: terminal
+  code: W00.0XXD
+  description: Fall on same level due to ice and snow, subsequent encounter
+- id: t_W00_0XXS
+  type: terminal
+  code: W00.0XXS
+  description: Fall on same level due to ice and snow, sequela
+- id: t_W00_1XXA
+  type: terminal
+  code: W00.1XXA
+  description: Fall from stairs and steps due to ice and snow, initial encounter
+- id: t_W00_1XXD
+  type: terminal
+  code: W00.1XXD
+  description: Fall from stairs and steps due to ice and snow, subsequent encounter
+- id: t_W00_1XXS
+  type: terminal
+  code: W00.1XXS
+  description: Fall from stairs and steps due to ice and snow, sequela
+- id: t_W00_2XXA
+  type: terminal
+  code: W00.2XXA
+  description: Other fall from one level to another due to ice and snow, initial encounter
+- id: t_W00_2XXD
+  type: terminal
+  code: W00.2XXD
+  description: Other fall from one level to another due to ice and snow, subsequent encounter
+- id: t_W00_2XXS
+  type: terminal
+  code: W00.2XXS
+  description: Other fall from one level to another due to ice and snow, sequela
+- id: t_W00_9XXA
+  type: terminal
+  code: W00.9XXA
+  description: Unspecified fall due to ice and snow, initial encounter
+- id: t_W00_9XXD
+  type: terminal
+  code: W00.9XXD
+  description: Unspecified fall due to ice and snow, subsequent encounter
+- id: t_W00_9XXS
+  type: terminal
+  code: W00.9XXS
+  description: Unspecified fall due to ice and snow, sequela

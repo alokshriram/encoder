@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F51
+  title: Sleep disorders not due to a substance or known physiological condition
+  description: Guided coding for sleep disorders not due to a substance or known physiological condition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F51
+nodes:
+- id: q_F51
+  type: question
+  question: 'Select the specific type of sleep disorders not due to a substance or known physiological condition:'
+  answers:
+  - text: Insomnia not due to a substance or known physiological condition
+    code: insomnia_not_due_to_a_substanc
+    next: q_F51_0
+  - text: Hypersomnia not due to a substance or known physiological condition
+    code: hypersomnia_not_due_to_a_subst
+    next: q_F51_1
+  - text: Sleepwalking [somnambulism]
+    code: sleepwalking_somnambulism
+    next: t_F51_3
+  - text: terrors [night terrors]
+    code: terrors_night_terrors
+    next: t_F51_4
+  - text: Nightmare disorder
+    code: nightmare_disorder
+    next: t_F51_5
+  - text: Other sleep disorders not due to a substance or known physiological condition
+    code: other_sleep_disorders_not_due_
+    next: t_F51_8
+  - text: disorder not due to a substance or known physiological condition, unspecified
+    code: disorder_not_due_to_a_substanc
+    next: t_F51_9
+- id: q_F51_0
+  type: question
+  question: 'Select the specific type of insomnia not due to a substance or known physiological condition:'
+  answers:
+  - text: Primary insomnia
+    code: primary_insomnia
+    next: t_F51_01
+  - text: Adjustment insomnia
+    code: adjustment_insomnia
+    next: t_F51_02
+  - text: Paradoxical insomnia
+    code: paradoxical_insomnia
+    next: t_F51_03
+  - text: Psychophysiologic insomnia
+    code: psychophysiologic_insomnia
+    next: t_F51_04
+  - text: due to other mental disorder
+    code: due_to_other_mental_disorder
+    next: t_F51_05
+  - text: Other insomnia not due to a substance or known physiological condition
+    code: other_insomnia_not_due_to_a_su
+    next: t_F51_09
+- id: q_F51_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary hypersomnia
+    code: primary_hypersomnia
+    next: t_F51_11
+  - text: Insufficient sleep syndrome
+    code: insufficient_sleep_syndrome
+    next: t_F51_12
+  - text: due to other mental disorder
+    code: due_to_other_mental_disorder
+    next: t_F51_13
+  - text: Other hypersomnia not due to a substance or known physiological condition
+    code: other_hypersomnia_not_due_to_a
+    next: t_F51_19
+- id: t_F51_01
+  type: terminal
+  code: F51.01
+  description: Primary insomnia
+- id: t_F51_02
+  type: terminal
+  code: F51.02
+  description: Adjustment insomnia
+- id: t_F51_03
+  type: terminal
+  code: F51.03
+  description: Paradoxical insomnia
+- id: t_F51_04
+  type: terminal
+  code: F51.04
+  description: Psychophysiologic insomnia
+- id: t_F51_05
+  type: terminal
+  code: F51.05
+  description: Insomnia due to other mental disorder
+- id: t_F51_09
+  type: terminal
+  code: F51.09
+  description: Other insomnia not due to a substance or known physiological condition
+- id: t_F51_11
+  type: terminal
+  code: F51.11
+  description: Primary hypersomnia
+- id: t_F51_12
+  type: terminal
+  code: F51.12
+  description: Insufficient sleep syndrome
+- id: t_F51_13
+  type: terminal
+  code: F51.13
+  description: Hypersomnia due to other mental disorder
+- id: t_F51_19
+  type: terminal
+  code: F51.19
+  description: Other hypersomnia not due to a substance or known physiological condition
+- id: t_F51_3
+  type: terminal
+  code: F51.3
+  description: Sleepwalking [somnambulism]
+- id: t_F51_4
+  type: terminal
+  code: F51.4
+  description: Sleep terrors [night terrors]
+- id: t_F51_5
+  type: terminal
+  code: F51.5
+  description: Nightmare disorder
+- id: t_F51_8
+  type: terminal
+  code: F51.8
+  description: Other sleep disorders not due to a substance or known physiological condition
+- id: t_F51_9
+  type: terminal
+  code: F51.9
+  description: Sleep disorder not due to a substance or known physiological condition, unspecified

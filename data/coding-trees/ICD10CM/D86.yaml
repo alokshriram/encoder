@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D86
+  title: Sarcoidosis
+  description: Guided coding for sarcoidosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D86
+nodes:
+- id: q_D86
+  type: question
+  question: 'Select the specific type of sarcoidosis:'
+  answers:
+  - text: of lung
+    code: of_lung
+    next: t_D86_0
+  - text: of lymph nodes
+    code: of_lymph_nodes
+    next: t_D86_1
+  - text: of lung with sarcoidosis of lymph nodes
+    code: of_lung_with_sarcoidosis_of_ly
+    next: t_D86_2
+  - text: of skin
+    code: of_skin
+    next: t_D86_3
+  - text: of other sites
+    code: of_other_sites
+    next: q_D86_8
+  - text: unspecified
+    code: unspecified
+    next: t_D86_9
+- id: q_D86_8
+  type: question
+  question: 'Select the specific type of sarcoidosis of other sites:'
+  answers:
+  - text: Sarcoid meningitis
+    code: sarcoid_meningitis
+    next: t_D86_81
+  - text: Multiple cranial nerve palsies in sarcoidosis
+    code: multiple_cranial_nerve_palsies
+    next: t_D86_82
+  - text: Sarcoid iridocyclitis
+    code: sarcoid_iridocyclitis
+    next: t_D86_83
+  - text: Sarcoid pyelonephritis
+    code: sarcoid_pyelonephritis
+    next: t_D86_84
+  - text: Sarcoid myocarditis
+    code: sarcoid_myocarditis
+    next: t_D86_85
+  - text: Sarcoid arthropathy
+    code: sarcoid_arthropathy
+    next: t_D86_86
+  - text: Sarcoid myositis
+    code: sarcoid_myositis
+    next: t_D86_87
+  - text: Sarcoidosis of other sites
+    code: sarcoidosis_of_other_sites
+    next: t_D86_89
+- id: t_D86_0
+  type: terminal
+  code: D86.0
+  description: Sarcoidosis of lung
+- id: t_D86_1
+  type: terminal
+  code: D86.1
+  description: Sarcoidosis of lymph nodes
+- id: t_D86_2
+  type: terminal
+  code: D86.2
+  description: Sarcoidosis of lung with sarcoidosis of lymph nodes
+- id: t_D86_3
+  type: terminal
+  code: D86.3
+  description: Sarcoidosis of skin
+- id: t_D86_81
+  type: terminal
+  code: D86.81
+  description: Sarcoid meningitis
+- id: t_D86_82
+  type: terminal
+  code: D86.82
+  description: Multiple cranial nerve palsies in sarcoidosis
+- id: t_D86_83
+  type: terminal
+  code: D86.83
+  description: Sarcoid iridocyclitis
+- id: t_D86_84
+  type: terminal
+  code: D86.84
+  description: Sarcoid pyelonephritis
+- id: t_D86_85
+  type: terminal
+  code: D86.85
+  description: Sarcoid myocarditis
+- id: t_D86_86
+  type: terminal
+  code: D86.86
+  description: Sarcoid arthropathy
+- id: t_D86_87
+  type: terminal
+  code: D86.87
+  description: Sarcoid myositis
+- id: t_D86_89
+  type: terminal
+  code: D86.89
+  description: Sarcoidosis of other sites
+- id: t_D86_9
+  type: terminal
+  code: D86.9
+  description: Sarcoidosis, unspecified

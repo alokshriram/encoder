@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I22
+  title: Subsequent ST elevation (STEMI) and non-ST elevation (NSTEMI) myocardial infarction
+  description: Guided coding for subsequent st elevation (stemi) and non-st elevation (nstemi) myocardial infarction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I22
+nodes:
+- id: q_I22
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: myocardial infarction of anterior wall
+    code: myocardial_infarction_of_anter
+    next: t_I22_0
+  - text: myocardial infarction of inferior wall
+    code: myocardial_infarction_of_infer
+    next: t_I22_1
+  - text: non-ST elevation (NSTEMI) myocardial infarction
+    code: non_st_elevation_nstemi_myocar
+    next: t_I22_2
+  - text: myocardial infarction of other sites
+    code: myocardial_infarction_of_other
+    next: t_I22_8
+  - text: myocardial infarction of unspecified site
+    code: myocardial_infarction_of_unspe
+    next: t_I22_9
+- id: t_I22_0
+  type: terminal
+  code: I22.0
+  description: Subsequent ST elevation (STEMI) myocardial infarction of anterior wall
+- id: t_I22_1
+  type: terminal
+  code: I22.1
+  description: Subsequent ST elevation (STEMI) myocardial infarction of inferior wall
+- id: t_I22_2
+  type: terminal
+  code: I22.2
+  description: Subsequent non-ST elevation (NSTEMI) myocardial infarction
+- id: t_I22_8
+  type: terminal
+  code: I22.8
+  description: Subsequent ST elevation (STEMI) myocardial infarction of other sites
+- id: t_I22_9
+  type: terminal
+  code: I22.9
+  description: Subsequent ST elevation (STEMI) myocardial infarction of unspecified site

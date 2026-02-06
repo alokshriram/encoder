@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L01
+  title: Impetigo
+  description: Guided coding for impetigo
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L01
+nodes:
+- id: q_L01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Impetigo
+    code: impetigo
+    next: q_L01_0
+  - text: Impetiginization of other dermatoses
+    code: impetiginization_of_other_derm
+    next: t_L01_1
+- id: q_L01_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L01_00
+  - text: Non-bullous impetigo
+    code: non_bullous_impetigo
+    next: t_L01_01
+  - text: Bockhart's impetigo
+    code: bockhart_s_impetigo
+    next: t_L01_02
+  - text: Bullous impetigo
+    code: bullous_impetigo
+    next: t_L01_03
+  - text: Other impetigo
+    code: other_impetigo
+    next: t_L01_09
+- id: t_L01_00
+  type: terminal
+  code: L01.00
+  description: Impetigo, unspecified
+- id: t_L01_01
+  type: terminal
+  code: L01.01
+  description: Non-bullous impetigo
+- id: t_L01_02
+  type: terminal
+  code: L01.02
+  description: Bockhart's impetigo
+- id: t_L01_03
+  type: terminal
+  code: L01.03
+  description: Bullous impetigo
+- id: t_L01_09
+  type: terminal
+  code: L01.09
+  description: Other impetigo
+- id: t_L01_1
+  type: terminal
+  code: L01.1
+  description: Impetiginization of other dermatoses

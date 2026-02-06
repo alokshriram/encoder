@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D73
+  title: Diseases of spleen
+  description: Guided coding for diseases of spleen
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D73
+nodes:
+- id: q_D73
+  type: question
+  question: 'Select the specific type of diseases of spleen:'
+  answers:
+  - text: Hyposplenism
+    code: hyposplenism
+    next: t_D73_0
+  - text: Hypersplenism
+    code: hypersplenism
+    next: t_D73_1
+  - text: Chronic congestive splenomegaly
+    code: chronic_congestive_splenomegal
+    next: t_D73_2
+  - text: Abscess of spleen
+    code: abscess_of_spleen
+    next: t_D73_3
+  - text: Cyst of spleen
+    code: cyst_of_spleen
+    next: t_D73_4
+  - text: Infarction of spleen
+    code: infarction_of_spleen
+    next: t_D73_5
+  - text: Other diseases of spleen
+    code: other_diseases_of_spleen
+    next: q_D73_8
+  - text: Disease of spleen, unspecified
+    code: disease_of_spleen_unspecified
+    next: t_D73_9
+- id: q_D73_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neutropenic splenomegaly
+    code: neutropenic_splenomegaly
+    next: t_D73_81
+  - text: Other diseases of spleen
+    code: other_diseases_of_spleen
+    next: t_D73_89
+- id: t_D73_0
+  type: terminal
+  code: D73.0
+  description: Hyposplenism
+- id: t_D73_1
+  type: terminal
+  code: D73.1
+  description: Hypersplenism
+- id: t_D73_2
+  type: terminal
+  code: D73.2
+  description: Chronic congestive splenomegaly
+- id: t_D73_3
+  type: terminal
+  code: D73.3
+  description: Abscess of spleen
+- id: t_D73_4
+  type: terminal
+  code: D73.4
+  description: Cyst of spleen
+- id: t_D73_5
+  type: terminal
+  code: D73.5
+  description: Infarction of spleen
+- id: t_D73_81
+  type: terminal
+  code: D73.81
+  description: Neutropenic splenomegaly
+- id: t_D73_89
+  type: terminal
+  code: D73.89
+  description: Other diseases of spleen
+- id: t_D73_9
+  type: terminal
+  code: D73.9
+  description: Disease of spleen, unspecified

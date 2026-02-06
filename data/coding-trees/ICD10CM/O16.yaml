@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O16
+  title: Unspecified maternal hypertension
+  description: Guided coding for unspecified maternal hypertension
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O16
+nodes:
+- id: q_O16
+  type: question
+  question: 'Select the specific type of unspecified maternal hypertension:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O16_1
+  - text: second trimester
+    code: second_trimester
+    next: t_O16_2
+  - text: third trimester
+    code: third_trimester
+    next: t_O16_3
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O16_4
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O16_5
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O16_9
+- id: t_O16_1
+  type: terminal
+  code: O16.1
+  description: Unspecified maternal hypertension, first trimester
+- id: t_O16_2
+  type: terminal
+  code: O16.2
+  description: Unspecified maternal hypertension, second trimester
+- id: t_O16_3
+  type: terminal
+  code: O16.3
+  description: Unspecified maternal hypertension, third trimester
+- id: t_O16_4
+  type: terminal
+  code: O16.4
+  description: Unspecified maternal hypertension, complicating childbirth
+- id: t_O16_5
+  type: terminal
+  code: O16.5
+  description: Unspecified maternal hypertension, complicating the puerperium
+- id: t_O16_9
+  type: terminal
+  code: O16.9
+  description: Unspecified maternal hypertension, unspecified trimester

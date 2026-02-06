@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W38
+  title: Explosion and rupture of other specified pressurized devices
+  description: Guided coding for explosion and rupture of other specified pressurized devices
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W38
+nodes:
+- id: q_W38
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W38_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W38_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W38_XXXS
+- id: t_W38_XXXA
+  type: terminal
+  code: W38.XXXA
+  description: Explosion and rupture of other specified pressurized devices, initial encounter
+- id: t_W38_XXXD
+  type: terminal
+  code: W38.XXXD
+  description: Explosion and rupture of other specified pressurized devices, subsequent encounter
+- id: t_W38_XXXS
+  type: terminal
+  code: W38.XXXS
+  description: Explosion and rupture of other specified pressurized devices, sequela

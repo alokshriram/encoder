@@ -1,0 +1,72 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R76
+  title: Other abnormal immunological findings in serum
+  description: Guided coding for other abnormal immunological findings in serum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R76
+nodes:
+- id: q_R76
+  type: question
+  question: 'Select the specific type of other abnormal immunological findings in serum:'
+  answers:
+  - text: Raised antibody titer
+    code: raised_antibody_titer
+    next: t_R76_0
+  - text: Nonspecific reaction to test for tuberculosis
+    code: nonspecific_reaction_to_test_f
+    next: q_R76_1
+  - text: specified abnormal immunological findings in serum
+    code: specified_abnormal_immunologic
+    next: q_R76_8
+  - text: Abnormal immunological finding in serum, unspecified
+    code: abnormal_immunological_finding
+    next: t_R76_9
+- id: q_R76_1
+  type: question
+  question: 'Select the specific type of nonspecific reaction to test for tuberculosis:'
+  answers:
+  - text: tuberculin skin test without active tuberculosis
+    code: tuberculin_skin_test_without_a
+    next: t_R76_11
+  - text: cell mediated immunity measurement of gamma interferon antigen response without active tuberculosis
+    code: cell_mediated_immunity_measure
+    next: t_R76_12
+- id: q_R76_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abnormal rheumatoid factor and anti-citrullinated protein antibody without rheumatoid arthritis
+    code: abnormal_rheumatoid_factor_and
+    next: t_R76_81
+  - text: Other specified abnormal immunological findings in serum
+    code: other_specified_abnormal_immun
+    next: t_R76_89
+- id: t_R76_0
+  type: terminal
+  code: R76.0
+  description: Raised antibody titer
+- id: t_R76_11
+  type: terminal
+  code: R76.11
+  description: Nonspecific reaction to tuberculin skin test without active tuberculosis
+- id: t_R76_12
+  type: terminal
+  code: R76.12
+  description: Nonspecific reaction to cell mediated immunity measurement of gamma interferon antigen response without active
+    tuberculosis
+- id: t_R76_81
+  type: terminal
+  code: R76.81
+  description: Abnormal rheumatoid factor and anti-citrullinated protein antibody without rheumatoid arthritis
+- id: t_R76_89
+  type: terminal
+  code: R76.89
+  description: Other specified abnormal immunological findings in serum
+- id: t_R76_9
+  type: terminal
+  code: R76.9
+  description: Abnormal immunological finding in serum, unspecified

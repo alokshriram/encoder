@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K41
+  title: Femoral hernia
+  description: Guided coding for femoral hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K41
+nodes:
+- id: q_K41
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Bilateral femoral hernia, with obstruction, without gangrene
+    code: bilateral_femoral_hernia_with_
+    next: q_K41_0
+  - text: Bilateral femoral hernia, with gangrene
+    code: bilateral_femoral_hernia_with__2
+    next: q_K41_1
+  - text: Bilateral femoral hernia, without obstruction or gangrene
+    code: bilateral_femoral_hernia_witho
+    next: q_K41_2
+  - text: Unilateral femoral hernia, with obstruction, without gangrene
+    code: unilateral_femoral_hernia_with
+    next: q_K41_3
+  - text: Unilateral femoral hernia, with gangrene
+    code: unilateral_femoral_hernia_with_2
+    next: q_K41_4
+  - text: Unilateral femoral hernia, without obstruction or gangrene
+    code: unilateral_femoral_hernia_with_3
+    next: q_K41_9
+- id: q_K41_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_00
+  - text: recurrent
+    code: recurrent
+    next: t_K41_01
+- id: q_K41_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_10
+  - text: recurrent
+    code: recurrent
+    next: t_K41_11
+- id: q_K41_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_20
+  - text: recurrent
+    code: recurrent
+    next: t_K41_21
+- id: q_K41_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_30
+  - text: recurrent
+    code: recurrent
+    next: t_K41_31
+- id: q_K41_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_40
+  - text: recurrent
+    code: recurrent
+    next: t_K41_41
+- id: q_K41_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_K41_90
+  - text: recurrent
+    code: recurrent
+    next: t_K41_91
+- id: t_K41_00
+  type: terminal
+  code: K41.00
+  description: Bilateral femoral hernia, with obstruction, without gangrene, not specified as recurrent
+- id: t_K41_01
+  type: terminal
+  code: K41.01
+  description: Bilateral femoral hernia, with obstruction, without gangrene, recurrent
+- id: t_K41_10
+  type: terminal
+  code: K41.10
+  description: Bilateral femoral hernia, with gangrene, not specified as recurrent
+- id: t_K41_11
+  type: terminal
+  code: K41.11
+  description: Bilateral femoral hernia, with gangrene, recurrent
+- id: t_K41_20
+  type: terminal
+  code: K41.20
+  description: Bilateral femoral hernia, without obstruction or gangrene, not specified as recurrent
+- id: t_K41_21
+  type: terminal
+  code: K41.21
+  description: Bilateral femoral hernia, without obstruction or gangrene, recurrent
+- id: t_K41_30
+  type: terminal
+  code: K41.30
+  description: Unilateral femoral hernia, with obstruction, without gangrene, not specified as recurrent
+- id: t_K41_31
+  type: terminal
+  code: K41.31
+  description: Unilateral femoral hernia, with obstruction, without gangrene, recurrent
+- id: t_K41_40
+  type: terminal
+  code: K41.40
+  description: Unilateral femoral hernia, with gangrene, not specified as recurrent
+- id: t_K41_41
+  type: terminal
+  code: K41.41
+  description: Unilateral femoral hernia, with gangrene, recurrent
+- id: t_K41_90
+  type: terminal
+  code: K41.90
+  description: Unilateral femoral hernia, without obstruction or gangrene, not specified as recurrent
+- id: t_K41_91
+  type: terminal
+  code: K41.91
+  description: Unilateral femoral hernia, without obstruction or gangrene, recurrent

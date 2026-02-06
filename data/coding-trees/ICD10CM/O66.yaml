@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O66
+  title: Other obstructed labor
+  description: Guided coding for other obstructed labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O66
+nodes:
+- id: q_O66
+  type: question
+  question: 'Select the specific type of other obstructed labor:'
+  answers:
+  - text: Obstructed labor due to shoulder dystocia
+    code: obstructed_labor_due_to_should
+    next: t_O66_0
+  - text: Obstructed labor due to locked twins
+    code: obstructed_labor_due_to_locked
+    next: t_O66_1
+  - text: Obstructed labor due to unusually large fetus
+    code: obstructed_labor_due_to_unusua
+    next: t_O66_2
+  - text: Obstructed labor due to other abnormalities of fetus
+    code: obstructed_labor_due_to_other_
+    next: t_O66_3
+  - text: Failed trial of labor
+    code: failed_trial_of_labor
+    next: q_O66_4
+  - text: Attempted application of vacuum extractor and forceps
+    code: attempted_application_of_vacuu
+    next: t_O66_5
+  - text: Obstructed labor due to other multiple fetuses
+    code: obstructed_labor_due_to_other__2
+    next: t_O66_6
+  - text: specified obstructed labor
+    code: specified_obstructed_labor
+    next: t_O66_8
+  - text: Obstructed labor, unspecified
+    code: obstructed_labor_unspecified
+    next: t_O66_9
+- id: q_O66_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_O66_40
+  - text: attempted vaginal birth after previous cesarean delivery
+    code: attempted_vaginal_birth_after_
+    next: t_O66_41
+- id: t_O66_0
+  type: terminal
+  code: O66.0
+  description: Obstructed labor due to shoulder dystocia
+- id: t_O66_1
+  type: terminal
+  code: O66.1
+  description: Obstructed labor due to locked twins
+- id: t_O66_2
+  type: terminal
+  code: O66.2
+  description: Obstructed labor due to unusually large fetus
+- id: t_O66_3
+  type: terminal
+  code: O66.3
+  description: Obstructed labor due to other abnormalities of fetus
+- id: t_O66_40
+  type: terminal
+  code: O66.40
+  description: Failed trial of labor, unspecified
+- id: t_O66_41
+  type: terminal
+  code: O66.41
+  description: Failed attempted vaginal birth after previous cesarean delivery
+- id: t_O66_5
+  type: terminal
+  code: O66.5
+  description: Attempted application of vacuum extractor and forceps
+- id: t_O66_6
+  type: terminal
+  code: O66.6
+  description: Obstructed labor due to other multiple fetuses
+- id: t_O66_8
+  type: terminal
+  code: O66.8
+  description: Other specified obstructed labor
+- id: t_O66_9
+  type: terminal
+  code: O66.9
+  description: Obstructed labor, unspecified

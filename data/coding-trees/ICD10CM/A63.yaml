@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A63
+  title: Other predominantly sexually transmitted diseases, not elsewhere classified
+  description: Guided coding for other predominantly sexually transmitted diseases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A63
+nodes:
+- id: q_A63
+  type: question
+  question: 'Select the specific type of other predominantly sexually transmitted diseases, not elsewhere classified:'
+  answers:
+  - text: Anogenital (venereal) warts
+    code: anogenital_venereal_warts
+    next: t_A63_0
+  - text: specified predominantly sexually transmitted diseases
+    code: specified_predominantly_sexual
+    next: t_A63_8
+- id: t_A63_0
+  type: terminal
+  code: A63.0
+  description: Anogenital (venereal) warts
+- id: t_A63_8
+  type: terminal
+  code: A63.8
+  description: Other specified predominantly sexually transmitted diseases

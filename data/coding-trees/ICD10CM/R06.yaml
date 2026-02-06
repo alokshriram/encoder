@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R06
+  title: Abnormalities of breathing
+  description: Guided coding for abnormalities of breathing
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R06
+nodes:
+- id: q_R06
+  type: question
+  question: 'Select the specific type of abnormalities of breathing:'
+  answers:
+  - text: Dyspnea
+    code: dyspnea
+    next: q_R06_0
+  - text: Stridor
+    code: stridor
+    next: t_R06_1
+  - text: Wheezing
+    code: wheezing
+    next: t_R06_2
+  - text: Periodic breathing
+    code: periodic_breathing
+    next: t_R06_3
+  - text: Hyperventilation
+    code: hyperventilation
+    next: t_R06_4
+  - text: Mouth breathing
+    code: mouth_breathing
+    next: t_R06_5
+  - text: Hiccough
+    code: hiccough
+    next: t_R06_6
+  - text: Sneezing
+    code: sneezing
+    next: t_R06_7
+  - text: Other abnormalities of breathing
+    code: other_abnormalities_of_breathi
+    next: q_R06_8
+  - text: Unspecified abnormalities of breathing
+    code: unspecified_abnormalities_of_b
+    next: t_R06_9
+- id: q_R06_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_R06_00
+  - text: Orthopnea
+    code: orthopnea
+    next: t_R06_01
+  - text: Shortness of breath
+    code: shortness_of_breath
+    next: t_R06_02
+  - text: Acute respiratory distress
+    code: acute_respiratory_distress
+    next: t_R06_03
+  - text: Other forms of dyspnea
+    code: other_forms_of_dyspnea
+    next: t_R06_09
+- id: q_R06_8
+  type: question
+  question: 'Select the specific type of other abnormalities of breathing:'
+  answers:
+  - text: Apnea, not elsewhere classified
+    code: apnea_not_elsewhere_classified
+    next: t_R06_81
+  - text: Tachypnea, not elsewhere classified
+    code: tachypnea_not_elsewhere_classi
+    next: t_R06_82
+  - text: Snoring
+    code: snoring
+    next: t_R06_83
+  - text: Other abnormalities of breathing
+    code: other_abnormalities_of_breathi
+    next: t_R06_89
+- id: t_R06_00
+  type: terminal
+  code: R06.00
+  description: Dyspnea, unspecified
+- id: t_R06_01
+  type: terminal
+  code: R06.01
+  description: Orthopnea
+- id: t_R06_02
+  type: terminal
+  code: R06.02
+  description: Shortness of breath
+- id: t_R06_03
+  type: terminal
+  code: R06.03
+  description: Acute respiratory distress
+- id: t_R06_09
+  type: terminal
+  code: R06.09
+  description: Other forms of dyspnea
+- id: t_R06_1
+  type: terminal
+  code: R06.1
+  description: Stridor
+- id: t_R06_2
+  type: terminal
+  code: R06.2
+  description: Wheezing
+- id: t_R06_3
+  type: terminal
+  code: R06.3
+  description: Periodic breathing
+- id: t_R06_4
+  type: terminal
+  code: R06.4
+  description: Hyperventilation
+- id: t_R06_5
+  type: terminal
+  code: R06.5
+  description: Mouth breathing
+- id: t_R06_6
+  type: terminal
+  code: R06.6
+  description: Hiccough
+- id: t_R06_7
+  type: terminal
+  code: R06.7
+  description: Sneezing
+- id: t_R06_81
+  type: terminal
+  code: R06.81
+  description: Apnea, not elsewhere classified
+- id: t_R06_82
+  type: terminal
+  code: R06.82
+  description: Tachypnea, not elsewhere classified
+- id: t_R06_83
+  type: terminal
+  code: R06.83
+  description: Snoring
+- id: t_R06_89
+  type: terminal
+  code: R06.89
+  description: Other abnormalities of breathing
+- id: t_R06_9
+  type: terminal
+  code: R06.9
+  description: Unspecified abnormalities of breathing

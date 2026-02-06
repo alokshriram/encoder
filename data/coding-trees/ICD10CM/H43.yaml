@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H43
+  title: Disorders of vitreous body
+  description: Guided coding for disorders of vitreous body
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H43
+nodes:
+- id: q_H43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vitreous prolapse
+    code: vitreous_prolapse
+    next: q_H43_0
+  - text: Vitreous hemorrhage
+    code: vitreous_hemorrhage
+    next: q_H43_1
+  - text: Crystalline deposits in vitreous body
+    code: crystalline_deposits_in_vitreo
+    next: q_H43_2
+  - text: Other vitreous opacities
+    code: other_vitreous_opacities
+    next: q_H43_3
+  - text: Other disorders of vitreous body
+    code: other_disorders_of_vitreous_bo
+    next: q_H43_8
+  - text: Unspecified disorder of vitreous body
+    code: unspecified_disorder_of_vitreo
+    next: t_H43_9
+- id: q_H43_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_00
+  - text: right eye
+    code: right_eye
+    next: t_H43_01
+  - text: left eye
+    code: left_eye
+    next: t_H43_02
+  - text: bilateral
+    code: bilateral
+    next: t_H43_03
+- id: q_H43_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_10
+  - text: right eye
+    code: right_eye
+    next: t_H43_11
+  - text: left eye
+    code: left_eye
+    next: t_H43_12
+  - text: bilateral
+    code: bilateral
+    next: t_H43_13
+- id: q_H43_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_20
+  - text: right eye
+    code: right_eye
+    next: t_H43_21
+  - text: left eye
+    code: left_eye
+    next: t_H43_22
+  - text: bilateral
+    code: bilateral
+    next: t_H43_23
+- id: q_H43_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H43_311
+  - text: left eye
+    code: left_eye
+    next: t_H43_312
+  - text: bilateral
+    code: bilateral
+    next: t_H43_313
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_319
+- id: q_H43_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H43_391
+  - text: left eye
+    code: left_eye
+    next: t_H43_392
+  - text: bilateral
+    code: bilateral
+    next: t_H43_393
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_399
+- id: q_H43_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vitreous membranes and strands
+    code: vitreous_membranes_and_strands
+    next: q_H43_31
+  - text: Other vitreous opacities
+    code: other_vitreous_opacities
+    next: q_H43_39
+- id: q_H43_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H43_811
+  - text: left eye
+    code: left_eye
+    next: t_H43_812
+  - text: bilateral
+    code: bilateral
+    next: t_H43_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_819
+- id: q_H43_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H43_821
+  - text: left eye
+    code: left_eye
+    next: t_H43_822
+  - text: bilateral
+    code: bilateral
+    next: t_H43_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H43_829
+- id: q_H43_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vitreous degeneration
+    code: vitreous_degeneration
+    next: q_H43_81
+  - text: Vitreomacular adhesion
+    code: vitreomacular_adhesion
+    next: q_H43_82
+  - text: Other disorders of vitreous body
+    code: other_disorders_of_vitreous_bo
+    next: t_H43_89
+- id: t_H43_00
+  type: terminal
+  code: H43.00
+  description: Vitreous prolapse, unspecified eye
+- id: t_H43_01
+  type: terminal
+  code: H43.01
+  description: Vitreous prolapse, right eye
+- id: t_H43_02
+  type: terminal
+  code: H43.02
+  description: Vitreous prolapse, left eye
+- id: t_H43_03
+  type: terminal
+  code: H43.03
+  description: Vitreous prolapse, bilateral
+- id: t_H43_10
+  type: terminal
+  code: H43.10
+  description: Vitreous hemorrhage, unspecified eye
+- id: t_H43_11
+  type: terminal
+  code: H43.11
+  description: Vitreous hemorrhage, right eye
+- id: t_H43_12
+  type: terminal
+  code: H43.12
+  description: Vitreous hemorrhage, left eye
+- id: t_H43_13
+  type: terminal
+  code: H43.13
+  description: Vitreous hemorrhage, bilateral
+- id: t_H43_20
+  type: terminal
+  code: H43.20
+  description: Crystalline deposits in vitreous body, unspecified eye
+- id: t_H43_21
+  type: terminal
+  code: H43.21
+  description: Crystalline deposits in vitreous body, right eye
+- id: t_H43_22
+  type: terminal
+  code: H43.22
+  description: Crystalline deposits in vitreous body, left eye
+- id: t_H43_23
+  type: terminal
+  code: H43.23
+  description: Crystalline deposits in vitreous body, bilateral
+- id: t_H43_311
+  type: terminal
+  code: H43.311
+  description: Vitreous membranes and strands, right eye
+- id: t_H43_312
+  type: terminal
+  code: H43.312
+  description: Vitreous membranes and strands, left eye
+- id: t_H43_313
+  type: terminal
+  code: H43.313
+  description: Vitreous membranes and strands, bilateral
+- id: t_H43_319
+  type: terminal
+  code: H43.319
+  description: Vitreous membranes and strands, unspecified eye
+- id: t_H43_391
+  type: terminal
+  code: H43.391
+  description: Other vitreous opacities, right eye
+- id: t_H43_392
+  type: terminal
+  code: H43.392
+  description: Other vitreous opacities, left eye
+- id: t_H43_393
+  type: terminal
+  code: H43.393
+  description: Other vitreous opacities, bilateral
+- id: t_H43_399
+  type: terminal
+  code: H43.399
+  description: Other vitreous opacities, unspecified eye
+- id: t_H43_811
+  type: terminal
+  code: H43.811
+  description: Vitreous degeneration, right eye
+- id: t_H43_812
+  type: terminal
+  code: H43.812
+  description: Vitreous degeneration, left eye
+- id: t_H43_813
+  type: terminal
+  code: H43.813
+  description: Vitreous degeneration, bilateral
+- id: t_H43_819
+  type: terminal
+  code: H43.819
+  description: Vitreous degeneration, unspecified eye
+- id: t_H43_821
+  type: terminal
+  code: H43.821
+  description: Vitreomacular adhesion, right eye
+- id: t_H43_822
+  type: terminal
+  code: H43.822
+  description: Vitreomacular adhesion, left eye
+- id: t_H43_823
+  type: terminal
+  code: H43.823
+  description: Vitreomacular adhesion, bilateral
+- id: t_H43_829
+  type: terminal
+  code: H43.829
+  description: Vitreomacular adhesion, unspecified eye
+- id: t_H43_89
+  type: terminal
+  code: H43.89
+  description: Other disorders of vitreous body
+- id: t_H43_9
+  type: terminal
+  code: H43.9
+  description: Unspecified disorder of vitreous body

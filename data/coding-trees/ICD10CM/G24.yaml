@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G24
+  title: Dystonia
+  description: Guided coding for dystonia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G24
+nodes:
+- id: q_G24
+  type: question
+  question: 'Select the specific type of dystonia:'
+  answers:
+  - text: Drug induced dystonia
+    code: drug_induced_dystonia
+    next: q_G24_0
+  - text: Genetic torsion dystonia
+    code: genetic_torsion_dystonia
+    next: t_G24_1
+  - text: Idiopathic nonfamilial dystonia
+    code: idiopathic_nonfamilial_dystoni
+    next: t_G24_2
+  - text: Spasmodic torticollis
+    code: spasmodic_torticollis
+    next: t_G24_3
+  - text: Idiopathic orofacial dystonia
+    code: idiopathic_orofacial_dystonia
+    next: t_G24_4
+  - text: Blepharospasm
+    code: blepharospasm
+    next: t_G24_5
+  - text: Other dystonia
+    code: other_dystonia
+    next: t_G24_8
+  - text: unspecified
+    code: unspecified
+    next: t_G24_9
+- id: q_G24_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: subacute dyskinesia
+    code: subacute_dyskinesia
+    next: t_G24_01
+  - text: acute dystonia
+    code: acute_dystonia
+    next: t_G24_02
+  - text: Other drug induced dystonia
+    code: other_drug_induced_dystonia
+    next: t_G24_09
+- id: t_G24_01
+  type: terminal
+  code: G24.01
+  description: Drug induced subacute dyskinesia
+- id: t_G24_02
+  type: terminal
+  code: G24.02
+  description: Drug induced acute dystonia
+- id: t_G24_09
+  type: terminal
+  code: G24.09
+  description: Other drug induced dystonia
+- id: t_G24_1
+  type: terminal
+  code: G24.1
+  description: Genetic torsion dystonia
+- id: t_G24_2
+  type: terminal
+  code: G24.2
+  description: Idiopathic nonfamilial dystonia
+- id: t_G24_3
+  type: terminal
+  code: G24.3
+  description: Spasmodic torticollis
+- id: t_G24_4
+  type: terminal
+  code: G24.4
+  description: Idiopathic orofacial dystonia
+- id: t_G24_5
+  type: terminal
+  code: G24.5
+  description: Blepharospasm
+- id: t_G24_8
+  type: terminal
+  code: G24.8
+  description: Other dystonia
+- id: t_G24_9
+  type: terminal
+  code: G24.9
+  description: Dystonia, unspecified

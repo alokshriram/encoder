@@ -1,0 +1,54 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y73
+  title: Gastroenterology and urology devices associated with adverse incidents
+  description: Guided coding for gastroenterology and urology devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y73
+nodes:
+- id: q_Y73
+  type: question
+  question: 'Select the specific type of gastroenterology and urology devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring gastroenterology and urology devices associated with adverse incidents
+    code: diagnostic_and_monitoring_gast
+    next: t_Y73_0
+  - text: Therapeutic (nonsurgical) and rehabilitative gastroenterology and urology devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y73_1
+  - text: Prosthetic and other implants, materials and accessory gastroenterology and urology devices associated with adverse
+      incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y73_2
+  - text: Surgical instruments, materials and gastroenterology and urology devices (including sutures) associated with adverse
+      incidents
+    code: surgical_instruments_materials
+    next: t_Y73_3
+  - text: Miscellaneous gastroenterology and urology devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_gastroenterology
+    next: t_Y73_8
+- id: t_Y73_0
+  type: terminal
+  code: Y73.0
+  description: Diagnostic and monitoring gastroenterology and urology devices associated with adverse incidents
+- id: t_Y73_1
+  type: terminal
+  code: Y73.1
+  description: Therapeutic (nonsurgical) and rehabilitative gastroenterology and urology devices associated with adverse incidents
+- id: t_Y73_2
+  type: terminal
+  code: Y73.2
+  description: Prosthetic and other implants, materials and accessory gastroenterology and urology devices associated with
+    adverse incidents
+- id: t_Y73_3
+  type: terminal
+  code: Y73.3
+  description: Surgical instruments, materials and gastroenterology and urology devices (including sutures) associated with
+    adverse incidents
+- id: t_Y73_8
+  type: terminal
+  code: Y73.8
+  description: Miscellaneous gastroenterology and urology devices associated with adverse incidents, not elsewhere classified

@@ -1,0 +1,391 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N99
+  title: Intraoperative and postprocedural complications and disorders of genitourinary system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of genitourinary system, not
+    elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N99
+nodes:
+- id: q_N99
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of genitourinary system,
+    not elsewhere classified:'
+  answers:
+  - text: Postprocedural (acute) (chronic) kidney failure
+    code: postprocedural_acute_chronic_k
+    next: t_N99_0
+  - text: Postprocedural urethral stricture
+    code: postprocedural_urethral_strict
+    next: q_N99_1
+  - text: Postprocedural adhesions of vagina
+    code: postprocedural_adhesions_of_va
+    next: t_N99_2
+  - text: Prolapse of vaginal vault after hysterectomy
+    code: prolapse_of_vaginal_vault_afte
+    next: t_N99_3
+  - text: Postprocedural pelvic peritoneal adhesions
+    code: postprocedural_pelvic_peritone
+    next: t_N99_4
+  - text: Complications of stoma of urinary tract
+    code: complications_of_stoma_of_urin
+    next: q_N99_5
+  - text: hemorrhage and hematoma of a genitourinary system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_a_g
+    next: q_N99_6
+  - text: Accidental puncture and laceration of a genitourinary system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_N99_7
+  - text: Other intraoperative and postprocedural complications and disorders of genitourinary system
+    code: other_intraoperative_and_postp
+    next: q_N99_8
+- id: q_N99_11
+  type: question
+  question: 'Select the specific type of postprocedural urethral stricture, male:'
+  answers:
+  - text: meatal
+    code: meatal
+    next: t_N99_110
+  - text: bulbous urethral stricture, male
+    code: bulbous_urethral_stricture_mal
+    next: t_N99_111
+  - text: membranous urethral stricture, male
+    code: membranous_urethral_stricture_
+    next: t_N99_112
+  - text: anterior bulbous urethral stricture, male
+    code: anterior_bulbous_urethral_stri
+    next: t_N99_113
+  - text: unspecified
+    code: unspecified
+    next: t_N99_114
+  - text: fossa navicularis urethral stricture
+    code: fossa_navicularis_urethral_str
+    next: t_N99_115
+  - text: overlapping sites
+    code: overlapping_sites
+    next: t_N99_116
+- id: q_N99_1
+  type: question
+  question: 'Select the specific type of postprocedural urethral stricture:'
+  answers:
+  - text: male
+    code: male
+    next: q_N99_11
+  - text: female
+    code: female
+    next: t_N99_12
+- id: q_N99_51
+  type: question
+  question: 'Select the specific type of complication of cystostomy:'
+  answers:
+  - text: Cystostomy hemorrhage
+    code: cystostomy_hemorrhage
+    next: t_N99_510
+  - text: Cystostomy infection
+    code: cystostomy_infection
+    next: t_N99_511
+  - text: Cystostomy malfunction
+    code: cystostomy_malfunction
+    next: t_N99_512
+  - text: Other cystostomy complication
+    code: other_cystostomy_complication
+    next: t_N99_518
+- id: q_N99_52
+  type: question
+  question: 'Select the specific type of complication of incontinent external stoma of urinary tract:'
+  answers:
+  - text: Hemorrhage of incontinent external stoma of urinary tract
+    code: hemorrhage_of_incontinent_exte
+    next: t_N99_520
+  - text: Infection of incontinent external stoma of urinary tract
+    code: infection_of_incontinent_exter
+    next: t_N99_521
+  - text: Malfunction of incontinent external stoma of urinary tract
+    code: malfunction_of_incontinent_ext
+    next: t_N99_522
+  - text: Herniation of incontinent stoma of urinary tract
+    code: herniation_of_incontinent_stom
+    next: t_N99_523
+  - text: Stenosis of incontinent stoma of urinary tract
+    code: stenosis_of_incontinent_stoma_
+    next: t_N99_524
+  - text: Other complication of incontinent external stoma of urinary tract
+    code: other_complication_of_incontin
+    next: t_N99_528
+- id: q_N99_53
+  type: question
+  question: 'Select the specific type of complication of continent stoma of urinary tract:'
+  answers:
+  - text: Hemorrhage of continent stoma of urinary tract
+    code: hemorrhage_of_continent_stoma_
+    next: t_N99_530
+  - text: Infection of continent stoma of urinary tract
+    code: infection_of_continent_stoma_o
+    next: t_N99_531
+  - text: Malfunction of continent stoma of urinary tract
+    code: malfunction_of_continent_stoma
+    next: t_N99_532
+  - text: Herniation of continent stoma of urinary tract
+    code: herniation_of_continent_stoma_
+    next: t_N99_533
+  - text: Stenosis of continent stoma of urinary tract
+    code: stenosis_of_continent_stoma_of
+    next: t_N99_534
+  - text: Other complication of continent stoma of urinary tract
+    code: other_complication_of_continen
+    next: t_N99_538
+- id: q_N99_5
+  type: question
+  question: 'Select the specific type of complications of stoma of urinary tract:'
+  answers:
+  - text: Complication of cystostomy
+    code: complication_of_cystostomy
+    next: q_N99_51
+  - text: Complication of incontinent external stoma of urinary tract
+    code: complication_of_incontinent_ex
+    next: q_N99_52
+  - text: Complication of continent stoma of urinary tract
+    code: complication_of_continent_stom
+    next: q_N99_53
+- id: q_N99_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: genitourinary system procedure
+    code: genitourinary_system_procedure
+    next: t_N99_61
+  - text: other procedure
+    code: other_procedure
+    next: t_N99_62
+- id: q_N99_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: genitourinary system procedure
+    code: genitourinary_system_procedure
+    next: t_N99_71
+  - text: other procedure
+    code: other_procedure
+    next: t_N99_72
+- id: q_N99_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: genitourinary system procedure
+    code: genitourinary_system_procedure
+    next: t_N99_820
+  - text: other procedure
+    code: other_procedure
+    next: t_N99_821
+- id: q_N99_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of a genitourinary system organ or structure following a genitourinary system procedure
+    code: of_a_genitourinary_system_orga
+    next: t_N99_840
+  - text: of a genitourinary system organ or structure following other procedure
+    code: of_a_genitourinary_system_orga_2
+    next: t_N99_841
+  - text: seroma of a genitourinary system organ or structure following a genitourinary system procedure
+    code: seroma_of_a_genitourinary_syst
+    next: t_N99_842
+  - text: seroma of a genitourinary system organ or structure following other procedure
+    code: seroma_of_a_genitourinary_syst_2
+    next: t_N99_843
+- id: q_N99_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of genitourinary
+    system:'
+  answers:
+  - text: complications of genitourinary system
+    code: complications_of_genitourinary
+    next: t_N99_81
+  - text: Postprocedural hemorrhage of a genitourinary system organ or structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_N99_82
+  - text: Residual ovary syndrome
+    code: residual_ovary_syndrome
+    next: t_N99_83
+  - text: Postprocedural hematoma and seroma of a genitourinary system organ or structure following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_N99_84
+  - text: Post endometrial ablation syndrome
+    code: post_endometrial_ablation_synd
+    next: t_N99_85
+  - text: postprocedural complications and disorders of genitourinary system
+    code: postprocedural_complications_a
+    next: t_N99_89
+- id: t_N99_0
+  type: terminal
+  code: N99.0
+  description: Postprocedural (acute) (chronic) kidney failure
+- id: t_N99_110
+  type: terminal
+  code: N99.110
+  description: Postprocedural urethral stricture, male, meatal
+- id: t_N99_111
+  type: terminal
+  code: N99.111
+  description: Postprocedural bulbous urethral stricture, male
+- id: t_N99_112
+  type: terminal
+  code: N99.112
+  description: Postprocedural membranous urethral stricture, male
+- id: t_N99_113
+  type: terminal
+  code: N99.113
+  description: Postprocedural anterior bulbous urethral stricture, male
+- id: t_N99_114
+  type: terminal
+  code: N99.114
+  description: Postprocedural urethral stricture, male, unspecified
+- id: t_N99_115
+  type: terminal
+  code: N99.115
+  description: Postprocedural fossa navicularis urethral stricture
+- id: t_N99_116
+  type: terminal
+  code: N99.116
+  description: Postprocedural urethral stricture, male, overlapping sites
+- id: t_N99_12
+  type: terminal
+  code: N99.12
+  description: Postprocedural urethral stricture, female
+- id: t_N99_2
+  type: terminal
+  code: N99.2
+  description: Postprocedural adhesions of vagina
+- id: t_N99_3
+  type: terminal
+  code: N99.3
+  description: Prolapse of vaginal vault after hysterectomy
+- id: t_N99_4
+  type: terminal
+  code: N99.4
+  description: Postprocedural pelvic peritoneal adhesions
+- id: t_N99_510
+  type: terminal
+  code: N99.510
+  description: Cystostomy hemorrhage
+- id: t_N99_511
+  type: terminal
+  code: N99.511
+  description: Cystostomy infection
+- id: t_N99_512
+  type: terminal
+  code: N99.512
+  description: Cystostomy malfunction
+- id: t_N99_518
+  type: terminal
+  code: N99.518
+  description: Other cystostomy complication
+- id: t_N99_520
+  type: terminal
+  code: N99.520
+  description: Hemorrhage of incontinent external stoma of urinary tract
+- id: t_N99_521
+  type: terminal
+  code: N99.521
+  description: Infection of incontinent external stoma of urinary tract
+- id: t_N99_522
+  type: terminal
+  code: N99.522
+  description: Malfunction of incontinent external stoma of urinary tract
+- id: t_N99_523
+  type: terminal
+  code: N99.523
+  description: Herniation of incontinent stoma of urinary tract
+- id: t_N99_524
+  type: terminal
+  code: N99.524
+  description: Stenosis of incontinent stoma of urinary tract
+- id: t_N99_528
+  type: terminal
+  code: N99.528
+  description: Other complication of incontinent external stoma of urinary tract
+- id: t_N99_530
+  type: terminal
+  code: N99.530
+  description: Hemorrhage of continent stoma of urinary tract
+- id: t_N99_531
+  type: terminal
+  code: N99.531
+  description: Infection of continent stoma of urinary tract
+- id: t_N99_532
+  type: terminal
+  code: N99.532
+  description: Malfunction of continent stoma of urinary tract
+- id: t_N99_533
+  type: terminal
+  code: N99.533
+  description: Herniation of continent stoma of urinary tract
+- id: t_N99_534
+  type: terminal
+  code: N99.534
+  description: Stenosis of continent stoma of urinary tract
+- id: t_N99_538
+  type: terminal
+  code: N99.538
+  description: Other complication of continent stoma of urinary tract
+- id: t_N99_61
+  type: terminal
+  code: N99.61
+  description: Intraoperative hemorrhage and hematoma of a genitourinary system organ or structure complicating a genitourinary
+    system procedure
+- id: t_N99_62
+  type: terminal
+  code: N99.62
+  description: Intraoperative hemorrhage and hematoma of a genitourinary system organ or structure complicating other procedure
+- id: t_N99_71
+  type: terminal
+  code: N99.71
+  description: Accidental puncture and laceration of a genitourinary system organ or structure during a genitourinary system
+    procedure
+- id: t_N99_72
+  type: terminal
+  code: N99.72
+  description: Accidental puncture and laceration of a genitourinary system organ or structure during other procedure
+- id: t_N99_81
+  type: terminal
+  code: N99.81
+  description: Other intraoperative complications of genitourinary system
+- id: t_N99_820
+  type: terminal
+  code: N99.820
+  description: Postprocedural hemorrhage of a genitourinary system organ or structure following a genitourinary system procedure
+- id: t_N99_821
+  type: terminal
+  code: N99.821
+  description: Postprocedural hemorrhage of a genitourinary system organ or structure following other procedure
+- id: t_N99_83
+  type: terminal
+  code: N99.83
+  description: Residual ovary syndrome
+- id: t_N99_840
+  type: terminal
+  code: N99.840
+  description: Postprocedural hematoma of a genitourinary system organ or structure following a genitourinary system procedure
+- id: t_N99_841
+  type: terminal
+  code: N99.841
+  description: Postprocedural hematoma of a genitourinary system organ or structure following other procedure
+- id: t_N99_842
+  type: terminal
+  code: N99.842
+  description: Postprocedural seroma of a genitourinary system organ or structure following a genitourinary system procedure
+- id: t_N99_843
+  type: terminal
+  code: N99.843
+  description: Postprocedural seroma of a genitourinary system organ or structure following other procedure
+- id: t_N99_85
+  type: terminal
+  code: N99.85
+  description: Post endometrial ablation syndrome
+- id: t_N99_89
+  type: terminal
+  code: N99.89
+  description: Other postprocedural complications and disorders of genitourinary system

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W05
+  title: Fall from non-moving wheelchair, nonmotorized scooter and motorized mobility scooter
+  description: Guided coding for fall from non-moving wheelchair, nonmotorized scooter and motorized mobility scooter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W05
+nodes:
+- id: q_W05
+  type: question
+  question: 'Select the specific type of fall from non-moving wheelchair, nonmotorized scooter and motorized mobility scooter:'
+  answers:
+  - text: wheelchair
+    code: wheelchair
+    next: q_W05_0
+  - text: nonmotorized scooter
+    code: nonmotorized_scooter
+    next: q_W05_1
+  - text: motorized mobility scooter
+    code: motorized_mobility_scooter
+    next: q_W05_2
+- id: q_W05_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W05_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W05_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W05_0XXS
+- id: q_W05_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W05_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W05_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W05_1XXS
+- id: q_W05_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W05_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W05_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W05_2XXS
+- id: t_W05_0XXA
+  type: terminal
+  code: W05.0XXA
+  description: Fall from non-moving wheelchair, initial encounter
+- id: t_W05_0XXD
+  type: terminal
+  code: W05.0XXD
+  description: Fall from non-moving wheelchair, subsequent encounter
+- id: t_W05_0XXS
+  type: terminal
+  code: W05.0XXS
+  description: Fall from non-moving wheelchair, sequela
+- id: t_W05_1XXA
+  type: terminal
+  code: W05.1XXA
+  description: Fall from non-moving nonmotorized scooter, initial encounter
+- id: t_W05_1XXD
+  type: terminal
+  code: W05.1XXD
+  description: Fall from non-moving nonmotorized scooter, subsequent encounter
+- id: t_W05_1XXS
+  type: terminal
+  code: W05.1XXS
+  description: Fall from non-moving nonmotorized scooter, sequela
+- id: t_W05_2XXA
+  type: terminal
+  code: W05.2XXA
+  description: Fall from non-moving motorized mobility scooter, initial encounter
+- id: t_W05_2XXD
+  type: terminal
+  code: W05.2XXD
+  description: Fall from non-moving motorized mobility scooter, subsequent encounter
+- id: t_W05_2XXS
+  type: terminal
+  code: W05.2XXS
+  description: Fall from non-moving motorized mobility scooter, sequela

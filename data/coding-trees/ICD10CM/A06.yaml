@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A06
+  title: Amebiasis
+  description: Guided coding for amebiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A06
+nodes:
+- id: q_A06
+  type: question
+  question: 'Select the specific type of amebiasis:'
+  answers:
+  - text: Acute amebic dysentery
+    code: acute_amebic_dysentery
+    next: t_A06_0
+  - text: Chronic intestinal amebiasis
+    code: chronic_intestinal_amebiasis
+    next: t_A06_1
+  - text: Amebic nondysenteric colitis
+    code: amebic_nondysenteric_colitis
+    next: t_A06_2
+  - text: Ameboma of intestine
+    code: ameboma_of_intestine
+    next: t_A06_3
+  - text: Amebic liver abscess
+    code: amebic_liver_abscess
+    next: t_A06_4
+  - text: Amebic lung abscess
+    code: amebic_lung_abscess
+    next: t_A06_5
+  - text: Amebic brain abscess
+    code: amebic_brain_abscess
+    next: t_A06_6
+  - text: Cutaneous amebiasis
+    code: cutaneous_amebiasis
+    next: t_A06_7
+  - text: Amebic infection of other sites
+    code: amebic_infection_of_other_site
+    next: q_A06_8
+  - text: unspecified
+    code: unspecified
+    next: t_A06_9
+- id: q_A06_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cystitis
+    code: cystitis
+    next: t_A06_81
+  - text: Other amebic genitourinary infections
+    code: other_amebic_genitourinary_inf
+    next: t_A06_82
+  - text: Other amebic infections
+    code: other_amebic_infections
+    next: t_A06_89
+- id: t_A06_0
+  type: terminal
+  code: A06.0
+  description: Acute amebic dysentery
+- id: t_A06_1
+  type: terminal
+  code: A06.1
+  description: Chronic intestinal amebiasis
+- id: t_A06_2
+  type: terminal
+  code: A06.2
+  description: Amebic nondysenteric colitis
+- id: t_A06_3
+  type: terminal
+  code: A06.3
+  description: Ameboma of intestine
+- id: t_A06_4
+  type: terminal
+  code: A06.4
+  description: Amebic liver abscess
+- id: t_A06_5
+  type: terminal
+  code: A06.5
+  description: Amebic lung abscess
+- id: t_A06_6
+  type: terminal
+  code: A06.6
+  description: Amebic brain abscess
+- id: t_A06_7
+  type: terminal
+  code: A06.7
+  description: Cutaneous amebiasis
+- id: t_A06_81
+  type: terminal
+  code: A06.81
+  description: Amebic cystitis
+- id: t_A06_82
+  type: terminal
+  code: A06.82
+  description: Other amebic genitourinary infections
+- id: t_A06_89
+  type: terminal
+  code: A06.89
+  description: Other amebic infections
+- id: t_A06_9
+  type: terminal
+  code: A06.9
+  description: Amebiasis, unspecified

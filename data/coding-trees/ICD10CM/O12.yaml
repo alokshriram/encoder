@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O12
+  title: Gestational [pregnancy-induced] edema and proteinuria without hypertension
+  description: Guided coding for gestational [pregnancy-induced] edema and proteinuria without hypertension
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O12
+nodes:
+- id: q_O12
+  type: question
+  question: 'Select the specific type of gestational [pregnancy-induced] edema and proteinuria without hypertension:'
+  answers:
+  - text: edema
+    code: edema
+    next: q_O12_0
+  - text: proteinuria
+    code: proteinuria
+    next: q_O12_1
+  - text: edema with proteinuria
+    code: edema_with_proteinuria
+    next: q_O12_2
+- id: q_O12_0
+  type: question
+  question: 'Select the specific type of gestational edema:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O12_00
+  - text: first trimester
+    code: first_trimester
+    next: t_O12_01
+  - text: second trimester
+    code: second_trimester
+    next: t_O12_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O12_03
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O12_04
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O12_05
+- id: q_O12_1
+  type: question
+  question: 'Select the specific type of gestational proteinuria:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O12_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O12_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O12_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O12_13
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O12_14
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O12_15
+- id: q_O12_2
+  type: question
+  question: 'Select the specific type of gestational edema with proteinuria:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O12_20
+  - text: first trimester
+    code: first_trimester
+    next: t_O12_21
+  - text: second trimester
+    code: second_trimester
+    next: t_O12_22
+  - text: third trimester
+    code: third_trimester
+    next: t_O12_23
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O12_24
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O12_25
+- id: t_O12_00
+  type: terminal
+  code: O12.00
+  description: Gestational edema, unspecified trimester
+- id: t_O12_01
+  type: terminal
+  code: O12.01
+  description: Gestational edema, first trimester
+- id: t_O12_02
+  type: terminal
+  code: O12.02
+  description: Gestational edema, second trimester
+- id: t_O12_03
+  type: terminal
+  code: O12.03
+  description: Gestational edema, third trimester
+- id: t_O12_04
+  type: terminal
+  code: O12.04
+  description: Gestational edema, complicating childbirth
+- id: t_O12_05
+  type: terminal
+  code: O12.05
+  description: Gestational edema, complicating the puerperium
+- id: t_O12_10
+  type: terminal
+  code: O12.10
+  description: Gestational proteinuria, unspecified trimester
+- id: t_O12_11
+  type: terminal
+  code: O12.11
+  description: Gestational proteinuria, first trimester
+- id: t_O12_12
+  type: terminal
+  code: O12.12
+  description: Gestational proteinuria, second trimester
+- id: t_O12_13
+  type: terminal
+  code: O12.13
+  description: Gestational proteinuria, third trimester
+- id: t_O12_14
+  type: terminal
+  code: O12.14
+  description: Gestational proteinuria, complicating childbirth
+- id: t_O12_15
+  type: terminal
+  code: O12.15
+  description: Gestational proteinuria, complicating the puerperium
+- id: t_O12_20
+  type: terminal
+  code: O12.20
+  description: Gestational edema with proteinuria, unspecified trimester
+- id: t_O12_21
+  type: terminal
+  code: O12.21
+  description: Gestational edema with proteinuria, first trimester
+- id: t_O12_22
+  type: terminal
+  code: O12.22
+  description: Gestational edema with proteinuria, second trimester
+- id: t_O12_23
+  type: terminal
+  code: O12.23
+  description: Gestational edema with proteinuria, third trimester
+- id: t_O12_24
+  type: terminal
+  code: O12.24
+  description: Gestational edema with proteinuria, complicating childbirth
+- id: t_O12_25
+  type: terminal
+  code: O12.25
+  description: Gestational edema with proteinuria, complicating the puerperium

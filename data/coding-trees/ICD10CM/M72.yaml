@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M72
+  title: Fibroblastic disorders
+  description: Guided coding for fibroblastic disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M72
+nodes:
+- id: q_M72
+  type: question
+  question: 'Select the specific type of fibroblastic disorders:'
+  answers:
+  - text: Palmar fascial fibromatosis [Dupuytren]
+    code: palmar_fascial_fibromatosis_du
+    next: t_M72_0
+  - text: Knuckle pads
+    code: knuckle_pads
+    next: t_M72_1
+  - text: Plantar fascial fibromatosis
+    code: plantar_fascial_fibromatosis
+    next: t_M72_2
+  - text: Pseudosarcomatous fibromatosis
+    code: pseudosarcomatous_fibromatosis
+    next: t_M72_4
+  - text: Necrotizing fasciitis
+    code: necrotizing_fasciitis
+    next: t_M72_6
+  - text: Other fibroblastic disorders
+    code: other_fibroblastic_disorders
+    next: t_M72_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_M72_9
+- id: t_M72_0
+  type: terminal
+  code: M72.0
+  description: Palmar fascial fibromatosis [Dupuytren]
+- id: t_M72_1
+  type: terminal
+  code: M72.1
+  description: Knuckle pads
+- id: t_M72_2
+  type: terminal
+  code: M72.2
+  description: Plantar fascial fibromatosis
+- id: t_M72_4
+  type: terminal
+  code: M72.4
+  description: Pseudosarcomatous fibromatosis
+- id: t_M72_6
+  type: terminal
+  code: M72.6
+  description: Necrotizing fasciitis
+- id: t_M72_8
+  type: terminal
+  code: M72.8
+  description: Other fibroblastic disorders
+- id: t_M72_9
+  type: terminal
+  code: M72.9
+  description: Fibroblastic disorder, unspecified

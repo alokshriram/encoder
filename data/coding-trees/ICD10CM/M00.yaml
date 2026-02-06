@@ -1,0 +1,918 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M00
+  title: Pyogenic arthritis
+  description: Guided coding for pyogenic arthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M00
+nodes:
+- id: q_M00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Staphylococcal arthritis and polyarthritis
+    code: staphylococcal_arthritis_and_p
+    next: q_M00_0
+  - text: Pneumococcal arthritis and polyarthritis
+    code: pneumococcal_arthritis_and_pol
+    next: q_M00_1
+  - text: Other streptococcal arthritis and polyarthritis
+    code: other_streptococcal_arthritis_
+    next: q_M00_2
+  - text: Arthritis and polyarthritis due to other bacteria
+    code: arthritis_and_polyarthritis_du
+    next: q_M00_8
+  - text: unspecified
+    code: unspecified
+    next: t_M00_9
+- id: q_M00_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M00_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M00_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M00_019
+- id: q_M00_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M00_021
+  - text: left elbow
+    code: left_elbow
+    next: t_M00_022
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M00_029
+- id: q_M00_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M00_031
+  - text: left wrist
+    code: left_wrist
+    next: t_M00_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M00_039
+- id: q_M00_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M00_041
+  - text: left hand
+    code: left_hand
+    next: t_M00_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M00_049
+- id: q_M00_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M00_051
+  - text: left hip
+    code: left_hip
+    next: t_M00_052
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M00_059
+- id: q_M00_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M00_061
+  - text: left knee
+    code: left_knee
+    next: t_M00_062
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M00_069
+- id: q_M00_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M00_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M00_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M00_079
+- id: q_M00_0
+  type: question
+  question: 'Select the specific type of staphylococcal arthritis and polyarthritis:'
+  answers:
+  - text: arthritis, unspecified joint
+    code: arthritis_unspecified_joint
+    next: t_M00_00
+  - text: arthritis, shoulder
+    code: arthritis_shoulder
+    next: q_M00_01
+  - text: arthritis, elbow
+    code: arthritis_elbow
+    next: q_M00_02
+  - text: arthritis, wrist
+    code: arthritis_wrist
+    next: q_M00_03
+  - text: arthritis, hand
+    code: arthritis_hand
+    next: q_M00_04
+  - text: arthritis, hip
+    code: arthritis_hip
+    next: q_M00_05
+  - text: arthritis, knee
+    code: arthritis_knee
+    next: q_M00_06
+  - text: arthritis, ankle and foot
+    code: arthritis_ankle_and_foot
+    next: q_M00_07
+  - text: arthritis, vertebrae
+    code: arthritis_vertebrae
+    next: t_M00_08
+  - text: polyarthritis
+    code: polyarthritis
+    next: t_M00_09
+- id: q_M00_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M00_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M00_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M00_119
+- id: q_M00_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M00_121
+  - text: left elbow
+    code: left_elbow
+    next: t_M00_122
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M00_129
+- id: q_M00_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M00_131
+  - text: left wrist
+    code: left_wrist
+    next: t_M00_132
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M00_139
+- id: q_M00_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M00_141
+  - text: left hand
+    code: left_hand
+    next: t_M00_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M00_149
+- id: q_M00_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M00_151
+  - text: left hip
+    code: left_hip
+    next: t_M00_152
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M00_159
+- id: q_M00_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M00_161
+  - text: left knee
+    code: left_knee
+    next: t_M00_162
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M00_169
+- id: q_M00_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M00_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M00_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M00_179
+- id: q_M00_1
+  type: question
+  question: 'Select the specific type of pneumococcal arthritis and polyarthritis:'
+  answers:
+  - text: arthritis, unspecified joint
+    code: arthritis_unspecified_joint
+    next: t_M00_10
+  - text: arthritis, shoulder
+    code: arthritis_shoulder
+    next: q_M00_11
+  - text: arthritis, elbow
+    code: arthritis_elbow
+    next: q_M00_12
+  - text: arthritis, wrist
+    code: arthritis_wrist
+    next: q_M00_13
+  - text: arthritis, hand
+    code: arthritis_hand
+    next: q_M00_14
+  - text: arthritis, hip
+    code: arthritis_hip
+    next: q_M00_15
+  - text: arthritis, knee
+    code: arthritis_knee
+    next: q_M00_16
+  - text: arthritis, ankle and foot
+    code: arthritis_ankle_and_foot
+    next: q_M00_17
+  - text: arthritis, vertebrae
+    code: arthritis_vertebrae
+    next: t_M00_18
+  - text: polyarthritis
+    code: polyarthritis
+    next: t_M00_19
+- id: q_M00_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M00_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M00_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M00_219
+- id: q_M00_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M00_221
+  - text: left elbow
+    code: left_elbow
+    next: t_M00_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M00_229
+- id: q_M00_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M00_231
+  - text: left wrist
+    code: left_wrist
+    next: t_M00_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M00_239
+- id: q_M00_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M00_241
+  - text: left hand
+    code: left_hand
+    next: t_M00_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M00_249
+- id: q_M00_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M00_251
+  - text: left hip
+    code: left_hip
+    next: t_M00_252
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M00_259
+- id: q_M00_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M00_261
+  - text: left knee
+    code: left_knee
+    next: t_M00_262
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M00_269
+- id: q_M00_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M00_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M00_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M00_279
+- id: q_M00_2
+  type: question
+  question: 'Select the specific type of other streptococcal arthritis and polyarthritis:'
+  answers:
+  - text: arthritis, unspecified joint
+    code: arthritis_unspecified_joint
+    next: t_M00_20
+  - text: arthritis, shoulder
+    code: arthritis_shoulder
+    next: q_M00_21
+  - text: arthritis, elbow
+    code: arthritis_elbow
+    next: q_M00_22
+  - text: arthritis, wrist
+    code: arthritis_wrist
+    next: q_M00_23
+  - text: arthritis, hand
+    code: arthritis_hand
+    next: q_M00_24
+  - text: arthritis, hip
+    code: arthritis_hip
+    next: q_M00_25
+  - text: arthritis, knee
+    code: arthritis_knee
+    next: q_M00_26
+  - text: arthritis, ankle and foot
+    code: arthritis_ankle_and_foot
+    next: q_M00_27
+  - text: arthritis, vertebrae
+    code: arthritis_vertebrae
+    next: t_M00_28
+  - text: polyarthritis
+    code: polyarthritis
+    next: t_M00_29
+- id: q_M00_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M00_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M00_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M00_819
+- id: q_M00_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M00_821
+  - text: left elbow
+    code: left_elbow
+    next: t_M00_822
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M00_829
+- id: q_M00_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M00_831
+  - text: left wrist
+    code: left_wrist
+    next: t_M00_832
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M00_839
+- id: q_M00_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M00_841
+  - text: left hand
+    code: left_hand
+    next: t_M00_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M00_849
+- id: q_M00_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M00_851
+  - text: left hip
+    code: left_hip
+    next: t_M00_852
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M00_859
+- id: q_M00_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M00_861
+  - text: left knee
+    code: left_knee
+    next: t_M00_862
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M00_869
+- id: q_M00_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M00_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M00_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M00_879
+- id: q_M00_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to other bacteria, unspecified joint
+    code: due_to_other_bacteria_unspecif
+    next: t_M00_80
+  - text: due to other bacteria, shoulder
+    code: due_to_other_bacteria_shoulder
+    next: q_M00_81
+  - text: due to other bacteria, elbow
+    code: due_to_other_bacteria_elbow
+    next: q_M00_82
+  - text: due to other bacteria, wrist
+    code: due_to_other_bacteria_wrist
+    next: q_M00_83
+  - text: due to other bacteria, hand
+    code: due_to_other_bacteria_hand
+    next: q_M00_84
+  - text: due to other bacteria, hip
+    code: due_to_other_bacteria_hip
+    next: q_M00_85
+  - text: due to other bacteria, knee
+    code: due_to_other_bacteria_knee
+    next: q_M00_86
+  - text: due to other bacteria, ankle and foot
+    code: due_to_other_bacteria_ankle_an
+    next: q_M00_87
+  - text: due to other bacteria, vertebrae
+    code: due_to_other_bacteria_vertebra
+    next: t_M00_88
+  - text: Polyarthritis due to other bacteria
+    code: polyarthritis_due_to_other_bac
+    next: t_M00_89
+- id: t_M00_00
+  type: terminal
+  code: M00.00
+  description: Staphylococcal arthritis, unspecified joint
+- id: t_M00_011
+  type: terminal
+  code: M00.011
+  description: Staphylococcal arthritis, right shoulder
+- id: t_M00_012
+  type: terminal
+  code: M00.012
+  description: Staphylococcal arthritis, left shoulder
+- id: t_M00_019
+  type: terminal
+  code: M00.019
+  description: Staphylococcal arthritis, unspecified shoulder
+- id: t_M00_021
+  type: terminal
+  code: M00.021
+  description: Staphylococcal arthritis, right elbow
+- id: t_M00_022
+  type: terminal
+  code: M00.022
+  description: Staphylococcal arthritis, left elbow
+- id: t_M00_029
+  type: terminal
+  code: M00.029
+  description: Staphylococcal arthritis, unspecified elbow
+- id: t_M00_031
+  type: terminal
+  code: M00.031
+  description: Staphylococcal arthritis, right wrist
+- id: t_M00_032
+  type: terminal
+  code: M00.032
+  description: Staphylococcal arthritis, left wrist
+- id: t_M00_039
+  type: terminal
+  code: M00.039
+  description: Staphylococcal arthritis, unspecified wrist
+- id: t_M00_041
+  type: terminal
+  code: M00.041
+  description: Staphylococcal arthritis, right hand
+- id: t_M00_042
+  type: terminal
+  code: M00.042
+  description: Staphylococcal arthritis, left hand
+- id: t_M00_049
+  type: terminal
+  code: M00.049
+  description: Staphylococcal arthritis, unspecified hand
+- id: t_M00_051
+  type: terminal
+  code: M00.051
+  description: Staphylococcal arthritis, right hip
+- id: t_M00_052
+  type: terminal
+  code: M00.052
+  description: Staphylococcal arthritis, left hip
+- id: t_M00_059
+  type: terminal
+  code: M00.059
+  description: Staphylococcal arthritis, unspecified hip
+- id: t_M00_061
+  type: terminal
+  code: M00.061
+  description: Staphylococcal arthritis, right knee
+- id: t_M00_062
+  type: terminal
+  code: M00.062
+  description: Staphylococcal arthritis, left knee
+- id: t_M00_069
+  type: terminal
+  code: M00.069
+  description: Staphylococcal arthritis, unspecified knee
+- id: t_M00_071
+  type: terminal
+  code: M00.071
+  description: Staphylococcal arthritis, right ankle and foot
+- id: t_M00_072
+  type: terminal
+  code: M00.072
+  description: Staphylococcal arthritis, left ankle and foot
+- id: t_M00_079
+  type: terminal
+  code: M00.079
+  description: Staphylococcal arthritis, unspecified ankle and foot
+- id: t_M00_08
+  type: terminal
+  code: M00.08
+  description: Staphylococcal arthritis, vertebrae
+- id: t_M00_09
+  type: terminal
+  code: M00.09
+  description: Staphylococcal polyarthritis
+- id: t_M00_10
+  type: terminal
+  code: M00.10
+  description: Pneumococcal arthritis, unspecified joint
+- id: t_M00_111
+  type: terminal
+  code: M00.111
+  description: Pneumococcal arthritis, right shoulder
+- id: t_M00_112
+  type: terminal
+  code: M00.112
+  description: Pneumococcal arthritis, left shoulder
+- id: t_M00_119
+  type: terminal
+  code: M00.119
+  description: Pneumococcal arthritis, unspecified shoulder
+- id: t_M00_121
+  type: terminal
+  code: M00.121
+  description: Pneumococcal arthritis, right elbow
+- id: t_M00_122
+  type: terminal
+  code: M00.122
+  description: Pneumococcal arthritis, left elbow
+- id: t_M00_129
+  type: terminal
+  code: M00.129
+  description: Pneumococcal arthritis, unspecified elbow
+- id: t_M00_131
+  type: terminal
+  code: M00.131
+  description: Pneumococcal arthritis, right wrist
+- id: t_M00_132
+  type: terminal
+  code: M00.132
+  description: Pneumococcal arthritis, left wrist
+- id: t_M00_139
+  type: terminal
+  code: M00.139
+  description: Pneumococcal arthritis, unspecified wrist
+- id: t_M00_141
+  type: terminal
+  code: M00.141
+  description: Pneumococcal arthritis, right hand
+- id: t_M00_142
+  type: terminal
+  code: M00.142
+  description: Pneumococcal arthritis, left hand
+- id: t_M00_149
+  type: terminal
+  code: M00.149
+  description: Pneumococcal arthritis, unspecified hand
+- id: t_M00_151
+  type: terminal
+  code: M00.151
+  description: Pneumococcal arthritis, right hip
+- id: t_M00_152
+  type: terminal
+  code: M00.152
+  description: Pneumococcal arthritis, left hip
+- id: t_M00_159
+  type: terminal
+  code: M00.159
+  description: Pneumococcal arthritis, unspecified hip
+- id: t_M00_161
+  type: terminal
+  code: M00.161
+  description: Pneumococcal arthritis, right knee
+- id: t_M00_162
+  type: terminal
+  code: M00.162
+  description: Pneumococcal arthritis, left knee
+- id: t_M00_169
+  type: terminal
+  code: M00.169
+  description: Pneumococcal arthritis, unspecified knee
+- id: t_M00_171
+  type: terminal
+  code: M00.171
+  description: Pneumococcal arthritis, right ankle and foot
+- id: t_M00_172
+  type: terminal
+  code: M00.172
+  description: Pneumococcal arthritis, left ankle and foot
+- id: t_M00_179
+  type: terminal
+  code: M00.179
+  description: Pneumococcal arthritis, unspecified ankle and foot
+- id: t_M00_18
+  type: terminal
+  code: M00.18
+  description: Pneumococcal arthritis, vertebrae
+- id: t_M00_19
+  type: terminal
+  code: M00.19
+  description: Pneumococcal polyarthritis
+- id: t_M00_20
+  type: terminal
+  code: M00.20
+  description: Other streptococcal arthritis, unspecified joint
+- id: t_M00_211
+  type: terminal
+  code: M00.211
+  description: Other streptococcal arthritis, right shoulder
+- id: t_M00_212
+  type: terminal
+  code: M00.212
+  description: Other streptococcal arthritis, left shoulder
+- id: t_M00_219
+  type: terminal
+  code: M00.219
+  description: Other streptococcal arthritis, unspecified shoulder
+- id: t_M00_221
+  type: terminal
+  code: M00.221
+  description: Other streptococcal arthritis, right elbow
+- id: t_M00_222
+  type: terminal
+  code: M00.222
+  description: Other streptococcal arthritis, left elbow
+- id: t_M00_229
+  type: terminal
+  code: M00.229
+  description: Other streptococcal arthritis, unspecified elbow
+- id: t_M00_231
+  type: terminal
+  code: M00.231
+  description: Other streptococcal arthritis, right wrist
+- id: t_M00_232
+  type: terminal
+  code: M00.232
+  description: Other streptococcal arthritis, left wrist
+- id: t_M00_239
+  type: terminal
+  code: M00.239
+  description: Other streptococcal arthritis, unspecified wrist
+- id: t_M00_241
+  type: terminal
+  code: M00.241
+  description: Other streptococcal arthritis, right hand
+- id: t_M00_242
+  type: terminal
+  code: M00.242
+  description: Other streptococcal arthritis, left hand
+- id: t_M00_249
+  type: terminal
+  code: M00.249
+  description: Other streptococcal arthritis, unspecified hand
+- id: t_M00_251
+  type: terminal
+  code: M00.251
+  description: Other streptococcal arthritis, right hip
+- id: t_M00_252
+  type: terminal
+  code: M00.252
+  description: Other streptococcal arthritis, left hip
+- id: t_M00_259
+  type: terminal
+  code: M00.259
+  description: Other streptococcal arthritis, unspecified hip
+- id: t_M00_261
+  type: terminal
+  code: M00.261
+  description: Other streptococcal arthritis, right knee
+- id: t_M00_262
+  type: terminal
+  code: M00.262
+  description: Other streptococcal arthritis, left knee
+- id: t_M00_269
+  type: terminal
+  code: M00.269
+  description: Other streptococcal arthritis, unspecified knee
+- id: t_M00_271
+  type: terminal
+  code: M00.271
+  description: Other streptococcal arthritis, right ankle and foot
+- id: t_M00_272
+  type: terminal
+  code: M00.272
+  description: Other streptococcal arthritis, left ankle and foot
+- id: t_M00_279
+  type: terminal
+  code: M00.279
+  description: Other streptococcal arthritis, unspecified ankle and foot
+- id: t_M00_28
+  type: terminal
+  code: M00.28
+  description: Other streptococcal arthritis, vertebrae
+- id: t_M00_29
+  type: terminal
+  code: M00.29
+  description: Other streptococcal polyarthritis
+- id: t_M00_80
+  type: terminal
+  code: M00.80
+  description: Arthritis due to other bacteria, unspecified joint
+- id: t_M00_811
+  type: terminal
+  code: M00.811
+  description: Arthritis due to other bacteria, right shoulder
+- id: t_M00_812
+  type: terminal
+  code: M00.812
+  description: Arthritis due to other bacteria, left shoulder
+- id: t_M00_819
+  type: terminal
+  code: M00.819
+  description: Arthritis due to other bacteria, unspecified shoulder
+- id: t_M00_821
+  type: terminal
+  code: M00.821
+  description: Arthritis due to other bacteria, right elbow
+- id: t_M00_822
+  type: terminal
+  code: M00.822
+  description: Arthritis due to other bacteria, left elbow
+- id: t_M00_829
+  type: terminal
+  code: M00.829
+  description: Arthritis due to other bacteria, unspecified elbow
+- id: t_M00_831
+  type: terminal
+  code: M00.831
+  description: Arthritis due to other bacteria, right wrist
+- id: t_M00_832
+  type: terminal
+  code: M00.832
+  description: Arthritis due to other bacteria, left wrist
+- id: t_M00_839
+  type: terminal
+  code: M00.839
+  description: Arthritis due to other bacteria, unspecified wrist
+- id: t_M00_841
+  type: terminal
+  code: M00.841
+  description: Arthritis due to other bacteria, right hand
+- id: t_M00_842
+  type: terminal
+  code: M00.842
+  description: Arthritis due to other bacteria, left hand
+- id: t_M00_849
+  type: terminal
+  code: M00.849
+  description: Arthritis due to other bacteria, unspecified hand
+- id: t_M00_851
+  type: terminal
+  code: M00.851
+  description: Arthritis due to other bacteria, right hip
+- id: t_M00_852
+  type: terminal
+  code: M00.852
+  description: Arthritis due to other bacteria, left hip
+- id: t_M00_859
+  type: terminal
+  code: M00.859
+  description: Arthritis due to other bacteria, unspecified hip
+- id: t_M00_861
+  type: terminal
+  code: M00.861
+  description: Arthritis due to other bacteria, right knee
+- id: t_M00_862
+  type: terminal
+  code: M00.862
+  description: Arthritis due to other bacteria, left knee
+- id: t_M00_869
+  type: terminal
+  code: M00.869
+  description: Arthritis due to other bacteria, unspecified knee
+- id: t_M00_871
+  type: terminal
+  code: M00.871
+  description: Arthritis due to other bacteria, right ankle and foot
+- id: t_M00_872
+  type: terminal
+  code: M00.872
+  description: Arthritis due to other bacteria, left ankle and foot
+- id: t_M00_879
+  type: terminal
+  code: M00.879
+  description: Arthritis due to other bacteria, unspecified ankle and foot
+- id: t_M00_88
+  type: terminal
+  code: M00.88
+  description: Arthritis due to other bacteria, vertebrae
+- id: t_M00_89
+  type: terminal
+  code: M00.89
+  description: Polyarthritis due to other bacteria
+- id: t_M00_9
+  type: terminal
+  code: M00.9
+  description: Pyogenic arthritis, unspecified

@@ -1,0 +1,541 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F13
+  title: Sedative, hypnotic, or anxiolytic related disorders
+  description: Guided coding for sedative, hypnotic, or anxiolytic related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F13
+nodes:
+- id: q_F13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hypnotic or anxiolytic-related abuse
+    code: hypnotic_or_anxiolytic_related
+    next: q_F13_1
+  - text: hypnotic or anxiolytic-related dependence
+    code: hypnotic_or_anxiolytic_related_2
+    next: q_F13_2
+  - text: hypnotic or anxiolytic-related use, unspecified
+    code: hypnotic_or_anxiolytic_related_3
+    next: q_F13_9
+- id: q_F13_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_120
+  - text: delirium
+    code: delirium
+    next: t_F13_121
+  - text: unspecified
+    code: unspecified
+    next: t_F13_129
+- id: q_F13_13
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic abuse with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_130
+  - text: delirium
+    code: delirium
+    next: t_F13_131
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F13_132
+  - text: unspecified
+    code: unspecified
+    next: t_F13_139
+- id: q_F13_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F13_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F13_151
+  - text: unspecified
+    code: unspecified
+    next: t_F13_159
+- id: q_F13_18
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced
+    disorders:'
+  answers:
+  - text: sedative, hypnotic or anxiolytic-induced anxiety disorder
+    code: sedative_hypnotic_or_anxiolyti
+    next: t_F13_180
+  - text: sedative, hypnotic or anxiolytic-induced sexual dysfunction
+    code: sedative_hypnotic_or_anxiolyti_2
+    next: t_F13_181
+  - text: sedative, hypnotic or anxiolytic-induced sleep disorder
+    code: sedative_hypnotic_or_anxiolyti_3
+    next: t_F13_182
+  - text: disorder
+    code: disorder
+    next: t_F13_188
+- id: q_F13_1
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic-related abuse:'
+  answers:
+  - text: anxiolytic abuse, uncomplicated
+    code: anxiolytic_abuse_uncomplicated
+    next: t_F13_10
+  - text: anxiolytic abuse, in remission
+    code: anxiolytic_abuse_in_remission
+    next: t_F13_11
+  - text: anxiolytic abuse with intoxication
+    code: anxiolytic_abuse_with_intoxica
+    next: q_F13_12
+  - text: anxiolytic abuse with withdrawal
+    code: anxiolytic_abuse_with_withdraw
+    next: q_F13_13
+  - text: anxiolytic abuse with sedative, hypnotic or anxiolytic-induced mood disorder
+    code: anxiolytic_abuse_with_sedative
+    next: t_F13_14
+  - text: anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    code: anxiolytic_abuse_with_sedative_2
+    next: q_F13_15
+  - text: anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced disorders
+    code: anxiolytic_abuse_with_other_se
+    next: q_F13_18
+  - text: anxiolytic abuse with unspecified sedative, hypnotic or anxiolytic-induced disorder
+    code: anxiolytic_abuse_with_unspecif
+    next: t_F13_19
+- id: q_F13_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_220
+  - text: delirium
+    code: delirium
+    next: t_F13_221
+  - text: unspecified
+    code: unspecified
+    next: t_F13_229
+- id: q_F13_23
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic dependence with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_230
+  - text: delirium
+    code: delirium
+    next: t_F13_231
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F13_232
+  - text: unspecified
+    code: unspecified
+    next: t_F13_239
+- id: q_F13_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F13_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F13_251
+  - text: unspecified
+    code: unspecified
+    next: t_F13_259
+- id: q_F13_28
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced
+    disorders:'
+  answers:
+  - text: sedative, hypnotic or anxiolytic-induced anxiety disorder
+    code: sedative_hypnotic_or_anxiolyti
+    next: t_F13_280
+  - text: sedative, hypnotic or anxiolytic-induced sexual dysfunction
+    code: sedative_hypnotic_or_anxiolyti_2
+    next: t_F13_281
+  - text: sedative, hypnotic or anxiolytic-induced sleep disorder
+    code: sedative_hypnotic_or_anxiolyti_3
+    next: t_F13_282
+  - text: disorder
+    code: disorder
+    next: t_F13_288
+- id: q_F13_2
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic-related dependence:'
+  answers:
+  - text: anxiolytic dependence, uncomplicated
+    code: anxiolytic_dependence_uncompli
+    next: t_F13_20
+  - text: anxiolytic dependence, in remission
+    code: anxiolytic_dependence_in_remis
+    next: t_F13_21
+  - text: anxiolytic dependence with intoxication
+    code: anxiolytic_dependence_with_int
+    next: q_F13_22
+  - text: anxiolytic dependence with withdrawal
+    code: anxiolytic_dependence_with_wit
+    next: q_F13_23
+  - text: anxiolytic dependence with sedative, hypnotic or anxiolytic-induced mood disorder
+    code: anxiolytic_dependence_with_sed
+    next: t_F13_24
+  - text: anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    code: anxiolytic_dependence_with_sed_2
+    next: q_F13_25
+  - text: anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting amnestic disorder
+    code: anxiolytic_dependence_with_sed_3
+    next: t_F13_26
+  - text: anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting dementia
+    code: anxiolytic_dependence_with_sed_4
+    next: t_F13_27
+  - text: anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced disorders
+    code: anxiolytic_dependence_with_oth
+    next: q_F13_28
+  - text: anxiolytic dependence with unspecified sedative, hypnotic or anxiolytic-induced disorder
+    code: anxiolytic_dependence_with_uns
+    next: t_F13_29
+- id: q_F13_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_920
+  - text: delirium
+    code: delirium
+    next: t_F13_921
+  - text: unspecified
+    code: unspecified
+    next: t_F13_929
+- id: q_F13_93
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic use, unspecified with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F13_930
+  - text: delirium
+    code: delirium
+    next: t_F13_931
+  - text: with perceptual disturbances
+    code: with_perceptual_disturbances
+    next: t_F13_932
+  - text: unspecified
+    code: unspecified
+    next: t_F13_939
+- id: q_F13_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F13_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F13_951
+  - text: unspecified
+    code: unspecified
+    next: t_F13_959
+- id: q_F13_98
+  type: question
+  question: 'Select the specific type of sedative, hypnotic or anxiolytic use, unspecified with other sedative, hypnotic or
+    anxiolytic-induced disorders:'
+  answers:
+  - text: sedative, hypnotic or anxiolytic-induced anxiety disorder
+    code: sedative_hypnotic_or_anxiolyti
+    next: t_F13_980
+  - text: sedative, hypnotic or anxiolytic-induced sexual dysfunction
+    code: sedative_hypnotic_or_anxiolyti_2
+    next: t_F13_981
+  - text: sedative, hypnotic or anxiolytic-induced sleep disorder
+    code: sedative_hypnotic_or_anxiolyti_3
+    next: t_F13_982
+  - text: disorder
+    code: disorder
+    next: t_F13_988
+- id: q_F13_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hypnotic, or anxiolytic use, unspecified, uncomplicated
+    code: hypnotic_or_anxiolytic_use_uns
+    next: t_F13_90
+  - text: anxiolytic use, unspecified, in remission
+    code: anxiolytic_use_unspecified_in_
+    next: t_F13_91
+  - text: anxiolytic use, unspecified with intoxication
+    code: anxiolytic_use_unspecified_wit
+    next: q_F13_92
+  - text: anxiolytic use, unspecified with withdrawal
+    code: anxiolytic_use_unspecified_wit_2
+    next: q_F13_93
+  - text: anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced mood disorder
+    code: anxiolytic_use_unspecified_wit_3
+    next: t_F13_94
+  - text: anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    code: anxiolytic_use_unspecified_wit_4
+    next: q_F13_95
+  - text: anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting amnestic disorder
+    code: anxiolytic_use_unspecified_wit_5
+    next: t_F13_96
+  - text: anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting dementia
+    code: anxiolytic_use_unspecified_wit_6
+    next: t_F13_97
+  - text: anxiolytic use, unspecified with other sedative, hypnotic or anxiolytic-induced disorders
+    code: anxiolytic_use_unspecified_wit_7
+    next: q_F13_98
+  - text: anxiolytic use, unspecified with unspecified sedative, hypnotic or anxiolytic-induced disorder
+    code: anxiolytic_use_unspecified_wit_8
+    next: t_F13_99
+- id: t_F13_10
+  type: terminal
+  code: F13.10
+  description: Sedative, hypnotic or anxiolytic abuse, uncomplicated
+- id: t_F13_11
+  type: terminal
+  code: F13.11
+  description: Sedative, hypnotic or anxiolytic abuse, in remission
+- id: t_F13_120
+  type: terminal
+  code: F13.120
+  description: Sedative, hypnotic or anxiolytic abuse with intoxication, uncomplicated
+- id: t_F13_121
+  type: terminal
+  code: F13.121
+  description: Sedative, hypnotic or anxiolytic abuse with intoxication delirium
+- id: t_F13_129
+  type: terminal
+  code: F13.129
+  description: Sedative, hypnotic or anxiolytic abuse with intoxication, unspecified
+- id: t_F13_130
+  type: terminal
+  code: F13.130
+  description: Sedative, hypnotic or anxiolytic abuse with withdrawal, uncomplicated
+- id: t_F13_131
+  type: terminal
+  code: F13.131
+  description: Sedative, hypnotic or anxiolytic abuse with withdrawal delirium
+- id: t_F13_132
+  type: terminal
+  code: F13.132
+  description: Sedative, hypnotic or anxiolytic abuse with withdrawal with perceptual disturbance
+- id: t_F13_139
+  type: terminal
+  code: F13.139
+  description: Sedative, hypnotic or anxiolytic abuse with withdrawal, unspecified
+- id: t_F13_14
+  type: terminal
+  code: F13.14
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced mood disorder
+- id: t_F13_150
+  type: terminal
+  code: F13.150
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder with
+    delusions
+- id: t_F13_151
+  type: terminal
+  code: F13.151
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder with
+    hallucinations
+- id: t_F13_159
+  type: terminal
+  code: F13.159
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced psychotic disorder, unspecified
+- id: t_F13_180
+  type: terminal
+  code: F13.180
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced anxiety disorder
+- id: t_F13_181
+  type: terminal
+  code: F13.181
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sexual dysfunction
+- id: t_F13_182
+  type: terminal
+  code: F13.182
+  description: Sedative, hypnotic or anxiolytic abuse with sedative, hypnotic or anxiolytic-induced sleep disorder
+- id: t_F13_188
+  type: terminal
+  code: F13.188
+  description: Sedative, hypnotic or anxiolytic abuse with other sedative, hypnotic or anxiolytic-induced disorder
+- id: t_F13_19
+  type: terminal
+  code: F13.19
+  description: Sedative, hypnotic or anxiolytic abuse with unspecified sedative, hypnotic or anxiolytic-induced disorder
+- id: t_F13_20
+  type: terminal
+  code: F13.20
+  description: Sedative, hypnotic or anxiolytic dependence, uncomplicated
+- id: t_F13_21
+  type: terminal
+  code: F13.21
+  description: Sedative, hypnotic or anxiolytic dependence, in remission
+- id: t_F13_220
+  type: terminal
+  code: F13.220
+  description: Sedative, hypnotic or anxiolytic dependence with intoxication, uncomplicated
+- id: t_F13_221
+  type: terminal
+  code: F13.221
+  description: Sedative, hypnotic or anxiolytic dependence with intoxication delirium
+- id: t_F13_229
+  type: terminal
+  code: F13.229
+  description: Sedative, hypnotic or anxiolytic dependence with intoxication, unspecified
+- id: t_F13_230
+  type: terminal
+  code: F13.230
+  description: Sedative, hypnotic or anxiolytic dependence with withdrawal, uncomplicated
+- id: t_F13_231
+  type: terminal
+  code: F13.231
+  description: Sedative, hypnotic or anxiolytic dependence with withdrawal delirium
+- id: t_F13_232
+  type: terminal
+  code: F13.232
+  description: Sedative, hypnotic or anxiolytic dependence with withdrawal with perceptual disturbance
+- id: t_F13_239
+  type: terminal
+  code: F13.239
+  description: Sedative, hypnotic or anxiolytic dependence with withdrawal, unspecified
+- id: t_F13_24
+  type: terminal
+  code: F13.24
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced mood disorder
+- id: t_F13_250
+  type: terminal
+  code: F13.250
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    with delusions
+- id: t_F13_251
+  type: terminal
+  code: F13.251
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    with hallucinations
+- id: t_F13_259
+  type: terminal
+  code: F13.259
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced psychotic disorder,
+    unspecified
+- id: t_F13_26
+  type: terminal
+  code: F13.26
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting amnestic
+    disorder
+- id: t_F13_27
+  type: terminal
+  code: F13.27
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced persisting dementia
+- id: t_F13_280
+  type: terminal
+  code: F13.280
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced anxiety disorder
+- id: t_F13_281
+  type: terminal
+  code: F13.281
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sexual dysfunction
+- id: t_F13_282
+  type: terminal
+  code: F13.282
+  description: Sedative, hypnotic or anxiolytic dependence with sedative, hypnotic or anxiolytic-induced sleep disorder
+- id: t_F13_288
+  type: terminal
+  code: F13.288
+  description: Sedative, hypnotic or anxiolytic dependence with other sedative, hypnotic or anxiolytic-induced disorder
+- id: t_F13_29
+  type: terminal
+  code: F13.29
+  description: Sedative, hypnotic or anxiolytic dependence with unspecified sedative, hypnotic or anxiolytic-induced disorder
+- id: t_F13_90
+  type: terminal
+  code: F13.90
+  description: Sedative, hypnotic, or anxiolytic use, unspecified, uncomplicated
+- id: t_F13_91
+  type: terminal
+  code: F13.91
+  description: Sedative, hypnotic or anxiolytic use, unspecified, in remission
+- id: t_F13_920
+  type: terminal
+  code: F13.920
+  description: Sedative, hypnotic or anxiolytic use, unspecified with intoxication, uncomplicated
+- id: t_F13_921
+  type: terminal
+  code: F13.921
+  description: Sedative, hypnotic or anxiolytic use, unspecified with intoxication delirium
+- id: t_F13_929
+  type: terminal
+  code: F13.929
+  description: Sedative, hypnotic or anxiolytic use, unspecified with intoxication, unspecified
+- id: t_F13_930
+  type: terminal
+  code: F13.930
+  description: Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, uncomplicated
+- id: t_F13_931
+  type: terminal
+  code: F13.931
+  description: Sedative, hypnotic or anxiolytic use, unspecified with withdrawal delirium
+- id: t_F13_932
+  type: terminal
+  code: F13.932
+  description: Sedative, hypnotic or anxiolytic use, unspecified with withdrawal with perceptual disturbances
+- id: t_F13_939
+  type: terminal
+  code: F13.939
+  description: Sedative, hypnotic or anxiolytic use, unspecified with withdrawal, unspecified
+- id: t_F13_94
+  type: terminal
+  code: F13.94
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced mood disorder
+- id: t_F13_950
+  type: terminal
+  code: F13.950
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    with delusions
+- id: t_F13_951
+  type: terminal
+  code: F13.951
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder
+    with hallucinations
+- id: t_F13_959
+  type: terminal
+  code: F13.959
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced psychotic disorder,
+    unspecified
+- id: t_F13_96
+  type: terminal
+  code: F13.96
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting
+    amnestic disorder
+- id: t_F13_97
+  type: terminal
+  code: F13.97
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced persisting
+    dementia
+- id: t_F13_980
+  type: terminal
+  code: F13.980
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced anxiety disorder
+- id: t_F13_981
+  type: terminal
+  code: F13.981
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sexual dysfunction
+- id: t_F13_982
+  type: terminal
+  code: F13.982
+  description: Sedative, hypnotic or anxiolytic use, unspecified with sedative, hypnotic or anxiolytic-induced sleep disorder
+- id: t_F13_988
+  type: terminal
+  code: F13.988
+  description: Sedative, hypnotic or anxiolytic use, unspecified with other sedative, hypnotic or anxiolytic-induced disorder
+- id: t_F13_99
+  type: terminal
+  code: F13.99
+  description: Sedative, hypnotic or anxiolytic use, unspecified with unspecified sedative, hypnotic or anxiolytic-induced
+    disorder

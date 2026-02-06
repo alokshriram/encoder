@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y33
+  title: Other specified events, undetermined intent
+  description: Guided coding for other specified events, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y33
+nodes:
+- id: q_Y33
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y33_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y33_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y33_XXXS
+- id: t_Y33_XXXA
+  type: terminal
+  code: Y33.XXXA
+  description: Other specified events, undetermined intent, initial encounter
+- id: t_Y33_XXXD
+  type: terminal
+  code: Y33.XXXD
+  description: Other specified events, undetermined intent, subsequent encounter
+- id: t_Y33_XXXS
+  type: terminal
+  code: Y33.XXXS
+  description: Other specified events, undetermined intent, sequela

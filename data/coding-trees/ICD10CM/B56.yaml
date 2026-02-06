@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B56
+  title: African trypanosomiasis
+  description: Guided coding for african trypanosomiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B56
+nodes:
+- id: q_B56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Gambiense trypanosomiasis
+    code: gambiense_trypanosomiasis
+    next: t_B56_0
+  - text: Rhodesiense trypanosomiasis
+    code: rhodesiense_trypanosomiasis
+    next: t_B56_1
+  - text: unspecified
+    code: unspecified
+    next: t_B56_9
+- id: t_B56_0
+  type: terminal
+  code: B56.0
+  description: Gambiense trypanosomiasis
+- id: t_B56_1
+  type: terminal
+  code: B56.1
+  description: Rhodesiense trypanosomiasis
+- id: t_B56_9
+  type: terminal
+  code: B56.9
+  description: African trypanosomiasis, unspecified

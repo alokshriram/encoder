@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R13
+  title: Aphagia and dysphagia
+  description: Guided coding for aphagia and dysphagia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R13
+nodes:
+- id: q_R13
+  type: question
+  question: 'Select the specific type of aphagia and dysphagia:'
+  answers:
+  - text: Aphagia
+    code: aphagia
+    next: t_R13_0
+  - text: Dysphagia
+    code: dysphagia
+    next: q_R13_1
+- id: q_R13_1
+  type: question
+  question: 'Select the specific type of dysphagia:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_R13_10
+  - text: oral phase
+    code: oral_phase
+    next: t_R13_11
+  - text: oropharyngeal phase
+    code: oropharyngeal_phase
+    next: t_R13_12
+  - text: pharyngeal phase
+    code: pharyngeal_phase
+    next: t_R13_13
+  - text: pharyngoesophageal phase
+    code: pharyngoesophageal_phase
+    next: t_R13_14
+  - text: Other dysphagia
+    code: other_dysphagia
+    next: t_R13_19
+- id: t_R13_0
+  type: terminal
+  code: R13.0
+  description: Aphagia
+- id: t_R13_10
+  type: terminal
+  code: R13.10
+  description: Dysphagia, unspecified
+- id: t_R13_11
+  type: terminal
+  code: R13.11
+  description: Dysphagia, oral phase
+- id: t_R13_12
+  type: terminal
+  code: R13.12
+  description: Dysphagia, oropharyngeal phase
+- id: t_R13_13
+  type: terminal
+  code: R13.13
+  description: Dysphagia, pharyngeal phase
+- id: t_R13_14
+  type: terminal
+  code: R13.14
+  description: Dysphagia, pharyngoesophageal phase
+- id: t_R13_19
+  type: terminal
+  code: R13.19
+  description: Other dysphagia

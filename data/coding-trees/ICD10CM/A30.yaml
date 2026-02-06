@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A30
+  title: Leprosy [Hansen's disease]
+  description: Guided coding for leprosy [hansen's disease]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A30
+nodes:
+- id: q_A30
+  type: question
+  question: 'Select the specific type of leprosy [hansen''s disease]:'
+  answers:
+  - text: Indeterminate leprosy
+    code: indeterminate_leprosy
+    next: t_A30_0
+  - text: Tuberculoid leprosy
+    code: tuberculoid_leprosy
+    next: t_A30_1
+  - text: Borderline tuberculoid leprosy
+    code: borderline_tuberculoid_leprosy
+    next: t_A30_2
+  - text: Borderline leprosy
+    code: borderline_leprosy
+    next: t_A30_3
+  - text: Borderline lepromatous leprosy
+    code: borderline_lepromatous_leprosy
+    next: t_A30_4
+  - text: Lepromatous leprosy
+    code: lepromatous_leprosy
+    next: t_A30_5
+  - text: Other forms of leprosy
+    code: other_forms_of_leprosy
+    next: t_A30_8
+  - text: Leprosy, unspecified
+    code: leprosy_unspecified
+    next: t_A30_9
+- id: t_A30_0
+  type: terminal
+  code: A30.0
+  description: Indeterminate leprosy
+- id: t_A30_1
+  type: terminal
+  code: A30.1
+  description: Tuberculoid leprosy
+- id: t_A30_2
+  type: terminal
+  code: A30.2
+  description: Borderline tuberculoid leprosy
+- id: t_A30_3
+  type: terminal
+  code: A30.3
+  description: Borderline leprosy
+- id: t_A30_4
+  type: terminal
+  code: A30.4
+  description: Borderline lepromatous leprosy
+- id: t_A30_5
+  type: terminal
+  code: A30.5
+  description: Lepromatous leprosy
+- id: t_A30_8
+  type: terminal
+  code: A30.8
+  description: Other forms of leprosy
+- id: t_A30_9
+  type: terminal
+  code: A30.9
+  description: Leprosy, unspecified

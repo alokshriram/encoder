@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H94
+  title: Other disorders of ear in diseases classified elsewhere
+  description: Guided coding for other disorders of ear in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H94
+nodes:
+- id: q_H94
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: Acoustic neuritis in infectious and parasitic diseases classified elsewhere
+    code: acoustic_neuritis_in_infectiou
+    next: q_H94_0
+  - text: specified disorders of ear in diseases classified elsewhere
+    code: specified_disorders_of_ear_in_
+    next: q_H94_8
+- id: q_H94_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H94_00
+  - text: right ear
+    code: right_ear
+    next: t_H94_01
+  - text: left ear
+    code: left_ear
+    next: t_H94_02
+  - text: bilateral
+    code: bilateral
+    next: t_H94_03
+- id: q_H94_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H94_80
+  - text: right ear in diseases classified elsewhere
+    code: right_ear_in_diseases_classifi
+    next: t_H94_81
+  - text: left ear in diseases classified elsewhere
+    code: left_ear_in_diseases_classifie
+    next: t_H94_82
+  - text: bilateral
+    code: bilateral
+    next: t_H94_83
+- id: t_H94_00
+  type: terminal
+  code: H94.00
+  description: Acoustic neuritis in infectious and parasitic diseases classified elsewhere, unspecified ear
+- id: t_H94_01
+  type: terminal
+  code: H94.01
+  description: Acoustic neuritis in infectious and parasitic diseases classified elsewhere, right ear
+- id: t_H94_02
+  type: terminal
+  code: H94.02
+  description: Acoustic neuritis in infectious and parasitic diseases classified elsewhere, left ear
+- id: t_H94_03
+  type: terminal
+  code: H94.03
+  description: Acoustic neuritis in infectious and parasitic diseases classified elsewhere, bilateral
+- id: t_H94_80
+  type: terminal
+  code: H94.80
+  description: Other specified disorders of ear in diseases classified elsewhere, unspecified ear
+- id: t_H94_81
+  type: terminal
+  code: H94.81
+  description: Other specified disorders of right ear in diseases classified elsewhere
+- id: t_H94_82
+  type: terminal
+  code: H94.82
+  description: Other specified disorders of left ear in diseases classified elsewhere
+- id: t_H94_83
+  type: terminal
+  code: H94.83
+  description: Other specified disorders of ear in diseases classified elsewhere, bilateral

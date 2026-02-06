@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z37
+  title: Outcome of delivery
+  description: Guided coding for outcome of delivery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z37
+nodes:
+- id: q_Z37
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Single live birth
+    code: single_live_birth
+    next: t_Z37_0
+  - text: Single stillbirth
+    code: single_stillbirth
+    next: t_Z37_1
+  - text: Twins, both liveborn
+    code: twins_both_liveborn
+    next: t_Z37_2
+  - text: Twins, one liveborn and one stillborn
+    code: twins_one_liveborn_and_one_sti
+    next: t_Z37_3
+  - text: Twins, both stillborn
+    code: twins_both_stillborn
+    next: t_Z37_4
+  - text: Other multiple births, all liveborn
+    code: other_multiple_births_all_live
+    next: q_Z37_5
+  - text: Other multiple births, some liveborn
+    code: other_multiple_births_some_liv
+    next: q_Z37_6
+  - text: Other multiple births, all stillborn
+    code: other_multiple_births_all_stil
+    next: t_Z37_7
+  - text: unspecified
+    code: unspecified
+    next: t_Z37_9
+- id: q_Z37_5
+  type: question
+  question: 'Select the specific type of other multiple births, all liveborn:'
+  answers:
+  - text: Multiple births, unspecified, all liveborn
+    code: multiple_births_unspecified_al
+    next: t_Z37_50
+  - text: Triplets, all liveborn
+    code: triplets_all_liveborn
+    next: t_Z37_51
+  - text: Quadruplets, all liveborn
+    code: quadruplets_all_liveborn
+    next: t_Z37_52
+  - text: Quintuplets, all liveborn
+    code: quintuplets_all_liveborn
+    next: t_Z37_53
+  - text: Sextuplets, all liveborn
+    code: sextuplets_all_liveborn
+    next: t_Z37_54
+  - text: Other multiple births, all liveborn
+    code: other_multiple_births_all_live
+    next: t_Z37_59
+- id: q_Z37_6
+  type: question
+  question: 'Select the specific type of other multiple births, some liveborn:'
+  answers:
+  - text: Multiple births, unspecified, some liveborn
+    code: multiple_births_unspecified_so
+    next: t_Z37_60
+  - text: Triplets, some liveborn
+    code: triplets_some_liveborn
+    next: t_Z37_61
+  - text: Quadruplets, some liveborn
+    code: quadruplets_some_liveborn
+    next: t_Z37_62
+  - text: Quintuplets, some liveborn
+    code: quintuplets_some_liveborn
+    next: t_Z37_63
+  - text: Sextuplets, some liveborn
+    code: sextuplets_some_liveborn
+    next: t_Z37_64
+  - text: Other multiple births, some liveborn
+    code: other_multiple_births_some_liv
+    next: t_Z37_69
+- id: t_Z37_0
+  type: terminal
+  code: Z37.0
+  description: Single live birth
+- id: t_Z37_1
+  type: terminal
+  code: Z37.1
+  description: Single stillbirth
+- id: t_Z37_2
+  type: terminal
+  code: Z37.2
+  description: Twins, both liveborn
+- id: t_Z37_3
+  type: terminal
+  code: Z37.3
+  description: Twins, one liveborn and one stillborn
+- id: t_Z37_4
+  type: terminal
+  code: Z37.4
+  description: Twins, both stillborn
+- id: t_Z37_50
+  type: terminal
+  code: Z37.50
+  description: Multiple births, unspecified, all liveborn
+- id: t_Z37_51
+  type: terminal
+  code: Z37.51
+  description: Triplets, all liveborn
+- id: t_Z37_52
+  type: terminal
+  code: Z37.52
+  description: Quadruplets, all liveborn
+- id: t_Z37_53
+  type: terminal
+  code: Z37.53
+  description: Quintuplets, all liveborn
+- id: t_Z37_54
+  type: terminal
+  code: Z37.54
+  description: Sextuplets, all liveborn
+- id: t_Z37_59
+  type: terminal
+  code: Z37.59
+  description: Other multiple births, all liveborn
+- id: t_Z37_60
+  type: terminal
+  code: Z37.60
+  description: Multiple births, unspecified, some liveborn
+- id: t_Z37_61
+  type: terminal
+  code: Z37.61
+  description: Triplets, some liveborn
+- id: t_Z37_62
+  type: terminal
+  code: Z37.62
+  description: Quadruplets, some liveborn
+- id: t_Z37_63
+  type: terminal
+  code: Z37.63
+  description: Quintuplets, some liveborn
+- id: t_Z37_64
+  type: terminal
+  code: Z37.64
+  description: Sextuplets, some liveborn
+- id: t_Z37_69
+  type: terminal
+  code: Z37.69
+  description: Other multiple births, some liveborn
+- id: t_Z37_7
+  type: terminal
+  code: Z37.7
+  description: Other multiple births, all stillborn
+- id: t_Z37_9
+  type: terminal
+  code: Z37.9
+  description: Outcome of delivery, unspecified

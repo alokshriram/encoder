@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X92
+  title: Assault by drowning and submersion
+  description: Guided coding for assault by drowning and submersion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X92
+nodes:
+- id: q_X92
+  type: question
+  question: 'Select the specific type of assault by drowning and submersion:'
+  answers:
+  - text: while in bathtub
+    code: while_in_bathtub
+    next: q_X92_0
+  - text: while in swimming pool
+    code: while_in_swimming_pool
+    next: q_X92_1
+  - text: after push into swimming pool
+    code: after_push_into_swimming_pool
+    next: q_X92_2
+  - text: in natural water
+    code: in_natural_water
+    next: q_X92_3
+  - text: Other assault by drowning and submersion
+    code: other_assault_by_drowning_and_
+    next: q_X92_8
+  - text: unspecified
+    code: unspecified
+    next: q_X92_9
+- id: q_X92_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_0XXS
+- id: q_X92_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_1XXS
+- id: q_X92_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_2XXS
+- id: q_X92_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_3XXS
+- id: q_X92_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_8XXS
+- id: q_X92_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X92_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X92_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X92_9XXS
+- id: t_X92_0XXA
+  type: terminal
+  code: X92.0XXA
+  description: Assault by drowning and submersion while in bathtub, initial encounter
+- id: t_X92_0XXD
+  type: terminal
+  code: X92.0XXD
+  description: Assault by drowning and submersion while in bathtub, subsequent encounter
+- id: t_X92_0XXS
+  type: terminal
+  code: X92.0XXS
+  description: Assault by drowning and submersion while in bathtub, sequela
+- id: t_X92_1XXA
+  type: terminal
+  code: X92.1XXA
+  description: Assault by drowning and submersion while in swimming pool, initial encounter
+- id: t_X92_1XXD
+  type: terminal
+  code: X92.1XXD
+  description: Assault by drowning and submersion while in swimming pool, subsequent encounter
+- id: t_X92_1XXS
+  type: terminal
+  code: X92.1XXS
+  description: Assault by drowning and submersion while in swimming pool, sequela
+- id: t_X92_2XXA
+  type: terminal
+  code: X92.2XXA
+  description: Assault by drowning and submersion after push into swimming pool, initial encounter
+- id: t_X92_2XXD
+  type: terminal
+  code: X92.2XXD
+  description: Assault by drowning and submersion after push into swimming pool, subsequent encounter
+- id: t_X92_2XXS
+  type: terminal
+  code: X92.2XXS
+  description: Assault by drowning and submersion after push into swimming pool, sequela
+- id: t_X92_3XXA
+  type: terminal
+  code: X92.3XXA
+  description: Assault by drowning and submersion in natural water, initial encounter
+- id: t_X92_3XXD
+  type: terminal
+  code: X92.3XXD
+  description: Assault by drowning and submersion in natural water, subsequent encounter
+- id: t_X92_3XXS
+  type: terminal
+  code: X92.3XXS
+  description: Assault by drowning and submersion in natural water, sequela
+- id: t_X92_8XXA
+  type: terminal
+  code: X92.8XXA
+  description: Other assault by drowning and submersion, initial encounter
+- id: t_X92_8XXD
+  type: terminal
+  code: X92.8XXD
+  description: Other assault by drowning and submersion, subsequent encounter
+- id: t_X92_8XXS
+  type: terminal
+  code: X92.8XXS
+  description: Other assault by drowning and submersion, sequela
+- id: t_X92_9XXA
+  type: terminal
+  code: X92.9XXA
+  description: Assault by drowning and submersion, unspecified, initial encounter
+- id: t_X92_9XXD
+  type: terminal
+  code: X92.9XXD
+  description: Assault by drowning and submersion, unspecified, subsequent encounter
+- id: t_X92_9XXS
+  type: terminal
+  code: X92.9XXS
+  description: Assault by drowning and submersion, unspecified, sequela

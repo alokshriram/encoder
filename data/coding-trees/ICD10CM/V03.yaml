@@ -1,0 +1,608 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V03
+  title: Pedestrian injured in collision with car, pick-up truck or van
+  description: Guided coding for pedestrian injured in collision with car, pick-up truck or van
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V03
+nodes:
+- id: q_V03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in nontraffic accident
+    code: in_nontraffic_accident
+    next: q_V03_0
+  - text: in traffic accident
+    code: in_traffic_accident
+    next: q_V03_1
+  - text: unspecified whether traffic or nontraffic accident
+    code: unspecified_whether_traffic_or
+    next: q_V03_9
+- id: q_V03_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_00XD
+  - text: sequela
+    code: sequela
+    next: t_V03_00XS
+- id: q_V03_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_01XD
+  - text: sequela
+    code: sequela
+    next: t_V03_01XS
+- id: q_V03_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_02XD
+  - text: sequela
+    code: sequela
+    next: t_V03_02XS
+- id: q_V03_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_031D
+  - text: sequela
+    code: sequela
+    next: t_V03_031S
+- id: q_V03_038
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_038A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_038D
+  - text: sequela
+    code: sequela
+    next: t_V03_038S
+- id: q_V03_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with car, pick-up or van in nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V03_031
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van in nontraffic
+      accident
+    code: other_standing_micro_mobility_
+    next: q_V03_038
+- id: q_V03_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_09XD
+  - text: sequela
+    code: sequela
+    next: t_V03_09XS
+- id: q_V03_0
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with car, pick-up truck or van in nontraffic accident:'
+  answers:
+  - text: on foot injured in collision with car, pick-up truck or van in nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V03_00
+  - text: on roller-skates injured in collision with car, pick-up truck or van in nontraffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V03_01
+  - text: on skateboard injured in collision with car, pick-up truck or van in nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V03_02
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van in nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V03_03
+  - text: with other conveyance injured in collision with car, pick-up truck or van in nontraffic accident
+    code: with_other_conveyance_injured_
+    next: q_V03_09
+- id: q_V03_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_10XD
+  - text: sequela
+    code: sequela
+    next: t_V03_10XS
+- id: q_V03_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_11XD
+  - text: sequela
+    code: sequela
+    next: t_V03_11XS
+- id: q_V03_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_12XD
+  - text: sequela
+    code: sequela
+    next: t_V03_12XS
+- id: q_V03_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_131D
+  - text: sequela
+    code: sequela
+    next: t_V03_131S
+- id: q_V03_138
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_138A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_138D
+  - text: sequela
+    code: sequela
+    next: t_V03_138S
+- id: q_V03_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with car, pick-up or van in traffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V03_131
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van in traffic accident
+    code: other_standing_micro_mobility_
+    next: q_V03_138
+- id: q_V03_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_19XD
+  - text: sequela
+    code: sequela
+    next: t_V03_19XS
+- id: q_V03_1
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with car, pick-up truck or van in traffic accident:'
+  answers:
+  - text: on foot injured in collision with car, pick-up truck or van in traffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V03_10
+  - text: on roller-skates injured in collision with car, pick-up truck or van in traffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V03_11
+  - text: on skateboard injured in collision with car, pick-up truck or van in traffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V03_12
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van in traffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V03_13
+  - text: with other conveyance injured in collision with car, pick-up truck or van in traffic accident
+    code: with_other_conveyance_injured_
+    next: q_V03_19
+- id: q_V03_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_90XD
+  - text: sequela
+    code: sequela
+    next: t_V03_90XS
+- id: q_V03_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_91XD
+  - text: sequela
+    code: sequela
+    next: t_V03_91XS
+- id: q_V03_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_92XD
+  - text: sequela
+    code: sequela
+    next: t_V03_92XS
+- id: q_V03_931
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_931A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_931D
+  - text: sequela
+    code: sequela
+    next: t_V03_931S
+- id: q_V03_938
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_938A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_938D
+  - text: sequela
+    code: sequela
+    next: t_V03_938S
+- id: q_V03_93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with car, pick-up or van, unspecified whether traffic or nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V03_931
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van, unspecified whether
+      traffic or nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V03_938
+- id: q_V03_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V03_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V03_99XD
+  - text: sequela
+    code: sequela
+    next: t_V03_99XS
+- id: q_V03_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V03_90
+  - text: on roller-skates injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic
+      accident
+    code: on_roller_skates_injured_in_co
+    next: q_V03_91
+  - text: on skateboard injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V03_92
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or van, unspecified whether
+      traffic or nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V03_93
+  - text: with other conveyance injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic
+      accident
+    code: with_other_conveyance_injured_
+    next: q_V03_99
+- id: t_V03_00XA
+  type: terminal
+  code: V03.00XA
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in nontraffic accident, initial encounter
+- id: t_V03_00XD
+  type: terminal
+  code: V03.00XD
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in nontraffic accident, subsequent encounter
+- id: t_V03_00XS
+  type: terminal
+  code: V03.00XS
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V03_01XA
+  type: terminal
+  code: V03.01XA
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in nontraffic accident, initial
+    encounter
+- id: t_V03_01XD
+  type: terminal
+  code: V03.01XD
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V03_01XS
+  type: terminal
+  code: V03.01XS
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V03_02XA
+  type: terminal
+  code: V03.02XA
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in nontraffic accident, initial
+    encounter
+- id: t_V03_02XD
+  type: terminal
+  code: V03.02XD
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V03_02XS
+  type: terminal
+  code: V03.02XS
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V03_031A
+  type: terminal
+  code: V03.031A
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in nontraffic accident,
+    initial encounter
+- id: t_V03_031D
+  type: terminal
+  code: V03.031D
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in nontraffic accident,
+    subsequent encounter
+- id: t_V03_031S
+  type: terminal
+  code: V03.031S
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in nontraffic accident,
+    sequela
+- id: t_V03_038A
+  type: terminal
+  code: V03.038A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in nontraffic accident, initial encounter
+- id: t_V03_038D
+  type: terminal
+  code: V03.038D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in nontraffic accident, subsequent encounter
+- id: t_V03_038S
+  type: terminal
+  code: V03.038S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in nontraffic accident, sequela
+- id: t_V03_09XA
+  type: terminal
+  code: V03.09XA
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in nontraffic accident,
+    initial encounter
+- id: t_V03_09XD
+  type: terminal
+  code: V03.09XD
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in nontraffic accident,
+    subsequent encounter
+- id: t_V03_09XS
+  type: terminal
+  code: V03.09XS
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in nontraffic accident,
+    sequela
+- id: t_V03_10XA
+  type: terminal
+  code: V03.10XA
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in traffic accident, initial encounter
+- id: t_V03_10XD
+  type: terminal
+  code: V03.10XD
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in traffic accident, subsequent encounter
+- id: t_V03_10XS
+  type: terminal
+  code: V03.10XS
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V03_11XA
+  type: terminal
+  code: V03.11XA
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in traffic accident, initial
+    encounter
+- id: t_V03_11XD
+  type: terminal
+  code: V03.11XD
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V03_11XS
+  type: terminal
+  code: V03.11XS
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V03_12XA
+  type: terminal
+  code: V03.12XA
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in traffic accident, initial encounter
+- id: t_V03_12XD
+  type: terminal
+  code: V03.12XD
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V03_12XS
+  type: terminal
+  code: V03.12XS
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V03_131A
+  type: terminal
+  code: V03.131A
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in traffic accident,
+    initial encounter
+- id: t_V03_131D
+  type: terminal
+  code: V03.131D
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in traffic accident,
+    subsequent encounter
+- id: t_V03_131S
+  type: terminal
+  code: V03.131S
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van in traffic accident,
+    sequela
+- id: t_V03_138A
+  type: terminal
+  code: V03.138A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in traffic accident, initial encounter
+- id: t_V03_138D
+  type: terminal
+  code: V03.138D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in traffic accident, subsequent encounter
+- id: t_V03_138S
+  type: terminal
+  code: V03.138S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van in traffic accident, sequela
+- id: t_V03_19XA
+  type: terminal
+  code: V03.19XA
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in traffic accident, initial
+    encounter
+- id: t_V03_19XD
+  type: terminal
+  code: V03.19XD
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V03_19XS
+  type: terminal
+  code: V03.19XS
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V03_90XA
+  type: terminal
+  code: V03.90XA
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic
+    accident, initial encounter
+- id: t_V03_90XD
+  type: terminal
+  code: V03.90XD
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic
+    accident, subsequent encounter
+- id: t_V03_90XS
+  type: terminal
+  code: V03.90XS
+  description: Pedestrian on foot injured in collision with car, pick-up truck or van, unspecified whether traffic or nontraffic
+    accident, sequela
+- id: t_V03_91XA
+  type: terminal
+  code: V03.91XA
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V03_91XD
+  type: terminal
+  code: V03.91XD
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V03_91XS
+  type: terminal
+  code: V03.91XS
+  description: Pedestrian on roller-skates injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, sequela
+- id: t_V03_92XA
+  type: terminal
+  code: V03.92XA
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van, unspecified whether traffic or
+    nontraffic accident, initial encounter
+- id: t_V03_92XD
+  type: terminal
+  code: V03.92XD
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van, unspecified whether traffic or
+    nontraffic accident, subsequent encounter
+- id: t_V03_92XS
+  type: terminal
+  code: V03.92XS
+  description: Pedestrian on skateboard injured in collision with car, pick-up truck or van, unspecified whether traffic or
+    nontraffic accident, sequela
+- id: t_V03_931A
+  type: terminal
+  code: V03.931A
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van, unspecified whether
+    traffic or nontraffic accident, initial encounter
+- id: t_V03_931D
+  type: terminal
+  code: V03.931D
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van, unspecified whether
+    traffic or nontraffic accident, subsequent encounter
+- id: t_V03_931S
+  type: terminal
+  code: V03.931S
+  description: Pedestrian on standing electric scooter injured in collision with car, pick-up or van, unspecified whether
+    traffic or nontraffic accident, sequela
+- id: t_V03_938A
+  type: terminal
+  code: V03.938A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van, unspecified whether traffic or nontraffic accident, initial encounter
+- id: t_V03_938D
+  type: terminal
+  code: V03.938D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van, unspecified whether traffic or nontraffic accident, subsequent encounter
+- id: t_V03_938S
+  type: terminal
+  code: V03.938S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with car, pick-up or
+    van, unspecified whether traffic or nontraffic accident, sequela
+- id: t_V03_99XA
+  type: terminal
+  code: V03.99XA
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V03_99XD
+  type: terminal
+  code: V03.99XD
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V03_99XS
+  type: terminal
+  code: V03.99XS
+  description: Pedestrian with other conveyance injured in collision with car, pick-up truck or van, unspecified whether traffic
+    or nontraffic accident, sequela

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P55
+  title: Hemolytic disease of newborn
+  description: Guided coding for hemolytic disease of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P55
+nodes:
+- id: q_P55
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rh isoimmunization of newborn
+    code: rh_isoimmunization_of_newborn
+    next: t_P55_0
+  - text: ABO isoimmunization of newborn
+    code: abo_isoimmunization_of_newborn
+    next: t_P55_1
+  - text: Other hemolytic diseases of newborn
+    code: other_hemolytic_diseases_of_ne
+    next: t_P55_8
+  - text: unspecified
+    code: unspecified
+    next: t_P55_9
+- id: t_P55_0
+  type: terminal
+  code: P55.0
+  description: Rh isoimmunization of newborn
+- id: t_P55_1
+  type: terminal
+  code: P55.1
+  description: ABO isoimmunization of newborn
+- id: t_P55_8
+  type: terminal
+  code: P55.8
+  description: Other hemolytic diseases of newborn
+- id: t_P55_9
+  type: terminal
+  code: P55.9
+  description: Hemolytic disease of newborn, unspecified

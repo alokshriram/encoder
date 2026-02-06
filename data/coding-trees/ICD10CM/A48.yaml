@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A48
+  title: Other bacterial diseases, not elsewhere classified
+  description: Guided coding for other bacterial diseases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A48
+nodes:
+- id: q_A48
+  type: question
+  question: 'Select the specific type of other bacterial diseases, not elsewhere classified:'
+  answers:
+  - text: Gas gangrene
+    code: gas_gangrene
+    next: t_A48_0
+  - text: Legionnaires' disease
+    code: legionnaires_disease
+    next: t_A48_1
+  - text: Nonpneumonic Legionnaires' disease [Pontiac fever]
+    code: nonpneumonic_legionnaires_dise
+    next: t_A48_2
+  - text: Toxic shock syndrome
+    code: toxic_shock_syndrome
+    next: t_A48_3
+  - text: Brazilian purpuric fever
+    code: brazilian_purpuric_fever
+    next: t_A48_4
+  - text: specified botulism
+    code: specified_botulism
+    next: q_A48_5
+  - text: specified bacterial diseases
+    code: specified_bacterial_diseases
+    next: t_A48_8
+- id: q_A48_5
+  type: question
+  question: 'Select the specific type of other specified botulism:'
+  answers:
+  - text: Infant botulism
+    code: infant_botulism
+    next: t_A48_51
+  - text: Wound botulism
+    code: wound_botulism
+    next: t_A48_52
+- id: t_A48_0
+  type: terminal
+  code: A48.0
+  description: Gas gangrene
+- id: t_A48_1
+  type: terminal
+  code: A48.1
+  description: Legionnaires' disease
+- id: t_A48_2
+  type: terminal
+  code: A48.2
+  description: Nonpneumonic Legionnaires' disease [Pontiac fever]
+- id: t_A48_3
+  type: terminal
+  code: A48.3
+  description: Toxic shock syndrome
+- id: t_A48_4
+  type: terminal
+  code: A48.4
+  description: Brazilian purpuric fever
+- id: t_A48_51
+  type: terminal
+  code: A48.51
+  description: Infant botulism
+- id: t_A48_52
+  type: terminal
+  code: A48.52
+  description: Wound botulism
+- id: t_A48_8
+  type: terminal
+  code: A48.8
+  description: Other specified bacterial diseases

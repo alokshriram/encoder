@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D74
+  title: Methemoglobinemia
+  description: Guided coding for methemoglobinemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D74
+nodes:
+- id: q_D74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital methemoglobinemia
+    code: congenital_methemoglobinemia
+    next: t_D74_0
+  - text: Other methemoglobinemias
+    code: other_methemoglobinemias
+    next: t_D74_8
+  - text: unspecified
+    code: unspecified
+    next: t_D74_9
+- id: t_D74_0
+  type: terminal
+  code: D74.0
+  description: Congenital methemoglobinemia
+- id: t_D74_8
+  type: terminal
+  code: D74.8
+  description: Other methemoglobinemias
+- id: t_D74_9
+  type: terminal
+  code: D74.9
+  description: Methemoglobinemia, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W52
+  title: Crushed, pushed or stepped on by crowd or human stampede
+  description: Guided coding for crushed, pushed or stepped on by crowd or human stampede
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W52
+nodes:
+- id: q_W52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W52_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W52_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W52_XXXS
+- id: t_W52_XXXA
+  type: terminal
+  code: W52.XXXA
+  description: Crushed, pushed or stepped on by crowd or human stampede, initial encounter
+- id: t_W52_XXXD
+  type: terminal
+  code: W52.XXXD
+  description: Crushed, pushed or stepped on by crowd or human stampede, subsequent encounter
+- id: t_W52_XXXS
+  type: terminal
+  code: W52.XXXS
+  description: Crushed, pushed or stepped on by crowd or human stampede, sequela

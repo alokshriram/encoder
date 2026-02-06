@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C79
+  title: Secondary malignant neoplasm of other and unspecified sites
+  description: Guided coding for secondary malignant neoplasm of other and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C79
+nodes:
+- id: q_C79
+  type: question
+  question: 'Select the specific type of secondary malignant neoplasm of other and unspecified sites:'
+  answers:
+  - text: kidney and renal pelvis
+    code: kidney_and_renal_pelvis
+    next: q_C79_0
+  - text: bladder and other and unspecified urinary organs
+    code: bladder_and_other_and_unspecif
+    next: q_C79_1
+  - text: skin
+    code: skin
+    next: t_C79_2
+  - text: brain and cerebral meninges
+    code: brain_and_cerebral_meninges
+    next: q_C79_3
+  - text: parts of nervous system
+    code: parts_of_nervous_system
+    next: q_C79_4
+  - text: bone and bone marrow
+    code: bone_and_bone_marrow
+    next: q_C79_5
+  - text: ovary
+    code: ovary
+    next: q_C79_6
+  - text: adrenal gland
+    code: adrenal_gland
+    next: q_C79_7
+  - text: specified sites
+    code: specified_sites
+    next: q_C79_8
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C79_9
+- id: q_C79_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified kidney and renal pelvis
+    code: unspecified_kidney_and_renal_p
+    next: t_C79_00
+  - text: right kidney and renal pelvis
+    code: right_kidney_and_renal_pelvis
+    next: t_C79_01
+  - text: left kidney and renal pelvis
+    code: left_kidney_and_renal_pelvis
+    next: t_C79_02
+- id: q_C79_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified urinary organs
+    code: unspecified_urinary_organs
+    next: t_C79_10
+  - text: Secondary malignant neoplasm of bladder
+    code: secondary_malignant_neoplasm_o
+    next: t_C79_11
+  - text: other urinary organs
+    code: other_urinary_organs
+    next: t_C79_19
+- id: q_C79_3
+  type: question
+  question: 'Select the specific type of secondary malignant neoplasm of brain and cerebral meninges:'
+  answers:
+  - text: Secondary malignant neoplasm of brain
+    code: secondary_malignant_neoplasm_o
+    next: t_C79_31
+  - text: cerebral meninges
+    code: cerebral_meninges
+    next: t_C79_32
+- id: q_C79_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of nervous system
+    code: unspecified_part_of_nervous_sy
+    next: t_C79_40
+  - text: parts of nervous system
+    code: parts_of_nervous_system
+    next: t_C79_49
+- id: q_C79_5
+  type: question
+  question: 'Select the specific type of secondary malignant neoplasm of bone and bone marrow:'
+  answers:
+  - text: Secondary malignant neoplasm of bone
+    code: secondary_malignant_neoplasm_o
+    next: t_C79_51
+  - text: marrow
+    code: marrow
+    next: t_C79_52
+- id: q_C79_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ovary
+    code: unspecified_ovary
+    next: t_C79_60
+  - text: right ovary
+    code: right_ovary
+    next: t_C79_61
+  - text: left ovary
+    code: left_ovary
+    next: t_C79_62
+  - text: bilateral ovaries
+    code: bilateral_ovaries
+    next: t_C79_63
+- id: q_C79_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified adrenal gland
+    code: unspecified_adrenal_gland
+    next: t_C79_70
+  - text: right adrenal gland
+    code: right_adrenal_gland
+    next: t_C79_71
+  - text: left adrenal gland
+    code: left_adrenal_gland
+    next: t_C79_72
+- id: q_C79_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: breast
+    code: breast
+    next: t_C79_81
+  - text: genital organs
+    code: genital_organs
+    next: t_C79_82
+  - text: Secondary malignant neoplasm of other specified sites
+    code: secondary_malignant_neoplasm_o
+    next: t_C79_89
+- id: t_C79_00
+  type: terminal
+  code: C79.00
+  description: Secondary malignant neoplasm of unspecified kidney and renal pelvis
+- id: t_C79_01
+  type: terminal
+  code: C79.01
+  description: Secondary malignant neoplasm of right kidney and renal pelvis
+- id: t_C79_02
+  type: terminal
+  code: C79.02
+  description: Secondary malignant neoplasm of left kidney and renal pelvis
+- id: t_C79_10
+  type: terminal
+  code: C79.10
+  description: Secondary malignant neoplasm of unspecified urinary organs
+- id: t_C79_11
+  type: terminal
+  code: C79.11
+  description: Secondary malignant neoplasm of bladder
+- id: t_C79_19
+  type: terminal
+  code: C79.19
+  description: Secondary malignant neoplasm of other urinary organs
+- id: t_C79_2
+  type: terminal
+  code: C79.2
+  description: Secondary malignant neoplasm of skin
+- id: t_C79_31
+  type: terminal
+  code: C79.31
+  description: Secondary malignant neoplasm of brain
+- id: t_C79_32
+  type: terminal
+  code: C79.32
+  description: Secondary malignant neoplasm of cerebral meninges
+- id: t_C79_40
+  type: terminal
+  code: C79.40
+  description: Secondary malignant neoplasm of unspecified part of nervous system
+- id: t_C79_49
+  type: terminal
+  code: C79.49
+  description: Secondary malignant neoplasm of other parts of nervous system
+- id: t_C79_51
+  type: terminal
+  code: C79.51
+  description: Secondary malignant neoplasm of bone
+- id: t_C79_52
+  type: terminal
+  code: C79.52
+  description: Secondary malignant neoplasm of bone marrow
+- id: t_C79_60
+  type: terminal
+  code: C79.60
+  description: Secondary malignant neoplasm of unspecified ovary
+- id: t_C79_61
+  type: terminal
+  code: C79.61
+  description: Secondary malignant neoplasm of right ovary
+- id: t_C79_62
+  type: terminal
+  code: C79.62
+  description: Secondary malignant neoplasm of left ovary
+- id: t_C79_63
+  type: terminal
+  code: C79.63
+  description: Secondary malignant neoplasm of bilateral ovaries
+- id: t_C79_70
+  type: terminal
+  code: C79.70
+  description: Secondary malignant neoplasm of unspecified adrenal gland
+- id: t_C79_71
+  type: terminal
+  code: C79.71
+  description: Secondary malignant neoplasm of right adrenal gland
+- id: t_C79_72
+  type: terminal
+  code: C79.72
+  description: Secondary malignant neoplasm of left adrenal gland
+- id: t_C79_81
+  type: terminal
+  code: C79.81
+  description: Secondary malignant neoplasm of breast
+- id: t_C79_82
+  type: terminal
+  code: C79.82
+  description: Secondary malignant neoplasm of genital organs
+- id: t_C79_89
+  type: terminal
+  code: C79.89
+  description: Secondary malignant neoplasm of other specified sites
+- id: t_C79_9
+  type: terminal
+  code: C79.9
+  description: Secondary malignant neoplasm of unspecified site

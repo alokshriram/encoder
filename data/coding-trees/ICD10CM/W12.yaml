@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W12
+  title: Fall on and from scaffolding
+  description: Guided coding for fall on and from scaffolding
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W12
+nodes:
+- id: q_W12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W12_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W12_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W12_XXXS
+- id: t_W12_XXXA
+  type: terminal
+  code: W12.XXXA
+  description: Fall on and from scaffolding, initial encounter
+- id: t_W12_XXXD
+  type: terminal
+  code: W12.XXXD
+  description: Fall on and from scaffolding, subsequent encounter
+- id: t_W12_XXXS
+  type: terminal
+  code: W12.XXXS
+  description: Fall on and from scaffolding, sequela

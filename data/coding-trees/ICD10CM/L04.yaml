@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L04
+  title: Acute lymphadenitis
+  description: Guided coding for acute lymphadenitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L04
+nodes:
+- id: q_L04
+  type: question
+  question: 'Select the specific type of acute lymphadenitis:'
+  answers:
+  - text: of face, head and neck
+    code: of_face_head_and_neck
+    next: t_L04_0
+  - text: of trunk
+    code: of_trunk
+    next: t_L04_1
+  - text: of upper limb
+    code: of_upper_limb
+    next: t_L04_2
+  - text: of lower limb
+    code: of_lower_limb
+    next: t_L04_3
+  - text: of other sites
+    code: of_other_sites
+    next: t_L04_8
+  - text: unspecified
+    code: unspecified
+    next: t_L04_9
+- id: t_L04_0
+  type: terminal
+  code: L04.0
+  description: Acute lymphadenitis of face, head and neck
+- id: t_L04_1
+  type: terminal
+  code: L04.1
+  description: Acute lymphadenitis of trunk
+- id: t_L04_2
+  type: terminal
+  code: L04.2
+  description: Acute lymphadenitis of upper limb
+- id: t_L04_3
+  type: terminal
+  code: L04.3
+  description: Acute lymphadenitis of lower limb
+- id: t_L04_8
+  type: terminal
+  code: L04.8
+  description: Acute lymphadenitis of other sites
+- id: t_L04_9
+  type: terminal
+  code: L04.9
+  description: Acute lymphadenitis, unspecified

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L41
+  title: Parapsoriasis
+  description: Guided coding for parapsoriasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L41
+nodes:
+- id: q_L41
+  type: question
+  question: 'Select the specific type of parapsoriasis:'
+  answers:
+  - text: Pityriasis lichenoides et varioliformis acuta
+    code: pityriasis_lichenoides_et_vari
+    next: t_L41_0
+  - text: Pityriasis lichenoides chronica
+    code: pityriasis_lichenoides_chronic
+    next: t_L41_1
+  - text: Small plaque parapsoriasis
+    code: small_plaque_parapsoriasis
+    next: t_L41_3
+  - text: Large plaque parapsoriasis
+    code: large_plaque_parapsoriasis
+    next: t_L41_4
+  - text: Retiform parapsoriasis
+    code: retiform_parapsoriasis
+    next: t_L41_5
+  - text: Other parapsoriasis
+    code: other_parapsoriasis
+    next: t_L41_8
+  - text: unspecified
+    code: unspecified
+    next: t_L41_9
+- id: t_L41_0
+  type: terminal
+  code: L41.0
+  description: Pityriasis lichenoides et varioliformis acuta
+- id: t_L41_1
+  type: terminal
+  code: L41.1
+  description: Pityriasis lichenoides chronica
+- id: t_L41_3
+  type: terminal
+  code: L41.3
+  description: Small plaque parapsoriasis
+- id: t_L41_4
+  type: terminal
+  code: L41.4
+  description: Large plaque parapsoriasis
+- id: t_L41_5
+  type: terminal
+  code: L41.5
+  description: Retiform parapsoriasis
+- id: t_L41_8
+  type: terminal
+  code: L41.8
+  description: Other parapsoriasis
+- id: t_L41_9
+  type: terminal
+  code: L41.9
+  description: Parapsoriasis, unspecified

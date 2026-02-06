@@ -1,0 +1,449 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H34
+  title: Retinal vascular occlusions
+  description: Guided coding for retinal vascular occlusions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H34
+nodes:
+- id: q_H34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Transient retinal artery occlusion
+    code: transient_retinal_artery_occlu
+    next: q_H34_0
+  - text: Central retinal artery occlusion
+    code: central_retinal_artery_occlusi
+    next: q_H34_1
+  - text: Other retinal artery occlusions
+    code: other_retinal_artery_occlusion
+    next: q_H34_2
+  - text: Other retinal vascular occlusions
+    code: other_retinal_vascular_occlusi
+    next: q_H34_8
+  - text: Unspecified retinal vascular occlusion
+    code: unspecified_retinal_vascular_o
+    next: t_H34_9
+- id: q_H34_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H34_00
+  - text: right eye
+    code: right_eye
+    next: t_H34_01
+  - text: left eye
+    code: left_eye
+    next: t_H34_02
+  - text: bilateral
+    code: bilateral
+    next: t_H34_03
+- id: q_H34_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H34_10
+  - text: right eye
+    code: right_eye
+    next: t_H34_11
+  - text: left eye
+    code: left_eye
+    next: t_H34_12
+  - text: bilateral
+    code: bilateral
+    next: t_H34_13
+- id: q_H34_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H34_211
+  - text: left eye
+    code: left_eye
+    next: t_H34_212
+  - text: bilateral
+    code: bilateral
+    next: t_H34_213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H34_219
+- id: q_H34_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H34_231
+  - text: left eye
+    code: left_eye
+    next: t_H34_232
+  - text: bilateral
+    code: bilateral
+    next: t_H34_233
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H34_239
+- id: q_H34_2
+  type: question
+  question: 'Select the specific type of other retinal artery occlusions:'
+  answers:
+  - text: Partial retinal artery occlusion
+    code: partial_retinal_artery_occlusi
+    next: q_H34_21
+  - text: Retinal artery branch occlusion
+    code: retinal_artery_branch_occlusio
+    next: q_H34_23
+- id: q_H34_811
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8110
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8111
+  - text: stable
+    code: stable
+    next: t_H34_8112
+- id: q_H34_812
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8120
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8121
+  - text: stable
+    code: stable
+    next: t_H34_8122
+- id: q_H34_813
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8130
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8131
+  - text: stable
+    code: stable
+    next: t_H34_8132
+- id: q_H34_819
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8190
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8191
+  - text: stable
+    code: stable
+    next: t_H34_8192
+- id: q_H34_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H34_811
+  - text: left eye
+    code: left_eye
+    next: q_H34_812
+  - text: bilateral
+    code: bilateral
+    next: q_H34_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H34_819
+- id: q_H34_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H34_821
+  - text: left eye
+    code: left_eye
+    next: t_H34_822
+  - text: bilateral
+    code: bilateral
+    next: t_H34_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H34_829
+- id: q_H34_831
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8310
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8311
+  - text: stable
+    code: stable
+    next: t_H34_8312
+- id: q_H34_832
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8320
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8321
+  - text: stable
+    code: stable
+    next: t_H34_8322
+- id: q_H34_833
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8330
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8331
+  - text: stable
+    code: stable
+    next: t_H34_8332
+- id: q_H34_839
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_H34_8390
+  - text: with retinal neovascularization
+    code: with_retinal_neovascularizatio
+    next: t_H34_8391
+  - text: stable
+    code: stable
+    next: t_H34_8392
+- id: q_H34_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H34_831
+  - text: left eye
+    code: left_eye
+    next: q_H34_832
+  - text: bilateral
+    code: bilateral
+    next: q_H34_833
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H34_839
+- id: q_H34_8
+  type: question
+  question: 'Select the specific type of other retinal vascular occlusions:'
+  answers:
+  - text: Central retinal vein occlusion
+    code: central_retinal_vein_occlusion
+    next: q_H34_81
+  - text: Venous engorgement
+    code: venous_engorgement
+    next: q_H34_82
+  - text: Tributary (branch) retinal vein occlusion
+    code: tributary_branch_retinal_vein_
+    next: q_H34_83
+- id: t_H34_00
+  type: terminal
+  code: H34.00
+  description: Transient retinal artery occlusion, unspecified eye
+- id: t_H34_01
+  type: terminal
+  code: H34.01
+  description: Transient retinal artery occlusion, right eye
+- id: t_H34_02
+  type: terminal
+  code: H34.02
+  description: Transient retinal artery occlusion, left eye
+- id: t_H34_03
+  type: terminal
+  code: H34.03
+  description: Transient retinal artery occlusion, bilateral
+- id: t_H34_10
+  type: terminal
+  code: H34.10
+  description: Central retinal artery occlusion, unspecified eye
+- id: t_H34_11
+  type: terminal
+  code: H34.11
+  description: Central retinal artery occlusion, right eye
+- id: t_H34_12
+  type: terminal
+  code: H34.12
+  description: Central retinal artery occlusion, left eye
+- id: t_H34_13
+  type: terminal
+  code: H34.13
+  description: Central retinal artery occlusion, bilateral
+- id: t_H34_211
+  type: terminal
+  code: H34.211
+  description: Partial retinal artery occlusion, right eye
+- id: t_H34_212
+  type: terminal
+  code: H34.212
+  description: Partial retinal artery occlusion, left eye
+- id: t_H34_213
+  type: terminal
+  code: H34.213
+  description: Partial retinal artery occlusion, bilateral
+- id: t_H34_219
+  type: terminal
+  code: H34.219
+  description: Partial retinal artery occlusion, unspecified eye
+- id: t_H34_231
+  type: terminal
+  code: H34.231
+  description: Retinal artery branch occlusion, right eye
+- id: t_H34_232
+  type: terminal
+  code: H34.232
+  description: Retinal artery branch occlusion, left eye
+- id: t_H34_233
+  type: terminal
+  code: H34.233
+  description: Retinal artery branch occlusion, bilateral
+- id: t_H34_239
+  type: terminal
+  code: H34.239
+  description: Retinal artery branch occlusion, unspecified eye
+- id: t_H34_8110
+  type: terminal
+  code: H34.8110
+  description: Central retinal vein occlusion, right eye, with macular edema
+- id: t_H34_8111
+  type: terminal
+  code: H34.8111
+  description: Central retinal vein occlusion, right eye, with retinal neovascularization
+- id: t_H34_8112
+  type: terminal
+  code: H34.8112
+  description: Central retinal vein occlusion, right eye, stable
+- id: t_H34_8120
+  type: terminal
+  code: H34.8120
+  description: Central retinal vein occlusion, left eye, with macular edema
+- id: t_H34_8121
+  type: terminal
+  code: H34.8121
+  description: Central retinal vein occlusion, left eye, with retinal neovascularization
+- id: t_H34_8122
+  type: terminal
+  code: H34.8122
+  description: Central retinal vein occlusion, left eye, stable
+- id: t_H34_8130
+  type: terminal
+  code: H34.8130
+  description: Central retinal vein occlusion, bilateral, with macular edema
+- id: t_H34_8131
+  type: terminal
+  code: H34.8131
+  description: Central retinal vein occlusion, bilateral, with retinal neovascularization
+- id: t_H34_8132
+  type: terminal
+  code: H34.8132
+  description: Central retinal vein occlusion, bilateral, stable
+- id: t_H34_8190
+  type: terminal
+  code: H34.8190
+  description: Central retinal vein occlusion, unspecified eye, with macular edema
+- id: t_H34_8191
+  type: terminal
+  code: H34.8191
+  description: Central retinal vein occlusion, unspecified eye, with retinal neovascularization
+- id: t_H34_8192
+  type: terminal
+  code: H34.8192
+  description: Central retinal vein occlusion, unspecified eye, stable
+- id: t_H34_821
+  type: terminal
+  code: H34.821
+  description: Venous engorgement, right eye
+- id: t_H34_822
+  type: terminal
+  code: H34.822
+  description: Venous engorgement, left eye
+- id: t_H34_823
+  type: terminal
+  code: H34.823
+  description: Venous engorgement, bilateral
+- id: t_H34_829
+  type: terminal
+  code: H34.829
+  description: Venous engorgement, unspecified eye
+- id: t_H34_8310
+  type: terminal
+  code: H34.8310
+  description: Tributary (branch) retinal vein occlusion, right eye, with macular edema
+- id: t_H34_8311
+  type: terminal
+  code: H34.8311
+  description: Tributary (branch) retinal vein occlusion, right eye, with retinal neovascularization
+- id: t_H34_8312
+  type: terminal
+  code: H34.8312
+  description: Tributary (branch) retinal vein occlusion, right eye, stable
+- id: t_H34_8320
+  type: terminal
+  code: H34.8320
+  description: Tributary (branch) retinal vein occlusion, left eye, with macular edema
+- id: t_H34_8321
+  type: terminal
+  code: H34.8321
+  description: Tributary (branch) retinal vein occlusion, left eye, with retinal neovascularization
+- id: t_H34_8322
+  type: terminal
+  code: H34.8322
+  description: Tributary (branch) retinal vein occlusion, left eye, stable
+- id: t_H34_8330
+  type: terminal
+  code: H34.8330
+  description: Tributary (branch) retinal vein occlusion, bilateral, with macular edema
+- id: t_H34_8331
+  type: terminal
+  code: H34.8331
+  description: Tributary (branch) retinal vein occlusion, bilateral, with retinal neovascularization
+- id: t_H34_8332
+  type: terminal
+  code: H34.8332
+  description: Tributary (branch) retinal vein occlusion, bilateral, stable
+- id: t_H34_8390
+  type: terminal
+  code: H34.8390
+  description: Tributary (branch) retinal vein occlusion, unspecified eye, with macular edema
+- id: t_H34_8391
+  type: terminal
+  code: H34.8391
+  description: Tributary (branch) retinal vein occlusion, unspecified eye, with retinal neovascularization
+- id: t_H34_8392
+  type: terminal
+  code: H34.8392
+  description: Tributary (branch) retinal vein occlusion, unspecified eye, stable
+- id: t_H34_9
+  type: terminal
+  code: H34.9
+  description: Unspecified retinal vascular occlusion

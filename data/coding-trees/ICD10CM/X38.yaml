@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X38
+  title: Flood
+  description: Guided coding for flood
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X38
+nodes:
+- id: q_X38
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X38_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X38_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X38_XXXS
+- id: t_X38_XXXA
+  type: terminal
+  code: X38.XXXA
+  description: Flood, initial encounter
+- id: t_X38_XXXD
+  type: terminal
+  code: X38.XXXD
+  description: Flood, subsequent encounter
+- id: t_X38_XXXS
+  type: terminal
+  code: X38.XXXS
+  description: Flood, sequela

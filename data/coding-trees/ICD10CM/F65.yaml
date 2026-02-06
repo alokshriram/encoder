@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F65
+  title: Paraphilias
+  description: Guided coding for paraphilias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F65
+nodes:
+- id: q_F65
+  type: question
+  question: 'Select the specific type of paraphilias:'
+  answers:
+  - text: Fetishism
+    code: fetishism
+    next: t_F65_0
+  - text: Transvestic fetishism
+    code: transvestic_fetishism
+    next: t_F65_1
+  - text: Exhibitionism
+    code: exhibitionism
+    next: t_F65_2
+  - text: Voyeurism
+    code: voyeurism
+    next: t_F65_3
+  - text: Pedophilia
+    code: pedophilia
+    next: t_F65_4
+  - text: Sadomasochism
+    code: sadomasochism
+    next: q_F65_5
+  - text: Other paraphilias
+    code: other_paraphilias
+    next: q_F65_8
+  - text: Paraphilia, unspecified
+    code: paraphilia_unspecified
+    next: t_F65_9
+- id: q_F65_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F65_50
+  - text: Sexual masochism
+    code: sexual_masochism
+    next: t_F65_51
+  - text: Sexual sadism
+    code: sexual_sadism
+    next: t_F65_52
+- id: q_F65_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Frotteurism
+    code: frotteurism
+    next: t_F65_81
+  - text: Other paraphilias
+    code: other_paraphilias
+    next: t_F65_89
+- id: t_F65_0
+  type: terminal
+  code: F65.0
+  description: Fetishism
+- id: t_F65_1
+  type: terminal
+  code: F65.1
+  description: Transvestic fetishism
+- id: t_F65_2
+  type: terminal
+  code: F65.2
+  description: Exhibitionism
+- id: t_F65_3
+  type: terminal
+  code: F65.3
+  description: Voyeurism
+- id: t_F65_4
+  type: terminal
+  code: F65.4
+  description: Pedophilia
+- id: t_F65_50
+  type: terminal
+  code: F65.50
+  description: Sadomasochism, unspecified
+- id: t_F65_51
+  type: terminal
+  code: F65.51
+  description: Sexual masochism
+- id: t_F65_52
+  type: terminal
+  code: F65.52
+  description: Sexual sadism
+- id: t_F65_81
+  type: terminal
+  code: F65.81
+  description: Frotteurism
+- id: t_F65_89
+  type: terminal
+  code: F65.89
+  description: Other paraphilias
+- id: t_F65_9
+  type: terminal
+  code: F65.9
+  description: Paraphilia, unspecified

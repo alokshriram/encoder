@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E31
+  title: Polyglandular dysfunction
+  description: Guided coding for polyglandular dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E31
+nodes:
+- id: q_E31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Autoimmune polyglandular failure
+    code: autoimmune_polyglandular_failu
+    next: t_E31_0
+  - text: hyperfunction
+    code: hyperfunction
+    next: t_E31_1
+  - text: Multiple endocrine neoplasia [MEN] syndromes
+    code: multiple_endocrine_neoplasia_m
+    next: q_E31_2
+  - text: Other polyglandular dysfunction
+    code: other_polyglandular_dysfunctio
+    next: t_E31_8
+  - text: unspecified
+    code: unspecified
+    next: t_E31_9
+- id: q_E31_2
+  type: question
+  question: 'Select the specific type of multiple endocrine neoplasia [men] syndromes:'
+  answers:
+  - text: syndrome, unspecified
+    code: syndrome_unspecified
+    next: t_E31_20
+  - text: type I
+    code: type_i
+    next: t_E31_21
+  - text: type IIA
+    code: type_iia
+    next: t_E31_22
+  - text: type IIB
+    code: type_iib
+    next: t_E31_23
+- id: t_E31_0
+  type: terminal
+  code: E31.0
+  description: Autoimmune polyglandular failure
+- id: t_E31_1
+  type: terminal
+  code: E31.1
+  description: Polyglandular hyperfunction
+- id: t_E31_20
+  type: terminal
+  code: E31.20
+  description: Multiple endocrine neoplasia [MEN] syndrome, unspecified
+- id: t_E31_21
+  type: terminal
+  code: E31.21
+  description: Multiple endocrine neoplasia [MEN] type I
+- id: t_E31_22
+  type: terminal
+  code: E31.22
+  description: Multiple endocrine neoplasia [MEN] type IIA
+- id: t_E31_23
+  type: terminal
+  code: E31.23
+  description: Multiple endocrine neoplasia [MEN] type IIB
+- id: t_E31_8
+  type: terminal
+  code: E31.8
+  description: Other polyglandular dysfunction
+- id: t_E31_9
+  type: terminal
+  code: E31.9
+  description: Polyglandular dysfunction, unspecified

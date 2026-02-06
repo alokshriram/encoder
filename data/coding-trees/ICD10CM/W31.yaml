@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W31
+  title: Contact with other and unspecified machinery
+  description: Guided coding for contact with other and unspecified machinery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W31
+nodes:
+- id: q_W31
+  type: question
+  question: 'Select the specific type of contact with other and unspecified machinery:'
+  answers:
+  - text: mining and earth-drilling machinery
+    code: mining_and_earth_drilling_mach
+    next: q_W31_0
+  - text: metalworking machines
+    code: metalworking_machines
+    next: q_W31_1
+  - text: powered woodworking and forming machines
+    code: powered_woodworking_and_formin
+    next: q_W31_2
+  - text: prime movers
+    code: prime_movers
+    next: q_W31_3
+  - text: specified machinery
+    code: specified_machinery
+    next: q_W31_8
+  - text: unspecified machinery
+    code: unspecified_machinery
+    next: q_W31_9
+- id: q_W31_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W31_0XXS
+- id: q_W31_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W31_1XXS
+- id: q_W31_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W31_2XXS
+- id: q_W31_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W31_3XXS
+- id: q_W31_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_81XD
+  - text: sequela
+    code: sequela
+    next: t_W31_81XS
+- id: q_W31_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_82XD
+  - text: sequela
+    code: sequela
+    next: t_W31_82XS
+- id: q_W31_83
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_83XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_83XD
+  - text: sequela
+    code: sequela
+    next: t_W31_83XS
+- id: q_W31_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_89XD
+  - text: sequela
+    code: sequela
+    next: t_W31_89XS
+- id: q_W31_8
+  type: question
+  question: 'Select the specific type of contact with other specified machinery:'
+  answers:
+  - text: recreational machinery
+    code: recreational_machinery
+    next: q_W31_81
+  - text: commercial machinery
+    code: commercial_machinery
+    next: q_W31_82
+  - text: special construction vehicle in stationary use
+    code: special_construction_vehicle_i
+    next: q_W31_83
+  - text: Contact with other specified machinery
+    code: contact_with_other_specified_m
+    next: q_W31_89
+- id: q_W31_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W31_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W31_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W31_9XXS
+- id: t_W31_0XXA
+  type: terminal
+  code: W31.0XXA
+  description: Contact with mining and earth-drilling machinery, initial encounter
+- id: t_W31_0XXD
+  type: terminal
+  code: W31.0XXD
+  description: Contact with mining and earth-drilling machinery, subsequent encounter
+- id: t_W31_0XXS
+  type: terminal
+  code: W31.0XXS
+  description: Contact with mining and earth-drilling machinery, sequela
+- id: t_W31_1XXA
+  type: terminal
+  code: W31.1XXA
+  description: Contact with metalworking machines, initial encounter
+- id: t_W31_1XXD
+  type: terminal
+  code: W31.1XXD
+  description: Contact with metalworking machines, subsequent encounter
+- id: t_W31_1XXS
+  type: terminal
+  code: W31.1XXS
+  description: Contact with metalworking machines, sequela
+- id: t_W31_2XXA
+  type: terminal
+  code: W31.2XXA
+  description: Contact with powered woodworking and forming machines, initial encounter
+- id: t_W31_2XXD
+  type: terminal
+  code: W31.2XXD
+  description: Contact with powered woodworking and forming machines, subsequent encounter
+- id: t_W31_2XXS
+  type: terminal
+  code: W31.2XXS
+  description: Contact with powered woodworking and forming machines, sequela
+- id: t_W31_3XXA
+  type: terminal
+  code: W31.3XXA
+  description: Contact with prime movers, initial encounter
+- id: t_W31_3XXD
+  type: terminal
+  code: W31.3XXD
+  description: Contact with prime movers, subsequent encounter
+- id: t_W31_3XXS
+  type: terminal
+  code: W31.3XXS
+  description: Contact with prime movers, sequela
+- id: t_W31_81XA
+  type: terminal
+  code: W31.81XA
+  description: Contact with recreational machinery, initial encounter
+- id: t_W31_81XD
+  type: terminal
+  code: W31.81XD
+  description: Contact with recreational machinery, subsequent encounter
+- id: t_W31_81XS
+  type: terminal
+  code: W31.81XS
+  description: Contact with recreational machinery, sequela
+- id: t_W31_82XA
+  type: terminal
+  code: W31.82XA
+  description: Contact with other commercial machinery, initial encounter
+- id: t_W31_82XD
+  type: terminal
+  code: W31.82XD
+  description: Contact with other commercial machinery, subsequent encounter
+- id: t_W31_82XS
+  type: terminal
+  code: W31.82XS
+  description: Contact with other commercial machinery, sequela
+- id: t_W31_83XA
+  type: terminal
+  code: W31.83XA
+  description: Contact with special construction vehicle in stationary use, initial encounter
+- id: t_W31_83XD
+  type: terminal
+  code: W31.83XD
+  description: Contact with special construction vehicle in stationary use, subsequent encounter
+- id: t_W31_83XS
+  type: terminal
+  code: W31.83XS
+  description: Contact with special construction vehicle in stationary use, sequela
+- id: t_W31_89XA
+  type: terminal
+  code: W31.89XA
+  description: Contact with other specified machinery, initial encounter
+- id: t_W31_89XD
+  type: terminal
+  code: W31.89XD
+  description: Contact with other specified machinery, subsequent encounter
+- id: t_W31_89XS
+  type: terminal
+  code: W31.89XS
+  description: Contact with other specified machinery, sequela
+- id: t_W31_9XXA
+  type: terminal
+  code: W31.9XXA
+  description: Contact with unspecified machinery, initial encounter
+- id: t_W31_9XXD
+  type: terminal
+  code: W31.9XXD
+  description: Contact with unspecified machinery, subsequent encounter
+- id: t_W31_9XXS
+  type: terminal
+  code: W31.9XXS
+  description: Contact with unspecified machinery, sequela

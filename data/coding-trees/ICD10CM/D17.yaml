@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D17
+  title: Benign lipomatous neoplasm
+  description: Guided coding for benign lipomatous neoplasm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D17
+nodes:
+- id: q_D17
+  type: question
+  question: 'Select the specific type of benign lipomatous neoplasm:'
+  answers:
+  - text: of skin and subcutaneous tissue of head, face and neck
+    code: of_skin_and_subcutaneous_tissu
+    next: t_D17_0
+  - text: of skin and subcutaneous tissue of trunk
+    code: of_skin_and_subcutaneous_tissu_2
+    next: t_D17_1
+  - text: of skin and subcutaneous tissue of limb
+    code: of_skin_and_subcutaneous_tissu_3
+    next: q_D17_2
+  - text: of skin and subcutaneous tissue of other and unspecified sites
+    code: of_skin_and_subcutaneous_tissu_4
+    next: q_D17_3
+  - text: of intrathoracic organs
+    code: of_intrathoracic_organs
+    next: t_D17_4
+  - text: of intra-abdominal organs
+    code: of_intra_abdominal_organs
+    next: t_D17_5
+  - text: of spermatic cord
+    code: of_spermatic_cord
+    next: t_D17_6
+  - text: of other sites
+    code: of_other_sites
+    next: q_D17_7
+  - text: unspecified
+    code: unspecified
+    next: t_D17_9
+- id: q_D17_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified limb
+    code: unspecified_limb
+    next: t_D17_20
+  - text: right arm
+    code: right_arm
+    next: t_D17_21
+  - text: left arm
+    code: left_arm
+    next: t_D17_22
+  - text: right leg
+    code: right_leg
+    next: t_D17_23
+  - text: left leg
+    code: left_leg
+    next: t_D17_24
+- id: q_D17_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified sites
+    code: unspecified_sites
+    next: t_D17_30
+  - text: sites
+    code: sites
+    next: t_D17_39
+- id: q_D17_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: kidney
+    code: kidney
+    next: t_D17_71
+  - text: genitourinary organ
+    code: genitourinary_organ
+    next: t_D17_72
+  - text: Benign lipomatous neoplasm of other sites
+    code: benign_lipomatous_neoplasm_of_
+    next: t_D17_79
+- id: t_D17_0
+  type: terminal
+  code: D17.0
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of head, face and neck
+- id: t_D17_1
+  type: terminal
+  code: D17.1
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of trunk
+- id: t_D17_20
+  type: terminal
+  code: D17.20
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of unspecified limb
+- id: t_D17_21
+  type: terminal
+  code: D17.21
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of right arm
+- id: t_D17_22
+  type: terminal
+  code: D17.22
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of left arm
+- id: t_D17_23
+  type: terminal
+  code: D17.23
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of right leg
+- id: t_D17_24
+  type: terminal
+  code: D17.24
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of left leg
+- id: t_D17_30
+  type: terminal
+  code: D17.30
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of unspecified sites
+- id: t_D17_39
+  type: terminal
+  code: D17.39
+  description: Benign lipomatous neoplasm of skin and subcutaneous tissue of other sites
+- id: t_D17_4
+  type: terminal
+  code: D17.4
+  description: Benign lipomatous neoplasm of intrathoracic organs
+- id: t_D17_5
+  type: terminal
+  code: D17.5
+  description: Benign lipomatous neoplasm of intra-abdominal organs
+- id: t_D17_6
+  type: terminal
+  code: D17.6
+  description: Benign lipomatous neoplasm of spermatic cord
+- id: t_D17_71
+  type: terminal
+  code: D17.71
+  description: Benign lipomatous neoplasm of kidney
+- id: t_D17_72
+  type: terminal
+  code: D17.72
+  description: Benign lipomatous neoplasm of other genitourinary organ
+- id: t_D17_79
+  type: terminal
+  code: D17.79
+  description: Benign lipomatous neoplasm of other sites
+- id: t_D17_9
+  type: terminal
+  code: D17.9
+  description: Benign lipomatous neoplasm, unspecified

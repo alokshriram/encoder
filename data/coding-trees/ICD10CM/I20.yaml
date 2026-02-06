@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I20
+  title: Angina pectoris
+  description: Guided coding for angina pectoris
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I20
+nodes:
+- id: q_I20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unstable angina
+    code: unstable_angina
+    next: t_I20_0
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I20_1
+  - text: Refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I20_2
+  - text: Other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: q_I20_8
+  - text: unspecified
+    code: unspecified
+    next: t_I20_9
+- id: q_I20_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Angina pectoris with coronary microvascular dysfunction
+    code: angina_pectoris_with_coronary_
+    next: t_I20_81
+  - text: Other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I20_89
+- id: t_I20_0
+  type: terminal
+  code: I20.0
+  description: Unstable angina
+- id: t_I20_1
+  type: terminal
+  code: I20.1
+  description: Angina pectoris with documented spasm
+- id: t_I20_2
+  type: terminal
+  code: I20.2
+  description: Refractory angina pectoris
+- id: t_I20_81
+  type: terminal
+  code: I20.81
+  description: Angina pectoris with coronary microvascular dysfunction
+- id: t_I20_89
+  type: terminal
+  code: I20.89
+  description: Other forms of angina pectoris
+- id: t_I20_9
+  type: terminal
+  code: I20.9
+  description: Angina pectoris, unspecified

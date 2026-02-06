@@ -1,0 +1,191 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z83
+  title: Family history of other specific disorders
+  description: Guided coding for family history of other specific disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z83
+nodes:
+- id: q_Z83
+  type: question
+  question: 'Select the specific type of family history of other specific disorders:'
+  answers:
+  - text: human immunodeficiency virus [HIV] disease
+    code: human_immunodeficiency_virus_h
+    next: t_Z83_0
+  - text: infectious and parasitic diseases
+    code: infectious_and_parasitic_disea
+    next: t_Z83_1
+  - text: diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+    code: diseases_of_the_blood_and_bloo
+    next: t_Z83_2
+  - text: diabetes mellitus
+    code: diabetes_mellitus
+    next: t_Z83_3
+  - text: endocrine, nutritional and metabolic diseases
+    code: endocrine_nutritional_and_meta
+    next: q_Z83_4
+  - text: eye and ear disorders
+    code: eye_and_ear_disorders
+    next: q_Z83_5
+  - text: diseases of the respiratory system
+    code: diseases_of_the_respiratory_sy
+    next: t_Z83_6
+  - text: diseases of the digestive system
+    code: diseases_of_the_digestive_syst
+    next: q_Z83_7
+- id: q_Z83_43
+  type: question
+  question: 'Select the specific type of family history of other disorder of lipoprotein metabolism and other lipidemias:'
+  answers:
+  - text: elevated lipoprotein(a)
+    code: elevated_lipoprotein_a
+    next: t_Z83_430
+  - text: lipidemia
+    code: lipidemia
+    next: t_Z83_438
+- id: q_Z83_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: multiple endocrine neoplasia [MEN] syndrome
+    code: multiple_endocrine_neoplasia_m
+    next: t_Z83_41
+  - text: familial hypercholesterolemia
+    code: familial_hypercholesterolemia
+    next: t_Z83_42
+  - text: disorder of lipoprotein metabolism and other lipidemias
+    code: disorder_of_lipoprotein_metabo
+    next: q_Z83_43
+  - text: Family history of other endocrine, nutritional and metabolic diseases
+    code: family_history_of_other_endocr
+    next: t_Z83_49
+- id: q_Z83_51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: glaucoma
+    code: glaucoma
+    next: t_Z83_511
+  - text: other specified eye disorder
+    code: other_specified_eye_disorder
+    next: t_Z83_518
+- id: q_Z83_5
+  type: question
+  question: 'Select the specific type of family history of eye and ear disorders:'
+  answers:
+  - text: disorders
+    code: disorders
+    next: q_Z83_51
+  - text: ear disorders
+    code: ear_disorders
+    next: t_Z83_52
+- id: q_Z83_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: adenomatous and serrated polyps
+    code: adenomatous_and_serrated_polyp
+    next: t_Z83_710
+  - text: hyperplastic colon polyps
+    code: hyperplastic_colon_polyps
+    next: t_Z83_711
+  - text: other colon polyps
+    code: other_colon_polyps
+    next: t_Z83_718
+  - text: colon polyps, unspecified
+    code: colon_polyps_unspecified
+    next: t_Z83_719
+- id: q_Z83_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: colonic polyps
+    code: colonic_polyps
+    next: q_Z83_71
+  - text: familial adenomatous polyposis
+    code: familial_adenomatous_polyposis
+    next: t_Z83_72
+  - text: other diseases of the digestive system
+    code: other_diseases_of_the_digestiv
+    next: t_Z83_79
+- id: t_Z83_0
+  type: terminal
+  code: Z83.0
+  description: Family history of human immunodeficiency virus [HIV] disease
+- id: t_Z83_1
+  type: terminal
+  code: Z83.1
+  description: Family history of other infectious and parasitic diseases
+- id: t_Z83_2
+  type: terminal
+  code: Z83.2
+  description: Family history of diseases of the blood and blood-forming organs and certain disorders involving the immune
+    mechanism
+- id: t_Z83_3
+  type: terminal
+  code: Z83.3
+  description: Family history of diabetes mellitus
+- id: t_Z83_41
+  type: terminal
+  code: Z83.41
+  description: Family history of multiple endocrine neoplasia [MEN] syndrome
+- id: t_Z83_42
+  type: terminal
+  code: Z83.42
+  description: Family history of familial hypercholesterolemia
+- id: t_Z83_430
+  type: terminal
+  code: Z83.430
+  description: Family history of elevated lipoprotein(a)
+- id: t_Z83_438
+  type: terminal
+  code: Z83.438
+  description: Family history of other disorder of lipoprotein metabolism and other lipidemia
+- id: t_Z83_49
+  type: terminal
+  code: Z83.49
+  description: Family history of other endocrine, nutritional and metabolic diseases
+- id: t_Z83_511
+  type: terminal
+  code: Z83.511
+  description: Family history of glaucoma
+- id: t_Z83_518
+  type: terminal
+  code: Z83.518
+  description: Family history of other specified eye disorder
+- id: t_Z83_52
+  type: terminal
+  code: Z83.52
+  description: Family history of ear disorders
+- id: t_Z83_6
+  type: terminal
+  code: Z83.6
+  description: Family history of other diseases of the respiratory system
+- id: t_Z83_710
+  type: terminal
+  code: Z83.710
+  description: Family history of adenomatous and serrated polyps
+- id: t_Z83_711
+  type: terminal
+  code: Z83.711
+  description: Family history of hyperplastic colon polyps
+- id: t_Z83_718
+  type: terminal
+  code: Z83.718
+  description: Family history of other colon polyps
+- id: t_Z83_719
+  type: terminal
+  code: Z83.719
+  description: Family history of colon polyps, unspecified
+- id: t_Z83_72
+  type: terminal
+  code: Z83.72
+  description: Family history of familial adenomatous polyposis
+- id: t_Z83_79
+  type: terminal
+  code: Z83.79
+  description: Family history of other diseases of the digestive system

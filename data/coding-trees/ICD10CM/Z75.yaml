@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z75
+  title: Problems related to medical facilities and other health care
+  description: Guided coding for problems related to medical facilities and other health care
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z75
+nodes:
+- id: q_Z75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Medical services not available in home
+    code: medical_services_not_available
+    next: t_Z75_0
+  - text: Person awaiting admission to adequate facility elsewhere
+    code: person_awaiting_admission_to_a
+    next: t_Z75_1
+  - text: Other waiting period for investigation and treatment
+    code: other_waiting_period_for_inves
+    next: t_Z75_2
+  - text: Unavailability and inaccessibility of health-care facilities
+    code: unavailability_and_inaccessibi
+    next: t_Z75_3
+  - text: Unavailability and inaccessibility of other helping agencies
+    code: unavailability_and_inaccessibi_2
+    next: t_Z75_4
+  - text: Holiday relief care
+    code: holiday_relief_care
+    next: t_Z75_5
+  - text: Other problems related to medical facilities and other health care
+    code: other_problems_related_to_medi
+    next: t_Z75_8
+  - text: Unspecified problem related to medical facilities and other health care
+    code: unspecified_problem_related_to
+    next: t_Z75_9
+- id: t_Z75_0
+  type: terminal
+  code: Z75.0
+  description: Medical services not available in home
+- id: t_Z75_1
+  type: terminal
+  code: Z75.1
+  description: Person awaiting admission to adequate facility elsewhere
+- id: t_Z75_2
+  type: terminal
+  code: Z75.2
+  description: Other waiting period for investigation and treatment
+- id: t_Z75_3
+  type: terminal
+  code: Z75.3
+  description: Unavailability and inaccessibility of health-care facilities
+- id: t_Z75_4
+  type: terminal
+  code: Z75.4
+  description: Unavailability and inaccessibility of other helping agencies
+- id: t_Z75_5
+  type: terminal
+  code: Z75.5
+  description: Holiday relief care
+- id: t_Z75_8
+  type: terminal
+  code: Z75.8
+  description: Other problems related to medical facilities and other health care
+- id: t_Z75_9
+  type: terminal
+  code: Z75.9
+  description: Unspecified problem related to medical facilities and other health care

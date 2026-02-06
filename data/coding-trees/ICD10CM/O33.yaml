@@ -1,0 +1,330 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O33
+  title: Maternal care for disproportion
+  description: Guided coding for maternal care for disproportion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O33
+nodes:
+- id: q_O33
+  type: question
+  question: 'Select the specific type of maternal care for disproportion:'
+  answers:
+  - text: due to deformity of maternal pelvic bones
+    code: due_to_deformity_of_maternal_p
+    next: t_O33_0
+  - text: due to generally contracted pelvis
+    code: due_to_generally_contracted_pe
+    next: t_O33_1
+  - text: due to inlet contraction of pelvis
+    code: due_to_inlet_contraction_of_pe
+    next: t_O33_2
+  - text: due to outlet contraction of pelvis
+    code: due_to_outlet_contraction_of_p
+    next: q_O33_3
+  - text: of mixed maternal and fetal origin
+    code: of_mixed_maternal_and_fetal_or
+    next: q_O33_4
+  - text: due to unusually large fetus
+    code: due_to_unusually_large_fetus
+    next: q_O33_5
+  - text: due to hydrocephalic fetus
+    code: due_to_hydrocephalic_fetus
+    next: q_O33_6
+  - text: due to other fetal deformities
+    code: due_to_other_fetal_deformities
+    next: q_O33_7
+  - text: of other origin
+    code: of_other_origin
+    next: t_O33_8
+  - text: unspecified
+    code: unspecified
+    next: t_O33_9
+- id: q_O33_3
+  type: question
+  question: 'Select the specific type of maternal care for disproportion due to outlet contraction of pelvis:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O33_3XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O33_3XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O33_3XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O33_3XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O33_3XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O33_3XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O33_3XX9
+- id: q_O33_4
+  type: question
+  question: 'Select the specific type of maternal care for disproportion of mixed maternal and fetal origin:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O33_4XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O33_4XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O33_4XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O33_4XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O33_4XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O33_4XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O33_4XX9
+- id: q_O33_5
+  type: question
+  question: 'Select the specific type of maternal care for disproportion due to unusually large fetus:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O33_5XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O33_5XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O33_5XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O33_5XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O33_5XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O33_5XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O33_5XX9
+- id: q_O33_6
+  type: question
+  question: 'Select the specific type of maternal care for disproportion due to hydrocephalic fetus:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O33_6XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O33_6XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O33_6XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O33_6XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O33_6XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O33_6XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O33_6XX9
+- id: q_O33_7
+  type: question
+  question: 'Select the specific type of maternal care for disproportion due to other fetal deformities:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O33_7XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O33_7XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O33_7XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O33_7XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O33_7XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O33_7XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O33_7XX9
+- id: t_O33_0
+  type: terminal
+  code: O33.0
+  description: Maternal care for disproportion due to deformity of maternal pelvic bones
+- id: t_O33_1
+  type: terminal
+  code: O33.1
+  description: Maternal care for disproportion due to generally contracted pelvis
+- id: t_O33_2
+  type: terminal
+  code: O33.2
+  description: Maternal care for disproportion due to inlet contraction of pelvis
+- id: t_O33_3XX0
+  type: terminal
+  code: O33.3XX0
+  description: Maternal care for disproportion due to outlet contraction of pelvis, not applicable or unspecified
+- id: t_O33_3XX1
+  type: terminal
+  code: O33.3XX1
+  description: Maternal care for disproportion due to outlet contraction of pelvis, fetus 1
+- id: t_O33_3XX2
+  type: terminal
+  code: O33.3XX2
+  description: Maternal care for disproportion due to outlet contraction of pelvis, fetus 2
+- id: t_O33_3XX3
+  type: terminal
+  code: O33.3XX3
+  description: Maternal care for disproportion due to outlet contraction of pelvis, fetus 3
+- id: t_O33_3XX4
+  type: terminal
+  code: O33.3XX4
+  description: Maternal care for disproportion due to outlet contraction of pelvis, fetus 4
+- id: t_O33_3XX5
+  type: terminal
+  code: O33.3XX5
+  description: Maternal care for disproportion due to outlet contraction of pelvis, fetus 5
+- id: t_O33_3XX9
+  type: terminal
+  code: O33.3XX9
+  description: Maternal care for disproportion due to outlet contraction of pelvis, other fetus
+- id: t_O33_4XX0
+  type: terminal
+  code: O33.4XX0
+  description: Maternal care for disproportion of mixed maternal and fetal origin, not applicable or unspecified
+- id: t_O33_4XX1
+  type: terminal
+  code: O33.4XX1
+  description: Maternal care for disproportion of mixed maternal and fetal origin, fetus 1
+- id: t_O33_4XX2
+  type: terminal
+  code: O33.4XX2
+  description: Maternal care for disproportion of mixed maternal and fetal origin, fetus 2
+- id: t_O33_4XX3
+  type: terminal
+  code: O33.4XX3
+  description: Maternal care for disproportion of mixed maternal and fetal origin, fetus 3
+- id: t_O33_4XX4
+  type: terminal
+  code: O33.4XX4
+  description: Maternal care for disproportion of mixed maternal and fetal origin, fetus 4
+- id: t_O33_4XX5
+  type: terminal
+  code: O33.4XX5
+  description: Maternal care for disproportion of mixed maternal and fetal origin, fetus 5
+- id: t_O33_4XX9
+  type: terminal
+  code: O33.4XX9
+  description: Maternal care for disproportion of mixed maternal and fetal origin, other fetus
+- id: t_O33_5XX0
+  type: terminal
+  code: O33.5XX0
+  description: Maternal care for disproportion due to unusually large fetus, not applicable or unspecified
+- id: t_O33_5XX1
+  type: terminal
+  code: O33.5XX1
+  description: Maternal care for disproportion due to unusually large fetus, fetus 1
+- id: t_O33_5XX2
+  type: terminal
+  code: O33.5XX2
+  description: Maternal care for disproportion due to unusually large fetus, fetus 2
+- id: t_O33_5XX3
+  type: terminal
+  code: O33.5XX3
+  description: Maternal care for disproportion due to unusually large fetus, fetus 3
+- id: t_O33_5XX4
+  type: terminal
+  code: O33.5XX4
+  description: Maternal care for disproportion due to unusually large fetus, fetus 4
+- id: t_O33_5XX5
+  type: terminal
+  code: O33.5XX5
+  description: Maternal care for disproportion due to unusually large fetus, fetus 5
+- id: t_O33_5XX9
+  type: terminal
+  code: O33.5XX9
+  description: Maternal care for disproportion due to unusually large fetus, other fetus
+- id: t_O33_6XX0
+  type: terminal
+  code: O33.6XX0
+  description: Maternal care for disproportion due to hydrocephalic fetus, not applicable or unspecified
+- id: t_O33_6XX1
+  type: terminal
+  code: O33.6XX1
+  description: Maternal care for disproportion due to hydrocephalic fetus, fetus 1
+- id: t_O33_6XX2
+  type: terminal
+  code: O33.6XX2
+  description: Maternal care for disproportion due to hydrocephalic fetus, fetus 2
+- id: t_O33_6XX3
+  type: terminal
+  code: O33.6XX3
+  description: Maternal care for disproportion due to hydrocephalic fetus, fetus 3
+- id: t_O33_6XX4
+  type: terminal
+  code: O33.6XX4
+  description: Maternal care for disproportion due to hydrocephalic fetus, fetus 4
+- id: t_O33_6XX5
+  type: terminal
+  code: O33.6XX5
+  description: Maternal care for disproportion due to hydrocephalic fetus, fetus 5
+- id: t_O33_6XX9
+  type: terminal
+  code: O33.6XX9
+  description: Maternal care for disproportion due to hydrocephalic fetus, other fetus
+- id: t_O33_7XX0
+  type: terminal
+  code: O33.7XX0
+  description: Maternal care for disproportion due to other fetal deformities, not applicable or unspecified
+- id: t_O33_7XX1
+  type: terminal
+  code: O33.7XX1
+  description: Maternal care for disproportion due to other fetal deformities, fetus 1
+- id: t_O33_7XX2
+  type: terminal
+  code: O33.7XX2
+  description: Maternal care for disproportion due to other fetal deformities, fetus 2
+- id: t_O33_7XX3
+  type: terminal
+  code: O33.7XX3
+  description: Maternal care for disproportion due to other fetal deformities, fetus 3
+- id: t_O33_7XX4
+  type: terminal
+  code: O33.7XX4
+  description: Maternal care for disproportion due to other fetal deformities, fetus 4
+- id: t_O33_7XX5
+  type: terminal
+  code: O33.7XX5
+  description: Maternal care for disproportion due to other fetal deformities, fetus 5
+- id: t_O33_7XX9
+  type: terminal
+  code: O33.7XX9
+  description: Maternal care for disproportion due to other fetal deformities, other fetus
+- id: t_O33_8
+  type: terminal
+  code: O33.8
+  description: Maternal care for disproportion of other origin
+- id: t_O33_9
+  type: terminal
+  code: O33.9
+  description: Maternal care for disproportion, unspecified

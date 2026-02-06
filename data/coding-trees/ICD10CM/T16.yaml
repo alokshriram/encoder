@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T16
+  title: Foreign body in ear
+  description: Guided coding for foreign body in ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T16
+nodes:
+- id: q_T16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: q_T16_1
+  - text: left ear
+    code: left_ear
+    next: q_T16_2
+  - text: unspecified ear
+    code: unspecified_ear
+    next: q_T16_9
+- id: q_T16_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T16_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T16_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T16_1XXS
+- id: q_T16_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T16_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T16_2XXD
+  - text: sequela
+    code: sequela
+    next: t_T16_2XXS
+- id: q_T16_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T16_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T16_9XXD
+  - text: sequela
+    code: sequela
+    next: t_T16_9XXS
+- id: t_T16_1XXA
+  type: terminal
+  code: T16.1XXA
+  description: Foreign body in right ear, initial encounter
+- id: t_T16_1XXD
+  type: terminal
+  code: T16.1XXD
+  description: Foreign body in right ear, subsequent encounter
+- id: t_T16_1XXS
+  type: terminal
+  code: T16.1XXS
+  description: Foreign body in right ear, sequela
+- id: t_T16_2XXA
+  type: terminal
+  code: T16.2XXA
+  description: Foreign body in left ear, initial encounter
+- id: t_T16_2XXD
+  type: terminal
+  code: T16.2XXD
+  description: Foreign body in left ear, subsequent encounter
+- id: t_T16_2XXS
+  type: terminal
+  code: T16.2XXS
+  description: Foreign body in left ear, sequela
+- id: t_T16_9XXA
+  type: terminal
+  code: T16.9XXA
+  description: Foreign body in ear, unspecified ear, initial encounter
+- id: t_T16_9XXD
+  type: terminal
+  code: T16.9XXD
+  description: Foreign body in ear, unspecified ear, subsequent encounter
+- id: t_T16_9XXS
+  type: terminal
+  code: T16.9XXS
+  description: Foreign body in ear, unspecified ear, sequela

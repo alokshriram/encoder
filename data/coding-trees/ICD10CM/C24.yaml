@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C24
+  title: Malignant neoplasm of other and unspecified parts of biliary tract
+  description: Guided coding for malignant neoplasm of other and unspecified parts of biliary tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C24
+nodes:
+- id: q_C24
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and unspecified parts of biliary tract:'
+  answers:
+  - text: extrahepatic bile duct
+    code: extrahepatic_bile_duct
+    next: t_C24_0
+  - text: ampulla of Vater
+    code: ampulla_of_vater
+    next: t_C24_1
+  - text: overlapping sites of biliary tract
+    code: overlapping_sites_of_biliary_t
+    next: t_C24_8
+  - text: biliary tract, unspecified
+    code: biliary_tract_unspecified
+    next: t_C24_9
+- id: t_C24_0
+  type: terminal
+  code: C24.0
+  description: Malignant neoplasm of extrahepatic bile duct
+- id: t_C24_1
+  type: terminal
+  code: C24.1
+  description: Malignant neoplasm of ampulla of Vater
+- id: t_C24_8
+  type: terminal
+  code: C24.8
+  description: Malignant neoplasm of overlapping sites of biliary tract
+- id: t_C24_9
+  type: terminal
+  code: C24.9
+  description: Malignant neoplasm of biliary tract, unspecified

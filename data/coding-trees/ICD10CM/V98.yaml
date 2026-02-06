@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V98
+  title: Other specified transport accidents
+  description: Guided coding for other specified transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V98
+nodes:
+- id: q_V98
+  type: question
+  question: 'Select the specific type of other specified transport accidents:'
+  answers:
+  - text: Accident to, on or involving cable-car, not on rails
+    code: accident_to_on_or_involving_ca
+    next: q_V98_0
+  - text: Accident to, on or involving land-yacht
+    code: accident_to_on_or_involving_la
+    next: q_V98_1
+  - text: Accident to, on or involving ice yacht
+    code: accident_to_on_or_involving_ic
+    next: q_V98_2
+  - text: Accident to, on or involving ski lift
+    code: accident_to_on_or_involving_sk
+    next: q_V98_3
+  - text: Other specified transport accidents
+    code: other_specified_transport_acci
+    next: q_V98_8
+- id: q_V98_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V98_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V98_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V98_0XXS
+- id: q_V98_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V98_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V98_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V98_1XXS
+- id: q_V98_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V98_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V98_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V98_2XXS
+- id: q_V98_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V98_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V98_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V98_3XXS
+- id: q_V98_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V98_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V98_8XXD
+  - text: sequela
+    code: sequela
+    next: t_V98_8XXS
+- id: t_V98_0XXA
+  type: terminal
+  code: V98.0XXA
+  description: Accident to, on or involving cable-car, not on rails, initial encounter
+- id: t_V98_0XXD
+  type: terminal
+  code: V98.0XXD
+  description: Accident to, on or involving cable-car, not on rails, subsequent encounter
+- id: t_V98_0XXS
+  type: terminal
+  code: V98.0XXS
+  description: Accident to, on or involving cable-car, not on rails, sequela
+- id: t_V98_1XXA
+  type: terminal
+  code: V98.1XXA
+  description: Accident to, on or involving land-yacht, initial encounter
+- id: t_V98_1XXD
+  type: terminal
+  code: V98.1XXD
+  description: Accident to, on or involving land-yacht, subsequent encounter
+- id: t_V98_1XXS
+  type: terminal
+  code: V98.1XXS
+  description: Accident to, on or involving land-yacht, sequela
+- id: t_V98_2XXA
+  type: terminal
+  code: V98.2XXA
+  description: Accident to, on or involving ice yacht, initial encounter
+- id: t_V98_2XXD
+  type: terminal
+  code: V98.2XXD
+  description: Accident to, on or involving ice yacht, subsequent encounter
+- id: t_V98_2XXS
+  type: terminal
+  code: V98.2XXS
+  description: Accident to, on or involving ice yacht, sequela
+- id: t_V98_3XXA
+  type: terminal
+  code: V98.3XXA
+  description: Accident to, on or involving ski lift, initial encounter
+- id: t_V98_3XXD
+  type: terminal
+  code: V98.3XXD
+  description: Accident to, on or involving ski lift, subsequent encounter
+- id: t_V98_3XXS
+  type: terminal
+  code: V98.3XXS
+  description: Accident to, on or involving ski lift, sequela
+- id: t_V98_8XXA
+  type: terminal
+  code: V98.8XXA
+  description: Other specified transport accidents, initial encounter
+- id: t_V98_8XXD
+  type: terminal
+  code: V98.8XXD
+  description: Other specified transport accidents, subsequent encounter
+- id: t_V98_8XXS
+  type: terminal
+  code: V98.8XXS
+  description: Other specified transport accidents, sequela

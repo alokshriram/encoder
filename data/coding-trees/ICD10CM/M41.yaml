@@ -1,0 +1,463 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M41
+  title: Scoliosis
+  description: Guided coding for scoliosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M41
+nodes:
+- id: q_M41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infantile idiopathic scoliosis
+    code: infantile_idiopathic_scoliosis
+    next: q_M41_0
+  - text: Juvenile and adolescent idiopathic scoliosis
+    code: juvenile_and_adolescent_idiopa
+    next: q_M41_1
+  - text: Other idiopathic scoliosis
+    code: other_idiopathic_scoliosis
+    next: q_M41_2
+  - text: Thoracogenic scoliosis
+    code: thoracogenic_scoliosis
+    next: q_M41_3
+  - text: Neuromuscular scoliosis
+    code: neuromuscular_scoliosis
+    next: q_M41_4
+  - text: Other secondary scoliosis
+    code: other_secondary_scoliosis
+    next: q_M41_5
+  - text: Other forms of scoliosis
+    code: other_forms_of_scoliosis
+    next: q_M41_8
+  - text: unspecified
+    code: unspecified
+    next: t_M41_9
+- id: q_M41_0
+  type: question
+  question: 'Select the specific type of infantile idiopathic scoliosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_00
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_02
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_03
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_04
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_05
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_06
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_07
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M41_08
+- id: q_M41_11
+  type: question
+  question: 'Select the specific type of juvenile idiopathic scoliosis:'
+  answers:
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_112
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_113
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_114
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_115
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_116
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_117
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_119
+- id: q_M41_12
+  type: question
+  question: 'Select the specific type of adolescent idiopathic scoliosis:'
+  answers:
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_122
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_123
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_124
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_125
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_126
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_127
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_129
+- id: q_M41_1
+  type: question
+  question: 'Select the specific type of juvenile and adolescent idiopathic scoliosis:'
+  answers:
+  - text: idiopathic scoliosis
+    code: idiopathic_scoliosis
+    next: q_M41_11
+  - text: Adolescent idiopathic scoliosis
+    code: adolescent_idiopathic_scoliosi
+    next: q_M41_12
+- id: q_M41_2
+  type: question
+  question: 'Select the specific type of other idiopathic scoliosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_20
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_22
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_23
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_24
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_25
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_26
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_27
+- id: q_M41_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_30
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_34
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_35
+- id: q_M41_4
+  type: question
+  question: 'Select the specific type of neuromuscular scoliosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_40
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M41_41
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_42
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_43
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_44
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_45
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_46
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_47
+- id: q_M41_5
+  type: question
+  question: 'Select the specific type of other secondary scoliosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_50
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_52
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_53
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_54
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_55
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_56
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_57
+- id: q_M41_8
+  type: question
+  question: 'Select the specific type of other forms of scoliosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M41_80
+  - text: cervical region
+    code: cervical_region
+    next: t_M41_82
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M41_83
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M41_84
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M41_85
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M41_86
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M41_87
+- id: t_M41_00
+  type: terminal
+  code: M41.00
+  description: Infantile idiopathic scoliosis, site unspecified
+- id: t_M41_02
+  type: terminal
+  code: M41.02
+  description: Infantile idiopathic scoliosis, cervical region
+- id: t_M41_03
+  type: terminal
+  code: M41.03
+  description: Infantile idiopathic scoliosis, cervicothoracic region
+- id: t_M41_04
+  type: terminal
+  code: M41.04
+  description: Infantile idiopathic scoliosis, thoracic region
+- id: t_M41_05
+  type: terminal
+  code: M41.05
+  description: Infantile idiopathic scoliosis, thoracolumbar region
+- id: t_M41_06
+  type: terminal
+  code: M41.06
+  description: Infantile idiopathic scoliosis, lumbar region
+- id: t_M41_07
+  type: terminal
+  code: M41.07
+  description: Infantile idiopathic scoliosis, lumbosacral region
+- id: t_M41_08
+  type: terminal
+  code: M41.08
+  description: Infantile idiopathic scoliosis, sacral and sacrococcygeal region
+- id: t_M41_112
+  type: terminal
+  code: M41.112
+  description: Juvenile idiopathic scoliosis, cervical region
+- id: t_M41_113
+  type: terminal
+  code: M41.113
+  description: Juvenile idiopathic scoliosis, cervicothoracic region
+- id: t_M41_114
+  type: terminal
+  code: M41.114
+  description: Juvenile idiopathic scoliosis, thoracic region
+- id: t_M41_115
+  type: terminal
+  code: M41.115
+  description: Juvenile idiopathic scoliosis, thoracolumbar region
+- id: t_M41_116
+  type: terminal
+  code: M41.116
+  description: Juvenile idiopathic scoliosis, lumbar region
+- id: t_M41_117
+  type: terminal
+  code: M41.117
+  description: Juvenile idiopathic scoliosis, lumbosacral region
+- id: t_M41_119
+  type: terminal
+  code: M41.119
+  description: Juvenile idiopathic scoliosis, site unspecified
+- id: t_M41_122
+  type: terminal
+  code: M41.122
+  description: Adolescent idiopathic scoliosis, cervical region
+- id: t_M41_123
+  type: terminal
+  code: M41.123
+  description: Adolescent idiopathic scoliosis, cervicothoracic region
+- id: t_M41_124
+  type: terminal
+  code: M41.124
+  description: Adolescent idiopathic scoliosis, thoracic region
+- id: t_M41_125
+  type: terminal
+  code: M41.125
+  description: Adolescent idiopathic scoliosis, thoracolumbar region
+- id: t_M41_126
+  type: terminal
+  code: M41.126
+  description: Adolescent idiopathic scoliosis, lumbar region
+- id: t_M41_127
+  type: terminal
+  code: M41.127
+  description: Adolescent idiopathic scoliosis, lumbosacral region
+- id: t_M41_129
+  type: terminal
+  code: M41.129
+  description: Adolescent idiopathic scoliosis, site unspecified
+- id: t_M41_20
+  type: terminal
+  code: M41.20
+  description: Other idiopathic scoliosis, site unspecified
+- id: t_M41_22
+  type: terminal
+  code: M41.22
+  description: Other idiopathic scoliosis, cervical region
+- id: t_M41_23
+  type: terminal
+  code: M41.23
+  description: Other idiopathic scoliosis, cervicothoracic region
+- id: t_M41_24
+  type: terminal
+  code: M41.24
+  description: Other idiopathic scoliosis, thoracic region
+- id: t_M41_25
+  type: terminal
+  code: M41.25
+  description: Other idiopathic scoliosis, thoracolumbar region
+- id: t_M41_26
+  type: terminal
+  code: M41.26
+  description: Other idiopathic scoliosis, lumbar region
+- id: t_M41_27
+  type: terminal
+  code: M41.27
+  description: Other idiopathic scoliosis, lumbosacral region
+- id: t_M41_30
+  type: terminal
+  code: M41.30
+  description: Thoracogenic scoliosis, site unspecified
+- id: t_M41_34
+  type: terminal
+  code: M41.34
+  description: Thoracogenic scoliosis, thoracic region
+- id: t_M41_35
+  type: terminal
+  code: M41.35
+  description: Thoracogenic scoliosis, thoracolumbar region
+- id: t_M41_40
+  type: terminal
+  code: M41.40
+  description: Neuromuscular scoliosis, site unspecified
+- id: t_M41_41
+  type: terminal
+  code: M41.41
+  description: Neuromuscular scoliosis, occipito-atlanto-axial region
+- id: t_M41_42
+  type: terminal
+  code: M41.42
+  description: Neuromuscular scoliosis, cervical region
+- id: t_M41_43
+  type: terminal
+  code: M41.43
+  description: Neuromuscular scoliosis, cervicothoracic region
+- id: t_M41_44
+  type: terminal
+  code: M41.44
+  description: Neuromuscular scoliosis, thoracic region
+- id: t_M41_45
+  type: terminal
+  code: M41.45
+  description: Neuromuscular scoliosis, thoracolumbar region
+- id: t_M41_46
+  type: terminal
+  code: M41.46
+  description: Neuromuscular scoliosis, lumbar region
+- id: t_M41_47
+  type: terminal
+  code: M41.47
+  description: Neuromuscular scoliosis, lumbosacral region
+- id: t_M41_50
+  type: terminal
+  code: M41.50
+  description: Other secondary scoliosis, site unspecified
+- id: t_M41_52
+  type: terminal
+  code: M41.52
+  description: Other secondary scoliosis, cervical region
+- id: t_M41_53
+  type: terminal
+  code: M41.53
+  description: Other secondary scoliosis, cervicothoracic region
+- id: t_M41_54
+  type: terminal
+  code: M41.54
+  description: Other secondary scoliosis, thoracic region
+- id: t_M41_55
+  type: terminal
+  code: M41.55
+  description: Other secondary scoliosis, thoracolumbar region
+- id: t_M41_56
+  type: terminal
+  code: M41.56
+  description: Other secondary scoliosis, lumbar region
+- id: t_M41_57
+  type: terminal
+  code: M41.57
+  description: Other secondary scoliosis, lumbosacral region
+- id: t_M41_80
+  type: terminal
+  code: M41.80
+  description: Other forms of scoliosis, site unspecified
+- id: t_M41_82
+  type: terminal
+  code: M41.82
+  description: Other forms of scoliosis, cervical region
+- id: t_M41_83
+  type: terminal
+  code: M41.83
+  description: Other forms of scoliosis, cervicothoracic region
+- id: t_M41_84
+  type: terminal
+  code: M41.84
+  description: Other forms of scoliosis, thoracic region
+- id: t_M41_85
+  type: terminal
+  code: M41.85
+  description: Other forms of scoliosis, thoracolumbar region
+- id: t_M41_86
+  type: terminal
+  code: M41.86
+  description: Other forms of scoliosis, lumbar region
+- id: t_M41_87
+  type: terminal
+  code: M41.87
+  description: Other forms of scoliosis, lumbosacral region
+- id: t_M41_9
+  type: terminal
+  code: M41.9
+  description: Scoliosis, unspecified

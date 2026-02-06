@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J82
+  title: Pulmonary eosinophilia, not elsewhere classified
+  description: Guided coding for pulmonary eosinophilia, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J82_8
+nodes:
+- id: q_J82_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic eosinophilic pneumonia
+    code: chronic_eosinophilic_pneumonia
+    next: t_J82_81
+  - text: Acute eosinophilic pneumonia
+    code: acute_eosinophilic_pneumonia
+    next: t_J82_82
+  - text: Eosinophilic asthma
+    code: eosinophilic_asthma
+    next: t_J82_83
+  - text: Other pulmonary eosinophilia, not elsewhere classified
+    code: other_pulmonary_eosinophilia_n
+    next: t_J82_89
+- id: t_J82_81
+  type: terminal
+  code: J82.81
+  description: Chronic eosinophilic pneumonia
+- id: t_J82_82
+  type: terminal
+  code: J82.82
+  description: Acute eosinophilic pneumonia
+- id: t_J82_83
+  type: terminal
+  code: J82.83
+  description: Eosinophilic asthma
+- id: t_J82_89
+  type: terminal
+  code: J82.89
+  description: Other pulmonary eosinophilia, not elsewhere classified

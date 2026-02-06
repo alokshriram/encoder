@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B73
+  title: Onchocerciasis
+  description: Guided coding for onchocerciasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B73
+nodes:
+- id: q_B73
+  type: question
+  question: 'Select the specific type of onchocerciasis:'
+  answers:
+  - text: with eye disease
+    code: with_eye_disease
+    next: q_B73_0
+  - text: without eye disease
+    code: without_eye_disease
+    next: t_B73_1
+- id: q_B73_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: involvement, unspecified
+    code: involvement_unspecified
+    next: t_B73_00
+  - text: endophthalmitis
+    code: endophthalmitis
+    next: t_B73_01
+  - text: glaucoma
+    code: glaucoma
+    next: t_B73_02
+  - text: other eye involvement
+    code: other_eye_involvement
+    next: t_B73_09
+- id: t_B73_00
+  type: terminal
+  code: B73.00
+  description: Onchocerciasis with eye involvement, unspecified
+- id: t_B73_01
+  type: terminal
+  code: B73.01
+  description: Onchocerciasis with endophthalmitis
+- id: t_B73_02
+  type: terminal
+  code: B73.02
+  description: Onchocerciasis with glaucoma
+- id: t_B73_09
+  type: terminal
+  code: B73.09
+  description: Onchocerciasis with other eye involvement
+- id: t_B73_1
+  type: terminal
+  code: B73.1
+  description: Onchocerciasis without eye disease

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V89
+  title: Motor- or nonmotor-vehicle accident, type of vehicle unspecified
+  description: Guided coding for motor- or nonmotor-vehicle accident, type of vehicle unspecified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V89
+nodes:
+- id: q_V89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Person injured in unspecified motor-vehicle accident, nontraffic
+    code: person_injured_in_unspecified_
+    next: q_V89_0
+  - text: Person injured in unspecified nonmotor-vehicle accident, nontraffic
+    code: person_injured_in_unspecified__2
+    next: q_V89_1
+  - text: Person injured in unspecified motor-vehicle accident, traffic
+    code: person_injured_in_unspecified__3
+    next: q_V89_2
+  - text: Person injured in unspecified nonmotor-vehicle accident, traffic
+    code: person_injured_in_unspecified__4
+    next: q_V89_3
+  - text: Person injured in unspecified vehicle accident
+    code: person_injured_in_unspecified__5
+    next: q_V89_9
+- id: q_V89_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V89_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V89_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V89_0XXS
+- id: q_V89_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V89_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V89_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V89_1XXS
+- id: q_V89_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V89_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V89_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V89_2XXS
+- id: q_V89_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V89_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V89_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V89_3XXS
+- id: q_V89_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V89_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V89_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V89_9XXS
+- id: t_V89_0XXA
+  type: terminal
+  code: V89.0XXA
+  description: Person injured in unspecified motor-vehicle accident, nontraffic, initial encounter
+- id: t_V89_0XXD
+  type: terminal
+  code: V89.0XXD
+  description: Person injured in unspecified motor-vehicle accident, nontraffic, subsequent encounter
+- id: t_V89_0XXS
+  type: terminal
+  code: V89.0XXS
+  description: Person injured in unspecified motor-vehicle accident, nontraffic, sequela
+- id: t_V89_1XXA
+  type: terminal
+  code: V89.1XXA
+  description: Person injured in unspecified nonmotor-vehicle accident, nontraffic, initial encounter
+- id: t_V89_1XXD
+  type: terminal
+  code: V89.1XXD
+  description: Person injured in unspecified nonmotor-vehicle accident, nontraffic, subsequent encounter
+- id: t_V89_1XXS
+  type: terminal
+  code: V89.1XXS
+  description: Person injured in unspecified nonmotor-vehicle accident, nontraffic, sequela
+- id: t_V89_2XXA
+  type: terminal
+  code: V89.2XXA
+  description: Person injured in unspecified motor-vehicle accident, traffic, initial encounter
+- id: t_V89_2XXD
+  type: terminal
+  code: V89.2XXD
+  description: Person injured in unspecified motor-vehicle accident, traffic, subsequent encounter
+- id: t_V89_2XXS
+  type: terminal
+  code: V89.2XXS
+  description: Person injured in unspecified motor-vehicle accident, traffic, sequela
+- id: t_V89_3XXA
+  type: terminal
+  code: V89.3XXA
+  description: Person injured in unspecified nonmotor-vehicle accident, traffic, initial encounter
+- id: t_V89_3XXD
+  type: terminal
+  code: V89.3XXD
+  description: Person injured in unspecified nonmotor-vehicle accident, traffic, subsequent encounter
+- id: t_V89_3XXS
+  type: terminal
+  code: V89.3XXS
+  description: Person injured in unspecified nonmotor-vehicle accident, traffic, sequela
+- id: t_V89_9XXA
+  type: terminal
+  code: V89.9XXA
+  description: Person injured in unspecified vehicle accident, initial encounter
+- id: t_V89_9XXD
+  type: terminal
+  code: V89.9XXD
+  description: Person injured in unspecified vehicle accident, subsequent encounter
+- id: t_V89_9XXS
+  type: terminal
+  code: V89.9XXS
+  description: Person injured in unspecified vehicle accident, sequela

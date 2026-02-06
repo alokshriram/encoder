@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F80
+  title: Specific developmental disorders of speech and language
+  description: Guided coding for specific developmental disorders of speech and language
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F80
+nodes:
+- id: q_F80
+  type: question
+  question: 'Select the specific type of specific developmental disorders of speech and language:'
+  answers:
+  - text: Phonological disorder
+    code: phonological_disorder
+    next: t_F80_0
+  - text: Expressive language disorder
+    code: expressive_language_disorder
+    next: t_F80_1
+  - text: Mixed receptive-expressive language disorder
+    code: mixed_receptive_expressive_lan
+    next: t_F80_2
+  - text: Speech and language development delay due to hearing loss
+    code: speech_and_language_developmen
+    next: t_F80_4
+  - text: Other developmental disorders of speech and language
+    code: other_developmental_disorders_
+    next: q_F80_8
+  - text: Developmental disorder of speech and language, unspecified
+    code: developmental_disorder_of_spee
+    next: t_F80_9
+- id: q_F80_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Childhood onset fluency disorder
+    code: childhood_onset_fluency_disord
+    next: t_F80_81
+  - text: Social pragmatic communication disorder
+    code: social_pragmatic_communication
+    next: t_F80_82
+  - text: Other developmental disorders of speech and language
+    code: other_developmental_disorders_
+    next: t_F80_89
+- id: t_F80_0
+  type: terminal
+  code: F80.0
+  description: Phonological disorder
+- id: t_F80_1
+  type: terminal
+  code: F80.1
+  description: Expressive language disorder
+- id: t_F80_2
+  type: terminal
+  code: F80.2
+  description: Mixed receptive-expressive language disorder
+- id: t_F80_4
+  type: terminal
+  code: F80.4
+  description: Speech and language development delay due to hearing loss
+- id: t_F80_81
+  type: terminal
+  code: F80.81
+  description: Childhood onset fluency disorder
+- id: t_F80_82
+  type: terminal
+  code: F80.82
+  description: Social pragmatic communication disorder
+- id: t_F80_89
+  type: terminal
+  code: F80.89
+  description: Other developmental disorders of speech and language
+- id: t_F80_9
+  type: terminal
+  code: F80.9
+  description: Developmental disorder of speech and language, unspecified

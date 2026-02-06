@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F78
+  title: Other intellectual disabilities
+  description: Guided coding for other intellectual disabilities
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F78_A
+nodes:
+- id: q_F78_A
+  type: question
+  question: 'Select the specific type of other genetic related intellectual disabilities:'
+  answers:
+  - text: SYNGAP1-related intellectual disability
+    code: syngap1_related_intellectual_d
+    next: t_F78_A1
+  - text: disability
+    code: disability
+    next: t_F78_A9
+- id: t_F78_A1
+  type: terminal
+  code: F78.A1
+  description: SYNGAP1-related intellectual disability
+- id: t_F78_A9
+  type: terminal
+  code: F78.A9
+  description: Other genetic related intellectual disability

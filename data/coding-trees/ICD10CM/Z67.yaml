@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z67
+  title: Blood type
+  description: Guided coding for blood type
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z67
+nodes:
+- id: q_Z67
+  type: question
+  question: What type?
+  answers:
+  - text: Type A blood
+    code: type_a_blood
+    next: q_Z67_1
+  - text: Type B blood
+    code: type_b_blood
+    next: q_Z67_2
+  - text: Type AB blood
+    code: type_ab_blood
+    next: q_Z67_3
+  - text: Type O blood
+    code: type_o_blood
+    next: q_Z67_4
+  - text: Unspecified blood type
+    code: unspecified_blood_type
+    next: q_Z67_9
+  - text: Duffy phenotype
+    code: duffy_phenotype
+    next: q_Z67_A
+- id: q_Z67_1
+  type: question
+  question: 'Select the specific type of type a blood:'
+  answers:
+  - text: Rh positive
+    code: rh_positive
+    next: t_Z67_10
+  - text: Rh negative
+    code: rh_negative
+    next: t_Z67_11
+- id: q_Z67_2
+  type: question
+  question: 'Select the specific type of type b blood:'
+  answers:
+  - text: Rh positive
+    code: rh_positive
+    next: t_Z67_20
+  - text: Rh negative
+    code: rh_negative
+    next: t_Z67_21
+- id: q_Z67_3
+  type: question
+  question: 'Select the specific type of type ab blood:'
+  answers:
+  - text: Rh positive
+    code: rh_positive
+    next: t_Z67_30
+  - text: Rh negative
+    code: rh_negative
+    next: t_Z67_31
+- id: q_Z67_4
+  type: question
+  question: 'Select the specific type of type o blood:'
+  answers:
+  - text: Rh positive
+    code: rh_positive
+    next: t_Z67_40
+  - text: Rh negative
+    code: rh_negative
+    next: t_Z67_41
+- id: q_Z67_9
+  type: question
+  question: 'Select the specific type of unspecified blood type:'
+  answers:
+  - text: Rh positive
+    code: rh_positive
+    next: t_Z67_90
+  - text: Rh negative
+    code: rh_negative
+    next: t_Z67_91
+- id: q_Z67_A
+  type: question
+  question: 'Select the specific type of duffy phenotype:'
+  answers:
+  - text: 'null'
+    code: 'null'
+    next: t_Z67_A1
+  - text: a positive
+    code: a_positive
+    next: t_Z67_A2
+  - text: b positive
+    code: b_positive
+    next: t_Z67_A3
+  - text: a and b positive
+    code: a_and_b_positive
+    next: t_Z67_A4
+- id: t_Z67_10
+  type: terminal
+  code: Z67.10
+  description: Type A blood, Rh positive
+- id: t_Z67_11
+  type: terminal
+  code: Z67.11
+  description: Type A blood, Rh negative
+- id: t_Z67_20
+  type: terminal
+  code: Z67.20
+  description: Type B blood, Rh positive
+- id: t_Z67_21
+  type: terminal
+  code: Z67.21
+  description: Type B blood, Rh negative
+- id: t_Z67_30
+  type: terminal
+  code: Z67.30
+  description: Type AB blood, Rh positive
+- id: t_Z67_31
+  type: terminal
+  code: Z67.31
+  description: Type AB blood, Rh negative
+- id: t_Z67_40
+  type: terminal
+  code: Z67.40
+  description: Type O blood, Rh positive
+- id: t_Z67_41
+  type: terminal
+  code: Z67.41
+  description: Type O blood, Rh negative
+- id: t_Z67_90
+  type: terminal
+  code: Z67.90
+  description: Unspecified blood type, Rh positive
+- id: t_Z67_91
+  type: terminal
+  code: Z67.91
+  description: Unspecified blood type, Rh negative
+- id: t_Z67_A1
+  type: terminal
+  code: Z67.A1
+  description: Duffy null
+- id: t_Z67_A2
+  type: terminal
+  code: Z67.A2
+  description: Duffy a positive
+- id: t_Z67_A3
+  type: terminal
+  code: Z67.A3
+  description: Duffy b positive
+- id: t_Z67_A4
+  type: terminal
+  code: Z67.A4
+  description: Duffy a and b positive

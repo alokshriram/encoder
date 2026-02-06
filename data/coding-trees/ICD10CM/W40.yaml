@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W40
+  title: Explosion of other materials
+  description: Guided coding for explosion of other materials
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W40
+nodes:
+- id: q_W40
+  type: question
+  question: 'Select the specific type of explosion of other materials:'
+  answers:
+  - text: blasting material
+    code: blasting_material
+    next: q_W40_0
+  - text: explosive gases
+    code: explosive_gases
+    next: q_W40_1
+  - text: specified explosive materials
+    code: specified_explosive_materials
+    next: q_W40_8
+  - text: unspecified explosive materials
+    code: unspecified_explosive_material
+    next: q_W40_9
+- id: q_W40_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W40_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W40_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W40_0XXS
+- id: q_W40_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W40_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W40_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W40_1XXS
+- id: q_W40_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W40_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W40_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W40_8XXS
+- id: q_W40_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W40_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W40_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W40_9XXS
+- id: t_W40_0XXA
+  type: terminal
+  code: W40.0XXA
+  description: Explosion of blasting material, initial encounter
+- id: t_W40_0XXD
+  type: terminal
+  code: W40.0XXD
+  description: Explosion of blasting material, subsequent encounter
+- id: t_W40_0XXS
+  type: terminal
+  code: W40.0XXS
+  description: Explosion of blasting material, sequela
+- id: t_W40_1XXA
+  type: terminal
+  code: W40.1XXA
+  description: Explosion of explosive gases, initial encounter
+- id: t_W40_1XXD
+  type: terminal
+  code: W40.1XXD
+  description: Explosion of explosive gases, subsequent encounter
+- id: t_W40_1XXS
+  type: terminal
+  code: W40.1XXS
+  description: Explosion of explosive gases, sequela
+- id: t_W40_8XXA
+  type: terminal
+  code: W40.8XXA
+  description: Explosion of other specified explosive materials, initial encounter
+- id: t_W40_8XXD
+  type: terminal
+  code: W40.8XXD
+  description: Explosion of other specified explosive materials, subsequent encounter
+- id: t_W40_8XXS
+  type: terminal
+  code: W40.8XXS
+  description: Explosion of other specified explosive materials, sequela
+- id: t_W40_9XXA
+  type: terminal
+  code: W40.9XXA
+  description: Explosion of unspecified explosive materials, initial encounter
+- id: t_W40_9XXD
+  type: terminal
+  code: W40.9XXD
+  description: Explosion of unspecified explosive materials, subsequent encounter
+- id: t_W40_9XXS
+  type: terminal
+  code: W40.9XXS
+  description: Explosion of unspecified explosive materials, sequela

@@ -1,0 +1,281 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N35
+  title: Urethral stricture
+  description: Guided coding for urethral stricture
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N35
+nodes:
+- id: q_N35
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Post-traumatic urethral stricture
+    code: post_traumatic_urethral_strict
+    next: q_N35_0
+  - text: Postinfective urethral stricture, not elsewhere classified
+    code: postinfective_urethral_strictu
+    next: q_N35_1
+  - text: Other urethral stricture
+    code: other_urethral_stricture
+    next: q_N35_8
+  - text: unspecified
+    code: unspecified
+    next: q_N35_9
+- id: q_N35_01
+  type: question
+  question: 'Select the specific type of post-traumatic urethral stricture, male:'
+  answers:
+  - text: meatal
+    code: meatal
+    next: t_N35_010
+  - text: bulbous urethral stricture
+    code: bulbous_urethral_stricture
+    next: t_N35_011
+  - text: membranous urethral stricture
+    code: membranous_urethral_stricture
+    next: t_N35_012
+  - text: anterior urethral stricture
+    code: anterior_urethral_stricture
+    next: t_N35_013
+  - text: unspecified
+    code: unspecified
+    next: t_N35_014
+  - text: overlapping sites
+    code: overlapping_sites
+    next: t_N35_016
+- id: q_N35_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Urethral stricture due to childbirth
+    code: urethral_stricture_due_to_chil
+    next: t_N35_021
+  - text: Other post-traumatic urethral stricture, female
+    code: other_post_traumatic_urethral_
+    next: t_N35_028
+- id: q_N35_0
+  type: question
+  question: 'Select the specific type of post-traumatic urethral stricture:'
+  answers:
+  - text: male
+    code: male
+    next: q_N35_01
+  - text: female
+    code: female
+    next: q_N35_02
+- id: q_N35_11
+  type: question
+  question: 'Select the specific type of postinfective urethral stricture, not elsewhere classified, male:'
+  answers:
+  - text: meatal
+    code: meatal
+    next: t_N35_111
+  - text: bulbous urethral stricture, not elsewhere classified, male
+    code: bulbous_urethral_stricture_not
+    next: t_N35_112
+  - text: membranous urethral stricture, not elsewhere classified, male
+    code: membranous_urethral_stricture_
+    next: t_N35_113
+  - text: anterior urethral stricture, not elsewhere classified, male
+    code: anterior_urethral_stricture_no
+    next: t_N35_114
+  - text: overlapping sites
+    code: overlapping_sites
+    next: t_N35_116
+  - text: unspecified
+    code: unspecified
+    next: t_N35_119
+- id: q_N35_1
+  type: question
+  question: 'Select the specific type of postinfective urethral stricture, not elsewhere classified:'
+  answers:
+  - text: male
+    code: male
+    next: q_N35_11
+  - text: female
+    code: female
+    next: t_N35_12
+- id: q_N35_81
+  type: question
+  question: 'Select the specific type of other urethral stricture, male:'
+  answers:
+  - text: meatal
+    code: meatal
+    next: t_N35_811
+  - text: bulbous urethral stricture, male
+    code: bulbous_urethral_stricture_mal
+    next: t_N35_812
+  - text: membranous urethral stricture, male
+    code: membranous_urethral_stricture_
+    next: t_N35_813
+  - text: anterior urethral stricture, male
+    code: anterior_urethral_stricture_ma
+    next: t_N35_814
+  - text: overlapping sites
+    code: overlapping_sites
+    next: t_N35_816
+  - text: unspecified site
+    code: unspecified_site
+    next: t_N35_819
+- id: q_N35_8
+  type: question
+  question: 'Select the specific type of other urethral stricture:'
+  answers:
+  - text: male
+    code: male
+    next: q_N35_81
+  - text: female
+    code: female
+    next: t_N35_82
+- id: q_N35_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified urethral stricture, male, meatal
+    code: unspecified_urethral_stricture
+    next: t_N35_911
+  - text: Unspecified bulbous urethral stricture, male
+    code: unspecified_bulbous_urethral_s
+    next: t_N35_912
+  - text: Unspecified membranous urethral stricture, male
+    code: unspecified_membranous_urethra
+    next: t_N35_913
+  - text: Unspecified anterior urethral stricture, male
+    code: unspecified_anterior_urethral_
+    next: t_N35_914
+  - text: Unspecified urethral stricture, male, overlapping sites
+    code: unspecified_urethral_stricture_2
+    next: t_N35_916
+  - text: Unspecified urethral stricture, male, unspecified site
+    code: unspecified_urethral_stricture_3
+    next: t_N35_919
+- id: q_N35_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: male
+    code: male
+    next: q_N35_91
+  - text: Unspecified urethral stricture, female
+    code: unspecified_urethral_stricture
+    next: t_N35_92
+- id: t_N35_010
+  type: terminal
+  code: N35.010
+  description: Post-traumatic urethral stricture, male, meatal
+- id: t_N35_011
+  type: terminal
+  code: N35.011
+  description: Post-traumatic bulbous urethral stricture
+- id: t_N35_012
+  type: terminal
+  code: N35.012
+  description: Post-traumatic membranous urethral stricture
+- id: t_N35_013
+  type: terminal
+  code: N35.013
+  description: Post-traumatic anterior urethral stricture
+- id: t_N35_014
+  type: terminal
+  code: N35.014
+  description: Post-traumatic urethral stricture, male, unspecified
+- id: t_N35_016
+  type: terminal
+  code: N35.016
+  description: Post-traumatic urethral stricture, male, overlapping sites
+- id: t_N35_021
+  type: terminal
+  code: N35.021
+  description: Urethral stricture due to childbirth
+- id: t_N35_028
+  type: terminal
+  code: N35.028
+  description: Other post-traumatic urethral stricture, female
+- id: t_N35_111
+  type: terminal
+  code: N35.111
+  description: Postinfective urethral stricture, not elsewhere classified, male, meatal
+- id: t_N35_112
+  type: terminal
+  code: N35.112
+  description: Postinfective bulbous urethral stricture, not elsewhere classified, male
+- id: t_N35_113
+  type: terminal
+  code: N35.113
+  description: Postinfective membranous urethral stricture, not elsewhere classified, male
+- id: t_N35_114
+  type: terminal
+  code: N35.114
+  description: Postinfective anterior urethral stricture, not elsewhere classified, male
+- id: t_N35_116
+  type: terminal
+  code: N35.116
+  description: Postinfective urethral stricture, not elsewhere classified, male, overlapping sites
+- id: t_N35_119
+  type: terminal
+  code: N35.119
+  description: Postinfective urethral stricture, not elsewhere classified, male, unspecified
+- id: t_N35_12
+  type: terminal
+  code: N35.12
+  description: Postinfective urethral stricture, not elsewhere classified, female
+- id: t_N35_811
+  type: terminal
+  code: N35.811
+  description: Other urethral stricture, male, meatal
+- id: t_N35_812
+  type: terminal
+  code: N35.812
+  description: Other bulbous urethral stricture, male
+- id: t_N35_813
+  type: terminal
+  code: N35.813
+  description: Other membranous urethral stricture, male
+- id: t_N35_814
+  type: terminal
+  code: N35.814
+  description: Other anterior urethral stricture, male
+- id: t_N35_816
+  type: terminal
+  code: N35.816
+  description: Other urethral stricture, male, overlapping sites
+- id: t_N35_819
+  type: terminal
+  code: N35.819
+  description: Other urethral stricture, male, unspecified site
+- id: t_N35_82
+  type: terminal
+  code: N35.82
+  description: Other urethral stricture, female
+- id: t_N35_911
+  type: terminal
+  code: N35.911
+  description: Unspecified urethral stricture, male, meatal
+- id: t_N35_912
+  type: terminal
+  code: N35.912
+  description: Unspecified bulbous urethral stricture, male
+- id: t_N35_913
+  type: terminal
+  code: N35.913
+  description: Unspecified membranous urethral stricture, male
+- id: t_N35_914
+  type: terminal
+  code: N35.914
+  description: Unspecified anterior urethral stricture, male
+- id: t_N35_916
+  type: terminal
+  code: N35.916
+  description: Unspecified urethral stricture, male, overlapping sites
+- id: t_N35_919
+  type: terminal
+  code: N35.919
+  description: Unspecified urethral stricture, male, unspecified site
+- id: t_N35_92
+  type: terminal
+  code: N35.92
+  description: Unspecified urethral stricture, female

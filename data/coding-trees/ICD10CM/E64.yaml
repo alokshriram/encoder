@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E64
+  title: Sequelae of malnutrition and other nutritional deficiencies
+  description: Guided coding for sequelae of malnutrition and other nutritional deficiencies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E64
+nodes:
+- id: q_E64
+  type: question
+  question: 'Select the specific type of sequelae of malnutrition and other nutritional deficiencies:'
+  answers:
+  - text: protein-calorie malnutrition
+    code: protein_calorie_malnutrition
+    next: t_E64_0
+  - text: vitamin A deficiency
+    code: vitamin_a_deficiency
+    next: t_E64_1
+  - text: vitamin C deficiency
+    code: vitamin_c_deficiency
+    next: t_E64_2
+  - text: rickets
+    code: rickets
+    next: t_E64_3
+  - text: other nutritional deficiencies
+    code: other_nutritional_deficiencies
+    next: t_E64_8
+  - text: unspecified nutritional deficiency
+    code: unspecified_nutritional_defici
+    next: t_E64_9
+- id: t_E64_0
+  type: terminal
+  code: E64.0
+  description: Sequelae of protein-calorie malnutrition
+- id: t_E64_1
+  type: terminal
+  code: E64.1
+  description: Sequelae of vitamin A deficiency
+- id: t_E64_2
+  type: terminal
+  code: E64.2
+  description: Sequelae of vitamin C deficiency
+- id: t_E64_3
+  type: terminal
+  code: E64.3
+  description: Sequelae of rickets
+- id: t_E64_8
+  type: terminal
+  code: E64.8
+  description: Sequelae of other nutritional deficiencies
+- id: t_E64_9
+  type: terminal
+  code: E64.9
+  description: Sequelae of unspecified nutritional deficiency

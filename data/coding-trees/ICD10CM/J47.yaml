@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J47
+  title: Bronchiectasis
+  description: Guided coding for bronchiectasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J47
+nodes:
+- id: q_J47
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with acute lower respiratory infection
+    code: with_acute_lower_respiratory_i
+    next: t_J47_0
+  - text: with (acute) exacerbation
+    code: with_acute_exacerbation
+    next: t_J47_1
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_J47_9
+- id: t_J47_0
+  type: terminal
+  code: J47.0
+  description: Bronchiectasis with acute lower respiratory infection
+- id: t_J47_1
+  type: terminal
+  code: J47.1
+  description: Bronchiectasis with (acute) exacerbation
+- id: t_J47_9
+  type: terminal
+  code: J47.9
+  description: Bronchiectasis, uncomplicated

@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J81
+  title: Pulmonary edema
+  description: Guided coding for pulmonary edema
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J81
+nodes:
+- id: q_J81
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute pulmonary edema
+    code: acute_pulmonary_edema
+    next: t_J81_0
+  - text: Chronic pulmonary edema
+    code: chronic_pulmonary_edema
+    next: t_J81_1
+- id: t_J81_0
+  type: terminal
+  code: J81.0
+  description: Acute pulmonary edema
+- id: t_J81_1
+  type: terminal
+  code: J81.1
+  description: Chronic pulmonary edema

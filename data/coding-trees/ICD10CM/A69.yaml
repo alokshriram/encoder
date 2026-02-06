@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A69
+  title: Other spirochetal infections
+  description: Guided coding for other spirochetal infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A69
+nodes:
+- id: q_A69
+  type: question
+  question: 'Select the specific type of other spirochetal infections:'
+  answers:
+  - text: Necrotizing ulcerative stomatitis
+    code: necrotizing_ulcerative_stomati
+    next: t_A69_0
+  - text: Vincent's infections
+    code: vincent_s_infections
+    next: t_A69_1
+  - text: Lyme disease
+    code: lyme_disease
+    next: q_A69_2
+  - text: specified spirochetal infections
+    code: specified_spirochetal_infectio
+    next: t_A69_8
+  - text: Spirochetal infection, unspecified
+    code: spirochetal_infection_unspecif
+    next: t_A69_9
+- id: q_A69_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A69_20
+  - text: Meningitis due to Lyme disease
+    code: meningitis_due_to_lyme_disease
+    next: t_A69_21
+  - text: Other neurologic disorders in Lyme disease
+    code: other_neurologic_disorders_in_
+    next: t_A69_22
+  - text: Arthritis due to Lyme disease
+    code: arthritis_due_to_lyme_disease
+    next: t_A69_23
+  - text: Other conditions associated with Lyme disease
+    code: other_conditions_associated_wi
+    next: t_A69_29
+- id: t_A69_0
+  type: terminal
+  code: A69.0
+  description: Necrotizing ulcerative stomatitis
+- id: t_A69_1
+  type: terminal
+  code: A69.1
+  description: Other Vincent's infections
+- id: t_A69_20
+  type: terminal
+  code: A69.20
+  description: Lyme disease, unspecified
+- id: t_A69_21
+  type: terminal
+  code: A69.21
+  description: Meningitis due to Lyme disease
+- id: t_A69_22
+  type: terminal
+  code: A69.22
+  description: Other neurologic disorders in Lyme disease
+- id: t_A69_23
+  type: terminal
+  code: A69.23
+  description: Arthritis due to Lyme disease
+- id: t_A69_29
+  type: terminal
+  code: A69.29
+  description: Other conditions associated with Lyme disease
+- id: t_A69_8
+  type: terminal
+  code: A69.8
+  description: Other specified spirochetal infections
+- id: t_A69_9
+  type: terminal
+  code: A69.9
+  description: Spirochetal infection, unspecified

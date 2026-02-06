@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A68
+  title: Relapsing fevers
+  description: Guided coding for relapsing fevers
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A68
+nodes:
+- id: q_A68
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Louse-borne relapsing fever
+    code: louse_borne_relapsing_fever
+    next: t_A68_0
+  - text: Tick-borne relapsing fever
+    code: tick_borne_relapsing_fever
+    next: t_A68_1
+  - text: fever, unspecified
+    code: fever_unspecified
+    next: t_A68_9
+- id: t_A68_0
+  type: terminal
+  code: A68.0
+  description: Louse-borne relapsing fever
+- id: t_A68_1
+  type: terminal
+  code: A68.1
+  description: Tick-borne relapsing fever
+- id: t_A68_9
+  type: terminal
+  code: A68.9
+  description: Relapsing fever, unspecified

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A15
+  title: Respiratory tuberculosis
+  description: Guided coding for respiratory tuberculosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A15
+nodes:
+- id: q_A15
+  type: question
+  question: 'Select the specific type of respiratory tuberculosis:'
+  answers:
+  - text: Tuberculosis of lung
+    code: tuberculosis_of_lung
+    next: t_A15_0
+  - text: Tuberculosis of intrathoracic lymph nodes
+    code: tuberculosis_of_intrathoracic_
+    next: t_A15_4
+  - text: Tuberculosis of larynx, trachea and bronchus
+    code: tuberculosis_of_larynx_trachea
+    next: t_A15_5
+  - text: Tuberculous pleurisy
+    code: tuberculous_pleurisy
+    next: t_A15_6
+  - text: Primary respiratory tuberculosis
+    code: primary_respiratory_tuberculos
+    next: t_A15_7
+  - text: Other respiratory tuberculosis
+    code: other_respiratory_tuberculosis
+    next: t_A15_8
+  - text: unspecified
+    code: unspecified
+    next: t_A15_9
+- id: t_A15_0
+  type: terminal
+  code: A15.0
+  description: Tuberculosis of lung
+- id: t_A15_4
+  type: terminal
+  code: A15.4
+  description: Tuberculosis of intrathoracic lymph nodes
+- id: t_A15_5
+  type: terminal
+  code: A15.5
+  description: Tuberculosis of larynx, trachea and bronchus
+- id: t_A15_6
+  type: terminal
+  code: A15.6
+  description: Tuberculous pleurisy
+- id: t_A15_7
+  type: terminal
+  code: A15.7
+  description: Primary respiratory tuberculosis
+- id: t_A15_8
+  type: terminal
+  code: A15.8
+  description: Other respiratory tuberculosis
+- id: t_A15_9
+  type: terminal
+  code: A15.9
+  description: Respiratory tuberculosis unspecified

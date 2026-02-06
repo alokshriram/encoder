@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B58
+  title: Toxoplasmosis
+  description: Guided coding for toxoplasmosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B58
+nodes:
+- id: q_B58
+  type: question
+  question: 'Select the specific type of toxoplasmosis:'
+  answers:
+  - text: Toxoplasma oculopathy
+    code: toxoplasma_oculopathy
+    next: q_B58_0
+  - text: Toxoplasma hepatitis
+    code: toxoplasma_hepatitis
+    next: t_B58_1
+  - text: Toxoplasma meningoencephalitis
+    code: toxoplasma_meningoencephalitis
+    next: t_B58_2
+  - text: Pulmonary toxoplasmosis
+    code: pulmonary_toxoplasmosis
+    next: t_B58_3
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: q_B58_8
+  - text: unspecified
+    code: unspecified
+    next: t_B58_9
+- id: q_B58_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B58_00
+  - text: chorioretinitis
+    code: chorioretinitis
+    next: t_B58_01
+  - text: Other toxoplasma oculopathy
+    code: other_toxoplasma_oculopathy
+    next: t_B58_09
+- id: q_B58_8
+  type: question
+  question: 'Select the specific type of toxoplasmosis with other organ involvement:'
+  answers:
+  - text: Toxoplasma myocarditis
+    code: toxoplasma_myocarditis
+    next: t_B58_81
+  - text: Toxoplasma myositis
+    code: toxoplasma_myositis
+    next: t_B58_82
+  - text: Toxoplasma tubulo-interstitial nephropathy
+    code: toxoplasma_tubulo_interstitial
+    next: t_B58_83
+  - text: Toxoplasmosis with other organ involvement
+    code: toxoplasmosis_with_other_organ
+    next: t_B58_89
+- id: t_B58_00
+  type: terminal
+  code: B58.00
+  description: Toxoplasma oculopathy, unspecified
+- id: t_B58_01
+  type: terminal
+  code: B58.01
+  description: Toxoplasma chorioretinitis
+- id: t_B58_09
+  type: terminal
+  code: B58.09
+  description: Other toxoplasma oculopathy
+- id: t_B58_1
+  type: terminal
+  code: B58.1
+  description: Toxoplasma hepatitis
+- id: t_B58_2
+  type: terminal
+  code: B58.2
+  description: Toxoplasma meningoencephalitis
+- id: t_B58_3
+  type: terminal
+  code: B58.3
+  description: Pulmonary toxoplasmosis
+- id: t_B58_81
+  type: terminal
+  code: B58.81
+  description: Toxoplasma myocarditis
+- id: t_B58_82
+  type: terminal
+  code: B58.82
+  description: Toxoplasma myositis
+- id: t_B58_83
+  type: terminal
+  code: B58.83
+  description: Toxoplasma tubulo-interstitial nephropathy
+- id: t_B58_89
+  type: terminal
+  code: B58.89
+  description: Toxoplasmosis with other organ involvement
+- id: t_B58_9
+  type: terminal
+  code: B58.9
+  description: Toxoplasmosis, unspecified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q30
+  title: Congenital malformations of nose
+  description: Guided coding for congenital malformations of nose
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q30
+nodes:
+- id: q_Q30
+  type: question
+  question: 'Select the specific type of congenital malformations of nose:'
+  answers:
+  - text: Choanal atresia
+    code: choanal_atresia
+    next: t_Q30_0
+  - text: Agenesis and underdevelopment of nose
+    code: agenesis_and_underdevelopment_
+    next: t_Q30_1
+  - text: Fissured, notched and cleft nose
+    code: fissured_notched_and_cleft_nos
+    next: t_Q30_2
+  - text: perforated nasal septum
+    code: perforated_nasal_septum
+    next: t_Q30_3
+  - text: Other congenital malformations of nose
+    code: other_congenital_malformations
+    next: t_Q30_8
+  - text: malformation of nose, unspecified
+    code: malformation_of_nose_unspecifi
+    next: t_Q30_9
+- id: t_Q30_0
+  type: terminal
+  code: Q30.0
+  description: Choanal atresia
+- id: t_Q30_1
+  type: terminal
+  code: Q30.1
+  description: Agenesis and underdevelopment of nose
+- id: t_Q30_2
+  type: terminal
+  code: Q30.2
+  description: Fissured, notched and cleft nose
+- id: t_Q30_3
+  type: terminal
+  code: Q30.3
+  description: Congenital perforated nasal septum
+- id: t_Q30_8
+  type: terminal
+  code: Q30.8
+  description: Other congenital malformations of nose
+- id: t_Q30_9
+  type: terminal
+  code: Q30.9
+  description: Congenital malformation of nose, unspecified

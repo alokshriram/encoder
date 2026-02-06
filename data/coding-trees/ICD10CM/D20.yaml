@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D20
+  title: Benign neoplasm of soft tissue of retroperitoneum and peritoneum
+  description: Guided coding for benign neoplasm of soft tissue of retroperitoneum and peritoneum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D20
+nodes:
+- id: q_D20
+  type: question
+  question: 'Select the specific type of benign neoplasm of soft tissue of retroperitoneum and peritoneum:'
+  answers:
+  - text: Benign neoplasm of soft tissue of retroperitoneum
+    code: benign_neoplasm_of_soft_tissue
+    next: t_D20_0
+  - text: peritoneum
+    code: peritoneum
+    next: t_D20_1
+- id: t_D20_0
+  type: terminal
+  code: D20.0
+  description: Benign neoplasm of soft tissue of retroperitoneum
+- id: t_D20_1
+  type: terminal
+  code: D20.1
+  description: Benign neoplasm of soft tissue of peritoneum

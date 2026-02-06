@@ -1,0 +1,3368 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S36
+  title: Injury of intra-abdominal organs
+  description: Guided coding for injury of intra-abdominal organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S36
+nodes:
+- id: q_S36
+  type: question
+  question: 'Select the specific type of injury of intra-abdominal organs:'
+  answers:
+  - text: spleen
+    code: spleen
+    next: q_S36_0
+  - text: liver and gallbladder and bile duct
+    code: liver_and_gallbladder_and_bile
+    next: q_S36_1
+  - text: pancreas
+    code: pancreas
+    next: q_S36_2
+  - text: stomach
+    code: stomach
+    next: q_S36_3
+  - text: small intestine
+    code: small_intestine
+    next: q_S36_4
+  - text: colon
+    code: colon
+    next: q_S36_5
+  - text: rectum
+    code: rectum
+    next: q_S36_6
+  - text: other intra-abdominal organs
+    code: other_intra_abdominal_organs
+    next: q_S36_8
+  - text: unspecified intra-abdominal organ
+    code: unspecified_intra_abdominal_or
+    next: q_S36_9
+- id: q_S36_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_00XD
+  - text: sequela
+    code: sequela
+    next: t_S36_00XS
+- id: q_S36_020
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_020A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_020D
+  - text: sequela
+    code: sequela
+    next: t_S36_020S
+- id: q_S36_021
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_021A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_021D
+  - text: sequela
+    code: sequela
+    next: t_S36_021S
+- id: q_S36_029
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_029A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_029D
+  - text: sequela
+    code: sequela
+    next: t_S36_029S
+- id: q_S36_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Minor contusion of spleen
+    code: minor_contusion_of_spleen
+    next: q_S36_020
+  - text: Major contusion of spleen
+    code: major_contusion_of_spleen
+    next: q_S36_021
+  - text: Unspecified contusion of spleen
+    code: unspecified_contusion_of_splee
+    next: q_S36_029
+- id: q_S36_030
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_030A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_030D
+  - text: sequela
+    code: sequela
+    next: t_S36_030S
+- id: q_S36_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_031D
+  - text: sequela
+    code: sequela
+    next: t_S36_031S
+- id: q_S36_032
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_032A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_032D
+  - text: sequela
+    code: sequela
+    next: t_S36_032S
+- id: q_S36_039
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_039A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_039D
+  - text: sequela
+    code: sequela
+    next: t_S36_039S
+- id: q_S36_03
+  type: question
+  question: 'Select the specific type of laceration of spleen:'
+  answers:
+  - text: Superficial (capsular) laceration of spleen
+    code: superficial_capsular_laceratio
+    next: q_S36_030
+  - text: Moderate laceration of spleen
+    code: moderate_laceration_of_spleen
+    next: q_S36_031
+  - text: Major laceration of spleen
+    code: major_laceration_of_spleen
+    next: q_S36_032
+  - text: Unspecified laceration of spleen
+    code: unspecified_laceration_of_sple
+    next: q_S36_039
+- id: q_S36_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_09XD
+  - text: sequela
+    code: sequela
+    next: t_S36_09XS
+- id: q_S36_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of spleen
+    code: unspecified_injury_of_spleen
+    next: q_S36_00
+  - text: Contusion of spleen
+    code: contusion_of_spleen
+    next: q_S36_02
+  - text: Laceration of spleen
+    code: laceration_of_spleen
+    next: q_S36_03
+  - text: Other injury of spleen
+    code: other_injury_of_spleen
+    next: q_S36_09
+- id: q_S36_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_112D
+  - text: sequela
+    code: sequela
+    next: t_S36_112S
+- id: q_S36_113
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_113A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_113D
+  - text: sequela
+    code: sequela
+    next: t_S36_113S
+- id: q_S36_114
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_114A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_114D
+  - text: sequela
+    code: sequela
+    next: t_S36_114S
+- id: q_S36_115
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_115A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_115D
+  - text: sequela
+    code: sequela
+    next: t_S36_115S
+- id: q_S36_116
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_116A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_116D
+  - text: sequela
+    code: sequela
+    next: t_S36_116S
+- id: q_S36_118
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_118A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_118D
+  - text: sequela
+    code: sequela
+    next: t_S36_118S
+- id: q_S36_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_119D
+  - text: sequela
+    code: sequela
+    next: t_S36_119S
+- id: q_S36_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contusion of liver
+    code: contusion_of_liver
+    next: q_S36_112
+  - text: Laceration of liver, unspecified degree
+    code: laceration_of_liver_unspecifie
+    next: q_S36_113
+  - text: Minor laceration of liver
+    code: minor_laceration_of_liver
+    next: q_S36_114
+  - text: Moderate laceration of liver
+    code: moderate_laceration_of_liver
+    next: q_S36_115
+  - text: Major laceration of liver
+    code: major_laceration_of_liver
+    next: q_S36_116
+  - text: Other injury of liver
+    code: other_injury_of_liver
+    next: q_S36_118
+  - text: Unspecified injury of liver
+    code: unspecified_injury_of_liver
+    next: q_S36_119
+- id: q_S36_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_122D
+  - text: sequela
+    code: sequela
+    next: t_S36_122S
+- id: q_S36_123
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_123A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_123D
+  - text: sequela
+    code: sequela
+    next: t_S36_123S
+- id: q_S36_128
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_128A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_128D
+  - text: sequela
+    code: sequela
+    next: t_S36_128S
+- id: q_S36_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_129D
+  - text: sequela
+    code: sequela
+    next: t_S36_129S
+- id: q_S36_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contusion of gallbladder
+    code: contusion_of_gallbladder
+    next: q_S36_122
+  - text: Laceration of gallbladder
+    code: laceration_of_gallbladder
+    next: q_S36_123
+  - text: Other injury of gallbladder
+    code: other_injury_of_gallbladder
+    next: q_S36_128
+  - text: Unspecified injury of gallbladder
+    code: unspecified_injury_of_gallblad
+    next: q_S36_129
+- id: q_S36_13
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_13XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_13XD
+  - text: sequela
+    code: sequela
+    next: t_S36_13XS
+- id: q_S36_1
+  type: question
+  question: 'Select the specific type of injury of liver and gallbladder and bile duct:'
+  answers:
+  - text: Injury of liver
+    code: injury_of_liver
+    next: q_S36_11
+  - text: gallbladder
+    code: gallbladder
+    next: q_S36_12
+  - text: bile duct
+    code: bile_duct
+    next: q_S36_13
+- id: q_S36_200
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_200A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_200D
+  - text: sequela
+    code: sequela
+    next: t_S36_200S
+- id: q_S36_201
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_201A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_201D
+  - text: sequela
+    code: sequela
+    next: t_S36_201S
+- id: q_S36_202
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_202A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_202D
+  - text: sequela
+    code: sequela
+    next: t_S36_202S
+- id: q_S36_209
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_209A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_209D
+  - text: sequela
+    code: sequela
+    next: t_S36_209S
+- id: q_S36_20
+  type: question
+  question: 'Select the specific type of unspecified injury of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_200
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_201
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_202
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_209
+- id: q_S36_220
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_220A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_220D
+  - text: sequela
+    code: sequela
+    next: t_S36_220S
+- id: q_S36_221
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_221A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_221D
+  - text: sequela
+    code: sequela
+    next: t_S36_221S
+- id: q_S36_222
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_222A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_222D
+  - text: sequela
+    code: sequela
+    next: t_S36_222S
+- id: q_S36_229
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_229A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_229D
+  - text: sequela
+    code: sequela
+    next: t_S36_229S
+- id: q_S36_22
+  type: question
+  question: 'Select the specific type of contusion of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_220
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_221
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_222
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_229
+- id: q_S36_230
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_230A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_230D
+  - text: sequela
+    code: sequela
+    next: t_S36_230S
+- id: q_S36_231
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_231A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_231D
+  - text: sequela
+    code: sequela
+    next: t_S36_231S
+- id: q_S36_232
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_232A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_232D
+  - text: sequela
+    code: sequela
+    next: t_S36_232S
+- id: q_S36_239
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_239A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_239D
+  - text: sequela
+    code: sequela
+    next: t_S36_239S
+- id: q_S36_23
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head of pancreas, unspecified degree
+    code: head_of_pancreas_unspecified_d
+    next: q_S36_230
+  - text: body of pancreas, unspecified degree
+    code: body_of_pancreas_unspecified_d
+    next: q_S36_231
+  - text: tail of pancreas, unspecified degree
+    code: tail_of_pancreas_unspecified_d
+    next: q_S36_232
+  - text: unspecified part of pancreas, unspecified degree
+    code: unspecified_part_of_pancreas_u
+    next: q_S36_239
+- id: q_S36_240
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_240A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_240D
+  - text: sequela
+    code: sequela
+    next: t_S36_240S
+- id: q_S36_241
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_241A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_241D
+  - text: sequela
+    code: sequela
+    next: t_S36_241S
+- id: q_S36_242
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_242A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_242D
+  - text: sequela
+    code: sequela
+    next: t_S36_242S
+- id: q_S36_249
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_249A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_249D
+  - text: sequela
+    code: sequela
+    next: t_S36_249S
+- id: q_S36_24
+  type: question
+  question: 'Select the specific type of minor laceration of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_240
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_241
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_242
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_249
+- id: q_S36_250
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_250A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_250D
+  - text: sequela
+    code: sequela
+    next: t_S36_250S
+- id: q_S36_251
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_251A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_251D
+  - text: sequela
+    code: sequela
+    next: t_S36_251S
+- id: q_S36_252
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_252A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_252D
+  - text: sequela
+    code: sequela
+    next: t_S36_252S
+- id: q_S36_259
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_259A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_259D
+  - text: sequela
+    code: sequela
+    next: t_S36_259S
+- id: q_S36_25
+  type: question
+  question: 'Select the specific type of moderate laceration of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_250
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_251
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_252
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_259
+- id: q_S36_260
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_260A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_260D
+  - text: sequela
+    code: sequela
+    next: t_S36_260S
+- id: q_S36_261
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_261A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_261D
+  - text: sequela
+    code: sequela
+    next: t_S36_261S
+- id: q_S36_262
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_262A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_262D
+  - text: sequela
+    code: sequela
+    next: t_S36_262S
+- id: q_S36_269
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_269A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_269D
+  - text: sequela
+    code: sequela
+    next: t_S36_269S
+- id: q_S36_26
+  type: question
+  question: 'Select the specific type of major laceration of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_260
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_261
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_262
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_269
+- id: q_S36_290
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_290A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_290D
+  - text: sequela
+    code: sequela
+    next: t_S36_290S
+- id: q_S36_291
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_291A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_291D
+  - text: sequela
+    code: sequela
+    next: t_S36_291S
+- id: q_S36_292
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_292A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_292D
+  - text: sequela
+    code: sequela
+    next: t_S36_292S
+- id: q_S36_299
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_299A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_299D
+  - text: sequela
+    code: sequela
+    next: t_S36_299S
+- id: q_S36_29
+  type: question
+  question: 'Select the specific type of other injury of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: q_S36_290
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: q_S36_291
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: q_S36_292
+  - text: unspecified part of pancreas
+    code: unspecified_part_of_pancreas
+    next: q_S36_299
+- id: q_S36_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of pancreas
+    code: unspecified_injury_of_pancreas
+    next: q_S36_20
+  - text: Contusion of pancreas
+    code: contusion_of_pancreas
+    next: q_S36_22
+  - text: Laceration of pancreas, unspecified degree
+    code: laceration_of_pancreas_unspeci
+    next: q_S36_23
+  - text: Minor laceration of pancreas
+    code: minor_laceration_of_pancreas
+    next: q_S36_24
+  - text: Moderate laceration of pancreas
+    code: moderate_laceration_of_pancrea
+    next: q_S36_25
+  - text: Major laceration of pancreas
+    code: major_laceration_of_pancreas
+    next: q_S36_26
+  - text: Other injury of pancreas
+    code: other_injury_of_pancreas
+    next: q_S36_29
+- id: q_S36_30
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_30XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_30XD
+  - text: sequela
+    code: sequela
+    next: t_S36_30XS
+- id: q_S36_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_32XD
+  - text: sequela
+    code: sequela
+    next: t_S36_32XS
+- id: q_S36_33
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_33XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_33XD
+  - text: sequela
+    code: sequela
+    next: t_S36_33XS
+- id: q_S36_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_39XD
+  - text: sequela
+    code: sequela
+    next: t_S36_39XS
+- id: q_S36_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of stomach
+    code: unspecified_injury_of_stomach
+    next: q_S36_30
+  - text: Contusion of stomach
+    code: contusion_of_stomach
+    next: q_S36_32
+  - text: Laceration of stomach
+    code: laceration_of_stomach
+    next: q_S36_33
+  - text: Other injury of stomach
+    code: other_injury_of_stomach
+    next: q_S36_39
+- id: q_S36_400
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_400A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_400D
+  - text: sequela
+    code: sequela
+    next: t_S36_400S
+- id: q_S36_408
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_408A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_408D
+  - text: sequela
+    code: sequela
+    next: t_S36_408S
+- id: q_S36_409
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_409A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_409D
+  - text: sequela
+    code: sequela
+    next: t_S36_409S
+- id: q_S36_40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: q_S36_400
+  - text: other part of small intestine
+    code: other_part_of_small_intestine
+    next: q_S36_408
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: q_S36_409
+- id: q_S36_410
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_410A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_410D
+  - text: sequela
+    code: sequela
+    next: t_S36_410S
+- id: q_S36_418
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_418A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_418D
+  - text: sequela
+    code: sequela
+    next: t_S36_418S
+- id: q_S36_419
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_419A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_419D
+  - text: sequela
+    code: sequela
+    next: t_S36_419S
+- id: q_S36_41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: q_S36_410
+  - text: other part of small intestine
+    code: other_part_of_small_intestine
+    next: q_S36_418
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: q_S36_419
+- id: q_S36_420
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_420A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_420D
+  - text: sequela
+    code: sequela
+    next: t_S36_420S
+- id: q_S36_428
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_428A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_428D
+  - text: sequela
+    code: sequela
+    next: t_S36_428S
+- id: q_S36_429
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_429A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_429D
+  - text: sequela
+    code: sequela
+    next: t_S36_429S
+- id: q_S36_42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: q_S36_420
+  - text: other part of small intestine
+    code: other_part_of_small_intestine
+    next: q_S36_428
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: q_S36_429
+- id: q_S36_430
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_430A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_430D
+  - text: sequela
+    code: sequela
+    next: t_S36_430S
+- id: q_S36_438
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_438A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_438D
+  - text: sequela
+    code: sequela
+    next: t_S36_438S
+- id: q_S36_439
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_439A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_439D
+  - text: sequela
+    code: sequela
+    next: t_S36_439S
+- id: q_S36_43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: q_S36_430
+  - text: other part of small intestine
+    code: other_part_of_small_intestine
+    next: q_S36_438
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: q_S36_439
+- id: q_S36_490
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_490A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_490D
+  - text: sequela
+    code: sequela
+    next: t_S36_490S
+- id: q_S36_498
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_498A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_498D
+  - text: sequela
+    code: sequela
+    next: t_S36_498S
+- id: q_S36_499
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_499A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_499D
+  - text: sequela
+    code: sequela
+    next: t_S36_499S
+- id: q_S36_49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: q_S36_490
+  - text: other part of small intestine
+    code: other_part_of_small_intestine
+    next: q_S36_498
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: q_S36_499
+- id: q_S36_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of small intestine
+    code: unspecified_injury_of_small_in
+    next: q_S36_40
+  - text: Primary blast injury of small intestine
+    code: primary_blast_injury_of_small_
+    next: q_S36_41
+  - text: Contusion of small intestine
+    code: contusion_of_small_intestine
+    next: q_S36_42
+  - text: Laceration of small intestine
+    code: laceration_of_small_intestine
+    next: q_S36_43
+  - text: Other injury of small intestine
+    code: other_injury_of_small_intestin
+    next: q_S36_49
+- id: q_S36_500
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_500A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_500D
+  - text: sequela
+    code: sequela
+    next: t_S36_500S
+- id: q_S36_501
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_501A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_501D
+  - text: sequela
+    code: sequela
+    next: t_S36_501S
+- id: q_S36_502
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_502A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_502D
+  - text: sequela
+    code: sequela
+    next: t_S36_502S
+- id: q_S36_503
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_503A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_503D
+  - text: sequela
+    code: sequela
+    next: t_S36_503S
+- id: q_S36_508
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_508A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_508D
+  - text: sequela
+    code: sequela
+    next: t_S36_508S
+- id: q_S36_509
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_509A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_509D
+  - text: sequela
+    code: sequela
+    next: t_S36_509S
+- id: q_S36_50
+  type: question
+  question: 'Select the specific type of unspecified injury of colon:'
+  answers:
+  - text: ascending [right] colon
+    code: ascending_right_colon
+    next: q_S36_500
+  - text: transverse colon
+    code: transverse_colon
+    next: q_S36_501
+  - text: descending [left] colon
+    code: descending_left_colon
+    next: q_S36_502
+  - text: sigmoid colon
+    code: sigmoid_colon
+    next: q_S36_503
+  - text: other part of colon
+    code: other_part_of_colon
+    next: q_S36_508
+  - text: unspecified part of colon
+    code: unspecified_part_of_colon
+    next: q_S36_509
+- id: q_S36_510
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_510A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_510D
+  - text: sequela
+    code: sequela
+    next: t_S36_510S
+- id: q_S36_511
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_511A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_511D
+  - text: sequela
+    code: sequela
+    next: t_S36_511S
+- id: q_S36_512
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_512A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_512D
+  - text: sequela
+    code: sequela
+    next: t_S36_512S
+- id: q_S36_513
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_513A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_513D
+  - text: sequela
+    code: sequela
+    next: t_S36_513S
+- id: q_S36_518
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_518A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_518D
+  - text: sequela
+    code: sequela
+    next: t_S36_518S
+- id: q_S36_519
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_519A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_519D
+  - text: sequela
+    code: sequela
+    next: t_S36_519S
+- id: q_S36_51
+  type: question
+  question: 'Select the specific type of primary blast injury of colon:'
+  answers:
+  - text: ascending [right] colon
+    code: ascending_right_colon
+    next: q_S36_510
+  - text: transverse colon
+    code: transverse_colon
+    next: q_S36_511
+  - text: descending [left] colon
+    code: descending_left_colon
+    next: q_S36_512
+  - text: sigmoid colon
+    code: sigmoid_colon
+    next: q_S36_513
+  - text: other part of colon
+    code: other_part_of_colon
+    next: q_S36_518
+  - text: unspecified part of colon
+    code: unspecified_part_of_colon
+    next: q_S36_519
+- id: q_S36_520
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_520A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_520D
+  - text: sequela
+    code: sequela
+    next: t_S36_520S
+- id: q_S36_521
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_521A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_521D
+  - text: sequela
+    code: sequela
+    next: t_S36_521S
+- id: q_S36_522
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_522A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_522D
+  - text: sequela
+    code: sequela
+    next: t_S36_522S
+- id: q_S36_523
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_523A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_523D
+  - text: sequela
+    code: sequela
+    next: t_S36_523S
+- id: q_S36_528
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_528A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_528D
+  - text: sequela
+    code: sequela
+    next: t_S36_528S
+- id: q_S36_529
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_529A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_529D
+  - text: sequela
+    code: sequela
+    next: t_S36_529S
+- id: q_S36_52
+  type: question
+  question: 'Select the specific type of contusion of colon:'
+  answers:
+  - text: ascending [right] colon
+    code: ascending_right_colon
+    next: q_S36_520
+  - text: transverse colon
+    code: transverse_colon
+    next: q_S36_521
+  - text: descending [left] colon
+    code: descending_left_colon
+    next: q_S36_522
+  - text: sigmoid colon
+    code: sigmoid_colon
+    next: q_S36_523
+  - text: other part of colon
+    code: other_part_of_colon
+    next: q_S36_528
+  - text: unspecified part of colon
+    code: unspecified_part_of_colon
+    next: q_S36_529
+- id: q_S36_530
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_530A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_530D
+  - text: sequela
+    code: sequela
+    next: t_S36_530S
+- id: q_S36_531
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_531A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_531D
+  - text: sequela
+    code: sequela
+    next: t_S36_531S
+- id: q_S36_532
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_532A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_532D
+  - text: sequela
+    code: sequela
+    next: t_S36_532S
+- id: q_S36_533
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_533A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_533D
+  - text: sequela
+    code: sequela
+    next: t_S36_533S
+- id: q_S36_538
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_538A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_538D
+  - text: sequela
+    code: sequela
+    next: t_S36_538S
+- id: q_S36_539
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_539A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_539D
+  - text: sequela
+    code: sequela
+    next: t_S36_539S
+- id: q_S36_53
+  type: question
+  question: 'Select the specific type of laceration of colon:'
+  answers:
+  - text: ascending [right] colon
+    code: ascending_right_colon
+    next: q_S36_530
+  - text: transverse colon
+    code: transverse_colon
+    next: q_S36_531
+  - text: descending [left] colon
+    code: descending_left_colon
+    next: q_S36_532
+  - text: sigmoid colon
+    code: sigmoid_colon
+    next: q_S36_533
+  - text: other part of colon
+    code: other_part_of_colon
+    next: q_S36_538
+  - text: unspecified part of colon
+    code: unspecified_part_of_colon
+    next: q_S36_539
+- id: q_S36_590
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_590A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_590D
+  - text: sequela
+    code: sequela
+    next: t_S36_590S
+- id: q_S36_591
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_591A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_591D
+  - text: sequela
+    code: sequela
+    next: t_S36_591S
+- id: q_S36_592
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_592A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_592D
+  - text: sequela
+    code: sequela
+    next: t_S36_592S
+- id: q_S36_593
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_593A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_593D
+  - text: sequela
+    code: sequela
+    next: t_S36_593S
+- id: q_S36_598
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_598A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_598D
+  - text: sequela
+    code: sequela
+    next: t_S36_598S
+- id: q_S36_599
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_599A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_599D
+  - text: sequela
+    code: sequela
+    next: t_S36_599S
+- id: q_S36_59
+  type: question
+  question: 'Select the specific type of other injury of colon:'
+  answers:
+  - text: ascending [right] colon
+    code: ascending_right_colon
+    next: q_S36_590
+  - text: transverse colon
+    code: transverse_colon
+    next: q_S36_591
+  - text: descending [left] colon
+    code: descending_left_colon
+    next: q_S36_592
+  - text: sigmoid colon
+    code: sigmoid_colon
+    next: q_S36_593
+  - text: other part of colon
+    code: other_part_of_colon
+    next: q_S36_598
+  - text: unspecified part of colon
+    code: unspecified_part_of_colon
+    next: q_S36_599
+- id: q_S36_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of colon
+    code: unspecified_injury_of_colon
+    next: q_S36_50
+  - text: Primary blast injury of colon
+    code: primary_blast_injury_of_colon
+    next: q_S36_51
+  - text: Contusion of colon
+    code: contusion_of_colon
+    next: q_S36_52
+  - text: Laceration of colon
+    code: laceration_of_colon
+    next: q_S36_53
+  - text: Other injury of colon
+    code: other_injury_of_colon
+    next: q_S36_59
+- id: q_S36_60
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_60XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_60XD
+  - text: sequela
+    code: sequela
+    next: t_S36_60XS
+- id: q_S36_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_61XD
+  - text: sequela
+    code: sequela
+    next: t_S36_61XS
+- id: q_S36_62
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_62XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_62XD
+  - text: sequela
+    code: sequela
+    next: t_S36_62XS
+- id: q_S36_63
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_63XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_63XD
+  - text: sequela
+    code: sequela
+    next: t_S36_63XS
+- id: q_S36_69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_69XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_69XD
+  - text: sequela
+    code: sequela
+    next: t_S36_69XS
+- id: q_S36_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of rectum
+    code: unspecified_injury_of_rectum
+    next: q_S36_60
+  - text: Primary blast injury of rectum
+    code: primary_blast_injury_of_rectum
+    next: q_S36_61
+  - text: Contusion of rectum
+    code: contusion_of_rectum
+    next: q_S36_62
+  - text: Laceration of rectum
+    code: laceration_of_rectum
+    next: q_S36_63
+  - text: Other injury of rectum
+    code: other_injury_of_rectum
+    next: q_S36_69
+- id: q_S36_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_81XD
+  - text: sequela
+    code: sequela
+    next: t_S36_81XS
+- id: q_S36_892
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_892A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_892D
+  - text: sequela
+    code: sequela
+    next: t_S36_892S
+- id: q_S36_893
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_893A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_893D
+  - text: sequela
+    code: sequela
+    next: t_S36_893S
+- id: q_S36_898
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_898A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_898D
+  - text: sequela
+    code: sequela
+    next: t_S36_898S
+- id: q_S36_899
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_899A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_899D
+  - text: sequela
+    code: sequela
+    next: t_S36_899S
+- id: q_S36_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contusion of other intra-abdominal organs
+    code: contusion_of_other_intra_abdom
+    next: q_S36_892
+  - text: Laceration of other intra-abdominal organs
+    code: laceration_of_other_intra_abdo
+    next: q_S36_893
+  - text: Other injury of other intra-abdominal organs
+    code: other_injury_of_other_intra_ab
+    next: q_S36_898
+  - text: Unspecified injury of other intra-abdominal organs
+    code: unspecified_injury_of_other_in
+    next: q_S36_899
+- id: q_S36_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: peritoneum
+    code: peritoneum
+    next: q_S36_81
+  - text: Injury of other intra-abdominal organs
+    code: injury_of_other_intra_abdomina
+    next: q_S36_89
+- id: q_S36_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_90XD
+  - text: sequela
+    code: sequela
+    next: t_S36_90XS
+- id: q_S36_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_92XD
+  - text: sequela
+    code: sequela
+    next: t_S36_92XS
+- id: q_S36_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_93XD
+  - text: sequela
+    code: sequela
+    next: t_S36_93XS
+- id: q_S36_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S36_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S36_99XD
+  - text: sequela
+    code: sequela
+    next: t_S36_99XS
+- id: q_S36_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of unspecified intra-abdominal organ
+    code: unspecified_injury_of_unspecif
+    next: q_S36_90
+  - text: Contusion of unspecified intra-abdominal organ
+    code: contusion_of_unspecified_intra
+    next: q_S36_92
+  - text: Laceration of unspecified intra-abdominal organ
+    code: laceration_of_unspecified_intr
+    next: q_S36_93
+  - text: Other injury of unspecified intra-abdominal organ
+    code: other_injury_of_unspecified_in
+    next: q_S36_99
+- id: t_S36_00XA
+  type: terminal
+  code: S36.00XA
+  description: Unspecified injury of spleen, initial encounter
+- id: t_S36_00XD
+  type: terminal
+  code: S36.00XD
+  description: Unspecified injury of spleen, subsequent encounter
+- id: t_S36_00XS
+  type: terminal
+  code: S36.00XS
+  description: Unspecified injury of spleen, sequela
+- id: t_S36_020A
+  type: terminal
+  code: S36.020A
+  description: Minor contusion of spleen, initial encounter
+- id: t_S36_020D
+  type: terminal
+  code: S36.020D
+  description: Minor contusion of spleen, subsequent encounter
+- id: t_S36_020S
+  type: terminal
+  code: S36.020S
+  description: Minor contusion of spleen, sequela
+- id: t_S36_021A
+  type: terminal
+  code: S36.021A
+  description: Major contusion of spleen, initial encounter
+- id: t_S36_021D
+  type: terminal
+  code: S36.021D
+  description: Major contusion of spleen, subsequent encounter
+- id: t_S36_021S
+  type: terminal
+  code: S36.021S
+  description: Major contusion of spleen, sequela
+- id: t_S36_029A
+  type: terminal
+  code: S36.029A
+  description: Unspecified contusion of spleen, initial encounter
+- id: t_S36_029D
+  type: terminal
+  code: S36.029D
+  description: Unspecified contusion of spleen, subsequent encounter
+- id: t_S36_029S
+  type: terminal
+  code: S36.029S
+  description: Unspecified contusion of spleen, sequela
+- id: t_S36_030A
+  type: terminal
+  code: S36.030A
+  description: Superficial (capsular) laceration of spleen, initial encounter
+- id: t_S36_030D
+  type: terminal
+  code: S36.030D
+  description: Superficial (capsular) laceration of spleen, subsequent encounter
+- id: t_S36_030S
+  type: terminal
+  code: S36.030S
+  description: Superficial (capsular) laceration of spleen, sequela
+- id: t_S36_031A
+  type: terminal
+  code: S36.031A
+  description: Moderate laceration of spleen, initial encounter
+- id: t_S36_031D
+  type: terminal
+  code: S36.031D
+  description: Moderate laceration of spleen, subsequent encounter
+- id: t_S36_031S
+  type: terminal
+  code: S36.031S
+  description: Moderate laceration of spleen, sequela
+- id: t_S36_032A
+  type: terminal
+  code: S36.032A
+  description: Major laceration of spleen, initial encounter
+- id: t_S36_032D
+  type: terminal
+  code: S36.032D
+  description: Major laceration of spleen, subsequent encounter
+- id: t_S36_032S
+  type: terminal
+  code: S36.032S
+  description: Major laceration of spleen, sequela
+- id: t_S36_039A
+  type: terminal
+  code: S36.039A
+  description: Unspecified laceration of spleen, initial encounter
+- id: t_S36_039D
+  type: terminal
+  code: S36.039D
+  description: Unspecified laceration of spleen, subsequent encounter
+- id: t_S36_039S
+  type: terminal
+  code: S36.039S
+  description: Unspecified laceration of spleen, sequela
+- id: t_S36_09XA
+  type: terminal
+  code: S36.09XA
+  description: Other injury of spleen, initial encounter
+- id: t_S36_09XD
+  type: terminal
+  code: S36.09XD
+  description: Other injury of spleen, subsequent encounter
+- id: t_S36_09XS
+  type: terminal
+  code: S36.09XS
+  description: Other injury of spleen, sequela
+- id: t_S36_112A
+  type: terminal
+  code: S36.112A
+  description: Contusion of liver, initial encounter
+- id: t_S36_112D
+  type: terminal
+  code: S36.112D
+  description: Contusion of liver, subsequent encounter
+- id: t_S36_112S
+  type: terminal
+  code: S36.112S
+  description: Contusion of liver, sequela
+- id: t_S36_113A
+  type: terminal
+  code: S36.113A
+  description: Laceration of liver, unspecified degree, initial encounter
+- id: t_S36_113D
+  type: terminal
+  code: S36.113D
+  description: Laceration of liver, unspecified degree, subsequent encounter
+- id: t_S36_113S
+  type: terminal
+  code: S36.113S
+  description: Laceration of liver, unspecified degree, sequela
+- id: t_S36_114A
+  type: terminal
+  code: S36.114A
+  description: Minor laceration of liver, initial encounter
+- id: t_S36_114D
+  type: terminal
+  code: S36.114D
+  description: Minor laceration of liver, subsequent encounter
+- id: t_S36_114S
+  type: terminal
+  code: S36.114S
+  description: Minor laceration of liver, sequela
+- id: t_S36_115A
+  type: terminal
+  code: S36.115A
+  description: Moderate laceration of liver, initial encounter
+- id: t_S36_115D
+  type: terminal
+  code: S36.115D
+  description: Moderate laceration of liver, subsequent encounter
+- id: t_S36_115S
+  type: terminal
+  code: S36.115S
+  description: Moderate laceration of liver, sequela
+- id: t_S36_116A
+  type: terminal
+  code: S36.116A
+  description: Major laceration of liver, initial encounter
+- id: t_S36_116D
+  type: terminal
+  code: S36.116D
+  description: Major laceration of liver, subsequent encounter
+- id: t_S36_116S
+  type: terminal
+  code: S36.116S
+  description: Major laceration of liver, sequela
+- id: t_S36_118A
+  type: terminal
+  code: S36.118A
+  description: Other injury of liver, initial encounter
+- id: t_S36_118D
+  type: terminal
+  code: S36.118D
+  description: Other injury of liver, subsequent encounter
+- id: t_S36_118S
+  type: terminal
+  code: S36.118S
+  description: Other injury of liver, sequela
+- id: t_S36_119A
+  type: terminal
+  code: S36.119A
+  description: Unspecified injury of liver, initial encounter
+- id: t_S36_119D
+  type: terminal
+  code: S36.119D
+  description: Unspecified injury of liver, subsequent encounter
+- id: t_S36_119S
+  type: terminal
+  code: S36.119S
+  description: Unspecified injury of liver, sequela
+- id: t_S36_122A
+  type: terminal
+  code: S36.122A
+  description: Contusion of gallbladder, initial encounter
+- id: t_S36_122D
+  type: terminal
+  code: S36.122D
+  description: Contusion of gallbladder, subsequent encounter
+- id: t_S36_122S
+  type: terminal
+  code: S36.122S
+  description: Contusion of gallbladder, sequela
+- id: t_S36_123A
+  type: terminal
+  code: S36.123A
+  description: Laceration of gallbladder, initial encounter
+- id: t_S36_123D
+  type: terminal
+  code: S36.123D
+  description: Laceration of gallbladder, subsequent encounter
+- id: t_S36_123S
+  type: terminal
+  code: S36.123S
+  description: Laceration of gallbladder, sequela
+- id: t_S36_128A
+  type: terminal
+  code: S36.128A
+  description: Other injury of gallbladder, initial encounter
+- id: t_S36_128D
+  type: terminal
+  code: S36.128D
+  description: Other injury of gallbladder, subsequent encounter
+- id: t_S36_128S
+  type: terminal
+  code: S36.128S
+  description: Other injury of gallbladder, sequela
+- id: t_S36_129A
+  type: terminal
+  code: S36.129A
+  description: Unspecified injury of gallbladder, initial encounter
+- id: t_S36_129D
+  type: terminal
+  code: S36.129D
+  description: Unspecified injury of gallbladder, subsequent encounter
+- id: t_S36_129S
+  type: terminal
+  code: S36.129S
+  description: Unspecified injury of gallbladder, sequela
+- id: t_S36_13XA
+  type: terminal
+  code: S36.13XA
+  description: Injury of bile duct, initial encounter
+- id: t_S36_13XD
+  type: terminal
+  code: S36.13XD
+  description: Injury of bile duct, subsequent encounter
+- id: t_S36_13XS
+  type: terminal
+  code: S36.13XS
+  description: Injury of bile duct, sequela
+- id: t_S36_200A
+  type: terminal
+  code: S36.200A
+  description: Unspecified injury of head of pancreas, initial encounter
+- id: t_S36_200D
+  type: terminal
+  code: S36.200D
+  description: Unspecified injury of head of pancreas, subsequent encounter
+- id: t_S36_200S
+  type: terminal
+  code: S36.200S
+  description: Unspecified injury of head of pancreas, sequela
+- id: t_S36_201A
+  type: terminal
+  code: S36.201A
+  description: Unspecified injury of body of pancreas, initial encounter
+- id: t_S36_201D
+  type: terminal
+  code: S36.201D
+  description: Unspecified injury of body of pancreas, subsequent encounter
+- id: t_S36_201S
+  type: terminal
+  code: S36.201S
+  description: Unspecified injury of body of pancreas, sequela
+- id: t_S36_202A
+  type: terminal
+  code: S36.202A
+  description: Unspecified injury of tail of pancreas, initial encounter
+- id: t_S36_202D
+  type: terminal
+  code: S36.202D
+  description: Unspecified injury of tail of pancreas, subsequent encounter
+- id: t_S36_202S
+  type: terminal
+  code: S36.202S
+  description: Unspecified injury of tail of pancreas, sequela
+- id: t_S36_209A
+  type: terminal
+  code: S36.209A
+  description: Unspecified injury of unspecified part of pancreas, initial encounter
+- id: t_S36_209D
+  type: terminal
+  code: S36.209D
+  description: Unspecified injury of unspecified part of pancreas, subsequent encounter
+- id: t_S36_209S
+  type: terminal
+  code: S36.209S
+  description: Unspecified injury of unspecified part of pancreas, sequela
+- id: t_S36_220A
+  type: terminal
+  code: S36.220A
+  description: Contusion of head of pancreas, initial encounter
+- id: t_S36_220D
+  type: terminal
+  code: S36.220D
+  description: Contusion of head of pancreas, subsequent encounter
+- id: t_S36_220S
+  type: terminal
+  code: S36.220S
+  description: Contusion of head of pancreas, sequela
+- id: t_S36_221A
+  type: terminal
+  code: S36.221A
+  description: Contusion of body of pancreas, initial encounter
+- id: t_S36_221D
+  type: terminal
+  code: S36.221D
+  description: Contusion of body of pancreas, subsequent encounter
+- id: t_S36_221S
+  type: terminal
+  code: S36.221S
+  description: Contusion of body of pancreas, sequela
+- id: t_S36_222A
+  type: terminal
+  code: S36.222A
+  description: Contusion of tail of pancreas, initial encounter
+- id: t_S36_222D
+  type: terminal
+  code: S36.222D
+  description: Contusion of tail of pancreas, subsequent encounter
+- id: t_S36_222S
+  type: terminal
+  code: S36.222S
+  description: Contusion of tail of pancreas, sequela
+- id: t_S36_229A
+  type: terminal
+  code: S36.229A
+  description: Contusion of unspecified part of pancreas, initial encounter
+- id: t_S36_229D
+  type: terminal
+  code: S36.229D
+  description: Contusion of unspecified part of pancreas, subsequent encounter
+- id: t_S36_229S
+  type: terminal
+  code: S36.229S
+  description: Contusion of unspecified part of pancreas, sequela
+- id: t_S36_230A
+  type: terminal
+  code: S36.230A
+  description: Laceration of head of pancreas, unspecified degree, initial encounter
+- id: t_S36_230D
+  type: terminal
+  code: S36.230D
+  description: Laceration of head of pancreas, unspecified degree, subsequent encounter
+- id: t_S36_230S
+  type: terminal
+  code: S36.230S
+  description: Laceration of head of pancreas, unspecified degree, sequela
+- id: t_S36_231A
+  type: terminal
+  code: S36.231A
+  description: Laceration of body of pancreas, unspecified degree, initial encounter
+- id: t_S36_231D
+  type: terminal
+  code: S36.231D
+  description: Laceration of body of pancreas, unspecified degree, subsequent encounter
+- id: t_S36_231S
+  type: terminal
+  code: S36.231S
+  description: Laceration of body of pancreas, unspecified degree, sequela
+- id: t_S36_232A
+  type: terminal
+  code: S36.232A
+  description: Laceration of tail of pancreas, unspecified degree, initial encounter
+- id: t_S36_232D
+  type: terminal
+  code: S36.232D
+  description: Laceration of tail of pancreas, unspecified degree, subsequent encounter
+- id: t_S36_232S
+  type: terminal
+  code: S36.232S
+  description: Laceration of tail of pancreas, unspecified degree, sequela
+- id: t_S36_239A
+  type: terminal
+  code: S36.239A
+  description: Laceration of unspecified part of pancreas, unspecified degree, initial encounter
+- id: t_S36_239D
+  type: terminal
+  code: S36.239D
+  description: Laceration of unspecified part of pancreas, unspecified degree, subsequent encounter
+- id: t_S36_239S
+  type: terminal
+  code: S36.239S
+  description: Laceration of unspecified part of pancreas, unspecified degree, sequela
+- id: t_S36_240A
+  type: terminal
+  code: S36.240A
+  description: Minor laceration of head of pancreas, initial encounter
+- id: t_S36_240D
+  type: terminal
+  code: S36.240D
+  description: Minor laceration of head of pancreas, subsequent encounter
+- id: t_S36_240S
+  type: terminal
+  code: S36.240S
+  description: Minor laceration of head of pancreas, sequela
+- id: t_S36_241A
+  type: terminal
+  code: S36.241A
+  description: Minor laceration of body of pancreas, initial encounter
+- id: t_S36_241D
+  type: terminal
+  code: S36.241D
+  description: Minor laceration of body of pancreas, subsequent encounter
+- id: t_S36_241S
+  type: terminal
+  code: S36.241S
+  description: Minor laceration of body of pancreas, sequela
+- id: t_S36_242A
+  type: terminal
+  code: S36.242A
+  description: Minor laceration of tail of pancreas, initial encounter
+- id: t_S36_242D
+  type: terminal
+  code: S36.242D
+  description: Minor laceration of tail of pancreas, subsequent encounter
+- id: t_S36_242S
+  type: terminal
+  code: S36.242S
+  description: Minor laceration of tail of pancreas, sequela
+- id: t_S36_249A
+  type: terminal
+  code: S36.249A
+  description: Minor laceration of unspecified part of pancreas, initial encounter
+- id: t_S36_249D
+  type: terminal
+  code: S36.249D
+  description: Minor laceration of unspecified part of pancreas, subsequent encounter
+- id: t_S36_249S
+  type: terminal
+  code: S36.249S
+  description: Minor laceration of unspecified part of pancreas, sequela
+- id: t_S36_250A
+  type: terminal
+  code: S36.250A
+  description: Moderate laceration of head of pancreas, initial encounter
+- id: t_S36_250D
+  type: terminal
+  code: S36.250D
+  description: Moderate laceration of head of pancreas, subsequent encounter
+- id: t_S36_250S
+  type: terminal
+  code: S36.250S
+  description: Moderate laceration of head of pancreas, sequela
+- id: t_S36_251A
+  type: terminal
+  code: S36.251A
+  description: Moderate laceration of body of pancreas, initial encounter
+- id: t_S36_251D
+  type: terminal
+  code: S36.251D
+  description: Moderate laceration of body of pancreas, subsequent encounter
+- id: t_S36_251S
+  type: terminal
+  code: S36.251S
+  description: Moderate laceration of body of pancreas, sequela
+- id: t_S36_252A
+  type: terminal
+  code: S36.252A
+  description: Moderate laceration of tail of pancreas, initial encounter
+- id: t_S36_252D
+  type: terminal
+  code: S36.252D
+  description: Moderate laceration of tail of pancreas, subsequent encounter
+- id: t_S36_252S
+  type: terminal
+  code: S36.252S
+  description: Moderate laceration of tail of pancreas, sequela
+- id: t_S36_259A
+  type: terminal
+  code: S36.259A
+  description: Moderate laceration of unspecified part of pancreas, initial encounter
+- id: t_S36_259D
+  type: terminal
+  code: S36.259D
+  description: Moderate laceration of unspecified part of pancreas, subsequent encounter
+- id: t_S36_259S
+  type: terminal
+  code: S36.259S
+  description: Moderate laceration of unspecified part of pancreas, sequela
+- id: t_S36_260A
+  type: terminal
+  code: S36.260A
+  description: Major laceration of head of pancreas, initial encounter
+- id: t_S36_260D
+  type: terminal
+  code: S36.260D
+  description: Major laceration of head of pancreas, subsequent encounter
+- id: t_S36_260S
+  type: terminal
+  code: S36.260S
+  description: Major laceration of head of pancreas, sequela
+- id: t_S36_261A
+  type: terminal
+  code: S36.261A
+  description: Major laceration of body of pancreas, initial encounter
+- id: t_S36_261D
+  type: terminal
+  code: S36.261D
+  description: Major laceration of body of pancreas, subsequent encounter
+- id: t_S36_261S
+  type: terminal
+  code: S36.261S
+  description: Major laceration of body of pancreas, sequela
+- id: t_S36_262A
+  type: terminal
+  code: S36.262A
+  description: Major laceration of tail of pancreas, initial encounter
+- id: t_S36_262D
+  type: terminal
+  code: S36.262D
+  description: Major laceration of tail of pancreas, subsequent encounter
+- id: t_S36_262S
+  type: terminal
+  code: S36.262S
+  description: Major laceration of tail of pancreas, sequela
+- id: t_S36_269A
+  type: terminal
+  code: S36.269A
+  description: Major laceration of unspecified part of pancreas, initial encounter
+- id: t_S36_269D
+  type: terminal
+  code: S36.269D
+  description: Major laceration of unspecified part of pancreas, subsequent encounter
+- id: t_S36_269S
+  type: terminal
+  code: S36.269S
+  description: Major laceration of unspecified part of pancreas, sequela
+- id: t_S36_290A
+  type: terminal
+  code: S36.290A
+  description: Other injury of head of pancreas, initial encounter
+- id: t_S36_290D
+  type: terminal
+  code: S36.290D
+  description: Other injury of head of pancreas, subsequent encounter
+- id: t_S36_290S
+  type: terminal
+  code: S36.290S
+  description: Other injury of head of pancreas, sequela
+- id: t_S36_291A
+  type: terminal
+  code: S36.291A
+  description: Other injury of body of pancreas, initial encounter
+- id: t_S36_291D
+  type: terminal
+  code: S36.291D
+  description: Other injury of body of pancreas, subsequent encounter
+- id: t_S36_291S
+  type: terminal
+  code: S36.291S
+  description: Other injury of body of pancreas, sequela
+- id: t_S36_292A
+  type: terminal
+  code: S36.292A
+  description: Other injury of tail of pancreas, initial encounter
+- id: t_S36_292D
+  type: terminal
+  code: S36.292D
+  description: Other injury of tail of pancreas, subsequent encounter
+- id: t_S36_292S
+  type: terminal
+  code: S36.292S
+  description: Other injury of tail of pancreas, sequela
+- id: t_S36_299A
+  type: terminal
+  code: S36.299A
+  description: Other injury of unspecified part of pancreas, initial encounter
+- id: t_S36_299D
+  type: terminal
+  code: S36.299D
+  description: Other injury of unspecified part of pancreas, subsequent encounter
+- id: t_S36_299S
+  type: terminal
+  code: S36.299S
+  description: Other injury of unspecified part of pancreas, sequela
+- id: t_S36_30XA
+  type: terminal
+  code: S36.30XA
+  description: Unspecified injury of stomach, initial encounter
+- id: t_S36_30XD
+  type: terminal
+  code: S36.30XD
+  description: Unspecified injury of stomach, subsequent encounter
+- id: t_S36_30XS
+  type: terminal
+  code: S36.30XS
+  description: Unspecified injury of stomach, sequela
+- id: t_S36_32XA
+  type: terminal
+  code: S36.32XA
+  description: Contusion of stomach, initial encounter
+- id: t_S36_32XD
+  type: terminal
+  code: S36.32XD
+  description: Contusion of stomach, subsequent encounter
+- id: t_S36_32XS
+  type: terminal
+  code: S36.32XS
+  description: Contusion of stomach, sequela
+- id: t_S36_33XA
+  type: terminal
+  code: S36.33XA
+  description: Laceration of stomach, initial encounter
+- id: t_S36_33XD
+  type: terminal
+  code: S36.33XD
+  description: Laceration of stomach, subsequent encounter
+- id: t_S36_33XS
+  type: terminal
+  code: S36.33XS
+  description: Laceration of stomach, sequela
+- id: t_S36_39XA
+  type: terminal
+  code: S36.39XA
+  description: Other injury of stomach, initial encounter
+- id: t_S36_39XD
+  type: terminal
+  code: S36.39XD
+  description: Other injury of stomach, subsequent encounter
+- id: t_S36_39XS
+  type: terminal
+  code: S36.39XS
+  description: Other injury of stomach, sequela
+- id: t_S36_400A
+  type: terminal
+  code: S36.400A
+  description: Unspecified injury of duodenum, initial encounter
+- id: t_S36_400D
+  type: terminal
+  code: S36.400D
+  description: Unspecified injury of duodenum, subsequent encounter
+- id: t_S36_400S
+  type: terminal
+  code: S36.400S
+  description: Unspecified injury of duodenum, sequela
+- id: t_S36_408A
+  type: terminal
+  code: S36.408A
+  description: Unspecified injury of other part of small intestine, initial encounter
+- id: t_S36_408D
+  type: terminal
+  code: S36.408D
+  description: Unspecified injury of other part of small intestine, subsequent encounter
+- id: t_S36_408S
+  type: terminal
+  code: S36.408S
+  description: Unspecified injury of other part of small intestine, sequela
+- id: t_S36_409A
+  type: terminal
+  code: S36.409A
+  description: Unspecified injury of unspecified part of small intestine, initial encounter
+- id: t_S36_409D
+  type: terminal
+  code: S36.409D
+  description: Unspecified injury of unspecified part of small intestine, subsequent encounter
+- id: t_S36_409S
+  type: terminal
+  code: S36.409S
+  description: Unspecified injury of unspecified part of small intestine, sequela
+- id: t_S36_410A
+  type: terminal
+  code: S36.410A
+  description: Primary blast injury of duodenum, initial encounter
+- id: t_S36_410D
+  type: terminal
+  code: S36.410D
+  description: Primary blast injury of duodenum, subsequent encounter
+- id: t_S36_410S
+  type: terminal
+  code: S36.410S
+  description: Primary blast injury of duodenum, sequela
+- id: t_S36_418A
+  type: terminal
+  code: S36.418A
+  description: Primary blast injury of other part of small intestine, initial encounter
+- id: t_S36_418D
+  type: terminal
+  code: S36.418D
+  description: Primary blast injury of other part of small intestine, subsequent encounter
+- id: t_S36_418S
+  type: terminal
+  code: S36.418S
+  description: Primary blast injury of other part of small intestine, sequela
+- id: t_S36_419A
+  type: terminal
+  code: S36.419A
+  description: Primary blast injury of unspecified part of small intestine, initial encounter
+- id: t_S36_419D
+  type: terminal
+  code: S36.419D
+  description: Primary blast injury of unspecified part of small intestine, subsequent encounter
+- id: t_S36_419S
+  type: terminal
+  code: S36.419S
+  description: Primary blast injury of unspecified part of small intestine, sequela
+- id: t_S36_420A
+  type: terminal
+  code: S36.420A
+  description: Contusion of duodenum, initial encounter
+- id: t_S36_420D
+  type: terminal
+  code: S36.420D
+  description: Contusion of duodenum, subsequent encounter
+- id: t_S36_420S
+  type: terminal
+  code: S36.420S
+  description: Contusion of duodenum, sequela
+- id: t_S36_428A
+  type: terminal
+  code: S36.428A
+  description: Contusion of other part of small intestine, initial encounter
+- id: t_S36_428D
+  type: terminal
+  code: S36.428D
+  description: Contusion of other part of small intestine, subsequent encounter
+- id: t_S36_428S
+  type: terminal
+  code: S36.428S
+  description: Contusion of other part of small intestine, sequela
+- id: t_S36_429A
+  type: terminal
+  code: S36.429A
+  description: Contusion of unspecified part of small intestine, initial encounter
+- id: t_S36_429D
+  type: terminal
+  code: S36.429D
+  description: Contusion of unspecified part of small intestine, subsequent encounter
+- id: t_S36_429S
+  type: terminal
+  code: S36.429S
+  description: Contusion of unspecified part of small intestine, sequela
+- id: t_S36_430A
+  type: terminal
+  code: S36.430A
+  description: Laceration of duodenum, initial encounter
+- id: t_S36_430D
+  type: terminal
+  code: S36.430D
+  description: Laceration of duodenum, subsequent encounter
+- id: t_S36_430S
+  type: terminal
+  code: S36.430S
+  description: Laceration of duodenum, sequela
+- id: t_S36_438A
+  type: terminal
+  code: S36.438A
+  description: Laceration of other part of small intestine, initial encounter
+- id: t_S36_438D
+  type: terminal
+  code: S36.438D
+  description: Laceration of other part of small intestine, subsequent encounter
+- id: t_S36_438S
+  type: terminal
+  code: S36.438S
+  description: Laceration of other part of small intestine, sequela
+- id: t_S36_439A
+  type: terminal
+  code: S36.439A
+  description: Laceration of unspecified part of small intestine, initial encounter
+- id: t_S36_439D
+  type: terminal
+  code: S36.439D
+  description: Laceration of unspecified part of small intestine, subsequent encounter
+- id: t_S36_439S
+  type: terminal
+  code: S36.439S
+  description: Laceration of unspecified part of small intestine, sequela
+- id: t_S36_490A
+  type: terminal
+  code: S36.490A
+  description: Other injury of duodenum, initial encounter
+- id: t_S36_490D
+  type: terminal
+  code: S36.490D
+  description: Other injury of duodenum, subsequent encounter
+- id: t_S36_490S
+  type: terminal
+  code: S36.490S
+  description: Other injury of duodenum, sequela
+- id: t_S36_498A
+  type: terminal
+  code: S36.498A
+  description: Other injury of other part of small intestine, initial encounter
+- id: t_S36_498D
+  type: terminal
+  code: S36.498D
+  description: Other injury of other part of small intestine, subsequent encounter
+- id: t_S36_498S
+  type: terminal
+  code: S36.498S
+  description: Other injury of other part of small intestine, sequela
+- id: t_S36_499A
+  type: terminal
+  code: S36.499A
+  description: Other injury of unspecified part of small intestine, initial encounter
+- id: t_S36_499D
+  type: terminal
+  code: S36.499D
+  description: Other injury of unspecified part of small intestine, subsequent encounter
+- id: t_S36_499S
+  type: terminal
+  code: S36.499S
+  description: Other injury of unspecified part of small intestine, sequela
+- id: t_S36_500A
+  type: terminal
+  code: S36.500A
+  description: Unspecified injury of ascending [right] colon, initial encounter
+- id: t_S36_500D
+  type: terminal
+  code: S36.500D
+  description: Unspecified injury of ascending [right] colon, subsequent encounter
+- id: t_S36_500S
+  type: terminal
+  code: S36.500S
+  description: Unspecified injury of ascending [right] colon, sequela
+- id: t_S36_501A
+  type: terminal
+  code: S36.501A
+  description: Unspecified injury of transverse colon, initial encounter
+- id: t_S36_501D
+  type: terminal
+  code: S36.501D
+  description: Unspecified injury of transverse colon, subsequent encounter
+- id: t_S36_501S
+  type: terminal
+  code: S36.501S
+  description: Unspecified injury of transverse colon, sequela
+- id: t_S36_502A
+  type: terminal
+  code: S36.502A
+  description: Unspecified injury of descending [left] colon, initial encounter
+- id: t_S36_502D
+  type: terminal
+  code: S36.502D
+  description: Unspecified injury of descending [left] colon, subsequent encounter
+- id: t_S36_502S
+  type: terminal
+  code: S36.502S
+  description: Unspecified injury of descending [left] colon, sequela
+- id: t_S36_503A
+  type: terminal
+  code: S36.503A
+  description: Unspecified injury of sigmoid colon, initial encounter
+- id: t_S36_503D
+  type: terminal
+  code: S36.503D
+  description: Unspecified injury of sigmoid colon, subsequent encounter
+- id: t_S36_503S
+  type: terminal
+  code: S36.503S
+  description: Unspecified injury of sigmoid colon, sequela
+- id: t_S36_508A
+  type: terminal
+  code: S36.508A
+  description: Unspecified injury of other part of colon, initial encounter
+- id: t_S36_508D
+  type: terminal
+  code: S36.508D
+  description: Unspecified injury of other part of colon, subsequent encounter
+- id: t_S36_508S
+  type: terminal
+  code: S36.508S
+  description: Unspecified injury of other part of colon, sequela
+- id: t_S36_509A
+  type: terminal
+  code: S36.509A
+  description: Unspecified injury of unspecified part of colon, initial encounter
+- id: t_S36_509D
+  type: terminal
+  code: S36.509D
+  description: Unspecified injury of unspecified part of colon, subsequent encounter
+- id: t_S36_509S
+  type: terminal
+  code: S36.509S
+  description: Unspecified injury of unspecified part of colon, sequela
+- id: t_S36_510A
+  type: terminal
+  code: S36.510A
+  description: Primary blast injury of ascending [right] colon, initial encounter
+- id: t_S36_510D
+  type: terminal
+  code: S36.510D
+  description: Primary blast injury of ascending [right] colon, subsequent encounter
+- id: t_S36_510S
+  type: terminal
+  code: S36.510S
+  description: Primary blast injury of ascending [right] colon, sequela
+- id: t_S36_511A
+  type: terminal
+  code: S36.511A
+  description: Primary blast injury of transverse colon, initial encounter
+- id: t_S36_511D
+  type: terminal
+  code: S36.511D
+  description: Primary blast injury of transverse colon, subsequent encounter
+- id: t_S36_511S
+  type: terminal
+  code: S36.511S
+  description: Primary blast injury of transverse colon, sequela
+- id: t_S36_512A
+  type: terminal
+  code: S36.512A
+  description: Primary blast injury of descending [left] colon, initial encounter
+- id: t_S36_512D
+  type: terminal
+  code: S36.512D
+  description: Primary blast injury of descending [left] colon, subsequent encounter
+- id: t_S36_512S
+  type: terminal
+  code: S36.512S
+  description: Primary blast injury of descending [left] colon, sequela
+- id: t_S36_513A
+  type: terminal
+  code: S36.513A
+  description: Primary blast injury of sigmoid colon, initial encounter
+- id: t_S36_513D
+  type: terminal
+  code: S36.513D
+  description: Primary blast injury of sigmoid colon, subsequent encounter
+- id: t_S36_513S
+  type: terminal
+  code: S36.513S
+  description: Primary blast injury of sigmoid colon, sequela
+- id: t_S36_518A
+  type: terminal
+  code: S36.518A
+  description: Primary blast injury of other part of colon, initial encounter
+- id: t_S36_518D
+  type: terminal
+  code: S36.518D
+  description: Primary blast injury of other part of colon, subsequent encounter
+- id: t_S36_518S
+  type: terminal
+  code: S36.518S
+  description: Primary blast injury of other part of colon, sequela
+- id: t_S36_519A
+  type: terminal
+  code: S36.519A
+  description: Primary blast injury of unspecified part of colon, initial encounter
+- id: t_S36_519D
+  type: terminal
+  code: S36.519D
+  description: Primary blast injury of unspecified part of colon, subsequent encounter
+- id: t_S36_519S
+  type: terminal
+  code: S36.519S
+  description: Primary blast injury of unspecified part of colon, sequela
+- id: t_S36_520A
+  type: terminal
+  code: S36.520A
+  description: Contusion of ascending [right] colon, initial encounter
+- id: t_S36_520D
+  type: terminal
+  code: S36.520D
+  description: Contusion of ascending [right] colon, subsequent encounter
+- id: t_S36_520S
+  type: terminal
+  code: S36.520S
+  description: Contusion of ascending [right] colon, sequela
+- id: t_S36_521A
+  type: terminal
+  code: S36.521A
+  description: Contusion of transverse colon, initial encounter
+- id: t_S36_521D
+  type: terminal
+  code: S36.521D
+  description: Contusion of transverse colon, subsequent encounter
+- id: t_S36_521S
+  type: terminal
+  code: S36.521S
+  description: Contusion of transverse colon, sequela
+- id: t_S36_522A
+  type: terminal
+  code: S36.522A
+  description: Contusion of descending [left] colon, initial encounter
+- id: t_S36_522D
+  type: terminal
+  code: S36.522D
+  description: Contusion of descending [left] colon, subsequent encounter
+- id: t_S36_522S
+  type: terminal
+  code: S36.522S
+  description: Contusion of descending [left] colon, sequela
+- id: t_S36_523A
+  type: terminal
+  code: S36.523A
+  description: Contusion of sigmoid colon, initial encounter
+- id: t_S36_523D
+  type: terminal
+  code: S36.523D
+  description: Contusion of sigmoid colon, subsequent encounter
+- id: t_S36_523S
+  type: terminal
+  code: S36.523S
+  description: Contusion of sigmoid colon, sequela
+- id: t_S36_528A
+  type: terminal
+  code: S36.528A
+  description: Contusion of other part of colon, initial encounter
+- id: t_S36_528D
+  type: terminal
+  code: S36.528D
+  description: Contusion of other part of colon, subsequent encounter
+- id: t_S36_528S
+  type: terminal
+  code: S36.528S
+  description: Contusion of other part of colon, sequela
+- id: t_S36_529A
+  type: terminal
+  code: S36.529A
+  description: Contusion of unspecified part of colon, initial encounter
+- id: t_S36_529D
+  type: terminal
+  code: S36.529D
+  description: Contusion of unspecified part of colon, subsequent encounter
+- id: t_S36_529S
+  type: terminal
+  code: S36.529S
+  description: Contusion of unspecified part of colon, sequela
+- id: t_S36_530A
+  type: terminal
+  code: S36.530A
+  description: Laceration of ascending [right] colon, initial encounter
+- id: t_S36_530D
+  type: terminal
+  code: S36.530D
+  description: Laceration of ascending [right] colon, subsequent encounter
+- id: t_S36_530S
+  type: terminal
+  code: S36.530S
+  description: Laceration of ascending [right] colon, sequela
+- id: t_S36_531A
+  type: terminal
+  code: S36.531A
+  description: Laceration of transverse colon, initial encounter
+- id: t_S36_531D
+  type: terminal
+  code: S36.531D
+  description: Laceration of transverse colon, subsequent encounter
+- id: t_S36_531S
+  type: terminal
+  code: S36.531S
+  description: Laceration of transverse colon, sequela
+- id: t_S36_532A
+  type: terminal
+  code: S36.532A
+  description: Laceration of descending [left] colon, initial encounter
+- id: t_S36_532D
+  type: terminal
+  code: S36.532D
+  description: Laceration of descending [left] colon, subsequent encounter
+- id: t_S36_532S
+  type: terminal
+  code: S36.532S
+  description: Laceration of descending [left] colon, sequela
+- id: t_S36_533A
+  type: terminal
+  code: S36.533A
+  description: Laceration of sigmoid colon, initial encounter
+- id: t_S36_533D
+  type: terminal
+  code: S36.533D
+  description: Laceration of sigmoid colon, subsequent encounter
+- id: t_S36_533S
+  type: terminal
+  code: S36.533S
+  description: Laceration of sigmoid colon, sequela
+- id: t_S36_538A
+  type: terminal
+  code: S36.538A
+  description: Laceration of other part of colon, initial encounter
+- id: t_S36_538D
+  type: terminal
+  code: S36.538D
+  description: Laceration of other part of colon, subsequent encounter
+- id: t_S36_538S
+  type: terminal
+  code: S36.538S
+  description: Laceration of other part of colon, sequela
+- id: t_S36_539A
+  type: terminal
+  code: S36.539A
+  description: Laceration of unspecified part of colon, initial encounter
+- id: t_S36_539D
+  type: terminal
+  code: S36.539D
+  description: Laceration of unspecified part of colon, subsequent encounter
+- id: t_S36_539S
+  type: terminal
+  code: S36.539S
+  description: Laceration of unspecified part of colon, sequela
+- id: t_S36_590A
+  type: terminal
+  code: S36.590A
+  description: Other injury of ascending [right] colon, initial encounter
+- id: t_S36_590D
+  type: terminal
+  code: S36.590D
+  description: Other injury of ascending [right] colon, subsequent encounter
+- id: t_S36_590S
+  type: terminal
+  code: S36.590S
+  description: Other injury of ascending [right] colon, sequela
+- id: t_S36_591A
+  type: terminal
+  code: S36.591A
+  description: Other injury of transverse colon, initial encounter
+- id: t_S36_591D
+  type: terminal
+  code: S36.591D
+  description: Other injury of transverse colon, subsequent encounter
+- id: t_S36_591S
+  type: terminal
+  code: S36.591S
+  description: Other injury of transverse colon, sequela
+- id: t_S36_592A
+  type: terminal
+  code: S36.592A
+  description: Other injury of descending [left] colon, initial encounter
+- id: t_S36_592D
+  type: terminal
+  code: S36.592D
+  description: Other injury of descending [left] colon, subsequent encounter
+- id: t_S36_592S
+  type: terminal
+  code: S36.592S
+  description: Other injury of descending [left] colon, sequela
+- id: t_S36_593A
+  type: terminal
+  code: S36.593A
+  description: Other injury of sigmoid colon, initial encounter
+- id: t_S36_593D
+  type: terminal
+  code: S36.593D
+  description: Other injury of sigmoid colon, subsequent encounter
+- id: t_S36_593S
+  type: terminal
+  code: S36.593S
+  description: Other injury of sigmoid colon, sequela
+- id: t_S36_598A
+  type: terminal
+  code: S36.598A
+  description: Other injury of other part of colon, initial encounter
+- id: t_S36_598D
+  type: terminal
+  code: S36.598D
+  description: Other injury of other part of colon, subsequent encounter
+- id: t_S36_598S
+  type: terminal
+  code: S36.598S
+  description: Other injury of other part of colon, sequela
+- id: t_S36_599A
+  type: terminal
+  code: S36.599A
+  description: Other injury of unspecified part of colon, initial encounter
+- id: t_S36_599D
+  type: terminal
+  code: S36.599D
+  description: Other injury of unspecified part of colon, subsequent encounter
+- id: t_S36_599S
+  type: terminal
+  code: S36.599S
+  description: Other injury of unspecified part of colon, sequela
+- id: t_S36_60XA
+  type: terminal
+  code: S36.60XA
+  description: Unspecified injury of rectum, initial encounter
+- id: t_S36_60XD
+  type: terminal
+  code: S36.60XD
+  description: Unspecified injury of rectum, subsequent encounter
+- id: t_S36_60XS
+  type: terminal
+  code: S36.60XS
+  description: Unspecified injury of rectum, sequela
+- id: t_S36_61XA
+  type: terminal
+  code: S36.61XA
+  description: Primary blast injury of rectum, initial encounter
+- id: t_S36_61XD
+  type: terminal
+  code: S36.61XD
+  description: Primary blast injury of rectum, subsequent encounter
+- id: t_S36_61XS
+  type: terminal
+  code: S36.61XS
+  description: Primary blast injury of rectum, sequela
+- id: t_S36_62XA
+  type: terminal
+  code: S36.62XA
+  description: Contusion of rectum, initial encounter
+- id: t_S36_62XD
+  type: terminal
+  code: S36.62XD
+  description: Contusion of rectum, subsequent encounter
+- id: t_S36_62XS
+  type: terminal
+  code: S36.62XS
+  description: Contusion of rectum, sequela
+- id: t_S36_63XA
+  type: terminal
+  code: S36.63XA
+  description: Laceration of rectum, initial encounter
+- id: t_S36_63XD
+  type: terminal
+  code: S36.63XD
+  description: Laceration of rectum, subsequent encounter
+- id: t_S36_63XS
+  type: terminal
+  code: S36.63XS
+  description: Laceration of rectum, sequela
+- id: t_S36_69XA
+  type: terminal
+  code: S36.69XA
+  description: Other injury of rectum, initial encounter
+- id: t_S36_69XD
+  type: terminal
+  code: S36.69XD
+  description: Other injury of rectum, subsequent encounter
+- id: t_S36_69XS
+  type: terminal
+  code: S36.69XS
+  description: Other injury of rectum, sequela
+- id: t_S36_81XA
+  type: terminal
+  code: S36.81XA
+  description: Injury of peritoneum, initial encounter
+- id: t_S36_81XD
+  type: terminal
+  code: S36.81XD
+  description: Injury of peritoneum, subsequent encounter
+- id: t_S36_81XS
+  type: terminal
+  code: S36.81XS
+  description: Injury of peritoneum, sequela
+- id: t_S36_892A
+  type: terminal
+  code: S36.892A
+  description: Contusion of other intra-abdominal organs, initial encounter
+- id: t_S36_892D
+  type: terminal
+  code: S36.892D
+  description: Contusion of other intra-abdominal organs, subsequent encounter
+- id: t_S36_892S
+  type: terminal
+  code: S36.892S
+  description: Contusion of other intra-abdominal organs, sequela
+- id: t_S36_893A
+  type: terminal
+  code: S36.893A
+  description: Laceration of other intra-abdominal organs, initial encounter
+- id: t_S36_893D
+  type: terminal
+  code: S36.893D
+  description: Laceration of other intra-abdominal organs, subsequent encounter
+- id: t_S36_893S
+  type: terminal
+  code: S36.893S
+  description: Laceration of other intra-abdominal organs, sequela
+- id: t_S36_898A
+  type: terminal
+  code: S36.898A
+  description: Other injury of other intra-abdominal organs, initial encounter
+- id: t_S36_898D
+  type: terminal
+  code: S36.898D
+  description: Other injury of other intra-abdominal organs, subsequent encounter
+- id: t_S36_898S
+  type: terminal
+  code: S36.898S
+  description: Other injury of other intra-abdominal organs, sequela
+- id: t_S36_899A
+  type: terminal
+  code: S36.899A
+  description: Unspecified injury of other intra-abdominal organs, initial encounter
+- id: t_S36_899D
+  type: terminal
+  code: S36.899D
+  description: Unspecified injury of other intra-abdominal organs, subsequent encounter
+- id: t_S36_899S
+  type: terminal
+  code: S36.899S
+  description: Unspecified injury of other intra-abdominal organs, sequela
+- id: t_S36_90XA
+  type: terminal
+  code: S36.90XA
+  description: Unspecified injury of unspecified intra-abdominal organ, initial encounter
+- id: t_S36_90XD
+  type: terminal
+  code: S36.90XD
+  description: Unspecified injury of unspecified intra-abdominal organ, subsequent encounter
+- id: t_S36_90XS
+  type: terminal
+  code: S36.90XS
+  description: Unspecified injury of unspecified intra-abdominal organ, sequela
+- id: t_S36_92XA
+  type: terminal
+  code: S36.92XA
+  description: Contusion of unspecified intra-abdominal organ, initial encounter
+- id: t_S36_92XD
+  type: terminal
+  code: S36.92XD
+  description: Contusion of unspecified intra-abdominal organ, subsequent encounter
+- id: t_S36_92XS
+  type: terminal
+  code: S36.92XS
+  description: Contusion of unspecified intra-abdominal organ, sequela
+- id: t_S36_93XA
+  type: terminal
+  code: S36.93XA
+  description: Laceration of unspecified intra-abdominal organ, initial encounter
+- id: t_S36_93XD
+  type: terminal
+  code: S36.93XD
+  description: Laceration of unspecified intra-abdominal organ, subsequent encounter
+- id: t_S36_93XS
+  type: terminal
+  code: S36.93XS
+  description: Laceration of unspecified intra-abdominal organ, sequela
+- id: t_S36_99XA
+  type: terminal
+  code: S36.99XA
+  description: Other injury of unspecified intra-abdominal organ, initial encounter
+- id: t_S36_99XD
+  type: terminal
+  code: S36.99XD
+  description: Other injury of unspecified intra-abdominal organ, subsequent encounter
+- id: t_S36_99XS
+  type: terminal
+  code: S36.99XS
+  description: Other injury of unspecified intra-abdominal organ, sequela

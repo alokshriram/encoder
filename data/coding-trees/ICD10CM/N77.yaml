@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N77
+  title: Vulvovaginal ulceration and inflammation in diseases classified elsewhere
+  description: Guided coding for vulvovaginal ulceration and inflammation in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N77
+nodes:
+- id: q_N77
+  type: question
+  question: 'Select the specific type of vulvovaginal ulceration and inflammation in diseases classified elsewhere:'
+  answers:
+  - text: Ulceration of vulva in diseases classified elsewhere
+    code: ulceration_of_vulva_in_disease
+    next: t_N77_0
+  - text: Vaginitis, vulvitis and vulvovaginitis in diseases classified elsewhere
+    code: vaginitis_vulvitis_and_vulvova
+    next: t_N77_1
+- id: t_N77_0
+  type: terminal
+  code: N77.0
+  description: Ulceration of vulva in diseases classified elsewhere
+- id: t_N77_1
+  type: terminal
+  code: N77.1
+  description: Vaginitis, vulvitis and vulvovaginitis in diseases classified elsewhere

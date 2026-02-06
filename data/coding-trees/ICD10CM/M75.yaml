@@ -1,0 +1,302 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M75
+  title: Shoulder lesions
+  description: Guided coding for shoulder lesions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M75
+nodes:
+- id: q_M75
+  type: question
+  question: 'Select the specific type of shoulder lesions:'
+  answers:
+  - text: Adhesive capsulitis of shoulder
+    code: adhesive_capsulitis_of_shoulde
+    next: q_M75_0
+  - text: Rotator cuff tear or rupture, not specified as traumatic
+    code: rotator_cuff_tear_or_rupture_n
+    next: q_M75_1
+  - text: Bicipital tendinitis
+    code: bicipital_tendinitis
+    next: q_M75_2
+  - text: Calcific tendinitis of shoulder
+    code: calcific_tendinitis_of_shoulde
+    next: q_M75_3
+  - text: Impingement syndrome of shoulder
+    code: impingement_syndrome_of_should
+    next: q_M75_4
+  - text: Bursitis of shoulder
+    code: bursitis_of_shoulder
+    next: q_M75_5
+  - text: Other shoulder lesions
+    code: other_shoulder_lesions
+    next: q_M75_8
+  - text: lesion, unspecified
+    code: lesion_unspecified
+    next: q_M75_9
+- id: q_M75_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_00
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_01
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_02
+- id: q_M75_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: rupture of unspecified shoulder, not specified as traumatic
+    code: rupture_of_unspecified_shoulde
+    next: t_M75_100
+  - text: rupture of right shoulder, not specified as traumatic
+    code: rupture_of_right_shoulder_not_
+    next: t_M75_101
+  - text: rupture of left shoulder, not specified as traumatic
+    code: rupture_of_left_shoulder_not_s
+    next: t_M75_102
+- id: q_M75_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of unspecified shoulder, not specified as traumatic
+    code: of_unspecified_shoulder_not_sp
+    next: t_M75_110
+  - text: of right shoulder, not specified as traumatic
+    code: of_right_shoulder_not_specifie
+    next: t_M75_111
+  - text: of left shoulder, not specified as traumatic
+    code: of_left_shoulder_not_specified
+    next: t_M75_112
+- id: q_M75_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of unspecified shoulder, not specified as traumatic
+    code: of_unspecified_shoulder_not_sp
+    next: t_M75_120
+  - text: of right shoulder, not specified as traumatic
+    code: of_right_shoulder_not_specifie
+    next: t_M75_121
+  - text: of left shoulder, not specified as traumatic
+    code: of_left_shoulder_not_specified
+    next: t_M75_122
+- id: q_M75_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified rotator cuff tear or rupture, not specified as traumatic
+    code: unspecified_rotator_cuff_tear_
+    next: q_M75_10
+  - text: Incomplete rotator cuff tear or rupture not specified as traumatic
+    code: incomplete_rotator_cuff_tear_o
+    next: q_M75_11
+  - text: Complete rotator cuff tear or rupture not specified as traumatic
+    code: complete_rotator_cuff_tear_or_
+    next: q_M75_12
+- id: q_M75_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_20
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_21
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_22
+- id: q_M75_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_30
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_31
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_32
+- id: q_M75_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_40
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_41
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_42
+- id: q_M75_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_50
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_51
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_52
+- id: q_M75_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_80
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_81
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_82
+- id: q_M75_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M75_90
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M75_91
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M75_92
+- id: t_M75_00
+  type: terminal
+  code: M75.00
+  description: Adhesive capsulitis of unspecified shoulder
+- id: t_M75_01
+  type: terminal
+  code: M75.01
+  description: Adhesive capsulitis of right shoulder
+- id: t_M75_02
+  type: terminal
+  code: M75.02
+  description: Adhesive capsulitis of left shoulder
+- id: t_M75_100
+  type: terminal
+  code: M75.100
+  description: Unspecified rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic
+- id: t_M75_101
+  type: terminal
+  code: M75.101
+  description: Unspecified rotator cuff tear or rupture of right shoulder, not specified as traumatic
+- id: t_M75_102
+  type: terminal
+  code: M75.102
+  description: Unspecified rotator cuff tear or rupture of left shoulder, not specified as traumatic
+- id: t_M75_110
+  type: terminal
+  code: M75.110
+  description: Incomplete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic
+- id: t_M75_111
+  type: terminal
+  code: M75.111
+  description: Incomplete rotator cuff tear or rupture of right shoulder, not specified as traumatic
+- id: t_M75_112
+  type: terminal
+  code: M75.112
+  description: Incomplete rotator cuff tear or rupture of left shoulder, not specified as traumatic
+- id: t_M75_120
+  type: terminal
+  code: M75.120
+  description: Complete rotator cuff tear or rupture of unspecified shoulder, not specified as traumatic
+- id: t_M75_121
+  type: terminal
+  code: M75.121
+  description: Complete rotator cuff tear or rupture of right shoulder, not specified as traumatic
+- id: t_M75_122
+  type: terminal
+  code: M75.122
+  description: Complete rotator cuff tear or rupture of left shoulder, not specified as traumatic
+- id: t_M75_20
+  type: terminal
+  code: M75.20
+  description: Bicipital tendinitis, unspecified shoulder
+- id: t_M75_21
+  type: terminal
+  code: M75.21
+  description: Bicipital tendinitis, right shoulder
+- id: t_M75_22
+  type: terminal
+  code: M75.22
+  description: Bicipital tendinitis, left shoulder
+- id: t_M75_30
+  type: terminal
+  code: M75.30
+  description: Calcific tendinitis of unspecified shoulder
+- id: t_M75_31
+  type: terminal
+  code: M75.31
+  description: Calcific tendinitis of right shoulder
+- id: t_M75_32
+  type: terminal
+  code: M75.32
+  description: Calcific tendinitis of left shoulder
+- id: t_M75_40
+  type: terminal
+  code: M75.40
+  description: Impingement syndrome of unspecified shoulder
+- id: t_M75_41
+  type: terminal
+  code: M75.41
+  description: Impingement syndrome of right shoulder
+- id: t_M75_42
+  type: terminal
+  code: M75.42
+  description: Impingement syndrome of left shoulder
+- id: t_M75_50
+  type: terminal
+  code: M75.50
+  description: Bursitis of unspecified shoulder
+- id: t_M75_51
+  type: terminal
+  code: M75.51
+  description: Bursitis of right shoulder
+- id: t_M75_52
+  type: terminal
+  code: M75.52
+  description: Bursitis of left shoulder
+- id: t_M75_80
+  type: terminal
+  code: M75.80
+  description: Other shoulder lesions, unspecified shoulder
+- id: t_M75_81
+  type: terminal
+  code: M75.81
+  description: Other shoulder lesions, right shoulder
+- id: t_M75_82
+  type: terminal
+  code: M75.82
+  description: Other shoulder lesions, left shoulder
+- id: t_M75_90
+  type: terminal
+  code: M75.90
+  description: Shoulder lesion, unspecified, unspecified shoulder
+- id: t_M75_91
+  type: terminal
+  code: M75.91
+  description: Shoulder lesion, unspecified, right shoulder
+- id: t_M75_92
+  type: terminal
+  code: M75.92
+  description: Shoulder lesion, unspecified, left shoulder

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K70
+  title: Alcoholic liver disease
+  description: Guided coding for alcoholic liver disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K70
+nodes:
+- id: q_K70
+  type: question
+  question: 'Select the specific type of alcoholic liver disease:'
+  answers:
+  - text: fatty liver
+    code: fatty_liver
+    next: t_K70_0
+  - text: hepatitis
+    code: hepatitis
+    next: q_K70_1
+  - text: fibrosis and sclerosis of liver
+    code: fibrosis_and_sclerosis_of_live
+    next: t_K70_2
+  - text: cirrhosis of liver
+    code: cirrhosis_of_liver
+    next: q_K70_3
+  - text: hepatic failure
+    code: hepatic_failure
+    next: q_K70_4
+  - text: unspecified
+    code: unspecified
+    next: t_K70_9
+- id: q_K70_1
+  type: question
+  question: 'Select the specific type of alcoholic hepatitis:'
+  answers:
+  - text: without ascites
+    code: without_ascites
+    next: t_K70_10
+  - text: with ascites
+    code: with_ascites
+    next: t_K70_11
+- id: q_K70_3
+  type: question
+  question: 'Select the specific type of alcoholic cirrhosis of liver:'
+  answers:
+  - text: without ascites
+    code: without_ascites
+    next: t_K70_30
+  - text: with ascites
+    code: with_ascites
+    next: t_K70_31
+- id: q_K70_4
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_K70_40
+  - text: with coma
+    code: with_coma
+    next: t_K70_41
+- id: t_K70_0
+  type: terminal
+  code: K70.0
+  description: Alcoholic fatty liver
+- id: t_K70_10
+  type: terminal
+  code: K70.10
+  description: Alcoholic hepatitis without ascites
+- id: t_K70_11
+  type: terminal
+  code: K70.11
+  description: Alcoholic hepatitis with ascites
+- id: t_K70_2
+  type: terminal
+  code: K70.2
+  description: Alcoholic fibrosis and sclerosis of liver
+- id: t_K70_30
+  type: terminal
+  code: K70.30
+  description: Alcoholic cirrhosis of liver without ascites
+- id: t_K70_31
+  type: terminal
+  code: K70.31
+  description: Alcoholic cirrhosis of liver with ascites
+- id: t_K70_40
+  type: terminal
+  code: K70.40
+  description: Alcoholic hepatic failure without coma
+- id: t_K70_41
+  type: terminal
+  code: K70.41
+  description: Alcoholic hepatic failure with coma
+- id: t_K70_9
+  type: terminal
+  code: K70.9
+  description: Alcoholic liver disease, unspecified

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E79
+  title: Disorders of purine and pyrimidine metabolism
+  description: Guided coding for disorders of purine and pyrimidine metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E79
+nodes:
+- id: q_E79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hyperuricemia without signs of inflammatory arthritis and tophaceous disease
+    code: hyperuricemia_without_signs_of
+    next: t_E79_0
+  - text: Lesch-Nyhan syndrome
+    code: lesch_nyhan_syndrome
+    next: t_E79_1
+  - text: Myoadenylate deaminase deficiency
+    code: myoadenylate_deaminase_deficie
+    next: t_E79_2
+  - text: Other disorders of purine and pyrimidine metabolism
+    code: other_disorders_of_purine_and_
+    next: q_E79_8
+  - text: Disorder of purine and pyrimidine metabolism, unspecified
+    code: disorder_of_purine_and_pyrimid
+    next: t_E79_9
+- id: q_E79_8
+  type: question
+  question: 'Select the specific type of other disorders of purine and pyrimidine metabolism:'
+  answers:
+  - text: Aicardi-Goutieres syndrome
+    code: aicardi_goutieres_syndrome
+    next: t_E79_81
+  - text: Hereditary xanthinuria
+    code: hereditary_xanthinuria
+    next: t_E79_82
+  - text: specified disorders of purine and pyrimidine metabolism
+    code: specified_disorders_of_purine_
+    next: t_E79_89
+- id: t_E79_0
+  type: terminal
+  code: E79.0
+  description: Hyperuricemia without signs of inflammatory arthritis and tophaceous disease
+- id: t_E79_1
+  type: terminal
+  code: E79.1
+  description: Lesch-Nyhan syndrome
+- id: t_E79_2
+  type: terminal
+  code: E79.2
+  description: Myoadenylate deaminase deficiency
+- id: t_E79_81
+  type: terminal
+  code: E79.81
+  description: Aicardi-Goutieres syndrome
+- id: t_E79_82
+  type: terminal
+  code: E79.82
+  description: Hereditary xanthinuria
+- id: t_E79_89
+  type: terminal
+  code: E79.89
+  description: Other specified disorders of purine and pyrimidine metabolism
+- id: t_E79_9
+  type: terminal
+  code: E79.9
+  description: Disorder of purine and pyrimidine metabolism, unspecified

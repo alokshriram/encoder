@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L73
+  title: Other follicular disorders
+  description: Guided coding for other follicular disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L73
+nodes:
+- id: q_L73
+  type: question
+  question: 'Select the specific type of other follicular disorders:'
+  answers:
+  - text: Acne keloid
+    code: acne_keloid
+    next: t_L73_0
+  - text: Pseudofolliculitis barbae
+    code: pseudofolliculitis_barbae
+    next: t_L73_1
+  - text: Hidradenitis suppurativa
+    code: hidradenitis_suppurativa
+    next: t_L73_2
+  - text: specified follicular disorders
+    code: specified_follicular_disorders
+    next: t_L73_8
+  - text: Follicular disorder, unspecified
+    code: follicular_disorder_unspecifie
+    next: t_L73_9
+- id: t_L73_0
+  type: terminal
+  code: L73.0
+  description: Acne keloid
+- id: t_L73_1
+  type: terminal
+  code: L73.1
+  description: Pseudofolliculitis barbae
+- id: t_L73_2
+  type: terminal
+  code: L73.2
+  description: Hidradenitis suppurativa
+- id: t_L73_8
+  type: terminal
+  code: L73.8
+  description: Other specified follicular disorders
+- id: t_L73_9
+  type: terminal
+  code: L73.9
+  description: Follicular disorder, unspecified

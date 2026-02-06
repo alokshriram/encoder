@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A96
+  title: Arenaviral hemorrhagic fever
+  description: Guided coding for arenaviral hemorrhagic fever
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A96
+nodes:
+- id: q_A96
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Junin hemorrhagic fever
+    code: junin_hemorrhagic_fever
+    next: t_A96_0
+  - text: Machupo hemorrhagic fever
+    code: machupo_hemorrhagic_fever
+    next: t_A96_1
+  - text: Lassa fever
+    code: lassa_fever
+    next: t_A96_2
+  - text: Other arenaviral hemorrhagic fevers
+    code: other_arenaviral_hemorrhagic_f
+    next: t_A96_8
+  - text: unspecified
+    code: unspecified
+    next: t_A96_9
+- id: t_A96_0
+  type: terminal
+  code: A96.0
+  description: Junin hemorrhagic fever
+- id: t_A96_1
+  type: terminal
+  code: A96.1
+  description: Machupo hemorrhagic fever
+- id: t_A96_2
+  type: terminal
+  code: A96.2
+  description: Lassa fever
+- id: t_A96_8
+  type: terminal
+  code: A96.8
+  description: Other arenaviral hemorrhagic fevers
+- id: t_A96_9
+  type: terminal
+  code: A96.9
+  description: Arenaviral hemorrhagic fever, unspecified

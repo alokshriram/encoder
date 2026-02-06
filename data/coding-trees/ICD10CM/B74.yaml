@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B74
+  title: Filariasis
+  description: Guided coding for filariasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B74
+nodes:
+- id: q_B74
+  type: question
+  question: 'Select the specific type of filariasis:'
+  answers:
+  - text: due to Wuchereria bancrofti
+    code: due_to_wuchereria_bancrofti
+    next: t_B74_0
+  - text: due to Brugia malayi
+    code: due_to_brugia_malayi
+    next: t_B74_1
+  - text: due to Brugia timori
+    code: due_to_brugia_timori
+    next: t_B74_2
+  - text: Loiasis
+    code: loiasis
+    next: t_B74_3
+  - text: Mansonelliasis
+    code: mansonelliasis
+    next: t_B74_4
+  - text: Other filariases
+    code: other_filariases
+    next: t_B74_8
+  - text: unspecified
+    code: unspecified
+    next: t_B74_9
+- id: t_B74_0
+  type: terminal
+  code: B74.0
+  description: Filariasis due to Wuchereria bancrofti
+- id: t_B74_1
+  type: terminal
+  code: B74.1
+  description: Filariasis due to Brugia malayi
+- id: t_B74_2
+  type: terminal
+  code: B74.2
+  description: Filariasis due to Brugia timori
+- id: t_B74_3
+  type: terminal
+  code: B74.3
+  description: Loiasis
+- id: t_B74_4
+  type: terminal
+  code: B74.4
+  description: Mansonelliasis
+- id: t_B74_8
+  type: terminal
+  code: B74.8
+  description: Other filariases
+- id: t_B74_9
+  type: terminal
+  code: B74.9
+  description: Filariasis, unspecified

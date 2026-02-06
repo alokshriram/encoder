@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W69
+  title: Accidental drowning and submersion while in natural water
+  description: Guided coding for accidental drowning and submersion while in natural water
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W69
+nodes:
+- id: q_W69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W69_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W69_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W69_XXXS
+- id: t_W69_XXXA
+  type: terminal
+  code: W69.XXXA
+  description: Accidental drowning and submersion while in natural water, initial encounter
+- id: t_W69_XXXD
+  type: terminal
+  code: W69.XXXD
+  description: Accidental drowning and submersion while in natural water, subsequent encounter
+- id: t_W69_XXXS
+  type: terminal
+  code: W69.XXXS
+  description: Accidental drowning and submersion while in natural water, sequela

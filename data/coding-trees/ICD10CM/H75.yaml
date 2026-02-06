@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H75
+  title: Other disorders of middle ear and mastoid in diseases classified elsewhere
+  description: Guided coding for other disorders of middle ear and mastoid in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H75
+nodes:
+- id: q_H75
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: Mastoiditis in infectious and parasitic diseases classified elsewhere
+    code: mastoiditis_in_infectious_and_
+    next: q_H75_0
+  - text: specified disorders of middle ear and mastoid in diseases classified elsewhere
+    code: specified_disorders_of_middle_
+    next: q_H75_8
+- id: q_H75_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H75_00
+  - text: right ear
+    code: right_ear
+    next: t_H75_01
+  - text: left ear
+    code: left_ear
+    next: t_H75_02
+  - text: bilateral
+    code: bilateral
+    next: t_H75_03
+- id: q_H75_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H75_80
+  - text: right middle ear and mastoid in diseases classified elsewhere
+    code: right_middle_ear_and_mastoid_i
+    next: t_H75_81
+  - text: left middle ear and mastoid in diseases classified elsewhere
+    code: left_middle_ear_and_mastoid_in
+    next: t_H75_82
+  - text: bilateral
+    code: bilateral
+    next: t_H75_83
+- id: t_H75_00
+  type: terminal
+  code: H75.00
+  description: Mastoiditis in infectious and parasitic diseases classified elsewhere, unspecified ear
+- id: t_H75_01
+  type: terminal
+  code: H75.01
+  description: Mastoiditis in infectious and parasitic diseases classified elsewhere, right ear
+- id: t_H75_02
+  type: terminal
+  code: H75.02
+  description: Mastoiditis in infectious and parasitic diseases classified elsewhere, left ear
+- id: t_H75_03
+  type: terminal
+  code: H75.03
+  description: Mastoiditis in infectious and parasitic diseases classified elsewhere, bilateral
+- id: t_H75_80
+  type: terminal
+  code: H75.80
+  description: Other specified disorders of middle ear and mastoid in diseases classified elsewhere, unspecified ear
+- id: t_H75_81
+  type: terminal
+  code: H75.81
+  description: Other specified disorders of right middle ear and mastoid in diseases classified elsewhere
+- id: t_H75_82
+  type: terminal
+  code: H75.82
+  description: Other specified disorders of left middle ear and mastoid in diseases classified elsewhere
+- id: t_H75_83
+  type: terminal
+  code: H75.83
+  description: Other specified disorders of middle ear and mastoid in diseases classified elsewhere, bilateral

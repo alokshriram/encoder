@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K95
+  title: Complications of bariatric procedures
+  description: Guided coding for complications of bariatric procedures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K95
+nodes:
+- id: q_K95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: gastric band procedure
+    code: gastric_band_procedure
+    next: q_K95_0
+  - text: other bariatric procedure
+    code: other_bariatric_procedure
+    next: q_K95_8
+- id: q_K95_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infection due to gastric band procedure
+    code: infection_due_to_gastric_band_
+    next: t_K95_01
+  - text: Other complications of gastric band procedure
+    code: other_complications_of_gastric
+    next: t_K95_09
+- id: q_K95_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infection due to other bariatric procedure
+    code: infection_due_to_other_bariatr
+    next: t_K95_81
+  - text: Other complications of other bariatric procedure
+    code: other_complications_of_other_b
+    next: t_K95_89
+- id: t_K95_01
+  type: terminal
+  code: K95.01
+  description: Infection due to gastric band procedure
+- id: t_K95_09
+  type: terminal
+  code: K95.09
+  description: Other complications of gastric band procedure
+- id: t_K95_81
+  type: terminal
+  code: K95.81
+  description: Infection due to other bariatric procedure
+- id: t_K95_89
+  type: terminal
+  code: K95.89
+  description: Other complications of other bariatric procedure

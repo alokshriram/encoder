@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K38
+  title: Other diseases of appendix
+  description: Guided coding for other diseases of appendix
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K38
+nodes:
+- id: q_K38
+  type: question
+  question: 'Select the specific type of other diseases of appendix:'
+  answers:
+  - text: Hyperplasia of appendix
+    code: hyperplasia_of_appendix
+    next: t_K38_0
+  - text: Appendicular concretions
+    code: appendicular_concretions
+    next: t_K38_1
+  - text: Diverticulum of appendix
+    code: diverticulum_of_appendix
+    next: t_K38_2
+  - text: Fistula of appendix
+    code: fistula_of_appendix
+    next: t_K38_3
+  - text: specified diseases of appendix
+    code: specified_diseases_of_appendix
+    next: t_K38_8
+  - text: Disease of appendix, unspecified
+    code: disease_of_appendix_unspecifie
+    next: t_K38_9
+- id: t_K38_0
+  type: terminal
+  code: K38.0
+  description: Hyperplasia of appendix
+- id: t_K38_1
+  type: terminal
+  code: K38.1
+  description: Appendicular concretions
+- id: t_K38_2
+  type: terminal
+  code: K38.2
+  description: Diverticulum of appendix
+- id: t_K38_3
+  type: terminal
+  code: K38.3
+  description: Fistula of appendix
+- id: t_K38_8
+  type: terminal
+  code: K38.8
+  description: Other specified diseases of appendix
+- id: t_K38_9
+  type: terminal
+  code: K38.9
+  description: Disease of appendix, unspecified

@@ -1,0 +1,142 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C88
+  title: Malignant immunoproliferative diseases and certain other B-cell lymphomas
+  description: Guided coding for malignant immunoproliferative diseases and certain other b-cell lymphomas
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C88
+nodes:
+- id: q_C88
+  type: question
+  question: 'Select the specific type of malignant immunoproliferative diseases and certain other b-cell lymphomas:'
+  answers:
+  - text: Waldenstrom macroglobulinemia
+    code: waldenstrom_macroglobulinemia
+    next: q_C88_0
+  - text: Heavy chain disease
+    code: heavy_chain_disease
+    next: q_C88_2
+  - text: Immunoproliferative small intestinal disease
+    code: immunoproliferative_small_inte
+    next: q_C88_3
+  - text: Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue [MALT-lymphoma]
+    code: extranodal_marginal_zone_b_cel
+    next: q_C88_4
+  - text: Other malignant immunoproliferative diseases
+    code: other_malignant_immunoprolifer
+    next: q_C88_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: q_C88_9
+- id: q_C88_0
+  type: question
+  question: 'Select the specific type of waldenstrom macroglobulinemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_00
+  - text: in remission
+    code: in_remission
+    next: t_C88_01
+- id: q_C88_2
+  type: question
+  question: 'Select the specific type of heavy chain disease:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_20
+  - text: in remission
+    code: in_remission
+    next: t_C88_21
+- id: q_C88_3
+  type: question
+  question: 'Select the specific type of immunoproliferative small intestinal disease:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_30
+  - text: in remission
+    code: in_remission
+    next: t_C88_31
+- id: q_C88_4
+  type: question
+  question: 'Select the specific type of extranodal marginal zone b-cell lymphoma of mucosa-associated lymphoid tissue [malt-lymphoma]:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_40
+  - text: in remission
+    code: in_remission
+    next: t_C88_41
+- id: q_C88_8
+  type: question
+  question: 'Select the specific type of other malignant immunoproliferative diseases:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_80
+  - text: in remission
+    code: in_remission
+    next: t_C88_81
+- id: q_C88_9
+  type: question
+  question: 'Select the specific type of malignant immunoproliferative disease, unspecified:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C88_90
+  - text: in remission
+    code: in_remission
+    next: t_C88_91
+- id: t_C88_00
+  type: terminal
+  code: C88.00
+  description: Waldenstrom macroglobulinemia not having achieved remission
+- id: t_C88_01
+  type: terminal
+  code: C88.01
+  description: Waldenstrom macroglobulinemia, in remission
+- id: t_C88_20
+  type: terminal
+  code: C88.20
+  description: Heavy chain disease not having achieved remission
+- id: t_C88_21
+  type: terminal
+  code: C88.21
+  description: Heavy chain disease, in remission
+- id: t_C88_30
+  type: terminal
+  code: C88.30
+  description: Immunoproliferative small intestinal disease not having achieved remission
+- id: t_C88_31
+  type: terminal
+  code: C88.31
+  description: Immunoproliferative small intestinal disease, in remission
+- id: t_C88_40
+  type: terminal
+  code: C88.40
+  description: Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue [MALT-lymphoma] not having achieved
+    remission
+- id: t_C88_41
+  type: terminal
+  code: C88.41
+  description: Extranodal marginal zone B-cell lymphoma of mucosa-associated lymphoid tissue [MALT-lymphoma], in remission
+- id: t_C88_80
+  type: terminal
+  code: C88.80
+  description: Other malignant immunoproliferative diseases not having achieved remission
+- id: t_C88_81
+  type: terminal
+  code: C88.81
+  description: Other malignant immunoproliferative diseases, in remission
+- id: t_C88_90
+  type: terminal
+  code: C88.90
+  description: Malignant immunoproliferative disease, unspecified not having achieved remission
+- id: t_C88_91
+  type: terminal
+  code: C88.91
+  description: Malignant immunoproliferative disease, unspecified, in remission

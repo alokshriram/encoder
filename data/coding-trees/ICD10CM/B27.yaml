@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B27
+  title: Infectious mononucleosis
+  description: Guided coding for infectious mononucleosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B27
+nodes:
+- id: q_B27
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Gammaherpesviral mononucleosis
+    code: gammaherpesviral_mononucleosis
+    next: q_B27_0
+  - text: Cytomegaloviral mononucleosis
+    code: cytomegaloviral_mononucleosis
+    next: q_B27_1
+  - text: Other infectious mononucleosis
+    code: other_infectious_mononucleosis
+    next: q_B27_8
+  - text: unspecified
+    code: unspecified
+    next: q_B27_9
+- id: q_B27_0
+  type: question
+  question: 'Select the specific type of gammaherpesviral mononucleosis:'
+  answers:
+  - text: without complication
+    code: without_complication
+    next: t_B27_00
+  - text: with polyneuropathy
+    code: with_polyneuropathy
+    next: t_B27_01
+  - text: with meningitis
+    code: with_meningitis
+    next: t_B27_02
+  - text: with other complications
+    code: with_other_complications
+    next: t_B27_09
+- id: q_B27_1
+  type: question
+  question: 'Select the specific type of cytomegaloviral mononucleosis:'
+  answers:
+  - text: without complications
+    code: without_complications
+    next: t_B27_10
+  - text: with polyneuropathy
+    code: with_polyneuropathy
+    next: t_B27_11
+  - text: with meningitis
+    code: with_meningitis
+    next: t_B27_12
+  - text: with other complication
+    code: with_other_complication
+    next: t_B27_19
+- id: q_B27_8
+  type: question
+  question: 'Select the specific type of other infectious mononucleosis:'
+  answers:
+  - text: without complication
+    code: without_complication
+    next: t_B27_80
+  - text: with polyneuropathy
+    code: with_polyneuropathy
+    next: t_B27_81
+  - text: with meningitis
+    code: with_meningitis
+    next: t_B27_82
+  - text: with other complication
+    code: with_other_complication
+    next: t_B27_89
+- id: q_B27_9
+  type: question
+  question: 'Select the specific type of infectious mononucleosis, unspecified:'
+  answers:
+  - text: without complication
+    code: without_complication
+    next: t_B27_90
+  - text: with polyneuropathy
+    code: with_polyneuropathy
+    next: t_B27_91
+  - text: with meningitis
+    code: with_meningitis
+    next: t_B27_92
+  - text: with other complication
+    code: with_other_complication
+    next: t_B27_99
+- id: t_B27_00
+  type: terminal
+  code: B27.00
+  description: Gammaherpesviral mononucleosis without complication
+- id: t_B27_01
+  type: terminal
+  code: B27.01
+  description: Gammaherpesviral mononucleosis with polyneuropathy
+- id: t_B27_02
+  type: terminal
+  code: B27.02
+  description: Gammaherpesviral mononucleosis with meningitis
+- id: t_B27_09
+  type: terminal
+  code: B27.09
+  description: Gammaherpesviral mononucleosis with other complications
+- id: t_B27_10
+  type: terminal
+  code: B27.10
+  description: Cytomegaloviral mononucleosis without complications
+- id: t_B27_11
+  type: terminal
+  code: B27.11
+  description: Cytomegaloviral mononucleosis with polyneuropathy
+- id: t_B27_12
+  type: terminal
+  code: B27.12
+  description: Cytomegaloviral mononucleosis with meningitis
+- id: t_B27_19
+  type: terminal
+  code: B27.19
+  description: Cytomegaloviral mononucleosis with other complication
+- id: t_B27_80
+  type: terminal
+  code: B27.80
+  description: Other infectious mononucleosis without complication
+- id: t_B27_81
+  type: terminal
+  code: B27.81
+  description: Other infectious mononucleosis with polyneuropathy
+- id: t_B27_82
+  type: terminal
+  code: B27.82
+  description: Other infectious mononucleosis with meningitis
+- id: t_B27_89
+  type: terminal
+  code: B27.89
+  description: Other infectious mononucleosis with other complication
+- id: t_B27_90
+  type: terminal
+  code: B27.90
+  description: Infectious mononucleosis, unspecified without complication
+- id: t_B27_91
+  type: terminal
+  code: B27.91
+  description: Infectious mononucleosis, unspecified with polyneuropathy
+- id: t_B27_92
+  type: terminal
+  code: B27.92
+  description: Infectious mononucleosis, unspecified with meningitis
+- id: t_B27_99
+  type: terminal
+  code: B27.99
+  description: Infectious mononucleosis, unspecified with other complication

@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W49
+  title: Exposure to other inanimate mechanical forces
+  description: Guided coding for exposure to other inanimate mechanical forces
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W49
+nodes:
+- id: q_W49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Item causing external constriction
+    code: item_causing_external_constric
+    next: q_W49_0
+  - text: Exposure to other inanimate mechanical forces
+    code: exposure_to_other_inanimate_me
+    next: q_W49_9
+- id: q_W49_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_01XD
+  - text: sequela
+    code: sequela
+    next: t_W49_01XS
+- id: q_W49_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_02XD
+  - text: sequela
+    code: sequela
+    next: t_W49_02XS
+- id: q_W49_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_03XD
+  - text: sequela
+    code: sequela
+    next: t_W49_03XS
+- id: q_W49_04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_04XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_04XD
+  - text: sequela
+    code: sequela
+    next: t_W49_04XS
+- id: q_W49_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_09XD
+  - text: sequela
+    code: sequela
+    next: t_W49_09XS
+- id: q_W49_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hair causing external constriction
+    code: hair_causing_external_constric
+    next: q_W49_01
+  - text: String or thread causing external constriction
+    code: string_or_thread_causing_exter
+    next: q_W49_02
+  - text: Rubber band causing external constriction
+    code: rubber_band_causing_external_c
+    next: q_W49_03
+  - text: Ring or other jewelry causing external constriction
+    code: ring_or_other_jewelry_causing_
+    next: q_W49_04
+  - text: Other specified item causing external constriction
+    code: other_specified_item_causing_e
+    next: q_W49_09
+- id: q_W49_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W49_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W49_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W49_9XXS
+- id: t_W49_01XA
+  type: terminal
+  code: W49.01XA
+  description: Hair causing external constriction, initial encounter
+- id: t_W49_01XD
+  type: terminal
+  code: W49.01XD
+  description: Hair causing external constriction, subsequent encounter
+- id: t_W49_01XS
+  type: terminal
+  code: W49.01XS
+  description: Hair causing external constriction, sequela
+- id: t_W49_02XA
+  type: terminal
+  code: W49.02XA
+  description: String or thread causing external constriction, initial encounter
+- id: t_W49_02XD
+  type: terminal
+  code: W49.02XD
+  description: String or thread causing external constriction, subsequent encounter
+- id: t_W49_02XS
+  type: terminal
+  code: W49.02XS
+  description: String or thread causing external constriction, sequela
+- id: t_W49_03XA
+  type: terminal
+  code: W49.03XA
+  description: Rubber band causing external constriction, initial encounter
+- id: t_W49_03XD
+  type: terminal
+  code: W49.03XD
+  description: Rubber band causing external constriction, subsequent encounter
+- id: t_W49_03XS
+  type: terminal
+  code: W49.03XS
+  description: Rubber band causing external constriction, sequela
+- id: t_W49_04XA
+  type: terminal
+  code: W49.04XA
+  description: Ring or other jewelry causing external constriction, initial encounter
+- id: t_W49_04XD
+  type: terminal
+  code: W49.04XD
+  description: Ring or other jewelry causing external constriction, subsequent encounter
+- id: t_W49_04XS
+  type: terminal
+  code: W49.04XS
+  description: Ring or other jewelry causing external constriction, sequela
+- id: t_W49_09XA
+  type: terminal
+  code: W49.09XA
+  description: Other specified item causing external constriction, initial encounter
+- id: t_W49_09XD
+  type: terminal
+  code: W49.09XD
+  description: Other specified item causing external constriction, subsequent encounter
+- id: t_W49_09XS
+  type: terminal
+  code: W49.09XS
+  description: Other specified item causing external constriction, sequela
+- id: t_W49_9XXA
+  type: terminal
+  code: W49.9XXA
+  description: Exposure to other inanimate mechanical forces, initial encounter
+- id: t_W49_9XXD
+  type: terminal
+  code: W49.9XXD
+  description: Exposure to other inanimate mechanical forces, subsequent encounter
+- id: t_W49_9XXS
+  type: terminal
+  code: W49.9XXS
+  description: Exposure to other inanimate mechanical forces, sequela

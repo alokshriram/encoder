@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J12
+  title: Viral pneumonia, not elsewhere classified
+  description: Guided coding for viral pneumonia, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J12
+nodes:
+- id: q_J12
+  type: question
+  question: 'Select the specific type of viral pneumonia, not elsewhere classified:'
+  answers:
+  - text: Adenoviral pneumonia
+    code: adenoviral_pneumonia
+    next: t_J12_0
+  - text: Respiratory syncytial virus pneumonia
+    code: respiratory_syncytial_virus_pn
+    next: t_J12_1
+  - text: Parainfluenza virus pneumonia
+    code: parainfluenza_virus_pneumonia
+    next: t_J12_2
+  - text: Human metapneumovirus pneumonia
+    code: human_metapneumovirus_pneumoni
+    next: t_J12_3
+  - text: Other viral pneumonia
+    code: other_viral_pneumonia
+    next: q_J12_8
+  - text: unspecified
+    code: unspecified
+    next: t_J12_9
+- id: q_J12_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pneumonia due to SARS-associated coronavirus
+    code: pneumonia_due_to_sars_associat
+    next: t_J12_81
+  - text: Pneumonia due to coronavirus disease 2019
+    code: pneumonia_due_to_coronavirus_d
+    next: t_J12_82
+  - text: Other viral pneumonia
+    code: other_viral_pneumonia
+    next: t_J12_89
+- id: t_J12_0
+  type: terminal
+  code: J12.0
+  description: Adenoviral pneumonia
+- id: t_J12_1
+  type: terminal
+  code: J12.1
+  description: Respiratory syncytial virus pneumonia
+- id: t_J12_2
+  type: terminal
+  code: J12.2
+  description: Parainfluenza virus pneumonia
+- id: t_J12_3
+  type: terminal
+  code: J12.3
+  description: Human metapneumovirus pneumonia
+- id: t_J12_81
+  type: terminal
+  code: J12.81
+  description: Pneumonia due to SARS-associated coronavirus
+- id: t_J12_82
+  type: terminal
+  code: J12.82
+  description: Pneumonia due to coronavirus disease 2019
+- id: t_J12_89
+  type: terminal
+  code: J12.89
+  description: Other viral pneumonia
+- id: t_J12_9
+  type: terminal
+  code: J12.9
+  description: Viral pneumonia, unspecified

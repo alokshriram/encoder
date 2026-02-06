@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N15
+  title: Other renal tubulo-interstitial diseases
+  description: Guided coding for other renal tubulo-interstitial diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N15
+nodes:
+- id: q_N15
+  type: question
+  question: 'Select the specific type of other renal tubulo-interstitial diseases:'
+  answers:
+  - text: Balkan nephropathy
+    code: balkan_nephropathy
+    next: t_N15_0
+  - text: Renal and perinephric abscess
+    code: renal_and_perinephric_abscess
+    next: t_N15_1
+  - text: specified renal tubulo-interstitial diseases
+    code: specified_renal_tubulo_interst
+    next: t_N15_8
+  - text: Renal tubulo-interstitial disease, unspecified
+    code: renal_tubulo_interstitial_dise
+    next: t_N15_9
+- id: t_N15_0
+  type: terminal
+  code: N15.0
+  description: Balkan nephropathy
+- id: t_N15_1
+  type: terminal
+  code: N15.1
+  description: Renal and perinephric abscess
+- id: t_N15_8
+  type: terminal
+  code: N15.8
+  description: Other specified renal tubulo-interstitial diseases
+- id: t_N15_9
+  type: terminal
+  code: N15.9
+  description: Renal tubulo-interstitial disease, unspecified

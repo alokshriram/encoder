@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z16
+  title: Resistance to antimicrobial drugs
+  description: Guided coding for resistance to antimicrobial drugs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z16
+nodes:
+- id: q_Z16
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: beta lactam antibiotics
+    code: beta_lactam_antibiotics
+    next: q_Z16_1
+  - text: other antibiotics
+    code: other_antibiotics
+    next: q_Z16_2
+  - text: other antimicrobial drugs
+    code: other_antimicrobial_drugs
+    next: q_Z16_3
+- id: q_Z16_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified beta lactam antibiotics
+    code: unspecified_beta_lactam_antibi
+    next: t_Z16_10
+  - text: penicillins
+    code: penicillins
+    next: t_Z16_11
+  - text: Extended spectrum beta lactamase (ESBL) resistance
+    code: extended_spectrum_beta_lactama
+    next: t_Z16_12
+  - text: carbapenem
+    code: carbapenem
+    next: t_Z16_13
+  - text: other specified beta lactam antibiotics
+    code: other_specified_beta_lactam_an
+    next: t_Z16_19
+- id: q_Z16_2
+  type: question
+  question: 'Select the specific type of resistance to other antibiotics:'
+  answers:
+  - text: unspecified antibiotic
+    code: unspecified_antibiotic
+    next: t_Z16_20
+  - text: vancomycin
+    code: vancomycin
+    next: t_Z16_21
+  - text: vancomycin related antibiotics
+    code: vancomycin_related_antibiotics
+    next: t_Z16_22
+  - text: quinolones and fluoroquinolones
+    code: quinolones_and_fluoroquinolone
+    next: t_Z16_23
+  - text: multiple antibiotics
+    code: multiple_antibiotics
+    next: t_Z16_24
+  - text: single specified antibiotic
+    code: single_specified_antibiotic
+    next: t_Z16_29
+- id: q_Z16_34
+  type: question
+  question: 'Select the specific type of resistance to antimycobacterial drug(s):'
+  answers:
+  - text: single antimycobacterial drug
+    code: single_antimycobacterial_drug
+    next: t_Z16_341
+  - text: multiple antimycobacterial drugs
+    code: multiple_antimycobacterial_dru
+    next: t_Z16_342
+- id: q_Z16_3
+  type: question
+  question: 'Select the specific type of resistance to other antimicrobial drugs:'
+  answers:
+  - text: unspecified antimicrobial drugs
+    code: unspecified_antimicrobial_drug
+    next: t_Z16_30
+  - text: antiparasitic drug(s)
+    code: antiparasitic_drug_s
+    next: t_Z16_31
+  - text: antifungal drug(s)
+    code: antifungal_drug_s
+    next: t_Z16_32
+  - text: antiviral drug(s)
+    code: antiviral_drug_s
+    next: t_Z16_33
+  - text: antimycobacterial drug(s)
+    code: antimycobacterial_drug_s
+    next: q_Z16_34
+  - text: multiple antimicrobial drugs
+    code: multiple_antimicrobial_drugs
+    next: t_Z16_35
+  - text: specified antimicrobial drug
+    code: specified_antimicrobial_drug
+    next: t_Z16_39
+- id: t_Z16_10
+  type: terminal
+  code: Z16.10
+  description: Resistance to unspecified beta lactam antibiotics
+- id: t_Z16_11
+  type: terminal
+  code: Z16.11
+  description: Resistance to penicillins
+- id: t_Z16_12
+  type: terminal
+  code: Z16.12
+  description: Extended spectrum beta lactamase (ESBL) resistance
+- id: t_Z16_13
+  type: terminal
+  code: Z16.13
+  description: Resistance to carbapenem
+- id: t_Z16_19
+  type: terminal
+  code: Z16.19
+  description: Resistance to other specified beta lactam antibiotics
+- id: t_Z16_20
+  type: terminal
+  code: Z16.20
+  description: Resistance to unspecified antibiotic
+- id: t_Z16_21
+  type: terminal
+  code: Z16.21
+  description: Resistance to vancomycin
+- id: t_Z16_22
+  type: terminal
+  code: Z16.22
+  description: Resistance to vancomycin related antibiotics
+- id: t_Z16_23
+  type: terminal
+  code: Z16.23
+  description: Resistance to quinolones and fluoroquinolones
+- id: t_Z16_24
+  type: terminal
+  code: Z16.24
+  description: Resistance to multiple antibiotics
+- id: t_Z16_29
+  type: terminal
+  code: Z16.29
+  description: Resistance to other single specified antibiotic
+- id: t_Z16_30
+  type: terminal
+  code: Z16.30
+  description: Resistance to unspecified antimicrobial drugs
+- id: t_Z16_31
+  type: terminal
+  code: Z16.31
+  description: Resistance to antiparasitic drug(s)
+- id: t_Z16_32
+  type: terminal
+  code: Z16.32
+  description: Resistance to antifungal drug(s)
+- id: t_Z16_33
+  type: terminal
+  code: Z16.33
+  description: Resistance to antiviral drug(s)
+- id: t_Z16_341
+  type: terminal
+  code: Z16.341
+  description: Resistance to single antimycobacterial drug
+- id: t_Z16_342
+  type: terminal
+  code: Z16.342
+  description: Resistance to multiple antimycobacterial drugs
+- id: t_Z16_35
+  type: terminal
+  code: Z16.35
+  description: Resistance to multiple antimicrobial drugs
+- id: t_Z16_39
+  type: terminal
+  code: Z16.39
+  description: Resistance to other specified antimicrobial drug

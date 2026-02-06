@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q69
+  title: Polydactyly
+  description: Guided coding for polydactyly
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q69
+nodes:
+- id: q_Q69
+  type: question
+  question: 'Select the specific type of polydactyly:'
+  answers:
+  - text: Accessory finger(s)
+    code: accessory_finger_s
+    next: t_Q69_0
+  - text: Accessory thumb(s)
+    code: accessory_thumb_s
+    next: t_Q69_1
+  - text: Accessory toe(s)
+    code: accessory_toe_s
+    next: t_Q69_2
+  - text: unspecified
+    code: unspecified
+    next: t_Q69_9
+- id: t_Q69_0
+  type: terminal
+  code: Q69.0
+  description: Accessory finger(s)
+- id: t_Q69_1
+  type: terminal
+  code: Q69.1
+  description: Accessory thumb(s)
+- id: t_Q69_2
+  type: terminal
+  code: Q69.2
+  description: Accessory toe(s)
+- id: t_Q69_9
+  type: terminal
+  code: Q69.9
+  description: Polydactyly, unspecified

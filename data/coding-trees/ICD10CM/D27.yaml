@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D27
+  title: Benign neoplasm of ovary
+  description: Guided coding for benign neoplasm of ovary
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D27
+nodes:
+- id: q_D27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ovary
+    code: right_ovary
+    next: t_D27_0
+  - text: left ovary
+    code: left_ovary
+    next: t_D27_1
+  - text: unspecified ovary
+    code: unspecified_ovary
+    next: t_D27_9
+- id: t_D27_0
+  type: terminal
+  code: D27.0
+  description: Benign neoplasm of right ovary
+- id: t_D27_1
+  type: terminal
+  code: D27.1
+  description: Benign neoplasm of left ovary
+- id: t_D27_9
+  type: terminal
+  code: D27.9
+  description: Benign neoplasm of unspecified ovary

@@ -1,0 +1,147 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z05
+  title: Encounter for observation and evaluation of newborn for suspected diseases and conditions ruled out
+  description: Guided coding for encounter for observation and evaluation of newborn for suspected diseases and conditions
+    ruled out
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z05
+nodes:
+- id: q_Z05
+  type: question
+  question: 'Select the specific type of encounter for observation and evaluation of newborn for suspected diseases and conditions
+    ruled out:'
+  answers:
+  - text: Observation and evaluation of newborn for suspected cardiac condition ruled out
+    code: observation_and_evaluation_of_
+    next: t_Z05_0
+  - text: Observation and evaluation of newborn for suspected infectious condition ruled out
+    code: observation_and_evaluation_of__2
+    next: t_Z05_1
+  - text: Observation and evaluation of newborn for suspected neurological condition ruled out
+    code: observation_and_evaluation_of__3
+    next: t_Z05_2
+  - text: Observation and evaluation of newborn for suspected respiratory condition ruled out
+    code: observation_and_evaluation_of__4
+    next: t_Z05_3
+  - text: Observation and evaluation of newborn for suspected genetic, metabolic or immunologic condition ruled out
+    code: observation_and_evaluation_of__5
+    next: q_Z05_4
+  - text: Observation and evaluation of newborn for suspected gastrointestinal condition ruled out
+    code: observation_and_evaluation_of__6
+    next: t_Z05_5
+  - text: Observation and evaluation of newborn for suspected genitourinary condition ruled out
+    code: observation_and_evaluation_of__7
+    next: t_Z05_6
+  - text: Observation and evaluation of newborn for suspected skin, subcutaneous, musculoskeletal and connective tissue condition
+      ruled out
+    code: observation_and_evaluation_of__8
+    next: q_Z05_7
+  - text: Observation and evaluation of newborn for other specified suspected condition ruled out
+    code: observation_and_evaluation_of__9
+    next: q_Z05_8
+  - text: Observation and evaluation of newborn for unspecified suspected condition ruled out
+    code: observation_and_evaluation_of__10
+    next: t_Z05_9
+- id: q_Z05_4
+  type: question
+  question: 'Select the specific type of observation and evaluation of newborn for suspected genetic, metabolic or immunologic
+    condition ruled out:'
+  answers:
+  - text: genetic condition ruled out
+    code: genetic_condition_ruled_out
+    next: t_Z05_41
+  - text: metabolic condition ruled out
+    code: metabolic_condition_ruled_out
+    next: t_Z05_42
+  - text: immunologic condition ruled out
+    code: immunologic_condition_ruled_ou
+    next: t_Z05_43
+- id: q_Z05_7
+  type: question
+  question: 'Select the specific type of observation and evaluation of newborn for suspected skin, subcutaneous, musculoskeletal
+    and connective tissue condition ruled out:'
+  answers:
+  - text: skin and subcutaneous tissue condition ruled out
+    code: skin_and_subcutaneous_tissue_c
+    next: t_Z05_71
+  - text: musculoskeletal condition ruled out
+    code: musculoskeletal_condition_rule
+    next: t_Z05_72
+  - text: connective tissue condition ruled out
+    code: connective_tissue_condition_ru
+    next: t_Z05_73
+- id: q_Z05_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: suspected condition related to home physiologic monitoring device ruled out
+    code: suspected_condition_related_to
+    next: t_Z05_81
+  - text: Observation and evaluation of newborn for other specified suspected condition ruled out
+    code: observation_and_evaluation_of_
+    next: t_Z05_89
+- id: t_Z05_0
+  type: terminal
+  code: Z05.0
+  description: Observation and evaluation of newborn for suspected cardiac condition ruled out
+- id: t_Z05_1
+  type: terminal
+  code: Z05.1
+  description: Observation and evaluation of newborn for suspected infectious condition ruled out
+- id: t_Z05_2
+  type: terminal
+  code: Z05.2
+  description: Observation and evaluation of newborn for suspected neurological condition ruled out
+- id: t_Z05_3
+  type: terminal
+  code: Z05.3
+  description: Observation and evaluation of newborn for suspected respiratory condition ruled out
+- id: t_Z05_41
+  type: terminal
+  code: Z05.41
+  description: Observation and evaluation of newborn for suspected genetic condition ruled out
+- id: t_Z05_42
+  type: terminal
+  code: Z05.42
+  description: Observation and evaluation of newborn for suspected metabolic condition ruled out
+- id: t_Z05_43
+  type: terminal
+  code: Z05.43
+  description: Observation and evaluation of newborn for suspected immunologic condition ruled out
+- id: t_Z05_5
+  type: terminal
+  code: Z05.5
+  description: Observation and evaluation of newborn for suspected gastrointestinal condition ruled out
+- id: t_Z05_6
+  type: terminal
+  code: Z05.6
+  description: Observation and evaluation of newborn for suspected genitourinary condition ruled out
+- id: t_Z05_71
+  type: terminal
+  code: Z05.71
+  description: Observation and evaluation of newborn for suspected skin and subcutaneous tissue condition ruled out
+- id: t_Z05_72
+  type: terminal
+  code: Z05.72
+  description: Observation and evaluation of newborn for suspected musculoskeletal condition ruled out
+- id: t_Z05_73
+  type: terminal
+  code: Z05.73
+  description: Observation and evaluation of newborn for suspected connective tissue condition ruled out
+- id: t_Z05_81
+  type: terminal
+  code: Z05.81
+  description: Observation and evaluation of newborn for suspected condition related to home physiologic monitoring device
+    ruled out
+- id: t_Z05_89
+  type: terminal
+  code: Z05.89
+  description: Observation and evaluation of newborn for other specified suspected condition ruled out
+- id: t_Z05_9
+  type: terminal
+  code: Z05.9
+  description: Observation and evaluation of newborn for unspecified suspected condition ruled out

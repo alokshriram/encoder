@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D02
+  title: Carcinoma in situ of middle ear and respiratory system
+  description: Guided coding for carcinoma in situ of middle ear and respiratory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D02
+nodes:
+- id: q_D02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: larynx
+    code: larynx
+    next: t_D02_0
+  - text: trachea
+    code: trachea
+    next: t_D02_1
+  - text: bronchus and lung
+    code: bronchus_and_lung
+    next: q_D02_2
+  - text: other parts of respiratory system
+    code: other_parts_of_respiratory_sys
+    next: t_D02_3
+  - text: respiratory system, unspecified
+    code: respiratory_system_unspecified
+    next: t_D02_4
+- id: q_D02_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus and lung
+    code: unspecified_bronchus_and_lung
+    next: t_D02_20
+  - text: right bronchus and lung
+    code: right_bronchus_and_lung
+    next: t_D02_21
+  - text: left bronchus and lung
+    code: left_bronchus_and_lung
+    next: t_D02_22
+- id: t_D02_0
+  type: terminal
+  code: D02.0
+  description: Carcinoma in situ of larynx
+- id: t_D02_1
+  type: terminal
+  code: D02.1
+  description: Carcinoma in situ of trachea
+- id: t_D02_20
+  type: terminal
+  code: D02.20
+  description: Carcinoma in situ of unspecified bronchus and lung
+- id: t_D02_21
+  type: terminal
+  code: D02.21
+  description: Carcinoma in situ of right bronchus and lung
+- id: t_D02_22
+  type: terminal
+  code: D02.22
+  description: Carcinoma in situ of left bronchus and lung
+- id: t_D02_3
+  type: terminal
+  code: D02.3
+  description: Carcinoma in situ of other parts of respiratory system
+- id: t_D02_4
+  type: terminal
+  code: D02.4
+  description: Carcinoma in situ of respiratory system, unspecified

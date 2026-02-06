@@ -1,0 +1,30 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C39
+  title: Malignant neoplasm of other and ill-defined sites in the respiratory system and intrathoracic organs
+  description: Guided coding for malignant neoplasm of other and ill-defined sites in the respiratory system and intrathoracic
+    organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C39
+nodes:
+- id: q_C39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: upper respiratory tract, part unspecified
+    code: upper_respiratory_tract_part_u
+    next: t_C39_0
+  - text: lower respiratory tract, part unspecified
+    code: lower_respiratory_tract_part_u
+    next: t_C39_9
+- id: t_C39_0
+  type: terminal
+  code: C39.0
+  description: Malignant neoplasm of upper respiratory tract, part unspecified
+- id: t_C39_9
+  type: terminal
+  code: C39.9
+  description: Malignant neoplasm of lower respiratory tract, part unspecified

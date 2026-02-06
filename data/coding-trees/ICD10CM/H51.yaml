@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H51
+  title: Other disorders of binocular movement
+  description: Guided coding for other disorders of binocular movement
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H51
+nodes:
+- id: q_H51
+  type: question
+  question: 'Select the specific type of other disorders of binocular movement:'
+  answers:
+  - text: Palsy (spasm) of conjugate gaze
+    code: palsy_spasm_of_conjugate_gaze
+    next: t_H51_0
+  - text: Convergence insufficiency and excess
+    code: convergence_insufficiency_and_
+    next: q_H51_1
+  - text: Internuclear ophthalmoplegia
+    code: internuclear_ophthalmoplegia
+    next: q_H51_2
+  - text: specified disorders of binocular movement
+    code: specified_disorders_of_binocul
+    next: t_H51_8
+  - text: Unspecified disorder of binocular movement
+    code: unspecified_disorder_of_binocu
+    next: t_H51_9
+- id: q_H51_1
+  type: question
+  question: 'Select the specific type of convergence insufficiency and excess:'
+  answers:
+  - text: Convergence insufficiency
+    code: convergence_insufficiency
+    next: t_H51_11
+  - text: excess
+    code: excess
+    next: t_H51_12
+- id: q_H51_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H51_20
+  - text: right eye
+    code: right_eye
+    next: t_H51_21
+  - text: left eye
+    code: left_eye
+    next: t_H51_22
+  - text: bilateral
+    code: bilateral
+    next: t_H51_23
+- id: t_H51_0
+  type: terminal
+  code: H51.0
+  description: Palsy (spasm) of conjugate gaze
+- id: t_H51_11
+  type: terminal
+  code: H51.11
+  description: Convergence insufficiency
+- id: t_H51_12
+  type: terminal
+  code: H51.12
+  description: Convergence excess
+- id: t_H51_20
+  type: terminal
+  code: H51.20
+  description: Internuclear ophthalmoplegia, unspecified eye
+- id: t_H51_21
+  type: terminal
+  code: H51.21
+  description: Internuclear ophthalmoplegia, right eye
+- id: t_H51_22
+  type: terminal
+  code: H51.22
+  description: Internuclear ophthalmoplegia, left eye
+- id: t_H51_23
+  type: terminal
+  code: H51.23
+  description: Internuclear ophthalmoplegia, bilateral
+- id: t_H51_8
+  type: terminal
+  code: H51.8
+  description: Other specified disorders of binocular movement
+- id: t_H51_9
+  type: terminal
+  code: H51.9
+  description: Unspecified disorder of binocular movement

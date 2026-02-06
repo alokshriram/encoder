@@ -1,0 +1,449 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O60
+  title: Preterm labor
+  description: Guided coding for preterm labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O60
+nodes:
+- id: q_O60
+  type: question
+  question: 'Select the specific type of preterm labor:'
+  answers:
+  - text: without delivery
+    code: without_delivery
+    next: q_O60_0
+  - text: with preterm delivery
+    code: with_preterm_delivery
+    next: q_O60_1
+  - text: Term delivery with preterm labor
+    code: term_delivery_with_preterm_lab
+    next: q_O60_2
+- id: q_O60_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O60_00
+  - text: second trimester
+    code: second_trimester
+    next: t_O60_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O60_03
+- id: q_O60_10
+  type: question
+  question: 'Select the specific type of preterm labor with preterm delivery, unspecified trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_10X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_10X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_10X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_10X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_10X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_10X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_10X9
+- id: q_O60_12
+  type: question
+  question: 'Select the specific type of preterm labor second trimester with preterm delivery second trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_12X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_12X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_12X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_12X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_12X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_12X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_12X9
+- id: q_O60_13
+  type: question
+  question: 'Select the specific type of preterm labor second trimester with preterm delivery third trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_13X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_13X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_13X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_13X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_13X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_13X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_13X9
+- id: q_O60_14
+  type: question
+  question: 'Select the specific type of preterm labor third trimester with preterm delivery third trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_14X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_14X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_14X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_14X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_14X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_14X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_14X9
+- id: q_O60_1
+  type: question
+  question: 'Select the specific type of preterm labor with preterm delivery:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: q_O60_10
+  - text: second trimester with preterm delivery second trimester
+    code: second_trimester_with_preterm_
+    next: q_O60_12
+  - text: second trimester with preterm delivery third trimester
+    code: second_trimester_with_preterm__2
+    next: q_O60_13
+  - text: third trimester with preterm delivery third trimester
+    code: third_trimester_with_preterm_d
+    next: q_O60_14
+- id: q_O60_20
+  type: question
+  question: 'Select the specific type of term delivery with preterm labor, unspecified trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_20X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_20X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_20X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_20X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_20X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_20X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_20X9
+- id: q_O60_22
+  type: question
+  question: 'Select the specific type of term delivery with preterm labor, second trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_22X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_22X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_22X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_22X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_22X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_22X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_22X9
+- id: q_O60_23
+  type: question
+  question: 'Select the specific type of term delivery with preterm labor, third trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O60_23X0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O60_23X1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O60_23X2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O60_23X3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O60_23X4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O60_23X5
+  - text: other fetus
+    code: other_fetus
+    next: t_O60_23X9
+- id: q_O60_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: q_O60_20
+  - text: second trimester
+    code: second_trimester
+    next: q_O60_22
+  - text: third trimester
+    code: third_trimester
+    next: q_O60_23
+- id: t_O60_00
+  type: terminal
+  code: O60.00
+  description: Preterm labor without delivery, unspecified trimester
+- id: t_O60_02
+  type: terminal
+  code: O60.02
+  description: Preterm labor without delivery, second trimester
+- id: t_O60_03
+  type: terminal
+  code: O60.03
+  description: Preterm labor without delivery, third trimester
+- id: t_O60_10X0
+  type: terminal
+  code: O60.10X0
+  description: Preterm labor with preterm delivery, unspecified trimester, not applicable or unspecified
+- id: t_O60_10X1
+  type: terminal
+  code: O60.10X1
+  description: Preterm labor with preterm delivery, unspecified trimester, fetus 1
+- id: t_O60_10X2
+  type: terminal
+  code: O60.10X2
+  description: Preterm labor with preterm delivery, unspecified trimester, fetus 2
+- id: t_O60_10X3
+  type: terminal
+  code: O60.10X3
+  description: Preterm labor with preterm delivery, unspecified trimester, fetus 3
+- id: t_O60_10X4
+  type: terminal
+  code: O60.10X4
+  description: Preterm labor with preterm delivery, unspecified trimester, fetus 4
+- id: t_O60_10X5
+  type: terminal
+  code: O60.10X5
+  description: Preterm labor with preterm delivery, unspecified trimester, fetus 5
+- id: t_O60_10X9
+  type: terminal
+  code: O60.10X9
+  description: Preterm labor with preterm delivery, unspecified trimester, other fetus
+- id: t_O60_12X0
+  type: terminal
+  code: O60.12X0
+  description: Preterm labor second trimester with preterm delivery second trimester, not applicable or unspecified
+- id: t_O60_12X1
+  type: terminal
+  code: O60.12X1
+  description: Preterm labor second trimester with preterm delivery second trimester, fetus 1
+- id: t_O60_12X2
+  type: terminal
+  code: O60.12X2
+  description: Preterm labor second trimester with preterm delivery second trimester, fetus 2
+- id: t_O60_12X3
+  type: terminal
+  code: O60.12X3
+  description: Preterm labor second trimester with preterm delivery second trimester, fetus 3
+- id: t_O60_12X4
+  type: terminal
+  code: O60.12X4
+  description: Preterm labor second trimester with preterm delivery second trimester, fetus 4
+- id: t_O60_12X5
+  type: terminal
+  code: O60.12X5
+  description: Preterm labor second trimester with preterm delivery second trimester, fetus 5
+- id: t_O60_12X9
+  type: terminal
+  code: O60.12X9
+  description: Preterm labor second trimester with preterm delivery second trimester, other fetus
+- id: t_O60_13X0
+  type: terminal
+  code: O60.13X0
+  description: Preterm labor second trimester with preterm delivery third trimester, not applicable or unspecified
+- id: t_O60_13X1
+  type: terminal
+  code: O60.13X1
+  description: Preterm labor second trimester with preterm delivery third trimester, fetus 1
+- id: t_O60_13X2
+  type: terminal
+  code: O60.13X2
+  description: Preterm labor second trimester with preterm delivery third trimester, fetus 2
+- id: t_O60_13X3
+  type: terminal
+  code: O60.13X3
+  description: Preterm labor second trimester with preterm delivery third trimester, fetus 3
+- id: t_O60_13X4
+  type: terminal
+  code: O60.13X4
+  description: Preterm labor second trimester with preterm delivery third trimester, fetus 4
+- id: t_O60_13X5
+  type: terminal
+  code: O60.13X5
+  description: Preterm labor second trimester with preterm delivery third trimester, fetus 5
+- id: t_O60_13X9
+  type: terminal
+  code: O60.13X9
+  description: Preterm labor second trimester with preterm delivery third trimester, other fetus
+- id: t_O60_14X0
+  type: terminal
+  code: O60.14X0
+  description: Preterm labor third trimester with preterm delivery third trimester, not applicable or unspecified
+- id: t_O60_14X1
+  type: terminal
+  code: O60.14X1
+  description: Preterm labor third trimester with preterm delivery third trimester, fetus 1
+- id: t_O60_14X2
+  type: terminal
+  code: O60.14X2
+  description: Preterm labor third trimester with preterm delivery third trimester, fetus 2
+- id: t_O60_14X3
+  type: terminal
+  code: O60.14X3
+  description: Preterm labor third trimester with preterm delivery third trimester, fetus 3
+- id: t_O60_14X4
+  type: terminal
+  code: O60.14X4
+  description: Preterm labor third trimester with preterm delivery third trimester, fetus 4
+- id: t_O60_14X5
+  type: terminal
+  code: O60.14X5
+  description: Preterm labor third trimester with preterm delivery third trimester, fetus 5
+- id: t_O60_14X9
+  type: terminal
+  code: O60.14X9
+  description: Preterm labor third trimester with preterm delivery third trimester, other fetus
+- id: t_O60_20X0
+  type: terminal
+  code: O60.20X0
+  description: Term delivery with preterm labor, unspecified trimester, not applicable or unspecified
+- id: t_O60_20X1
+  type: terminal
+  code: O60.20X1
+  description: Term delivery with preterm labor, unspecified trimester, fetus 1
+- id: t_O60_20X2
+  type: terminal
+  code: O60.20X2
+  description: Term delivery with preterm labor, unspecified trimester, fetus 2
+- id: t_O60_20X3
+  type: terminal
+  code: O60.20X3
+  description: Term delivery with preterm labor, unspecified trimester, fetus 3
+- id: t_O60_20X4
+  type: terminal
+  code: O60.20X4
+  description: Term delivery with preterm labor, unspecified trimester, fetus 4
+- id: t_O60_20X5
+  type: terminal
+  code: O60.20X5
+  description: Term delivery with preterm labor, unspecified trimester, fetus 5
+- id: t_O60_20X9
+  type: terminal
+  code: O60.20X9
+  description: Term delivery with preterm labor, unspecified trimester, other fetus
+- id: t_O60_22X0
+  type: terminal
+  code: O60.22X0
+  description: Term delivery with preterm labor, second trimester, not applicable or unspecified
+- id: t_O60_22X1
+  type: terminal
+  code: O60.22X1
+  description: Term delivery with preterm labor, second trimester, fetus 1
+- id: t_O60_22X2
+  type: terminal
+  code: O60.22X2
+  description: Term delivery with preterm labor, second trimester, fetus 2
+- id: t_O60_22X3
+  type: terminal
+  code: O60.22X3
+  description: Term delivery with preterm labor, second trimester, fetus 3
+- id: t_O60_22X4
+  type: terminal
+  code: O60.22X4
+  description: Term delivery with preterm labor, second trimester, fetus 4
+- id: t_O60_22X5
+  type: terminal
+  code: O60.22X5
+  description: Term delivery with preterm labor, second trimester, fetus 5
+- id: t_O60_22X9
+  type: terminal
+  code: O60.22X9
+  description: Term delivery with preterm labor, second trimester, other fetus
+- id: t_O60_23X0
+  type: terminal
+  code: O60.23X0
+  description: Term delivery with preterm labor, third trimester, not applicable or unspecified
+- id: t_O60_23X1
+  type: terminal
+  code: O60.23X1
+  description: Term delivery with preterm labor, third trimester, fetus 1
+- id: t_O60_23X2
+  type: terminal
+  code: O60.23X2
+  description: Term delivery with preterm labor, third trimester, fetus 2
+- id: t_O60_23X3
+  type: terminal
+  code: O60.23X3
+  description: Term delivery with preterm labor, third trimester, fetus 3
+- id: t_O60_23X4
+  type: terminal
+  code: O60.23X4
+  description: Term delivery with preterm labor, third trimester, fetus 4
+- id: t_O60_23X5
+  type: terminal
+  code: O60.23X5
+  description: Term delivery with preterm labor, third trimester, fetus 5
+- id: t_O60_23X9
+  type: terminal
+  code: O60.23X9
+  description: Term delivery with preterm labor, third trimester, other fetus

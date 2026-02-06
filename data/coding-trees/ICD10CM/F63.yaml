@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F63
+  title: Impulse disorders
+  description: Guided coding for impulse disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F63
+nodes:
+- id: q_F63
+  type: question
+  question: 'Select the specific type of impulse disorders:'
+  answers:
+  - text: Pathological gambling
+    code: pathological_gambling
+    next: t_F63_0
+  - text: Pyromania
+    code: pyromania
+    next: t_F63_1
+  - text: Kleptomania
+    code: kleptomania
+    next: t_F63_2
+  - text: Trichotillomania
+    code: trichotillomania
+    next: t_F63_3
+  - text: Other impulse disorders
+    code: other_impulse_disorders
+    next: q_F63_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F63_9
+- id: q_F63_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intermittent explosive disorder
+    code: intermittent_explosive_disorde
+    next: t_F63_81
+  - text: Other impulse disorders
+    code: other_impulse_disorders
+    next: t_F63_89
+- id: t_F63_0
+  type: terminal
+  code: F63.0
+  description: Pathological gambling
+- id: t_F63_1
+  type: terminal
+  code: F63.1
+  description: Pyromania
+- id: t_F63_2
+  type: terminal
+  code: F63.2
+  description: Kleptomania
+- id: t_F63_3
+  type: terminal
+  code: F63.3
+  description: Trichotillomania
+- id: t_F63_81
+  type: terminal
+  code: F63.81
+  description: Intermittent explosive disorder
+- id: t_F63_89
+  type: terminal
+  code: F63.89
+  description: Other impulse disorders
+- id: t_F63_9
+  type: terminal
+  code: F63.9
+  description: Impulse disorder, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B43
+  title: Chromomycosis and pheomycotic abscess
+  description: Guided coding for chromomycosis and pheomycotic abscess
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B43
+nodes:
+- id: q_B43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cutaneous chromomycosis
+    code: cutaneous_chromomycosis
+    next: t_B43_0
+  - text: Pheomycotic brain abscess
+    code: pheomycotic_brain_abscess
+    next: t_B43_1
+  - text: Subcutaneous pheomycotic abscess and cyst
+    code: subcutaneous_pheomycotic_absce
+    next: t_B43_2
+  - text: Other forms of chromomycosis
+    code: other_forms_of_chromomycosis
+    next: t_B43_8
+  - text: Chromomycosis, unspecified
+    code: chromomycosis_unspecified
+    next: t_B43_9
+- id: t_B43_0
+  type: terminal
+  code: B43.0
+  description: Cutaneous chromomycosis
+- id: t_B43_1
+  type: terminal
+  code: B43.1
+  description: Pheomycotic brain abscess
+- id: t_B43_2
+  type: terminal
+  code: B43.2
+  description: Subcutaneous pheomycotic abscess and cyst
+- id: t_B43_8
+  type: terminal
+  code: B43.8
+  description: Other forms of chromomycosis
+- id: t_B43_9
+  type: terminal
+  code: B43.9
+  description: Chromomycosis, unspecified

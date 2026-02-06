@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C60
+  title: Malignant neoplasm of penis
+  description: Guided coding for malignant neoplasm of penis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C60
+nodes:
+- id: q_C60
+  type: question
+  question: 'Select the specific type of malignant neoplasm of penis:'
+  answers:
+  - text: prepuce
+    code: prepuce
+    next: t_C60_0
+  - text: glans penis
+    code: glans_penis
+    next: t_C60_1
+  - text: body of penis
+    code: body_of_penis
+    next: t_C60_2
+  - text: overlapping sites of penis
+    code: overlapping_sites_of_penis
+    next: t_C60_8
+  - text: unspecified
+    code: unspecified
+    next: t_C60_9
+- id: t_C60_0
+  type: terminal
+  code: C60.0
+  description: Malignant neoplasm of prepuce
+- id: t_C60_1
+  type: terminal
+  code: C60.1
+  description: Malignant neoplasm of glans penis
+- id: t_C60_2
+  type: terminal
+  code: C60.2
+  description: Malignant neoplasm of body of penis
+- id: t_C60_8
+  type: terminal
+  code: C60.8
+  description: Malignant neoplasm of overlapping sites of penis
+- id: t_C60_9
+  type: terminal
+  code: C60.9
+  description: Malignant neoplasm of penis, unspecified

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D75
+  title: Other and unspecified diseases of blood and blood-forming organs
+  description: Guided coding for other and unspecified diseases of blood and blood-forming organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D75
+nodes:
+- id: q_D75
+  type: question
+  question: 'Select the specific type of other and unspecified diseases of blood and blood-forming organs:'
+  answers:
+  - text: Familial erythrocytosis
+    code: familial_erythrocytosis
+    next: t_D75_0
+  - text: Secondary polycythemia
+    code: secondary_polycythemia
+    next: t_D75_1
+  - text: specified diseases of blood and blood-forming organs
+    code: specified_diseases_of_blood_an
+    next: q_D75_8
+  - text: Disease of blood and blood-forming organs, unspecified
+    code: disease_of_blood_and_blood_for
+    next: t_D75_9
+  - text: Glucose-6-phosphate dehydrogenase (G6PD) deficiency without anemia
+    code: glucose_6_phosphate_dehydrogen
+    next: t_D75_A
+- id: q_D75_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Non-immune heparin-induced thrombocytopenia
+    code: non_immune_heparin_induced_thr
+    next: t_D75_821
+  - text: Immune-mediated heparin-induced thrombocytopenia
+    code: immune_mediated_heparin_induce
+    next: t_D75_822
+  - text: Other heparin-induced thrombocytopenia syndrome
+    code: other_heparin_induced_thromboc
+    next: t_D75_828
+  - text: Heparin-induced thrombocytopenia, unspecified
+    code: heparin_induced_thrombocytopen
+    next: t_D75_829
+- id: q_D75_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other thrombocytosis
+    code: other_thrombocytosis
+    next: t_D75_838
+  - text: unspecified
+    code: unspecified
+    next: t_D75_839
+- id: q_D75_8
+  type: question
+  question: 'Select the specific type of other specified diseases of blood and blood-forming organs:'
+  answers:
+  - text: Myelofibrosis
+    code: myelofibrosis
+    next: t_D75_81
+  - text: Heparin induced thrombocytopenia (HIT)
+    code: heparin_induced_thrombocytopen
+    next: q_D75_82
+  - text: Thrombocytosis
+    code: thrombocytosis
+    next: q_D75_83
+  - text: platelet-activating anti-PF4 disorders
+    code: platelet_activating_anti_pf4_d
+    next: t_D75_84
+  - text: Other specified diseases of blood and blood-forming organs
+    code: other_specified_diseases_of_bl
+    next: t_D75_89
+- id: t_D75_0
+  type: terminal
+  code: D75.0
+  description: Familial erythrocytosis
+- id: t_D75_1
+  type: terminal
+  code: D75.1
+  description: Secondary polycythemia
+- id: t_D75_81
+  type: terminal
+  code: D75.81
+  description: Myelofibrosis
+- id: t_D75_821
+  type: terminal
+  code: D75.821
+  description: Non-immune heparin-induced thrombocytopenia
+- id: t_D75_822
+  type: terminal
+  code: D75.822
+  description: Immune-mediated heparin-induced thrombocytopenia
+- id: t_D75_828
+  type: terminal
+  code: D75.828
+  description: Other heparin-induced thrombocytopenia syndrome
+- id: t_D75_829
+  type: terminal
+  code: D75.829
+  description: Heparin-induced thrombocytopenia, unspecified
+- id: t_D75_838
+  type: terminal
+  code: D75.838
+  description: Other thrombocytosis
+- id: t_D75_839
+  type: terminal
+  code: D75.839
+  description: Thrombocytosis, unspecified
+- id: t_D75_84
+  type: terminal
+  code: D75.84
+  description: Other platelet-activating anti-PF4 disorders
+- id: t_D75_89
+  type: terminal
+  code: D75.89
+  description: Other specified diseases of blood and blood-forming organs
+- id: t_D75_9
+  type: terminal
+  code: D75.9
+  description: Disease of blood and blood-forming organs, unspecified
+- id: t_D75_A
+  type: terminal
+  code: D75.A
+  description: Glucose-6-phosphate dehydrogenase (G6PD) deficiency without anemia

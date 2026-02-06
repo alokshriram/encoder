@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P80
+  title: Hypothermia of newborn
+  description: Guided coding for hypothermia of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P80
+nodes:
+- id: q_P80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cold injury syndrome
+    code: cold_injury_syndrome
+    next: t_P80_0
+  - text: Other hypothermia of newborn
+    code: other_hypothermia_of_newborn
+    next: t_P80_8
+  - text: unspecified
+    code: unspecified
+    next: t_P80_9
+- id: t_P80_0
+  type: terminal
+  code: P80.0
+  description: Cold injury syndrome
+- id: t_P80_8
+  type: terminal
+  code: P80.8
+  description: Other hypothermia of newborn
+- id: t_P80_9
+  type: terminal
+  code: P80.9
+  description: Hypothermia of newborn, unspecified

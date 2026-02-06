@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J33
+  title: Nasal polyp
+  description: Guided coding for nasal polyp
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J33
+nodes:
+- id: q_J33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Polyp of nasal cavity
+    code: polyp_of_nasal_cavity
+    next: t_J33_0
+  - text: Polypoid sinus degeneration
+    code: polypoid_sinus_degeneration
+    next: t_J33_1
+  - text: Other polyp of sinus
+    code: other_polyp_of_sinus
+    next: t_J33_8
+  - text: unspecified
+    code: unspecified
+    next: t_J33_9
+- id: t_J33_0
+  type: terminal
+  code: J33.0
+  description: Polyp of nasal cavity
+- id: t_J33_1
+  type: terminal
+  code: J33.1
+  description: Polypoid sinus degeneration
+- id: t_J33_8
+  type: terminal
+  code: J33.8
+  description: Other polyp of sinus
+- id: t_J33_9
+  type: terminal
+  code: J33.9
+  description: Nasal polyp, unspecified

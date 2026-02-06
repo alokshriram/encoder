@@ -1,0 +1,1821 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M87
+  title: Osteonecrosis
+  description: Guided coding for osteonecrosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M87
+nodes:
+- id: q_M87
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Idiopathic aseptic necrosis of bone
+    code: idiopathic_aseptic_necrosis_of
+    next: q_M87_0
+  - text: due to drugs
+    code: due_to_drugs
+    next: q_M87_1
+  - text: due to previous trauma
+    code: due_to_previous_trauma
+    next: q_M87_2
+  - text: Other secondary osteonecrosis
+    code: other_secondary_osteonecrosis
+    next: q_M87_3
+  - text: Other osteonecrosis
+    code: other_osteonecrosis
+    next: q_M87_8
+  - text: unspecified
+    code: unspecified
+    next: t_M87_9
+- id: q_M87_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M87_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M87_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M87_019
+- id: q_M87_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right humerus
+    code: right_humerus
+    next: t_M87_021
+  - text: left humerus
+    code: left_humerus
+    next: t_M87_022
+  - text: unspecified humerus
+    code: unspecified_humerus
+    next: t_M87_029
+- id: q_M87_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right radius
+    code: right_radius
+    next: t_M87_031
+  - text: left radius
+    code: left_radius
+    next: t_M87_032
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_M87_033
+  - text: right ulna
+    code: right_ulna
+    next: t_M87_034
+  - text: left ulna
+    code: left_ulna
+    next: t_M87_035
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_M87_036
+  - text: right carpus
+    code: right_carpus
+    next: t_M87_037
+  - text: left carpus
+    code: left_carpus
+    next: t_M87_038
+  - text: unspecified carpus
+    code: unspecified_carpus
+    next: t_M87_039
+- id: q_M87_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M87_041
+  - text: left hand
+    code: left_hand
+    next: t_M87_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M87_043
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M87_044
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M87_045
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M87_046
+- id: q_M87_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Idiopathic aseptic necrosis of pelvis
+    code: idiopathic_aseptic_necrosis_of
+    next: t_M87_050
+  - text: right femur
+    code: right_femur
+    next: t_M87_051
+  - text: left femur
+    code: left_femur
+    next: t_M87_052
+  - text: unspecified femur
+    code: unspecified_femur
+    next: t_M87_059
+- id: q_M87_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibia
+    code: right_tibia
+    next: t_M87_061
+  - text: left tibia
+    code: left_tibia
+    next: t_M87_062
+  - text: unspecified tibia
+    code: unspecified_tibia
+    next: t_M87_063
+  - text: right fibula
+    code: right_fibula
+    next: t_M87_064
+  - text: left fibula
+    code: left_fibula
+    next: t_M87_065
+  - text: unspecified fibula
+    code: unspecified_fibula
+    next: t_M87_066
+- id: q_M87_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M87_071
+  - text: left ankle
+    code: left_ankle
+    next: t_M87_072
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M87_073
+  - text: right foot
+    code: right_foot
+    next: t_M87_074
+  - text: left foot
+    code: left_foot
+    next: t_M87_075
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M87_076
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M87_077
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M87_078
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M87_079
+- id: q_M87_0
+  type: question
+  question: 'Select the specific type of idiopathic aseptic necrosis of bone:'
+  answers:
+  - text: unspecified bone
+    code: unspecified_bone
+    next: t_M87_00
+  - text: shoulder
+    code: shoulder
+    next: q_M87_01
+  - text: humerus
+    code: humerus
+    next: q_M87_02
+  - text: radius, ulna and carpus
+    code: radius_ulna_and_carpus
+    next: q_M87_03
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M87_04
+  - text: pelvis and femur
+    code: pelvis_and_femur
+    next: q_M87_05
+  - text: tibia and fibula
+    code: tibia_and_fibula
+    next: q_M87_06
+  - text: ankle, foot and toes
+    code: ankle_foot_and_toes
+    next: q_M87_07
+  - text: other site
+    code: other_site
+    next: t_M87_08
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M87_09
+- id: q_M87_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M87_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M87_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M87_119
+- id: q_M87_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right humerus
+    code: right_humerus
+    next: t_M87_121
+  - text: left humerus
+    code: left_humerus
+    next: t_M87_122
+  - text: unspecified humerus
+    code: unspecified_humerus
+    next: t_M87_129
+- id: q_M87_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right radius
+    code: right_radius
+    next: t_M87_131
+  - text: left radius
+    code: left_radius
+    next: t_M87_132
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_M87_133
+  - text: right ulna
+    code: right_ulna
+    next: t_M87_134
+  - text: left ulna
+    code: left_ulna
+    next: t_M87_135
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_M87_136
+  - text: right carpus
+    code: right_carpus
+    next: t_M87_137
+  - text: left carpus
+    code: left_carpus
+    next: t_M87_138
+  - text: unspecified carpus
+    code: unspecified_carpus
+    next: t_M87_139
+- id: q_M87_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M87_141
+  - text: left hand
+    code: left_hand
+    next: t_M87_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M87_143
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M87_144
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M87_145
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M87_146
+- id: q_M87_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Osteonecrosis due to drugs, pelvis
+    code: osteonecrosis_due_to_drugs_pel
+    next: t_M87_150
+  - text: right femur
+    code: right_femur
+    next: t_M87_151
+  - text: left femur
+    code: left_femur
+    next: t_M87_152
+  - text: unspecified femur
+    code: unspecified_femur
+    next: t_M87_159
+- id: q_M87_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibia
+    code: right_tibia
+    next: t_M87_161
+  - text: left tibia
+    code: left_tibia
+    next: t_M87_162
+  - text: unspecified tibia
+    code: unspecified_tibia
+    next: t_M87_163
+  - text: right fibula
+    code: right_fibula
+    next: t_M87_164
+  - text: left fibula
+    code: left_fibula
+    next: t_M87_165
+  - text: unspecified fibula
+    code: unspecified_fibula
+    next: t_M87_166
+- id: q_M87_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M87_171
+  - text: left ankle
+    code: left_ankle
+    next: t_M87_172
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M87_173
+  - text: right foot
+    code: right_foot
+    next: t_M87_174
+  - text: left foot
+    code: left_foot
+    next: t_M87_175
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M87_176
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M87_177
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M87_178
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M87_179
+- id: q_M87_18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: jaw
+    code: jaw
+    next: t_M87_180
+  - text: Osteonecrosis due to drugs, other site
+    code: osteonecrosis_due_to_drugs_oth
+    next: t_M87_188
+- id: q_M87_1
+  type: question
+  question: 'Select the specific type of osteonecrosis due to drugs:'
+  answers:
+  - text: unspecified bone
+    code: unspecified_bone
+    next: t_M87_10
+  - text: shoulder
+    code: shoulder
+    next: q_M87_11
+  - text: humerus
+    code: humerus
+    next: q_M87_12
+  - text: of radius, ulna and carpus
+    code: of_radius_ulna_and_carpus
+    next: q_M87_13
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M87_14
+  - text: pelvis and femur
+    code: pelvis_and_femur
+    next: q_M87_15
+  - text: tibia and fibula
+    code: tibia_and_fibula
+    next: q_M87_16
+  - text: ankle, foot and toes
+    code: ankle_foot_and_toes
+    next: q_M87_17
+  - text: other site
+    code: other_site
+    next: q_M87_18
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M87_19
+- id: q_M87_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M87_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M87_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M87_219
+- id: q_M87_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right humerus
+    code: right_humerus
+    next: t_M87_221
+  - text: left humerus
+    code: left_humerus
+    next: t_M87_222
+  - text: unspecified humerus
+    code: unspecified_humerus
+    next: t_M87_229
+- id: q_M87_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right radius
+    code: right_radius
+    next: t_M87_231
+  - text: left radius
+    code: left_radius
+    next: t_M87_232
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_M87_233
+  - text: right ulna
+    code: right_ulna
+    next: t_M87_234
+  - text: left ulna
+    code: left_ulna
+    next: t_M87_235
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_M87_236
+  - text: right carpus
+    code: right_carpus
+    next: t_M87_237
+  - text: left carpus
+    code: left_carpus
+    next: t_M87_238
+  - text: unspecified carpus
+    code: unspecified_carpus
+    next: t_M87_239
+- id: q_M87_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M87_241
+  - text: left hand
+    code: left_hand
+    next: t_M87_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M87_243
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M87_244
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M87_245
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M87_246
+- id: q_M87_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Osteonecrosis due to previous trauma, pelvis
+    code: osteonecrosis_due_to_previous_
+    next: t_M87_250
+  - text: right femur
+    code: right_femur
+    next: t_M87_251
+  - text: left femur
+    code: left_femur
+    next: t_M87_252
+  - text: unspecified femur
+    code: unspecified_femur
+    next: t_M87_256
+- id: q_M87_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibia
+    code: right_tibia
+    next: t_M87_261
+  - text: left tibia
+    code: left_tibia
+    next: t_M87_262
+  - text: unspecified tibia
+    code: unspecified_tibia
+    next: t_M87_263
+  - text: right fibula
+    code: right_fibula
+    next: t_M87_264
+  - text: left fibula
+    code: left_fibula
+    next: t_M87_265
+  - text: unspecified fibula
+    code: unspecified_fibula
+    next: t_M87_266
+- id: q_M87_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M87_271
+  - text: left ankle
+    code: left_ankle
+    next: t_M87_272
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M87_273
+  - text: right foot
+    code: right_foot
+    next: t_M87_274
+  - text: left foot
+    code: left_foot
+    next: t_M87_275
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M87_276
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M87_277
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M87_278
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M87_279
+- id: q_M87_2
+  type: question
+  question: 'Select the specific type of osteonecrosis due to previous trauma:'
+  answers:
+  - text: unspecified bone
+    code: unspecified_bone
+    next: t_M87_20
+  - text: shoulder
+    code: shoulder
+    next: q_M87_21
+  - text: humerus
+    code: humerus
+    next: q_M87_22
+  - text: of radius, ulna and carpus
+    code: of_radius_ulna_and_carpus
+    next: q_M87_23
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M87_24
+  - text: pelvis and femur
+    code: pelvis_and_femur
+    next: q_M87_25
+  - text: tibia and fibula
+    code: tibia_and_fibula
+    next: q_M87_26
+  - text: ankle, foot and toes
+    code: ankle_foot_and_toes
+    next: q_M87_27
+  - text: other site
+    code: other_site
+    next: t_M87_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M87_29
+- id: q_M87_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M87_311
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M87_312
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M87_319
+- id: q_M87_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right humerus
+    code: right_humerus
+    next: t_M87_321
+  - text: left humerus
+    code: left_humerus
+    next: t_M87_322
+  - text: unspecified humerus
+    code: unspecified_humerus
+    next: t_M87_329
+- id: q_M87_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right radius
+    code: right_radius
+    next: t_M87_331
+  - text: left radius
+    code: left_radius
+    next: t_M87_332
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_M87_333
+  - text: right ulna
+    code: right_ulna
+    next: t_M87_334
+  - text: left ulna
+    code: left_ulna
+    next: t_M87_335
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_M87_336
+  - text: right carpus
+    code: right_carpus
+    next: t_M87_337
+  - text: left carpus
+    code: left_carpus
+    next: t_M87_338
+  - text: unspecified carpus
+    code: unspecified_carpus
+    next: t_M87_339
+- id: q_M87_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M87_341
+  - text: left hand
+    code: left_hand
+    next: t_M87_342
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M87_343
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M87_344
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M87_345
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M87_346
+- id: q_M87_35
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other secondary osteonecrosis, pelvis
+    code: other_secondary_osteonecrosis_
+    next: t_M87_350
+  - text: right femur
+    code: right_femur
+    next: t_M87_351
+  - text: left femur
+    code: left_femur
+    next: t_M87_352
+  - text: unspecified femur
+    code: unspecified_femur
+    next: t_M87_353
+- id: q_M87_36
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibia
+    code: right_tibia
+    next: t_M87_361
+  - text: left tibia
+    code: left_tibia
+    next: t_M87_362
+  - text: unspecified tibia
+    code: unspecified_tibia
+    next: t_M87_363
+  - text: right fibula
+    code: right_fibula
+    next: t_M87_364
+  - text: left fibula
+    code: left_fibula
+    next: t_M87_365
+  - text: unspecified fibula
+    code: unspecified_fibula
+    next: t_M87_366
+- id: q_M87_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M87_371
+  - text: left ankle
+    code: left_ankle
+    next: t_M87_372
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M87_373
+  - text: right foot
+    code: right_foot
+    next: t_M87_374
+  - text: left foot
+    code: left_foot
+    next: t_M87_375
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M87_376
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M87_377
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M87_378
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M87_379
+- id: q_M87_3
+  type: question
+  question: 'Select the specific type of other secondary osteonecrosis:'
+  answers:
+  - text: unspecified bone
+    code: unspecified_bone
+    next: t_M87_30
+  - text: shoulder
+    code: shoulder
+    next: q_M87_31
+  - text: humerus
+    code: humerus
+    next: q_M87_32
+  - text: of radius, ulna and carpus
+    code: of_radius_ulna_and_carpus
+    next: q_M87_33
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M87_34
+  - text: pelvis and femur
+    code: pelvis_and_femur
+    next: q_M87_35
+  - text: tibia and fibula
+    code: tibia_and_fibula
+    next: q_M87_36
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M87_37
+  - text: other site
+    code: other_site
+    next: t_M87_38
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M87_39
+- id: q_M87_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M87_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M87_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M87_819
+- id: q_M87_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right humerus
+    code: right_humerus
+    next: t_M87_821
+  - text: left humerus
+    code: left_humerus
+    next: t_M87_822
+  - text: unspecified humerus
+    code: unspecified_humerus
+    next: t_M87_829
+- id: q_M87_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right radius
+    code: right_radius
+    next: t_M87_831
+  - text: left radius
+    code: left_radius
+    next: t_M87_832
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_M87_833
+  - text: right ulna
+    code: right_ulna
+    next: t_M87_834
+  - text: left ulna
+    code: left_ulna
+    next: t_M87_835
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_M87_836
+  - text: right carpus
+    code: right_carpus
+    next: t_M87_837
+  - text: left carpus
+    code: left_carpus
+    next: t_M87_838
+  - text: unspecified carpus
+    code: unspecified_carpus
+    next: t_M87_839
+- id: q_M87_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M87_841
+  - text: left hand
+    code: left_hand
+    next: t_M87_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M87_843
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M87_844
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M87_845
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M87_849
+- id: q_M87_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other osteonecrosis, pelvis
+    code: other_osteonecrosis_pelvis
+    next: t_M87_850
+  - text: right femur
+    code: right_femur
+    next: t_M87_851
+  - text: left femur
+    code: left_femur
+    next: t_M87_852
+  - text: unspecified femur
+    code: unspecified_femur
+    next: t_M87_859
+- id: q_M87_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibia
+    code: right_tibia
+    next: t_M87_861
+  - text: left tibia
+    code: left_tibia
+    next: t_M87_862
+  - text: unspecified tibia
+    code: unspecified_tibia
+    next: t_M87_863
+  - text: right fibula
+    code: right_fibula
+    next: t_M87_864
+  - text: left fibula
+    code: left_fibula
+    next: t_M87_865
+  - text: unspecified fibula
+    code: unspecified_fibula
+    next: t_M87_869
+- id: q_M87_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M87_871
+  - text: left ankle
+    code: left_ankle
+    next: t_M87_872
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M87_873
+  - text: right foot
+    code: right_foot
+    next: t_M87_874
+  - text: left foot
+    code: left_foot
+    next: t_M87_875
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M87_876
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M87_877
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M87_878
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M87_879
+- id: q_M87_8
+  type: question
+  question: 'Select the specific type of other osteonecrosis:'
+  answers:
+  - text: unspecified bone
+    code: unspecified_bone
+    next: t_M87_80
+  - text: shoulder
+    code: shoulder
+    next: q_M87_81
+  - text: humerus
+    code: humerus
+    next: q_M87_82
+  - text: of radius, ulna and carpus
+    code: of_radius_ulna_and_carpus
+    next: q_M87_83
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M87_84
+  - text: pelvis and femur
+    code: pelvis_and_femur
+    next: q_M87_85
+  - text: tibia and fibula
+    code: tibia_and_fibula
+    next: q_M87_86
+  - text: ankle, foot and toes
+    code: ankle_foot_and_toes
+    next: q_M87_87
+  - text: other site
+    code: other_site
+    next: t_M87_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M87_89
+- id: t_M87_00
+  type: terminal
+  code: M87.00
+  description: Idiopathic aseptic necrosis of unspecified bone
+- id: t_M87_011
+  type: terminal
+  code: M87.011
+  description: Idiopathic aseptic necrosis of right shoulder
+- id: t_M87_012
+  type: terminal
+  code: M87.012
+  description: Idiopathic aseptic necrosis of left shoulder
+- id: t_M87_019
+  type: terminal
+  code: M87.019
+  description: Idiopathic aseptic necrosis of unspecified shoulder
+- id: t_M87_021
+  type: terminal
+  code: M87.021
+  description: Idiopathic aseptic necrosis of right humerus
+- id: t_M87_022
+  type: terminal
+  code: M87.022
+  description: Idiopathic aseptic necrosis of left humerus
+- id: t_M87_029
+  type: terminal
+  code: M87.029
+  description: Idiopathic aseptic necrosis of unspecified humerus
+- id: t_M87_031
+  type: terminal
+  code: M87.031
+  description: Idiopathic aseptic necrosis of right radius
+- id: t_M87_032
+  type: terminal
+  code: M87.032
+  description: Idiopathic aseptic necrosis of left radius
+- id: t_M87_033
+  type: terminal
+  code: M87.033
+  description: Idiopathic aseptic necrosis of unspecified radius
+- id: t_M87_034
+  type: terminal
+  code: M87.034
+  description: Idiopathic aseptic necrosis of right ulna
+- id: t_M87_035
+  type: terminal
+  code: M87.035
+  description: Idiopathic aseptic necrosis of left ulna
+- id: t_M87_036
+  type: terminal
+  code: M87.036
+  description: Idiopathic aseptic necrosis of unspecified ulna
+- id: t_M87_037
+  type: terminal
+  code: M87.037
+  description: Idiopathic aseptic necrosis of right carpus
+- id: t_M87_038
+  type: terminal
+  code: M87.038
+  description: Idiopathic aseptic necrosis of left carpus
+- id: t_M87_039
+  type: terminal
+  code: M87.039
+  description: Idiopathic aseptic necrosis of unspecified carpus
+- id: t_M87_041
+  type: terminal
+  code: M87.041
+  description: Idiopathic aseptic necrosis of right hand
+- id: t_M87_042
+  type: terminal
+  code: M87.042
+  description: Idiopathic aseptic necrosis of left hand
+- id: t_M87_043
+  type: terminal
+  code: M87.043
+  description: Idiopathic aseptic necrosis of unspecified hand
+- id: t_M87_044
+  type: terminal
+  code: M87.044
+  description: Idiopathic aseptic necrosis of right finger(s)
+- id: t_M87_045
+  type: terminal
+  code: M87.045
+  description: Idiopathic aseptic necrosis of left finger(s)
+- id: t_M87_046
+  type: terminal
+  code: M87.046
+  description: Idiopathic aseptic necrosis of unspecified finger(s)
+- id: t_M87_050
+  type: terminal
+  code: M87.050
+  description: Idiopathic aseptic necrosis of pelvis
+- id: t_M87_051
+  type: terminal
+  code: M87.051
+  description: Idiopathic aseptic necrosis of right femur
+- id: t_M87_052
+  type: terminal
+  code: M87.052
+  description: Idiopathic aseptic necrosis of left femur
+- id: t_M87_059
+  type: terminal
+  code: M87.059
+  description: Idiopathic aseptic necrosis of unspecified femur
+- id: t_M87_061
+  type: terminal
+  code: M87.061
+  description: Idiopathic aseptic necrosis of right tibia
+- id: t_M87_062
+  type: terminal
+  code: M87.062
+  description: Idiopathic aseptic necrosis of left tibia
+- id: t_M87_063
+  type: terminal
+  code: M87.063
+  description: Idiopathic aseptic necrosis of unspecified tibia
+- id: t_M87_064
+  type: terminal
+  code: M87.064
+  description: Idiopathic aseptic necrosis of right fibula
+- id: t_M87_065
+  type: terminal
+  code: M87.065
+  description: Idiopathic aseptic necrosis of left fibula
+- id: t_M87_066
+  type: terminal
+  code: M87.066
+  description: Idiopathic aseptic necrosis of unspecified fibula
+- id: t_M87_071
+  type: terminal
+  code: M87.071
+  description: Idiopathic aseptic necrosis of right ankle
+- id: t_M87_072
+  type: terminal
+  code: M87.072
+  description: Idiopathic aseptic necrosis of left ankle
+- id: t_M87_073
+  type: terminal
+  code: M87.073
+  description: Idiopathic aseptic necrosis of unspecified ankle
+- id: t_M87_074
+  type: terminal
+  code: M87.074
+  description: Idiopathic aseptic necrosis of right foot
+- id: t_M87_075
+  type: terminal
+  code: M87.075
+  description: Idiopathic aseptic necrosis of left foot
+- id: t_M87_076
+  type: terminal
+  code: M87.076
+  description: Idiopathic aseptic necrosis of unspecified foot
+- id: t_M87_077
+  type: terminal
+  code: M87.077
+  description: Idiopathic aseptic necrosis of right toe(s)
+- id: t_M87_078
+  type: terminal
+  code: M87.078
+  description: Idiopathic aseptic necrosis of left toe(s)
+- id: t_M87_079
+  type: terminal
+  code: M87.079
+  description: Idiopathic aseptic necrosis of unspecified toe(s)
+- id: t_M87_08
+  type: terminal
+  code: M87.08
+  description: Idiopathic aseptic necrosis of bone, other site
+- id: t_M87_09
+  type: terminal
+  code: M87.09
+  description: Idiopathic aseptic necrosis of bone, multiple sites
+- id: t_M87_10
+  type: terminal
+  code: M87.10
+  description: Osteonecrosis due to drugs, unspecified bone
+- id: t_M87_111
+  type: terminal
+  code: M87.111
+  description: Osteonecrosis due to drugs, right shoulder
+- id: t_M87_112
+  type: terminal
+  code: M87.112
+  description: Osteonecrosis due to drugs, left shoulder
+- id: t_M87_119
+  type: terminal
+  code: M87.119
+  description: Osteonecrosis due to drugs, unspecified shoulder
+- id: t_M87_121
+  type: terminal
+  code: M87.121
+  description: Osteonecrosis due to drugs, right humerus
+- id: t_M87_122
+  type: terminal
+  code: M87.122
+  description: Osteonecrosis due to drugs, left humerus
+- id: t_M87_129
+  type: terminal
+  code: M87.129
+  description: Osteonecrosis due to drugs, unspecified humerus
+- id: t_M87_131
+  type: terminal
+  code: M87.131
+  description: Osteonecrosis due to drugs of right radius
+- id: t_M87_132
+  type: terminal
+  code: M87.132
+  description: Osteonecrosis due to drugs of left radius
+- id: t_M87_133
+  type: terminal
+  code: M87.133
+  description: Osteonecrosis due to drugs of unspecified radius
+- id: t_M87_134
+  type: terminal
+  code: M87.134
+  description: Osteonecrosis due to drugs of right ulna
+- id: t_M87_135
+  type: terminal
+  code: M87.135
+  description: Osteonecrosis due to drugs of left ulna
+- id: t_M87_136
+  type: terminal
+  code: M87.136
+  description: Osteonecrosis due to drugs of unspecified ulna
+- id: t_M87_137
+  type: terminal
+  code: M87.137
+  description: Osteonecrosis due to drugs of right carpus
+- id: t_M87_138
+  type: terminal
+  code: M87.138
+  description: Osteonecrosis due to drugs of left carpus
+- id: t_M87_139
+  type: terminal
+  code: M87.139
+  description: Osteonecrosis due to drugs of unspecified carpus
+- id: t_M87_141
+  type: terminal
+  code: M87.141
+  description: Osteonecrosis due to drugs, right hand
+- id: t_M87_142
+  type: terminal
+  code: M87.142
+  description: Osteonecrosis due to drugs, left hand
+- id: t_M87_143
+  type: terminal
+  code: M87.143
+  description: Osteonecrosis due to drugs, unspecified hand
+- id: t_M87_144
+  type: terminal
+  code: M87.144
+  description: Osteonecrosis due to drugs, right finger(s)
+- id: t_M87_145
+  type: terminal
+  code: M87.145
+  description: Osteonecrosis due to drugs, left finger(s)
+- id: t_M87_146
+  type: terminal
+  code: M87.146
+  description: Osteonecrosis due to drugs, unspecified finger(s)
+- id: t_M87_150
+  type: terminal
+  code: M87.150
+  description: Osteonecrosis due to drugs, pelvis
+- id: t_M87_151
+  type: terminal
+  code: M87.151
+  description: Osteonecrosis due to drugs, right femur
+- id: t_M87_152
+  type: terminal
+  code: M87.152
+  description: Osteonecrosis due to drugs, left femur
+- id: t_M87_159
+  type: terminal
+  code: M87.159
+  description: Osteonecrosis due to drugs, unspecified femur
+- id: t_M87_161
+  type: terminal
+  code: M87.161
+  description: Osteonecrosis due to drugs, right tibia
+- id: t_M87_162
+  type: terminal
+  code: M87.162
+  description: Osteonecrosis due to drugs, left tibia
+- id: t_M87_163
+  type: terminal
+  code: M87.163
+  description: Osteonecrosis due to drugs, unspecified tibia
+- id: t_M87_164
+  type: terminal
+  code: M87.164
+  description: Osteonecrosis due to drugs, right fibula
+- id: t_M87_165
+  type: terminal
+  code: M87.165
+  description: Osteonecrosis due to drugs, left fibula
+- id: t_M87_166
+  type: terminal
+  code: M87.166
+  description: Osteonecrosis due to drugs, unspecified fibula
+- id: t_M87_171
+  type: terminal
+  code: M87.171
+  description: Osteonecrosis due to drugs, right ankle
+- id: t_M87_172
+  type: terminal
+  code: M87.172
+  description: Osteonecrosis due to drugs, left ankle
+- id: t_M87_173
+  type: terminal
+  code: M87.173
+  description: Osteonecrosis due to drugs, unspecified ankle
+- id: t_M87_174
+  type: terminal
+  code: M87.174
+  description: Osteonecrosis due to drugs, right foot
+- id: t_M87_175
+  type: terminal
+  code: M87.175
+  description: Osteonecrosis due to drugs, left foot
+- id: t_M87_176
+  type: terminal
+  code: M87.176
+  description: Osteonecrosis due to drugs, unspecified foot
+- id: t_M87_177
+  type: terminal
+  code: M87.177
+  description: Osteonecrosis due to drugs, right toe(s)
+- id: t_M87_178
+  type: terminal
+  code: M87.178
+  description: Osteonecrosis due to drugs, left toe(s)
+- id: t_M87_179
+  type: terminal
+  code: M87.179
+  description: Osteonecrosis due to drugs, unspecified toe(s)
+- id: t_M87_180
+  type: terminal
+  code: M87.180
+  description: Osteonecrosis due to drugs, jaw
+- id: t_M87_188
+  type: terminal
+  code: M87.188
+  description: Osteonecrosis due to drugs, other site
+- id: t_M87_19
+  type: terminal
+  code: M87.19
+  description: Osteonecrosis due to drugs, multiple sites
+- id: t_M87_20
+  type: terminal
+  code: M87.20
+  description: Osteonecrosis due to previous trauma, unspecified bone
+- id: t_M87_211
+  type: terminal
+  code: M87.211
+  description: Osteonecrosis due to previous trauma, right shoulder
+- id: t_M87_212
+  type: terminal
+  code: M87.212
+  description: Osteonecrosis due to previous trauma, left shoulder
+- id: t_M87_219
+  type: terminal
+  code: M87.219
+  description: Osteonecrosis due to previous trauma, unspecified shoulder
+- id: t_M87_221
+  type: terminal
+  code: M87.221
+  description: Osteonecrosis due to previous trauma, right humerus
+- id: t_M87_222
+  type: terminal
+  code: M87.222
+  description: Osteonecrosis due to previous trauma, left humerus
+- id: t_M87_229
+  type: terminal
+  code: M87.229
+  description: Osteonecrosis due to previous trauma, unspecified humerus
+- id: t_M87_231
+  type: terminal
+  code: M87.231
+  description: Osteonecrosis due to previous trauma of right radius
+- id: t_M87_232
+  type: terminal
+  code: M87.232
+  description: Osteonecrosis due to previous trauma of left radius
+- id: t_M87_233
+  type: terminal
+  code: M87.233
+  description: Osteonecrosis due to previous trauma of unspecified radius
+- id: t_M87_234
+  type: terminal
+  code: M87.234
+  description: Osteonecrosis due to previous trauma of right ulna
+- id: t_M87_235
+  type: terminal
+  code: M87.235
+  description: Osteonecrosis due to previous trauma of left ulna
+- id: t_M87_236
+  type: terminal
+  code: M87.236
+  description: Osteonecrosis due to previous trauma of unspecified ulna
+- id: t_M87_237
+  type: terminal
+  code: M87.237
+  description: Osteonecrosis due to previous trauma of right carpus
+- id: t_M87_238
+  type: terminal
+  code: M87.238
+  description: Osteonecrosis due to previous trauma of left carpus
+- id: t_M87_239
+  type: terminal
+  code: M87.239
+  description: Osteonecrosis due to previous trauma of unspecified carpus
+- id: t_M87_241
+  type: terminal
+  code: M87.241
+  description: Osteonecrosis due to previous trauma, right hand
+- id: t_M87_242
+  type: terminal
+  code: M87.242
+  description: Osteonecrosis due to previous trauma, left hand
+- id: t_M87_243
+  type: terminal
+  code: M87.243
+  description: Osteonecrosis due to previous trauma, unspecified hand
+- id: t_M87_244
+  type: terminal
+  code: M87.244
+  description: Osteonecrosis due to previous trauma, right finger(s)
+- id: t_M87_245
+  type: terminal
+  code: M87.245
+  description: Osteonecrosis due to previous trauma, left finger(s)
+- id: t_M87_246
+  type: terminal
+  code: M87.246
+  description: Osteonecrosis due to previous trauma, unspecified finger(s)
+- id: t_M87_250
+  type: terminal
+  code: M87.250
+  description: Osteonecrosis due to previous trauma, pelvis
+- id: t_M87_251
+  type: terminal
+  code: M87.251
+  description: Osteonecrosis due to previous trauma, right femur
+- id: t_M87_252
+  type: terminal
+  code: M87.252
+  description: Osteonecrosis due to previous trauma, left femur
+- id: t_M87_256
+  type: terminal
+  code: M87.256
+  description: Osteonecrosis due to previous trauma, unspecified femur
+- id: t_M87_261
+  type: terminal
+  code: M87.261
+  description: Osteonecrosis due to previous trauma, right tibia
+- id: t_M87_262
+  type: terminal
+  code: M87.262
+  description: Osteonecrosis due to previous trauma, left tibia
+- id: t_M87_263
+  type: terminal
+  code: M87.263
+  description: Osteonecrosis due to previous trauma, unspecified tibia
+- id: t_M87_264
+  type: terminal
+  code: M87.264
+  description: Osteonecrosis due to previous trauma, right fibula
+- id: t_M87_265
+  type: terminal
+  code: M87.265
+  description: Osteonecrosis due to previous trauma, left fibula
+- id: t_M87_266
+  type: terminal
+  code: M87.266
+  description: Osteonecrosis due to previous trauma, unspecified fibula
+- id: t_M87_271
+  type: terminal
+  code: M87.271
+  description: Osteonecrosis due to previous trauma, right ankle
+- id: t_M87_272
+  type: terminal
+  code: M87.272
+  description: Osteonecrosis due to previous trauma, left ankle
+- id: t_M87_273
+  type: terminal
+  code: M87.273
+  description: Osteonecrosis due to previous trauma, unspecified ankle
+- id: t_M87_274
+  type: terminal
+  code: M87.274
+  description: Osteonecrosis due to previous trauma, right foot
+- id: t_M87_275
+  type: terminal
+  code: M87.275
+  description: Osteonecrosis due to previous trauma, left foot
+- id: t_M87_276
+  type: terminal
+  code: M87.276
+  description: Osteonecrosis due to previous trauma, unspecified foot
+- id: t_M87_277
+  type: terminal
+  code: M87.277
+  description: Osteonecrosis due to previous trauma, right toe(s)
+- id: t_M87_278
+  type: terminal
+  code: M87.278
+  description: Osteonecrosis due to previous trauma, left toe(s)
+- id: t_M87_279
+  type: terminal
+  code: M87.279
+  description: Osteonecrosis due to previous trauma, unspecified toe(s)
+- id: t_M87_28
+  type: terminal
+  code: M87.28
+  description: Osteonecrosis due to previous trauma, other site
+- id: t_M87_29
+  type: terminal
+  code: M87.29
+  description: Osteonecrosis due to previous trauma, multiple sites
+- id: t_M87_30
+  type: terminal
+  code: M87.30
+  description: Other secondary osteonecrosis, unspecified bone
+- id: t_M87_311
+  type: terminal
+  code: M87.311
+  description: Other secondary osteonecrosis, right shoulder
+- id: t_M87_312
+  type: terminal
+  code: M87.312
+  description: Other secondary osteonecrosis, left shoulder
+- id: t_M87_319
+  type: terminal
+  code: M87.319
+  description: Other secondary osteonecrosis, unspecified shoulder
+- id: t_M87_321
+  type: terminal
+  code: M87.321
+  description: Other secondary osteonecrosis, right humerus
+- id: t_M87_322
+  type: terminal
+  code: M87.322
+  description: Other secondary osteonecrosis, left humerus
+- id: t_M87_329
+  type: terminal
+  code: M87.329
+  description: Other secondary osteonecrosis, unspecified humerus
+- id: t_M87_331
+  type: terminal
+  code: M87.331
+  description: Other secondary osteonecrosis of right radius
+- id: t_M87_332
+  type: terminal
+  code: M87.332
+  description: Other secondary osteonecrosis of left radius
+- id: t_M87_333
+  type: terminal
+  code: M87.333
+  description: Other secondary osteonecrosis of unspecified radius
+- id: t_M87_334
+  type: terminal
+  code: M87.334
+  description: Other secondary osteonecrosis of right ulna
+- id: t_M87_335
+  type: terminal
+  code: M87.335
+  description: Other secondary osteonecrosis of left ulna
+- id: t_M87_336
+  type: terminal
+  code: M87.336
+  description: Other secondary osteonecrosis of unspecified ulna
+- id: t_M87_337
+  type: terminal
+  code: M87.337
+  description: Other secondary osteonecrosis of right carpus
+- id: t_M87_338
+  type: terminal
+  code: M87.338
+  description: Other secondary osteonecrosis of left carpus
+- id: t_M87_339
+  type: terminal
+  code: M87.339
+  description: Other secondary osteonecrosis of unspecified carpus
+- id: t_M87_341
+  type: terminal
+  code: M87.341
+  description: Other secondary osteonecrosis, right hand
+- id: t_M87_342
+  type: terminal
+  code: M87.342
+  description: Other secondary osteonecrosis, left hand
+- id: t_M87_343
+  type: terminal
+  code: M87.343
+  description: Other secondary osteonecrosis, unspecified hand
+- id: t_M87_344
+  type: terminal
+  code: M87.344
+  description: Other secondary osteonecrosis, right finger(s)
+- id: t_M87_345
+  type: terminal
+  code: M87.345
+  description: Other secondary osteonecrosis, left finger(s)
+- id: t_M87_346
+  type: terminal
+  code: M87.346
+  description: Other secondary osteonecrosis, unspecified finger(s)
+- id: t_M87_350
+  type: terminal
+  code: M87.350
+  description: Other secondary osteonecrosis, pelvis
+- id: t_M87_351
+  type: terminal
+  code: M87.351
+  description: Other secondary osteonecrosis, right femur
+- id: t_M87_352
+  type: terminal
+  code: M87.352
+  description: Other secondary osteonecrosis, left femur
+- id: t_M87_353
+  type: terminal
+  code: M87.353
+  description: Other secondary osteonecrosis, unspecified femur
+- id: t_M87_361
+  type: terminal
+  code: M87.361
+  description: Other secondary osteonecrosis, right tibia
+- id: t_M87_362
+  type: terminal
+  code: M87.362
+  description: Other secondary osteonecrosis, left tibia
+- id: t_M87_363
+  type: terminal
+  code: M87.363
+  description: Other secondary osteonecrosis, unspecified tibia
+- id: t_M87_364
+  type: terminal
+  code: M87.364
+  description: Other secondary osteonecrosis, right fibula
+- id: t_M87_365
+  type: terminal
+  code: M87.365
+  description: Other secondary osteonecrosis, left fibula
+- id: t_M87_366
+  type: terminal
+  code: M87.366
+  description: Other secondary osteonecrosis, unspecified fibula
+- id: t_M87_371
+  type: terminal
+  code: M87.371
+  description: Other secondary osteonecrosis, right ankle
+- id: t_M87_372
+  type: terminal
+  code: M87.372
+  description: Other secondary osteonecrosis, left ankle
+- id: t_M87_373
+  type: terminal
+  code: M87.373
+  description: Other secondary osteonecrosis, unspecified ankle
+- id: t_M87_374
+  type: terminal
+  code: M87.374
+  description: Other secondary osteonecrosis, right foot
+- id: t_M87_375
+  type: terminal
+  code: M87.375
+  description: Other secondary osteonecrosis, left foot
+- id: t_M87_376
+  type: terminal
+  code: M87.376
+  description: Other secondary osteonecrosis, unspecified foot
+- id: t_M87_377
+  type: terminal
+  code: M87.377
+  description: Other secondary osteonecrosis, right toe(s)
+- id: t_M87_378
+  type: terminal
+  code: M87.378
+  description: Other secondary osteonecrosis, left toe(s)
+- id: t_M87_379
+  type: terminal
+  code: M87.379
+  description: Other secondary osteonecrosis, unspecified toe(s)
+- id: t_M87_38
+  type: terminal
+  code: M87.38
+  description: Other secondary osteonecrosis, other site
+- id: t_M87_39
+  type: terminal
+  code: M87.39
+  description: Other secondary osteonecrosis, multiple sites
+- id: t_M87_80
+  type: terminal
+  code: M87.80
+  description: Other osteonecrosis, unspecified bone
+- id: t_M87_811
+  type: terminal
+  code: M87.811
+  description: Other osteonecrosis, right shoulder
+- id: t_M87_812
+  type: terminal
+  code: M87.812
+  description: Other osteonecrosis, left shoulder
+- id: t_M87_819
+  type: terminal
+  code: M87.819
+  description: Other osteonecrosis, unspecified shoulder
+- id: t_M87_821
+  type: terminal
+  code: M87.821
+  description: Other osteonecrosis, right humerus
+- id: t_M87_822
+  type: terminal
+  code: M87.822
+  description: Other osteonecrosis, left humerus
+- id: t_M87_829
+  type: terminal
+  code: M87.829
+  description: Other osteonecrosis, unspecified humerus
+- id: t_M87_831
+  type: terminal
+  code: M87.831
+  description: Other osteonecrosis of right radius
+- id: t_M87_832
+  type: terminal
+  code: M87.832
+  description: Other osteonecrosis of left radius
+- id: t_M87_833
+  type: terminal
+  code: M87.833
+  description: Other osteonecrosis of unspecified radius
+- id: t_M87_834
+  type: terminal
+  code: M87.834
+  description: Other osteonecrosis of right ulna
+- id: t_M87_835
+  type: terminal
+  code: M87.835
+  description: Other osteonecrosis of left ulna
+- id: t_M87_836
+  type: terminal
+  code: M87.836
+  description: Other osteonecrosis of unspecified ulna
+- id: t_M87_837
+  type: terminal
+  code: M87.837
+  description: Other osteonecrosis of right carpus
+- id: t_M87_838
+  type: terminal
+  code: M87.838
+  description: Other osteonecrosis of left carpus
+- id: t_M87_839
+  type: terminal
+  code: M87.839
+  description: Other osteonecrosis of unspecified carpus
+- id: t_M87_841
+  type: terminal
+  code: M87.841
+  description: Other osteonecrosis, right hand
+- id: t_M87_842
+  type: terminal
+  code: M87.842
+  description: Other osteonecrosis, left hand
+- id: t_M87_843
+  type: terminal
+  code: M87.843
+  description: Other osteonecrosis, unspecified hand
+- id: t_M87_844
+  type: terminal
+  code: M87.844
+  description: Other osteonecrosis, right finger(s)
+- id: t_M87_845
+  type: terminal
+  code: M87.845
+  description: Other osteonecrosis, left finger(s)
+- id: t_M87_849
+  type: terminal
+  code: M87.849
+  description: Other osteonecrosis, unspecified finger(s)
+- id: t_M87_850
+  type: terminal
+  code: M87.850
+  description: Other osteonecrosis, pelvis
+- id: t_M87_851
+  type: terminal
+  code: M87.851
+  description: Other osteonecrosis, right femur
+- id: t_M87_852
+  type: terminal
+  code: M87.852
+  description: Other osteonecrosis, left femur
+- id: t_M87_859
+  type: terminal
+  code: M87.859
+  description: Other osteonecrosis, unspecified femur
+- id: t_M87_861
+  type: terminal
+  code: M87.861
+  description: Other osteonecrosis, right tibia
+- id: t_M87_862
+  type: terminal
+  code: M87.862
+  description: Other osteonecrosis, left tibia
+- id: t_M87_863
+  type: terminal
+  code: M87.863
+  description: Other osteonecrosis, unspecified tibia
+- id: t_M87_864
+  type: terminal
+  code: M87.864
+  description: Other osteonecrosis, right fibula
+- id: t_M87_865
+  type: terminal
+  code: M87.865
+  description: Other osteonecrosis, left fibula
+- id: t_M87_869
+  type: terminal
+  code: M87.869
+  description: Other osteonecrosis, unspecified fibula
+- id: t_M87_871
+  type: terminal
+  code: M87.871
+  description: Other osteonecrosis, right ankle
+- id: t_M87_872
+  type: terminal
+  code: M87.872
+  description: Other osteonecrosis, left ankle
+- id: t_M87_873
+  type: terminal
+  code: M87.873
+  description: Other osteonecrosis, unspecified ankle
+- id: t_M87_874
+  type: terminal
+  code: M87.874
+  description: Other osteonecrosis, right foot
+- id: t_M87_875
+  type: terminal
+  code: M87.875
+  description: Other osteonecrosis, left foot
+- id: t_M87_876
+  type: terminal
+  code: M87.876
+  description: Other osteonecrosis, unspecified foot
+- id: t_M87_877
+  type: terminal
+  code: M87.877
+  description: Other osteonecrosis, right toe(s)
+- id: t_M87_878
+  type: terminal
+  code: M87.878
+  description: Other osteonecrosis, left toe(s)
+- id: t_M87_879
+  type: terminal
+  code: M87.879
+  description: Other osteonecrosis, unspecified toe(s)
+- id: t_M87_88
+  type: terminal
+  code: M87.88
+  description: Other osteonecrosis, other site
+- id: t_M87_89
+  type: terminal
+  code: M87.89
+  description: Other osteonecrosis, multiple sites
+- id: t_M87_9
+  type: terminal
+  code: M87.9
+  description: Osteonecrosis, unspecified

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A59
+  title: Trichomoniasis
+  description: Guided coding for trichomoniasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A59
+nodes:
+- id: q_A59
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Urogenital trichomoniasis
+    code: urogenital_trichomoniasis
+    next: q_A59_0
+  - text: of other sites
+    code: of_other_sites
+    next: t_A59_8
+  - text: unspecified
+    code: unspecified
+    next: t_A59_9
+- id: q_A59_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A59_00
+  - text: Trichomonal vulvovaginitis
+    code: trichomonal_vulvovaginitis
+    next: t_A59_01
+  - text: Trichomonal prostatitis
+    code: trichomonal_prostatitis
+    next: t_A59_02
+  - text: Trichomonal cystitis and urethritis
+    code: trichomonal_cystitis_and_ureth
+    next: t_A59_03
+  - text: Other urogenital trichomoniasis
+    code: other_urogenital_trichomoniasi
+    next: t_A59_09
+- id: t_A59_00
+  type: terminal
+  code: A59.00
+  description: Urogenital trichomoniasis, unspecified
+- id: t_A59_01
+  type: terminal
+  code: A59.01
+  description: Trichomonal vulvovaginitis
+- id: t_A59_02
+  type: terminal
+  code: A59.02
+  description: Trichomonal prostatitis
+- id: t_A59_03
+  type: terminal
+  code: A59.03
+  description: Trichomonal cystitis and urethritis
+- id: t_A59_09
+  type: terminal
+  code: A59.09
+  description: Other urogenital trichomoniasis
+- id: t_A59_8
+  type: terminal
+  code: A59.8
+  description: Trichomoniasis of other sites
+- id: t_A59_9
+  type: terminal
+  code: A59.9
+  description: Trichomoniasis, unspecified

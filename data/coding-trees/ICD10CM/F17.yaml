@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F17
+  title: Nicotine dependence
+  description: Guided coding for nicotine dependence
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F17_2
+nodes:
+- id: q_F17_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_F17_20
+  - text: cigarettes
+    code: cigarettes
+    next: q_F17_21
+  - text: chewing tobacco
+    code: chewing_tobacco
+    next: q_F17_22
+  - text: other tobacco product
+    code: other_tobacco_product
+    next: q_F17_29
+- id: q_F17_20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F17_200
+  - text: in remission
+    code: in_remission
+    next: t_F17_201
+  - text: dependence unspecified, with withdrawal
+    code: dependence_unspecified_with_wi
+    next: t_F17_203
+  - text: with other nicotine-induced disorders
+    code: with_other_nicotine_induced_di
+    next: t_F17_208
+  - text: with unspecified nicotine-induced disorders
+    code: with_unspecified_nicotine_indu
+    next: t_F17_209
+- id: q_F17_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F17_210
+  - text: in remission
+    code: in_remission
+    next: t_F17_211
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F17_213
+  - text: with other nicotine-induced disorders
+    code: with_other_nicotine_induced_di
+    next: t_F17_218
+  - text: with unspecified nicotine-induced disorders
+    code: with_unspecified_nicotine_indu
+    next: t_F17_219
+- id: q_F17_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F17_220
+  - text: in remission
+    code: in_remission
+    next: t_F17_221
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F17_223
+  - text: with other nicotine-induced disorders
+    code: with_other_nicotine_induced_di
+    next: t_F17_228
+  - text: with unspecified nicotine-induced disorders
+    code: with_unspecified_nicotine_indu
+    next: t_F17_229
+- id: q_F17_29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F17_290
+  - text: in remission
+    code: in_remission
+    next: t_F17_291
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F17_293
+  - text: with other nicotine-induced disorders
+    code: with_other_nicotine_induced_di
+    next: t_F17_298
+  - text: with unspecified nicotine-induced disorders
+    code: with_unspecified_nicotine_indu
+    next: t_F17_299
+- id: t_F17_200
+  type: terminal
+  code: F17.200
+  description: Nicotine dependence, unspecified, uncomplicated
+- id: t_F17_201
+  type: terminal
+  code: F17.201
+  description: Nicotine dependence, unspecified, in remission
+- id: t_F17_203
+  type: terminal
+  code: F17.203
+  description: Nicotine dependence unspecified, with withdrawal
+- id: t_F17_208
+  type: terminal
+  code: F17.208
+  description: Nicotine dependence, unspecified, with other nicotine-induced disorders
+- id: t_F17_209
+  type: terminal
+  code: F17.209
+  description: Nicotine dependence, unspecified, with unspecified nicotine-induced disorders
+- id: t_F17_210
+  type: terminal
+  code: F17.210
+  description: Nicotine dependence, cigarettes, uncomplicated
+- id: t_F17_211
+  type: terminal
+  code: F17.211
+  description: Nicotine dependence, cigarettes, in remission
+- id: t_F17_213
+  type: terminal
+  code: F17.213
+  description: Nicotine dependence, cigarettes, with withdrawal
+- id: t_F17_218
+  type: terminal
+  code: F17.218
+  description: Nicotine dependence, cigarettes, with other nicotine-induced disorders
+- id: t_F17_219
+  type: terminal
+  code: F17.219
+  description: Nicotine dependence, cigarettes, with unspecified nicotine-induced disorders
+- id: t_F17_220
+  type: terminal
+  code: F17.220
+  description: Nicotine dependence, chewing tobacco, uncomplicated
+- id: t_F17_221
+  type: terminal
+  code: F17.221
+  description: Nicotine dependence, chewing tobacco, in remission
+- id: t_F17_223
+  type: terminal
+  code: F17.223
+  description: Nicotine dependence, chewing tobacco, with withdrawal
+- id: t_F17_228
+  type: terminal
+  code: F17.228
+  description: Nicotine dependence, chewing tobacco, with other nicotine-induced disorders
+- id: t_F17_229
+  type: terminal
+  code: F17.229
+  description: Nicotine dependence, chewing tobacco, with unspecified nicotine-induced disorders
+- id: t_F17_290
+  type: terminal
+  code: F17.290
+  description: Nicotine dependence, other tobacco product, uncomplicated
+- id: t_F17_291
+  type: terminal
+  code: F17.291
+  description: Nicotine dependence, other tobacco product, in remission
+- id: t_F17_293
+  type: terminal
+  code: F17.293
+  description: Nicotine dependence, other tobacco product, with withdrawal
+- id: t_F17_298
+  type: terminal
+  code: F17.298
+  description: Nicotine dependence, other tobacco product, with other nicotine-induced disorders
+- id: t_F17_299
+  type: terminal
+  code: F17.299
+  description: Nicotine dependence, other tobacco product, with unspecified nicotine-induced disorders

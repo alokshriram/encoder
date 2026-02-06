@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O89
+  title: Complications of anesthesia during the puerperium
+  description: Guided coding for complications of anesthesia during the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O89
+nodes:
+- id: q_O89
+  type: question
+  question: 'Select the specific type of complications of anesthesia during the puerperium:'
+  answers:
+  - text: Pulmonary complications of anesthesia during the puerperium
+    code: pulmonary_complications_of_ane
+    next: q_O89_0
+  - text: Cardiac complications of anesthesia during the puerperium
+    code: cardiac_complications_of_anest
+    next: t_O89_1
+  - text: Central nervous system complications of anesthesia during the puerperium
+    code: central_nervous_system_complic
+    next: t_O89_2
+  - text: Toxic reaction to local anesthesia during the puerperium
+    code: toxic_reaction_to_local_anesth
+    next: t_O89_3
+  - text: Spinal and epidural anesthesia-induced headache during the puerperium
+    code: spinal_and_epidural_anesthesia
+    next: t_O89_4
+  - text: Other complications of spinal and epidural anesthesia during the puerperium
+    code: other_complications_of_spinal_
+    next: t_O89_5
+  - text: Failed or difficult intubation for anesthesia during the puerperium
+    code: failed_or_difficult_intubation
+    next: t_O89_6
+  - text: Other complications of anesthesia during the puerperium
+    code: other_complications_of_anesthe
+    next: t_O89_8
+  - text: Complication of anesthesia during the puerperium, unspecified
+    code: complication_of_anesthesia_dur
+    next: t_O89_9
+- id: q_O89_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aspiration pneumonitis due to anesthesia during the puerperium
+    code: aspiration_pneumonitis_due_to_
+    next: t_O89_01
+  - text: Other pulmonary complications of anesthesia during the puerperium
+    code: other_pulmonary_complications_
+    next: t_O89_09
+- id: t_O89_01
+  type: terminal
+  code: O89.01
+  description: Aspiration pneumonitis due to anesthesia during the puerperium
+- id: t_O89_09
+  type: terminal
+  code: O89.09
+  description: Other pulmonary complications of anesthesia during the puerperium
+- id: t_O89_1
+  type: terminal
+  code: O89.1
+  description: Cardiac complications of anesthesia during the puerperium
+- id: t_O89_2
+  type: terminal
+  code: O89.2
+  description: Central nervous system complications of anesthesia during the puerperium
+- id: t_O89_3
+  type: terminal
+  code: O89.3
+  description: Toxic reaction to local anesthesia during the puerperium
+- id: t_O89_4
+  type: terminal
+  code: O89.4
+  description: Spinal and epidural anesthesia-induced headache during the puerperium
+- id: t_O89_5
+  type: terminal
+  code: O89.5
+  description: Other complications of spinal and epidural anesthesia during the puerperium
+- id: t_O89_6
+  type: terminal
+  code: O89.6
+  description: Failed or difficult intubation for anesthesia during the puerperium
+- id: t_O89_8
+  type: terminal
+  code: O89.8
+  description: Other complications of anesthesia during the puerperium
+- id: t_O89_9
+  type: terminal
+  code: O89.9
+  description: Complication of anesthesia during the puerperium, unspecified

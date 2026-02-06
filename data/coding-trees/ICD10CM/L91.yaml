@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L91
+  title: Hypertrophic disorders of skin
+  description: Guided coding for hypertrophic disorders of skin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L91
+nodes:
+- id: q_L91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: scar
+    code: scar
+    next: t_L91_0
+  - text: Other hypertrophic disorders of the skin
+    code: other_hypertrophic_disorders_o
+    next: t_L91_8
+  - text: disorder of the skin, unspecified
+    code: disorder_of_the_skin_unspecifi
+    next: t_L91_9
+- id: t_L91_0
+  type: terminal
+  code: L91.0
+  description: Hypertrophic scar
+- id: t_L91_8
+  type: terminal
+  code: L91.8
+  description: Other hypertrophic disorders of the skin
+- id: t_L91_9
+  type: terminal
+  code: L91.9
+  description: Hypertrophic disorder of the skin, unspecified

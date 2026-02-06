@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H72
+  title: Perforation of tympanic membrane
+  description: Guided coding for perforation of tympanic membrane
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H72
+nodes:
+- id: q_H72
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Central perforation of tympanic membrane
+    code: central_perforation_of_tympani
+    next: q_H72_0
+  - text: Attic perforation of tympanic membrane
+    code: attic_perforation_of_tympanic_
+    next: q_H72_1
+  - text: Other marginal perforations of tympanic membrane
+    code: other_marginal_perforations_of
+    next: q_H72_2X
+  - text: Other perforations of tympanic membrane
+    code: other_perforations_of_tympanic
+    next: q_H72_8
+  - text: Unspecified perforation of tympanic membrane
+    code: unspecified_perforation_of_tym
+    next: q_H72_9
+- id: q_H72_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_00
+  - text: right ear
+    code: right_ear
+    next: t_H72_01
+  - text: left ear
+    code: left_ear
+    next: t_H72_02
+  - text: bilateral
+    code: bilateral
+    next: t_H72_03
+- id: q_H72_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_10
+  - text: right ear
+    code: right_ear
+    next: t_H72_11
+  - text: left ear
+    code: left_ear
+    next: t_H72_12
+  - text: bilateral
+    code: bilateral
+    next: t_H72_13
+- id: q_H72_2X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H72_2X1
+  - text: left ear
+    code: left_ear
+    next: t_H72_2X2
+  - text: bilateral
+    code: bilateral
+    next: t_H72_2X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_2X9
+- id: q_H72_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H72_811
+  - text: left ear
+    code: left_ear
+    next: t_H72_812
+  - text: bilateral
+    code: bilateral
+    next: t_H72_813
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_819
+- id: q_H72_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H72_821
+  - text: left ear
+    code: left_ear
+    next: t_H72_822
+  - text: bilateral
+    code: bilateral
+    next: t_H72_823
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_829
+- id: q_H72_8
+  type: question
+  question: 'Select the specific type of other perforations of tympanic membrane:'
+  answers:
+  - text: Multiple perforations of tympanic membrane
+    code: multiple_perforations_of_tympa
+    next: q_H72_81
+  - text: Total perforations of tympanic membrane
+    code: total_perforations_of_tympanic
+    next: q_H72_82
+- id: q_H72_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H72_90
+  - text: right ear
+    code: right_ear
+    next: t_H72_91
+  - text: left ear
+    code: left_ear
+    next: t_H72_92
+  - text: bilateral
+    code: bilateral
+    next: t_H72_93
+- id: t_H72_00
+  type: terminal
+  code: H72.00
+  description: Central perforation of tympanic membrane, unspecified ear
+- id: t_H72_01
+  type: terminal
+  code: H72.01
+  description: Central perforation of tympanic membrane, right ear
+- id: t_H72_02
+  type: terminal
+  code: H72.02
+  description: Central perforation of tympanic membrane, left ear
+- id: t_H72_03
+  type: terminal
+  code: H72.03
+  description: Central perforation of tympanic membrane, bilateral
+- id: t_H72_10
+  type: terminal
+  code: H72.10
+  description: Attic perforation of tympanic membrane, unspecified ear
+- id: t_H72_11
+  type: terminal
+  code: H72.11
+  description: Attic perforation of tympanic membrane, right ear
+- id: t_H72_12
+  type: terminal
+  code: H72.12
+  description: Attic perforation of tympanic membrane, left ear
+- id: t_H72_13
+  type: terminal
+  code: H72.13
+  description: Attic perforation of tympanic membrane, bilateral
+- id: t_H72_2X1
+  type: terminal
+  code: H72.2X1
+  description: Other marginal perforations of tympanic membrane, right ear
+- id: t_H72_2X2
+  type: terminal
+  code: H72.2X2
+  description: Other marginal perforations of tympanic membrane, left ear
+- id: t_H72_2X3
+  type: terminal
+  code: H72.2X3
+  description: Other marginal perforations of tympanic membrane, bilateral
+- id: t_H72_2X9
+  type: terminal
+  code: H72.2X9
+  description: Other marginal perforations of tympanic membrane, unspecified ear
+- id: t_H72_811
+  type: terminal
+  code: H72.811
+  description: Multiple perforations of tympanic membrane, right ear
+- id: t_H72_812
+  type: terminal
+  code: H72.812
+  description: Multiple perforations of tympanic membrane, left ear
+- id: t_H72_813
+  type: terminal
+  code: H72.813
+  description: Multiple perforations of tympanic membrane, bilateral
+- id: t_H72_819
+  type: terminal
+  code: H72.819
+  description: Multiple perforations of tympanic membrane, unspecified ear
+- id: t_H72_821
+  type: terminal
+  code: H72.821
+  description: Total perforations of tympanic membrane, right ear
+- id: t_H72_822
+  type: terminal
+  code: H72.822
+  description: Total perforations of tympanic membrane, left ear
+- id: t_H72_823
+  type: terminal
+  code: H72.823
+  description: Total perforations of tympanic membrane, bilateral
+- id: t_H72_829
+  type: terminal
+  code: H72.829
+  description: Total perforations of tympanic membrane, unspecified ear
+- id: t_H72_90
+  type: terminal
+  code: H72.90
+  description: Unspecified perforation of tympanic membrane, unspecified ear
+- id: t_H72_91
+  type: terminal
+  code: H72.91
+  description: Unspecified perforation of tympanic membrane, right ear
+- id: t_H72_92
+  type: terminal
+  code: H72.92
+  description: Unspecified perforation of tympanic membrane, left ear
+- id: t_H72_93
+  type: terminal
+  code: H72.93
+  description: Unspecified perforation of tympanic membrane, bilateral

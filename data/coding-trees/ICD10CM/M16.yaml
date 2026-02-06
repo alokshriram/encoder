@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M16
+  title: Osteoarthritis of hip
+  description: Guided coding for osteoarthritis of hip
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M16
+nodes:
+- id: q_M16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Bilateral primary osteoarthritis of hip
+    code: bilateral_primary_osteoarthrit
+    next: t_M16_0
+  - text: Unilateral primary osteoarthritis of hip
+    code: unilateral_primary_osteoarthri
+    next: q_M16_1
+  - text: Bilateral osteoarthritis resulting from hip dysplasia
+    code: bilateral_osteoarthritis_resul
+    next: t_M16_2
+  - text: Unilateral osteoarthritis resulting from hip dysplasia
+    code: unilateral_osteoarthritis_resu
+    next: q_M16_3
+  - text: Bilateral post-traumatic osteoarthritis of hip
+    code: bilateral_post_traumatic_osteo
+    next: t_M16_4
+  - text: Unilateral post-traumatic osteoarthritis of hip
+    code: unilateral_post_traumatic_oste
+    next: q_M16_5
+  - text: Other bilateral secondary osteoarthritis of hip
+    code: other_bilateral_secondary_oste
+    next: t_M16_6
+  - text: Other unilateral secondary osteoarthritis of hip
+    code: other_unilateral_secondary_ost
+    next: t_M16_7
+  - text: unspecified
+    code: unspecified
+    next: t_M16_9
+- id: q_M16_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteoarthritis, unspecified hip
+    code: osteoarthritis_unspecified_hip
+    next: t_M16_10
+  - text: osteoarthritis, right hip
+    code: osteoarthritis_right_hip
+    next: t_M16_11
+  - text: osteoarthritis, left hip
+    code: osteoarthritis_left_hip
+    next: t_M16_12
+- id: q_M16_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M16_30
+  - text: right hip
+    code: right_hip
+    next: t_M16_31
+  - text: left hip
+    code: left_hip
+    next: t_M16_32
+- id: q_M16_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteoarthritis, unspecified hip
+    code: osteoarthritis_unspecified_hip
+    next: t_M16_50
+  - text: osteoarthritis, right hip
+    code: osteoarthritis_right_hip
+    next: t_M16_51
+  - text: osteoarthritis, left hip
+    code: osteoarthritis_left_hip
+    next: t_M16_52
+- id: t_M16_0
+  type: terminal
+  code: M16.0
+  description: Bilateral primary osteoarthritis of hip
+- id: t_M16_10
+  type: terminal
+  code: M16.10
+  description: Unilateral primary osteoarthritis, unspecified hip
+- id: t_M16_11
+  type: terminal
+  code: M16.11
+  description: Unilateral primary osteoarthritis, right hip
+- id: t_M16_12
+  type: terminal
+  code: M16.12
+  description: Unilateral primary osteoarthritis, left hip
+- id: t_M16_2
+  type: terminal
+  code: M16.2
+  description: Bilateral osteoarthritis resulting from hip dysplasia
+- id: t_M16_30
+  type: terminal
+  code: M16.30
+  description: Unilateral osteoarthritis resulting from hip dysplasia, unspecified hip
+- id: t_M16_31
+  type: terminal
+  code: M16.31
+  description: Unilateral osteoarthritis resulting from hip dysplasia, right hip
+- id: t_M16_32
+  type: terminal
+  code: M16.32
+  description: Unilateral osteoarthritis resulting from hip dysplasia, left hip
+- id: t_M16_4
+  type: terminal
+  code: M16.4
+  description: Bilateral post-traumatic osteoarthritis of hip
+- id: t_M16_50
+  type: terminal
+  code: M16.50
+  description: Unilateral post-traumatic osteoarthritis, unspecified hip
+- id: t_M16_51
+  type: terminal
+  code: M16.51
+  description: Unilateral post-traumatic osteoarthritis, right hip
+- id: t_M16_52
+  type: terminal
+  code: M16.52
+  description: Unilateral post-traumatic osteoarthritis, left hip
+- id: t_M16_6
+  type: terminal
+  code: M16.6
+  description: Other bilateral secondary osteoarthritis of hip
+- id: t_M16_7
+  type: terminal
+  code: M16.7
+  description: Other unilateral secondary osteoarthritis of hip
+- id: t_M16_9
+  type: terminal
+  code: M16.9
+  description: Osteoarthritis of hip, unspecified

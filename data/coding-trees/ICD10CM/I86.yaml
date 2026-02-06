@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I86
+  title: Varicose veins of other sites
+  description: Guided coding for varicose veins of other sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I86
+nodes:
+- id: q_I86
+  type: question
+  question: 'Select the specific type of varicose veins of other sites:'
+  answers:
+  - text: Sublingual varices
+    code: sublingual_varices
+    next: t_I86_0
+  - text: Scrotal varices
+    code: scrotal_varices
+    next: t_I86_1
+  - text: Pelvic varices
+    code: pelvic_varices
+    next: t_I86_2
+  - text: Vulval varices
+    code: vulval_varices
+    next: t_I86_3
+  - text: Gastric varices
+    code: gastric_varices
+    next: t_I86_4
+  - text: specified sites
+    code: specified_sites
+    next: t_I86_8
+- id: t_I86_0
+  type: terminal
+  code: I86.0
+  description: Sublingual varices
+- id: t_I86_1
+  type: terminal
+  code: I86.1
+  description: Scrotal varices
+- id: t_I86_2
+  type: terminal
+  code: I86.2
+  description: Pelvic varices
+- id: t_I86_3
+  type: terminal
+  code: I86.3
+  description: Vulval varices
+- id: t_I86_4
+  type: terminal
+  code: I86.4
+  description: Gastric varices
+- id: t_I86_8
+  type: terminal
+  code: I86.8
+  description: Varicose veins of other specified sites

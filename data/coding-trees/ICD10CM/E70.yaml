@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E70
+  title: Disorders of aromatic amino-acid metabolism
+  description: Guided coding for disorders of aromatic amino-acid metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E70
+nodes:
+- id: q_E70
+  type: question
+  question: 'Select the specific type of disorders of aromatic amino-acid metabolism:'
+  answers:
+  - text: Classical phenylketonuria
+    code: classical_phenylketonuria
+    next: t_E70_0
+  - text: Other hyperphenylalaninemias
+    code: other_hyperphenylalaninemias
+    next: t_E70_1
+  - text: tyrosine metabolism
+    code: tyrosine_metabolism
+    next: q_E70_2
+  - text: Albinism
+    code: albinism
+    next: q_E70_3
+  - text: histidine metabolism
+    code: histidine_metabolism
+    next: q_E70_4
+  - text: tryptophan metabolism
+    code: tryptophan_metabolism
+    next: t_E70_5
+  - text: Other disorders of aromatic amino-acid metabolism
+    code: other_disorders_of_aromatic_am
+    next: q_E70_8
+  - text: Disorder of aromatic amino-acid metabolism, unspecified
+    code: disorder_of_aromatic_amino_aci
+    next: t_E70_9
+- id: q_E70_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of tyrosine metabolism, unspecified
+    code: disorder_of_tyrosine_metabolis
+    next: t_E70_20
+  - text: Tyrosinemia
+    code: tyrosinemia
+    next: t_E70_21
+  - text: Other disorders of tyrosine metabolism
+    code: other_disorders_of_tyrosine_me
+    next: t_E70_29
+- id: q_E70_31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: X-linked ocular albinism
+    code: x_linked_ocular_albinism
+    next: t_E70_310
+  - text: Autosomal recessive ocular albinism
+    code: autosomal_recessive_ocular_alb
+    next: t_E70_311
+  - text: Other ocular albinism
+    code: other_ocular_albinism
+    next: t_E70_318
+  - text: unspecified
+    code: unspecified
+    next: t_E70_319
+- id: q_E70_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Tyrosinase negative oculocutaneous albinism
+    code: tyrosinase_negative_oculocutan
+    next: t_E70_320
+  - text: Tyrosinase positive oculocutaneous albinism
+    code: tyrosinase_positive_oculocutan
+    next: t_E70_321
+  - text: Other oculocutaneous albinism
+    code: other_oculocutaneous_albinism
+    next: t_E70_328
+  - text: unspecified
+    code: unspecified
+    next: t_E70_329
+- id: q_E70_33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chediak-Higashi syndrome
+    code: chediak_higashi_syndrome
+    next: t_E70_330
+  - text: Hermansky-Pudlak syndrome
+    code: hermansky_pudlak_syndrome
+    next: t_E70_331
+  - text: Other albinism with hematologic abnormality
+    code: other_albinism_with_hematologi
+    next: t_E70_338
+  - text: unspecified
+    code: unspecified
+    next: t_E70_339
+- id: q_E70_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E70_30
+  - text: Ocular albinism
+    code: ocular_albinism
+    next: q_E70_31
+  - text: Oculocutaneous albinism
+    code: oculocutaneous_albinism
+    next: q_E70_32
+  - text: with hematologic abnormality
+    code: with_hematologic_abnormality
+    next: q_E70_33
+  - text: Other specified albinism
+    code: other_specified_albinism
+    next: t_E70_39
+- id: q_E70_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E70_40
+  - text: Histidinemia
+    code: histidinemia
+    next: t_E70_41
+  - text: Other disorders of histidine metabolism
+    code: other_disorders_of_histidine_m
+    next: t_E70_49
+- id: q_E70_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aromatic L-amino acid decarboxylase deficiency
+    code: aromatic_l_amino_acid_decarbox
+    next: t_E70_81
+  - text: Other disorders of aromatic amino-acid metabolism
+    code: other_disorders_of_aromatic_am
+    next: t_E70_89
+- id: t_E70_0
+  type: terminal
+  code: E70.0
+  description: Classical phenylketonuria
+- id: t_E70_1
+  type: terminal
+  code: E70.1
+  description: Other hyperphenylalaninemias
+- id: t_E70_20
+  type: terminal
+  code: E70.20
+  description: Disorder of tyrosine metabolism, unspecified
+- id: t_E70_21
+  type: terminal
+  code: E70.21
+  description: Tyrosinemia
+- id: t_E70_29
+  type: terminal
+  code: E70.29
+  description: Other disorders of tyrosine metabolism
+- id: t_E70_30
+  type: terminal
+  code: E70.30
+  description: Albinism, unspecified
+- id: t_E70_310
+  type: terminal
+  code: E70.310
+  description: X-linked ocular albinism
+- id: t_E70_311
+  type: terminal
+  code: E70.311
+  description: Autosomal recessive ocular albinism
+- id: t_E70_318
+  type: terminal
+  code: E70.318
+  description: Other ocular albinism
+- id: t_E70_319
+  type: terminal
+  code: E70.319
+  description: Ocular albinism, unspecified
+- id: t_E70_320
+  type: terminal
+  code: E70.320
+  description: Tyrosinase negative oculocutaneous albinism
+- id: t_E70_321
+  type: terminal
+  code: E70.321
+  description: Tyrosinase positive oculocutaneous albinism
+- id: t_E70_328
+  type: terminal
+  code: E70.328
+  description: Other oculocutaneous albinism
+- id: t_E70_329
+  type: terminal
+  code: E70.329
+  description: Oculocutaneous albinism, unspecified
+- id: t_E70_330
+  type: terminal
+  code: E70.330
+  description: Chediak-Higashi syndrome
+- id: t_E70_331
+  type: terminal
+  code: E70.331
+  description: Hermansky-Pudlak syndrome
+- id: t_E70_338
+  type: terminal
+  code: E70.338
+  description: Other albinism with hematologic abnormality
+- id: t_E70_339
+  type: terminal
+  code: E70.339
+  description: Albinism with hematologic abnormality, unspecified
+- id: t_E70_39
+  type: terminal
+  code: E70.39
+  description: Other specified albinism
+- id: t_E70_40
+  type: terminal
+  code: E70.40
+  description: Disorders of histidine metabolism, unspecified
+- id: t_E70_41
+  type: terminal
+  code: E70.41
+  description: Histidinemia
+- id: t_E70_49
+  type: terminal
+  code: E70.49
+  description: Other disorders of histidine metabolism
+- id: t_E70_5
+  type: terminal
+  code: E70.5
+  description: Disorders of tryptophan metabolism
+- id: t_E70_81
+  type: terminal
+  code: E70.81
+  description: Aromatic L-amino acid decarboxylase deficiency
+- id: t_E70_89
+  type: terminal
+  code: E70.89
+  description: Other disorders of aromatic amino-acid metabolism
+- id: t_E70_9
+  type: terminal
+  code: E70.9
+  description: Disorder of aromatic amino-acid metabolism, unspecified

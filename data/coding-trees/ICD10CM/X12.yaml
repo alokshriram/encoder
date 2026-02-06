@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X12
+  title: Contact with other hot fluids
+  description: Guided coding for contact with other hot fluids
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X12
+nodes:
+- id: q_X12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X12_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X12_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X12_XXXS
+- id: t_X12_XXXA
+  type: terminal
+  code: X12.XXXA
+  description: Contact with other hot fluids, initial encounter
+- id: t_X12_XXXD
+  type: terminal
+  code: X12.XXXD
+  description: Contact with other hot fluids, subsequent encounter
+- id: t_X12_XXXS
+  type: terminal
+  code: X12.XXXS
+  description: Contact with other hot fluids, sequela

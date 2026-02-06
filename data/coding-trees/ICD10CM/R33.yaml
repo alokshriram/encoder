@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R33
+  title: Retention of urine
+  description: Guided coding for retention of urine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R33
+nodes:
+- id: q_R33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug induced retention of urine
+    code: drug_induced_retention_of_urin
+    next: t_R33_0
+  - text: Other retention of urine
+    code: other_retention_of_urine
+    next: t_R33_8
+  - text: unspecified
+    code: unspecified
+    next: t_R33_9
+- id: t_R33_0
+  type: terminal
+  code: R33.0
+  description: Drug induced retention of urine
+- id: t_R33_8
+  type: terminal
+  code: R33.8
+  description: Other retention of urine
+- id: t_R33_9
+  type: terminal
+  code: R33.9
+  description: Retention of urine, unspecified

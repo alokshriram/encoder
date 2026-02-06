@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D11
+  title: Benign neoplasm of major salivary glands
+  description: Guided coding for benign neoplasm of major salivary glands
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D11
+nodes:
+- id: q_D11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: parotid gland
+    code: parotid_gland
+    next: t_D11_0
+  - text: other major salivary glands
+    code: other_major_salivary_glands
+    next: t_D11_7
+  - text: gland, unspecified
+    code: gland_unspecified
+    next: t_D11_9
+- id: t_D11_0
+  type: terminal
+  code: D11.0
+  description: Benign neoplasm of parotid gland
+- id: t_D11_7
+  type: terminal
+  code: D11.7
+  description: Benign neoplasm of other major salivary glands
+- id: t_D11_9
+  type: terminal
+  code: D11.9
+  description: Benign neoplasm of major salivary gland, unspecified

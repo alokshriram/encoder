@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P09
+  title: Abnormal findings on neonatal screening
+  description: Guided coding for abnormal findings on neonatal screening
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P09
+nodes:
+- id: q_P09
+  type: question
+  question: 'Select the specific type of abnormal findings on neonatal screening:'
+  answers:
+  - text: for inborn errors of metabolism
+    code: for_inborn_errors_of_metabolis
+    next: t_P09_1
+  - text: for congenital endocrine disease
+    code: for_congenital_endocrine_disea
+    next: t_P09_2
+  - text: for congenital hematologic disorders
+    code: for_congenital_hematologic_dis
+    next: t_P09_3
+  - text: for cystic fibrosis
+    code: for_cystic_fibrosis
+    next: t_P09_4
+  - text: for critical congenital heart disease
+    code: for_critical_congenital_heart_
+    next: t_P09_5
+  - text: hearing screening
+    code: hearing_screening
+    next: t_P09_6
+  - text: Other abnormal findings on neonatal screening
+    code: other_abnormal_findings_on_neo
+    next: t_P09_8
+  - text: unspecified
+    code: unspecified
+    next: t_P09_9
+- id: t_P09_1
+  type: terminal
+  code: P09.1
+  description: Abnormal findings on neonatal screening for inborn errors of metabolism
+- id: t_P09_2
+  type: terminal
+  code: P09.2
+  description: Abnormal findings on neonatal screening for congenital endocrine disease
+- id: t_P09_3
+  type: terminal
+  code: P09.3
+  description: Abnormal findings on neonatal screening for congenital hematologic disorders
+- id: t_P09_4
+  type: terminal
+  code: P09.4
+  description: Abnormal findings on neonatal screening for cystic fibrosis
+- id: t_P09_5
+  type: terminal
+  code: P09.5
+  description: Abnormal findings on neonatal screening for critical congenital heart disease
+- id: t_P09_6
+  type: terminal
+  code: P09.6
+  description: Abnormal findings on neonatal hearing screening
+- id: t_P09_8
+  type: terminal
+  code: P09.8
+  description: Other abnormal findings on neonatal screening
+- id: t_P09_9
+  type: terminal
+  code: P09.9
+  description: Abnormal findings on neonatal screening, unspecified

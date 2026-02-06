@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I73
+  title: Other peripheral vascular diseases
+  description: Guided coding for other peripheral vascular diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I73
+nodes:
+- id: q_I73
+  type: question
+  question: 'Select the specific type of other peripheral vascular diseases:'
+  answers:
+  - text: Raynaud's syndrome
+    code: raynaud_s_syndrome
+    next: q_I73_0
+  - text: Thromboangiitis obliterans [Buerger's disease]
+    code: thromboangiitis_obliterans_bue
+    next: t_I73_1
+  - text: specified peripheral vascular diseases
+    code: specified_peripheral_vascular_
+    next: q_I73_8
+  - text: Peripheral vascular disease, unspecified
+    code: peripheral_vascular_disease_un
+    next: t_I73_9
+- id: q_I73_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without gangrene
+    code: without_gangrene
+    next: t_I73_00
+  - text: with gangrene
+    code: with_gangrene
+    next: t_I73_01
+- id: q_I73_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Erythromelalgia
+    code: erythromelalgia
+    next: t_I73_81
+  - text: Other specified peripheral vascular diseases
+    code: other_specified_peripheral_vas
+    next: t_I73_89
+- id: t_I73_00
+  type: terminal
+  code: I73.00
+  description: Raynaud's syndrome without gangrene
+- id: t_I73_01
+  type: terminal
+  code: I73.01
+  description: Raynaud's syndrome with gangrene
+- id: t_I73_1
+  type: terminal
+  code: I73.1
+  description: Thromboangiitis obliterans [Buerger's disease]
+- id: t_I73_81
+  type: terminal
+  code: I73.81
+  description: Erythromelalgia
+- id: t_I73_89
+  type: terminal
+  code: I73.89
+  description: Other specified peripheral vascular diseases
+- id: t_I73_9
+  type: terminal
+  code: I73.9
+  description: Peripheral vascular disease, unspecified

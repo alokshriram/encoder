@@ -1,0 +1,379 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F16
+  title: Hallucinogen related disorders
+  description: Guided coding for hallucinogen related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F16
+nodes:
+- id: q_F16
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F16_1
+  - text: dependence
+    code: dependence
+    next: q_F16_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F16_9
+- id: q_F16_12
+  type: question
+  question: 'Select the specific type of hallucinogen abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_120
+  - text: with delirium
+    code: with_delirium
+    next: t_F16_121
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F16_122
+  - text: unspecified
+    code: unspecified
+    next: t_F16_129
+- id: q_F16_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F16_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F16_151
+  - text: unspecified
+    code: unspecified
+    next: t_F16_159
+- id: q_F16_18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hallucinogen-induced anxiety disorder
+    code: hallucinogen_induced_anxiety_d
+    next: t_F16_180
+  - text: hallucinogen persisting perception disorder (flashbacks)
+    code: hallucinogen_persisting_percep
+    next: t_F16_183
+  - text: Hallucinogen abuse with other hallucinogen-induced disorder
+    code: hallucinogen_abuse_with_other_
+    next: t_F16_188
+- id: q_F16_1
+  type: question
+  question: 'Select the specific type of hallucinogen abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_10
+  - text: in remission
+    code: in_remission
+    next: t_F16_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F16_12
+  - text: with hallucinogen-induced mood disorder
+    code: with_hallucinogen_induced_mood
+    next: t_F16_14
+  - text: with hallucinogen-induced psychotic disorder
+    code: with_hallucinogen_induced_psyc
+    next: q_F16_15
+  - text: with other hallucinogen-induced disorder
+    code: with_other_hallucinogen_induce
+    next: q_F16_18
+  - text: with unspecified hallucinogen-induced disorder
+    code: with_unspecified_hallucinogen_
+    next: t_F16_19
+- id: q_F16_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_220
+  - text: with delirium
+    code: with_delirium
+    next: t_F16_221
+  - text: unspecified
+    code: unspecified
+    next: t_F16_229
+- id: q_F16_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F16_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F16_251
+  - text: unspecified
+    code: unspecified
+    next: t_F16_259
+- id: q_F16_28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hallucinogen-induced anxiety disorder
+    code: hallucinogen_induced_anxiety_d
+    next: t_F16_280
+  - text: hallucinogen persisting perception disorder (flashbacks)
+    code: hallucinogen_persisting_percep
+    next: t_F16_283
+  - text: Hallucinogen dependence with other hallucinogen-induced disorder
+    code: hallucinogen_dependence_with_o
+    next: t_F16_288
+- id: q_F16_2
+  type: question
+  question: 'Select the specific type of hallucinogen dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_20
+  - text: in remission
+    code: in_remission
+    next: t_F16_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F16_22
+  - text: with hallucinogen-induced mood disorder
+    code: with_hallucinogen_induced_mood
+    next: t_F16_24
+  - text: with hallucinogen-induced psychotic disorder
+    code: with_hallucinogen_induced_psyc
+    next: q_F16_25
+  - text: with other hallucinogen-induced disorder
+    code: with_other_hallucinogen_induce
+    next: q_F16_28
+  - text: with unspecified hallucinogen-induced disorder
+    code: with_unspecified_hallucinogen_
+    next: t_F16_29
+- id: q_F16_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_920
+  - text: with delirium
+    code: with_delirium
+    next: t_F16_921
+  - text: unspecified
+    code: unspecified
+    next: t_F16_929
+- id: q_F16_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F16_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F16_951
+  - text: unspecified
+    code: unspecified
+    next: t_F16_959
+- id: q_F16_98
+  type: question
+  question: 'Select the specific type of hallucinogen use, unspecified with other specified hallucinogen-induced disorder:'
+  answers:
+  - text: hallucinogen-induced anxiety disorder
+    code: hallucinogen_induced_anxiety_d
+    next: t_F16_980
+  - text: hallucinogen persisting perception disorder (flashbacks)
+    code: hallucinogen_persisting_percep
+    next: t_F16_983
+  - text: hallucinogen-induced disorder
+    code: hallucinogen_induced_disorder
+    next: t_F16_988
+- id: q_F16_9
+  type: question
+  question: 'Select the specific type of hallucinogen use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F16_90
+  - text: in remission
+    code: in_remission
+    next: t_F16_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F16_92
+  - text: with hallucinogen-induced mood disorder
+    code: with_hallucinogen_induced_mood
+    next: t_F16_94
+  - text: with hallucinogen-induced psychotic disorder
+    code: with_hallucinogen_induced_psyc
+    next: q_F16_95
+  - text: with other specified hallucinogen-induced disorder
+    code: with_other_specified_hallucino
+    next: q_F16_98
+  - text: with unspecified hallucinogen-induced disorder
+    code: with_unspecified_hallucinogen_
+    next: t_F16_99
+- id: t_F16_10
+  type: terminal
+  code: F16.10
+  description: Hallucinogen abuse, uncomplicated
+- id: t_F16_11
+  type: terminal
+  code: F16.11
+  description: Hallucinogen abuse, in remission
+- id: t_F16_120
+  type: terminal
+  code: F16.120
+  description: Hallucinogen abuse with intoxication, uncomplicated
+- id: t_F16_121
+  type: terminal
+  code: F16.121
+  description: Hallucinogen abuse with intoxication with delirium
+- id: t_F16_122
+  type: terminal
+  code: F16.122
+  description: Hallucinogen abuse with intoxication with perceptual disturbance
+- id: t_F16_129
+  type: terminal
+  code: F16.129
+  description: Hallucinogen abuse with intoxication, unspecified
+- id: t_F16_14
+  type: terminal
+  code: F16.14
+  description: Hallucinogen abuse with hallucinogen-induced mood disorder
+- id: t_F16_150
+  type: terminal
+  code: F16.150
+  description: Hallucinogen abuse with hallucinogen-induced psychotic disorder with delusions
+- id: t_F16_151
+  type: terminal
+  code: F16.151
+  description: Hallucinogen abuse with hallucinogen-induced psychotic disorder with hallucinations
+- id: t_F16_159
+  type: terminal
+  code: F16.159
+  description: Hallucinogen abuse with hallucinogen-induced psychotic disorder, unspecified
+- id: t_F16_180
+  type: terminal
+  code: F16.180
+  description: Hallucinogen abuse with hallucinogen-induced anxiety disorder
+- id: t_F16_183
+  type: terminal
+  code: F16.183
+  description: Hallucinogen abuse with hallucinogen persisting perception disorder (flashbacks)
+- id: t_F16_188
+  type: terminal
+  code: F16.188
+  description: Hallucinogen abuse with other hallucinogen-induced disorder
+- id: t_F16_19
+  type: terminal
+  code: F16.19
+  description: Hallucinogen abuse with unspecified hallucinogen-induced disorder
+- id: t_F16_20
+  type: terminal
+  code: F16.20
+  description: Hallucinogen dependence, uncomplicated
+- id: t_F16_21
+  type: terminal
+  code: F16.21
+  description: Hallucinogen dependence, in remission
+- id: t_F16_220
+  type: terminal
+  code: F16.220
+  description: Hallucinogen dependence with intoxication, uncomplicated
+- id: t_F16_221
+  type: terminal
+  code: F16.221
+  description: Hallucinogen dependence with intoxication with delirium
+- id: t_F16_229
+  type: terminal
+  code: F16.229
+  description: Hallucinogen dependence with intoxication, unspecified
+- id: t_F16_24
+  type: terminal
+  code: F16.24
+  description: Hallucinogen dependence with hallucinogen-induced mood disorder
+- id: t_F16_250
+  type: terminal
+  code: F16.250
+  description: Hallucinogen dependence with hallucinogen-induced psychotic disorder with delusions
+- id: t_F16_251
+  type: terminal
+  code: F16.251
+  description: Hallucinogen dependence with hallucinogen-induced psychotic disorder with hallucinations
+- id: t_F16_259
+  type: terminal
+  code: F16.259
+  description: Hallucinogen dependence with hallucinogen-induced psychotic disorder, unspecified
+- id: t_F16_280
+  type: terminal
+  code: F16.280
+  description: Hallucinogen dependence with hallucinogen-induced anxiety disorder
+- id: t_F16_283
+  type: terminal
+  code: F16.283
+  description: Hallucinogen dependence with hallucinogen persisting perception disorder (flashbacks)
+- id: t_F16_288
+  type: terminal
+  code: F16.288
+  description: Hallucinogen dependence with other hallucinogen-induced disorder
+- id: t_F16_29
+  type: terminal
+  code: F16.29
+  description: Hallucinogen dependence with unspecified hallucinogen-induced disorder
+- id: t_F16_90
+  type: terminal
+  code: F16.90
+  description: Hallucinogen use, unspecified, uncomplicated
+- id: t_F16_91
+  type: terminal
+  code: F16.91
+  description: Hallucinogen use, unspecified, in remission
+- id: t_F16_920
+  type: terminal
+  code: F16.920
+  description: Hallucinogen use, unspecified with intoxication, uncomplicated
+- id: t_F16_921
+  type: terminal
+  code: F16.921
+  description: Hallucinogen use, unspecified with intoxication with delirium
+- id: t_F16_929
+  type: terminal
+  code: F16.929
+  description: Hallucinogen use, unspecified with intoxication, unspecified
+- id: t_F16_94
+  type: terminal
+  code: F16.94
+  description: Hallucinogen use, unspecified with hallucinogen-induced mood disorder
+- id: t_F16_950
+  type: terminal
+  code: F16.950
+  description: Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder with delusions
+- id: t_F16_951
+  type: terminal
+  code: F16.951
+  description: Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder with hallucinations
+- id: t_F16_959
+  type: terminal
+  code: F16.959
+  description: Hallucinogen use, unspecified with hallucinogen-induced psychotic disorder, unspecified
+- id: t_F16_980
+  type: terminal
+  code: F16.980
+  description: Hallucinogen use, unspecified with hallucinogen-induced anxiety disorder
+- id: t_F16_983
+  type: terminal
+  code: F16.983
+  description: Hallucinogen use, unspecified with hallucinogen persisting perception disorder (flashbacks)
+- id: t_F16_988
+  type: terminal
+  code: F16.988
+  description: Hallucinogen use, unspecified with other hallucinogen-induced disorder
+- id: t_F16_99
+  type: terminal
+  code: F16.99
+  description: Hallucinogen use, unspecified with unspecified hallucinogen-induced disorder

@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M27
+  title: Other diseases of jaws
+  description: Guided coding for other diseases of jaws
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M27
+nodes:
+- id: q_M27
+  type: question
+  question: 'Select the specific type of other diseases of jaws:'
+  answers:
+  - text: Developmental disorders of jaws
+    code: developmental_disorders_of_jaw
+    next: t_M27_0
+  - text: Giant cell granuloma, central
+    code: giant_cell_granuloma_central
+    next: t_M27_1
+  - text: Inflammatory conditions of jaws
+    code: inflammatory_conditions_of_jaw
+    next: t_M27_2
+  - text: Alveolitis of jaws
+    code: alveolitis_of_jaws
+    next: t_M27_3
+  - text: and unspecified cysts of jaw
+    code: and_unspecified_cysts_of_jaw
+    next: q_M27_4
+  - text: Periradicular pathology associated with previous endodontic treatment
+    code: periradicular_pathology_associ
+    next: q_M27_5
+  - text: Endosseous dental implant failure
+    code: endosseous_dental_implant_fail
+    next: q_M27_6
+  - text: specified diseases of jaws
+    code: specified_diseases_of_jaws
+    next: t_M27_8
+  - text: Disease of jaws, unspecified
+    code: disease_of_jaws_unspecified
+    next: t_M27_9
+- id: q_M27_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified cyst of jaw
+    code: unspecified_cyst_of_jaw
+    next: t_M27_40
+  - text: cysts of jaw
+    code: cysts_of_jaw
+    next: t_M27_49
+- id: q_M27_5
+  type: question
+  question: 'Select the specific type of periradicular pathology associated with previous endodontic treatment:'
+  answers:
+  - text: Perforation of root canal space due to endodontic treatment
+    code: perforation_of_root_canal_spac
+    next: t_M27_51
+  - text: Endodontic overfill
+    code: endodontic_overfill
+    next: t_M27_52
+  - text: Endodontic underfill
+    code: endodontic_underfill
+    next: t_M27_53
+  - text: Other periradicular pathology associated with previous endodontic treatment
+    code: other_periradicular_pathology_
+    next: t_M27_59
+- id: q_M27_6
+  type: question
+  question: 'Select the specific type of endosseous dental implant failure:'
+  answers:
+  - text: Osseointegration failure of dental implant
+    code: osseointegration_failure_of_de
+    next: t_M27_61
+  - text: Post-osseointegration biological failure of dental implant
+    code: post_osseointegration_biologic
+    next: t_M27_62
+  - text: Post-osseointegration mechanical failure of dental implant
+    code: post_osseointegration_mechanic
+    next: t_M27_63
+  - text: Other endosseous dental implant failure
+    code: other_endosseous_dental_implan
+    next: t_M27_69
+- id: t_M27_0
+  type: terminal
+  code: M27.0
+  description: Developmental disorders of jaws
+- id: t_M27_1
+  type: terminal
+  code: M27.1
+  description: Giant cell granuloma, central
+- id: t_M27_2
+  type: terminal
+  code: M27.2
+  description: Inflammatory conditions of jaws
+- id: t_M27_3
+  type: terminal
+  code: M27.3
+  description: Alveolitis of jaws
+- id: t_M27_40
+  type: terminal
+  code: M27.40
+  description: Unspecified cyst of jaw
+- id: t_M27_49
+  type: terminal
+  code: M27.49
+  description: Other cysts of jaw
+- id: t_M27_51
+  type: terminal
+  code: M27.51
+  description: Perforation of root canal space due to endodontic treatment
+- id: t_M27_52
+  type: terminal
+  code: M27.52
+  description: Endodontic overfill
+- id: t_M27_53
+  type: terminal
+  code: M27.53
+  description: Endodontic underfill
+- id: t_M27_59
+  type: terminal
+  code: M27.59
+  description: Other periradicular pathology associated with previous endodontic treatment
+- id: t_M27_61
+  type: terminal
+  code: M27.61
+  description: Osseointegration failure of dental implant
+- id: t_M27_62
+  type: terminal
+  code: M27.62
+  description: Post-osseointegration biological failure of dental implant
+- id: t_M27_63
+  type: terminal
+  code: M27.63
+  description: Post-osseointegration mechanical failure of dental implant
+- id: t_M27_69
+  type: terminal
+  code: M27.69
+  description: Other endosseous dental implant failure
+- id: t_M27_8
+  type: terminal
+  code: M27.8
+  description: Other specified diseases of jaws
+- id: t_M27_9
+  type: terminal
+  code: M27.9
+  description: Disease of jaws, unspecified

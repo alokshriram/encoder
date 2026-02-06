@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B52
+  title: Plasmodium malariae malaria
+  description: Guided coding for plasmodium malariae malaria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B52
+nodes:
+- id: q_B52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with nephropathy
+    code: with_nephropathy
+    next: t_B52_0
+  - text: with other complications
+    code: with_other_complications
+    next: t_B52_8
+  - text: without complication
+    code: without_complication
+    next: t_B52_9
+- id: t_B52_0
+  type: terminal
+  code: B52.0
+  description: Plasmodium malariae malaria with nephropathy
+- id: t_B52_8
+  type: terminal
+  code: B52.8
+  description: Plasmodium malariae malaria with other complications
+- id: t_B52_9
+  type: terminal
+  code: B52.9
+  description: Plasmodium malariae malaria without complication

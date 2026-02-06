@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z99
+  title: Dependence on enabling machines and devices, not elsewhere classified
+  description: Guided coding for dependence on enabling machines and devices, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z99
+nodes:
+- id: q_Z99
+  type: question
+  question: 'Select the specific type of dependence on enabling machines and devices, not elsewhere classified:'
+  answers:
+  - text: aspirator
+    code: aspirator
+    next: t_Z99_0
+  - text: respirator
+    code: respirator
+    next: q_Z99_1
+  - text: renal dialysis
+    code: renal_dialysis
+    next: t_Z99_2
+  - text: wheelchair
+    code: wheelchair
+    next: t_Z99_3
+  - text: other enabling machines and devices
+    code: other_enabling_machines_and_de
+    next: q_Z99_8
+- id: q_Z99_1
+  type: question
+  question: 'Select the specific type of dependence on respirator:'
+  answers:
+  - text: '[ventilator] status'
+    code: ventilator_status
+    next: t_Z99_11
+  - text: Encounter for respirator [ventilator] dependence during power failure
+    code: encounter_for_respirator_venti
+    next: t_Z99_12
+- id: q_Z99_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: supplemental oxygen
+    code: supplemental_oxygen
+    next: t_Z99_81
+  - text: Dependence on other enabling machines and devices
+    code: dependence_on_other_enabling_m
+    next: t_Z99_89
+- id: t_Z99_0
+  type: terminal
+  code: Z99.0
+  description: Dependence on aspirator
+- id: t_Z99_11
+  type: terminal
+  code: Z99.11
+  description: Dependence on respirator [ventilator] status
+- id: t_Z99_12
+  type: terminal
+  code: Z99.12
+  description: Encounter for respirator [ventilator] dependence during power failure
+- id: t_Z99_2
+  type: terminal
+  code: Z99.2
+  description: Dependence on renal dialysis
+- id: t_Z99_3
+  type: terminal
+  code: Z99.3
+  description: Dependence on wheelchair
+- id: t_Z99_81
+  type: terminal
+  code: Z99.81
+  description: Dependence on supplemental oxygen
+- id: t_Z99_89
+  type: terminal
+  code: Z99.89
+  description: Dependence on other enabling machines and devices

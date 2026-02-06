@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N21
+  title: Calculus of lower urinary tract
+  description: Guided coding for calculus of lower urinary tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N21
+nodes:
+- id: q_N21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in bladder
+    code: in_bladder
+    next: t_N21_0
+  - text: in urethra
+    code: in_urethra
+    next: t_N21_1
+  - text: Other lower urinary tract calculus
+    code: other_lower_urinary_tract_calc
+    next: t_N21_8
+  - text: unspecified
+    code: unspecified
+    next: t_N21_9
+- id: t_N21_0
+  type: terminal
+  code: N21.0
+  description: Calculus in bladder
+- id: t_N21_1
+  type: terminal
+  code: N21.1
+  description: Calculus in urethra
+- id: t_N21_8
+  type: terminal
+  code: N21.8
+  description: Other lower urinary tract calculus
+- id: t_N21_9
+  type: terminal
+  code: N21.9
+  description: Calculus of lower urinary tract, unspecified

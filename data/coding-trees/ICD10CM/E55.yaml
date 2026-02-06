@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E55
+  title: Vitamin D deficiency
+  description: Guided coding for vitamin d deficiency
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E55
+nodes:
+- id: q_E55
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rickets, active
+    code: rickets_active
+    next: t_E55_0
+  - text: unspecified
+    code: unspecified
+    next: t_E55_9
+- id: t_E55_0
+  type: terminal
+  code: E55.0
+  description: Rickets, active
+- id: t_E55_9
+  type: terminal
+  code: E55.9
+  description: Vitamin D deficiency, unspecified

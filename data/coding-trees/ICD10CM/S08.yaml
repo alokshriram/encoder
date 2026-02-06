@@ -1,0 +1,330 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S08
+  title: Avulsion and traumatic amputation of part of head
+  description: Guided coding for avulsion and traumatic amputation of part of head
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S08
+nodes:
+- id: q_S08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of scalp
+    code: of_scalp
+    next: q_S08_0
+  - text: Traumatic amputation of ear
+    code: traumatic_amputation_of_ear
+    next: q_S08_1
+  - text: Traumatic amputation of other parts of head
+    code: traumatic_amputation_of_other_
+    next: q_S08_8
+- id: q_S08_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S08_0XXS
+- id: q_S08_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_111D
+  - text: sequela
+    code: sequela
+    next: t_S08_111S
+- id: q_S08_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_112D
+  - text: sequela
+    code: sequela
+    next: t_S08_112S
+- id: q_S08_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_119D
+  - text: sequela
+    code: sequela
+    next: t_S08_119S
+- id: q_S08_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: q_S08_111
+  - text: left ear
+    code: left_ear
+    next: q_S08_112
+  - text: unspecified ear
+    code: unspecified_ear
+    next: q_S08_119
+- id: q_S08_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_121D
+  - text: sequela
+    code: sequela
+    next: t_S08_121S
+- id: q_S08_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_122D
+  - text: sequela
+    code: sequela
+    next: t_S08_122S
+- id: q_S08_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_129D
+  - text: sequela
+    code: sequela
+    next: t_S08_129S
+- id: q_S08_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: q_S08_121
+  - text: left ear
+    code: left_ear
+    next: q_S08_122
+  - text: unspecified ear
+    code: unspecified_ear
+    next: q_S08_129
+- id: q_S08_1
+  type: question
+  question: 'Select the specific type of traumatic amputation of ear:'
+  answers:
+  - text: Complete traumatic amputation of ear
+    code: complete_traumatic_amputation_
+    next: q_S08_11
+  - text: Partial traumatic amputation of ear
+    code: partial_traumatic_amputation_o
+    next: q_S08_12
+- id: q_S08_811
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_811A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_811D
+  - text: sequela
+    code: sequela
+    next: t_S08_811S
+- id: q_S08_812
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_812A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_812D
+  - text: sequela
+    code: sequela
+    next: t_S08_812S
+- id: q_S08_81
+  type: question
+  question: 'Select the specific type of traumatic amputation of nose:'
+  answers:
+  - text: Complete traumatic amputation of nose
+    code: complete_traumatic_amputation_
+    next: q_S08_811
+  - text: Partial traumatic amputation of nose
+    code: partial_traumatic_amputation_o
+    next: q_S08_812
+- id: q_S08_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S08_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S08_89XD
+  - text: sequela
+    code: sequela
+    next: t_S08_89XS
+- id: q_S08_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nose
+    code: nose
+    next: q_S08_81
+  - text: Traumatic amputation of other parts of head
+    code: traumatic_amputation_of_other_
+    next: q_S08_89
+- id: t_S08_0XXA
+  type: terminal
+  code: S08.0XXA
+  description: Avulsion of scalp, initial encounter
+- id: t_S08_0XXD
+  type: terminal
+  code: S08.0XXD
+  description: Avulsion of scalp, subsequent encounter
+- id: t_S08_0XXS
+  type: terminal
+  code: S08.0XXS
+  description: Avulsion of scalp, sequela
+- id: t_S08_111A
+  type: terminal
+  code: S08.111A
+  description: Complete traumatic amputation of right ear, initial encounter
+- id: t_S08_111D
+  type: terminal
+  code: S08.111D
+  description: Complete traumatic amputation of right ear, subsequent encounter
+- id: t_S08_111S
+  type: terminal
+  code: S08.111S
+  description: Complete traumatic amputation of right ear, sequela
+- id: t_S08_112A
+  type: terminal
+  code: S08.112A
+  description: Complete traumatic amputation of left ear, initial encounter
+- id: t_S08_112D
+  type: terminal
+  code: S08.112D
+  description: Complete traumatic amputation of left ear, subsequent encounter
+- id: t_S08_112S
+  type: terminal
+  code: S08.112S
+  description: Complete traumatic amputation of left ear, sequela
+- id: t_S08_119A
+  type: terminal
+  code: S08.119A
+  description: Complete traumatic amputation of unspecified ear, initial encounter
+- id: t_S08_119D
+  type: terminal
+  code: S08.119D
+  description: Complete traumatic amputation of unspecified ear, subsequent encounter
+- id: t_S08_119S
+  type: terminal
+  code: S08.119S
+  description: Complete traumatic amputation of unspecified ear, sequela
+- id: t_S08_121A
+  type: terminal
+  code: S08.121A
+  description: Partial traumatic amputation of right ear, initial encounter
+- id: t_S08_121D
+  type: terminal
+  code: S08.121D
+  description: Partial traumatic amputation of right ear, subsequent encounter
+- id: t_S08_121S
+  type: terminal
+  code: S08.121S
+  description: Partial traumatic amputation of right ear, sequela
+- id: t_S08_122A
+  type: terminal
+  code: S08.122A
+  description: Partial traumatic amputation of left ear, initial encounter
+- id: t_S08_122D
+  type: terminal
+  code: S08.122D
+  description: Partial traumatic amputation of left ear, subsequent encounter
+- id: t_S08_122S
+  type: terminal
+  code: S08.122S
+  description: Partial traumatic amputation of left ear, sequela
+- id: t_S08_129A
+  type: terminal
+  code: S08.129A
+  description: Partial traumatic amputation of unspecified ear, initial encounter
+- id: t_S08_129D
+  type: terminal
+  code: S08.129D
+  description: Partial traumatic amputation of unspecified ear, subsequent encounter
+- id: t_S08_129S
+  type: terminal
+  code: S08.129S
+  description: Partial traumatic amputation of unspecified ear, sequela
+- id: t_S08_811A
+  type: terminal
+  code: S08.811A
+  description: Complete traumatic amputation of nose, initial encounter
+- id: t_S08_811D
+  type: terminal
+  code: S08.811D
+  description: Complete traumatic amputation of nose, subsequent encounter
+- id: t_S08_811S
+  type: terminal
+  code: S08.811S
+  description: Complete traumatic amputation of nose, sequela
+- id: t_S08_812A
+  type: terminal
+  code: S08.812A
+  description: Partial traumatic amputation of nose, initial encounter
+- id: t_S08_812D
+  type: terminal
+  code: S08.812D
+  description: Partial traumatic amputation of nose, subsequent encounter
+- id: t_S08_812S
+  type: terminal
+  code: S08.812S
+  description: Partial traumatic amputation of nose, sequela
+- id: t_S08_89XA
+  type: terminal
+  code: S08.89XA
+  description: Traumatic amputation of other parts of head, initial encounter
+- id: t_S08_89XD
+  type: terminal
+  code: S08.89XD
+  description: Traumatic amputation of other parts of head, subsequent encounter
+- id: t_S08_89XS
+  type: terminal
+  code: S08.89XS
+  description: Traumatic amputation of other parts of head, sequela

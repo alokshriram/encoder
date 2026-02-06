@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P10
+  title: Intracranial laceration and hemorrhage due to birth injury
+  description: Guided coding for intracranial laceration and hemorrhage due to birth injury
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P10
+nodes:
+- id: q_P10
+  type: question
+  question: 'Select the specific type of intracranial laceration and hemorrhage due to birth injury:'
+  answers:
+  - text: Subdural hemorrhage due to birth injury
+    code: subdural_hemorrhage_due_to_bir
+    next: t_P10_0
+  - text: Cerebral hemorrhage due to birth injury
+    code: cerebral_hemorrhage_due_to_bir
+    next: t_P10_1
+  - text: Intraventricular hemorrhage due to birth injury
+    code: intraventricular_hemorrhage_du
+    next: t_P10_2
+  - text: Subarachnoid hemorrhage due to birth injury
+    code: subarachnoid_hemorrhage_due_to
+    next: t_P10_3
+  - text: Tentorial tear due to birth injury
+    code: tentorial_tear_due_to_birth_in
+    next: t_P10_4
+  - text: Other intracranial lacerations and hemorrhages due to birth injury
+    code: other_intracranial_lacerations
+    next: t_P10_8
+  - text: Unspecified intracranial laceration and hemorrhage due to birth injury
+    code: unspecified_intracranial_lacer
+    next: t_P10_9
+- id: t_P10_0
+  type: terminal
+  code: P10.0
+  description: Subdural hemorrhage due to birth injury
+- id: t_P10_1
+  type: terminal
+  code: P10.1
+  description: Cerebral hemorrhage due to birth injury
+- id: t_P10_2
+  type: terminal
+  code: P10.2
+  description: Intraventricular hemorrhage due to birth injury
+- id: t_P10_3
+  type: terminal
+  code: P10.3
+  description: Subarachnoid hemorrhage due to birth injury
+- id: t_P10_4
+  type: terminal
+  code: P10.4
+  description: Tentorial tear due to birth injury
+- id: t_P10_8
+  type: terminal
+  code: P10.8
+  description: Other intracranial lacerations and hemorrhages due to birth injury
+- id: t_P10_9
+  type: terminal
+  code: P10.9
+  description: Unspecified intracranial laceration and hemorrhage due to birth injury

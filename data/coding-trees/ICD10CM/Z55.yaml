@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z55
+  title: Problems related to education and literacy
+  description: Guided coding for problems related to education and literacy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z55
+nodes:
+- id: q_Z55
+  type: question
+  question: 'Select the specific type of problems related to education and literacy:'
+  answers:
+  - text: Illiteracy and low-level literacy
+    code: illiteracy_and_low_level_liter
+    next: t_Z55_0
+  - text: Schooling unavailable and unattainable
+    code: schooling_unavailable_and_unat
+    next: t_Z55_1
+  - text: Failed school examinations
+    code: failed_school_examinations
+    next: t_Z55_2
+  - text: Underachievement in school
+    code: underachievement_in_school
+    next: t_Z55_3
+  - text: Educational maladjustment and discord with teachers and classmates
+    code: educational_maladjustment_and_
+    next: t_Z55_4
+  - text: Less than a high school diploma
+    code: less_than_a_high_school_diplom
+    next: t_Z55_5
+  - text: health literacy
+    code: health_literacy
+    next: t_Z55_6
+  - text: Other problems related to education and literacy
+    code: other_problems_related_to_educ
+    next: t_Z55_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z55_9
+- id: t_Z55_0
+  type: terminal
+  code: Z55.0
+  description: Illiteracy and low-level literacy
+- id: t_Z55_1
+  type: terminal
+  code: Z55.1
+  description: Schooling unavailable and unattainable
+- id: t_Z55_2
+  type: terminal
+  code: Z55.2
+  description: Failed school examinations
+- id: t_Z55_3
+  type: terminal
+  code: Z55.3
+  description: Underachievement in school
+- id: t_Z55_4
+  type: terminal
+  code: Z55.4
+  description: Educational maladjustment and discord with teachers and classmates
+- id: t_Z55_5
+  type: terminal
+  code: Z55.5
+  description: Less than a high school diploma
+- id: t_Z55_6
+  type: terminal
+  code: Z55.6
+  description: Problems related to health literacy
+- id: t_Z55_8
+  type: terminal
+  code: Z55.8
+  description: Other problems related to education and literacy
+- id: t_Z55_9
+  type: terminal
+  code: Z55.9
+  description: Problems related to education and literacy, unspecified

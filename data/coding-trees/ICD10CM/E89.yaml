@@ -1,0 +1,149 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E89
+  title: Postprocedural endocrine and metabolic complications and disorders, not elsewhere classified
+  description: Guided coding for postprocedural endocrine and metabolic complications and disorders, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E89
+nodes:
+- id: q_E89
+  type: question
+  question: 'Select the specific type of postprocedural endocrine and metabolic complications and disorders, not elsewhere
+    classified:'
+  answers:
+  - text: hypothyroidism
+    code: hypothyroidism
+    next: t_E89_0
+  - text: hypoinsulinemia
+    code: hypoinsulinemia
+    next: t_E89_1
+  - text: hypoparathyroidism
+    code: hypoparathyroidism
+    next: t_E89_2
+  - text: hypopituitarism
+    code: hypopituitarism
+    next: t_E89_3
+  - text: ovarian failure
+    code: ovarian_failure
+    next: q_E89_4
+  - text: testicular hypofunction
+    code: testicular_hypofunction
+    next: t_E89_5
+  - text: adrenocortical (-medullary) hypofunction
+    code: adrenocortical_medullary_hypof
+    next: t_E89_6
+  - text: Other postprocedural endocrine and metabolic complications and disorders
+    code: other_postprocedural_endocrine
+    next: q_E89_8
+- id: q_E89_4
+  type: question
+  question: 'Select the specific type of postprocedural ovarian failure:'
+  answers:
+  - text: Asymptomatic postprocedural ovarian failure
+    code: asymptomatic_postprocedural_ov
+    next: t_E89_40
+  - text: Symptomatic postprocedural ovarian failure
+    code: symptomatic_postprocedural_ova
+    next: t_E89_41
+- id: q_E89_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an endocrine system procedure
+    code: an_endocrine_system_procedure
+    next: t_E89_810
+  - text: other procedure
+    code: other_procedure
+    next: t_E89_811
+- id: q_E89_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of an endocrine system organ or structure following an endocrine system procedure
+    code: of_an_endocrine_system_organ_o
+    next: t_E89_820
+  - text: of an endocrine system organ or structure following other procedure
+    code: of_an_endocrine_system_organ_o_2
+    next: t_E89_821
+  - text: seroma of an endocrine system organ or structure following an endocrine system procedure
+    code: seroma_of_an_endocrine_system_
+    next: t_E89_822
+  - text: seroma of an endocrine system organ or structure following other procedure
+    code: seroma_of_an_endocrine_system__2
+    next: t_E89_823
+- id: q_E89_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postprocedural hemorrhage of an endocrine system organ or structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_E89_81
+  - text: Postprocedural hematoma and seroma of an endocrine system organ or structure
+    code: postprocedural_hematoma_and_se
+    next: q_E89_82
+  - text: Other postprocedural endocrine and metabolic complications and disorders
+    code: other_postprocedural_endocrine
+    next: t_E89_89
+- id: t_E89_0
+  type: terminal
+  code: E89.0
+  description: Postprocedural hypothyroidism
+- id: t_E89_1
+  type: terminal
+  code: E89.1
+  description: Postprocedural hypoinsulinemia
+- id: t_E89_2
+  type: terminal
+  code: E89.2
+  description: Postprocedural hypoparathyroidism
+- id: t_E89_3
+  type: terminal
+  code: E89.3
+  description: Postprocedural hypopituitarism
+- id: t_E89_40
+  type: terminal
+  code: E89.40
+  description: Asymptomatic postprocedural ovarian failure
+- id: t_E89_41
+  type: terminal
+  code: E89.41
+  description: Symptomatic postprocedural ovarian failure
+- id: t_E89_5
+  type: terminal
+  code: E89.5
+  description: Postprocedural testicular hypofunction
+- id: t_E89_6
+  type: terminal
+  code: E89.6
+  description: Postprocedural adrenocortical (-medullary) hypofunction
+- id: t_E89_810
+  type: terminal
+  code: E89.810
+  description: Postprocedural hemorrhage of an endocrine system organ or structure following an endocrine system procedure
+- id: t_E89_811
+  type: terminal
+  code: E89.811
+  description: Postprocedural hemorrhage of an endocrine system organ or structure following other procedure
+- id: t_E89_820
+  type: terminal
+  code: E89.820
+  description: Postprocedural hematoma of an endocrine system organ or structure following an endocrine system procedure
+- id: t_E89_821
+  type: terminal
+  code: E89.821
+  description: Postprocedural hematoma of an endocrine system organ or structure following other procedure
+- id: t_E89_822
+  type: terminal
+  code: E89.822
+  description: Postprocedural seroma of an endocrine system organ or structure following an endocrine system procedure
+- id: t_E89_823
+  type: terminal
+  code: E89.823
+  description: Postprocedural seroma of an endocrine system organ or structure following other procedure
+- id: t_E89_89
+  type: terminal
+  code: E89.89
+  description: Other postprocedural endocrine and metabolic complications and disorders

@@ -2,357 +2,843 @@ tree:
   code_system: ICD10CM
   entry_code: E11
   title: Type 2 diabetes mellitus
-  description: Guided coding for Type 2 diabetes mellitus with complications
+  description: Guided coding for type 2 diabetes mellitus
   version: '1.0'
   generated: '2026-02-05'
-  reviewed: true
-  generator: manual
-
-root: q1_complications
-
+  reviewed: false
+  generator: rules
+root: q_E11
 nodes:
-  # First question: Complications present?
-  - id: q1_complications
-    type: question
-    question: Are there documented diabetic complications?
-    help: >
-      Type 2 diabetes codes are organized by organ system complications.
-      Select the primary complication or 'without complications' if diabetes
-      is well-controlled with no end-organ damage documented.
-    answers:
-      - text: Hyperosmolarity
-        code: hyperosmolarity
-        next: q2_hyperosmolarity
-      - text: Ketoacidosis
-        code: ketoacidosis
-        next: q2_ketoacidosis
-      - text: Kidney complications
-        code: kidney
-        next: q2_kidney
-      - text: Eye complications
-        code: eye
-        next: q2_eye
-      - text: Neurological complications
-        code: neuro
-        next: q2_neuro
-      - text: Circulatory complications
-        code: circulatory
-        next: q2_circulatory
-      - text: Other specified complications
-        code: other
-        next: q2_other
-      - text: Unspecified complications
-        code: unspecified_comp
-        next: t_E11_8
-      - text: Without complications
-        code: no_complications
-        next: t_E11_9
-
-  # Hyperosmolarity sub-questions
-  - id: q2_hyperosmolarity
-    type: question
-    question: Is coma present?
-    help: Hyperosmolar hyperglycemic state (HHS) may present with or without coma.
-    answers:
-      - text: With hyperosmolar coma
-        code: with_coma
-        next: t_E11_01
-      - text: Without coma
-        code: without_coma
-        next: t_E11_00
-
-  # Ketoacidosis sub-questions
-  - id: q2_ketoacidosis
-    type: question
-    question: Is coma present?
-    help: Diabetic ketoacidosis (DKA) - uncommon in Type 2 but can occur.
-    answers:
-      - text: With coma
-        code: with_coma
-        next: t_E11_11
-      - text: Without coma
-        code: without_coma
-        next: t_E11_10
-
-  # Kidney complications
-  - id: q2_kidney
-    type: question
-    question: What type of kidney complication?
-    help: >
-      Diabetic nephropathy progresses through stages. CKD staging should be
-      coded additionally when documented.
-    answers:
-      - text: Diabetic nephropathy
-        code: nephropathy
-        next: t_E11_21
-      - text: Diabetic chronic kidney disease
-        code: ckd
-        next: t_E11_22
-      - text: Other diabetic kidney complication
-        code: other_kidney
-        next: t_E11_29
-
-  # Eye complications
-  - id: q2_eye
-    type: question
-    question: What type of eye complication?
-    help: >
-      Diabetic retinopathy is the most common. Severity and presence of macular
-      edema should be documented. Additional codes for laterality may apply.
-    answers:
-      - text: Diabetic retinopathy
-        code: retinopathy
-        next: q3_retinopathy
-      - text: Diabetic cataract
-        code: cataract
-        next: t_E11_36
-      - text: Other diabetic ophthalmic complication
-        code: other_eye
-        next: t_E11_39
-
-  # Retinopathy severity
-  - id: q3_retinopathy
-    type: question
-    question: What is the retinopathy severity?
-    help: >
-      NPDR = Non-proliferative diabetic retinopathy (mild, moderate, severe).
-      PDR = Proliferative diabetic retinopathy. Specify macular edema separately.
-    answers:
-      - text: Unspecified retinopathy
-        code: unspecified
-        next: t_E11_319
-      - text: Mild NPDR
-        code: mild_npdr
-        next: t_E11_329
-      - text: Moderate NPDR
-        code: moderate_npdr
-        next: t_E11_339
-      - text: Severe NPDR
-        code: severe_npdr
-        next: t_E11_349
-      - text: Proliferative retinopathy (PDR)
-        code: pdr
-        next: t_E11_359
-
-  # Neurological complications
-  - id: q2_neuro
-    type: question
-    question: What type of neurological complication?
-    help: Diabetic neuropathy can affect peripheral or autonomic nerves.
-    answers:
-      - text: Unspecified neuropathy
-        code: unspecified
-        next: t_E11_40
-      - text: Peripheral neuropathy (polyneuropathy)
-        code: peripheral
-        next: t_E11_42
-      - text: Autonomic neuropathy
-        code: autonomic
-        next: t_E11_43
-      - text: Diabetic amyotrophy
-        code: amyotrophy
-        next: t_E11_44
-      - text: Other neurological complication
-        code: other_neuro
-        next: t_E11_49
-
-  # Circulatory complications
-  - id: q2_circulatory
-    type: question
-    question: What type of circulatory complication?
-    help: >
-      Peripheral angiopathy includes both atherosclerosis and microvascular disease.
-      Gangrene indicates severe ischemia.
-    answers:
-      - text: Peripheral angiopathy without gangrene
-        code: angiopathy
-        next: t_E11_51
-      - text: Peripheral angiopathy with gangrene
-        code: gangrene
-        next: t_E11_52
-      - text: Other circulatory complication
-        code: other_circ
-        next: t_E11_59
-
-  # Other complications
-  - id: q2_other
-    type: question
-    question: What other complication?
-    help: Select the most specific complication documented.
-    answers:
-      - text: Diabetic arthropathy
-        code: arthropathy
-        next: t_E11_610
-      - text: Diabetic skin complication
-        code: skin
-        next: t_E11_620
-      - text: Oral complications
-        code: oral
-        next: t_E11_630
-      - text: Hypoglycemia
-        code: hypoglycemia
-        next: t_E11_649
-      - text: Hyperglycemia
-        code: hyperglycemia
-        next: t_E11_65
-      - text: Other specified complication
-        code: other_spec
-        next: t_E11_69
-
-  # Terminal nodes - Hyperosmolarity
-  - id: t_E11_00
-    type: terminal
-    code: E11.00
-    description: Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
-
-  - id: t_E11_01
-    type: terminal
-    code: E11.01
-    description: Type 2 diabetes mellitus with hyperosmolarity with coma
-
-  # Terminal nodes - Ketoacidosis
-  - id: t_E11_10
-    type: terminal
-    code: E11.10
-    description: Type 2 diabetes mellitus with ketoacidosis without coma
-
-  - id: t_E11_11
-    type: terminal
-    code: E11.11
-    description: Type 2 diabetes mellitus with ketoacidosis with coma
-
-  # Terminal nodes - Kidney
-  - id: t_E11_21
-    type: terminal
-    code: E11.21
-    description: Type 2 diabetes mellitus with diabetic nephropathy
-
-  - id: t_E11_22
-    type: terminal
-    code: E11.22
-    description: Type 2 diabetes mellitus with diabetic chronic kidney disease
-
-  - id: t_E11_29
-    type: terminal
-    code: E11.29
-    description: Type 2 diabetes mellitus with other diabetic kidney complication
-
-  # Terminal nodes - Retinopathy (using unspecified laterality for simplicity)
-  - id: t_E11_319
-    type: terminal
-    code: E11.319
-    description: Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema
-
-  - id: t_E11_329
-    type: terminal
-    code: E11.329
-    description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
-
-  - id: t_E11_339
-    type: terminal
-    code: E11.339
-    description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
-
-  - id: t_E11_349
-    type: terminal
-    code: E11.349
-    description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
-
-  - id: t_E11_359
-    type: terminal
-    code: E11.359
-    description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
-
-  - id: t_E11_36
-    type: terminal
-    code: E11.36
-    description: Type 2 diabetes mellitus with diabetic cataract
-
-  - id: t_E11_39
-    type: terminal
-    code: E11.39
-    description: Type 2 diabetes mellitus with other diabetic ophthalmic complication
-
-  # Terminal nodes - Neurological
-  - id: t_E11_40
-    type: terminal
-    code: E11.40
-    description: Type 2 diabetes mellitus with diabetic neuropathy, unspecified
-
-  - id: t_E11_42
-    type: terminal
-    code: E11.42
-    description: Type 2 diabetes mellitus with diabetic polyneuropathy
-
-  - id: t_E11_43
-    type: terminal
-    code: E11.43
-    description: Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy
-
-  - id: t_E11_44
-    type: terminal
-    code: E11.44
-    description: Type 2 diabetes mellitus with diabetic amyotrophy
-
-  - id: t_E11_49
-    type: terminal
-    code: E11.49
-    description: Type 2 diabetes mellitus with other diabetic neurological complication
-
-  # Terminal nodes - Circulatory
-  - id: t_E11_51
-    type: terminal
-    code: E11.51
-    description: Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene
-
-  - id: t_E11_52
-    type: terminal
-    code: E11.52
-    description: Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene
-
-  - id: t_E11_59
-    type: terminal
-    code: E11.59
-    description: Type 2 diabetes mellitus with other circulatory complications
-
-  # Terminal nodes - Other
-  - id: t_E11_610
-    type: terminal
-    code: E11.610
-    description: Type 2 diabetes mellitus with diabetic neuropathic arthropathy
-
-  - id: t_E11_620
-    type: terminal
-    code: E11.620
-    description: Type 2 diabetes mellitus with diabetic dermatitis
-
-  - id: t_E11_630
-    type: terminal
-    code: E11.630
-    description: Type 2 diabetes mellitus with periodontal disease
-
-  - id: t_E11_649
-    type: terminal
-    code: E11.649
-    description: Type 2 diabetes mellitus with hypoglycemia without coma
-
-  - id: t_E11_65
-    type: terminal
-    code: E11.65
-    description: Type 2 diabetes mellitus with hyperglycemia
-
-  - id: t_E11_69
-    type: terminal
-    code: E11.69
-    description: Type 2 diabetes mellitus with other specified complication
-
-  # Terminal nodes - Unspecified/Without
-  - id: t_E11_8
-    type: terminal
-    code: E11.8
-    description: Type 2 diabetes mellitus with unspecified complications
-
-  - id: t_E11_9
-    type: terminal
-    code: E11.9
-    description: Type 2 diabetes mellitus without complications
+- id: q_E11
+  type: question
+  question: 'Select the specific type of type 2 diabetes mellitus:'
+  answers:
+  - text: with hyperosmolarity
+    code: with_hyperosmolarity
+    next: q_E11_0
+  - text: with ketoacidosis
+    code: with_ketoacidosis
+    next: q_E11_1
+  - text: with kidney complications
+    code: with_kidney_complications
+    next: q_E11_2
+  - text: with ophthalmic complications
+    code: with_ophthalmic_complications
+    next: q_E11_3
+  - text: with neurological complications
+    code: with_neurological_complication
+    next: q_E11_4
+  - text: with circulatory complications
+    code: with_circulatory_complications
+    next: q_E11_5
+  - text: with other specified complications
+    code: with_other_specified_complicat
+    next: q_E11_6
+  - text: with unspecified complications
+    code: with_unspecified_complications
+    next: t_E11_8
+  - text: without complications
+    code: without_complications
+    next: t_E11_9
+  - text: without complications in remission
+    code: without_complications_in_remis
+    next: t_E11_A
+- id: q_E11_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+    code: without_nonketotic_hyperglycem
+    next: t_E11_00
+  - text: with coma
+    code: with_coma
+    next: t_E11_01
+- id: q_E11_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_E11_10
+  - text: with coma
+    code: with_coma
+    next: t_E11_11
+- id: q_E11_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: diabetic nephropathy
+    code: diabetic_nephropathy
+    next: t_E11_21
+  - text: diabetic chronic kidney disease
+    code: diabetic_chronic_kidney_diseas
+    next: t_E11_22
+  - text: other diabetic kidney complication
+    code: other_diabetic_kidney_complica
+    next: t_E11_29
+- id: q_E11_31
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_E11_311
+  - text: without macular edema
+    code: without_macular_edema
+    next: t_E11_319
+- id: q_E11_321
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3211
+  - text: left eye
+    code: left_eye
+    next: t_E11_3212
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3219
+- id: q_E11_329
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3291
+  - text: left eye
+    code: left_eye
+    next: t_E11_3292
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3293
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3299
+- id: q_E11_32
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E11_321
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E11_329
+- id: q_E11_331
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3311
+  - text: left eye
+    code: left_eye
+    next: t_E11_3312
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3313
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3319
+- id: q_E11_339
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3391
+  - text: left eye
+    code: left_eye
+    next: t_E11_3392
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3393
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3399
+- id: q_E11_33
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E11_331
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E11_339
+- id: q_E11_341
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3411
+  - text: left eye
+    code: left_eye
+    next: t_E11_3412
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3413
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3419
+- id: q_E11_349
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3491
+  - text: left eye
+    code: left_eye
+    next: t_E11_3492
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3493
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3499
+- id: q_E11_34
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E11_341
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E11_349
+- id: q_E11_351
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3511
+  - text: left eye
+    code: left_eye
+    next: t_E11_3512
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3513
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3519
+- id: q_E11_352
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3521
+  - text: left eye
+    code: left_eye
+    next: t_E11_3522
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3523
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3529
+- id: q_E11_353
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3531
+  - text: left eye
+    code: left_eye
+    next: t_E11_3532
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3533
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3539
+- id: q_E11_354
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3541
+  - text: left eye
+    code: left_eye
+    next: t_E11_3542
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3543
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3549
+- id: q_E11_355
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3551
+  - text: left eye
+    code: left_eye
+    next: t_E11_3552
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3553
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3559
+- id: q_E11_359
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_3591
+  - text: left eye
+    code: left_eye
+    next: t_E11_3592
+  - text: bilateral
+    code: bilateral
+    next: t_E11_3593
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_3599
+- id: q_E11_35
+  type: question
+  question: 'Select the specific type of type 2 diabetes mellitus with proliferative diabetic retinopathy:'
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E11_351
+  - text: with traction retinal detachment involving the macula
+    code: with_traction_retinal_detachme
+    next: q_E11_352
+  - text: with traction retinal detachment not involving the macula
+    code: with_traction_retinal_detachme_2
+    next: q_E11_353
+  - text: with combined traction retinal detachment and rhegmatogenous retinal detachment
+    code: with_combined_traction_retinal
+    next: q_E11_354
+  - text: stable proliferative diabetic retinopathy
+    code: stable_proliferative_diabetic_
+    next: q_E11_355
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E11_359
+- id: q_E11_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E11_37X1
+  - text: left eye
+    code: left_eye
+    next: t_E11_37X2
+  - text: bilateral
+    code: bilateral
+    next: t_E11_37X3
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E11_37X9
+- id: q_E11_3
+  type: question
+  question: 'Select the specific type of type 2 diabetes mellitus with ophthalmic complications:'
+  answers:
+  - text: unspecified diabetic retinopathy
+    code: unspecified_diabetic_retinopat
+    next: q_E11_31
+  - text: mild nonproliferative diabetic retinopathy
+    code: mild_nonproliferative_diabetic
+    next: q_E11_32
+  - text: moderate nonproliferative diabetic retinopathy
+    code: moderate_nonproliferative_diab
+    next: q_E11_33
+  - text: severe nonproliferative diabetic retinopathy
+    code: severe_nonproliferative_diabet
+    next: q_E11_34
+  - text: proliferative diabetic retinopathy
+    code: proliferative_diabetic_retinop
+    next: q_E11_35
+  - text: diabetic cataract
+    code: diabetic_cataract
+    next: t_E11_36
+  - text: diabetic macular edema, resolved following treatment
+    code: diabetic_macular_edema_resolve
+    next: q_E11_37
+  - text: other diabetic ophthalmic complication
+    code: other_diabetic_ophthalmic_comp
+    next: t_E11_39
+- id: q_E11_4
+  type: question
+  question: 'Select the specific type of type 2 diabetes mellitus with neurological complications:'
+  answers:
+  - text: diabetic neuropathy, unspecified
+    code: diabetic_neuropathy_unspecifie
+    next: t_E11_40
+  - text: diabetic mononeuropathy
+    code: diabetic_mononeuropathy
+    next: t_E11_41
+  - text: diabetic polyneuropathy
+    code: diabetic_polyneuropathy
+    next: t_E11_42
+  - text: diabetic autonomic (poly)neuropathy
+    code: diabetic_autonomic_poly_neurop
+    next: t_E11_43
+  - text: diabetic amyotrophy
+    code: diabetic_amyotrophy
+    next: t_E11_44
+  - text: other diabetic neurological complication
+    code: other_diabetic_neurological_co
+    next: t_E11_49
+- id: q_E11_5
+  type: question
+  question: Are complications present?
+  answers:
+  - text: diabetic peripheral angiopathy without gangrene
+    code: diabetic_peripheral_angiopathy
+    next: t_E11_51
+  - text: diabetic peripheral angiopathy with gangrene
+    code: diabetic_peripheral_angiopathy_2
+    next: t_E11_52
+  - text: other circulatory complications
+    code: other_circulatory_complication
+    next: t_E11_59
+- id: q_E11_61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: neuropathic arthropathy
+    code: neuropathic_arthropathy
+    next: t_E11_610
+  - text: other diabetic arthropathy
+    code: other_diabetic_arthropathy
+    next: t_E11_618
+- id: q_E11_62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diabetic dermatitis
+    code: diabetic_dermatitis
+    next: t_E11_620
+  - text: foot ulcer
+    code: foot_ulcer
+    next: t_E11_621
+  - text: other skin ulcer
+    code: other_skin_ulcer
+    next: t_E11_622
+  - text: other skin complications
+    code: other_skin_complications
+    next: t_E11_628
+- id: q_E11_63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: periodontal disease
+    code: periodontal_disease
+    next: t_E11_630
+  - text: other oral complications
+    code: other_oral_complications
+    next: t_E11_638
+- id: q_E11_64
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with coma
+    code: with_coma
+    next: t_E11_641
+  - text: without coma
+    code: without_coma
+    next: t_E11_649
+- id: q_E11_6
+  type: question
+  question: 'Select the specific type of type 2 diabetes mellitus with other specified complications:'
+  answers:
+  - text: diabetic arthropathy
+    code: diabetic_arthropathy
+    next: q_E11_61
+  - text: skin complications
+    code: skin_complications
+    next: q_E11_62
+  - text: oral complications
+    code: oral_complications
+    next: q_E11_63
+  - text: hypoglycemia
+    code: hypoglycemia
+    next: q_E11_64
+  - text: hyperglycemia
+    code: hyperglycemia
+    next: t_E11_65
+  - text: complication
+    code: complication
+    next: t_E11_69
+- id: t_E11_00
+  type: terminal
+  code: E11.00
+  description: Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+- id: t_E11_01
+  type: terminal
+  code: E11.01
+  description: Type 2 diabetes mellitus with hyperosmolarity with coma
+- id: t_E11_10
+  type: terminal
+  code: E11.10
+  description: Type 2 diabetes mellitus with ketoacidosis without coma
+- id: t_E11_11
+  type: terminal
+  code: E11.11
+  description: Type 2 diabetes mellitus with ketoacidosis with coma
+- id: t_E11_21
+  type: terminal
+  code: E11.21
+  description: Type 2 diabetes mellitus with diabetic nephropathy
+- id: t_E11_22
+  type: terminal
+  code: E11.22
+  description: Type 2 diabetes mellitus with diabetic chronic kidney disease
+- id: t_E11_29
+  type: terminal
+  code: E11.29
+  description: Type 2 diabetes mellitus with other diabetic kidney complication
+- id: t_E11_311
+  type: terminal
+  code: E11.311
+  description: Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema
+- id: t_E11_319
+  type: terminal
+  code: E11.319
+  description: Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+- id: t_E11_3211
+  type: terminal
+  code: E11.3211
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E11_3212
+  type: terminal
+  code: E11.3212
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E11_3213
+  type: terminal
+  code: E11.3213
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E11_3219
+  type: terminal
+  code: E11.3219
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+- id: t_E11_3291
+  type: terminal
+  code: E11.3291
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E11_3292
+  type: terminal
+  code: E11.3292
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E11_3293
+  type: terminal
+  code: E11.3293
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E11_3299
+  type: terminal
+  code: E11.3299
+  description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E11_3311
+  type: terminal
+  code: E11.3311
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E11_3312
+  type: terminal
+  code: E11.3312
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E11_3313
+  type: terminal
+  code: E11.3313
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E11_3319
+  type: terminal
+  code: E11.3319
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified
+    eye
+- id: t_E11_3391
+  type: terminal
+  code: E11.3391
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E11_3392
+  type: terminal
+  code: E11.3392
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E11_3393
+  type: terminal
+  code: E11.3393
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E11_3399
+  type: terminal
+  code: E11.3399
+  description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E11_3411
+  type: terminal
+  code: E11.3411
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E11_3412
+  type: terminal
+  code: E11.3412
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E11_3413
+  type: terminal
+  code: E11.3413
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E11_3419
+  type: terminal
+  code: E11.3419
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified
+    eye
+- id: t_E11_3491
+  type: terminal
+  code: E11.3491
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E11_3492
+  type: terminal
+  code: E11.3492
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E11_3493
+  type: terminal
+  code: E11.3493
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E11_3499
+  type: terminal
+  code: E11.3499
+  description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E11_3511
+  type: terminal
+  code: E11.3511
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+- id: t_E11_3512
+  type: terminal
+  code: E11.3512
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+- id: t_E11_3513
+  type: terminal
+  code: E11.3513
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E11_3519
+  type: terminal
+  code: E11.3519
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+- id: t_E11_3521
+  type: terminal
+  code: E11.3521
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, right eye
+- id: t_E11_3522
+  type: terminal
+  code: E11.3522
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, left eye
+- id: t_E11_3523
+  type: terminal
+  code: E11.3523
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, bilateral
+- id: t_E11_3529
+  type: terminal
+  code: E11.3529
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, unspecified eye
+- id: t_E11_3531
+  type: terminal
+  code: E11.3531
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, right eye
+- id: t_E11_3532
+  type: terminal
+  code: E11.3532
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, left eye
+- id: t_E11_3533
+  type: terminal
+  code: E11.3533
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, bilateral
+- id: t_E11_3539
+  type: terminal
+  code: E11.3539
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, unspecified eye
+- id: t_E11_3541
+  type: terminal
+  code: E11.3541
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, right eye
+- id: t_E11_3542
+  type: terminal
+  code: E11.3542
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, left eye
+- id: t_E11_3543
+  type: terminal
+  code: E11.3543
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, bilateral
+- id: t_E11_3549
+  type: terminal
+  code: E11.3549
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, unspecified eye
+- id: t_E11_3551
+  type: terminal
+  code: E11.3551
+  description: Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+- id: t_E11_3552
+  type: terminal
+  code: E11.3552
+  description: Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+- id: t_E11_3553
+  type: terminal
+  code: E11.3553
+  description: Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+- id: t_E11_3559
+  type: terminal
+  code: E11.3559
+  description: Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+- id: t_E11_3591
+  type: terminal
+  code: E11.3591
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+- id: t_E11_3592
+  type: terminal
+  code: E11.3592
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+- id: t_E11_3593
+  type: terminal
+  code: E11.3593
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E11_3599
+  type: terminal
+  code: E11.3599
+  description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+- id: t_E11_36
+  type: terminal
+  code: E11.36
+  description: Type 2 diabetes mellitus with diabetic cataract
+- id: t_E11_37X1
+  type: terminal
+  code: E11.37X1
+  description: Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+- id: t_E11_37X2
+  type: terminal
+  code: E11.37X2
+  description: Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+- id: t_E11_37X3
+  type: terminal
+  code: E11.37X3
+  description: Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+- id: t_E11_37X9
+  type: terminal
+  code: E11.37X9
+  description: Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+- id: t_E11_39
+  type: terminal
+  code: E11.39
+  description: Type 2 diabetes mellitus with other diabetic ophthalmic complication
+- id: t_E11_40
+  type: terminal
+  code: E11.40
+  description: Type 2 diabetes mellitus with diabetic neuropathy, unspecified
+- id: t_E11_41
+  type: terminal
+  code: E11.41
+  description: Type 2 diabetes mellitus with diabetic mononeuropathy
+- id: t_E11_42
+  type: terminal
+  code: E11.42
+  description: Type 2 diabetes mellitus with diabetic polyneuropathy
+- id: t_E11_43
+  type: terminal
+  code: E11.43
+  description: Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy
+- id: t_E11_44
+  type: terminal
+  code: E11.44
+  description: Type 2 diabetes mellitus with diabetic amyotrophy
+- id: t_E11_49
+  type: terminal
+  code: E11.49
+  description: Type 2 diabetes mellitus with other diabetic neurological complication
+- id: t_E11_51
+  type: terminal
+  code: E11.51
+  description: Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+- id: t_E11_52
+  type: terminal
+  code: E11.52
+  description: Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+- id: t_E11_59
+  type: terminal
+  code: E11.59
+  description: Type 2 diabetes mellitus with other circulatory complications
+- id: t_E11_610
+  type: terminal
+  code: E11.610
+  description: Type 2 diabetes mellitus with diabetic neuropathic arthropathy
+- id: t_E11_618
+  type: terminal
+  code: E11.618
+  description: Type 2 diabetes mellitus with other diabetic arthropathy
+- id: t_E11_620
+  type: terminal
+  code: E11.620
+  description: Type 2 diabetes mellitus with diabetic dermatitis
+- id: t_E11_621
+  type: terminal
+  code: E11.621
+  description: Type 2 diabetes mellitus with foot ulcer
+- id: t_E11_622
+  type: terminal
+  code: E11.622
+  description: Type 2 diabetes mellitus with other skin ulcer
+- id: t_E11_628
+  type: terminal
+  code: E11.628
+  description: Type 2 diabetes mellitus with other skin complications
+- id: t_E11_630
+  type: terminal
+  code: E11.630
+  description: Type 2 diabetes mellitus with periodontal disease
+- id: t_E11_638
+  type: terminal
+  code: E11.638
+  description: Type 2 diabetes mellitus with other oral complications
+- id: t_E11_641
+  type: terminal
+  code: E11.641
+  description: Type 2 diabetes mellitus with hypoglycemia with coma
+- id: t_E11_649
+  type: terminal
+  code: E11.649
+  description: Type 2 diabetes mellitus with hypoglycemia without coma
+- id: t_E11_65
+  type: terminal
+  code: E11.65
+  description: Type 2 diabetes mellitus with hyperglycemia
+- id: t_E11_69
+  type: terminal
+  code: E11.69
+  description: Type 2 diabetes mellitus with other specified complication
+- id: t_E11_8
+  type: terminal
+  code: E11.8
+  description: Type 2 diabetes mellitus with unspecified complications
+- id: t_E11_9
+  type: terminal
+  code: E11.9
+  description: Type 2 diabetes mellitus without complications
+- id: t_E11_A
+  type: terminal
+  code: E11.A
+  description: Type 2 diabetes mellitus without complications in remission

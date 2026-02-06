@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B10
+  title: Other human herpesviruses
+  description: Guided coding for other human herpesviruses
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B10
+nodes:
+- id: q_B10
+  type: question
+  question: 'Select the specific type of other human herpesviruses:'
+  answers:
+  - text: herpesvirus encephalitis
+    code: herpesvirus_encephalitis
+    next: q_B10_0
+  - text: herpesvirus infection
+    code: herpesvirus_infection
+    next: q_B10_8
+- id: q_B10_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Human herpesvirus 6 encephalitis
+    code: human_herpesvirus_6_encephalit
+    next: t_B10_01
+  - text: Other human herpesvirus encephalitis
+    code: other_human_herpesvirus_enceph
+    next: t_B10_09
+- id: q_B10_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Human herpesvirus 6 infection
+    code: human_herpesvirus_6_infection
+    next: t_B10_81
+  - text: Human herpesvirus 7 infection
+    code: human_herpesvirus_7_infection
+    next: t_B10_82
+  - text: Other human herpesvirus infection
+    code: other_human_herpesvirus_infect
+    next: t_B10_89
+- id: t_B10_01
+  type: terminal
+  code: B10.01
+  description: Human herpesvirus 6 encephalitis
+- id: t_B10_09
+  type: terminal
+  code: B10.09
+  description: Other human herpesvirus encephalitis
+- id: t_B10_81
+  type: terminal
+  code: B10.81
+  description: Human herpesvirus 6 infection
+- id: t_B10_82
+  type: terminal
+  code: B10.82
+  description: Human herpesvirus 7 infection
+- id: t_B10_89
+  type: terminal
+  code: B10.89
+  description: Other human herpesvirus infection

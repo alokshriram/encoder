@@ -1,0 +1,212 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V10
+  title: Pedal cycle rider injured in collision with pedestrian or animal
+  description: Guided coding for pedal cycle rider injured in collision with pedestrian or animal
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V10
+nodes:
+- id: q_V10
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in collision with pedestrian or animal:'
+  answers:
+  - text: driver injured in collision with pedestrian or animal in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V10_0
+  - text: passenger injured in collision with pedestrian or animal in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V10_1
+  - text: Unspecified pedal cyclist injured in collision with pedestrian or animal in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V10_2
+  - text: Person boarding or alighting a pedal cycle injured in collision with pedestrian or animal
+    code: person_boarding_or_alighting_a
+    next: q_V10_3
+  - text: driver injured in collision with pedestrian or animal in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V10_4
+  - text: passenger injured in collision with pedestrian or animal in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V10_5
+  - text: Unspecified pedal cyclist injured in collision with pedestrian or animal in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V10_9
+- id: q_V10_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_0XXS
+- id: q_V10_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_1XXS
+- id: q_V10_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_2XXS
+- id: q_V10_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_3XXS
+- id: q_V10_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_4XXS
+- id: q_V10_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_5XXS
+- id: q_V10_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V10_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V10_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V10_9XXS
+- id: t_V10_0XXA
+  type: terminal
+  code: V10.0XXA
+  description: Pedal cycle driver injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V10_0XXD
+  type: terminal
+  code: V10.0XXD
+  description: Pedal cycle driver injured in collision with pedestrian or animal in nontraffic accident, subsequent encounter
+- id: t_V10_0XXS
+  type: terminal
+  code: V10.0XXS
+  description: Pedal cycle driver injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V10_1XXA
+  type: terminal
+  code: V10.1XXA
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V10_1XXD
+  type: terminal
+  code: V10.1XXD
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in nontraffic accident, subsequent encounter
+- id: t_V10_1XXS
+  type: terminal
+  code: V10.1XXS
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V10_2XXA
+  type: terminal
+  code: V10.2XXA
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V10_2XXD
+  type: terminal
+  code: V10.2XXD
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in nontraffic accident, subsequent
+    encounter
+- id: t_V10_2XXS
+  type: terminal
+  code: V10.2XXS
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V10_3XXA
+  type: terminal
+  code: V10.3XXA
+  description: Person boarding or alighting a pedal cycle injured in collision with pedestrian or animal, initial encounter
+- id: t_V10_3XXD
+  type: terminal
+  code: V10.3XXD
+  description: Person boarding or alighting a pedal cycle injured in collision with pedestrian or animal, subsequent encounter
+- id: t_V10_3XXS
+  type: terminal
+  code: V10.3XXS
+  description: Person boarding or alighting a pedal cycle injured in collision with pedestrian or animal, sequela
+- id: t_V10_4XXA
+  type: terminal
+  code: V10.4XXA
+  description: Pedal cycle driver injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V10_4XXD
+  type: terminal
+  code: V10.4XXD
+  description: Pedal cycle driver injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V10_4XXS
+  type: terminal
+  code: V10.4XXS
+  description: Pedal cycle driver injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V10_5XXA
+  type: terminal
+  code: V10.5XXA
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V10_5XXD
+  type: terminal
+  code: V10.5XXD
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V10_5XXS
+  type: terminal
+  code: V10.5XXS
+  description: Pedal cycle passenger injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V10_9XXA
+  type: terminal
+  code: V10.9XXA
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V10_9XXD
+  type: terminal
+  code: V10.9XXD
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V10_9XXS
+  type: terminal
+  code: V10.9XXS
+  description: Unspecified pedal cyclist injured in collision with pedestrian or animal in traffic accident, sequela

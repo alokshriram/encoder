@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N50
+  title: Other and unspecified disorders of male genital organs
+  description: Guided coding for other and unspecified disorders of male genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N50
+nodes:
+- id: q_N50
+  type: question
+  question: 'Select the specific type of other and unspecified disorders of male genital organs:'
+  answers:
+  - text: Atrophy of testis
+    code: atrophy_of_testis
+    next: t_N50_0
+  - text: Vascular disorders of male genital organs
+    code: vascular_disorders_of_male_gen
+    next: t_N50_1
+  - text: Cyst of epididymis
+    code: cyst_of_epididymis
+    next: t_N50_3
+  - text: specified disorders of male genital organs
+    code: specified_disorders_of_male_ge
+    next: q_N50_8
+  - text: Disorder of male genital organs, unspecified
+    code: disorder_of_male_genital_organ
+    next: t_N50_9
+- id: q_N50_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right testicular pain
+    code: right_testicular_pain
+    next: t_N50_811
+  - text: Left testicular pain
+    code: left_testicular_pain
+    next: t_N50_812
+  - text: unspecified
+    code: unspecified
+    next: t_N50_819
+- id: q_N50_8
+  type: question
+  question: 'Select the specific type of other specified disorders of male genital organs:'
+  answers:
+  - text: Testicular pain
+    code: testicular_pain
+    next: q_N50_81
+  - text: Scrotal pain
+    code: scrotal_pain
+    next: t_N50_82
+  - text: the male genital organs
+    code: the_male_genital_organs
+    next: t_N50_89
+- id: t_N50_0
+  type: terminal
+  code: N50.0
+  description: Atrophy of testis
+- id: t_N50_1
+  type: terminal
+  code: N50.1
+  description: Vascular disorders of male genital organs
+- id: t_N50_3
+  type: terminal
+  code: N50.3
+  description: Cyst of epididymis
+- id: t_N50_811
+  type: terminal
+  code: N50.811
+  description: Right testicular pain
+- id: t_N50_812
+  type: terminal
+  code: N50.812
+  description: Left testicular pain
+- id: t_N50_819
+  type: terminal
+  code: N50.819
+  description: Testicular pain, unspecified
+- id: t_N50_82
+  type: terminal
+  code: N50.82
+  description: Scrotal pain
+- id: t_N50_89
+  type: terminal
+  code: N50.89
+  description: Other specified disorders of the male genital organs
+- id: t_N50_9
+  type: terminal
+  code: N50.9
+  description: Disorder of male genital organs, unspecified

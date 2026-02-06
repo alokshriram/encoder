@@ -1,0 +1,435 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y07
+  title: Perpetrator of assault, maltreatment and neglect
+  description: Guided coding for perpetrator of assault, maltreatment and neglect
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y07
+nodes:
+- id: q_Y07
+  type: question
+  question: 'Select the specific type of perpetrator of assault, maltreatment and neglect:'
+  answers:
+  - text: Spouse or partner, perpetrator of maltreatment and neglect
+    code: spouse_or_partner_perpetrator_
+    next: q_Y07_0
+  - text: Parent (adoptive) (biological), perpetrator of maltreatment and neglect
+    code: parent_adoptive_biological_per
+    next: q_Y07_1
+  - text: Other family member, perpetrator of maltreatment and neglect
+    code: other_family_member_perpetrato
+    next: q_Y07_4
+  - text: Non-family member, perpetrator of maltreatment and neglect
+    code: non_family_member_perpetrator_
+    next: q_Y07_5
+  - text: Multiple perpetrators of maltreatment and neglect
+    code: multiple_perpetrators_of_maltr
+    next: t_Y07_6
+  - text: Unspecified perpetrator of maltreatment and neglect
+    code: unspecified_perpetrator_of_mal
+    next: t_Y07_9
+- id: q_Y07_01
+  type: question
+  question: 'Select the specific type of husband, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: current, perpetrator of maltreatment and neglect
+    code: current_perpetrator_of_maltrea
+    next: t_Y07_010
+  - text: former, perpetrator of maltreatment and neglect
+    code: former_perpetrator_of_maltreat
+    next: t_Y07_011
+- id: q_Y07_02
+  type: question
+  question: 'Select the specific type of wife, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: current, perpetrator of maltreatment and neglect
+    code: current_perpetrator_of_maltrea
+    next: t_Y07_020
+  - text: former, perpetrator of maltreatment and neglect
+    code: former_perpetrator_of_maltreat
+    next: t_Y07_021
+- id: q_Y07_03
+  type: question
+  question: 'Select the specific type of male partner, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: current, perpetrator of maltreatment and neglect
+    code: current_perpetrator_of_maltrea
+    next: t_Y07_030
+  - text: former, perpetrator of maltreatment and neglect
+    code: former_perpetrator_of_maltreat
+    next: t_Y07_031
+- id: q_Y07_04
+  type: question
+  question: 'Select the specific type of female partner, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: current, perpetrator of maltreatment and neglect
+    code: current_perpetrator_of_maltrea
+    next: t_Y07_040
+  - text: former, perpetrator of maltreatment and neglect
+    code: former_perpetrator_of_maltreat
+    next: t_Y07_041
+- id: q_Y07_05
+  type: question
+  question: 'Select the specific type of non-binary partner, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: current, perpetrator of maltreatment and neglect
+    code: current_perpetrator_of_maltrea
+    next: t_Y07_050
+  - text: former, perpetrator of maltreatment and neglect
+    code: former_perpetrator_of_maltreat
+    next: t_Y07_051
+- id: q_Y07_0
+  type: question
+  question: 'Select the specific type of spouse or partner, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Husband, perpetrator of maltreatment and neglect
+    code: husband_perpetrator_of_maltrea
+    next: q_Y07_01
+  - text: Wife, perpetrator of maltreatment and neglect
+    code: wife_perpetrator_of_maltreatme
+    next: q_Y07_02
+  - text: Male partner, perpetrator of maltreatment and neglect
+    code: male_partner_perpetrator_of_ma
+    next: q_Y07_03
+  - text: Female partner, perpetrator of maltreatment and neglect
+    code: female_partner_perpetrator_of_
+    next: q_Y07_04
+  - text: Non-binary partner, perpetrator of maltreatment and neglect
+    code: non_binary_partner_perpetrator
+    next: q_Y07_05
+- id: q_Y07_1
+  type: question
+  question: 'Select the specific type of parent (adoptive) (biological), perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Biological father, perpetrator of maltreatment and neglect
+    code: biological_father_perpetrator_
+    next: t_Y07_11
+  - text: Biological mother, perpetrator of maltreatment and neglect
+    code: biological_mother_perpetrator_
+    next: t_Y07_12
+  - text: Adoptive father, perpetrator of maltreatment and neglect
+    code: adoptive_father_perpetrator_of
+    next: t_Y07_13
+  - text: Adoptive mother, perpetrator of maltreatment and neglect
+    code: adoptive_mother_perpetrator_of
+    next: t_Y07_14
+- id: q_Y07_41
+  type: question
+  question: 'Select the specific type of sibling, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Brother, perpetrator of maltreatment and neglect
+    code: brother_perpetrator_of_maltrea
+    next: t_Y07_410
+  - text: Sister, perpetrator of maltreatment and neglect
+    code: sister_perpetrator_of_maltreat
+    next: t_Y07_411
+- id: q_Y07_42
+  type: question
+  question: 'Select the specific type of foster parent, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: father, perpetrator of maltreatment and neglect
+    code: father_perpetrator_of_maltreat
+    next: t_Y07_420
+  - text: mother, perpetrator of maltreatment and neglect
+    code: mother_perpetrator_of_maltreat
+    next: t_Y07_421
+- id: q_Y07_43
+  type: question
+  question: 'Select the specific type of stepparent or stepsibling, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Stepfather, perpetrator of maltreatment and neglect
+    code: stepfather_perpetrator_of_malt
+    next: t_Y07_430
+  - text: Male friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+    code: male_friend_of_parent_co_resid
+    next: t_Y07_432
+  - text: Stepmother, perpetrator of maltreatment and neglect
+    code: stepmother_perpetrator_of_malt
+    next: t_Y07_433
+  - text: Female friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+    code: female_friend_of_parent_co_res
+    next: t_Y07_434
+  - text: Stepbrother, perpetrator of maltreatment and neglect
+    code: stepbrother_perpetrator_of_mal
+    next: t_Y07_435
+  - text: Stepsister, perpetrator of maltreatment and neglect
+    code: stepsister_perpetrator_of_malt
+    next: t_Y07_436
+- id: q_Y07_49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Male cousin, perpetrator of maltreatment and neglect
+    code: male_cousin_perpetrator_of_mal
+    next: t_Y07_490
+  - text: Female cousin, perpetrator of maltreatment and neglect
+    code: female_cousin_perpetrator_of_m
+    next: t_Y07_491
+  - text: Other family member, perpetrator of maltreatment and neglect
+    code: other_family_member_perpetrato
+    next: t_Y07_499
+- id: q_Y07_4
+  type: question
+  question: 'Select the specific type of other family member, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Sibling, perpetrator of maltreatment and neglect
+    code: sibling_perpetrator_of_maltrea
+    next: q_Y07_41
+  - text: Foster parent, perpetrator of maltreatment and neglect
+    code: foster_parent_perpetrator_of_m
+    next: q_Y07_42
+  - text: Stepparent or stepsibling, perpetrator of maltreatment and neglect
+    code: stepparent_or_stepsibling_perp
+    next: q_Y07_43
+  - text: Child, perpetrator of maltreatment and neglect
+    code: child_perpetrator_of_maltreatm
+    next: t_Y07_44
+  - text: Grandchild, perpetrator of maltreatment and neglect
+    code: grandchild_perpetrator_of_malt
+    next: t_Y07_45
+  - text: Grandparent, perpetrator of maltreatment and neglect
+    code: grandparent_perpetrator_of_mal
+    next: t_Y07_46
+  - text: Parental sibling, perpetrator of maltreatment and neglect
+    code: parental_sibling_perpetrator_o
+    next: t_Y07_47
+  - text: Other family member, perpetrator of maltreatment and neglect
+    code: other_family_member_perpetrato
+    next: q_Y07_49
+- id: q_Y07_51
+  type: question
+  question: 'Select the specific type of daycare provider, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: At-home childcare provider, perpetrator of maltreatment and neglect
+    code: at_home_childcare_provider_per
+    next: t_Y07_510
+  - text: center childcare provider, perpetrator of maltreatment and neglect
+    code: center_childcare_provider_perp
+    next: t_Y07_511
+  - text: At-home adultcare provider, perpetrator of maltreatment and neglect
+    code: at_home_adultcare_provider_per
+    next: t_Y07_512
+  - text: Adultcare center provider, perpetrator of maltreatment and neglect
+    code: adultcare_center_provider_perp
+    next: t_Y07_513
+  - text: Unspecified daycare provider, perpetrator of maltreatment and neglect
+    code: unspecified_daycare_provider_p
+    next: t_Y07_519
+- id: q_Y07_52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mental health provider, perpetrator of maltreatment and neglect
+    code: mental_health_provider_perpetr
+    next: t_Y07_521
+  - text: Other therapist or healthcare provider, perpetrator of maltreatment and neglect
+    code: other_therapist_or_healthcare_
+    next: t_Y07_528
+  - text: Unspecified healthcare provider, perpetrator of maltreatment and neglect
+    code: unspecified_healthcare_provide
+    next: t_Y07_529
+- id: q_Y07_5
+  type: question
+  question: 'Select the specific type of non-family member, perpetrator of maltreatment and neglect:'
+  answers:
+  - text: Unspecified non-family member, perpetrator of maltreatment and neglect
+    code: unspecified_non_family_member_
+    next: t_Y07_50
+  - text: Daycare provider, perpetrator of maltreatment and neglect
+    code: daycare_provider_perpetrator_o
+    next: q_Y07_51
+  - text: Healthcare provider, perpetrator of maltreatment and neglect
+    code: healthcare_provider_perpetrato
+    next: q_Y07_52
+  - text: Teacher or instructor, perpetrator of maltreatment and neglect
+    code: teacher_or_instructor_perpetra
+    next: t_Y07_53
+  - text: Acquaintance or friend, perpetrator of maltreatment and neglect
+    code: acquaintance_or_friend_perpetr
+    next: t_Y07_54
+  - text: Other non-family member, perpetrator of maltreatment and neglect
+    code: other_non_family_member_perpet
+    next: t_Y07_59
+- id: t_Y07_010
+  type: terminal
+  code: Y07.010
+  description: Husband, current, perpetrator of maltreatment and neglect
+- id: t_Y07_011
+  type: terminal
+  code: Y07.011
+  description: Husband, former, perpetrator of maltreatment and neglect
+- id: t_Y07_020
+  type: terminal
+  code: Y07.020
+  description: Wife, current, perpetrator of maltreatment and neglect
+- id: t_Y07_021
+  type: terminal
+  code: Y07.021
+  description: Wife, former, perpetrator of maltreatment and neglect
+- id: t_Y07_030
+  type: terminal
+  code: Y07.030
+  description: Male partner, current, perpetrator of maltreatment and neglect
+- id: t_Y07_031
+  type: terminal
+  code: Y07.031
+  description: Male partner, former, perpetrator of maltreatment and neglect
+- id: t_Y07_040
+  type: terminal
+  code: Y07.040
+  description: Female partner, current, perpetrator of maltreatment and neglect
+- id: t_Y07_041
+  type: terminal
+  code: Y07.041
+  description: Female partner, former, perpetrator of maltreatment and neglect
+- id: t_Y07_050
+  type: terminal
+  code: Y07.050
+  description: Non-binary partner, current, perpetrator of maltreatment and neglect
+- id: t_Y07_051
+  type: terminal
+  code: Y07.051
+  description: Non-binary partner, former, perpetrator of maltreatment and neglect
+- id: t_Y07_11
+  type: terminal
+  code: Y07.11
+  description: Biological father, perpetrator of maltreatment and neglect
+- id: t_Y07_12
+  type: terminal
+  code: Y07.12
+  description: Biological mother, perpetrator of maltreatment and neglect
+- id: t_Y07_13
+  type: terminal
+  code: Y07.13
+  description: Adoptive father, perpetrator of maltreatment and neglect
+- id: t_Y07_14
+  type: terminal
+  code: Y07.14
+  description: Adoptive mother, perpetrator of maltreatment and neglect
+- id: t_Y07_410
+  type: terminal
+  code: Y07.410
+  description: Brother, perpetrator of maltreatment and neglect
+- id: t_Y07_411
+  type: terminal
+  code: Y07.411
+  description: Sister, perpetrator of maltreatment and neglect
+- id: t_Y07_420
+  type: terminal
+  code: Y07.420
+  description: Foster father, perpetrator of maltreatment and neglect
+- id: t_Y07_421
+  type: terminal
+  code: Y07.421
+  description: Foster mother, perpetrator of maltreatment and neglect
+- id: t_Y07_430
+  type: terminal
+  code: Y07.430
+  description: Stepfather, perpetrator of maltreatment and neglect
+- id: t_Y07_432
+  type: terminal
+  code: Y07.432
+  description: Male friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+- id: t_Y07_433
+  type: terminal
+  code: Y07.433
+  description: Stepmother, perpetrator of maltreatment and neglect
+- id: t_Y07_434
+  type: terminal
+  code: Y07.434
+  description: Female friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+- id: t_Y07_435
+  type: terminal
+  code: Y07.435
+  description: Stepbrother, perpetrator of maltreatment and neglect
+- id: t_Y07_436
+  type: terminal
+  code: Y07.436
+  description: Stepsister, perpetrator of maltreatment and neglect
+- id: t_Y07_44
+  type: terminal
+  code: Y07.44
+  description: Child, perpetrator of maltreatment and neglect
+- id: t_Y07_45
+  type: terminal
+  code: Y07.45
+  description: Grandchild, perpetrator of maltreatment and neglect
+- id: t_Y07_46
+  type: terminal
+  code: Y07.46
+  description: Grandparent, perpetrator of maltreatment and neglect
+- id: t_Y07_47
+  type: terminal
+  code: Y07.47
+  description: Parental sibling, perpetrator of maltreatment and neglect
+- id: t_Y07_490
+  type: terminal
+  code: Y07.490
+  description: Male cousin, perpetrator of maltreatment and neglect
+- id: t_Y07_491
+  type: terminal
+  code: Y07.491
+  description: Female cousin, perpetrator of maltreatment and neglect
+- id: t_Y07_499
+  type: terminal
+  code: Y07.499
+  description: Other family member, perpetrator of maltreatment and neglect
+- id: t_Y07_50
+  type: terminal
+  code: Y07.50
+  description: Unspecified non-family member, perpetrator of maltreatment and neglect
+- id: t_Y07_510
+  type: terminal
+  code: Y07.510
+  description: At-home childcare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_511
+  type: terminal
+  code: Y07.511
+  description: Daycare center childcare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_512
+  type: terminal
+  code: Y07.512
+  description: At-home adultcare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_513
+  type: terminal
+  code: Y07.513
+  description: Adultcare center provider, perpetrator of maltreatment and neglect
+- id: t_Y07_519
+  type: terminal
+  code: Y07.519
+  description: Unspecified daycare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_521
+  type: terminal
+  code: Y07.521
+  description: Mental health provider, perpetrator of maltreatment and neglect
+- id: t_Y07_528
+  type: terminal
+  code: Y07.528
+  description: Other therapist or healthcare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_529
+  type: terminal
+  code: Y07.529
+  description: Unspecified healthcare provider, perpetrator of maltreatment and neglect
+- id: t_Y07_53
+  type: terminal
+  code: Y07.53
+  description: Teacher or instructor, perpetrator of maltreatment and neglect
+- id: t_Y07_54
+  type: terminal
+  code: Y07.54
+  description: Acquaintance or friend, perpetrator of maltreatment and neglect
+- id: t_Y07_59
+  type: terminal
+  code: Y07.59
+  description: Other non-family member, perpetrator of maltreatment and neglect
+- id: t_Y07_6
+  type: terminal
+  code: Y07.6
+  description: Multiple perpetrators of maltreatment and neglect
+- id: t_Y07_9
+  type: terminal
+  code: Y07.9
+  description: Unspecified perpetrator of maltreatment and neglect

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O87
+  title: Venous complications and hemorrhoids in the puerperium
+  description: Guided coding for venous complications and hemorrhoids in the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O87
+nodes:
+- id: q_O87
+  type: question
+  question: 'Select the specific type of venous complications and hemorrhoids in the puerperium:'
+  answers:
+  - text: Superficial thrombophlebitis in the puerperium
+    code: superficial_thrombophlebitis_i
+    next: t_O87_0
+  - text: Deep phlebothrombosis in the puerperium
+    code: deep_phlebothrombosis_in_the_p
+    next: t_O87_1
+  - text: Hemorrhoids in the puerperium
+    code: hemorrhoids_in_the_puerperium
+    next: t_O87_2
+  - text: Cerebral venous thrombosis in the puerperium
+    code: cerebral_venous_thrombosis_in_
+    next: t_O87_3
+  - text: Varicose veins of lower extremity in the puerperium
+    code: varicose_veins_of_lower_extrem
+    next: t_O87_4
+  - text: Other venous complications in the puerperium
+    code: other_venous_complications_in_
+    next: t_O87_8
+  - text: complication in the puerperium, unspecified
+    code: complication_in_the_puerperium
+    next: t_O87_9
+- id: t_O87_0
+  type: terminal
+  code: O87.0
+  description: Superficial thrombophlebitis in the puerperium
+- id: t_O87_1
+  type: terminal
+  code: O87.1
+  description: Deep phlebothrombosis in the puerperium
+- id: t_O87_2
+  type: terminal
+  code: O87.2
+  description: Hemorrhoids in the puerperium
+- id: t_O87_3
+  type: terminal
+  code: O87.3
+  description: Cerebral venous thrombosis in the puerperium
+- id: t_O87_4
+  type: terminal
+  code: O87.4
+  description: Varicose veins of lower extremity in the puerperium
+- id: t_O87_8
+  type: terminal
+  code: O87.8
+  description: Other venous complications in the puerperium
+- id: t_O87_9
+  type: terminal
+  code: O87.9
+  description: Venous complication in the puerperium, unspecified

@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T30
+  title: Burn and corrosion, body region unspecified
+  description: Guided coding for burn and corrosion, body region unspecified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T30
+nodes:
+- id: q_T30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of unspecified body region, unspecified degree
+    code: of_unspecified_body_region_uns
+    next: t_T30_0
+  - text: Corrosion of unspecified body region, unspecified degree
+    code: corrosion_of_unspecified_body_
+    next: t_T30_4
+- id: t_T30_0
+  type: terminal
+  code: T30.0
+  description: Burn of unspecified body region, unspecified degree
+- id: t_T30_4
+  type: terminal
+  code: T30.4
+  description: Corrosion of unspecified body region, unspecified degree

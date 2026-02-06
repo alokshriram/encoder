@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T73
+  title: Effects of other deprivation
+  description: Guided coding for effects of other deprivation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T73
+nodes:
+- id: q_T73
+  type: question
+  question: 'Select the specific type of effects of other deprivation:'
+  answers:
+  - text: Starvation
+    code: starvation
+    next: q_T73_0
+  - text: Deprivation of water
+    code: deprivation_of_water
+    next: q_T73_1
+  - text: Exhaustion due to exposure
+    code: exhaustion_due_to_exposure
+    next: q_T73_2
+  - text: Exhaustion due to excessive exertion
+    code: exhaustion_due_to_excessive_ex
+    next: q_T73_3
+  - text: Other effects of deprivation
+    code: other_effects_of_deprivation
+    next: q_T73_8
+  - text: Effect of deprivation, unspecified
+    code: effect_of_deprivation_unspecif
+    next: q_T73_9
+- id: q_T73_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_0XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_0XXS
+- id: q_T73_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_1XXS
+- id: q_T73_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_2XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_2XXS
+- id: q_T73_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_3XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_3XXS
+- id: q_T73_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_8XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_8XXS
+- id: q_T73_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T73_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T73_9XXD
+  - text: sequela
+    code: sequela
+    next: t_T73_9XXS
+- id: t_T73_0XXA
+  type: terminal
+  code: T73.0XXA
+  description: Starvation, initial encounter
+- id: t_T73_0XXD
+  type: terminal
+  code: T73.0XXD
+  description: Starvation, subsequent encounter
+- id: t_T73_0XXS
+  type: terminal
+  code: T73.0XXS
+  description: Starvation, sequela
+- id: t_T73_1XXA
+  type: terminal
+  code: T73.1XXA
+  description: Deprivation of water, initial encounter
+- id: t_T73_1XXD
+  type: terminal
+  code: T73.1XXD
+  description: Deprivation of water, subsequent encounter
+- id: t_T73_1XXS
+  type: terminal
+  code: T73.1XXS
+  description: Deprivation of water, sequela
+- id: t_T73_2XXA
+  type: terminal
+  code: T73.2XXA
+  description: Exhaustion due to exposure, initial encounter
+- id: t_T73_2XXD
+  type: terminal
+  code: T73.2XXD
+  description: Exhaustion due to exposure, subsequent encounter
+- id: t_T73_2XXS
+  type: terminal
+  code: T73.2XXS
+  description: Exhaustion due to exposure, sequela
+- id: t_T73_3XXA
+  type: terminal
+  code: T73.3XXA
+  description: Exhaustion due to excessive exertion, initial encounter
+- id: t_T73_3XXD
+  type: terminal
+  code: T73.3XXD
+  description: Exhaustion due to excessive exertion, subsequent encounter
+- id: t_T73_3XXS
+  type: terminal
+  code: T73.3XXS
+  description: Exhaustion due to excessive exertion, sequela
+- id: t_T73_8XXA
+  type: terminal
+  code: T73.8XXA
+  description: Other effects of deprivation, initial encounter
+- id: t_T73_8XXD
+  type: terminal
+  code: T73.8XXD
+  description: Other effects of deprivation, subsequent encounter
+- id: t_T73_8XXS
+  type: terminal
+  code: T73.8XXS
+  description: Other effects of deprivation, sequela
+- id: t_T73_9XXA
+  type: terminal
+  code: T73.9XXA
+  description: Effect of deprivation, unspecified, initial encounter
+- id: t_T73_9XXD
+  type: terminal
+  code: T73.9XXD
+  description: Effect of deprivation, unspecified, subsequent encounter
+- id: t_T73_9XXS
+  type: terminal
+  code: T73.9XXS
+  description: Effect of deprivation, unspecified, sequela

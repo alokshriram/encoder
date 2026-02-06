@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O13
+  title: Gestational [pregnancy-induced] hypertension without significant proteinuria
+  description: Guided coding for gestational [pregnancy-induced] hypertension without significant proteinuria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O13
+nodes:
+- id: q_O13
+  type: question
+  question: 'Select the specific type of gestational [pregnancy-induced] hypertension without significant proteinuria:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O13_1
+  - text: second trimester
+    code: second_trimester
+    next: t_O13_2
+  - text: third trimester
+    code: third_trimester
+    next: t_O13_3
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O13_4
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O13_5
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O13_9
+- id: t_O13_1
+  type: terminal
+  code: O13.1
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, first trimester
+- id: t_O13_2
+  type: terminal
+  code: O13.2
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, second trimester
+- id: t_O13_3
+  type: terminal
+  code: O13.3
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, third trimester
+- id: t_O13_4
+  type: terminal
+  code: O13.4
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, complicating childbirth
+- id: t_O13_5
+  type: terminal
+  code: O13.5
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, complicating the puerperium
+- id: t_O13_9
+  type: terminal
+  code: O13.9
+  description: Gestational [pregnancy-induced] hypertension without significant proteinuria, unspecified trimester

@@ -1,0 +1,477 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S97
+  title: Crushing injury of ankle and foot
+  description: Guided coding for crushing injury of ankle and foot
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S97
+nodes:
+- id: q_S97
+  type: question
+  question: 'Select the specific type of crushing injury of ankle and foot:'
+  answers:
+  - text: Crushing injury of ankle
+    code: crushing_injury_of_ankle
+    next: q_S97_0
+  - text: toe
+    code: toe
+    next: q_S97_1
+  - text: foot
+    code: foot
+    next: q_S97_8
+- id: q_S97_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_00XD
+  - text: sequela
+    code: sequela
+    next: t_S97_00XS
+- id: q_S97_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_01XD
+  - text: sequela
+    code: sequela
+    next: t_S97_01XS
+- id: q_S97_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_02XD
+  - text: sequela
+    code: sequela
+    next: t_S97_02XS
+- id: q_S97_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: q_S97_00
+  - text: right ankle
+    code: right_ankle
+    next: q_S97_01
+  - text: left ankle
+    code: left_ankle
+    next: q_S97_02
+- id: q_S97_101
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_101A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_101D
+  - text: sequela
+    code: sequela
+    next: t_S97_101S
+- id: q_S97_102
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_102A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_102D
+  - text: sequela
+    code: sequela
+    next: t_S97_102S
+- id: q_S97_109
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_109A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_109D
+  - text: sequela
+    code: sequela
+    next: t_S97_109S
+- id: q_S97_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right toe(s)
+    code: right_toe_s
+    next: q_S97_101
+  - text: left toe(s)
+    code: left_toe_s
+    next: q_S97_102
+  - text: Crushing injury of unspecified toe(s)
+    code: crushing_injury_of_unspecified
+    next: q_S97_109
+- id: q_S97_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_111D
+  - text: sequela
+    code: sequela
+    next: t_S97_111S
+- id: q_S97_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_112D
+  - text: sequela
+    code: sequela
+    next: t_S97_112S
+- id: q_S97_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_119D
+  - text: sequela
+    code: sequela
+    next: t_S97_119S
+- id: q_S97_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe
+    code: right_great_toe
+    next: q_S97_111
+  - text: left great toe
+    code: left_great_toe
+    next: q_S97_112
+  - text: unspecified great toe
+    code: unspecified_great_toe
+    next: q_S97_119
+- id: q_S97_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_121D
+  - text: sequela
+    code: sequela
+    next: t_S97_121S
+- id: q_S97_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_122D
+  - text: sequela
+    code: sequela
+    next: t_S97_122S
+- id: q_S97_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_129D
+  - text: sequela
+    code: sequela
+    next: t_S97_129S
+- id: q_S97_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lesser toe(s)
+    code: right_lesser_toe_s
+    next: q_S97_121
+  - text: left lesser toe(s)
+    code: left_lesser_toe_s
+    next: q_S97_122
+  - text: unspecified lesser toe(s)
+    code: unspecified_lesser_toe_s
+    next: q_S97_129
+- id: q_S97_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: q_S97_10
+  - text: great toe
+    code: great_toe
+    next: q_S97_11
+  - text: lesser toe(s)
+    code: lesser_toe_s
+    next: q_S97_12
+- id: q_S97_80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_80XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_80XD
+  - text: sequela
+    code: sequela
+    next: t_S97_80XS
+- id: q_S97_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_81XD
+  - text: sequela
+    code: sequela
+    next: t_S97_81XS
+- id: q_S97_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S97_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S97_82XD
+  - text: sequela
+    code: sequela
+    next: t_S97_82XS
+- id: q_S97_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: q_S97_80
+  - text: right foot
+    code: right_foot
+    next: q_S97_81
+  - text: left foot
+    code: left_foot
+    next: q_S97_82
+- id: t_S97_00XA
+  type: terminal
+  code: S97.00XA
+  description: Crushing injury of unspecified ankle, initial encounter
+- id: t_S97_00XD
+  type: terminal
+  code: S97.00XD
+  description: Crushing injury of unspecified ankle, subsequent encounter
+- id: t_S97_00XS
+  type: terminal
+  code: S97.00XS
+  description: Crushing injury of unspecified ankle, sequela
+- id: t_S97_01XA
+  type: terminal
+  code: S97.01XA
+  description: Crushing injury of right ankle, initial encounter
+- id: t_S97_01XD
+  type: terminal
+  code: S97.01XD
+  description: Crushing injury of right ankle, subsequent encounter
+- id: t_S97_01XS
+  type: terminal
+  code: S97.01XS
+  description: Crushing injury of right ankle, sequela
+- id: t_S97_02XA
+  type: terminal
+  code: S97.02XA
+  description: Crushing injury of left ankle, initial encounter
+- id: t_S97_02XD
+  type: terminal
+  code: S97.02XD
+  description: Crushing injury of left ankle, subsequent encounter
+- id: t_S97_02XS
+  type: terminal
+  code: S97.02XS
+  description: Crushing injury of left ankle, sequela
+- id: t_S97_101A
+  type: terminal
+  code: S97.101A
+  description: Crushing injury of unspecified right toe(s), initial encounter
+- id: t_S97_101D
+  type: terminal
+  code: S97.101D
+  description: Crushing injury of unspecified right toe(s), subsequent encounter
+- id: t_S97_101S
+  type: terminal
+  code: S97.101S
+  description: Crushing injury of unspecified right toe(s), sequela
+- id: t_S97_102A
+  type: terminal
+  code: S97.102A
+  description: Crushing injury of unspecified left toe(s), initial encounter
+- id: t_S97_102D
+  type: terminal
+  code: S97.102D
+  description: Crushing injury of unspecified left toe(s), subsequent encounter
+- id: t_S97_102S
+  type: terminal
+  code: S97.102S
+  description: Crushing injury of unspecified left toe(s), sequela
+- id: t_S97_109A
+  type: terminal
+  code: S97.109A
+  description: Crushing injury of unspecified toe(s), initial encounter
+- id: t_S97_109D
+  type: terminal
+  code: S97.109D
+  description: Crushing injury of unspecified toe(s), subsequent encounter
+- id: t_S97_109S
+  type: terminal
+  code: S97.109S
+  description: Crushing injury of unspecified toe(s), sequela
+- id: t_S97_111A
+  type: terminal
+  code: S97.111A
+  description: Crushing injury of right great toe, initial encounter
+- id: t_S97_111D
+  type: terminal
+  code: S97.111D
+  description: Crushing injury of right great toe, subsequent encounter
+- id: t_S97_111S
+  type: terminal
+  code: S97.111S
+  description: Crushing injury of right great toe, sequela
+- id: t_S97_112A
+  type: terminal
+  code: S97.112A
+  description: Crushing injury of left great toe, initial encounter
+- id: t_S97_112D
+  type: terminal
+  code: S97.112D
+  description: Crushing injury of left great toe, subsequent encounter
+- id: t_S97_112S
+  type: terminal
+  code: S97.112S
+  description: Crushing injury of left great toe, sequela
+- id: t_S97_119A
+  type: terminal
+  code: S97.119A
+  description: Crushing injury of unspecified great toe, initial encounter
+- id: t_S97_119D
+  type: terminal
+  code: S97.119D
+  description: Crushing injury of unspecified great toe, subsequent encounter
+- id: t_S97_119S
+  type: terminal
+  code: S97.119S
+  description: Crushing injury of unspecified great toe, sequela
+- id: t_S97_121A
+  type: terminal
+  code: S97.121A
+  description: Crushing injury of right lesser toe(s), initial encounter
+- id: t_S97_121D
+  type: terminal
+  code: S97.121D
+  description: Crushing injury of right lesser toe(s), subsequent encounter
+- id: t_S97_121S
+  type: terminal
+  code: S97.121S
+  description: Crushing injury of right lesser toe(s), sequela
+- id: t_S97_122A
+  type: terminal
+  code: S97.122A
+  description: Crushing injury of left lesser toe(s), initial encounter
+- id: t_S97_122D
+  type: terminal
+  code: S97.122D
+  description: Crushing injury of left lesser toe(s), subsequent encounter
+- id: t_S97_122S
+  type: terminal
+  code: S97.122S
+  description: Crushing injury of left lesser toe(s), sequela
+- id: t_S97_129A
+  type: terminal
+  code: S97.129A
+  description: Crushing injury of unspecified lesser toe(s), initial encounter
+- id: t_S97_129D
+  type: terminal
+  code: S97.129D
+  description: Crushing injury of unspecified lesser toe(s), subsequent encounter
+- id: t_S97_129S
+  type: terminal
+  code: S97.129S
+  description: Crushing injury of unspecified lesser toe(s), sequela
+- id: t_S97_80XA
+  type: terminal
+  code: S97.80XA
+  description: Crushing injury of unspecified foot, initial encounter
+- id: t_S97_80XD
+  type: terminal
+  code: S97.80XD
+  description: Crushing injury of unspecified foot, subsequent encounter
+- id: t_S97_80XS
+  type: terminal
+  code: S97.80XS
+  description: Crushing injury of unspecified foot, sequela
+- id: t_S97_81XA
+  type: terminal
+  code: S97.81XA
+  description: Crushing injury of right foot, initial encounter
+- id: t_S97_81XD
+  type: terminal
+  code: S97.81XD
+  description: Crushing injury of right foot, subsequent encounter
+- id: t_S97_81XS
+  type: terminal
+  code: S97.81XS
+  description: Crushing injury of right foot, sequela
+- id: t_S97_82XA
+  type: terminal
+  code: S97.82XA
+  description: Crushing injury of left foot, initial encounter
+- id: t_S97_82XD
+  type: terminal
+  code: S97.82XD
+  description: Crushing injury of left foot, subsequent encounter
+- id: t_S97_82XS
+  type: terminal
+  code: S97.82XS
+  description: Crushing injury of left foot, sequela

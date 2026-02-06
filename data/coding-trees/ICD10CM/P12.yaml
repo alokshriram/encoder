@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P12
+  title: Birth injury to scalp
+  description: Guided coding for birth injury to scalp
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P12
+nodes:
+- id: q_P12
+  type: question
+  question: 'Select the specific type of birth injury to scalp:'
+  answers:
+  - text: Cephalhematoma due to birth injury
+    code: cephalhematoma_due_to_birth_in
+    next: t_P12_0
+  - text: Chignon (from vacuum extraction) due to birth injury
+    code: chignon_from_vacuum_extraction
+    next: t_P12_1
+  - text: Epicranial subaponeurotic hemorrhage due to birth injury
+    code: epicranial_subaponeurotic_hemo
+    next: t_P12_2
+  - text: Bruising of scalp due to birth injury
+    code: bruising_of_scalp_due_to_birth
+    next: t_P12_3
+  - text: Injury of scalp of newborn due to monitoring equipment
+    code: injury_of_scalp_of_newborn_due
+    next: t_P12_4
+  - text: Other birth injuries to scalp
+    code: other_birth_injuries_to_scalp
+    next: q_P12_8
+  - text: unspecified
+    code: unspecified
+    next: t_P12_9
+- id: q_P12_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Caput succedaneum
+    code: caput_succedaneum
+    next: t_P12_81
+  - text: Other birth injuries to scalp
+    code: other_birth_injuries_to_scalp
+    next: t_P12_89
+- id: t_P12_0
+  type: terminal
+  code: P12.0
+  description: Cephalhematoma due to birth injury
+- id: t_P12_1
+  type: terminal
+  code: P12.1
+  description: Chignon (from vacuum extraction) due to birth injury
+- id: t_P12_2
+  type: terminal
+  code: P12.2
+  description: Epicranial subaponeurotic hemorrhage due to birth injury
+- id: t_P12_3
+  type: terminal
+  code: P12.3
+  description: Bruising of scalp due to birth injury
+- id: t_P12_4
+  type: terminal
+  code: P12.4
+  description: Injury of scalp of newborn due to monitoring equipment
+- id: t_P12_81
+  type: terminal
+  code: P12.81
+  description: Caput succedaneum
+- id: t_P12_89
+  type: terminal
+  code: P12.89
+  description: Other birth injuries to scalp
+- id: t_P12_9
+  type: terminal
+  code: P12.9
+  description: Birth injury to scalp, unspecified

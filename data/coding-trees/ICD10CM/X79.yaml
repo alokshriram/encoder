@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X79
+  title: Intentional self-harm by blunt object
+  description: Guided coding for intentional self-harm by blunt object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X79
+nodes:
+- id: q_X79
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X79_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X79_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X79_XXXS
+- id: t_X79_XXXA
+  type: terminal
+  code: X79.XXXA
+  description: Intentional self-harm by blunt object, initial encounter
+- id: t_X79_XXXD
+  type: terminal
+  code: X79.XXXD
+  description: Intentional self-harm by blunt object, subsequent encounter
+- id: t_X79_XXXS
+  type: terminal
+  code: X79.XXXS
+  description: Intentional self-harm by blunt object, sequela

@@ -1,0 +1,673 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H10
+  title: Conjunctivitis
+  description: Guided coding for conjunctivitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H10
+nodes:
+- id: q_H10
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Mucopurulent conjunctivitis
+    code: mucopurulent_conjunctivitis
+    next: q_H10_0
+  - text: Acute atopic conjunctivitis
+    code: acute_atopic_conjunctivitis
+    next: q_H10_1
+  - text: Other acute conjunctivitis
+    code: other_acute_conjunctivitis
+    next: q_H10_2
+  - text: Unspecified acute conjunctivitis
+    code: unspecified_acute_conjunctivit
+    next: q_H10_3
+  - text: Chronic conjunctivitis
+    code: chronic_conjunctivitis
+    next: q_H10_4
+  - text: Blepharoconjunctivitis
+    code: blepharoconjunctivitis
+    next: q_H10_5
+  - text: Other conjunctivitis
+    code: other_conjunctivitis
+    next: q_H10_8
+  - text: Unspecified conjunctivitis
+    code: unspecified_conjunctivitis
+    next: t_H10_9
+- id: q_H10_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_011
+  - text: left eye
+    code: left_eye
+    next: t_H10_012
+  - text: bilateral
+    code: bilateral
+    next: t_H10_013
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_019
+- id: q_H10_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_021
+  - text: left eye
+    code: left_eye
+    next: t_H10_022
+  - text: bilateral
+    code: bilateral
+    next: t_H10_023
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_029
+- id: q_H10_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute follicular conjunctivitis
+    code: acute_follicular_conjunctiviti
+    next: q_H10_01
+  - text: Other mucopurulent conjunctivitis
+    code: other_mucopurulent_conjunctivi
+    next: q_H10_02
+- id: q_H10_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_10
+  - text: right eye
+    code: right_eye
+    next: t_H10_11
+  - text: left eye
+    code: left_eye
+    next: t_H10_12
+  - text: bilateral
+    code: bilateral
+    next: t_H10_13
+- id: q_H10_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_211
+  - text: left eye
+    code: left_eye
+    next: t_H10_212
+  - text: bilateral
+    code: bilateral
+    next: t_H10_213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_219
+- id: q_H10_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_221
+  - text: left eye
+    code: left_eye
+    next: t_H10_222
+  - text: bilateral
+    code: bilateral
+    next: t_H10_223
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_229
+- id: q_H10_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_231
+  - text: left eye
+    code: left_eye
+    next: t_H10_232
+  - text: bilateral
+    code: bilateral
+    next: t_H10_233
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_239
+- id: q_H10_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute toxic conjunctivitis
+    code: acute_toxic_conjunctivitis
+    next: q_H10_21
+  - text: Pseudomembranous conjunctivitis
+    code: pseudomembranous_conjunctiviti
+    next: q_H10_22
+  - text: Serous conjunctivitis, except viral
+    code: serous_conjunctivitis_except_v
+    next: q_H10_23
+- id: q_H10_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_30
+  - text: right eye
+    code: right_eye
+    next: t_H10_31
+  - text: left eye
+    code: left_eye
+    next: t_H10_32
+  - text: bilateral
+    code: bilateral
+    next: t_H10_33
+- id: q_H10_40
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_401
+  - text: left eye
+    code: left_eye
+    next: t_H10_402
+  - text: bilateral
+    code: bilateral
+    next: t_H10_403
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_409
+- id: q_H10_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_411
+  - text: left eye
+    code: left_eye
+    next: t_H10_412
+  - text: bilateral
+    code: bilateral
+    next: t_H10_413
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_419
+- id: q_H10_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_421
+  - text: left eye
+    code: left_eye
+    next: t_H10_422
+  - text: bilateral
+    code: bilateral
+    next: t_H10_423
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_429
+- id: q_H10_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_431
+  - text: left eye
+    code: left_eye
+    next: t_H10_432
+  - text: bilateral
+    code: bilateral
+    next: t_H10_433
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_439
+- id: q_H10_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified chronic conjunctivitis
+    code: unspecified_chronic_conjunctiv
+    next: q_H10_40
+  - text: giant papillary conjunctivitis
+    code: giant_papillary_conjunctivitis
+    next: q_H10_41
+  - text: Simple chronic conjunctivitis
+    code: simple_chronic_conjunctivitis
+    next: q_H10_42
+  - text: follicular conjunctivitis
+    code: follicular_conjunctivitis
+    next: q_H10_43
+  - text: Vernal conjunctivitis
+    code: vernal_conjunctivitis
+    next: t_H10_44
+  - text: Other chronic allergic conjunctivitis
+    code: other_chronic_allergic_conjunc
+    next: t_H10_45
+- id: q_H10_50
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_501
+  - text: left eye
+    code: left_eye
+    next: t_H10_502
+  - text: bilateral
+    code: bilateral
+    next: t_H10_503
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_509
+- id: q_H10_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_511
+  - text: left eye
+    code: left_eye
+    next: t_H10_512
+  - text: bilateral
+    code: bilateral
+    next: t_H10_513
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_519
+- id: q_H10_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_521
+  - text: left eye
+    code: left_eye
+    next: t_H10_522
+  - text: bilateral
+    code: bilateral
+    next: t_H10_523
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_529
+- id: q_H10_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_531
+  - text: left eye
+    code: left_eye
+    next: t_H10_532
+  - text: bilateral
+    code: bilateral
+    next: t_H10_533
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_539
+- id: q_H10_5
+  type: question
+  question: 'Select the specific type of blepharoconjunctivitis:'
+  answers:
+  - text: Unspecified blepharoconjunctivitis
+    code: unspecified_blepharoconjunctiv
+    next: q_H10_50
+  - text: Ligneous conjunctivitis
+    code: ligneous_conjunctivitis
+    next: q_H10_51
+  - text: Angular blepharoconjunctivitis
+    code: angular_blepharoconjunctivitis
+    next: q_H10_52
+  - text: Contact blepharoconjunctivitis
+    code: contact_blepharoconjunctivitis
+    next: q_H10_53
+- id: q_H10_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_811
+  - text: left eye
+    code: left_eye
+    next: t_H10_812
+  - text: bilateral
+    code: bilateral
+    next: t_H10_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_819
+- id: q_H10_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H10_821
+  - text: left eye
+    code: left_eye
+    next: t_H10_822
+  - text: bilateral
+    code: bilateral
+    next: t_H10_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H10_829
+- id: q_H10_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pingueculitis
+    code: pingueculitis
+    next: q_H10_81
+  - text: Rosacea conjunctivitis
+    code: rosacea_conjunctivitis
+    next: q_H10_82
+  - text: Other conjunctivitis
+    code: other_conjunctivitis
+    next: t_H10_89
+- id: t_H10_011
+  type: terminal
+  code: H10.011
+  description: Acute follicular conjunctivitis, right eye
+- id: t_H10_012
+  type: terminal
+  code: H10.012
+  description: Acute follicular conjunctivitis, left eye
+- id: t_H10_013
+  type: terminal
+  code: H10.013
+  description: Acute follicular conjunctivitis, bilateral
+- id: t_H10_019
+  type: terminal
+  code: H10.019
+  description: Acute follicular conjunctivitis, unspecified eye
+- id: t_H10_021
+  type: terminal
+  code: H10.021
+  description: Other mucopurulent conjunctivitis, right eye
+- id: t_H10_022
+  type: terminal
+  code: H10.022
+  description: Other mucopurulent conjunctivitis, left eye
+- id: t_H10_023
+  type: terminal
+  code: H10.023
+  description: Other mucopurulent conjunctivitis, bilateral
+- id: t_H10_029
+  type: terminal
+  code: H10.029
+  description: Other mucopurulent conjunctivitis, unspecified eye
+- id: t_H10_10
+  type: terminal
+  code: H10.10
+  description: Acute atopic conjunctivitis, unspecified eye
+- id: t_H10_11
+  type: terminal
+  code: H10.11
+  description: Acute atopic conjunctivitis, right eye
+- id: t_H10_12
+  type: terminal
+  code: H10.12
+  description: Acute atopic conjunctivitis, left eye
+- id: t_H10_13
+  type: terminal
+  code: H10.13
+  description: Acute atopic conjunctivitis, bilateral
+- id: t_H10_211
+  type: terminal
+  code: H10.211
+  description: Acute toxic conjunctivitis, right eye
+- id: t_H10_212
+  type: terminal
+  code: H10.212
+  description: Acute toxic conjunctivitis, left eye
+- id: t_H10_213
+  type: terminal
+  code: H10.213
+  description: Acute toxic conjunctivitis, bilateral
+- id: t_H10_219
+  type: terminal
+  code: H10.219
+  description: Acute toxic conjunctivitis, unspecified eye
+- id: t_H10_221
+  type: terminal
+  code: H10.221
+  description: Pseudomembranous conjunctivitis, right eye
+- id: t_H10_222
+  type: terminal
+  code: H10.222
+  description: Pseudomembranous conjunctivitis, left eye
+- id: t_H10_223
+  type: terminal
+  code: H10.223
+  description: Pseudomembranous conjunctivitis, bilateral
+- id: t_H10_229
+  type: terminal
+  code: H10.229
+  description: Pseudomembranous conjunctivitis, unspecified eye
+- id: t_H10_231
+  type: terminal
+  code: H10.231
+  description: Serous conjunctivitis, except viral, right eye
+- id: t_H10_232
+  type: terminal
+  code: H10.232
+  description: Serous conjunctivitis, except viral, left eye
+- id: t_H10_233
+  type: terminal
+  code: H10.233
+  description: Serous conjunctivitis, except viral, bilateral
+- id: t_H10_239
+  type: terminal
+  code: H10.239
+  description: Serous conjunctivitis, except viral, unspecified eye
+- id: t_H10_30
+  type: terminal
+  code: H10.30
+  description: Unspecified acute conjunctivitis, unspecified eye
+- id: t_H10_31
+  type: terminal
+  code: H10.31
+  description: Unspecified acute conjunctivitis, right eye
+- id: t_H10_32
+  type: terminal
+  code: H10.32
+  description: Unspecified acute conjunctivitis, left eye
+- id: t_H10_33
+  type: terminal
+  code: H10.33
+  description: Unspecified acute conjunctivitis, bilateral
+- id: t_H10_401
+  type: terminal
+  code: H10.401
+  description: Unspecified chronic conjunctivitis, right eye
+- id: t_H10_402
+  type: terminal
+  code: H10.402
+  description: Unspecified chronic conjunctivitis, left eye
+- id: t_H10_403
+  type: terminal
+  code: H10.403
+  description: Unspecified chronic conjunctivitis, bilateral
+- id: t_H10_409
+  type: terminal
+  code: H10.409
+  description: Unspecified chronic conjunctivitis, unspecified eye
+- id: t_H10_411
+  type: terminal
+  code: H10.411
+  description: Chronic giant papillary conjunctivitis, right eye
+- id: t_H10_412
+  type: terminal
+  code: H10.412
+  description: Chronic giant papillary conjunctivitis, left eye
+- id: t_H10_413
+  type: terminal
+  code: H10.413
+  description: Chronic giant papillary conjunctivitis, bilateral
+- id: t_H10_419
+  type: terminal
+  code: H10.419
+  description: Chronic giant papillary conjunctivitis, unspecified eye
+- id: t_H10_421
+  type: terminal
+  code: H10.421
+  description: Simple chronic conjunctivitis, right eye
+- id: t_H10_422
+  type: terminal
+  code: H10.422
+  description: Simple chronic conjunctivitis, left eye
+- id: t_H10_423
+  type: terminal
+  code: H10.423
+  description: Simple chronic conjunctivitis, bilateral
+- id: t_H10_429
+  type: terminal
+  code: H10.429
+  description: Simple chronic conjunctivitis, unspecified eye
+- id: t_H10_431
+  type: terminal
+  code: H10.431
+  description: Chronic follicular conjunctivitis, right eye
+- id: t_H10_432
+  type: terminal
+  code: H10.432
+  description: Chronic follicular conjunctivitis, left eye
+- id: t_H10_433
+  type: terminal
+  code: H10.433
+  description: Chronic follicular conjunctivitis, bilateral
+- id: t_H10_439
+  type: terminal
+  code: H10.439
+  description: Chronic follicular conjunctivitis, unspecified eye
+- id: t_H10_44
+  type: terminal
+  code: H10.44
+  description: Vernal conjunctivitis
+- id: t_H10_45
+  type: terminal
+  code: H10.45
+  description: Other chronic allergic conjunctivitis
+- id: t_H10_501
+  type: terminal
+  code: H10.501
+  description: Unspecified blepharoconjunctivitis, right eye
+- id: t_H10_502
+  type: terminal
+  code: H10.502
+  description: Unspecified blepharoconjunctivitis, left eye
+- id: t_H10_503
+  type: terminal
+  code: H10.503
+  description: Unspecified blepharoconjunctivitis, bilateral
+- id: t_H10_509
+  type: terminal
+  code: H10.509
+  description: Unspecified blepharoconjunctivitis, unspecified eye
+- id: t_H10_511
+  type: terminal
+  code: H10.511
+  description: Ligneous conjunctivitis, right eye
+- id: t_H10_512
+  type: terminal
+  code: H10.512
+  description: Ligneous conjunctivitis, left eye
+- id: t_H10_513
+  type: terminal
+  code: H10.513
+  description: Ligneous conjunctivitis, bilateral
+- id: t_H10_519
+  type: terminal
+  code: H10.519
+  description: Ligneous conjunctivitis, unspecified eye
+- id: t_H10_521
+  type: terminal
+  code: H10.521
+  description: Angular blepharoconjunctivitis, right eye
+- id: t_H10_522
+  type: terminal
+  code: H10.522
+  description: Angular blepharoconjunctivitis, left eye
+- id: t_H10_523
+  type: terminal
+  code: H10.523
+  description: Angular blepharoconjunctivitis, bilateral
+- id: t_H10_529
+  type: terminal
+  code: H10.529
+  description: Angular blepharoconjunctivitis, unspecified eye
+- id: t_H10_531
+  type: terminal
+  code: H10.531
+  description: Contact blepharoconjunctivitis, right eye
+- id: t_H10_532
+  type: terminal
+  code: H10.532
+  description: Contact blepharoconjunctivitis, left eye
+- id: t_H10_533
+  type: terminal
+  code: H10.533
+  description: Contact blepharoconjunctivitis, bilateral
+- id: t_H10_539
+  type: terminal
+  code: H10.539
+  description: Contact blepharoconjunctivitis, unspecified eye
+- id: t_H10_811
+  type: terminal
+  code: H10.811
+  description: Pingueculitis, right eye
+- id: t_H10_812
+  type: terminal
+  code: H10.812
+  description: Pingueculitis, left eye
+- id: t_H10_813
+  type: terminal
+  code: H10.813
+  description: Pingueculitis, bilateral
+- id: t_H10_819
+  type: terminal
+  code: H10.819
+  description: Pingueculitis, unspecified eye
+- id: t_H10_821
+  type: terminal
+  code: H10.821
+  description: Rosacea conjunctivitis, right eye
+- id: t_H10_822
+  type: terminal
+  code: H10.822
+  description: Rosacea conjunctivitis, left eye
+- id: t_H10_823
+  type: terminal
+  code: H10.823
+  description: Rosacea conjunctivitis, bilateral
+- id: t_H10_829
+  type: terminal
+  code: H10.829
+  description: Rosacea conjunctivitis, unspecified eye
+- id: t_H10_89
+  type: terminal
+  code: H10.89
+  description: Other conjunctivitis
+- id: t_H10_9
+  type: terminal
+  code: H10.9
+  description: Unspecified conjunctivitis

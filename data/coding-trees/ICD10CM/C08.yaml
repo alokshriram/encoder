@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C08
+  title: Malignant neoplasm of other and unspecified major salivary glands
+  description: Guided coding for malignant neoplasm of other and unspecified major salivary glands
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C08
+nodes:
+- id: q_C08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: submandibular gland
+    code: submandibular_gland
+    next: t_C08_0
+  - text: sublingual gland
+    code: sublingual_gland
+    next: t_C08_1
+  - text: major salivary gland, unspecified
+    code: major_salivary_gland_unspecifi
+    next: t_C08_9
+- id: t_C08_0
+  type: terminal
+  code: C08.0
+  description: Malignant neoplasm of submandibular gland
+- id: t_C08_1
+  type: terminal
+  code: C08.1
+  description: Malignant neoplasm of sublingual gland
+- id: t_C08_9
+  type: terminal
+  code: C08.9
+  description: Malignant neoplasm of major salivary gland, unspecified

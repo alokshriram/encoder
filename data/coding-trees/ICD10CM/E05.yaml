@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E05
+  title: Thyrotoxicosis [hyperthyroidism]
+  description: Guided coding for thyrotoxicosis [hyperthyroidism]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E05
+nodes:
+- id: q_E05
+  type: question
+  question: 'Select the specific type of thyrotoxicosis [hyperthyroidism]:'
+  answers:
+  - text: with diffuse goiter
+    code: with_diffuse_goiter
+    next: q_E05_0
+  - text: with toxic single thyroid nodule
+    code: with_toxic_single_thyroid_nodu
+    next: q_E05_1
+  - text: with toxic multinodular goiter
+    code: with_toxic_multinodular_goiter
+    next: q_E05_2
+  - text: from ectopic thyroid tissue
+    code: from_ectopic_thyroid_tissue
+    next: q_E05_3
+  - text: factitia
+    code: factitia
+    next: q_E05_4
+  - text: Other thyrotoxicosis
+    code: other_thyrotoxicosis
+    next: q_E05_8
+  - text: Thyrotoxicosis, unspecified
+    code: thyrotoxicosis_unspecified
+    next: q_E05_9
+- id: q_E05_0
+  type: question
+  question: 'Select the specific type of thyrotoxicosis with diffuse goiter:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_00
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_01
+- id: q_E05_1
+  type: question
+  question: 'Select the specific type of thyrotoxicosis with toxic single thyroid nodule:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_10
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_11
+- id: q_E05_2
+  type: question
+  question: 'Select the specific type of thyrotoxicosis with toxic multinodular goiter:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_20
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_21
+- id: q_E05_3
+  type: question
+  question: 'Select the specific type of thyrotoxicosis from ectopic thyroid tissue:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_30
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_31
+- id: q_E05_4
+  type: question
+  question: 'Select the specific type of thyrotoxicosis factitia:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_40
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_41
+- id: q_E05_8
+  type: question
+  question: 'Select the specific type of other thyrotoxicosis:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_80
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_81
+- id: q_E05_9
+  type: question
+  question: 'Select the specific type of thyrotoxicosis, unspecified:'
+  answers:
+  - text: without thyrotoxic crisis or storm
+    code: without_thyrotoxic_crisis_or_s
+    next: t_E05_90
+  - text: with thyrotoxic crisis or storm
+    code: with_thyrotoxic_crisis_or_stor
+    next: t_E05_91
+- id: t_E05_00
+  type: terminal
+  code: E05.00
+  description: Thyrotoxicosis with diffuse goiter without thyrotoxic crisis or storm
+- id: t_E05_01
+  type: terminal
+  code: E05.01
+  description: Thyrotoxicosis with diffuse goiter with thyrotoxic crisis or storm
+- id: t_E05_10
+  type: terminal
+  code: E05.10
+  description: Thyrotoxicosis with toxic single thyroid nodule without thyrotoxic crisis or storm
+- id: t_E05_11
+  type: terminal
+  code: E05.11
+  description: Thyrotoxicosis with toxic single thyroid nodule with thyrotoxic crisis or storm
+- id: t_E05_20
+  type: terminal
+  code: E05.20
+  description: Thyrotoxicosis with toxic multinodular goiter without thyrotoxic crisis or storm
+- id: t_E05_21
+  type: terminal
+  code: E05.21
+  description: Thyrotoxicosis with toxic multinodular goiter with thyrotoxic crisis or storm
+- id: t_E05_30
+  type: terminal
+  code: E05.30
+  description: Thyrotoxicosis from ectopic thyroid tissue without thyrotoxic crisis or storm
+- id: t_E05_31
+  type: terminal
+  code: E05.31
+  description: Thyrotoxicosis from ectopic thyroid tissue with thyrotoxic crisis or storm
+- id: t_E05_40
+  type: terminal
+  code: E05.40
+  description: Thyrotoxicosis factitia without thyrotoxic crisis or storm
+- id: t_E05_41
+  type: terminal
+  code: E05.41
+  description: Thyrotoxicosis factitia with thyrotoxic crisis or storm
+- id: t_E05_80
+  type: terminal
+  code: E05.80
+  description: Other thyrotoxicosis without thyrotoxic crisis or storm
+- id: t_E05_81
+  type: terminal
+  code: E05.81
+  description: Other thyrotoxicosis with thyrotoxic crisis or storm
+- id: t_E05_90
+  type: terminal
+  code: E05.90
+  description: Thyrotoxicosis, unspecified without thyrotoxic crisis or storm
+- id: t_E05_91
+  type: terminal
+  code: E05.91
+  description: Thyrotoxicosis, unspecified with thyrotoxic crisis or storm

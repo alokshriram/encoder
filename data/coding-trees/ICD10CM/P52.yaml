@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P52
+  title: Intracranial nontraumatic hemorrhage of newborn
+  description: Guided coding for intracranial nontraumatic hemorrhage of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P52
+nodes:
+- id: q_P52
+  type: question
+  question: 'Select the specific type of intracranial nontraumatic hemorrhage of newborn:'
+  answers:
+  - text: Intraventricular (nontraumatic) hemorrhage, grade 1, of newborn
+    code: intraventricular_nontraumatic_
+    next: t_P52_0
+  - text: Intraventricular (nontraumatic) hemorrhage, grade 2, of newborn
+    code: intraventricular_nontraumatic__2
+    next: t_P52_1
+  - text: Intraventricular (nontraumatic) hemorrhage, grade 3 and grade 4, of newborn
+    code: intraventricular_nontraumatic__3
+    next: q_P52_2
+  - text: Unspecified intraventricular (nontraumatic) hemorrhage of newborn
+    code: unspecified_intraventricular_n
+    next: t_P52_3
+  - text: Intracerebral (nontraumatic) hemorrhage of newborn
+    code: intracerebral_nontraumatic_hem
+    next: t_P52_4
+  - text: Subarachnoid (nontraumatic) hemorrhage of newborn
+    code: subarachnoid_nontraumatic_hemo
+    next: t_P52_5
+  - text: Cerebellar (nontraumatic) and posterior fossa hemorrhage of newborn
+    code: cerebellar_nontraumatic_and_po
+    next: t_P52_6
+  - text: Other intracranial (nontraumatic) hemorrhages of newborn
+    code: other_intracranial_nontraumati
+    next: t_P52_8
+  - text: (nontraumatic) hemorrhage of newborn, unspecified
+    code: nontraumatic_hemorrhage_of_new
+    next: t_P52_9
+- id: q_P52_2
+  type: question
+  question: 'Select the specific type of intraventricular (nontraumatic) hemorrhage, grade 3 and grade 4, of newborn:'
+  answers:
+  - text: 3, of newborn
+    code: 3_of_newborn
+    next: t_P52_21
+  - text: 4, of newborn
+    code: 4_of_newborn
+    next: t_P52_22
+- id: t_P52_0
+  type: terminal
+  code: P52.0
+  description: Intraventricular (nontraumatic) hemorrhage, grade 1, of newborn
+- id: t_P52_1
+  type: terminal
+  code: P52.1
+  description: Intraventricular (nontraumatic) hemorrhage, grade 2, of newborn
+- id: t_P52_21
+  type: terminal
+  code: P52.21
+  description: Intraventricular (nontraumatic) hemorrhage, grade 3, of newborn
+- id: t_P52_22
+  type: terminal
+  code: P52.22
+  description: Intraventricular (nontraumatic) hemorrhage, grade 4, of newborn
+- id: t_P52_3
+  type: terminal
+  code: P52.3
+  description: Unspecified intraventricular (nontraumatic) hemorrhage of newborn
+- id: t_P52_4
+  type: terminal
+  code: P52.4
+  description: Intracerebral (nontraumatic) hemorrhage of newborn
+- id: t_P52_5
+  type: terminal
+  code: P52.5
+  description: Subarachnoid (nontraumatic) hemorrhage of newborn
+- id: t_P52_6
+  type: terminal
+  code: P52.6
+  description: Cerebellar (nontraumatic) and posterior fossa hemorrhage of newborn
+- id: t_P52_8
+  type: terminal
+  code: P52.8
+  description: Other intracranial (nontraumatic) hemorrhages of newborn
+- id: t_P52_9
+  type: terminal
+  code: P52.9
+  description: Intracranial (nontraumatic) hemorrhage of newborn, unspecified

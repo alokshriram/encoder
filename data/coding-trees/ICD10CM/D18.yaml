@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D18
+  title: Hemangioma and lymphangioma, any site
+  description: Guided coding for hemangioma and lymphangioma, any site
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D18
+nodes:
+- id: q_D18
+  type: question
+  question: 'Select the specific type of hemangioma and lymphangioma, any site:'
+  answers:
+  - text: Hemangioma
+    code: hemangioma
+    next: q_D18_0
+  - text: Lymphangioma, any site
+    code: lymphangioma_any_site
+    next: t_D18_1
+- id: q_D18_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_D18_00
+  - text: of skin and subcutaneous tissue
+    code: of_skin_and_subcutaneous_tissu
+    next: t_D18_01
+  - text: of intracranial structures
+    code: of_intracranial_structures
+    next: t_D18_02
+  - text: of intra-abdominal structures
+    code: of_intra_abdominal_structures
+    next: t_D18_03
+  - text: of other sites
+    code: of_other_sites
+    next: t_D18_09
+- id: t_D18_00
+  type: terminal
+  code: D18.00
+  description: Hemangioma unspecified site
+- id: t_D18_01
+  type: terminal
+  code: D18.01
+  description: Hemangioma of skin and subcutaneous tissue
+- id: t_D18_02
+  type: terminal
+  code: D18.02
+  description: Hemangioma of intracranial structures
+- id: t_D18_03
+  type: terminal
+  code: D18.03
+  description: Hemangioma of intra-abdominal structures
+- id: t_D18_09
+  type: terminal
+  code: D18.09
+  description: Hemangioma of other sites
+- id: t_D18_1
+  type: terminal
+  code: D18.1
+  description: Lymphangioma, any site

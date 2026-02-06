@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E63
+  title: Other nutritional deficiencies
+  description: Guided coding for other nutritional deficiencies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E63
+nodes:
+- id: q_E63
+  type: question
+  question: 'Select the specific type of other nutritional deficiencies:'
+  answers:
+  - text: Essential fatty acid [EFA] deficiency
+    code: essential_fatty_acid_efa_defic
+    next: t_E63_0
+  - text: Imbalance of constituents of food intake
+    code: imbalance_of_constituents_of_f
+    next: t_E63_1
+  - text: specified nutritional deficiencies
+    code: specified_nutritional_deficien
+    next: t_E63_8
+  - text: Nutritional deficiency, unspecified
+    code: nutritional_deficiency_unspeci
+    next: t_E63_9
+- id: t_E63_0
+  type: terminal
+  code: E63.0
+  description: Essential fatty acid [EFA] deficiency
+- id: t_E63_1
+  type: terminal
+  code: E63.1
+  description: Imbalance of constituents of food intake
+- id: t_E63_8
+  type: terminal
+  code: E63.8
+  description: Other specified nutritional deficiencies
+- id: t_E63_9
+  type: terminal
+  code: E63.9
+  description: Nutritional deficiency, unspecified

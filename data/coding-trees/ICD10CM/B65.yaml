@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B65
+  title: Schistosomiasis [bilharziasis]
+  description: Guided coding for schistosomiasis [bilharziasis]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B65
+nodes:
+- id: q_B65
+  type: question
+  question: 'Select the specific type of schistosomiasis [bilharziasis]:'
+  answers:
+  - text: due to Schistosoma haematobium [urinary schistosomiasis]
+    code: due_to_schistosoma_haematobium
+    next: t_B65_0
+  - text: due to Schistosoma mansoni [intestinal schistosomiasis]
+    code: due_to_schistosoma_mansoni_int
+    next: t_B65_1
+  - text: due to Schistosoma japonicum
+    code: due_to_schistosoma_japonicum
+    next: t_B65_2
+  - text: Cercarial dermatitis
+    code: cercarial_dermatitis
+    next: t_B65_3
+  - text: Other schistosomiasis
+    code: other_schistosomiasis
+    next: t_B65_8
+  - text: Schistosomiasis, unspecified
+    code: schistosomiasis_unspecified
+    next: t_B65_9
+- id: t_B65_0
+  type: terminal
+  code: B65.0
+  description: Schistosomiasis due to Schistosoma haematobium [urinary schistosomiasis]
+- id: t_B65_1
+  type: terminal
+  code: B65.1
+  description: Schistosomiasis due to Schistosoma mansoni [intestinal schistosomiasis]
+- id: t_B65_2
+  type: terminal
+  code: B65.2
+  description: Schistosomiasis due to Schistosoma japonicum
+- id: t_B65_3
+  type: terminal
+  code: B65.3
+  description: Cercarial dermatitis
+- id: t_B65_8
+  type: terminal
+  code: B65.8
+  description: Other schistosomiasis
+- id: t_B65_9
+  type: terminal
+  code: B65.9
+  description: Schistosomiasis, unspecified

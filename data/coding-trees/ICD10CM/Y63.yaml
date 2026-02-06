@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y63
+  title: Failure in dosage during surgical and medical care
+  description: Guided coding for failure in dosage during surgical and medical care
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y63
+nodes:
+- id: q_Y63
+  type: question
+  question: 'Select the specific type of failure in dosage during surgical and medical care:'
+  answers:
+  - text: Excessive amount of blood or other fluid given during transfusion or infusion
+    code: excessive_amount_of_blood_or_o
+    next: t_Y63_0
+  - text: Incorrect dilution of fluid used during infusion
+    code: incorrect_dilution_of_fluid_us
+    next: t_Y63_1
+  - text: Overdose of radiation given during therapy
+    code: overdose_of_radiation_given_du
+    next: t_Y63_2
+  - text: Inadvertent exposure of patient to radiation during medical care
+    code: inadvertent_exposure_of_patien
+    next: t_Y63_3
+  - text: in electroshock or insulin-shock therapy
+    code: in_electroshock_or_insulin_sho
+    next: t_Y63_4
+  - text: Inappropriate temperature in local application and packing
+    code: inappropriate_temperature_in_l
+    next: t_Y63_5
+  - text: Underdosing and nonadministration of necessary drug, medicament or biological substance
+    code: underdosing_and_nonadministrat
+    next: t_Y63_6
+  - text: other surgical and medical care
+    code: other_surgical_and_medical_car
+    next: t_Y63_8
+  - text: unspecified surgical and medical care
+    code: unspecified_surgical_and_medic
+    next: t_Y63_9
+- id: t_Y63_0
+  type: terminal
+  code: Y63.0
+  description: Excessive amount of blood or other fluid given during transfusion or infusion
+- id: t_Y63_1
+  type: terminal
+  code: Y63.1
+  description: Incorrect dilution of fluid used during infusion
+- id: t_Y63_2
+  type: terminal
+  code: Y63.2
+  description: Overdose of radiation given during therapy
+- id: t_Y63_3
+  type: terminal
+  code: Y63.3
+  description: Inadvertent exposure of patient to radiation during medical care
+- id: t_Y63_4
+  type: terminal
+  code: Y63.4
+  description: Failure in dosage in electroshock or insulin-shock therapy
+- id: t_Y63_5
+  type: terminal
+  code: Y63.5
+  description: Inappropriate temperature in local application and packing
+- id: t_Y63_6
+  type: terminal
+  code: Y63.6
+  description: Underdosing and nonadministration of necessary drug, medicament or biological substance
+- id: t_Y63_8
+  type: terminal
+  code: Y63.8
+  description: Failure in dosage during other surgical and medical care
+- id: t_Y63_9
+  type: terminal
+  code: Y63.9
+  description: Failure in dosage during unspecified surgical and medical care

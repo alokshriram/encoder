@@ -1,0 +1,372 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F18
+  title: Inhalant related disorders
+  description: Guided coding for inhalant related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F18
+nodes:
+- id: q_F18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F18_1
+  - text: dependence
+    code: dependence
+    next: q_F18_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F18_9
+- id: q_F18_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_120
+  - text: delirium
+    code: delirium
+    next: t_F18_121
+  - text: unspecified
+    code: unspecified
+    next: t_F18_129
+- id: q_F18_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F18_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F18_151
+  - text: unspecified
+    code: unspecified
+    next: t_F18_159
+- id: q_F18_18
+  type: question
+  question: 'Select the specific type of inhalant abuse with other inhalant-induced disorders:'
+  answers:
+  - text: inhalant-induced anxiety disorder
+    code: inhalant_induced_anxiety_disor
+    next: t_F18_180
+  - text: disorder
+    code: disorder
+    next: t_F18_188
+- id: q_F18_1
+  type: question
+  question: 'Select the specific type of inhalant abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_10
+  - text: in remission
+    code: in_remission
+    next: t_F18_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F18_12
+  - text: with inhalant-induced mood disorder
+    code: with_inhalant_induced_mood_dis
+    next: t_F18_14
+  - text: with inhalant-induced psychotic disorder
+    code: with_inhalant_induced_psychoti
+    next: q_F18_15
+  - text: with inhalant-induced dementia
+    code: with_inhalant_induced_dementia
+    next: t_F18_17
+  - text: with other inhalant-induced disorders
+    code: with_other_inhalant_induced_di
+    next: q_F18_18
+  - text: with unspecified inhalant-induced disorder
+    code: with_unspecified_inhalant_indu
+    next: t_F18_19
+- id: q_F18_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_220
+  - text: delirium
+    code: delirium
+    next: t_F18_221
+  - text: unspecified
+    code: unspecified
+    next: t_F18_229
+- id: q_F18_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F18_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F18_251
+  - text: unspecified
+    code: unspecified
+    next: t_F18_259
+- id: q_F18_28
+  type: question
+  question: 'Select the specific type of inhalant dependence with other inhalant-induced disorders:'
+  answers:
+  - text: inhalant-induced anxiety disorder
+    code: inhalant_induced_anxiety_disor
+    next: t_F18_280
+  - text: disorder
+    code: disorder
+    next: t_F18_288
+- id: q_F18_2
+  type: question
+  question: 'Select the specific type of inhalant dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_20
+  - text: in remission
+    code: in_remission
+    next: t_F18_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F18_22
+  - text: with inhalant-induced mood disorder
+    code: with_inhalant_induced_mood_dis
+    next: t_F18_24
+  - text: with inhalant-induced psychotic disorder
+    code: with_inhalant_induced_psychoti
+    next: q_F18_25
+  - text: with inhalant-induced dementia
+    code: with_inhalant_induced_dementia
+    next: t_F18_27
+  - text: with other inhalant-induced disorders
+    code: with_other_inhalant_induced_di
+    next: q_F18_28
+  - text: with unspecified inhalant-induced disorder
+    code: with_unspecified_inhalant_indu
+    next: t_F18_29
+- id: q_F18_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_920
+  - text: with delirium
+    code: with_delirium
+    next: t_F18_921
+  - text: unspecified
+    code: unspecified
+    next: t_F18_929
+- id: q_F18_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F18_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F18_951
+  - text: unspecified
+    code: unspecified
+    next: t_F18_959
+- id: q_F18_98
+  type: question
+  question: 'Select the specific type of inhalant use, unspecified with other inhalant-induced disorders:'
+  answers:
+  - text: inhalant-induced anxiety disorder
+    code: inhalant_induced_anxiety_disor
+    next: t_F18_980
+  - text: disorder
+    code: disorder
+    next: t_F18_988
+- id: q_F18_9
+  type: question
+  question: 'Select the specific type of inhalant use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F18_90
+  - text: in remission
+    code: in_remission
+    next: t_F18_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F18_92
+  - text: with inhalant-induced mood disorder
+    code: with_inhalant_induced_mood_dis
+    next: t_F18_94
+  - text: with inhalant-induced psychotic disorder
+    code: with_inhalant_induced_psychoti
+    next: q_F18_95
+  - text: with inhalant-induced persisting dementia
+    code: with_inhalant_induced_persisti
+    next: t_F18_97
+  - text: with other inhalant-induced disorders
+    code: with_other_inhalant_induced_di
+    next: q_F18_98
+  - text: with unspecified inhalant-induced disorder
+    code: with_unspecified_inhalant_indu
+    next: t_F18_99
+- id: t_F18_10
+  type: terminal
+  code: F18.10
+  description: Inhalant abuse, uncomplicated
+- id: t_F18_11
+  type: terminal
+  code: F18.11
+  description: Inhalant abuse, in remission
+- id: t_F18_120
+  type: terminal
+  code: F18.120
+  description: Inhalant abuse with intoxication, uncomplicated
+- id: t_F18_121
+  type: terminal
+  code: F18.121
+  description: Inhalant abuse with intoxication delirium
+- id: t_F18_129
+  type: terminal
+  code: F18.129
+  description: Inhalant abuse with intoxication, unspecified
+- id: t_F18_14
+  type: terminal
+  code: F18.14
+  description: Inhalant abuse with inhalant-induced mood disorder
+- id: t_F18_150
+  type: terminal
+  code: F18.150
+  description: Inhalant abuse with inhalant-induced psychotic disorder with delusions
+- id: t_F18_151
+  type: terminal
+  code: F18.151
+  description: Inhalant abuse with inhalant-induced psychotic disorder with hallucinations
+- id: t_F18_159
+  type: terminal
+  code: F18.159
+  description: Inhalant abuse with inhalant-induced psychotic disorder, unspecified
+- id: t_F18_17
+  type: terminal
+  code: F18.17
+  description: Inhalant abuse with inhalant-induced dementia
+- id: t_F18_180
+  type: terminal
+  code: F18.180
+  description: Inhalant abuse with inhalant-induced anxiety disorder
+- id: t_F18_188
+  type: terminal
+  code: F18.188
+  description: Inhalant abuse with other inhalant-induced disorder
+- id: t_F18_19
+  type: terminal
+  code: F18.19
+  description: Inhalant abuse with unspecified inhalant-induced disorder
+- id: t_F18_20
+  type: terminal
+  code: F18.20
+  description: Inhalant dependence, uncomplicated
+- id: t_F18_21
+  type: terminal
+  code: F18.21
+  description: Inhalant dependence, in remission
+- id: t_F18_220
+  type: terminal
+  code: F18.220
+  description: Inhalant dependence with intoxication, uncomplicated
+- id: t_F18_221
+  type: terminal
+  code: F18.221
+  description: Inhalant dependence with intoxication delirium
+- id: t_F18_229
+  type: terminal
+  code: F18.229
+  description: Inhalant dependence with intoxication, unspecified
+- id: t_F18_24
+  type: terminal
+  code: F18.24
+  description: Inhalant dependence with inhalant-induced mood disorder
+- id: t_F18_250
+  type: terminal
+  code: F18.250
+  description: Inhalant dependence with inhalant-induced psychotic disorder with delusions
+- id: t_F18_251
+  type: terminal
+  code: F18.251
+  description: Inhalant dependence with inhalant-induced psychotic disorder with hallucinations
+- id: t_F18_259
+  type: terminal
+  code: F18.259
+  description: Inhalant dependence with inhalant-induced psychotic disorder, unspecified
+- id: t_F18_27
+  type: terminal
+  code: F18.27
+  description: Inhalant dependence with inhalant-induced dementia
+- id: t_F18_280
+  type: terminal
+  code: F18.280
+  description: Inhalant dependence with inhalant-induced anxiety disorder
+- id: t_F18_288
+  type: terminal
+  code: F18.288
+  description: Inhalant dependence with other inhalant-induced disorder
+- id: t_F18_29
+  type: terminal
+  code: F18.29
+  description: Inhalant dependence with unspecified inhalant-induced disorder
+- id: t_F18_90
+  type: terminal
+  code: F18.90
+  description: Inhalant use, unspecified, uncomplicated
+- id: t_F18_91
+  type: terminal
+  code: F18.91
+  description: Inhalant use, unspecified, in remission
+- id: t_F18_920
+  type: terminal
+  code: F18.920
+  description: Inhalant use, unspecified with intoxication, uncomplicated
+- id: t_F18_921
+  type: terminal
+  code: F18.921
+  description: Inhalant use, unspecified with intoxication with delirium
+- id: t_F18_929
+  type: terminal
+  code: F18.929
+  description: Inhalant use, unspecified with intoxication, unspecified
+- id: t_F18_94
+  type: terminal
+  code: F18.94
+  description: Inhalant use, unspecified with inhalant-induced mood disorder
+- id: t_F18_950
+  type: terminal
+  code: F18.950
+  description: Inhalant use, unspecified with inhalant-induced psychotic disorder with delusions
+- id: t_F18_951
+  type: terminal
+  code: F18.951
+  description: Inhalant use, unspecified with inhalant-induced psychotic disorder with hallucinations
+- id: t_F18_959
+  type: terminal
+  code: F18.959
+  description: Inhalant use, unspecified with inhalant-induced psychotic disorder, unspecified
+- id: t_F18_97
+  type: terminal
+  code: F18.97
+  description: Inhalant use, unspecified with inhalant-induced persisting dementia
+- id: t_F18_980
+  type: terminal
+  code: F18.980
+  description: Inhalant use, unspecified with inhalant-induced anxiety disorder
+- id: t_F18_988
+  type: terminal
+  code: F18.988
+  description: Inhalant use, unspecified with other inhalant-induced disorder
+- id: t_F18_99
+  type: terminal
+  code: F18.99
+  description: Inhalant use, unspecified with unspecified inhalant-induced disorder

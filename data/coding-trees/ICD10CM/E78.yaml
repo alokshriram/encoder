@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E78
+  title: Disorders of lipoprotein metabolism and other lipidemias
+  description: Guided coding for disorders of lipoprotein metabolism and other lipidemias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E78
+nodes:
+- id: q_E78
+  type: question
+  question: 'Select the specific type of disorders of lipoprotein metabolism and other lipidemias:'
+  answers:
+  - text: Pure hypercholesterolemia
+    code: pure_hypercholesterolemia
+    next: q_E78_0
+  - text: Pure hyperglyceridemia
+    code: pure_hyperglyceridemia
+    next: t_E78_1
+  - text: Mixed hyperlipidemia
+    code: mixed_hyperlipidemia
+    next: t_E78_2
+  - text: Hyperchylomicronemia
+    code: hyperchylomicronemia
+    next: t_E78_3
+  - text: Other hyperlipidemia
+    code: other_hyperlipidemia
+    next: q_E78_4
+  - text: Hyperlipidemia, unspecified
+    code: hyperlipidemia_unspecified
+    next: t_E78_5
+  - text: Lipoprotein deficiency
+    code: lipoprotein_deficiency
+    next: t_E78_6
+  - text: bile acid and cholesterol metabolism
+    code: bile_acid_and_cholesterol_meta
+    next: q_E78_7
+  - text: Other disorders of lipoprotein metabolism
+    code: other_disorders_of_lipoprotein
+    next: q_E78_8
+  - text: Disorder of lipoprotein metabolism, unspecified
+    code: disorder_of_lipoprotein_metabo
+    next: t_E78_9
+- id: q_E78_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Homozygous familial hypercholesterolemia [HoFH]
+    code: homozygous_familial_hyperchole
+    next: t_E78_010
+  - text: Heterozygous familial hypercholesterolemia [HeFH]
+    code: heterozygous_familial_hypercho
+    next: t_E78_011
+  - text: unspecified
+    code: unspecified
+    next: t_E78_019
+- id: q_E78_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E78_00
+  - text: Familial hypercholesterolemia
+    code: familial_hypercholesterolemia
+    next: q_E78_01
+- id: q_E78_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Elevated Lipoprotein(a)
+    code: elevated_lipoprotein_a
+    next: t_E78_41
+  - text: Other hyperlipidemia
+    code: other_hyperlipidemia
+    next: t_E78_49
+- id: q_E78_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of bile acid and cholesterol metabolism, unspecified
+    code: disorder_of_bile_acid_and_chol
+    next: t_E78_70
+  - text: Barth syndrome
+    code: barth_syndrome
+    next: t_E78_71
+  - text: Smith-Lemli-Opitz syndrome
+    code: smith_lemli_opitz_syndrome
+    next: t_E78_72
+  - text: Other disorders of bile acid and cholesterol metabolism
+    code: other_disorders_of_bile_acid_a
+    next: t_E78_79
+- id: q_E78_8
+  type: question
+  question: 'Select the specific type of other disorders of lipoprotein metabolism:'
+  answers:
+  - text: Lipoid dermatoarthritis
+    code: lipoid_dermatoarthritis
+    next: t_E78_81
+  - text: lipoprotein metabolism disorders
+    code: lipoprotein_metabolism_disorde
+    next: t_E78_89
+- id: t_E78_00
+  type: terminal
+  code: E78.00
+  description: Pure hypercholesterolemia, unspecified
+- id: t_E78_010
+  type: terminal
+  code: E78.010
+  description: Homozygous familial hypercholesterolemia [HoFH]
+- id: t_E78_011
+  type: terminal
+  code: E78.011
+  description: Heterozygous familial hypercholesterolemia [HeFH]
+- id: t_E78_019
+  type: terminal
+  code: E78.019
+  description: Familial hypercholesterolemia, unspecified
+- id: t_E78_1
+  type: terminal
+  code: E78.1
+  description: Pure hyperglyceridemia
+- id: t_E78_2
+  type: terminal
+  code: E78.2
+  description: Mixed hyperlipidemia
+- id: t_E78_3
+  type: terminal
+  code: E78.3
+  description: Hyperchylomicronemia
+- id: t_E78_41
+  type: terminal
+  code: E78.41
+  description: Elevated Lipoprotein(a)
+- id: t_E78_49
+  type: terminal
+  code: E78.49
+  description: Other hyperlipidemia
+- id: t_E78_5
+  type: terminal
+  code: E78.5
+  description: Hyperlipidemia, unspecified
+- id: t_E78_6
+  type: terminal
+  code: E78.6
+  description: Lipoprotein deficiency
+- id: t_E78_70
+  type: terminal
+  code: E78.70
+  description: Disorder of bile acid and cholesterol metabolism, unspecified
+- id: t_E78_71
+  type: terminal
+  code: E78.71
+  description: Barth syndrome
+- id: t_E78_72
+  type: terminal
+  code: E78.72
+  description: Smith-Lemli-Opitz syndrome
+- id: t_E78_79
+  type: terminal
+  code: E78.79
+  description: Other disorders of bile acid and cholesterol metabolism
+- id: t_E78_81
+  type: terminal
+  code: E78.81
+  description: Lipoid dermatoarthritis
+- id: t_E78_89
+  type: terminal
+  code: E78.89
+  description: Other lipoprotein metabolism disorders
+- id: t_E78_9
+  type: terminal
+  code: E78.9
+  description: Disorder of lipoprotein metabolism, unspecified

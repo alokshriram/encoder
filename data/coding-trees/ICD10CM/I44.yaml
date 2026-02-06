@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I44
+  title: Atrioventricular and left bundle-branch block
+  description: Guided coding for atrioventricular and left bundle-branch block
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I44
+nodes:
+- id: q_I44
+  type: question
+  question: 'Select the specific type of atrioventricular and left bundle-branch block:'
+  answers:
+  - text: block, first degree
+    code: block_first_degree
+    next: t_I44_0
+  - text: block, second degree
+    code: block_second_degree
+    next: t_I44_1
+  - text: block, complete
+    code: block_complete
+    next: t_I44_2
+  - text: Other and unspecified atrioventricular block
+    code: other_and_unspecified_atrioven
+    next: q_I44_3
+  - text: Left anterior fascicular block
+    code: left_anterior_fascicular_block
+    next: t_I44_4
+  - text: Left posterior fascicular block
+    code: left_posterior_fascicular_bloc
+    next: t_I44_5
+  - text: Other and unspecified fascicular block
+    code: other_and_unspecified_fascicul
+    next: q_I44_6
+  - text: Left bundle-branch block, unspecified
+    code: left_bundle_branch_block_unspe
+    next: t_I44_7
+- id: q_I44_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified atrioventricular block
+    code: unspecified_atrioventricular_b
+    next: t_I44_30
+  - text: atrioventricular block
+    code: atrioventricular_block
+    next: t_I44_39
+- id: q_I44_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified fascicular block
+    code: unspecified_fascicular_block
+    next: t_I44_60
+  - text: fascicular block
+    code: fascicular_block
+    next: t_I44_69
+- id: t_I44_0
+  type: terminal
+  code: I44.0
+  description: Atrioventricular block, first degree
+- id: t_I44_1
+  type: terminal
+  code: I44.1
+  description: Atrioventricular block, second degree
+- id: t_I44_2
+  type: terminal
+  code: I44.2
+  description: Atrioventricular block, complete
+- id: t_I44_30
+  type: terminal
+  code: I44.30
+  description: Unspecified atrioventricular block
+- id: t_I44_39
+  type: terminal
+  code: I44.39
+  description: Other atrioventricular block
+- id: t_I44_4
+  type: terminal
+  code: I44.4
+  description: Left anterior fascicular block
+- id: t_I44_5
+  type: terminal
+  code: I44.5
+  description: Left posterior fascicular block
+- id: t_I44_60
+  type: terminal
+  code: I44.60
+  description: Unspecified fascicular block
+- id: t_I44_69
+  type: terminal
+  code: I44.69
+  description: Other fascicular block
+- id: t_I44_7
+  type: terminal
+  code: I44.7
+  description: Left bundle-branch block, unspecified

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D61
+  title: Other aplastic anemias and other bone marrow failure syndromes
+  description: Guided coding for other aplastic anemias and other bone marrow failure syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D61
+nodes:
+- id: q_D61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Constitutional aplastic anemia
+    code: constitutional_aplastic_anemia
+    next: q_D61_0
+  - text: Drug-induced aplastic anemia
+    code: drug_induced_aplastic_anemia
+    next: t_D61_1
+  - text: Aplastic anemia due to other external agents
+    code: aplastic_anemia_due_to_other_e
+    next: t_D61_2
+  - text: Idiopathic aplastic anemia
+    code: idiopathic_aplastic_anemia
+    next: t_D61_3
+  - text: specified aplastic anemias and other bone marrow failure syndromes
+    code: specified_aplastic_anemias_and
+    next: q_D61_8
+  - text: Aplastic anemia, unspecified
+    code: aplastic_anemia_unspecified
+    next: t_D61_9
+- id: q_D61_0
+  type: question
+  question: 'Select the specific type of constitutional aplastic anemia:'
+  answers:
+  - text: (pure) red blood cell aplasia
+    code: pure_red_blood_cell_aplasia
+    next: t_D61_01
+  - text: Shwachman-Diamond syndrome
+    code: shwachman_diamond_syndrome
+    next: t_D61_02
+  - text: Fanconi anemia
+    code: fanconi_anemia
+    next: t_D61_03
+  - text: Other constitutional aplastic anemia
+    code: other_constitutional_aplastic_
+    next: t_D61_09
+- id: q_D61_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Antineoplastic chemotherapy induced pancytopenia
+    code: antineoplastic_chemotherapy_in
+    next: t_D61_810
+  - text: Other drug-induced pancytopenia
+    code: other_drug_induced_pancytopeni
+    next: t_D61_811
+  - text: Other pancytopenia
+    code: other_pancytopenia
+    next: t_D61_818
+- id: q_D61_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pancytopenia
+    code: pancytopenia
+    next: q_D61_81
+  - text: Myelophthisis
+    code: myelophthisis
+    next: t_D61_82
+  - text: Other specified aplastic anemias and other bone marrow failure syndromes
+    code: other_specified_aplastic_anemi
+    next: t_D61_89
+- id: t_D61_01
+  type: terminal
+  code: D61.01
+  description: Constitutional (pure) red blood cell aplasia
+- id: t_D61_02
+  type: terminal
+  code: D61.02
+  description: Shwachman-Diamond syndrome
+- id: t_D61_03
+  type: terminal
+  code: D61.03
+  description: Fanconi anemia
+- id: t_D61_09
+  type: terminal
+  code: D61.09
+  description: Other constitutional aplastic anemia
+- id: t_D61_1
+  type: terminal
+  code: D61.1
+  description: Drug-induced aplastic anemia
+- id: t_D61_2
+  type: terminal
+  code: D61.2
+  description: Aplastic anemia due to other external agents
+- id: t_D61_3
+  type: terminal
+  code: D61.3
+  description: Idiopathic aplastic anemia
+- id: t_D61_810
+  type: terminal
+  code: D61.810
+  description: Antineoplastic chemotherapy induced pancytopenia
+- id: t_D61_811
+  type: terminal
+  code: D61.811
+  description: Other drug-induced pancytopenia
+- id: t_D61_818
+  type: terminal
+  code: D61.818
+  description: Other pancytopenia
+- id: t_D61_82
+  type: terminal
+  code: D61.82
+  description: Myelophthisis
+- id: t_D61_89
+  type: terminal
+  code: D61.89
+  description: Other specified aplastic anemias and other bone marrow failure syndromes
+- id: t_D61_9
+  type: terminal
+  code: D61.9
+  description: Aplastic anemia, unspecified

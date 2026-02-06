@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z90
+  title: Acquired absence of organs, not elsewhere classified
+  description: Guided coding for acquired absence of organs, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z90
+nodes:
+- id: q_Z90
+  type: question
+  question: 'Select the specific type of acquired absence of organs, not elsewhere classified:'
+  answers:
+  - text: part of head and neck
+    code: part_of_head_and_neck
+    next: q_Z90_0
+  - text: breast and nipple
+    code: breast_and_nipple
+    next: q_Z90_1
+  - text: lung [part of]
+    code: lung_part_of
+    next: t_Z90_2
+  - text: stomach [part of]
+    code: stomach_part_of
+    next: t_Z90_3
+  - text: other specified parts of digestive tract
+    code: other_specified_parts_of_diges
+    next: q_Z90_4
+  - text: kidney
+    code: kidney
+    next: t_Z90_5
+  - text: other parts of urinary tract
+    code: other_parts_of_urinary_tract
+    next: t_Z90_6
+  - text: genital organ(s)
+    code: genital_organ_s
+    next: q_Z90_7
+  - text: other organs
+    code: other_organs
+    next: q_Z90_8
+- id: q_Z90_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: eye
+    code: eye
+    next: t_Z90_01
+  - text: larynx
+    code: larynx
+    next: t_Z90_02
+  - text: other part of head and neck
+    code: other_part_of_head_and_neck
+    next: t_Z90_09
+- id: q_Z90_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast and nipple
+    code: unspecified_breast_and_nipple
+    next: t_Z90_10
+  - text: right breast and nipple
+    code: right_breast_and_nipple
+    next: t_Z90_11
+  - text: left breast and nipple
+    code: left_breast_and_nipple
+    next: t_Z90_12
+  - text: bilateral breasts and nipples
+    code: bilateral_breasts_and_nipples
+    next: t_Z90_13
+- id: q_Z90_41
+  type: question
+  question: 'Select the specific type of acquired absence of pancreas:'
+  answers:
+  - text: total absence of pancreas
+    code: total_absence_of_pancreas
+    next: t_Z90_410
+  - text: partial absence of pancreas
+    code: partial_absence_of_pancreas
+    next: t_Z90_411
+- id: q_Z90_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pancreas
+    code: pancreas
+    next: q_Z90_41
+  - text: Acquired absence of other specified parts of digestive tract
+    code: acquired_absence_of_other_spec
+    next: t_Z90_49
+- id: q_Z90_71
+  type: question
+  question: 'Select the specific type of acquired absence of cervix and uterus:'
+  answers:
+  - text: both cervix and uterus
+    code: both_cervix_and_uterus
+    next: t_Z90_710
+  - text: uterus with remaining cervical stump
+    code: uterus_with_remaining_cervical
+    next: t_Z90_711
+  - text: with remaining uterus
+    code: with_remaining_uterus
+    next: t_Z90_712
+- id: q_Z90_72
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_Z90_721
+  - text: bilateral
+    code: bilateral
+    next: t_Z90_722
+- id: q_Z90_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cervix and uterus
+    code: cervix_and_uterus
+    next: q_Z90_71
+  - text: ovaries
+    code: ovaries
+    next: q_Z90_72
+  - text: other genital organ(s)
+    code: other_genital_organ_s
+    next: t_Z90_79
+- id: q_Z90_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: spleen
+    code: spleen
+    next: t_Z90_81
+  - text: Acquired absence of other organs
+    code: acquired_absence_of_other_orga
+    next: t_Z90_89
+- id: t_Z90_01
+  type: terminal
+  code: Z90.01
+  description: Acquired absence of eye
+- id: t_Z90_02
+  type: terminal
+  code: Z90.02
+  description: Acquired absence of larynx
+- id: t_Z90_09
+  type: terminal
+  code: Z90.09
+  description: Acquired absence of other part of head and neck
+- id: t_Z90_10
+  type: terminal
+  code: Z90.10
+  description: Acquired absence of unspecified breast and nipple
+- id: t_Z90_11
+  type: terminal
+  code: Z90.11
+  description: Acquired absence of right breast and nipple
+- id: t_Z90_12
+  type: terminal
+  code: Z90.12
+  description: Acquired absence of left breast and nipple
+- id: t_Z90_13
+  type: terminal
+  code: Z90.13
+  description: Acquired absence of bilateral breasts and nipples
+- id: t_Z90_2
+  type: terminal
+  code: Z90.2
+  description: Acquired absence of lung [part of]
+- id: t_Z90_3
+  type: terminal
+  code: Z90.3
+  description: Acquired absence of stomach [part of]
+- id: t_Z90_410
+  type: terminal
+  code: Z90.410
+  description: Acquired total absence of pancreas
+- id: t_Z90_411
+  type: terminal
+  code: Z90.411
+  description: Acquired partial absence of pancreas
+- id: t_Z90_49
+  type: terminal
+  code: Z90.49
+  description: Acquired absence of other specified parts of digestive tract
+- id: t_Z90_5
+  type: terminal
+  code: Z90.5
+  description: Acquired absence of kidney
+- id: t_Z90_6
+  type: terminal
+  code: Z90.6
+  description: Acquired absence of other parts of urinary tract
+- id: t_Z90_710
+  type: terminal
+  code: Z90.710
+  description: Acquired absence of both cervix and uterus
+- id: t_Z90_711
+  type: terminal
+  code: Z90.711
+  description: Acquired absence of uterus with remaining cervical stump
+- id: t_Z90_712
+  type: terminal
+  code: Z90.712
+  description: Acquired absence of cervix with remaining uterus
+- id: t_Z90_721
+  type: terminal
+  code: Z90.721
+  description: Acquired absence of ovaries, unilateral
+- id: t_Z90_722
+  type: terminal
+  code: Z90.722
+  description: Acquired absence of ovaries, bilateral
+- id: t_Z90_79
+  type: terminal
+  code: Z90.79
+  description: Acquired absence of other genital organ(s)
+- id: t_Z90_81
+  type: terminal
+  code: Z90.81
+  description: Acquired absence of spleen
+- id: t_Z90_89
+  type: terminal
+  code: Z90.89
+  description: Acquired absence of other organs

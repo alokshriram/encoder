@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X11
+  title: Contact with hot tap-water
+  description: Guided coding for contact with hot tap-water
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X11
+nodes:
+- id: q_X11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: water in bath or tub
+    code: water_in_bath_or_tub
+    next: q_X11_0
+  - text: running hot water
+    code: running_hot_water
+    next: q_X11_1
+  - text: other hot tap-water
+    code: other_hot_tap_water
+    next: q_X11_8
+- id: q_X11_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X11_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X11_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X11_0XXS
+- id: q_X11_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X11_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X11_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X11_1XXS
+- id: q_X11_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X11_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X11_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X11_8XXS
+- id: t_X11_0XXA
+  type: terminal
+  code: X11.0XXA
+  description: Contact with hot water in bath or tub, initial encounter
+- id: t_X11_0XXD
+  type: terminal
+  code: X11.0XXD
+  description: Contact with hot water in bath or tub, subsequent encounter
+- id: t_X11_0XXS
+  type: terminal
+  code: X11.0XXS
+  description: Contact with hot water in bath or tub, sequela
+- id: t_X11_1XXA
+  type: terminal
+  code: X11.1XXA
+  description: Contact with running hot water, initial encounter
+- id: t_X11_1XXD
+  type: terminal
+  code: X11.1XXD
+  description: Contact with running hot water, subsequent encounter
+- id: t_X11_1XXS
+  type: terminal
+  code: X11.1XXS
+  description: Contact with running hot water, sequela
+- id: t_X11_8XXA
+  type: terminal
+  code: X11.8XXA
+  description: Contact with other hot tap-water, initial encounter
+- id: t_X11_8XXD
+  type: terminal
+  code: X11.8XXD
+  description: Contact with other hot tap-water, subsequent encounter
+- id: t_X11_8XXS
+  type: terminal
+  code: X11.8XXS
+  description: Contact with other hot tap-water, sequela

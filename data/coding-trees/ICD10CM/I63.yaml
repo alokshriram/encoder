@@ -1,0 +1,827 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I63
+  title: Cerebral infarction
+  description: Guided coding for cerebral infarction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I63
+nodes:
+- id: q_I63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to thrombosis of precerebral arteries
+    code: due_to_thrombosis_of_precerebr
+    next: q_I63_0
+  - text: due to embolism of precerebral arteries
+    code: due_to_embolism_of_precerebral
+    next: q_I63_1
+  - text: due to unspecified occlusion or stenosis of precerebral arteries
+    code: due_to_unspecified_occlusion_o
+    next: q_I63_2
+  - text: due to thrombosis of cerebral arteries
+    code: due_to_thrombosis_of_cerebral_
+    next: q_I63_3
+  - text: due to embolism of cerebral arteries
+    code: due_to_embolism_of_cerebral_ar
+    next: q_I63_4
+  - text: due to unspecified occlusion or stenosis of cerebral arteries
+    code: due_to_unspecified_occlusion_o_2
+    next: q_I63_5
+  - text: due to cerebral venous thrombosis, nonpyogenic
+    code: due_to_cerebral_venous_thrombo
+    next: t_I63_6
+  - text: Other cerebral infarction
+    code: other_cerebral_infarction
+    next: q_I63_8
+  - text: unspecified
+    code: unspecified
+    next: t_I63_9
+- id: q_I63_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right vertebral artery
+    code: right_vertebral_artery
+    next: t_I63_011
+  - text: left vertebral artery
+    code: left_vertebral_artery
+    next: t_I63_012
+  - text: bilateral vertebral arteries
+    code: bilateral_vertebral_arteries
+    next: t_I63_013
+  - text: unspecified vertebral artery
+    code: unspecified_vertebral_artery
+    next: t_I63_019
+- id: q_I63_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right carotid artery
+    code: right_carotid_artery
+    next: t_I63_031
+  - text: left carotid artery
+    code: left_carotid_artery
+    next: t_I63_032
+  - text: bilateral carotid arteries
+    code: bilateral_carotid_arteries
+    next: t_I63_033
+  - text: unspecified carotid artery
+    code: unspecified_carotid_artery
+    next: t_I63_039
+- id: q_I63_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified precerebral artery
+    code: unspecified_precerebral_artery
+    next: t_I63_00
+  - text: vertebral artery
+    code: vertebral_artery
+    next: q_I63_01
+  - text: basilar artery
+    code: basilar_artery
+    next: t_I63_02
+  - text: carotid artery
+    code: carotid_artery
+    next: q_I63_03
+  - text: other precerebral artery
+    code: other_precerebral_artery
+    next: t_I63_09
+- id: q_I63_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right vertebral artery
+    code: right_vertebral_artery
+    next: t_I63_111
+  - text: left vertebral artery
+    code: left_vertebral_artery
+    next: t_I63_112
+  - text: bilateral vertebral arteries
+    code: bilateral_vertebral_arteries
+    next: t_I63_113
+  - text: unspecified vertebral artery
+    code: unspecified_vertebral_artery
+    next: t_I63_119
+- id: q_I63_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right carotid artery
+    code: right_carotid_artery
+    next: t_I63_131
+  - text: left carotid artery
+    code: left_carotid_artery
+    next: t_I63_132
+  - text: bilateral carotid arteries
+    code: bilateral_carotid_arteries
+    next: t_I63_133
+  - text: unspecified carotid artery
+    code: unspecified_carotid_artery
+    next: t_I63_139
+- id: q_I63_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified precerebral artery
+    code: unspecified_precerebral_artery
+    next: t_I63_10
+  - text: vertebral artery
+    code: vertebral_artery
+    next: q_I63_11
+  - text: basilar artery
+    code: basilar_artery
+    next: t_I63_12
+  - text: carotid artery
+    code: carotid_artery
+    next: q_I63_13
+  - text: other precerebral artery
+    code: other_precerebral_artery
+    next: t_I63_19
+- id: q_I63_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right vertebral artery
+    code: right_vertebral_artery
+    next: t_I63_211
+  - text: left vertebral artery
+    code: left_vertebral_artery
+    next: t_I63_212
+  - text: bilateral vertebral arteries
+    code: bilateral_vertebral_arteries
+    next: t_I63_213
+  - text: unspecified vertebral artery
+    code: unspecified_vertebral_artery
+    next: t_I63_219
+- id: q_I63_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right carotid arteries
+    code: right_carotid_arteries
+    next: t_I63_231
+  - text: left carotid arteries
+    code: left_carotid_arteries
+    next: t_I63_232
+  - text: bilateral carotid arteries
+    code: bilateral_carotid_arteries
+    next: t_I63_233
+  - text: unspecified carotid artery
+    code: unspecified_carotid_artery
+    next: t_I63_239
+- id: q_I63_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified precerebral arteries
+    code: unspecified_precerebral_arteri
+    next: t_I63_20
+  - text: vertebral arteries
+    code: vertebral_arteries
+    next: q_I63_21
+  - text: basilar artery
+    code: basilar_artery
+    next: t_I63_22
+  - text: carotid arteries
+    code: carotid_arteries
+    next: q_I63_23
+  - text: other precerebral arteries
+    code: other_precerebral_arteries
+    next: t_I63_29
+- id: q_I63_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle cerebral artery
+    code: right_middle_cerebral_artery
+    next: t_I63_311
+  - text: left middle cerebral artery
+    code: left_middle_cerebral_artery
+    next: t_I63_312
+  - text: bilateral middle cerebral arteries
+    code: bilateral_middle_cerebral_arte
+    next: t_I63_313
+  - text: unspecified middle cerebral artery
+    code: unspecified_middle_cerebral_ar
+    next: t_I63_319
+- id: q_I63_32
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right anterior cerebral artery
+    code: right_anterior_cerebral_artery
+    next: t_I63_321
+  - text: left anterior cerebral artery
+    code: left_anterior_cerebral_artery
+    next: t_I63_322
+  - text: bilateral anterior cerebral arteries
+    code: bilateral_anterior_cerebral_ar
+    next: t_I63_323
+  - text: unspecified anterior cerebral artery
+    code: unspecified_anterior_cerebral_
+    next: t_I63_329
+- id: q_I63_33
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right posterior cerebral artery
+    code: right_posterior_cerebral_arter
+    next: t_I63_331
+  - text: left posterior cerebral artery
+    code: left_posterior_cerebral_artery
+    next: t_I63_332
+  - text: bilateral posterior cerebral arteries
+    code: bilateral_posterior_cerebral_a
+    next: t_I63_333
+  - text: unspecified posterior cerebral artery
+    code: unspecified_posterior_cerebral
+    next: t_I63_339
+- id: q_I63_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right cerebellar artery
+    code: right_cerebellar_artery
+    next: t_I63_341
+  - text: left cerebellar artery
+    code: left_cerebellar_artery
+    next: t_I63_342
+  - text: bilateral cerebellar arteries
+    code: bilateral_cerebellar_arteries
+    next: t_I63_343
+  - text: unspecified cerebellar artery
+    code: unspecified_cerebellar_artery
+    next: t_I63_349
+- id: q_I63_3
+  type: question
+  question: 'Select the specific type of cerebral infarction due to thrombosis of cerebral arteries:'
+  answers:
+  - text: unspecified cerebral artery
+    code: unspecified_cerebral_artery
+    next: t_I63_30
+  - text: middle cerebral artery
+    code: middle_cerebral_artery
+    next: q_I63_31
+  - text: anterior cerebral artery
+    code: anterior_cerebral_artery
+    next: q_I63_32
+  - text: posterior cerebral artery
+    code: posterior_cerebral_artery
+    next: q_I63_33
+  - text: cerebellar artery
+    code: cerebellar_artery
+    next: q_I63_34
+  - text: other cerebral artery
+    code: other_cerebral_artery
+    next: t_I63_39
+- id: q_I63_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle cerebral artery
+    code: right_middle_cerebral_artery
+    next: t_I63_411
+  - text: left middle cerebral artery
+    code: left_middle_cerebral_artery
+    next: t_I63_412
+  - text: bilateral middle cerebral arteries
+    code: bilateral_middle_cerebral_arte
+    next: t_I63_413
+  - text: unspecified middle cerebral artery
+    code: unspecified_middle_cerebral_ar
+    next: t_I63_419
+- id: q_I63_42
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right anterior cerebral artery
+    code: right_anterior_cerebral_artery
+    next: t_I63_421
+  - text: left anterior cerebral artery
+    code: left_anterior_cerebral_artery
+    next: t_I63_422
+  - text: bilateral anterior cerebral arteries
+    code: bilateral_anterior_cerebral_ar
+    next: t_I63_423
+  - text: unspecified anterior cerebral artery
+    code: unspecified_anterior_cerebral_
+    next: t_I63_429
+- id: q_I63_43
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right posterior cerebral artery
+    code: right_posterior_cerebral_arter
+    next: t_I63_431
+  - text: left posterior cerebral artery
+    code: left_posterior_cerebral_artery
+    next: t_I63_432
+  - text: bilateral posterior cerebral arteries
+    code: bilateral_posterior_cerebral_a
+    next: t_I63_433
+  - text: unspecified posterior cerebral artery
+    code: unspecified_posterior_cerebral
+    next: t_I63_439
+- id: q_I63_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right cerebellar artery
+    code: right_cerebellar_artery
+    next: t_I63_441
+  - text: left cerebellar artery
+    code: left_cerebellar_artery
+    next: t_I63_442
+  - text: bilateral cerebellar arteries
+    code: bilateral_cerebellar_arteries
+    next: t_I63_443
+  - text: unspecified cerebellar artery
+    code: unspecified_cerebellar_artery
+    next: t_I63_449
+- id: q_I63_4
+  type: question
+  question: 'Select the specific type of cerebral infarction due to embolism of cerebral arteries:'
+  answers:
+  - text: unspecified cerebral artery
+    code: unspecified_cerebral_artery
+    next: t_I63_40
+  - text: middle cerebral artery
+    code: middle_cerebral_artery
+    next: q_I63_41
+  - text: anterior cerebral artery
+    code: anterior_cerebral_artery
+    next: q_I63_42
+  - text: posterior cerebral artery
+    code: posterior_cerebral_artery
+    next: q_I63_43
+  - text: cerebellar artery
+    code: cerebellar_artery
+    next: q_I63_44
+  - text: other cerebral artery
+    code: other_cerebral_artery
+    next: t_I63_49
+- id: q_I63_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle cerebral artery
+    code: right_middle_cerebral_artery
+    next: t_I63_511
+  - text: left middle cerebral artery
+    code: left_middle_cerebral_artery
+    next: t_I63_512
+  - text: bilateral middle cerebral arteries
+    code: bilateral_middle_cerebral_arte
+    next: t_I63_513
+  - text: unspecified middle cerebral artery
+    code: unspecified_middle_cerebral_ar
+    next: t_I63_519
+- id: q_I63_52
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right anterior cerebral artery
+    code: right_anterior_cerebral_artery
+    next: t_I63_521
+  - text: left anterior cerebral artery
+    code: left_anterior_cerebral_artery
+    next: t_I63_522
+  - text: bilateral anterior cerebral arteries
+    code: bilateral_anterior_cerebral_ar
+    next: t_I63_523
+  - text: unspecified anterior cerebral artery
+    code: unspecified_anterior_cerebral_
+    next: t_I63_529
+- id: q_I63_53
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right posterior cerebral artery
+    code: right_posterior_cerebral_arter
+    next: t_I63_531
+  - text: left posterior cerebral artery
+    code: left_posterior_cerebral_artery
+    next: t_I63_532
+  - text: bilateral posterior cerebral arteries
+    code: bilateral_posterior_cerebral_a
+    next: t_I63_533
+  - text: unspecified posterior cerebral artery
+    code: unspecified_posterior_cerebral
+    next: t_I63_539
+- id: q_I63_54
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right cerebellar artery
+    code: right_cerebellar_artery
+    next: t_I63_541
+  - text: left cerebellar artery
+    code: left_cerebellar_artery
+    next: t_I63_542
+  - text: bilateral cerebellar arteries
+    code: bilateral_cerebellar_arteries
+    next: t_I63_543
+  - text: unspecified cerebellar artery
+    code: unspecified_cerebellar_artery
+    next: t_I63_549
+- id: q_I63_5
+  type: question
+  question: 'Select the specific type of cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries:'
+  answers:
+  - text: unspecified cerebral artery
+    code: unspecified_cerebral_artery
+    next: t_I63_50
+  - text: middle cerebral artery
+    code: middle_cerebral_artery
+    next: q_I63_51
+  - text: anterior cerebral artery
+    code: anterior_cerebral_artery
+    next: q_I63_52
+  - text: posterior cerebral artery
+    code: posterior_cerebral_artery
+    next: q_I63_53
+  - text: cerebellar artery
+    code: cerebellar_artery
+    next: q_I63_54
+  - text: other cerebral artery
+    code: other_cerebral_artery
+    next: t_I63_59
+- id: q_I63_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to occlusion or stenosis of small artery
+    code: due_to_occlusion_or_stenosis_o
+    next: t_I63_81
+  - text: Other cerebral infarction
+    code: other_cerebral_infarction
+    next: t_I63_89
+- id: t_I63_00
+  type: terminal
+  code: I63.00
+  description: Cerebral infarction due to thrombosis of unspecified precerebral artery
+- id: t_I63_011
+  type: terminal
+  code: I63.011
+  description: Cerebral infarction due to thrombosis of right vertebral artery
+- id: t_I63_012
+  type: terminal
+  code: I63.012
+  description: Cerebral infarction due to thrombosis of left vertebral artery
+- id: t_I63_013
+  type: terminal
+  code: I63.013
+  description: Cerebral infarction due to thrombosis of bilateral vertebral arteries
+- id: t_I63_019
+  type: terminal
+  code: I63.019
+  description: Cerebral infarction due to thrombosis of unspecified vertebral artery
+- id: t_I63_02
+  type: terminal
+  code: I63.02
+  description: Cerebral infarction due to thrombosis of basilar artery
+- id: t_I63_031
+  type: terminal
+  code: I63.031
+  description: Cerebral infarction due to thrombosis of right carotid artery
+- id: t_I63_032
+  type: terminal
+  code: I63.032
+  description: Cerebral infarction due to thrombosis of left carotid artery
+- id: t_I63_033
+  type: terminal
+  code: I63.033
+  description: Cerebral infarction due to thrombosis of bilateral carotid arteries
+- id: t_I63_039
+  type: terminal
+  code: I63.039
+  description: Cerebral infarction due to thrombosis of unspecified carotid artery
+- id: t_I63_09
+  type: terminal
+  code: I63.09
+  description: Cerebral infarction due to thrombosis of other precerebral artery
+- id: t_I63_10
+  type: terminal
+  code: I63.10
+  description: Cerebral infarction due to embolism of unspecified precerebral artery
+- id: t_I63_111
+  type: terminal
+  code: I63.111
+  description: Cerebral infarction due to embolism of right vertebral artery
+- id: t_I63_112
+  type: terminal
+  code: I63.112
+  description: Cerebral infarction due to embolism of left vertebral artery
+- id: t_I63_113
+  type: terminal
+  code: I63.113
+  description: Cerebral infarction due to embolism of bilateral vertebral arteries
+- id: t_I63_119
+  type: terminal
+  code: I63.119
+  description: Cerebral infarction due to embolism of unspecified vertebral artery
+- id: t_I63_12
+  type: terminal
+  code: I63.12
+  description: Cerebral infarction due to embolism of basilar artery
+- id: t_I63_131
+  type: terminal
+  code: I63.131
+  description: Cerebral infarction due to embolism of right carotid artery
+- id: t_I63_132
+  type: terminal
+  code: I63.132
+  description: Cerebral infarction due to embolism of left carotid artery
+- id: t_I63_133
+  type: terminal
+  code: I63.133
+  description: Cerebral infarction due to embolism of bilateral carotid arteries
+- id: t_I63_139
+  type: terminal
+  code: I63.139
+  description: Cerebral infarction due to embolism of unspecified carotid artery
+- id: t_I63_19
+  type: terminal
+  code: I63.19
+  description: Cerebral infarction due to embolism of other precerebral artery
+- id: t_I63_20
+  type: terminal
+  code: I63.20
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries
+- id: t_I63_211
+  type: terminal
+  code: I63.211
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery
+- id: t_I63_212
+  type: terminal
+  code: I63.212
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery
+- id: t_I63_213
+  type: terminal
+  code: I63.213
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries
+- id: t_I63_219
+  type: terminal
+  code: I63.219
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery
+- id: t_I63_22
+  type: terminal
+  code: I63.22
+  description: Cerebral infarction due to unspecified occlusion or stenosis of basilar artery
+- id: t_I63_231
+  type: terminal
+  code: I63.231
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+- id: t_I63_232
+  type: terminal
+  code: I63.232
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries
+- id: t_I63_233
+  type: terminal
+  code: I63.233
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries
+- id: t_I63_239
+  type: terminal
+  code: I63.239
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery
+- id: t_I63_29
+  type: terminal
+  code: I63.29
+  description: Cerebral infarction due to unspecified occlusion or stenosis of other precerebral arteries
+- id: t_I63_30
+  type: terminal
+  code: I63.30
+  description: Cerebral infarction due to thrombosis of unspecified cerebral artery
+- id: t_I63_311
+  type: terminal
+  code: I63.311
+  description: Cerebral infarction due to thrombosis of right middle cerebral artery
+- id: t_I63_312
+  type: terminal
+  code: I63.312
+  description: Cerebral infarction due to thrombosis of left middle cerebral artery
+- id: t_I63_313
+  type: terminal
+  code: I63.313
+  description: Cerebral infarction due to thrombosis of bilateral middle cerebral arteries
+- id: t_I63_319
+  type: terminal
+  code: I63.319
+  description: Cerebral infarction due to thrombosis of unspecified middle cerebral artery
+- id: t_I63_321
+  type: terminal
+  code: I63.321
+  description: Cerebral infarction due to thrombosis of right anterior cerebral artery
+- id: t_I63_322
+  type: terminal
+  code: I63.322
+  description: Cerebral infarction due to thrombosis of left anterior cerebral artery
+- id: t_I63_323
+  type: terminal
+  code: I63.323
+  description: Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries
+- id: t_I63_329
+  type: terminal
+  code: I63.329
+  description: Cerebral infarction due to thrombosis of unspecified anterior cerebral artery
+- id: t_I63_331
+  type: terminal
+  code: I63.331
+  description: Cerebral infarction due to thrombosis of right posterior cerebral artery
+- id: t_I63_332
+  type: terminal
+  code: I63.332
+  description: Cerebral infarction due to thrombosis of left posterior cerebral artery
+- id: t_I63_333
+  type: terminal
+  code: I63.333
+  description: Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries
+- id: t_I63_339
+  type: terminal
+  code: I63.339
+  description: Cerebral infarction due to thrombosis of unspecified posterior cerebral artery
+- id: t_I63_341
+  type: terminal
+  code: I63.341
+  description: Cerebral infarction due to thrombosis of right cerebellar artery
+- id: t_I63_342
+  type: terminal
+  code: I63.342
+  description: Cerebral infarction due to thrombosis of left cerebellar artery
+- id: t_I63_343
+  type: terminal
+  code: I63.343
+  description: Cerebral infarction due to thrombosis of bilateral cerebellar arteries
+- id: t_I63_349
+  type: terminal
+  code: I63.349
+  description: Cerebral infarction due to thrombosis of unspecified cerebellar artery
+- id: t_I63_39
+  type: terminal
+  code: I63.39
+  description: Cerebral infarction due to thrombosis of other cerebral artery
+- id: t_I63_40
+  type: terminal
+  code: I63.40
+  description: Cerebral infarction due to embolism of unspecified cerebral artery
+- id: t_I63_411
+  type: terminal
+  code: I63.411
+  description: Cerebral infarction due to embolism of right middle cerebral artery
+- id: t_I63_412
+  type: terminal
+  code: I63.412
+  description: Cerebral infarction due to embolism of left middle cerebral artery
+- id: t_I63_413
+  type: terminal
+  code: I63.413
+  description: Cerebral infarction due to embolism of bilateral middle cerebral arteries
+- id: t_I63_419
+  type: terminal
+  code: I63.419
+  description: Cerebral infarction due to embolism of unspecified middle cerebral artery
+- id: t_I63_421
+  type: terminal
+  code: I63.421
+  description: Cerebral infarction due to embolism of right anterior cerebral artery
+- id: t_I63_422
+  type: terminal
+  code: I63.422
+  description: Cerebral infarction due to embolism of left anterior cerebral artery
+- id: t_I63_423
+  type: terminal
+  code: I63.423
+  description: Cerebral infarction due to embolism of bilateral anterior cerebral arteries
+- id: t_I63_429
+  type: terminal
+  code: I63.429
+  description: Cerebral infarction due to embolism of unspecified anterior cerebral artery
+- id: t_I63_431
+  type: terminal
+  code: I63.431
+  description: Cerebral infarction due to embolism of right posterior cerebral artery
+- id: t_I63_432
+  type: terminal
+  code: I63.432
+  description: Cerebral infarction due to embolism of left posterior cerebral artery
+- id: t_I63_433
+  type: terminal
+  code: I63.433
+  description: Cerebral infarction due to embolism of bilateral posterior cerebral arteries
+- id: t_I63_439
+  type: terminal
+  code: I63.439
+  description: Cerebral infarction due to embolism of unspecified posterior cerebral artery
+- id: t_I63_441
+  type: terminal
+  code: I63.441
+  description: Cerebral infarction due to embolism of right cerebellar artery
+- id: t_I63_442
+  type: terminal
+  code: I63.442
+  description: Cerebral infarction due to embolism of left cerebellar artery
+- id: t_I63_443
+  type: terminal
+  code: I63.443
+  description: Cerebral infarction due to embolism of bilateral cerebellar arteries
+- id: t_I63_449
+  type: terminal
+  code: I63.449
+  description: Cerebral infarction due to embolism of unspecified cerebellar artery
+- id: t_I63_49
+  type: terminal
+  code: I63.49
+  description: Cerebral infarction due to embolism of other cerebral artery
+- id: t_I63_50
+  type: terminal
+  code: I63.50
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery
+- id: t_I63_511
+  type: terminal
+  code: I63.511
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+- id: t_I63_512
+  type: terminal
+  code: I63.512
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+- id: t_I63_513
+  type: terminal
+  code: I63.513
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries
+- id: t_I63_519
+  type: terminal
+  code: I63.519
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery
+- id: t_I63_521
+  type: terminal
+  code: I63.521
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery
+- id: t_I63_522
+  type: terminal
+  code: I63.522
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery
+- id: t_I63_523
+  type: terminal
+  code: I63.523
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries
+- id: t_I63_529
+  type: terminal
+  code: I63.529
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery
+- id: t_I63_531
+  type: terminal
+  code: I63.531
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery
+- id: t_I63_532
+  type: terminal
+  code: I63.532
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery
+- id: t_I63_533
+  type: terminal
+  code: I63.533
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries
+- id: t_I63_539
+  type: terminal
+  code: I63.539
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery
+- id: t_I63_541
+  type: terminal
+  code: I63.541
+  description: Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery
+- id: t_I63_542
+  type: terminal
+  code: I63.542
+  description: Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery
+- id: t_I63_543
+  type: terminal
+  code: I63.543
+  description: Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries
+- id: t_I63_549
+  type: terminal
+  code: I63.549
+  description: Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery
+- id: t_I63_59
+  type: terminal
+  code: I63.59
+  description: Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery
+- id: t_I63_6
+  type: terminal
+  code: I63.6
+  description: Cerebral infarction due to cerebral venous thrombosis, nonpyogenic
+- id: t_I63_81
+  type: terminal
+  code: I63.81
+  description: Other cerebral infarction due to occlusion or stenosis of small artery
+- id: t_I63_89
+  type: terminal
+  code: I63.89
+  description: Other cerebral infarction
+- id: t_I63_9
+  type: terminal
+  code: I63.9
+  description: Cerebral infarction, unspecified

@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I42
+  title: Cardiomyopathy
+  description: Guided coding for cardiomyopathy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I42
+nodes:
+- id: q_I42
+  type: question
+  question: 'Select the specific type of cardiomyopathy:'
+  answers:
+  - text: Dilated cardiomyopathy
+    code: dilated_cardiomyopathy
+    next: t_I42_0
+  - text: Obstructive hypertrophic cardiomyopathy
+    code: obstructive_hypertrophic_cardi
+    next: t_I42_1
+  - text: Other hypertrophic cardiomyopathy
+    code: other_hypertrophic_cardiomyopa
+    next: t_I42_2
+  - text: Endomyocardial (eosinophilic) disease
+    code: endomyocardial_eosinophilic_di
+    next: t_I42_3
+  - text: Endocardial fibroelastosis
+    code: endocardial_fibroelastosis
+    next: t_I42_4
+  - text: Other restrictive cardiomyopathy
+    code: other_restrictive_cardiomyopat
+    next: t_I42_5
+  - text: Alcoholic cardiomyopathy
+    code: alcoholic_cardiomyopathy
+    next: t_I42_6
+  - text: due to drug and external agent
+    code: due_to_drug_and_external_agent
+    next: t_I42_7
+  - text: Other cardiomyopathies
+    code: other_cardiomyopathies
+    next: t_I42_8
+  - text: unspecified
+    code: unspecified
+    next: t_I42_9
+- id: t_I42_0
+  type: terminal
+  code: I42.0
+  description: Dilated cardiomyopathy
+- id: t_I42_1
+  type: terminal
+  code: I42.1
+  description: Obstructive hypertrophic cardiomyopathy
+- id: t_I42_2
+  type: terminal
+  code: I42.2
+  description: Other hypertrophic cardiomyopathy
+- id: t_I42_3
+  type: terminal
+  code: I42.3
+  description: Endomyocardial (eosinophilic) disease
+- id: t_I42_4
+  type: terminal
+  code: I42.4
+  description: Endocardial fibroelastosis
+- id: t_I42_5
+  type: terminal
+  code: I42.5
+  description: Other restrictive cardiomyopathy
+- id: t_I42_6
+  type: terminal
+  code: I42.6
+  description: Alcoholic cardiomyopathy
+- id: t_I42_7
+  type: terminal
+  code: I42.7
+  description: Cardiomyopathy due to drug and external agent
+- id: t_I42_8
+  type: terminal
+  code: I42.8
+  description: Other cardiomyopathies
+- id: t_I42_9
+  type: terminal
+  code: I42.9
+  description: Cardiomyopathy, unspecified

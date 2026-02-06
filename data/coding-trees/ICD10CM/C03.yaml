@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C03
+  title: Malignant neoplasm of gum
+  description: Guided coding for malignant neoplasm of gum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C03
+nodes:
+- id: q_C03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: upper gum
+    code: upper_gum
+    next: t_C03_0
+  - text: lower gum
+    code: lower_gum
+    next: t_C03_1
+  - text: unspecified
+    code: unspecified
+    next: t_C03_9
+- id: t_C03_0
+  type: terminal
+  code: C03.0
+  description: Malignant neoplasm of upper gum
+- id: t_C03_1
+  type: terminal
+  code: C03.1
+  description: Malignant neoplasm of lower gum
+- id: t_C03_9
+  type: terminal
+  code: C03.9
+  description: Malignant neoplasm of gum, unspecified

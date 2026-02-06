@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K58
+  title: Irritable bowel syndrome
+  description: Guided coding for irritable bowel syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K58
+nodes:
+- id: q_K58
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with diarrhea
+    code: with_diarrhea
+    next: t_K58_0
+  - text: with constipation
+    code: with_constipation
+    next: t_K58_1
+  - text: Mixed irritable bowel syndrome
+    code: mixed_irritable_bowel_syndrome
+    next: t_K58_2
+  - text: Other irritable bowel syndrome
+    code: other_irritable_bowel_syndrome
+    next: t_K58_8
+  - text: unspecified
+    code: unspecified
+    next: t_K58_9
+- id: t_K58_0
+  type: terminal
+  code: K58.0
+  description: Irritable bowel syndrome with diarrhea
+- id: t_K58_1
+  type: terminal
+  code: K58.1
+  description: Irritable bowel syndrome with constipation
+- id: t_K58_2
+  type: terminal
+  code: K58.2
+  description: Mixed irritable bowel syndrome
+- id: t_K58_8
+  type: terminal
+  code: K58.8
+  description: Other irritable bowel syndrome
+- id: t_K58_9
+  type: terminal
+  code: K58.9
+  description: Irritable bowel syndrome, unspecified

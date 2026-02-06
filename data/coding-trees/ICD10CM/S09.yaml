@@ -1,0 +1,708 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S09
+  title: Other and unspecified injuries of head
+  description: Guided coding for other and unspecified injuries of head
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S09
+nodes:
+- id: q_S09
+  type: question
+  question: 'Select the specific type of other and unspecified injuries of head:'
+  answers:
+  - text: Injury of blood vessels of head, not elsewhere classified
+    code: injury_of_blood_vessels_of_hea
+    next: q_S09_0
+  - text: Injury of muscle and tendon of head
+    code: injury_of_muscle_and_tendon_of
+    next: q_S09_1
+  - text: Traumatic rupture of ear drum
+    code: traumatic_rupture_of_ear_drum
+    next: q_S09_2
+  - text: specified and unspecified injury of middle and inner ear
+    code: specified_and_unspecified_inju
+    next: q_S09_3
+  - text: specified injuries of head
+    code: specified_injuries_of_head
+    next: q_S09_8
+  - text: Unspecified injury of face and head
+    code: unspecified_injury_of_face_and
+    next: q_S09_9
+- id: q_S09_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S09_0XXS
+- id: q_S09_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_10XD
+  - text: sequela
+    code: sequela
+    next: t_S09_10XS
+- id: q_S09_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_11XD
+  - text: sequela
+    code: sequela
+    next: t_S09_11XS
+- id: q_S09_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_12XD
+  - text: sequela
+    code: sequela
+    next: t_S09_12XS
+- id: q_S09_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_19XD
+  - text: sequela
+    code: sequela
+    next: t_S09_19XS
+- id: q_S09_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of muscle and tendon of head
+    code: unspecified_injury_of_muscle_a
+    next: q_S09_10
+  - text: Strain of muscle and tendon of head
+    code: strain_of_muscle_and_tendon_of
+    next: q_S09_11
+  - text: Laceration of muscle and tendon of head
+    code: laceration_of_muscle_and_tendo
+    next: q_S09_12
+  - text: Other specified injury of muscle and tendon of head
+    code: other_specified_injury_of_musc
+    next: q_S09_19
+- id: q_S09_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_20XD
+  - text: sequela
+    code: sequela
+    next: t_S09_20XS
+- id: q_S09_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_21XD
+  - text: sequela
+    code: sequela
+    next: t_S09_21XS
+- id: q_S09_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_22XD
+  - text: sequela
+    code: sequela
+    next: t_S09_22XS
+- id: q_S09_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear drum
+    code: unspecified_ear_drum
+    next: q_S09_20
+  - text: right ear drum
+    code: right_ear_drum
+    next: q_S09_21
+  - text: left ear drum
+    code: left_ear_drum
+    next: q_S09_22
+- id: q_S09_301
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_301A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_301D
+  - text: sequela
+    code: sequela
+    next: t_S09_301S
+- id: q_S09_302
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_302A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_302D
+  - text: sequela
+    code: sequela
+    next: t_S09_302S
+- id: q_S09_309
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_309A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_309D
+  - text: sequela
+    code: sequela
+    next: t_S09_309S
+- id: q_S09_30
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle and inner ear
+    code: right_middle_and_inner_ear
+    next: q_S09_301
+  - text: left middle and inner ear
+    code: left_middle_and_inner_ear
+    next: q_S09_302
+  - text: unspecified middle and inner ear
+    code: unspecified_middle_and_inner_e
+    next: q_S09_309
+- id: q_S09_311
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_311A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_311D
+  - text: sequela
+    code: sequela
+    next: t_S09_311S
+- id: q_S09_312
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_312A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_312D
+  - text: sequela
+    code: sequela
+    next: t_S09_312S
+- id: q_S09_313
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_313A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_313D
+  - text: sequela
+    code: sequela
+    next: t_S09_313S
+- id: q_S09_319
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_319A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_319D
+  - text: sequela
+    code: sequela
+    next: t_S09_319S
+- id: q_S09_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: q_S09_311
+  - text: left ear
+    code: left_ear
+    next: q_S09_312
+  - text: bilateral
+    code: bilateral
+    next: q_S09_313
+  - text: unspecified ear
+    code: unspecified_ear
+    next: q_S09_319
+- id: q_S09_391
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_391A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_391D
+  - text: sequela
+    code: sequela
+    next: t_S09_391S
+- id: q_S09_392
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_392A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_392D
+  - text: sequela
+    code: sequela
+    next: t_S09_392S
+- id: q_S09_399
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_399A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_399D
+  - text: sequela
+    code: sequela
+    next: t_S09_399S
+- id: q_S09_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle and inner ear
+    code: right_middle_and_inner_ear
+    next: q_S09_391
+  - text: left middle and inner ear
+    code: left_middle_and_inner_ear
+    next: q_S09_392
+  - text: unspecified middle and inner ear
+    code: unspecified_middle_and_inner_e
+    next: q_S09_399
+- id: q_S09_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified injury of middle and inner ear
+    code: unspecified_injury_of_middle_a
+    next: q_S09_30
+  - text: Primary blast injury of ear
+    code: primary_blast_injury_of_ear
+    next: q_S09_31
+  - text: injury of middle and inner ear
+    code: injury_of_middle_and_inner_ear
+    next: q_S09_39
+- id: q_S09_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_8XXD
+  - text: sequela
+    code: sequela
+    next: t_S09_8XXS
+- id: q_S09_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_90XD
+  - text: sequela
+    code: sequela
+    next: t_S09_90XS
+- id: q_S09_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_91XD
+  - text: sequela
+    code: sequela
+    next: t_S09_91XS
+- id: q_S09_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_92XD
+  - text: sequela
+    code: sequela
+    next: t_S09_92XS
+- id: q_S09_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S09_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S09_93XD
+  - text: sequela
+    code: sequela
+    next: t_S09_93XS
+- id: q_S09_9
+  type: question
+  question: 'Select the specific type of unspecified injury of face and head:'
+  answers:
+  - text: head
+    code: head
+    next: q_S09_90
+  - text: ear
+    code: ear
+    next: q_S09_91
+  - text: nose
+    code: nose
+    next: q_S09_92
+  - text: Unspecified injury of face
+    code: unspecified_injury_of_face
+    next: q_S09_93
+- id: t_S09_0XXA
+  type: terminal
+  code: S09.0XXA
+  description: Injury of blood vessels of head, not elsewhere classified, initial encounter
+- id: t_S09_0XXD
+  type: terminal
+  code: S09.0XXD
+  description: Injury of blood vessels of head, not elsewhere classified, subsequent encounter
+- id: t_S09_0XXS
+  type: terminal
+  code: S09.0XXS
+  description: Injury of blood vessels of head, not elsewhere classified, sequela
+- id: t_S09_10XA
+  type: terminal
+  code: S09.10XA
+  description: Unspecified injury of muscle and tendon of head, initial encounter
+- id: t_S09_10XD
+  type: terminal
+  code: S09.10XD
+  description: Unspecified injury of muscle and tendon of head, subsequent encounter
+- id: t_S09_10XS
+  type: terminal
+  code: S09.10XS
+  description: Unspecified injury of muscle and tendon of head, sequela
+- id: t_S09_11XA
+  type: terminal
+  code: S09.11XA
+  description: Strain of muscle and tendon of head, initial encounter
+- id: t_S09_11XD
+  type: terminal
+  code: S09.11XD
+  description: Strain of muscle and tendon of head, subsequent encounter
+- id: t_S09_11XS
+  type: terminal
+  code: S09.11XS
+  description: Strain of muscle and tendon of head, sequela
+- id: t_S09_12XA
+  type: terminal
+  code: S09.12XA
+  description: Laceration of muscle and tendon of head, initial encounter
+- id: t_S09_12XD
+  type: terminal
+  code: S09.12XD
+  description: Laceration of muscle and tendon of head, subsequent encounter
+- id: t_S09_12XS
+  type: terminal
+  code: S09.12XS
+  description: Laceration of muscle and tendon of head, sequela
+- id: t_S09_19XA
+  type: terminal
+  code: S09.19XA
+  description: Other specified injury of muscle and tendon of head, initial encounter
+- id: t_S09_19XD
+  type: terminal
+  code: S09.19XD
+  description: Other specified injury of muscle and tendon of head, subsequent encounter
+- id: t_S09_19XS
+  type: terminal
+  code: S09.19XS
+  description: Other specified injury of muscle and tendon of head, sequela
+- id: t_S09_20XA
+  type: terminal
+  code: S09.20XA
+  description: Traumatic rupture of unspecified ear drum, initial encounter
+- id: t_S09_20XD
+  type: terminal
+  code: S09.20XD
+  description: Traumatic rupture of unspecified ear drum, subsequent encounter
+- id: t_S09_20XS
+  type: terminal
+  code: S09.20XS
+  description: Traumatic rupture of unspecified ear drum, sequela
+- id: t_S09_21XA
+  type: terminal
+  code: S09.21XA
+  description: Traumatic rupture of right ear drum, initial encounter
+- id: t_S09_21XD
+  type: terminal
+  code: S09.21XD
+  description: Traumatic rupture of right ear drum, subsequent encounter
+- id: t_S09_21XS
+  type: terminal
+  code: S09.21XS
+  description: Traumatic rupture of right ear drum, sequela
+- id: t_S09_22XA
+  type: terminal
+  code: S09.22XA
+  description: Traumatic rupture of left ear drum, initial encounter
+- id: t_S09_22XD
+  type: terminal
+  code: S09.22XD
+  description: Traumatic rupture of left ear drum, subsequent encounter
+- id: t_S09_22XS
+  type: terminal
+  code: S09.22XS
+  description: Traumatic rupture of left ear drum, sequela
+- id: t_S09_301A
+  type: terminal
+  code: S09.301A
+  description: Unspecified injury of right middle and inner ear, initial encounter
+- id: t_S09_301D
+  type: terminal
+  code: S09.301D
+  description: Unspecified injury of right middle and inner ear, subsequent encounter
+- id: t_S09_301S
+  type: terminal
+  code: S09.301S
+  description: Unspecified injury of right middle and inner ear, sequela
+- id: t_S09_302A
+  type: terminal
+  code: S09.302A
+  description: Unspecified injury of left middle and inner ear, initial encounter
+- id: t_S09_302D
+  type: terminal
+  code: S09.302D
+  description: Unspecified injury of left middle and inner ear, subsequent encounter
+- id: t_S09_302S
+  type: terminal
+  code: S09.302S
+  description: Unspecified injury of left middle and inner ear, sequela
+- id: t_S09_309A
+  type: terminal
+  code: S09.309A
+  description: Unspecified injury of unspecified middle and inner ear, initial encounter
+- id: t_S09_309D
+  type: terminal
+  code: S09.309D
+  description: Unspecified injury of unspecified middle and inner ear, subsequent encounter
+- id: t_S09_309S
+  type: terminal
+  code: S09.309S
+  description: Unspecified injury of unspecified middle and inner ear, sequela
+- id: t_S09_311A
+  type: terminal
+  code: S09.311A
+  description: Primary blast injury of right ear, initial encounter
+- id: t_S09_311D
+  type: terminal
+  code: S09.311D
+  description: Primary blast injury of right ear, subsequent encounter
+- id: t_S09_311S
+  type: terminal
+  code: S09.311S
+  description: Primary blast injury of right ear, sequela
+- id: t_S09_312A
+  type: terminal
+  code: S09.312A
+  description: Primary blast injury of left ear, initial encounter
+- id: t_S09_312D
+  type: terminal
+  code: S09.312D
+  description: Primary blast injury of left ear, subsequent encounter
+- id: t_S09_312S
+  type: terminal
+  code: S09.312S
+  description: Primary blast injury of left ear, sequela
+- id: t_S09_313A
+  type: terminal
+  code: S09.313A
+  description: Primary blast injury of ear, bilateral, initial encounter
+- id: t_S09_313D
+  type: terminal
+  code: S09.313D
+  description: Primary blast injury of ear, bilateral, subsequent encounter
+- id: t_S09_313S
+  type: terminal
+  code: S09.313S
+  description: Primary blast injury of ear, bilateral, sequela
+- id: t_S09_319A
+  type: terminal
+  code: S09.319A
+  description: Primary blast injury of unspecified ear, initial encounter
+- id: t_S09_319D
+  type: terminal
+  code: S09.319D
+  description: Primary blast injury of unspecified ear, subsequent encounter
+- id: t_S09_319S
+  type: terminal
+  code: S09.319S
+  description: Primary blast injury of unspecified ear, sequela
+- id: t_S09_391A
+  type: terminal
+  code: S09.391A
+  description: Other specified injury of right middle and inner ear, initial encounter
+- id: t_S09_391D
+  type: terminal
+  code: S09.391D
+  description: Other specified injury of right middle and inner ear, subsequent encounter
+- id: t_S09_391S
+  type: terminal
+  code: S09.391S
+  description: Other specified injury of right middle and inner ear, sequela
+- id: t_S09_392A
+  type: terminal
+  code: S09.392A
+  description: Other specified injury of left middle and inner ear, initial encounter
+- id: t_S09_392D
+  type: terminal
+  code: S09.392D
+  description: Other specified injury of left middle and inner ear, subsequent encounter
+- id: t_S09_392S
+  type: terminal
+  code: S09.392S
+  description: Other specified injury of left middle and inner ear, sequela
+- id: t_S09_399A
+  type: terminal
+  code: S09.399A
+  description: Other specified injury of unspecified middle and inner ear, initial encounter
+- id: t_S09_399D
+  type: terminal
+  code: S09.399D
+  description: Other specified injury of unspecified middle and inner ear, subsequent encounter
+- id: t_S09_399S
+  type: terminal
+  code: S09.399S
+  description: Other specified injury of unspecified middle and inner ear, sequela
+- id: t_S09_8XXA
+  type: terminal
+  code: S09.8XXA
+  description: Other specified injuries of head, initial encounter
+- id: t_S09_8XXD
+  type: terminal
+  code: S09.8XXD
+  description: Other specified injuries of head, subsequent encounter
+- id: t_S09_8XXS
+  type: terminal
+  code: S09.8XXS
+  description: Other specified injuries of head, sequela
+- id: t_S09_90XA
+  type: terminal
+  code: S09.90XA
+  description: Unspecified injury of head, initial encounter
+- id: t_S09_90XD
+  type: terminal
+  code: S09.90XD
+  description: Unspecified injury of head, subsequent encounter
+- id: t_S09_90XS
+  type: terminal
+  code: S09.90XS
+  description: Unspecified injury of head, sequela
+- id: t_S09_91XA
+  type: terminal
+  code: S09.91XA
+  description: Unspecified injury of ear, initial encounter
+- id: t_S09_91XD
+  type: terminal
+  code: S09.91XD
+  description: Unspecified injury of ear, subsequent encounter
+- id: t_S09_91XS
+  type: terminal
+  code: S09.91XS
+  description: Unspecified injury of ear, sequela
+- id: t_S09_92XA
+  type: terminal
+  code: S09.92XA
+  description: Unspecified injury of nose, initial encounter
+- id: t_S09_92XD
+  type: terminal
+  code: S09.92XD
+  description: Unspecified injury of nose, subsequent encounter
+- id: t_S09_92XS
+  type: terminal
+  code: S09.92XS
+  description: Unspecified injury of nose, sequela
+- id: t_S09_93XA
+  type: terminal
+  code: S09.93XA
+  description: Unspecified injury of face, initial encounter
+- id: t_S09_93XD
+  type: terminal
+  code: S09.93XD
+  description: Unspecified injury of face, subsequent encounter
+- id: t_S09_93XS
+  type: terminal
+  code: S09.93XS
+  description: Unspecified injury of face, sequela

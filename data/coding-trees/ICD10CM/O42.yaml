@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O42
+  title: Premature rupture of membranes
+  description: Guided coding for premature rupture of membranes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O42
+nodes:
+- id: q_O42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: onset of labor within 24 hours of rupture
+    code: onset_of_labor_within_24_hours
+    next: q_O42_0
+  - text: onset of labor more than 24 hours following rupture
+    code: onset_of_labor_more_than_24_ho
+    next: q_O42_1
+  - text: unspecified as to length of time between rupture and onset of labor
+    code: unspecified_as_to_length_of_ti
+    next: q_O42_9
+- id: q_O42_01
+  type: question
+  question: 'Select the specific type of preterm premature rupture of membranes, onset of labor within 24 hours of rupture:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O42_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O42_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O42_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O42_019
+- id: q_O42_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified weeks of gestation
+    code: unspecified_weeks_of_gestation
+    next: t_O42_00
+  - text: Preterm premature rupture of membranes, onset of labor within 24 hours of rupture
+    code: preterm_premature_rupture_of_m
+    next: q_O42_01
+  - text: Full-term premature rupture of membranes, onset of labor within 24 hours of rupture
+    code: full_term_premature_rupture_of
+    next: t_O42_02
+- id: q_O42_11
+  type: question
+  question: 'Select the specific type of preterm premature rupture of membranes, onset of labor more than 24 hours following
+    rupture:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O42_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O42_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O42_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O42_119
+- id: q_O42_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified weeks of gestation
+    code: unspecified_weeks_of_gestation
+    next: t_O42_10
+  - text: Preterm premature rupture of membranes, onset of labor more than 24 hours following rupture
+    code: preterm_premature_rupture_of_m
+    next: q_O42_11
+  - text: Full-term premature rupture of membranes, onset of labor more than 24 hours following rupture
+    code: full_term_premature_rupture_of
+    next: t_O42_12
+- id: q_O42_91
+  type: question
+  question: 'Select the specific type of preterm premature rupture of membranes, unspecified as to length of time between
+    rupture and onset of labor:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O42_911
+  - text: second trimester
+    code: second_trimester
+    next: t_O42_912
+  - text: third trimester
+    code: third_trimester
+    next: t_O42_913
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O42_919
+- id: q_O42_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified weeks of gestation
+    code: unspecified_weeks_of_gestation
+    next: t_O42_90
+  - text: Preterm premature rupture of membranes, unspecified as to length of time between rupture and onset of labor
+    code: preterm_premature_rupture_of_m
+    next: q_O42_91
+  - text: Full-term premature rupture of membranes, unspecified as to length of time between rupture and onset of labor
+    code: full_term_premature_rupture_of
+    next: t_O42_92
+- id: t_O42_00
+  type: terminal
+  code: O42.00
+  description: Premature rupture of membranes, onset of labor within 24 hours of rupture, unspecified weeks of gestation
+- id: t_O42_011
+  type: terminal
+  code: O42.011
+  description: Preterm premature rupture of membranes, onset of labor within 24 hours of rupture, first trimester
+- id: t_O42_012
+  type: terminal
+  code: O42.012
+  description: Preterm premature rupture of membranes, onset of labor within 24 hours of rupture, second trimester
+- id: t_O42_013
+  type: terminal
+  code: O42.013
+  description: Preterm premature rupture of membranes, onset of labor within 24 hours of rupture, third trimester
+- id: t_O42_019
+  type: terminal
+  code: O42.019
+  description: Preterm premature rupture of membranes, onset of labor within 24 hours of rupture, unspecified trimester
+- id: t_O42_02
+  type: terminal
+  code: O42.02
+  description: Full-term premature rupture of membranes, onset of labor within 24 hours of rupture
+- id: t_O42_10
+  type: terminal
+  code: O42.10
+  description: Premature rupture of membranes, onset of labor more than 24 hours following rupture, unspecified weeks of gestation
+- id: t_O42_111
+  type: terminal
+  code: O42.111
+  description: Preterm premature rupture of membranes, onset of labor more than 24 hours following rupture, first trimester
+- id: t_O42_112
+  type: terminal
+  code: O42.112
+  description: Preterm premature rupture of membranes, onset of labor more than 24 hours following rupture, second trimester
+- id: t_O42_113
+  type: terminal
+  code: O42.113
+  description: Preterm premature rupture of membranes, onset of labor more than 24 hours following rupture, third trimester
+- id: t_O42_119
+  type: terminal
+  code: O42.119
+  description: Preterm premature rupture of membranes, onset of labor more than 24 hours following rupture, unspecified trimester
+- id: t_O42_12
+  type: terminal
+  code: O42.12
+  description: Full-term premature rupture of membranes, onset of labor more than 24 hours following rupture
+- id: t_O42_90
+  type: terminal
+  code: O42.90
+  description: Premature rupture of membranes, unspecified as to length of time between rupture and onset of labor, unspecified
+    weeks of gestation
+- id: t_O42_911
+  type: terminal
+  code: O42.911
+  description: Preterm premature rupture of membranes, unspecified as to length of time between rupture and onset of labor,
+    first trimester
+- id: t_O42_912
+  type: terminal
+  code: O42.912
+  description: Preterm premature rupture of membranes, unspecified as to length of time between rupture and onset of labor,
+    second trimester
+- id: t_O42_913
+  type: terminal
+  code: O42.913
+  description: Preterm premature rupture of membranes, unspecified as to length of time between rupture and onset of labor,
+    third trimester
+- id: t_O42_919
+  type: terminal
+  code: O42.919
+  description: Preterm premature rupture of membranes, unspecified as to length of time between rupture and onset of labor,
+    unspecified trimester
+- id: t_O42_92
+  type: terminal
+  code: O42.92
+  description: Full-term premature rupture of membranes, unspecified as to length of time between rupture and onset of labor

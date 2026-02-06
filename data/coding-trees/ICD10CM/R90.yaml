@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R90
+  title: Abnormal findings on diagnostic imaging of central nervous system
+  description: Guided coding for abnormal findings on diagnostic imaging of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R90
+nodes:
+- id: q_R90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intracranial space-occupying lesion found on diagnostic imaging of central nervous system
+    code: intracranial_space_occupying_l
+    next: t_R90_0
+  - text: Other abnormal findings on diagnostic imaging of central nervous system
+    code: other_abnormal_findings_on_dia
+    next: q_R90_8
+- id: q_R90_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abnormal echoencephalogram
+    code: abnormal_echoencephalogram
+    next: t_R90_81
+  - text: White matter disease, unspecified
+    code: white_matter_disease_unspecifi
+    next: t_R90_82
+  - text: Other abnormal findings on diagnostic imaging of central nervous system
+    code: other_abnormal_findings_on_dia
+    next: t_R90_89
+- id: t_R90_0
+  type: terminal
+  code: R90.0
+  description: Intracranial space-occupying lesion found on diagnostic imaging of central nervous system
+- id: t_R90_81
+  type: terminal
+  code: R90.81
+  description: Abnormal echoencephalogram
+- id: t_R90_82
+  type: terminal
+  code: R90.82
+  description: White matter disease, unspecified
+- id: t_R90_89
+  type: terminal
+  code: R90.89
+  description: Other abnormal findings on diagnostic imaging of central nervous system

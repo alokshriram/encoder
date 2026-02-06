@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I50
+  title: Heart failure
+  description: Guided coding for heart failure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I50
+nodes:
+- id: q_I50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Left ventricular failure, unspecified
+    code: left_ventricular_failure_unspe
+    next: t_I50_1
+  - text: Systolic (congestive) heart failure
+    code: systolic_congestive_heart_fail
+    next: q_I50_2
+  - text: Diastolic (congestive) heart failure
+    code: diastolic_congestive_heart_fai
+    next: q_I50_3
+  - text: Combined systolic (congestive) and diastolic (congestive) heart failure
+    code: combined_systolic_congestive_a
+    next: q_I50_4
+  - text: Other heart failure
+    code: other_heart_failure
+    next: q_I50_8
+  - text: unspecified
+    code: unspecified
+    next: t_I50_9
+- id: q_I50_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified systolic (congestive) heart failure
+    code: unspecified_systolic_congestiv
+    next: t_I50_20
+  - text: Acute systolic (congestive) heart failure
+    code: acute_systolic_congestive_hear
+    next: t_I50_21
+  - text: Chronic systolic (congestive) heart failure
+    code: chronic_systolic_congestive_he
+    next: t_I50_22
+  - text: Acute on chronic systolic (congestive) heart failure
+    code: acute_on_chronic_systolic_cong
+    next: t_I50_23
+- id: q_I50_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified diastolic (congestive) heart failure
+    code: unspecified_diastolic_congesti
+    next: t_I50_30
+  - text: Acute diastolic (congestive) heart failure
+    code: acute_diastolic_congestive_hea
+    next: t_I50_31
+  - text: Chronic diastolic (congestive) heart failure
+    code: chronic_diastolic_congestive_h
+    next: t_I50_32
+  - text: Acute on chronic diastolic (congestive) heart failure
+    code: acute_on_chronic_diastolic_con
+    next: t_I50_33
+- id: q_I50_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified combined systolic (congestive) and diastolic (congestive) heart failure
+    code: unspecified_combined_systolic_
+    next: t_I50_40
+  - text: Acute combined systolic (congestive) and diastolic (congestive) heart failure
+    code: acute_combined_systolic_conges
+    next: t_I50_41
+  - text: Chronic combined systolic (congestive) and diastolic (congestive) heart failure
+    code: chronic_combined_systolic_cong
+    next: t_I50_42
+  - text: Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure
+    code: acute_on_chronic_combined_syst
+    next: t_I50_43
+- id: q_I50_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I50_810
+  - text: Acute right heart failure
+    code: acute_right_heart_failure
+    next: t_I50_811
+  - text: Chronic right heart failure
+    code: chronic_right_heart_failure
+    next: t_I50_812
+  - text: Acute on chronic right heart failure
+    code: acute_on_chronic_right_heart_f
+    next: t_I50_813
+  - text: due to left heart failure
+    code: due_to_left_heart_failure
+    next: t_I50_814
+- id: q_I50_8
+  type: question
+  question: 'Select the specific type of other heart failure:'
+  answers:
+  - text: Right heart failure
+    code: right_heart_failure
+    next: q_I50_81
+  - text: Biventricular heart failure
+    code: biventricular_heart_failure
+    next: t_I50_82
+  - text: High output heart failure
+    code: high_output_heart_failure
+    next: t_I50_83
+  - text: End stage heart failure
+    code: end_stage_heart_failure
+    next: t_I50_84
+  - text: Other heart failure
+    code: other_heart_failure
+    next: t_I50_89
+- id: t_I50_1
+  type: terminal
+  code: I50.1
+  description: Left ventricular failure, unspecified
+- id: t_I50_20
+  type: terminal
+  code: I50.20
+  description: Unspecified systolic (congestive) heart failure
+- id: t_I50_21
+  type: terminal
+  code: I50.21
+  description: Acute systolic (congestive) heart failure
+- id: t_I50_22
+  type: terminal
+  code: I50.22
+  description: Chronic systolic (congestive) heart failure
+- id: t_I50_23
+  type: terminal
+  code: I50.23
+  description: Acute on chronic systolic (congestive) heart failure
+- id: t_I50_30
+  type: terminal
+  code: I50.30
+  description: Unspecified diastolic (congestive) heart failure
+- id: t_I50_31
+  type: terminal
+  code: I50.31
+  description: Acute diastolic (congestive) heart failure
+- id: t_I50_32
+  type: terminal
+  code: I50.32
+  description: Chronic diastolic (congestive) heart failure
+- id: t_I50_33
+  type: terminal
+  code: I50.33
+  description: Acute on chronic diastolic (congestive) heart failure
+- id: t_I50_40
+  type: terminal
+  code: I50.40
+  description: Unspecified combined systolic (congestive) and diastolic (congestive) heart failure
+- id: t_I50_41
+  type: terminal
+  code: I50.41
+  description: Acute combined systolic (congestive) and diastolic (congestive) heart failure
+- id: t_I50_42
+  type: terminal
+  code: I50.42
+  description: Chronic combined systolic (congestive) and diastolic (congestive) heart failure
+- id: t_I50_43
+  type: terminal
+  code: I50.43
+  description: Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure
+- id: t_I50_810
+  type: terminal
+  code: I50.810
+  description: Right heart failure, unspecified
+- id: t_I50_811
+  type: terminal
+  code: I50.811
+  description: Acute right heart failure
+- id: t_I50_812
+  type: terminal
+  code: I50.812
+  description: Chronic right heart failure
+- id: t_I50_813
+  type: terminal
+  code: I50.813
+  description: Acute on chronic right heart failure
+- id: t_I50_814
+  type: terminal
+  code: I50.814
+  description: Right heart failure due to left heart failure
+- id: t_I50_82
+  type: terminal
+  code: I50.82
+  description: Biventricular heart failure
+- id: t_I50_83
+  type: terminal
+  code: I50.83
+  description: High output heart failure
+- id: t_I50_84
+  type: terminal
+  code: I50.84
+  description: End stage heart failure
+- id: t_I50_89
+  type: terminal
+  code: I50.89
+  description: Other heart failure
+- id: t_I50_9
+  type: terminal
+  code: I50.9
+  description: Heart failure, unspecified

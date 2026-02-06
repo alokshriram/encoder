@@ -1,0 +1,470 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M79
+  title: Other and unspecified soft tissue disorders, not elsewhere classified
+  description: Guided coding for other and unspecified soft tissue disorders, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M79
+nodes:
+- id: q_M79
+  type: question
+  question: 'Select the specific type of other and unspecified soft tissue disorders, not elsewhere classified:'
+  answers:
+  - text: Rheumatism, unspecified
+    code: rheumatism_unspecified
+    next: t_M79_0
+  - text: Myalgia
+    code: myalgia
+    next: q_M79_1
+  - text: Neuralgia and neuritis, unspecified
+    code: neuralgia_and_neuritis_unspeci
+    next: t_M79_2
+  - text: Panniculitis, unspecified
+    code: panniculitis_unspecified
+    next: t_M79_3
+  - text: Hypertrophy of (infrapatellar) fat pad
+    code: hypertrophy_of_infrapatellar_f
+    next: t_M79_4
+  - text: Residual foreign body in soft tissue
+    code: residual_foreign_body_in_soft_
+    next: t_M79_5
+  - text: Pain in limb, hand, foot, fingers and toes
+    code: pain_in_limb_hand_foot_fingers
+    next: q_M79_6
+  - text: Fibromyalgia
+    code: fibromyalgia
+    next: t_M79_7
+  - text: specified soft tissue disorders
+    code: specified_soft_tissue_disorder
+    next: q_M79_8
+  - text: Soft tissue disorder, unspecified
+    code: soft_tissue_disorder_unspecifi
+    next: t_M79_9
+  - text: Nontraumatic compartment syndrome
+    code: nontraumatic_compartment_syndr
+    next: q_M79_A
+- id: q_M79_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M79_10
+  - text: of mastication muscle
+    code: of_mastication_muscle
+    next: t_M79_11
+  - text: of auxiliary muscles, head and neck
+    code: of_auxiliary_muscles_head_and_
+    next: t_M79_12
+  - text: other site
+    code: other_site
+    next: t_M79_18
+- id: q_M79_60
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right arm
+    code: right_arm
+    next: t_M79_601
+  - text: left arm
+    code: left_arm
+    next: t_M79_602
+  - text: arm, unspecified
+    code: arm_unspecified
+    next: t_M79_603
+  - text: right leg
+    code: right_leg
+    next: t_M79_604
+  - text: left leg
+    code: left_leg
+    next: t_M79_605
+  - text: leg, unspecified
+    code: leg_unspecified
+    next: t_M79_606
+  - text: unspecified limb
+    code: unspecified_limb
+    next: t_M79_609
+- id: q_M79_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M79_621
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M79_622
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M79_629
+- id: q_M79_63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M79_631
+  - text: left forearm
+    code: left_forearm
+    next: t_M79_632
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M79_639
+- id: q_M79_64
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M79_641
+  - text: left hand
+    code: left_hand
+    next: t_M79_642
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M79_643
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M79_644
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M79_645
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M79_646
+- id: q_M79_65
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M79_651
+  - text: left thigh
+    code: left_thigh
+    next: t_M79_652
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M79_659
+- id: q_M79_66
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M79_661
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M79_662
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M79_669
+- id: q_M79_67
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_M79_671
+  - text: left foot
+    code: left_foot
+    next: t_M79_672
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M79_673
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M79_674
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M79_675
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M79_676
+- id: q_M79_6
+  type: question
+  question: 'Select the specific type of pain in limb, hand, foot, fingers and toes:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_M79_60
+  - text: upper arm
+    code: upper_arm
+    next: q_M79_62
+  - text: forearm
+    code: forearm
+    next: q_M79_63
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M79_64
+  - text: thigh
+    code: thigh
+    next: q_M79_65
+  - text: lower leg
+    code: lower_leg
+    next: q_M79_66
+  - text: foot and toes
+    code: foot_and_toes
+    next: q_M79_67
+- id: q_M79_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nontraumatic hematoma of soft tissue
+    code: nontraumatic_hematoma_of_soft_
+    next: t_M79_81
+  - text: Other specified soft tissue disorders
+    code: other_specified_soft_tissue_di
+    next: t_M79_89
+- id: q_M79_A1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_M79_A11
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_M79_A12
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_M79_A19
+- id: q_M79_A2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_M79_A21
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_M79_A22
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_M79_A29
+- id: q_M79_A
+  type: question
+  question: 'Select the specific type of nontraumatic compartment syndrome:'
+  answers:
+  - text: of upper extremity
+    code: of_upper_extremity
+    next: q_M79_A1
+  - text: of lower extremity
+    code: of_lower_extremity
+    next: q_M79_A2
+  - text: of abdomen
+    code: of_abdomen
+    next: t_M79_A3
+  - text: of other sites
+    code: of_other_sites
+    next: t_M79_A9
+- id: t_M79_0
+  type: terminal
+  code: M79.0
+  description: Rheumatism, unspecified
+- id: t_M79_10
+  type: terminal
+  code: M79.10
+  description: Myalgia, unspecified site
+- id: t_M79_11
+  type: terminal
+  code: M79.11
+  description: Myalgia of mastication muscle
+- id: t_M79_12
+  type: terminal
+  code: M79.12
+  description: Myalgia of auxiliary muscles, head and neck
+- id: t_M79_18
+  type: terminal
+  code: M79.18
+  description: Myalgia, other site
+- id: t_M79_2
+  type: terminal
+  code: M79.2
+  description: Neuralgia and neuritis, unspecified
+- id: t_M79_3
+  type: terminal
+  code: M79.3
+  description: Panniculitis, unspecified
+- id: t_M79_4
+  type: terminal
+  code: M79.4
+  description: Hypertrophy of (infrapatellar) fat pad
+- id: t_M79_5
+  type: terminal
+  code: M79.5
+  description: Residual foreign body in soft tissue
+- id: t_M79_601
+  type: terminal
+  code: M79.601
+  description: Pain in right arm
+- id: t_M79_602
+  type: terminal
+  code: M79.602
+  description: Pain in left arm
+- id: t_M79_603
+  type: terminal
+  code: M79.603
+  description: Pain in arm, unspecified
+- id: t_M79_604
+  type: terminal
+  code: M79.604
+  description: Pain in right leg
+- id: t_M79_605
+  type: terminal
+  code: M79.605
+  description: Pain in left leg
+- id: t_M79_606
+  type: terminal
+  code: M79.606
+  description: Pain in leg, unspecified
+- id: t_M79_609
+  type: terminal
+  code: M79.609
+  description: Pain in unspecified limb
+- id: t_M79_621
+  type: terminal
+  code: M79.621
+  description: Pain in right upper arm
+- id: t_M79_622
+  type: terminal
+  code: M79.622
+  description: Pain in left upper arm
+- id: t_M79_629
+  type: terminal
+  code: M79.629
+  description: Pain in unspecified upper arm
+- id: t_M79_631
+  type: terminal
+  code: M79.631
+  description: Pain in right forearm
+- id: t_M79_632
+  type: terminal
+  code: M79.632
+  description: Pain in left forearm
+- id: t_M79_639
+  type: terminal
+  code: M79.639
+  description: Pain in unspecified forearm
+- id: t_M79_641
+  type: terminal
+  code: M79.641
+  description: Pain in right hand
+- id: t_M79_642
+  type: terminal
+  code: M79.642
+  description: Pain in left hand
+- id: t_M79_643
+  type: terminal
+  code: M79.643
+  description: Pain in unspecified hand
+- id: t_M79_644
+  type: terminal
+  code: M79.644
+  description: Pain in right finger(s)
+- id: t_M79_645
+  type: terminal
+  code: M79.645
+  description: Pain in left finger(s)
+- id: t_M79_646
+  type: terminal
+  code: M79.646
+  description: Pain in unspecified finger(s)
+- id: t_M79_651
+  type: terminal
+  code: M79.651
+  description: Pain in right thigh
+- id: t_M79_652
+  type: terminal
+  code: M79.652
+  description: Pain in left thigh
+- id: t_M79_659
+  type: terminal
+  code: M79.659
+  description: Pain in unspecified thigh
+- id: t_M79_661
+  type: terminal
+  code: M79.661
+  description: Pain in right lower leg
+- id: t_M79_662
+  type: terminal
+  code: M79.662
+  description: Pain in left lower leg
+- id: t_M79_669
+  type: terminal
+  code: M79.669
+  description: Pain in unspecified lower leg
+- id: t_M79_671
+  type: terminal
+  code: M79.671
+  description: Pain in right foot
+- id: t_M79_672
+  type: terminal
+  code: M79.672
+  description: Pain in left foot
+- id: t_M79_673
+  type: terminal
+  code: M79.673
+  description: Pain in unspecified foot
+- id: t_M79_674
+  type: terminal
+  code: M79.674
+  description: Pain in right toe(s)
+- id: t_M79_675
+  type: terminal
+  code: M79.675
+  description: Pain in left toe(s)
+- id: t_M79_676
+  type: terminal
+  code: M79.676
+  description: Pain in unspecified toe(s)
+- id: t_M79_7
+  type: terminal
+  code: M79.7
+  description: Fibromyalgia
+- id: t_M79_81
+  type: terminal
+  code: M79.81
+  description: Nontraumatic hematoma of soft tissue
+- id: t_M79_89
+  type: terminal
+  code: M79.89
+  description: Other specified soft tissue disorders
+- id: t_M79_9
+  type: terminal
+  code: M79.9
+  description: Soft tissue disorder, unspecified
+- id: t_M79_A11
+  type: terminal
+  code: M79.A11
+  description: Nontraumatic compartment syndrome of right upper extremity
+- id: t_M79_A12
+  type: terminal
+  code: M79.A12
+  description: Nontraumatic compartment syndrome of left upper extremity
+- id: t_M79_A19
+  type: terminal
+  code: M79.A19
+  description: Nontraumatic compartment syndrome of unspecified upper extremity
+- id: t_M79_A21
+  type: terminal
+  code: M79.A21
+  description: Nontraumatic compartment syndrome of right lower extremity
+- id: t_M79_A22
+  type: terminal
+  code: M79.A22
+  description: Nontraumatic compartment syndrome of left lower extremity
+- id: t_M79_A29
+  type: terminal
+  code: M79.A29
+  description: Nontraumatic compartment syndrome of unspecified lower extremity
+- id: t_M79_A3
+  type: terminal
+  code: M79.A3
+  description: Nontraumatic compartment syndrome of abdomen
+- id: t_M79_A9
+  type: terminal
+  code: M79.A9
+  description: Nontraumatic compartment syndrome of other sites

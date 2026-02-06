@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J86
+  title: Pyothorax
+  description: Guided coding for pyothorax
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J86
+nodes:
+- id: q_J86
+  type: question
+  question: 'Select the specific type of pyothorax:'
+  answers:
+  - text: with fistula
+    code: with_fistula
+    next: t_J86_0
+  - text: without fistula
+    code: without_fistula
+    next: t_J86_9
+- id: t_J86_0
+  type: terminal
+  code: J86.0
+  description: Pyothorax with fistula
+- id: t_J86_9
+  type: terminal
+  code: J86.9
+  description: Pyothorax without fistula

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q93
+  title: Monosomies and deletions from the autosomes, not elsewhere classified
+  description: Guided coding for monosomies and deletions from the autosomes, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q93
+nodes:
+- id: q_Q93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Whole chromosome monosomy, nonmosaicism (meiotic nondisjunction)
+    code: whole_chromosome_monosomy_nonm
+    next: t_Q93_0
+  - text: Whole chromosome monosomy, mosaicism (mitotic nondisjunction)
+    code: whole_chromosome_monosomy_mosa
+    next: t_Q93_1
+  - text: Chromosome replaced with ring, dicentric or isochromosome
+    code: chromosome_replaced_with_ring_
+    next: t_Q93_2
+  - text: Deletion of short arm of chromosome 4
+    code: deletion_of_short_arm_of_chrom
+    next: t_Q93_3
+  - text: Deletion of short arm of chromosome 5
+    code: deletion_of_short_arm_of_chrom_2
+    next: t_Q93_4
+  - text: Other deletions of part of a chromosome
+    code: other_deletions_of_part_of_a_c
+    next: q_Q93_5
+  - text: Deletions with other complex rearrangements
+    code: deletions_with_other_complex_r
+    next: t_Q93_7
+  - text: Other deletions from the autosomes
+    code: other_deletions_from_the_autos
+    next: q_Q93_8
+  - text: Deletion from autosomes, unspecified
+    code: deletion_from_autosomes_unspec
+    next: t_Q93_9
+- id: q_Q93_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Angelman syndrome
+    code: angelman_syndrome
+    next: t_Q93_51
+  - text: Phelan-McDermid syndrome
+    code: phelan_mcdermid_syndrome
+    next: t_Q93_52
+  - text: Other deletions of part of a chromosome
+    code: other_deletions_of_part_of_a_c
+    next: t_Q93_59
+- id: q_Q93_8
+  type: question
+  question: 'Select the specific type of other deletions from the autosomes:'
+  answers:
+  - text: Velo-cardio-facial syndrome
+    code: velo_cardio_facial_syndrome
+    next: t_Q93_81
+  - text: Williams syndrome
+    code: williams_syndrome
+    next: t_Q93_82
+  - text: microdeletions
+    code: microdeletions
+    next: t_Q93_88
+  - text: Other deletions from the autosomes
+    code: other_deletions_from_the_autos
+    next: t_Q93_89
+- id: t_Q93_0
+  type: terminal
+  code: Q93.0
+  description: Whole chromosome monosomy, nonmosaicism (meiotic nondisjunction)
+- id: t_Q93_1
+  type: terminal
+  code: Q93.1
+  description: Whole chromosome monosomy, mosaicism (mitotic nondisjunction)
+- id: t_Q93_2
+  type: terminal
+  code: Q93.2
+  description: Chromosome replaced with ring, dicentric or isochromosome
+- id: t_Q93_3
+  type: terminal
+  code: Q93.3
+  description: Deletion of short arm of chromosome 4
+- id: t_Q93_4
+  type: terminal
+  code: Q93.4
+  description: Deletion of short arm of chromosome 5
+- id: t_Q93_51
+  type: terminal
+  code: Q93.51
+  description: Angelman syndrome
+- id: t_Q93_52
+  type: terminal
+  code: Q93.52
+  description: Phelan-McDermid syndrome
+- id: t_Q93_59
+  type: terminal
+  code: Q93.59
+  description: Other deletions of part of a chromosome
+- id: t_Q93_7
+  type: terminal
+  code: Q93.7
+  description: Deletions with other complex rearrangements
+- id: t_Q93_81
+  type: terminal
+  code: Q93.81
+  description: Velo-cardio-facial syndrome
+- id: t_Q93_82
+  type: terminal
+  code: Q93.82
+  description: Williams syndrome
+- id: t_Q93_88
+  type: terminal
+  code: Q93.88
+  description: Other microdeletions
+- id: t_Q93_89
+  type: terminal
+  code: Q93.89
+  description: Other deletions from the autosomes
+- id: t_Q93_9
+  type: terminal
+  code: Q93.9
+  description: Deletion from autosomes, unspecified

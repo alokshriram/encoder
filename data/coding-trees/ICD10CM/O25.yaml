@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O25
+  title: Malnutrition in pregnancy, childbirth and the puerperium
+  description: Guided coding for malnutrition in pregnancy, childbirth and the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O25
+nodes:
+- id: q_O25
+  type: question
+  question: 'Select the specific type of malnutrition in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O25_1
+  - text: childbirth
+    code: childbirth
+    next: t_O25_2
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O25_3
+- id: q_O25_1
+  type: question
+  question: 'Select the specific type of malnutrition in pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O25_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O25_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O25_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O25_13
+- id: t_O25_10
+  type: terminal
+  code: O25.10
+  description: Malnutrition in pregnancy, unspecified trimester
+- id: t_O25_11
+  type: terminal
+  code: O25.11
+  description: Malnutrition in pregnancy, first trimester
+- id: t_O25_12
+  type: terminal
+  code: O25.12
+  description: Malnutrition in pregnancy, second trimester
+- id: t_O25_13
+  type: terminal
+  code: O25.13
+  description: Malnutrition in pregnancy, third trimester
+- id: t_O25_2
+  type: terminal
+  code: O25.2
+  description: Malnutrition in childbirth
+- id: t_O25_3
+  type: terminal
+  code: O25.3
+  description: Malnutrition in the puerperium

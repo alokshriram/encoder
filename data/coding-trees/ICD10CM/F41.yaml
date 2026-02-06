@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F41
+  title: Other anxiety disorders
+  description: Guided coding for other anxiety disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F41
+nodes:
+- id: q_F41
+  type: question
+  question: 'Select the specific type of other anxiety disorders:'
+  answers:
+  - text: Panic disorder [episodic paroxysmal anxiety]
+    code: panic_disorder_episodic_paroxy
+    next: t_F41_0
+  - text: Generalized anxiety disorder
+    code: generalized_anxiety_disorder
+    next: t_F41_1
+  - text: mixed anxiety disorders
+    code: mixed_anxiety_disorders
+    next: t_F41_3
+  - text: specified anxiety disorders
+    code: specified_anxiety_disorders
+    next: t_F41_8
+  - text: Anxiety disorder, unspecified
+    code: anxiety_disorder_unspecified
+    next: t_F41_9
+- id: t_F41_0
+  type: terminal
+  code: F41.0
+  description: Panic disorder [episodic paroxysmal anxiety]
+- id: t_F41_1
+  type: terminal
+  code: F41.1
+  description: Generalized anxiety disorder
+- id: t_F41_3
+  type: terminal
+  code: F41.3
+  description: Other mixed anxiety disorders
+- id: t_F41_8
+  type: terminal
+  code: F41.8
+  description: Other specified anxiety disorders
+- id: t_F41_9
+  type: terminal
+  code: F41.9
+  description: Anxiety disorder, unspecified

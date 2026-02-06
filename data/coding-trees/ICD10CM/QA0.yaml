@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: QA0
+  title: Neurodevelopmental disorders related to specific genetic pathogenic variants
+  description: Guided coding for neurodevelopmental disorders related to specific genetic pathogenic variants
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_QA0
+nodes:
+- id: q_QA0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pathogenic variants in certain specific genes
+    code: pathogenic_variants_in_certain
+    next: q_QA0_01
+  - text: Other neurodevelopmental disorders related to pathogenic variants in other specific genes
+    code: other_neurodevelopmental_disor
+    next: t_QA0_8
+- id: q_QA0_010
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: SCN2A-related neurodevelopmental disorder
+    code: scn2a_related_neurodevelopment
+    next: t_QA0_0101
+  - text: CACNA1A-related neurodevelopmental disorder
+    code: cacna1a_related_neurodevelopme
+    next: t_QA0_0102
+  - text: disorder related to pathogenic variant in other ion channel gene
+    code: disorder_related_to_pathogenic
+    next: t_QA0_0109
+- id: q_QA0_013
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: SLC6A1-related disorder
+    code: slc6a1_related_disorder
+    next: t_QA0_0131
+  - text: disorder, related to pathogenic variant in other transporter or solute carrier gene
+    code: disorder_related_to_pathogenic
+    next: t_QA0_0139
+- id: q_QA0_014
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Syntaxin-binding protein 1-related disorder
+    code: syntaxin_binding_protein_1_rel
+    next: t_QA0_0141
+  - text: DLG4-related synaptopathy
+    code: dlg4_related_synaptopathy
+    next: t_QA0_0142
+  - text: disorder, related to pathogenic variant in other synapse related gene
+    code: disorder_related_to_pathogenic
+    next: t_QA0_0149
+- id: q_QA0_015
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: FOXG1 syndrome
+    code: foxg1_syndrome
+    next: t_QA0_0151
+  - text: disorder, related to other genes associated with transcription and gene expression
+    code: disorder_related_to_other_gene
+    next: t_QA0_0159
+- id: q_QA0_01
+  type: question
+  question: 'Select the specific type of neurodevelopmental disorders related to pathogenic variants in certain specific genes:'
+  answers:
+  - text: disorders, related to pathogenic variants in ion channel genes
+    code: disorders_related_to_pathogeni
+    next: q_QA0_010
+  - text: disorders, related to pathogenic variants in glutamate receptor genes
+    code: disorders_related_to_pathogeni_2
+    next: t_QA0_011
+  - text: disorders, related to pathogenic variants in other receptor genes
+    code: disorders_related_to_pathogeni_3
+    next: t_QA0_012
+  - text: disorders, related to pathogenic variants in other transporter and solute carrier genes
+    code: disorders_related_to_pathogeni_4
+    next: q_QA0_013
+  - text: disorders, related to pathogenic variants in synapse related genes
+    code: disorders_related_to_pathogeni_5
+    next: q_QA0_014
+  - text: disorders, related to genes associated with transcription and gene expression
+    code: disorders_related_to_genes_ass
+    next: q_QA0_015
+- id: t_QA0_0101
+  type: terminal
+  code: QA0.0101
+  description: SCN2A-related neurodevelopmental disorder
+- id: t_QA0_0102
+  type: terminal
+  code: QA0.0102
+  description: CACNA1A-related neurodevelopmental disorder
+- id: t_QA0_0109
+  type: terminal
+  code: QA0.0109
+  description: Neurodevelopmental disorder related to pathogenic variant in other ion channel gene
+- id: t_QA0_011
+  type: terminal
+  code: QA0.011
+  description: Neurodevelopmental disorders, related to pathogenic variants in glutamate receptor genes
+- id: t_QA0_012
+  type: terminal
+  code: QA0.012
+  description: Neurodevelopmental disorders, related to pathogenic variants in other receptor genes
+- id: t_QA0_0131
+  type: terminal
+  code: QA0.0131
+  description: SLC6A1-related disorder
+- id: t_QA0_0139
+  type: terminal
+  code: QA0.0139
+  description: Neurodevelopmental disorder, related to pathogenic variant in other transporter or solute carrier gene
+- id: t_QA0_0141
+  type: terminal
+  code: QA0.0141
+  description: Syntaxin-binding protein 1-related disorder
+- id: t_QA0_0142
+  type: terminal
+  code: QA0.0142
+  description: DLG4-related synaptopathy
+- id: t_QA0_0149
+  type: terminal
+  code: QA0.0149
+  description: Neurodevelopmental disorder, related to pathogenic variant in other synapse related gene
+- id: t_QA0_0151
+  type: terminal
+  code: QA0.0151
+  description: FOXG1 syndrome
+- id: t_QA0_0159
+  type: terminal
+  code: QA0.0159
+  description: Neurodevelopmental disorder, related to other genes associated with transcription and gene expression
+- id: t_QA0_8
+  type: terminal
+  code: QA0.8
+  description: Other neurodevelopmental disorders related to pathogenic variants in other specific genes

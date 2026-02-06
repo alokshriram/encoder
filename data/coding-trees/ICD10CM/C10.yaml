@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C10
+  title: Malignant neoplasm of oropharynx
+  description: Guided coding for malignant neoplasm of oropharynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C10
+nodes:
+- id: q_C10
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: vallecula
+    code: vallecula
+    next: t_C10_0
+  - text: anterior surface of epiglottis
+    code: anterior_surface_of_epiglottis
+    next: t_C10_1
+  - text: lateral wall of oropharynx
+    code: lateral_wall_of_oropharynx
+    next: t_C10_2
+  - text: posterior wall of oropharynx
+    code: posterior_wall_of_oropharynx
+    next: t_C10_3
+  - text: branchial cleft
+    code: branchial_cleft
+    next: t_C10_4
+  - text: overlapping sites of oropharynx
+    code: overlapping_sites_of_oropharyn
+    next: t_C10_8
+  - text: unspecified
+    code: unspecified
+    next: t_C10_9
+- id: t_C10_0
+  type: terminal
+  code: C10.0
+  description: Malignant neoplasm of vallecula
+- id: t_C10_1
+  type: terminal
+  code: C10.1
+  description: Malignant neoplasm of anterior surface of epiglottis
+- id: t_C10_2
+  type: terminal
+  code: C10.2
+  description: Malignant neoplasm of lateral wall of oropharynx
+- id: t_C10_3
+  type: terminal
+  code: C10.3
+  description: Malignant neoplasm of posterior wall of oropharynx
+- id: t_C10_4
+  type: terminal
+  code: C10.4
+  description: Malignant neoplasm of branchial cleft
+- id: t_C10_8
+  type: terminal
+  code: C10.8
+  description: Malignant neoplasm of overlapping sites of oropharynx
+- id: t_C10_9
+  type: terminal
+  code: C10.9
+  description: Malignant neoplasm of oropharynx, unspecified

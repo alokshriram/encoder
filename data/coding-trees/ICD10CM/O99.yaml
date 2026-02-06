@@ -1,0 +1,892 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O99
+  title: Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium
+  description: Guided coding for other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and
+    the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O99
+nodes:
+- id: q_O99
+  type: question
+  question: 'Select the specific type of other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth
+    and the puerperium:'
+  answers:
+  - text: Anemia complicating pregnancy, childbirth and the puerperium
+    code: anemia_complicating_pregnancy_
+    next: q_O99_0
+  - text: diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+      pregnancy, childbirth and the puerperium
+    code: diseases_of_the_blood_and_bloo
+    next: q_O99_1
+  - text: Endocrine, nutritional and metabolic diseases complicating pregnancy, childbirth and the puerperium
+    code: endocrine_nutritional_and_meta
+    next: q_O99_2
+  - text: Mental disorders and diseases of the nervous system complicating pregnancy, childbirth and the puerperium
+    code: mental_disorders_and_diseases_
+    next: q_O99_3
+  - text: Diseases of the circulatory system complicating pregnancy, childbirth and the puerperium
+    code: diseases_of_the_circulatory_sy
+    next: q_O99_4
+  - text: Diseases of the respiratory system complicating pregnancy, childbirth and the puerperium
+    code: diseases_of_the_respiratory_sy
+    next: q_O99_5
+  - text: Diseases of the digestive system complicating pregnancy, childbirth and the puerperium
+    code: diseases_of_the_digestive_syst
+    next: q_O99_6
+  - text: Diseases of the skin and subcutaneous tissue complicating pregnancy, childbirth and the puerperium
+    code: diseases_of_the_skin_and_subcu
+    next: q_O99_7
+  - text: specified diseases and conditions complicating pregnancy, childbirth and the puerperium
+    code: specified_diseases_and_conditi
+    next: q_O99_8
+- id: q_O99_01
+  type: question
+  question: 'Select the specific type of anemia complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_019
+- id: q_O99_0
+  type: question
+  question: 'Select the specific type of anemia complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_01
+  - text: childbirth
+    code: childbirth
+    next: t_O99_02
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_03
+- id: q_O99_11
+  type: question
+  question: 'Select the specific type of other diseases of the blood and blood-forming organs and certain disorders involving
+    the immune mechanism complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_119
+- id: q_O99_1
+  type: question
+  question: 'Select the specific type of other diseases of the blood and blood-forming organs and certain disorders involving
+    the immune mechanism complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_11
+  - text: childbirth
+    code: childbirth
+    next: t_O99_12
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_13
+- id: q_O99_21
+  type: question
+  question: 'Select the specific type of obesity complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_210
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_213
+  - text: childbirth
+    code: childbirth
+    next: t_O99_214
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_215
+- id: q_O99_28
+  type: question
+  question: 'Select the specific type of other endocrine, nutritional and metabolic diseases complicating pregnancy, childbirth
+    and the puerperium:'
+  answers:
+  - text: Endocrine, nutritional and metabolic diseases complicating pregnancy, unspecified trimester
+    code: endocrine_nutritional_and_meta
+    next: t_O99_280
+  - text: Endocrine, nutritional and metabolic diseases complicating pregnancy, first trimester
+    code: endocrine_nutritional_and_meta_2
+    next: t_O99_281
+  - text: Endocrine, nutritional and metabolic diseases complicating pregnancy, second trimester
+    code: endocrine_nutritional_and_meta_3
+    next: t_O99_282
+  - text: Endocrine, nutritional and metabolic diseases complicating pregnancy, third trimester
+    code: endocrine_nutritional_and_meta_4
+    next: t_O99_283
+  - text: Endocrine, nutritional and metabolic diseases complicating childbirth
+    code: endocrine_nutritional_and_meta_5
+    next: t_O99_284
+  - text: Endocrine, nutritional and metabolic diseases complicating the puerperium
+    code: endocrine_nutritional_and_meta_6
+    next: t_O99_285
+- id: q_O99_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Obesity complicating pregnancy, childbirth, and the puerperium
+    code: obesity_complicating_pregnancy
+    next: q_O99_21
+  - text: Other endocrine, nutritional and metabolic diseases complicating pregnancy, childbirth and the puerperium
+    code: other_endocrine_nutritional_an
+    next: q_O99_28
+- id: q_O99_31
+  type: question
+  question: 'Select the specific type of alcohol use complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_310
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_311
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_312
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_313
+  - text: childbirth
+    code: childbirth
+    next: t_O99_314
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_315
+- id: q_O99_32
+  type: question
+  question: 'Select the specific type of drug use complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_320
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_321
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_322
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_323
+  - text: childbirth
+    code: childbirth
+    next: t_O99_324
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_325
+- id: q_O99_33
+  type: question
+  question: 'Select the specific type of tobacco use disorder complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: Smoking (tobacco) complicating pregnancy, unspecified trimester
+    code: smoking_tobacco_complicating_p
+    next: t_O99_330
+  - text: Smoking (tobacco) complicating pregnancy, first trimester
+    code: smoking_tobacco_complicating_p_2
+    next: t_O99_331
+  - text: Smoking (tobacco) complicating pregnancy, second trimester
+    code: smoking_tobacco_complicating_p_3
+    next: t_O99_332
+  - text: Smoking (tobacco) complicating pregnancy, third trimester
+    code: smoking_tobacco_complicating_p_4
+    next: t_O99_333
+  - text: Smoking (tobacco) complicating childbirth
+    code: smoking_tobacco_complicating_c
+    next: t_O99_334
+  - text: Smoking (tobacco) complicating the puerperium
+    code: smoking_tobacco_complicating_t
+    next: t_O99_335
+- id: q_O99_34
+  type: question
+  question: 'Select the specific type of other mental disorders complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_340
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_341
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_342
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_343
+  - text: childbirth
+    code: childbirth
+    next: t_O99_344
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_345
+- id: q_O99_35
+  type: question
+  question: 'Select the specific type of diseases of the nervous system complicating pregnancy, childbirth, and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_350
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_351
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_352
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_353
+  - text: childbirth
+    code: childbirth
+    next: t_O99_354
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_355
+- id: q_O99_3
+  type: question
+  question: 'Select the specific type of mental disorders and diseases of the nervous system complicating pregnancy, childbirth
+    and the puerperium:'
+  answers:
+  - text: Alcohol use complicating pregnancy, childbirth, and the puerperium
+    code: alcohol_use_complicating_pregn
+    next: q_O99_31
+  - text: Drug use complicating pregnancy, childbirth, and the puerperium
+    code: drug_use_complicating_pregnanc
+    next: q_O99_32
+  - text: Tobacco use disorder complicating pregnancy, childbirth, and the puerperium
+    code: tobacco_use_disorder_complicat
+    next: q_O99_33
+  - text: Other mental disorders complicating pregnancy, childbirth, and the puerperium
+    code: other_mental_disorders_complic
+    next: q_O99_34
+  - text: Diseases of the nervous system complicating pregnancy, childbirth, and the puerperium
+    code: diseases_of_the_nervous_system
+    next: q_O99_35
+- id: q_O99_41
+  type: question
+  question: 'Select the specific type of diseases of the circulatory system complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_411
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_412
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_413
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_419
+- id: q_O99_4
+  type: question
+  question: 'Select the specific type of diseases of the circulatory system complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_41
+  - text: childbirth
+    code: childbirth
+    next: t_O99_42
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_43
+- id: q_O99_51
+  type: question
+  question: 'Select the specific type of diseases of the respiratory system complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_511
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_512
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_513
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_519
+- id: q_O99_5
+  type: question
+  question: 'Select the specific type of diseases of the respiratory system complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_51
+  - text: childbirth
+    code: childbirth
+    next: t_O99_52
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_53
+- id: q_O99_61
+  type: question
+  question: 'Select the specific type of diseases of the digestive system complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_611
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_612
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_613
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_619
+- id: q_O99_6
+  type: question
+  question: 'Select the specific type of diseases of the digestive system complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_61
+  - text: childbirth
+    code: childbirth
+    next: t_O99_62
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_63
+- id: q_O99_71
+  type: question
+  question: 'Select the specific type of diseases of the skin and subcutaneous tissue complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_711
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_712
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_713
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_719
+- id: q_O99_7
+  type: question
+  question: 'Select the specific type of diseases of the skin and subcutaneous tissue complicating pregnancy, childbirth and
+    the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O99_71
+  - text: childbirth
+    code: childbirth
+    next: t_O99_72
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_73
+- id: q_O99_81
+  type: question
+  question: 'Select the specific type of abnormal glucose complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: t_O99_810
+  - text: childbirth
+    code: childbirth
+    next: t_O99_814
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_815
+- id: q_O99_82
+  type: question
+  question: 'Select the specific type of streptococcus b carrier state complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: t_O99_820
+  - text: childbirth
+    code: childbirth
+    next: t_O99_824
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_825
+- id: q_O99_83
+  type: question
+  question: 'Select the specific type of other infection carrier state complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: t_O99_830
+  - text: childbirth
+    code: childbirth
+    next: t_O99_834
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_835
+- id: q_O99_84
+  type: question
+  question: 'Select the specific type of bariatric surgery status complicating pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O99_840
+  - text: first trimester
+    code: first_trimester
+    next: t_O99_841
+  - text: second trimester
+    code: second_trimester
+    next: t_O99_842
+  - text: third trimester
+    code: third_trimester
+    next: t_O99_843
+  - text: childbirth
+    code: childbirth
+    next: t_O99_844
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O99_845
+- id: q_O99_89
+  type: question
+  question: 'Select the specific type of other specified diseases and conditions complicating pregnancy, childbirth and the
+    puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: t_O99_891
+  - text: childbirth
+    code: childbirth
+    next: t_O99_892
+  - text: puerperium
+    code: puerperium
+    next: t_O99_893
+- id: q_O99_8
+  type: question
+  question: 'Select the specific type of other specified diseases and conditions complicating pregnancy, childbirth and the
+    puerperium:'
+  answers:
+  - text: Abnormal glucose complicating pregnancy, childbirth and the puerperium
+    code: abnormal_glucose_complicating_
+    next: q_O99_81
+  - text: Streptococcus B carrier state complicating pregnancy, childbirth and the puerperium
+    code: streptococcus_b_carrier_state_
+    next: q_O99_82
+  - text: infection carrier state complicating pregnancy, childbirth and the puerperium
+    code: infection_carrier_state_compli
+    next: q_O99_83
+  - text: Bariatric surgery status complicating pregnancy, childbirth and the puerperium
+    code: bariatric_surgery_status_compl
+    next: q_O99_84
+  - text: Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium
+    code: other_specified_diseases_and_c
+    next: q_O99_89
+- id: t_O99_011
+  type: terminal
+  code: O99.011
+  description: Anemia complicating pregnancy, first trimester
+- id: t_O99_012
+  type: terminal
+  code: O99.012
+  description: Anemia complicating pregnancy, second trimester
+- id: t_O99_013
+  type: terminal
+  code: O99.013
+  description: Anemia complicating pregnancy, third trimester
+- id: t_O99_019
+  type: terminal
+  code: O99.019
+  description: Anemia complicating pregnancy, unspecified trimester
+- id: t_O99_02
+  type: terminal
+  code: O99.02
+  description: Anemia complicating childbirth
+- id: t_O99_03
+  type: terminal
+  code: O99.03
+  description: Anemia complicating the puerperium
+- id: t_O99_111
+  type: terminal
+  code: O99.111
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    pregnancy, first trimester
+- id: t_O99_112
+  type: terminal
+  code: O99.112
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    pregnancy, second trimester
+- id: t_O99_113
+  type: terminal
+  code: O99.113
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    pregnancy, third trimester
+- id: t_O99_119
+  type: terminal
+  code: O99.119
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    pregnancy, unspecified trimester
+- id: t_O99_12
+  type: terminal
+  code: O99.12
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    childbirth
+- id: t_O99_13
+  type: terminal
+  code: O99.13
+  description: Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating
+    the puerperium
+- id: t_O99_210
+  type: terminal
+  code: O99.210
+  description: Obesity complicating pregnancy, unspecified trimester
+- id: t_O99_211
+  type: terminal
+  code: O99.211
+  description: Obesity complicating pregnancy, first trimester
+- id: t_O99_212
+  type: terminal
+  code: O99.212
+  description: Obesity complicating pregnancy, second trimester
+- id: t_O99_213
+  type: terminal
+  code: O99.213
+  description: Obesity complicating pregnancy, third trimester
+- id: t_O99_214
+  type: terminal
+  code: O99.214
+  description: Obesity complicating childbirth
+- id: t_O99_215
+  type: terminal
+  code: O99.215
+  description: Obesity complicating the puerperium
+- id: t_O99_280
+  type: terminal
+  code: O99.280
+  description: Endocrine, nutritional and metabolic diseases complicating pregnancy, unspecified trimester
+- id: t_O99_281
+  type: terminal
+  code: O99.281
+  description: Endocrine, nutritional and metabolic diseases complicating pregnancy, first trimester
+- id: t_O99_282
+  type: terminal
+  code: O99.282
+  description: Endocrine, nutritional and metabolic diseases complicating pregnancy, second trimester
+- id: t_O99_283
+  type: terminal
+  code: O99.283
+  description: Endocrine, nutritional and metabolic diseases complicating pregnancy, third trimester
+- id: t_O99_284
+  type: terminal
+  code: O99.284
+  description: Endocrine, nutritional and metabolic diseases complicating childbirth
+- id: t_O99_285
+  type: terminal
+  code: O99.285
+  description: Endocrine, nutritional and metabolic diseases complicating the puerperium
+- id: t_O99_310
+  type: terminal
+  code: O99.310
+  description: Alcohol use complicating pregnancy, unspecified trimester
+- id: t_O99_311
+  type: terminal
+  code: O99.311
+  description: Alcohol use complicating pregnancy, first trimester
+- id: t_O99_312
+  type: terminal
+  code: O99.312
+  description: Alcohol use complicating pregnancy, second trimester
+- id: t_O99_313
+  type: terminal
+  code: O99.313
+  description: Alcohol use complicating pregnancy, third trimester
+- id: t_O99_314
+  type: terminal
+  code: O99.314
+  description: Alcohol use complicating childbirth
+- id: t_O99_315
+  type: terminal
+  code: O99.315
+  description: Alcohol use complicating the puerperium
+- id: t_O99_320
+  type: terminal
+  code: O99.320
+  description: Drug use complicating pregnancy, unspecified trimester
+- id: t_O99_321
+  type: terminal
+  code: O99.321
+  description: Drug use complicating pregnancy, first trimester
+- id: t_O99_322
+  type: terminal
+  code: O99.322
+  description: Drug use complicating pregnancy, second trimester
+- id: t_O99_323
+  type: terminal
+  code: O99.323
+  description: Drug use complicating pregnancy, third trimester
+- id: t_O99_324
+  type: terminal
+  code: O99.324
+  description: Drug use complicating childbirth
+- id: t_O99_325
+  type: terminal
+  code: O99.325
+  description: Drug use complicating the puerperium
+- id: t_O99_330
+  type: terminal
+  code: O99.330
+  description: Smoking (tobacco) complicating pregnancy, unspecified trimester
+- id: t_O99_331
+  type: terminal
+  code: O99.331
+  description: Smoking (tobacco) complicating pregnancy, first trimester
+- id: t_O99_332
+  type: terminal
+  code: O99.332
+  description: Smoking (tobacco) complicating pregnancy, second trimester
+- id: t_O99_333
+  type: terminal
+  code: O99.333
+  description: Smoking (tobacco) complicating pregnancy, third trimester
+- id: t_O99_334
+  type: terminal
+  code: O99.334
+  description: Smoking (tobacco) complicating childbirth
+- id: t_O99_335
+  type: terminal
+  code: O99.335
+  description: Smoking (tobacco) complicating the puerperium
+- id: t_O99_340
+  type: terminal
+  code: O99.340
+  description: Other mental disorders complicating pregnancy, unspecified trimester
+- id: t_O99_341
+  type: terminal
+  code: O99.341
+  description: Other mental disorders complicating pregnancy, first trimester
+- id: t_O99_342
+  type: terminal
+  code: O99.342
+  description: Other mental disorders complicating pregnancy, second trimester
+- id: t_O99_343
+  type: terminal
+  code: O99.343
+  description: Other mental disorders complicating pregnancy, third trimester
+- id: t_O99_344
+  type: terminal
+  code: O99.344
+  description: Other mental disorders complicating childbirth
+- id: t_O99_345
+  type: terminal
+  code: O99.345
+  description: Other mental disorders complicating the puerperium
+- id: t_O99_350
+  type: terminal
+  code: O99.350
+  description: Diseases of the nervous system complicating pregnancy, unspecified trimester
+- id: t_O99_351
+  type: terminal
+  code: O99.351
+  description: Diseases of the nervous system complicating pregnancy, first trimester
+- id: t_O99_352
+  type: terminal
+  code: O99.352
+  description: Diseases of the nervous system complicating pregnancy, second trimester
+- id: t_O99_353
+  type: terminal
+  code: O99.353
+  description: Diseases of the nervous system complicating pregnancy, third trimester
+- id: t_O99_354
+  type: terminal
+  code: O99.354
+  description: Diseases of the nervous system complicating childbirth
+- id: t_O99_355
+  type: terminal
+  code: O99.355
+  description: Diseases of the nervous system complicating the puerperium
+- id: t_O99_411
+  type: terminal
+  code: O99.411
+  description: Diseases of the circulatory system complicating pregnancy, first trimester
+- id: t_O99_412
+  type: terminal
+  code: O99.412
+  description: Diseases of the circulatory system complicating pregnancy, second trimester
+- id: t_O99_413
+  type: terminal
+  code: O99.413
+  description: Diseases of the circulatory system complicating pregnancy, third trimester
+- id: t_O99_419
+  type: terminal
+  code: O99.419
+  description: Diseases of the circulatory system complicating pregnancy, unspecified trimester
+- id: t_O99_42
+  type: terminal
+  code: O99.42
+  description: Diseases of the circulatory system complicating childbirth
+- id: t_O99_43
+  type: terminal
+  code: O99.43
+  description: Diseases of the circulatory system complicating the puerperium
+- id: t_O99_511
+  type: terminal
+  code: O99.511
+  description: Diseases of the respiratory system complicating pregnancy, first trimester
+- id: t_O99_512
+  type: terminal
+  code: O99.512
+  description: Diseases of the respiratory system complicating pregnancy, second trimester
+- id: t_O99_513
+  type: terminal
+  code: O99.513
+  description: Diseases of the respiratory system complicating pregnancy, third trimester
+- id: t_O99_519
+  type: terminal
+  code: O99.519
+  description: Diseases of the respiratory system complicating pregnancy, unspecified trimester
+- id: t_O99_52
+  type: terminal
+  code: O99.52
+  description: Diseases of the respiratory system complicating childbirth
+- id: t_O99_53
+  type: terminal
+  code: O99.53
+  description: Diseases of the respiratory system complicating the puerperium
+- id: t_O99_611
+  type: terminal
+  code: O99.611
+  description: Diseases of the digestive system complicating pregnancy, first trimester
+- id: t_O99_612
+  type: terminal
+  code: O99.612
+  description: Diseases of the digestive system complicating pregnancy, second trimester
+- id: t_O99_613
+  type: terminal
+  code: O99.613
+  description: Diseases of the digestive system complicating pregnancy, third trimester
+- id: t_O99_619
+  type: terminal
+  code: O99.619
+  description: Diseases of the digestive system complicating pregnancy, unspecified trimester
+- id: t_O99_62
+  type: terminal
+  code: O99.62
+  description: Diseases of the digestive system complicating childbirth
+- id: t_O99_63
+  type: terminal
+  code: O99.63
+  description: Diseases of the digestive system complicating the puerperium
+- id: t_O99_711
+  type: terminal
+  code: O99.711
+  description: Diseases of the skin and subcutaneous tissue complicating pregnancy, first trimester
+- id: t_O99_712
+  type: terminal
+  code: O99.712
+  description: Diseases of the skin and subcutaneous tissue complicating pregnancy, second trimester
+- id: t_O99_713
+  type: terminal
+  code: O99.713
+  description: Diseases of the skin and subcutaneous tissue complicating pregnancy, third trimester
+- id: t_O99_719
+  type: terminal
+  code: O99.719
+  description: Diseases of the skin and subcutaneous tissue complicating pregnancy, unspecified trimester
+- id: t_O99_72
+  type: terminal
+  code: O99.72
+  description: Diseases of the skin and subcutaneous tissue complicating childbirth
+- id: t_O99_73
+  type: terminal
+  code: O99.73
+  description: Diseases of the skin and subcutaneous tissue complicating the puerperium
+- id: t_O99_810
+  type: terminal
+  code: O99.810
+  description: Abnormal glucose complicating pregnancy
+- id: t_O99_814
+  type: terminal
+  code: O99.814
+  description: Abnormal glucose complicating childbirth
+- id: t_O99_815
+  type: terminal
+  code: O99.815
+  description: Abnormal glucose complicating the puerperium
+- id: t_O99_820
+  type: terminal
+  code: O99.820
+  description: Streptococcus B carrier state complicating pregnancy
+- id: t_O99_824
+  type: terminal
+  code: O99.824
+  description: Streptococcus B carrier state complicating childbirth
+- id: t_O99_825
+  type: terminal
+  code: O99.825
+  description: Streptococcus B carrier state complicating the puerperium
+- id: t_O99_830
+  type: terminal
+  code: O99.830
+  description: Other infection carrier state complicating pregnancy
+- id: t_O99_834
+  type: terminal
+  code: O99.834
+  description: Other infection carrier state complicating childbirth
+- id: t_O99_835
+  type: terminal
+  code: O99.835
+  description: Other infection carrier state complicating the puerperium
+- id: t_O99_840
+  type: terminal
+  code: O99.840
+  description: Bariatric surgery status complicating pregnancy, unspecified trimester
+- id: t_O99_841
+  type: terminal
+  code: O99.841
+  description: Bariatric surgery status complicating pregnancy, first trimester
+- id: t_O99_842
+  type: terminal
+  code: O99.842
+  description: Bariatric surgery status complicating pregnancy, second trimester
+- id: t_O99_843
+  type: terminal
+  code: O99.843
+  description: Bariatric surgery status complicating pregnancy, third trimester
+- id: t_O99_844
+  type: terminal
+  code: O99.844
+  description: Bariatric surgery status complicating childbirth
+- id: t_O99_845
+  type: terminal
+  code: O99.845
+  description: Bariatric surgery status complicating the puerperium
+- id: t_O99_891
+  type: terminal
+  code: O99.891
+  description: Other specified diseases and conditions complicating pregnancy
+- id: t_O99_892
+  type: terminal
+  code: O99.892
+  description: Other specified diseases and conditions complicating childbirth
+- id: t_O99_893
+  type: terminal
+  code: O99.893
+  description: Other specified diseases and conditions complicating puerperium

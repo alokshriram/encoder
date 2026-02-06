@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q75
+  title: Other congenital malformations of skull and face bones
+  description: Guided coding for other congenital malformations of skull and face bones
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q75
+nodes:
+- id: q_Q75
+  type: question
+  question: 'Select the specific type of other congenital malformations of skull and face bones:'
+  answers:
+  - text: Craniosynostosis
+    code: craniosynostosis
+    next: q_Q75_0
+  - text: Craniofacial dysostosis
+    code: craniofacial_dysostosis
+    next: t_Q75_1
+  - text: Hypertelorism
+    code: hypertelorism
+    next: t_Q75_2
+  - text: Macrocephaly
+    code: macrocephaly
+    next: t_Q75_3
+  - text: Mandibulofacial dysostosis
+    code: mandibulofacial_dysostosis
+    next: t_Q75_4
+  - text: Oculomandibular dysostosis
+    code: oculomandibular_dysostosis
+    next: t_Q75_5
+  - text: specified congenital malformations of skull and face bones
+    code: specified_congenital_malformat
+    next: t_Q75_8
+  - text: Congenital malformation of skull and face bones, unspecified
+    code: congenital_malformation_of_sku
+    next: t_Q75_9
+- id: q_Q75_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: type, unilateral
+    code: type_unilateral
+    next: t_Q75_001
+  - text: type, bilateral
+    code: type_bilateral
+    next: t_Q75_002
+  - text: Craniosynostosis, unspecified
+    code: craniosynostosis_unspecified
+    next: t_Q75_009
+- id: q_Q75_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_Q75_021
+  - text: bilateral
+    code: bilateral
+    next: t_Q75_022
+  - text: unspecified
+    code: unspecified
+    next: t_Q75_029
+- id: q_Q75_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_Q75_041
+  - text: bilateral
+    code: bilateral
+    next: t_Q75_042
+  - text: unspecified
+    code: unspecified
+    next: t_Q75_049
+- id: q_Q75_05
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cloverleaf skull
+    code: cloverleaf_skull
+    next: t_Q75_051
+  - text: Pansynostosis
+    code: pansynostosis
+    next: t_Q75_052
+  - text: Other multi-suture craniosynostosis
+    code: other_multi_suture_craniosynos
+    next: t_Q75_058
+- id: q_Q75_0
+  type: question
+  question: 'Select the specific type of craniosynostosis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_Q75_00
+  - text: Sagittal craniosynostosis
+    code: sagittal_craniosynostosis
+    next: t_Q75_01
+  - text: Coronal craniosynostosis
+    code: coronal_craniosynostosis
+    next: q_Q75_02
+  - text: Metopic craniosynostosis
+    code: metopic_craniosynostosis
+    next: t_Q75_03
+  - text: Lambdoid craniosynostosis
+    code: lambdoid_craniosynostosis
+    next: q_Q75_04
+  - text: Multi-suture craniosynostosis
+    code: multi_suture_craniosynostosis
+    next: q_Q75_05
+  - text: Other single-suture craniosynostosis
+    code: other_single_suture_craniosyno
+    next: t_Q75_08
+- id: t_Q75_001
+  type: terminal
+  code: Q75.001
+  description: Craniosynostosis, unspecified type, unilateral
+- id: t_Q75_002
+  type: terminal
+  code: Q75.002
+  description: Craniosynostosis, unspecified type, bilateral
+- id: t_Q75_009
+  type: terminal
+  code: Q75.009
+  description: Craniosynostosis, unspecified
+- id: t_Q75_01
+  type: terminal
+  code: Q75.01
+  description: Sagittal craniosynostosis
+- id: t_Q75_021
+  type: terminal
+  code: Q75.021
+  description: Coronal craniosynostosis, unilateral
+- id: t_Q75_022
+  type: terminal
+  code: Q75.022
+  description: Coronal craniosynostosis, bilateral
+- id: t_Q75_029
+  type: terminal
+  code: Q75.029
+  description: Coronal craniosynostosis, unspecified
+- id: t_Q75_03
+  type: terminal
+  code: Q75.03
+  description: Metopic craniosynostosis
+- id: t_Q75_041
+  type: terminal
+  code: Q75.041
+  description: Lambdoid craniosynostosis, unilateral
+- id: t_Q75_042
+  type: terminal
+  code: Q75.042
+  description: Lambdoid craniosynostosis, bilateral
+- id: t_Q75_049
+  type: terminal
+  code: Q75.049
+  description: Lambdoid craniosynostosis, unspecified
+- id: t_Q75_051
+  type: terminal
+  code: Q75.051
+  description: Cloverleaf skull
+- id: t_Q75_052
+  type: terminal
+  code: Q75.052
+  description: Pansynostosis
+- id: t_Q75_058
+  type: terminal
+  code: Q75.058
+  description: Other multi-suture craniosynostosis
+- id: t_Q75_08
+  type: terminal
+  code: Q75.08
+  description: Other single-suture craniosynostosis
+- id: t_Q75_1
+  type: terminal
+  code: Q75.1
+  description: Craniofacial dysostosis
+- id: t_Q75_2
+  type: terminal
+  code: Q75.2
+  description: Hypertelorism
+- id: t_Q75_3
+  type: terminal
+  code: Q75.3
+  description: Macrocephaly
+- id: t_Q75_4
+  type: terminal
+  code: Q75.4
+  description: Mandibulofacial dysostosis
+- id: t_Q75_5
+  type: terminal
+  code: Q75.5
+  description: Oculomandibular dysostosis
+- id: t_Q75_8
+  type: terminal
+  code: Q75.8
+  description: Other specified congenital malformations of skull and face bones
+- id: t_Q75_9
+  type: terminal
+  code: Q75.9
+  description: Congenital malformation of skull and face bones, unspecified

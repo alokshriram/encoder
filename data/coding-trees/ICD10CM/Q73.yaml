@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q73
+  title: Reduction defects of unspecified limb
+  description: Guided coding for reduction defects of unspecified limb
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q73
+nodes:
+- id: q_Q73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital absence of unspecified limb(s)
+    code: congenital_absence_of_unspecif
+    next: t_Q73_0
+  - text: Phocomelia, unspecified limb(s)
+    code: phocomelia_unspecified_limb_s
+    next: t_Q73_1
+  - text: Other reduction defects of unspecified limb(s)
+    code: other_reduction_defects_of_uns
+    next: t_Q73_8
+- id: t_Q73_0
+  type: terminal
+  code: Q73.0
+  description: Congenital absence of unspecified limb(s)
+- id: t_Q73_1
+  type: terminal
+  code: Q73.1
+  description: Phocomelia, unspecified limb(s)
+- id: t_Q73_8
+  type: terminal
+  code: Q73.8
+  description: Other reduction defects of unspecified limb(s)

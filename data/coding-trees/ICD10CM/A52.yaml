@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A52
+  title: Late syphilis
+  description: Guided coding for late syphilis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A52
+nodes:
+- id: q_A52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cardiovascular and cerebrovascular syphilis
+    code: cardiovascular_and_cerebrovasc
+    next: q_A52_0
+  - text: Symptomatic neurosyphilis
+    code: symptomatic_neurosyphilis
+    next: q_A52_1
+  - text: Asymptomatic neurosyphilis
+    code: asymptomatic_neurosyphilis
+    next: t_A52_2
+  - text: Neurosyphilis, unspecified
+    code: neurosyphilis_unspecified
+    next: t_A52_3
+  - text: Other symptomatic late syphilis
+    code: other_symptomatic_late_syphili
+    next: q_A52_7
+  - text: latent
+    code: latent
+    next: t_A52_8
+  - text: unspecified
+    code: unspecified
+    next: t_A52_9
+- id: q_A52_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: syphilis, unspecified
+    code: syphilis_unspecified
+    next: t_A52_00
+  - text: Syphilitic aneurysm of aorta
+    code: syphilitic_aneurysm_of_aorta
+    next: t_A52_01
+  - text: Syphilitic aortitis
+    code: syphilitic_aortitis
+    next: t_A52_02
+  - text: Syphilitic endocarditis
+    code: syphilitic_endocarditis
+    next: t_A52_03
+  - text: Syphilitic cerebral arteritis
+    code: syphilitic_cerebral_arteritis
+    next: t_A52_04
+  - text: Other cerebrovascular syphilis
+    code: other_cerebrovascular_syphilis
+    next: t_A52_05
+  - text: Other syphilitic heart involvement
+    code: other_syphilitic_heart_involve
+    next: t_A52_06
+  - text: Other cardiovascular syphilis
+    code: other_cardiovascular_syphilis
+    next: t_A52_09
+- id: q_A52_1
+  type: question
+  question: 'Select the specific type of symptomatic neurosyphilis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A52_10
+  - text: Tabes dorsalis
+    code: tabes_dorsalis
+    next: t_A52_11
+  - text: Other cerebrospinal syphilis
+    code: other_cerebrospinal_syphilis
+    next: t_A52_12
+  - text: Late syphilitic meningitis
+    code: late_syphilitic_meningitis
+    next: t_A52_13
+  - text: Late syphilitic encephalitis
+    code: late_syphilitic_encephalitis
+    next: t_A52_14
+  - text: Late syphilitic neuropathy
+    code: late_syphilitic_neuropathy
+    next: t_A52_15
+  - text: Charcot's arthropathy (tabetic)
+    code: charcot_s_arthropathy_tabetic
+    next: t_A52_16
+  - text: General paresis
+    code: general_paresis
+    next: t_A52_17
+  - text: Other symptomatic neurosyphilis
+    code: other_symptomatic_neurosyphili
+    next: t_A52_19
+- id: q_A52_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Late syphilitic oculopathy
+    code: late_syphilitic_oculopathy
+    next: t_A52_71
+  - text: Syphilis of lung and bronchus
+    code: syphilis_of_lung_and_bronchus
+    next: t_A52_72
+  - text: Symptomatic late syphilis of other respiratory organs
+    code: symptomatic_late_syphilis_of_o
+    next: t_A52_73
+  - text: Syphilis of liver and other viscera
+    code: syphilis_of_liver_and_other_vi
+    next: t_A52_74
+  - text: Syphilis of kidney and ureter
+    code: syphilis_of_kidney_and_ureter
+    next: t_A52_75
+  - text: genitourinary symptomatic late syphilis
+    code: genitourinary_symptomatic_late
+    next: t_A52_76
+  - text: Syphilis of bone and joint
+    code: syphilis_of_bone_and_joint
+    next: t_A52_77
+  - text: Syphilis of other musculoskeletal tissue
+    code: syphilis_of_other_musculoskele
+    next: t_A52_78
+  - text: Other symptomatic late syphilis
+    code: other_symptomatic_late_syphili
+    next: t_A52_79
+- id: t_A52_00
+  type: terminal
+  code: A52.00
+  description: Cardiovascular syphilis, unspecified
+- id: t_A52_01
+  type: terminal
+  code: A52.01
+  description: Syphilitic aneurysm of aorta
+- id: t_A52_02
+  type: terminal
+  code: A52.02
+  description: Syphilitic aortitis
+- id: t_A52_03
+  type: terminal
+  code: A52.03
+  description: Syphilitic endocarditis
+- id: t_A52_04
+  type: terminal
+  code: A52.04
+  description: Syphilitic cerebral arteritis
+- id: t_A52_05
+  type: terminal
+  code: A52.05
+  description: Other cerebrovascular syphilis
+- id: t_A52_06
+  type: terminal
+  code: A52.06
+  description: Other syphilitic heart involvement
+- id: t_A52_09
+  type: terminal
+  code: A52.09
+  description: Other cardiovascular syphilis
+- id: t_A52_10
+  type: terminal
+  code: A52.10
+  description: Symptomatic neurosyphilis, unspecified
+- id: t_A52_11
+  type: terminal
+  code: A52.11
+  description: Tabes dorsalis
+- id: t_A52_12
+  type: terminal
+  code: A52.12
+  description: Other cerebrospinal syphilis
+- id: t_A52_13
+  type: terminal
+  code: A52.13
+  description: Late syphilitic meningitis
+- id: t_A52_14
+  type: terminal
+  code: A52.14
+  description: Late syphilitic encephalitis
+- id: t_A52_15
+  type: terminal
+  code: A52.15
+  description: Late syphilitic neuropathy
+- id: t_A52_16
+  type: terminal
+  code: A52.16
+  description: Charcot's arthropathy (tabetic)
+- id: t_A52_17
+  type: terminal
+  code: A52.17
+  description: General paresis
+- id: t_A52_19
+  type: terminal
+  code: A52.19
+  description: Other symptomatic neurosyphilis
+- id: t_A52_2
+  type: terminal
+  code: A52.2
+  description: Asymptomatic neurosyphilis
+- id: t_A52_3
+  type: terminal
+  code: A52.3
+  description: Neurosyphilis, unspecified
+- id: t_A52_71
+  type: terminal
+  code: A52.71
+  description: Late syphilitic oculopathy
+- id: t_A52_72
+  type: terminal
+  code: A52.72
+  description: Syphilis of lung and bronchus
+- id: t_A52_73
+  type: terminal
+  code: A52.73
+  description: Symptomatic late syphilis of other respiratory organs
+- id: t_A52_74
+  type: terminal
+  code: A52.74
+  description: Syphilis of liver and other viscera
+- id: t_A52_75
+  type: terminal
+  code: A52.75
+  description: Syphilis of kidney and ureter
+- id: t_A52_76
+  type: terminal
+  code: A52.76
+  description: Other genitourinary symptomatic late syphilis
+- id: t_A52_77
+  type: terminal
+  code: A52.77
+  description: Syphilis of bone and joint
+- id: t_A52_78
+  type: terminal
+  code: A52.78
+  description: Syphilis of other musculoskeletal tissue
+- id: t_A52_79
+  type: terminal
+  code: A52.79
+  description: Other symptomatic late syphilis
+- id: t_A52_8
+  type: terminal
+  code: A52.8
+  description: Late syphilis, latent
+- id: t_A52_9
+  type: terminal
+  code: A52.9
+  description: Late syphilis, unspecified

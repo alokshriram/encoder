@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B02
+  title: Zoster [herpes zoster]
+  description: Guided coding for zoster [herpes zoster]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B02
+nodes:
+- id: q_B02
+  type: question
+  question: 'Select the specific type of zoster [herpes zoster]:'
+  answers:
+  - text: encephalitis
+    code: encephalitis
+    next: t_B02_0
+  - text: meningitis
+    code: meningitis
+    next: t_B02_1
+  - text: with other nervous system involvement
+    code: with_other_nervous_system_invo
+    next: q_B02_2
+  - text: ocular disease
+    code: ocular_disease
+    next: q_B02_3
+  - text: Disseminated zoster
+    code: disseminated_zoster
+    next: t_B02_7
+  - text: with other complications
+    code: with_other_complications
+    next: t_B02_8
+  - text: without complications
+    code: without_complications
+    next: t_B02_9
+- id: q_B02_2
+  type: question
+  question: 'Select the specific type of zoster with other nervous system involvement:'
+  answers:
+  - text: Postherpetic geniculate ganglionitis
+    code: postherpetic_geniculate_gangli
+    next: t_B02_21
+  - text: Postherpetic trigeminal neuralgia
+    code: postherpetic_trigeminal_neural
+    next: t_B02_22
+  - text: Postherpetic polyneuropathy
+    code: postherpetic_polyneuropathy
+    next: t_B02_23
+  - text: Postherpetic myelitis
+    code: postherpetic_myelitis
+    next: t_B02_24
+  - text: Other postherpetic nervous system involvement
+    code: other_postherpetic_nervous_sys
+    next: t_B02_29
+- id: q_B02_3
+  type: question
+  question: 'Select the specific type of zoster ocular disease:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B02_30
+  - text: conjunctivitis
+    code: conjunctivitis
+    next: t_B02_31
+  - text: iridocyclitis
+    code: iridocyclitis
+    next: t_B02_32
+  - text: keratitis
+    code: keratitis
+    next: t_B02_33
+  - text: scleritis
+    code: scleritis
+    next: t_B02_34
+  - text: Other herpes zoster eye disease
+    code: other_herpes_zoster_eye_diseas
+    next: t_B02_39
+- id: t_B02_0
+  type: terminal
+  code: B02.0
+  description: Zoster encephalitis
+- id: t_B02_1
+  type: terminal
+  code: B02.1
+  description: Zoster meningitis
+- id: t_B02_21
+  type: terminal
+  code: B02.21
+  description: Postherpetic geniculate ganglionitis
+- id: t_B02_22
+  type: terminal
+  code: B02.22
+  description: Postherpetic trigeminal neuralgia
+- id: t_B02_23
+  type: terminal
+  code: B02.23
+  description: Postherpetic polyneuropathy
+- id: t_B02_24
+  type: terminal
+  code: B02.24
+  description: Postherpetic myelitis
+- id: t_B02_29
+  type: terminal
+  code: B02.29
+  description: Other postherpetic nervous system involvement
+- id: t_B02_30
+  type: terminal
+  code: B02.30
+  description: Zoster ocular disease, unspecified
+- id: t_B02_31
+  type: terminal
+  code: B02.31
+  description: Zoster conjunctivitis
+- id: t_B02_32
+  type: terminal
+  code: B02.32
+  description: Zoster iridocyclitis
+- id: t_B02_33
+  type: terminal
+  code: B02.33
+  description: Zoster keratitis
+- id: t_B02_34
+  type: terminal
+  code: B02.34
+  description: Zoster scleritis
+- id: t_B02_39
+  type: terminal
+  code: B02.39
+  description: Other herpes zoster eye disease
+- id: t_B02_7
+  type: terminal
+  code: B02.7
+  description: Disseminated zoster
+- id: t_B02_8
+  type: terminal
+  code: B02.8
+  description: Zoster with other complications
+- id: t_B02_9
+  type: terminal
+  code: B02.9
+  description: Zoster without complications

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D36
+  title: Benign neoplasm of other and unspecified sites
+  description: Guided coding for benign neoplasm of other and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D36
+nodes:
+- id: q_D36
+  type: question
+  question: 'Select the specific type of benign neoplasm of other and unspecified sites:'
+  answers:
+  - text: lymph nodes
+    code: lymph_nodes
+    next: t_D36_0
+  - text: peripheral nerves and autonomic nervous system
+    code: peripheral_nerves_and_autonomi
+    next: q_D36_1
+  - text: specified sites
+    code: specified_sites
+    next: t_D36_7
+  - text: neoplasm, unspecified site
+    code: neoplasm_unspecified_site
+    next: t_D36_9
+- id: q_D36_1
+  type: question
+  question: 'Select the specific type of benign neoplasm of peripheral nerves and autonomic nervous system:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_D36_10
+  - text: of face, head, and neck
+    code: of_face_head_and_neck
+    next: t_D36_11
+  - text: upper limb, including shoulder
+    code: upper_limb_including_shoulder
+    next: t_D36_12
+  - text: of lower limb, including hip
+    code: of_lower_limb_including_hip
+    next: t_D36_13
+  - text: of thorax
+    code: of_thorax
+    next: t_D36_14
+  - text: of abdomen
+    code: of_abdomen
+    next: t_D36_15
+  - text: of pelvis
+    code: of_pelvis
+    next: t_D36_16
+  - text: of trunk, unspecified
+    code: of_trunk_unspecified
+    next: t_D36_17
+- id: t_D36_0
+  type: terminal
+  code: D36.0
+  description: Benign neoplasm of lymph nodes
+- id: t_D36_10
+  type: terminal
+  code: D36.10
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system, unspecified
+- id: t_D36_11
+  type: terminal
+  code: D36.11
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of face, head, and neck
+- id: t_D36_12
+  type: terminal
+  code: D36.12
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system, upper limb, including shoulder
+- id: t_D36_13
+  type: terminal
+  code: D36.13
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of lower limb, including hip
+- id: t_D36_14
+  type: terminal
+  code: D36.14
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of thorax
+- id: t_D36_15
+  type: terminal
+  code: D36.15
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of abdomen
+- id: t_D36_16
+  type: terminal
+  code: D36.16
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of pelvis
+- id: t_D36_17
+  type: terminal
+  code: D36.17
+  description: Benign neoplasm of peripheral nerves and autonomic nervous system of trunk, unspecified
+- id: t_D36_7
+  type: terminal
+  code: D36.7
+  description: Benign neoplasm of other specified sites
+- id: t_D36_9
+  type: terminal
+  code: D36.9
+  description: Benign neoplasm, unspecified site

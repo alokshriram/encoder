@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O02
+  title: Other abnormal products of conception
+  description: Guided coding for other abnormal products of conception
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O02
+nodes:
+- id: q_O02
+  type: question
+  question: 'Select the specific type of other abnormal products of conception:'
+  answers:
+  - text: Blighted ovum and nonhydatidiform mole
+    code: blighted_ovum_and_nonhydatidif
+    next: t_O02_0
+  - text: Missed abortion
+    code: missed_abortion
+    next: t_O02_1
+  - text: specified abnormal products of conception
+    code: specified_abnormal_products_of
+    next: q_O02_8
+  - text: Abnormal product of conception, unspecified
+    code: abnormal_product_of_conception
+    next: t_O02_9
+- id: q_O02_8
+  type: question
+  question: 'Select the specific type of other specified abnormal products of conception:'
+  answers:
+  - text: Inappropriate change in quantitative human chorionic gonadotropin (hCG) in early pregnancy
+    code: inappropriate_change_in_quanti
+    next: t_O02_81
+  - text: abnormal products of conception
+    code: abnormal_products_of_conceptio
+    next: t_O02_89
+- id: t_O02_0
+  type: terminal
+  code: O02.0
+  description: Blighted ovum and nonhydatidiform mole
+- id: t_O02_1
+  type: terminal
+  code: O02.1
+  description: Missed abortion
+- id: t_O02_81
+  type: terminal
+  code: O02.81
+  description: Inappropriate change in quantitative human chorionic gonadotropin (hCG) in early pregnancy
+- id: t_O02_89
+  type: terminal
+  code: O02.89
+  description: Other abnormal products of conception
+- id: t_O02_9
+  type: terminal
+  code: O02.9
+  description: Abnormal product of conception, unspecified

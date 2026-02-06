@@ -1,0 +1,278 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V45
+  title: Car occupant injured in collision with railway train or railway vehicle
+  description: Guided coding for car occupant injured in collision with railway train or railway vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V45
+nodes:
+- id: q_V45
+  type: question
+  question: 'Select the specific type of car occupant injured in collision with railway train or railway vehicle:'
+  answers:
+  - text: driver injured in collision with railway train or railway vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V45_0
+  - text: passenger injured in collision with railway train or railway vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V45_1
+  - text: Person on outside of car injured in collision with railway train or railway vehicle in nontraffic accident
+    code: person_on_outside_of_car_injur
+    next: q_V45_2
+  - text: Unspecified car occupant injured in collision with railway train or railway vehicle in nontraffic accident
+    code: unspecified_car_occupant_injur
+    next: q_V45_3
+  - text: Person boarding or alighting a car injured in collision with railway train or railway vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V45_4
+  - text: driver injured in collision with railway train or railway vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V45_5
+  - text: passenger injured in collision with railway train or railway vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V45_6
+  - text: Person on outside of car injured in collision with railway train or railway vehicle in traffic accident
+    code: person_on_outside_of_car_injur_2
+    next: q_V45_7
+  - text: Unspecified car occupant injured in collision with railway train or railway vehicle in traffic accident
+    code: unspecified_car_occupant_injur_2
+    next: q_V45_9
+- id: q_V45_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_0XXS
+- id: q_V45_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_1XXS
+- id: q_V45_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_2XXS
+- id: q_V45_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_3XXS
+- id: q_V45_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_4XXS
+- id: q_V45_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_5XXS
+- id: q_V45_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_6XXS
+- id: q_V45_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_7XXS
+- id: q_V45_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V45_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V45_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V45_9XXS
+- id: t_V45_0XXA
+  type: terminal
+  code: V45.0XXA
+  description: Car driver injured in collision with railway train or railway vehicle in nontraffic accident, initial encounter
+- id: t_V45_0XXD
+  type: terminal
+  code: V45.0XXD
+  description: Car driver injured in collision with railway train or railway vehicle in nontraffic accident, subsequent encounter
+- id: t_V45_0XXS
+  type: terminal
+  code: V45.0XXS
+  description: Car driver injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V45_1XXA
+  type: terminal
+  code: V45.1XXA
+  description: Car passenger injured in collision with railway train or railway vehicle in nontraffic accident, initial encounter
+- id: t_V45_1XXD
+  type: terminal
+  code: V45.1XXD
+  description: Car passenger injured in collision with railway train or railway vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V45_1XXS
+  type: terminal
+  code: V45.1XXS
+  description: Car passenger injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V45_2XXA
+  type: terminal
+  code: V45.2XXA
+  description: Person on outside of car injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V45_2XXD
+  type: terminal
+  code: V45.2XXD
+  description: Person on outside of car injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V45_2XXS
+  type: terminal
+  code: V45.2XXS
+  description: Person on outside of car injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V45_3XXA
+  type: terminal
+  code: V45.3XXA
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V45_3XXD
+  type: terminal
+  code: V45.3XXD
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V45_3XXS
+  type: terminal
+  code: V45.3XXS
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V45_4XXA
+  type: terminal
+  code: V45.4XXA
+  description: Person boarding or alighting a car injured in collision with railway train or railway vehicle, initial encounter
+- id: t_V45_4XXD
+  type: terminal
+  code: V45.4XXD
+  description: Person boarding or alighting a car injured in collision with railway train or railway vehicle, subsequent encounter
+- id: t_V45_4XXS
+  type: terminal
+  code: V45.4XXS
+  description: Person boarding or alighting a car injured in collision with railway train or railway vehicle, sequela
+- id: t_V45_5XXA
+  type: terminal
+  code: V45.5XXA
+  description: Car driver injured in collision with railway train or railway vehicle in traffic accident, initial encounter
+- id: t_V45_5XXD
+  type: terminal
+  code: V45.5XXD
+  description: Car driver injured in collision with railway train or railway vehicle in traffic accident, subsequent encounter
+- id: t_V45_5XXS
+  type: terminal
+  code: V45.5XXS
+  description: Car driver injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V45_6XXA
+  type: terminal
+  code: V45.6XXA
+  description: Car passenger injured in collision with railway train or railway vehicle in traffic accident, initial encounter
+- id: t_V45_6XXD
+  type: terminal
+  code: V45.6XXD
+  description: Car passenger injured in collision with railway train or railway vehicle in traffic accident, subsequent encounter
+- id: t_V45_6XXS
+  type: terminal
+  code: V45.6XXS
+  description: Car passenger injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V45_7XXA
+  type: terminal
+  code: V45.7XXA
+  description: Person on outside of car injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V45_7XXD
+  type: terminal
+  code: V45.7XXD
+  description: Person on outside of car injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V45_7XXS
+  type: terminal
+  code: V45.7XXS
+  description: Person on outside of car injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V45_9XXA
+  type: terminal
+  code: V45.9XXA
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V45_9XXD
+  type: terminal
+  code: V45.9XXD
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V45_9XXS
+  type: terminal
+  code: V45.9XXS
+  description: Unspecified car occupant injured in collision with railway train or railway vehicle in traffic accident, sequela

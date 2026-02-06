@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G50
+  title: Disorders of trigeminal nerve
+  description: Guided coding for disorders of trigeminal nerve
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G50
+nodes:
+- id: q_G50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Trigeminal neuralgia
+    code: trigeminal_neuralgia
+    next: t_G50_0
+  - text: Atypical facial pain
+    code: atypical_facial_pain
+    next: t_G50_1
+  - text: Other disorders of trigeminal nerve
+    code: other_disorders_of_trigeminal_
+    next: t_G50_8
+  - text: Disorder of trigeminal nerve, unspecified
+    code: disorder_of_trigeminal_nerve_u
+    next: t_G50_9
+- id: t_G50_0
+  type: terminal
+  code: G50.0
+  description: Trigeminal neuralgia
+- id: t_G50_1
+  type: terminal
+  code: G50.1
+  description: Atypical facial pain
+- id: t_G50_8
+  type: terminal
+  code: G50.8
+  description: Other disorders of trigeminal nerve
+- id: t_G50_9
+  type: terminal
+  code: G50.9
+  description: Disorder of trigeminal nerve, unspecified

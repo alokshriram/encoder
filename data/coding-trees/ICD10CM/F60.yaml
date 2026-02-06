@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F60
+  title: Specific personality disorders
+  description: Guided coding for specific personality disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F60
+nodes:
+- id: q_F60
+  type: question
+  question: 'Select the specific type of specific personality disorders:'
+  answers:
+  - text: Paranoid personality disorder
+    code: paranoid_personality_disorder
+    next: t_F60_0
+  - text: Schizoid personality disorder
+    code: schizoid_personality_disorder
+    next: t_F60_1
+  - text: Antisocial personality disorder
+    code: antisocial_personality_disorde
+    next: t_F60_2
+  - text: Borderline personality disorder
+    code: borderline_personality_disorde
+    next: t_F60_3
+  - text: Histrionic personality disorder
+    code: histrionic_personality_disorde
+    next: t_F60_4
+  - text: Obsessive-compulsive personality disorder
+    code: obsessive_compulsive_personali
+    next: t_F60_5
+  - text: Avoidant personality disorder
+    code: avoidant_personality_disorder
+    next: t_F60_6
+  - text: Dependent personality disorder
+    code: dependent_personality_disorder
+    next: t_F60_7
+  - text: Other specific personality disorders
+    code: other_specific_personality_dis
+    next: q_F60_8
+  - text: Personality disorder, unspecified
+    code: personality_disorder_unspecifi
+    next: t_F60_9
+- id: q_F60_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Narcissistic personality disorder
+    code: narcissistic_personality_disor
+    next: t_F60_81
+  - text: Other specific personality disorders
+    code: other_specific_personality_dis
+    next: t_F60_89
+- id: t_F60_0
+  type: terminal
+  code: F60.0
+  description: Paranoid personality disorder
+- id: t_F60_1
+  type: terminal
+  code: F60.1
+  description: Schizoid personality disorder
+- id: t_F60_2
+  type: terminal
+  code: F60.2
+  description: Antisocial personality disorder
+- id: t_F60_3
+  type: terminal
+  code: F60.3
+  description: Borderline personality disorder
+- id: t_F60_4
+  type: terminal
+  code: F60.4
+  description: Histrionic personality disorder
+- id: t_F60_5
+  type: terminal
+  code: F60.5
+  description: Obsessive-compulsive personality disorder
+- id: t_F60_6
+  type: terminal
+  code: F60.6
+  description: Avoidant personality disorder
+- id: t_F60_7
+  type: terminal
+  code: F60.7
+  description: Dependent personality disorder
+- id: t_F60_81
+  type: terminal
+  code: F60.81
+  description: Narcissistic personality disorder
+- id: t_F60_89
+  type: terminal
+  code: F60.89
+  description: Other specific personality disorders
+- id: t_F60_9
+  type: terminal
+  code: F60.9
+  description: Personality disorder, unspecified

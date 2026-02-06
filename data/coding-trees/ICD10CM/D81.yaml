@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D81
+  title: Combined immunodeficiencies
+  description: Guided coding for combined immunodeficiencies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D81
+nodes:
+- id: q_D81
+  type: question
+  question: 'Select the specific type of combined immunodeficiencies:'
+  answers:
+  - text: Severe combined immunodeficiency [SCID] with reticular dysgenesis
+    code: severe_combined_immunodeficien
+    next: t_D81_0
+  - text: Severe combined immunodeficiency [SCID] with low T- and B-cell numbers
+    code: severe_combined_immunodeficien_2
+    next: t_D81_1
+  - text: Severe combined immunodeficiency [SCID] with low or normal B-cell numbers
+    code: severe_combined_immunodeficien_3
+    next: t_D81_2
+  - text: Adenosine deaminase [ADA] deficiency
+    code: adenosine_deaminase_ada_defici
+    next: q_D81_3
+  - text: Nezelof's syndrome
+    code: nezelof_s_syndrome
+    next: t_D81_4
+  - text: Purine nucleoside phosphorylase [PNP] deficiency
+    code: purine_nucleoside_phosphorylas
+    next: t_D81_5
+  - text: Major histocompatibility complex class I deficiency
+    code: major_histocompatibility_compl
+    next: t_D81_6
+  - text: Major histocompatibility complex class II deficiency
+    code: major_histocompatibility_compl_2
+    next: t_D81_7
+  - text: Other combined immunodeficiencies
+    code: other_combined_immunodeficienc
+    next: q_D81_8
+  - text: immunodeficiency, unspecified
+    code: immunodeficiency_unspecified
+    next: t_D81_9
+- id: q_D81_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: deficiency, unspecified
+    code: deficiency_unspecified
+    next: t_D81_30
+  - text: Severe combined immunodeficiency due to adenosine deaminase deficiency
+    code: severe_combined_immunodeficien
+    next: t_D81_31
+  - text: 2 deficiency
+    code: 2_deficiency
+    next: t_D81_32
+  - text: Other adenosine deaminase deficiency
+    code: other_adenosine_deaminase_defi
+    next: t_D81_39
+- id: q_D81_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Biotinidase deficiency
+    code: biotinidase_deficiency
+    next: t_D81_810
+  - text: Other biotin-dependent carboxylase deficiency
+    code: other_biotin_dependent_carboxy
+    next: t_D81_818
+  - text: unspecified
+    code: unspecified
+    next: t_D81_819
+- id: q_D81_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Biotin-dependent carboxylase deficiency
+    code: biotin_dependent_carboxylase_d
+    next: q_D81_81
+  - text: Activated Phosphoinositide 3-kinase Delta Syndrome [APDS]
+    code: activated_phosphoinositide_3_k
+    next: t_D81_82
+  - text: Other combined immunodeficiencies
+    code: other_combined_immunodeficienc
+    next: t_D81_89
+- id: t_D81_0
+  type: terminal
+  code: D81.0
+  description: Severe combined immunodeficiency [SCID] with reticular dysgenesis
+- id: t_D81_1
+  type: terminal
+  code: D81.1
+  description: Severe combined immunodeficiency [SCID] with low T- and B-cell numbers
+- id: t_D81_2
+  type: terminal
+  code: D81.2
+  description: Severe combined immunodeficiency [SCID] with low or normal B-cell numbers
+- id: t_D81_30
+  type: terminal
+  code: D81.30
+  description: Adenosine deaminase deficiency, unspecified
+- id: t_D81_31
+  type: terminal
+  code: D81.31
+  description: Severe combined immunodeficiency due to adenosine deaminase deficiency
+- id: t_D81_32
+  type: terminal
+  code: D81.32
+  description: Adenosine deaminase 2 deficiency
+- id: t_D81_39
+  type: terminal
+  code: D81.39
+  description: Other adenosine deaminase deficiency
+- id: t_D81_4
+  type: terminal
+  code: D81.4
+  description: Nezelof's syndrome
+- id: t_D81_5
+  type: terminal
+  code: D81.5
+  description: Purine nucleoside phosphorylase [PNP] deficiency
+- id: t_D81_6
+  type: terminal
+  code: D81.6
+  description: Major histocompatibility complex class I deficiency
+- id: t_D81_7
+  type: terminal
+  code: D81.7
+  description: Major histocompatibility complex class II deficiency
+- id: t_D81_810
+  type: terminal
+  code: D81.810
+  description: Biotinidase deficiency
+- id: t_D81_818
+  type: terminal
+  code: D81.818
+  description: Other biotin-dependent carboxylase deficiency
+- id: t_D81_819
+  type: terminal
+  code: D81.819
+  description: Biotin-dependent carboxylase deficiency, unspecified
+- id: t_D81_82
+  type: terminal
+  code: D81.82
+  description: Activated Phosphoinositide 3-kinase Delta Syndrome [APDS]
+- id: t_D81_89
+  type: terminal
+  code: D81.89
+  description: Other combined immunodeficiencies
+- id: t_D81_9
+  type: terminal
+  code: D81.9
+  description: Combined immunodeficiency, unspecified

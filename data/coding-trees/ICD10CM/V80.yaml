@@ -1,0 +1,1019 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V80
+  title: Animal-rider or occupant of animal-drawn vehicle injured in transport accident
+  description: Guided coding for animal-rider or occupant of animal-drawn vehicle injured in transport accident
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V80
+nodes:
+- id: q_V80
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in transport accident:'
+  answers:
+  - text: animal drawn vehicle injured by fall from or being thrown from animal or animal-drawn vehicle in noncollision accident
+    code: animal_drawn_vehicle_injured_b
+    next: q_V80_0
+  - text: collision with pedestrian or animal
+    code: collision_with_pedestrian_or_a
+    next: q_V80_1
+  - text: collision with pedal cycle
+    code: collision_with_pedal_cycle
+    next: q_V80_2
+  - text: collision with two- or three-wheeled motor vehicle
+    code: collision_with_two_or_three_wh
+    next: q_V80_3
+  - text: collision with car, pick-up truck, van, heavy transport vehicle or bus
+    code: collision_with_car_pick_up_tru
+    next: q_V80_4
+  - text: collision with other specified motor vehicle
+    code: collision_with_other_specified
+    next: q_V80_5
+  - text: collision with railway train or railway vehicle
+    code: collision_with_railway_train_o
+    next: q_V80_6
+  - text: collision with other nonmotor vehicles
+    code: collision_with_other_nonmotor_
+    next: q_V80_7
+  - text: collision with fixed or stationary object
+    code: collision_with_fixed_or_statio
+    next: q_V80_8
+  - text: other and unspecified transport accidents
+    code: other_and_unspecified_transpor
+    next: q_V80_9
+- id: q_V80_010
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_010A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_010D
+  - text: sequela
+    code: sequela
+    next: t_V80_010S
+- id: q_V80_018
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_018A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_018D
+  - text: sequela
+    code: sequela
+    next: t_V80_018S
+- id: q_V80_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: horse in noncollision accident
+    code: horse_in_noncollision_accident
+    next: q_V80_010
+  - text: other animal in noncollision accident
+    code: other_animal_in_noncollision_a
+    next: q_V80_018
+- id: q_V80_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_02XD
+  - text: sequela
+    code: sequela
+    next: t_V80_02XS
+- id: q_V80_0
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal drawn vehicle injured by fall from or being thrown
+    from animal or animal-drawn vehicle in noncollision accident:'
+  answers:
+  - text: injured by fall from or being thrown from animal in noncollision accident
+    code: injured_by_fall_from_or_being_
+    next: q_V80_01
+  - text: Occupant of animal-drawn vehicle injured by fall from or being thrown from animal-drawn vehicle in noncollision
+      accident
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_02
+- id: q_V80_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_11XD
+  - text: sequela
+    code: sequela
+    next: t_V80_11XS
+- id: q_V80_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_12XD
+  - text: sequela
+    code: sequela
+    next: t_V80_12XS
+- id: q_V80_1
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with pedestrian
+    or animal:'
+  answers:
+  - text: injured in collision with pedestrian or animal
+    code: injured_in_collision_with_pede
+    next: q_V80_11
+  - text: Occupant of animal-drawn vehicle injured in collision with pedestrian or animal
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_12
+- id: q_V80_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_21XD
+  - text: sequela
+    code: sequela
+    next: t_V80_21XS
+- id: q_V80_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_22XD
+  - text: sequela
+    code: sequela
+    next: t_V80_22XS
+- id: q_V80_2
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with pedal
+    cycle:'
+  answers:
+  - text: injured in collision with pedal cycle
+    code: injured_in_collision_with_peda
+    next: q_V80_21
+  - text: Occupant of animal-drawn vehicle injured in collision with pedal cycle
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_22
+- id: q_V80_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_31XD
+  - text: sequela
+    code: sequela
+    next: t_V80_31XS
+- id: q_V80_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_32XD
+  - text: sequela
+    code: sequela
+    next: t_V80_32XS
+- id: q_V80_3
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with two- or
+    three-wheeled motor vehicle:'
+  answers:
+  - text: injured in collision with two- or three-wheeled motor vehicle
+    code: injured_in_collision_with_two_
+    next: q_V80_31
+  - text: Occupant of animal-drawn vehicle injured in collision with two- or three-wheeled motor vehicle
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_32
+- id: q_V80_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_41XD
+  - text: sequela
+    code: sequela
+    next: t_V80_41XS
+- id: q_V80_42
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_42XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_42XD
+  - text: sequela
+    code: sequela
+    next: t_V80_42XS
+- id: q_V80_4
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with car, pick-up
+    truck, van, heavy transport vehicle or bus:'
+  answers:
+  - text: injured in collision with car, pick-up truck, van, heavy transport vehicle or bus
+    code: injured_in_collision_with_car_
+    next: q_V80_41
+  - text: Occupant of animal-drawn vehicle injured in collision with car, pick-up truck, van, heavy transport vehicle or bus
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_42
+- id: q_V80_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_51XD
+  - text: sequela
+    code: sequela
+    next: t_V80_51XS
+- id: q_V80_52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_52XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_52XD
+  - text: sequela
+    code: sequela
+    next: t_V80_52XS
+- id: q_V80_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injured in collision with other specified motor vehicle
+    code: injured_in_collision_with_othe
+    next: q_V80_51
+  - text: Occupant of animal-drawn vehicle injured in collision with other specified motor vehicle
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_52
+- id: q_V80_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_61XD
+  - text: sequela
+    code: sequela
+    next: t_V80_61XS
+- id: q_V80_62
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_62XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_62XD
+  - text: sequela
+    code: sequela
+    next: t_V80_62XS
+- id: q_V80_6
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with railway
+    train or railway vehicle:'
+  answers:
+  - text: injured in collision with railway train or railway vehicle
+    code: injured_in_collision_with_rail
+    next: q_V80_61
+  - text: Occupant of animal-drawn vehicle injured in collision with railway train or railway vehicle
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_62
+- id: q_V80_710
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_710A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_710D
+  - text: sequela
+    code: sequela
+    next: t_V80_710S
+- id: q_V80_711
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_711A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_711D
+  - text: sequela
+    code: sequela
+    next: t_V80_711S
+- id: q_V80_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injured in collision with other animal being ridden
+    code: injured_in_collision_with_othe
+    next: q_V80_710
+  - text: Occupant of animal-drawn vehicle injured in collision with animal being ridden
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_711
+- id: q_V80_720
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_720A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_720D
+  - text: sequela
+    code: sequela
+    next: t_V80_720S
+- id: q_V80_721
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_721A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_721D
+  - text: sequela
+    code: sequela
+    next: t_V80_721S
+- id: q_V80_72
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injured in collision with animal-drawn vehicle
+    code: injured_in_collision_with_anim
+    next: q_V80_720
+  - text: Occupant of animal-drawn vehicle injured in collision with other animal-drawn vehicle
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_721
+- id: q_V80_730
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_730A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_730D
+  - text: sequela
+    code: sequela
+    next: t_V80_730S
+- id: q_V80_731
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_731A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_731D
+  - text: sequela
+    code: sequela
+    next: t_V80_731S
+- id: q_V80_73
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with streetcar:'
+  answers:
+  - text: injured in collision with streetcar
+    code: injured_in_collision_with_stre
+    next: q_V80_730
+  - text: Occupant of animal-drawn vehicle injured in collision with streetcar
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_731
+- id: q_V80_790
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_790A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_790D
+  - text: sequela
+    code: sequela
+    next: t_V80_790S
+- id: q_V80_791
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_791A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_791D
+  - text: sequela
+    code: sequela
+    next: t_V80_791S
+- id: q_V80_79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injured in collision with other nonmotor vehicles
+    code: injured_in_collision_with_othe
+    next: q_V80_790
+  - text: Occupant of animal-drawn vehicle injured in collision with other nonmotor vehicles
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_791
+- id: q_V80_7
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with other
+    nonmotor vehicles:'
+  answers:
+  - text: animal being ridden
+    code: animal_being_ridden
+    next: q_V80_71
+  - text: animal-drawn vehicle
+    code: animal_drawn_vehicle
+    next: q_V80_72
+  - text: streetcar
+    code: streetcar
+    next: q_V80_73
+  - text: Animal-rider or occupant of animal-drawn vehicle injured in collision with other nonmotor vehicles
+    code: animal_rider_or_occupant_of_an
+    next: q_V80_79
+- id: q_V80_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_81XD
+  - text: sequela
+    code: sequela
+    next: t_V80_81XS
+- id: q_V80_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_82XD
+  - text: sequela
+    code: sequela
+    next: t_V80_82XS
+- id: q_V80_8
+  type: question
+  question: 'Select the specific type of animal-rider or occupant of animal-drawn vehicle injured in collision with fixed
+    or stationary object:'
+  answers:
+  - text: injured in collision with fixed or stationary object
+    code: injured_in_collision_with_fixe
+    next: q_V80_81
+  - text: Occupant of animal-drawn vehicle injured in collision with fixed or stationary object
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_82
+- id: q_V80_910
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_910A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_910D
+  - text: sequela
+    code: sequela
+    next: t_V80_910S
+- id: q_V80_918
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_918A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_918D
+  - text: sequela
+    code: sequela
+    next: t_V80_918S
+- id: q_V80_919
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_919A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_919D
+  - text: sequela
+    code: sequela
+    next: t_V80_919S
+- id: q_V80_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: transport accident with military vehicle
+    code: transport_accident_with_milita
+    next: q_V80_910
+  - text: transport accident
+    code: transport_accident
+    next: q_V80_918
+  - text: unspecified transport accident
+    code: unspecified_transport_accident
+    next: q_V80_919
+- id: q_V80_920
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_920A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_920D
+  - text: sequela
+    code: sequela
+    next: t_V80_920S
+- id: q_V80_928
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_928A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_928D
+  - text: sequela
+    code: sequela
+    next: t_V80_928S
+- id: q_V80_929
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V80_929A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V80_929D
+  - text: sequela
+    code: sequela
+    next: t_V80_929S
+- id: q_V80_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: transport accident with military vehicle
+    code: transport_accident_with_milita
+    next: q_V80_920
+  - text: transport accident
+    code: transport_accident
+    next: q_V80_928
+  - text: unspecified transport accident
+    code: unspecified_transport_accident
+    next: q_V80_929
+- id: q_V80_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: injured in other and unspecified transport accidents
+    code: injured_in_other_and_unspecifi
+    next: q_V80_91
+  - text: Occupant of animal-drawn vehicle injured in other and unspecified transport accidents
+    code: occupant_of_animal_drawn_vehic
+    next: q_V80_92
+- id: t_V80_010A
+  type: terminal
+  code: V80.010A
+  description: Animal-rider injured by fall from or being thrown from horse in noncollision accident, initial encounter
+- id: t_V80_010D
+  type: terminal
+  code: V80.010D
+  description: Animal-rider injured by fall from or being thrown from horse in noncollision accident, subsequent encounter
+- id: t_V80_010S
+  type: terminal
+  code: V80.010S
+  description: Animal-rider injured by fall from or being thrown from horse in noncollision accident, sequela
+- id: t_V80_018A
+  type: terminal
+  code: V80.018A
+  description: Animal-rider injured by fall from or being thrown from other animal in noncollision accident, initial encounter
+- id: t_V80_018D
+  type: terminal
+  code: V80.018D
+  description: Animal-rider injured by fall from or being thrown from other animal in noncollision accident, subsequent encounter
+- id: t_V80_018S
+  type: terminal
+  code: V80.018S
+  description: Animal-rider injured by fall from or being thrown from other animal in noncollision accident, sequela
+- id: t_V80_02XA
+  type: terminal
+  code: V80.02XA
+  description: Occupant of animal-drawn vehicle injured by fall from or being thrown from animal-drawn vehicle in noncollision
+    accident, initial encounter
+- id: t_V80_02XD
+  type: terminal
+  code: V80.02XD
+  description: Occupant of animal-drawn vehicle injured by fall from or being thrown from animal-drawn vehicle in noncollision
+    accident, subsequent encounter
+- id: t_V80_02XS
+  type: terminal
+  code: V80.02XS
+  description: Occupant of animal-drawn vehicle injured by fall from or being thrown from animal-drawn vehicle in noncollision
+    accident, sequela
+- id: t_V80_11XA
+  type: terminal
+  code: V80.11XA
+  description: Animal-rider injured in collision with pedestrian or animal, initial encounter
+- id: t_V80_11XD
+  type: terminal
+  code: V80.11XD
+  description: Animal-rider injured in collision with pedestrian or animal, subsequent encounter
+- id: t_V80_11XS
+  type: terminal
+  code: V80.11XS
+  description: Animal-rider injured in collision with pedestrian or animal, sequela
+- id: t_V80_12XA
+  type: terminal
+  code: V80.12XA
+  description: Occupant of animal-drawn vehicle injured in collision with pedestrian or animal, initial encounter
+- id: t_V80_12XD
+  type: terminal
+  code: V80.12XD
+  description: Occupant of animal-drawn vehicle injured in collision with pedestrian or animal, subsequent encounter
+- id: t_V80_12XS
+  type: terminal
+  code: V80.12XS
+  description: Occupant of animal-drawn vehicle injured in collision with pedestrian or animal, sequela
+- id: t_V80_21XA
+  type: terminal
+  code: V80.21XA
+  description: Animal-rider injured in collision with pedal cycle, initial encounter
+- id: t_V80_21XD
+  type: terminal
+  code: V80.21XD
+  description: Animal-rider injured in collision with pedal cycle, subsequent encounter
+- id: t_V80_21XS
+  type: terminal
+  code: V80.21XS
+  description: Animal-rider injured in collision with pedal cycle, sequela
+- id: t_V80_22XA
+  type: terminal
+  code: V80.22XA
+  description: Occupant of animal-drawn vehicle injured in collision with pedal cycle, initial encounter
+- id: t_V80_22XD
+  type: terminal
+  code: V80.22XD
+  description: Occupant of animal-drawn vehicle injured in collision with pedal cycle, subsequent encounter
+- id: t_V80_22XS
+  type: terminal
+  code: V80.22XS
+  description: Occupant of animal-drawn vehicle injured in collision with pedal cycle, sequela
+- id: t_V80_31XA
+  type: terminal
+  code: V80.31XA
+  description: Animal-rider injured in collision with two- or three-wheeled motor vehicle, initial encounter
+- id: t_V80_31XD
+  type: terminal
+  code: V80.31XD
+  description: Animal-rider injured in collision with two- or three-wheeled motor vehicle, subsequent encounter
+- id: t_V80_31XS
+  type: terminal
+  code: V80.31XS
+  description: Animal-rider injured in collision with two- or three-wheeled motor vehicle, sequela
+- id: t_V80_32XA
+  type: terminal
+  code: V80.32XA
+  description: Occupant of animal-drawn vehicle injured in collision with two- or three-wheeled motor vehicle, initial encounter
+- id: t_V80_32XD
+  type: terminal
+  code: V80.32XD
+  description: Occupant of animal-drawn vehicle injured in collision with two- or three-wheeled motor vehicle, subsequent
+    encounter
+- id: t_V80_32XS
+  type: terminal
+  code: V80.32XS
+  description: Occupant of animal-drawn vehicle injured in collision with two- or three-wheeled motor vehicle, sequela
+- id: t_V80_41XA
+  type: terminal
+  code: V80.41XA
+  description: Animal-rider injured in collision with car, pick-up truck, van, heavy transport vehicle or bus, initial encounter
+- id: t_V80_41XD
+  type: terminal
+  code: V80.41XD
+  description: Animal-rider injured in collision with car, pick-up truck, van, heavy transport vehicle or bus, subsequent
+    encounter
+- id: t_V80_41XS
+  type: terminal
+  code: V80.41XS
+  description: Animal-rider injured in collision with car, pick-up truck, van, heavy transport vehicle or bus, sequela
+- id: t_V80_42XA
+  type: terminal
+  code: V80.42XA
+  description: Occupant of animal-drawn vehicle injured in collision with car, pick-up truck, van, heavy transport vehicle
+    or bus, initial encounter
+- id: t_V80_42XD
+  type: terminal
+  code: V80.42XD
+  description: Occupant of animal-drawn vehicle injured in collision with car, pick-up truck, van, heavy transport vehicle
+    or bus, subsequent encounter
+- id: t_V80_42XS
+  type: terminal
+  code: V80.42XS
+  description: Occupant of animal-drawn vehicle injured in collision with car, pick-up truck, van, heavy transport vehicle
+    or bus, sequela
+- id: t_V80_51XA
+  type: terminal
+  code: V80.51XA
+  description: Animal-rider injured in collision with other specified motor vehicle, initial encounter
+- id: t_V80_51XD
+  type: terminal
+  code: V80.51XD
+  description: Animal-rider injured in collision with other specified motor vehicle, subsequent encounter
+- id: t_V80_51XS
+  type: terminal
+  code: V80.51XS
+  description: Animal-rider injured in collision with other specified motor vehicle, sequela
+- id: t_V80_52XA
+  type: terminal
+  code: V80.52XA
+  description: Occupant of animal-drawn vehicle injured in collision with other specified motor vehicle, initial encounter
+- id: t_V80_52XD
+  type: terminal
+  code: V80.52XD
+  description: Occupant of animal-drawn vehicle injured in collision with other specified motor vehicle, subsequent encounter
+- id: t_V80_52XS
+  type: terminal
+  code: V80.52XS
+  description: Occupant of animal-drawn vehicle injured in collision with other specified motor vehicle, sequela
+- id: t_V80_61XA
+  type: terminal
+  code: V80.61XA
+  description: Animal-rider injured in collision with railway train or railway vehicle, initial encounter
+- id: t_V80_61XD
+  type: terminal
+  code: V80.61XD
+  description: Animal-rider injured in collision with railway train or railway vehicle, subsequent encounter
+- id: t_V80_61XS
+  type: terminal
+  code: V80.61XS
+  description: Animal-rider injured in collision with railway train or railway vehicle, sequela
+- id: t_V80_62XA
+  type: terminal
+  code: V80.62XA
+  description: Occupant of animal-drawn vehicle injured in collision with railway train or railway vehicle, initial encounter
+- id: t_V80_62XD
+  type: terminal
+  code: V80.62XD
+  description: Occupant of animal-drawn vehicle injured in collision with railway train or railway vehicle, subsequent encounter
+- id: t_V80_62XS
+  type: terminal
+  code: V80.62XS
+  description: Occupant of animal-drawn vehicle injured in collision with railway train or railway vehicle, sequela
+- id: t_V80_710A
+  type: terminal
+  code: V80.710A
+  description: Animal-rider injured in collision with other animal being ridden, initial encounter
+- id: t_V80_710D
+  type: terminal
+  code: V80.710D
+  description: Animal-rider injured in collision with other animal being ridden, subsequent encounter
+- id: t_V80_710S
+  type: terminal
+  code: V80.710S
+  description: Animal-rider injured in collision with other animal being ridden, sequela
+- id: t_V80_711A
+  type: terminal
+  code: V80.711A
+  description: Occupant of animal-drawn vehicle injured in collision with animal being ridden, initial encounter
+- id: t_V80_711D
+  type: terminal
+  code: V80.711D
+  description: Occupant of animal-drawn vehicle injured in collision with animal being ridden, subsequent encounter
+- id: t_V80_711S
+  type: terminal
+  code: V80.711S
+  description: Occupant of animal-drawn vehicle injured in collision with animal being ridden, sequela
+- id: t_V80_720A
+  type: terminal
+  code: V80.720A
+  description: Animal-rider injured in collision with animal-drawn vehicle, initial encounter
+- id: t_V80_720D
+  type: terminal
+  code: V80.720D
+  description: Animal-rider injured in collision with animal-drawn vehicle, subsequent encounter
+- id: t_V80_720S
+  type: terminal
+  code: V80.720S
+  description: Animal-rider injured in collision with animal-drawn vehicle, sequela
+- id: t_V80_721A
+  type: terminal
+  code: V80.721A
+  description: Occupant of animal-drawn vehicle injured in collision with other animal-drawn vehicle, initial encounter
+- id: t_V80_721D
+  type: terminal
+  code: V80.721D
+  description: Occupant of animal-drawn vehicle injured in collision with other animal-drawn vehicle, subsequent encounter
+- id: t_V80_721S
+  type: terminal
+  code: V80.721S
+  description: Occupant of animal-drawn vehicle injured in collision with other animal-drawn vehicle, sequela
+- id: t_V80_730A
+  type: terminal
+  code: V80.730A
+  description: Animal-rider injured in collision with streetcar, initial encounter
+- id: t_V80_730D
+  type: terminal
+  code: V80.730D
+  description: Animal-rider injured in collision with streetcar, subsequent encounter
+- id: t_V80_730S
+  type: terminal
+  code: V80.730S
+  description: Animal-rider injured in collision with streetcar, sequela
+- id: t_V80_731A
+  type: terminal
+  code: V80.731A
+  description: Occupant of animal-drawn vehicle injured in collision with streetcar, initial encounter
+- id: t_V80_731D
+  type: terminal
+  code: V80.731D
+  description: Occupant of animal-drawn vehicle injured in collision with streetcar, subsequent encounter
+- id: t_V80_731S
+  type: terminal
+  code: V80.731S
+  description: Occupant of animal-drawn vehicle injured in collision with streetcar, sequela
+- id: t_V80_790A
+  type: terminal
+  code: V80.790A
+  description: Animal-rider injured in collision with other nonmotor vehicles, initial encounter
+- id: t_V80_790D
+  type: terminal
+  code: V80.790D
+  description: Animal-rider injured in collision with other nonmotor vehicles, subsequent encounter
+- id: t_V80_790S
+  type: terminal
+  code: V80.790S
+  description: Animal-rider injured in collision with other nonmotor vehicles, sequela
+- id: t_V80_791A
+  type: terminal
+  code: V80.791A
+  description: Occupant of animal-drawn vehicle injured in collision with other nonmotor vehicles, initial encounter
+- id: t_V80_791D
+  type: terminal
+  code: V80.791D
+  description: Occupant of animal-drawn vehicle injured in collision with other nonmotor vehicles, subsequent encounter
+- id: t_V80_791S
+  type: terminal
+  code: V80.791S
+  description: Occupant of animal-drawn vehicle injured in collision with other nonmotor vehicles, sequela
+- id: t_V80_81XA
+  type: terminal
+  code: V80.81XA
+  description: Animal-rider injured in collision with fixed or stationary object, initial encounter
+- id: t_V80_81XD
+  type: terminal
+  code: V80.81XD
+  description: Animal-rider injured in collision with fixed or stationary object, subsequent encounter
+- id: t_V80_81XS
+  type: terminal
+  code: V80.81XS
+  description: Animal-rider injured in collision with fixed or stationary object, sequela
+- id: t_V80_82XA
+  type: terminal
+  code: V80.82XA
+  description: Occupant of animal-drawn vehicle injured in collision with fixed or stationary object, initial encounter
+- id: t_V80_82XD
+  type: terminal
+  code: V80.82XD
+  description: Occupant of animal-drawn vehicle injured in collision with fixed or stationary object, subsequent encounter
+- id: t_V80_82XS
+  type: terminal
+  code: V80.82XS
+  description: Occupant of animal-drawn vehicle injured in collision with fixed or stationary object, sequela
+- id: t_V80_910A
+  type: terminal
+  code: V80.910A
+  description: Animal-rider injured in transport accident with military vehicle, initial encounter
+- id: t_V80_910D
+  type: terminal
+  code: V80.910D
+  description: Animal-rider injured in transport accident with military vehicle, subsequent encounter
+- id: t_V80_910S
+  type: terminal
+  code: V80.910S
+  description: Animal-rider injured in transport accident with military vehicle, sequela
+- id: t_V80_918A
+  type: terminal
+  code: V80.918A
+  description: Animal-rider injured in other transport accident, initial encounter
+- id: t_V80_918D
+  type: terminal
+  code: V80.918D
+  description: Animal-rider injured in other transport accident, subsequent encounter
+- id: t_V80_918S
+  type: terminal
+  code: V80.918S
+  description: Animal-rider injured in other transport accident, sequela
+- id: t_V80_919A
+  type: terminal
+  code: V80.919A
+  description: Animal-rider injured in unspecified transport accident, initial encounter
+- id: t_V80_919D
+  type: terminal
+  code: V80.919D
+  description: Animal-rider injured in unspecified transport accident, subsequent encounter
+- id: t_V80_919S
+  type: terminal
+  code: V80.919S
+  description: Animal-rider injured in unspecified transport accident, sequela
+- id: t_V80_920A
+  type: terminal
+  code: V80.920A
+  description: Occupant of animal-drawn vehicle injured in transport accident with military vehicle, initial encounter
+- id: t_V80_920D
+  type: terminal
+  code: V80.920D
+  description: Occupant of animal-drawn vehicle injured in transport accident with military vehicle, subsequent encounter
+- id: t_V80_920S
+  type: terminal
+  code: V80.920S
+  description: Occupant of animal-drawn vehicle injured in transport accident with military vehicle, sequela
+- id: t_V80_928A
+  type: terminal
+  code: V80.928A
+  description: Occupant of animal-drawn vehicle injured in other transport accident, initial encounter
+- id: t_V80_928D
+  type: terminal
+  code: V80.928D
+  description: Occupant of animal-drawn vehicle injured in other transport accident, subsequent encounter
+- id: t_V80_928S
+  type: terminal
+  code: V80.928S
+  description: Occupant of animal-drawn vehicle injured in other transport accident, sequela
+- id: t_V80_929A
+  type: terminal
+  code: V80.929A
+  description: Occupant of animal-drawn vehicle injured in unspecified transport accident, initial encounter
+- id: t_V80_929D
+  type: terminal
+  code: V80.929D
+  description: Occupant of animal-drawn vehicle injured in unspecified transport accident, subsequent encounter
+- id: t_V80_929S
+  type: terminal
+  code: V80.929S
+  description: Occupant of animal-drawn vehicle injured in unspecified transport accident, sequela

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X01
+  title: Exposure to uncontrolled fire, not in building or structure
+  description: Guided coding for exposure to uncontrolled fire, not in building or structure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X01
+nodes:
+- id: q_X01
+  type: question
+  question: 'Select the specific type of exposure to uncontrolled fire, not in building or structure:'
+  answers:
+  - text: flames in uncontrolled fire, not in building or structure
+    code: flames_in_uncontrolled_fire_no
+    next: q_X01_0
+  - text: smoke in uncontrolled fire, not in building or structure
+    code: smoke_in_uncontrolled_fire_not
+    next: q_X01_1
+  - text: Fall due to uncontrolled fire, not in building or structure
+    code: fall_due_to_uncontrolled_fire_
+    next: q_X01_3
+  - text: Hit by object due to uncontrolled fire, not in building or structure
+    code: hit_by_object_due_to_uncontrol
+    next: q_X01_4
+  - text: Other exposure to uncontrolled fire, not in building or structure
+    code: other_exposure_to_uncontrolled
+    next: q_X01_8
+- id: q_X01_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X01_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X01_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X01_0XXS
+- id: q_X01_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X01_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X01_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X01_1XXS
+- id: q_X01_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X01_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X01_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X01_3XXS
+- id: q_X01_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X01_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X01_4XXD
+  - text: sequela
+    code: sequela
+    next: t_X01_4XXS
+- id: q_X01_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X01_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X01_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X01_8XXS
+- id: t_X01_0XXA
+  type: terminal
+  code: X01.0XXA
+  description: Exposure to flames in uncontrolled fire, not in building or structure, initial encounter
+- id: t_X01_0XXD
+  type: terminal
+  code: X01.0XXD
+  description: Exposure to flames in uncontrolled fire, not in building or structure, subsequent encounter
+- id: t_X01_0XXS
+  type: terminal
+  code: X01.0XXS
+  description: Exposure to flames in uncontrolled fire, not in building or structure, sequela
+- id: t_X01_1XXA
+  type: terminal
+  code: X01.1XXA
+  description: Exposure to smoke in uncontrolled fire, not in building or structure, initial encounter
+- id: t_X01_1XXD
+  type: terminal
+  code: X01.1XXD
+  description: Exposure to smoke in uncontrolled fire, not in building or structure, subsequent encounter
+- id: t_X01_1XXS
+  type: terminal
+  code: X01.1XXS
+  description: Exposure to smoke in uncontrolled fire, not in building or structure, sequela
+- id: t_X01_3XXA
+  type: terminal
+  code: X01.3XXA
+  description: Fall due to uncontrolled fire, not in building or structure, initial encounter
+- id: t_X01_3XXD
+  type: terminal
+  code: X01.3XXD
+  description: Fall due to uncontrolled fire, not in building or structure, subsequent encounter
+- id: t_X01_3XXS
+  type: terminal
+  code: X01.3XXS
+  description: Fall due to uncontrolled fire, not in building or structure, sequela
+- id: t_X01_4XXA
+  type: terminal
+  code: X01.4XXA
+  description: Hit by object due to uncontrolled fire, not in building or structure, initial encounter
+- id: t_X01_4XXD
+  type: terminal
+  code: X01.4XXD
+  description: Hit by object due to uncontrolled fire, not in building or structure, subsequent encounter
+- id: t_X01_4XXS
+  type: terminal
+  code: X01.4XXS
+  description: Hit by object due to uncontrolled fire, not in building or structure, sequela
+- id: t_X01_8XXA
+  type: terminal
+  code: X01.8XXA
+  description: Other exposure to uncontrolled fire, not in building or structure, initial encounter
+- id: t_X01_8XXD
+  type: terminal
+  code: X01.8XXD
+  description: Other exposure to uncontrolled fire, not in building or structure, subsequent encounter
+- id: t_X01_8XXS
+  type: terminal
+  code: X01.8XXS
+  description: Other exposure to uncontrolled fire, not in building or structure, sequela

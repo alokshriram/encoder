@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I40
+  title: Acute myocarditis
+  description: Guided coding for acute myocarditis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I40
+nodes:
+- id: q_I40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infective myocarditis
+    code: infective_myocarditis
+    next: t_I40_0
+  - text: Isolated myocarditis
+    code: isolated_myocarditis
+    next: t_I40_1
+  - text: Other acute myocarditis
+    code: other_acute_myocarditis
+    next: t_I40_8
+  - text: unspecified
+    code: unspecified
+    next: t_I40_9
+- id: t_I40_0
+  type: terminal
+  code: I40.0
+  description: Infective myocarditis
+- id: t_I40_1
+  type: terminal
+  code: I40.1
+  description: Isolated myocarditis
+- id: t_I40_8
+  type: terminal
+  code: I40.8
+  description: Other acute myocarditis
+- id: t_I40_9
+  type: terminal
+  code: I40.9
+  description: Acute myocarditis, unspecified

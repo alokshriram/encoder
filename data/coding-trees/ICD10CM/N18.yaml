@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N18
+  title: Chronic kidney disease (CKD)
+  description: Guided coding for chronic kidney disease (ckd)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N18
+nodes:
+- id: q_N18
+  type: question
+  question: What is the severity?
+  answers:
+  - text: disease, stage 1
+    code: disease_stage_1
+    next: t_N18_1
+  - text: disease, stage 2 (mild)
+    code: disease_stage_2_mild
+    next: t_N18_2
+  - text: disease, stage 3 (moderate)
+    code: disease_stage_3_moderate
+    next: q_N18_3
+  - text: disease, stage 4 (severe)
+    code: disease_stage_4_severe
+    next: t_N18_4
+  - text: disease, stage 5
+    code: disease_stage_5
+    next: t_N18_5
+  - text: End stage renal disease
+    code: end_stage_renal_disease
+    next: t_N18_6
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_N18_9
+- id: q_N18_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N18_30
+  - text: 3a
+    code: 3a
+    next: t_N18_31
+  - text: 3b
+    code: 3b
+    next: t_N18_32
+- id: t_N18_1
+  type: terminal
+  code: N18.1
+  description: Chronic kidney disease, stage 1
+- id: t_N18_2
+  type: terminal
+  code: N18.2
+  description: Chronic kidney disease, stage 2 (mild)
+- id: t_N18_30
+  type: terminal
+  code: N18.30
+  description: Chronic kidney disease, stage 3 unspecified
+- id: t_N18_31
+  type: terminal
+  code: N18.31
+  description: Chronic kidney disease, stage 3a
+- id: t_N18_32
+  type: terminal
+  code: N18.32
+  description: Chronic kidney disease, stage 3b
+- id: t_N18_4
+  type: terminal
+  code: N18.4
+  description: Chronic kidney disease, stage 4 (severe)
+- id: t_N18_5
+  type: terminal
+  code: N18.5
+  description: Chronic kidney disease, stage 5
+- id: t_N18_6
+  type: terminal
+  code: N18.6
+  description: End stage renal disease
+- id: t_N18_9
+  type: terminal
+  code: N18.9
+  description: Chronic kidney disease, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P56
+  title: Hydrops fetalis due to hemolytic disease
+  description: Guided coding for hydrops fetalis due to hemolytic disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P56
+nodes:
+- id: q_P56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: isoimmunization
+    code: isoimmunization
+    next: t_P56_0
+  - text: other and unspecified hemolytic disease
+    code: other_and_unspecified_hemolyti
+    next: q_P56_9
+- id: q_P56_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified hemolytic disease
+    code: unspecified_hemolytic_disease
+    next: t_P56_90
+  - text: hemolytic disease
+    code: hemolytic_disease
+    next: t_P56_99
+- id: t_P56_0
+  type: terminal
+  code: P56.0
+  description: Hydrops fetalis due to isoimmunization
+- id: t_P56_90
+  type: terminal
+  code: P56.90
+  description: Hydrops fetalis due to unspecified hemolytic disease
+- id: t_P56_99
+  type: terminal
+  code: P56.99
+  description: Hydrops fetalis due to other hemolytic disease

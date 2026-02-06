@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F55
+  title: Abuse of non-psychoactive substances
+  description: Guided coding for abuse of non-psychoactive substances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F55
+nodes:
+- id: q_F55
+  type: question
+  question: 'Select the specific type of abuse of non-psychoactive substances:'
+  answers:
+  - text: antacids
+    code: antacids
+    next: t_F55_0
+  - text: herbal or folk remedies
+    code: herbal_or_folk_remedies
+    next: t_F55_1
+  - text: laxatives
+    code: laxatives
+    next: t_F55_2
+  - text: steroids or hormones
+    code: steroids_or_hormones
+    next: t_F55_3
+  - text: vitamins
+    code: vitamins
+    next: t_F55_4
+  - text: other non-psychoactive substances
+    code: other_non_psychoactive_substan
+    next: t_F55_8
+- id: t_F55_0
+  type: terminal
+  code: F55.0
+  description: Abuse of antacids
+- id: t_F55_1
+  type: terminal
+  code: F55.1
+  description: Abuse of herbal or folk remedies
+- id: t_F55_2
+  type: terminal
+  code: F55.2
+  description: Abuse of laxatives
+- id: t_F55_3
+  type: terminal
+  code: F55.3
+  description: Abuse of steroids or hormones
+- id: t_F55_4
+  type: terminal
+  code: F55.4
+  description: Abuse of vitamins
+- id: t_F55_8
+  type: terminal
+  code: F55.8
+  description: Abuse of other non-psychoactive substances

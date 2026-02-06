@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z98
+  title: Other postprocedural states
+  description: Guided coding for other postprocedural states
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z98
+nodes:
+- id: q_Z98
+  type: question
+  question: 'Select the specific type of other postprocedural states:'
+  answers:
+  - text: Intestinal bypass and anastomosis status
+    code: intestinal_bypass_and_anastomo
+    next: t_Z98_0
+  - text: Arthrodesis status
+    code: arthrodesis_status
+    next: t_Z98_1
+  - text: Presence of cerebrospinal fluid drainage device
+    code: presence_of_cerebrospinal_flui
+    next: t_Z98_2
+  - text: Post therapeutic collapse of lung status
+    code: post_therapeutic_collapse_of_l
+    next: t_Z98_3
+  - text: Cataract extraction status
+    code: cataract_extraction_status
+    next: q_Z98_4
+  - text: Sterilization status
+    code: sterilization_status
+    next: q_Z98_5
+  - text: Angioplasty status
+    code: angioplasty_status
+    next: q_Z98_6
+  - text: specified postprocedural states
+    code: specified_postprocedural_state
+    next: q_Z98_8
+- id: q_Z98_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_Z98_41
+  - text: left eye
+    code: left_eye
+    next: t_Z98_42
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_Z98_49
+- id: q_Z98_5
+  type: question
+  question: 'Select the specific type of sterilization status:'
+  answers:
+  - text: Tubal ligation status
+    code: tubal_ligation_status
+    next: t_Z98_51
+  - text: Vasectomy status
+    code: vasectomy_status
+    next: t_Z98_52
+- id: q_Z98_6
+  type: question
+  question: 'Select the specific type of angioplasty status:'
+  answers:
+  - text: Coronary angioplasty status
+    code: coronary_angioplasty_status
+    next: t_Z98_61
+  - text: Peripheral vascular angioplasty status
+    code: peripheral_vascular_angioplast
+    next: t_Z98_62
+- id: q_Z98_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: sealant status
+    code: sealant_status
+    next: t_Z98_810
+  - text: restoration status
+    code: restoration_status
+    next: t_Z98_811
+  - text: Other dental procedure status
+    code: other_dental_procedure_status
+    next: t_Z98_818
+- id: q_Z98_87
+  type: question
+  question: 'Select the specific type of personal history of in utero procedure:'
+  answers:
+  - text: during pregnancy
+    code: during_pregnancy
+    next: t_Z98_870
+  - text: while a fetus
+    code: while_a_fetus
+    next: t_Z98_871
+- id: q_Z98_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other specified postprocedural states
+    code: other_specified_postprocedural
+    next: t_Z98_890
+  - text: History of uterine scar from previous surgery
+    code: history_of_uterine_scar_from_p
+    next: t_Z98_891
+- id: q_Z98_8
+  type: question
+  question: 'Select the specific type of other specified postprocedural states:'
+  answers:
+  - text: Dental procedure status
+    code: dental_procedure_status
+    next: q_Z98_81
+  - text: Breast implant status
+    code: breast_implant_status
+    next: t_Z98_82
+  - text: Filtering (vitreous) bleb after glaucoma surgery status
+    code: filtering_vitreous_bleb_after_
+    next: t_Z98_83
+  - text: Bariatric surgery status
+    code: bariatric_surgery_status
+    next: t_Z98_84
+  - text: Transplanted organ removal status
+    code: transplanted_organ_removal_sta
+    next: t_Z98_85
+  - text: Personal history of breast implant removal
+    code: personal_history_of_breast_imp
+    next: t_Z98_86
+  - text: Personal history of in utero procedure
+    code: personal_history_of_in_utero_p
+    next: q_Z98_87
+  - text: Other specified postprocedural states
+    code: other_specified_postprocedural
+    next: q_Z98_89
+- id: t_Z98_0
+  type: terminal
+  code: Z98.0
+  description: Intestinal bypass and anastomosis status
+- id: t_Z98_1
+  type: terminal
+  code: Z98.1
+  description: Arthrodesis status
+- id: t_Z98_2
+  type: terminal
+  code: Z98.2
+  description: Presence of cerebrospinal fluid drainage device
+- id: t_Z98_3
+  type: terminal
+  code: Z98.3
+  description: Post therapeutic collapse of lung status
+- id: t_Z98_41
+  type: terminal
+  code: Z98.41
+  description: Cataract extraction status, right eye
+- id: t_Z98_42
+  type: terminal
+  code: Z98.42
+  description: Cataract extraction status, left eye
+- id: t_Z98_49
+  type: terminal
+  code: Z98.49
+  description: Cataract extraction status, unspecified eye
+- id: t_Z98_51
+  type: terminal
+  code: Z98.51
+  description: Tubal ligation status
+- id: t_Z98_52
+  type: terminal
+  code: Z98.52
+  description: Vasectomy status
+- id: t_Z98_61
+  type: terminal
+  code: Z98.61
+  description: Coronary angioplasty status
+- id: t_Z98_62
+  type: terminal
+  code: Z98.62
+  description: Peripheral vascular angioplasty status
+- id: t_Z98_810
+  type: terminal
+  code: Z98.810
+  description: Dental sealant status
+- id: t_Z98_811
+  type: terminal
+  code: Z98.811
+  description: Dental restoration status
+- id: t_Z98_818
+  type: terminal
+  code: Z98.818
+  description: Other dental procedure status
+- id: t_Z98_82
+  type: terminal
+  code: Z98.82
+  description: Breast implant status
+- id: t_Z98_83
+  type: terminal
+  code: Z98.83
+  description: Filtering (vitreous) bleb after glaucoma surgery status
+- id: t_Z98_84
+  type: terminal
+  code: Z98.84
+  description: Bariatric surgery status
+- id: t_Z98_85
+  type: terminal
+  code: Z98.85
+  description: Transplanted organ removal status
+- id: t_Z98_86
+  type: terminal
+  code: Z98.86
+  description: Personal history of breast implant removal
+- id: t_Z98_870
+  type: terminal
+  code: Z98.870
+  description: Personal history of in utero procedure during pregnancy
+- id: t_Z98_871
+  type: terminal
+  code: Z98.871
+  description: Personal history of in utero procedure while a fetus
+- id: t_Z98_890
+  type: terminal
+  code: Z98.890
+  description: Other specified postprocedural states
+- id: t_Z98_891
+  type: terminal
+  code: Z98.891
+  description: History of uterine scar from previous surgery

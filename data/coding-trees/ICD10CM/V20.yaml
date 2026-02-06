@@ -1,0 +1,480 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V20
+  title: Motorcycle rider injured in collision with pedestrian or animal
+  description: Guided coding for motorcycle rider injured in collision with pedestrian or animal
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V20
+nodes:
+- id: q_V20
+  type: question
+  question: 'Select the specific type of motorcycle rider injured in collision with pedestrian or animal:'
+  answers:
+  - text: driver injured in collision with pedestrian or animal in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V20_0
+  - text: passenger injured in collision with pedestrian or animal in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V20_1
+  - text: Unspecified motorcycle rider injured in collision with pedestrian or animal in nontraffic accident
+    code: unspecified_motorcycle_rider_i
+    next: q_V20_2
+  - text: Person boarding or alighting a motorcycle injured in collision with pedestrian or animal
+    code: person_boarding_or_alighting_a
+    next: q_V20_3
+  - text: driver injured in collision with pedestrian or animal in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V20_4
+  - text: passenger injured in collision with pedestrian or animal in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V20_5
+  - text: Unspecified motorcycle rider injured in collision with pedestrian or animal in traffic accident
+    code: unspecified_motorcycle_rider_i_2
+    next: q_V20_9
+- id: q_V20_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_01XD
+  - text: sequela
+    code: sequela
+    next: t_V20_01XS
+- id: q_V20_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_09XD
+  - text: sequela
+    code: sequela
+    next: t_V20_09XS
+- id: q_V20_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in nontraffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V20_01
+  - text: Other motorcycle driver injured in collision with pedestrian or animal in nontraffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V20_09
+- id: q_V20_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_11XD
+  - text: sequela
+    code: sequela
+    next: t_V20_11XS
+- id: q_V20_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_19XD
+  - text: sequela
+    code: sequela
+    next: t_V20_19XS
+- id: q_V20_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in nontraffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V20_11
+  - text: Other motorcycle passenger injured in collision with pedestrian or animal in nontraffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V20_19
+- id: q_V20_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_21XD
+  - text: sequela
+    code: sequela
+    next: t_V20_21XS
+- id: q_V20_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_29XD
+  - text: sequela
+    code: sequela
+    next: t_V20_29XS
+- id: q_V20_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with pedestrian or animal in nontraffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V20_21
+  - text: rider of other motorcycle injured in collision with pedestrian or animal in nontraffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V20_29
+- id: q_V20_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_31XD
+  - text: sequela
+    code: sequela
+    next: t_V20_31XS
+- id: q_V20_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_39XD
+  - text: sequela
+    code: sequela
+    next: t_V20_39XS
+- id: q_V20_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an electric (assisted) bicycle injured in collision with pedestrian or animal
+    code: an_electric_assisted_bicycle_i
+    next: q_V20_31
+  - text: other motorcycle injured in collision with pedestrian or animal
+    code: other_motorcycle_injured_in_co
+    next: q_V20_39
+- id: q_V20_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_41XD
+  - text: sequela
+    code: sequela
+    next: t_V20_41XS
+- id: q_V20_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_49XD
+  - text: sequela
+    code: sequela
+    next: t_V20_49XS
+- id: q_V20_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in traffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V20_41
+  - text: Other motorcycle driver injured in collision with pedestrian or animal in traffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V20_49
+- id: q_V20_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_51XD
+  - text: sequela
+    code: sequela
+    next: t_V20_51XS
+- id: q_V20_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_59XD
+  - text: sequela
+    code: sequela
+    next: t_V20_59XS
+- id: q_V20_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in traffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V20_51
+  - text: Other motorcycle passenger injured in collision with pedestrian or animal in traffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V20_59
+- id: q_V20_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_91XD
+  - text: sequela
+    code: sequela
+    next: t_V20_91XS
+- id: q_V20_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V20_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V20_99XD
+  - text: sequela
+    code: sequela
+    next: t_V20_99XS
+- id: q_V20_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with pedestrian or animal in traffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V20_91
+  - text: rider of other motorcycle injured in collision with pedestrian or animal in traffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V20_99
+- id: t_V20_01XA
+  type: terminal
+  code: V20.01XA
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in nontraffic accident, initial
+    encounter
+- id: t_V20_01XD
+  type: terminal
+  code: V20.01XD
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in nontraffic accident, subsequent
+    encounter
+- id: t_V20_01XS
+  type: terminal
+  code: V20.01XS
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V20_09XA
+  type: terminal
+  code: V20.09XA
+  description: Other motorcycle driver injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V20_09XD
+  type: terminal
+  code: V20.09XD
+  description: Other motorcycle driver injured in collision with pedestrian or animal in nontraffic accident, subsequent encounter
+- id: t_V20_09XS
+  type: terminal
+  code: V20.09XS
+  description: Other motorcycle driver injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V20_11XA
+  type: terminal
+  code: V20.11XA
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in nontraffic accident,
+    initial encounter
+- id: t_V20_11XD
+  type: terminal
+  code: V20.11XD
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in nontraffic accident,
+    subsequent encounter
+- id: t_V20_11XS
+  type: terminal
+  code: V20.11XS
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in nontraffic accident,
+    sequela
+- id: t_V20_19XA
+  type: terminal
+  code: V20.19XA
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V20_19XD
+  type: terminal
+  code: V20.19XD
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in nontraffic accident, subsequent
+    encounter
+- id: t_V20_19XS
+  type: terminal
+  code: V20.19XS
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V20_21XA
+  type: terminal
+  code: V20.21XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in nontraffic
+    accident, initial encounter
+- id: t_V20_21XD
+  type: terminal
+  code: V20.21XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in nontraffic
+    accident, subsequent encounter
+- id: t_V20_21XS
+  type: terminal
+  code: V20.21XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in nontraffic
+    accident, sequela
+- id: t_V20_29XA
+  type: terminal
+  code: V20.29XA
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in nontraffic accident,
+    initial encounter
+- id: t_V20_29XD
+  type: terminal
+  code: V20.29XD
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in nontraffic accident,
+    subsequent encounter
+- id: t_V20_29XS
+  type: terminal
+  code: V20.29XS
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in nontraffic accident,
+    sequela
+- id: t_V20_31XA
+  type: terminal
+  code: V20.31XA
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with pedestrian or animal,
+    initial encounter
+- id: t_V20_31XD
+  type: terminal
+  code: V20.31XD
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with pedestrian or animal,
+    subsequent encounter
+- id: t_V20_31XS
+  type: terminal
+  code: V20.31XS
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with pedestrian or animal,
+    sequela
+- id: t_V20_39XA
+  type: terminal
+  code: V20.39XA
+  description: Person boarding or alighting other motorcycle injured in collision with pedestrian or animal, initial encounter
+- id: t_V20_39XD
+  type: terminal
+  code: V20.39XD
+  description: Person boarding or alighting other motorcycle injured in collision with pedestrian or animal, subsequent encounter
+- id: t_V20_39XS
+  type: terminal
+  code: V20.39XS
+  description: Person boarding or alighting other motorcycle injured in collision with pedestrian or animal, sequela
+- id: t_V20_41XA
+  type: terminal
+  code: V20.41XA
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in traffic accident, initial
+    encounter
+- id: t_V20_41XD
+  type: terminal
+  code: V20.41XD
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in traffic accident, subsequent
+    encounter
+- id: t_V20_41XS
+  type: terminal
+  code: V20.41XS
+  description: Electric (assisted) bicycle driver injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V20_49XA
+  type: terminal
+  code: V20.49XA
+  description: Other motorcycle driver injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V20_49XD
+  type: terminal
+  code: V20.49XD
+  description: Other motorcycle driver injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V20_49XS
+  type: terminal
+  code: V20.49XS
+  description: Other motorcycle driver injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V20_51XA
+  type: terminal
+  code: V20.51XA
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in traffic accident, initial
+    encounter
+- id: t_V20_51XD
+  type: terminal
+  code: V20.51XD
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in traffic accident, subsequent
+    encounter
+- id: t_V20_51XS
+  type: terminal
+  code: V20.51XS
+  description: Electric (assisted) bicycle passenger injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V20_59XA
+  type: terminal
+  code: V20.59XA
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V20_59XD
+  type: terminal
+  code: V20.59XD
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V20_59XS
+  type: terminal
+  code: V20.59XS
+  description: Other motorcycle passenger injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V20_91XA
+  type: terminal
+  code: V20.91XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in traffic accident,
+    initial encounter
+- id: t_V20_91XD
+  type: terminal
+  code: V20.91XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in traffic accident,
+    subsequent encounter
+- id: t_V20_91XS
+  type: terminal
+  code: V20.91XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with pedestrian or animal in traffic accident,
+    sequela
+- id: t_V20_99XA
+  type: terminal
+  code: V20.99XA
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in traffic accident, initial
+    encounter
+- id: t_V20_99XD
+  type: terminal
+  code: V20.99XD
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in traffic accident, subsequent
+    encounter
+- id: t_V20_99XS
+  type: terminal
+  code: V20.99XS
+  description: Unspecified rider of other motorcycle injured in collision with pedestrian or animal in traffic accident, sequela

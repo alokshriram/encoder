@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J96
+  title: Respiratory failure, not elsewhere classified
+  description: Guided coding for respiratory failure, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J96
+nodes:
+- id: q_J96
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute respiratory failure
+    code: acute_respiratory_failure
+    next: q_J96_0
+  - text: Chronic respiratory failure
+    code: chronic_respiratory_failure
+    next: q_J96_1
+  - text: Acute and chronic respiratory failure
+    code: acute_and_chronic_respiratory_
+    next: q_J96_2
+  - text: unspecified
+    code: unspecified
+    next: q_J96_9
+- id: q_J96_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified whether with hypoxia or hypercapnia
+    code: unspecified_whether_with_hypox
+    next: t_J96_00
+  - text: with hypoxia
+    code: with_hypoxia
+    next: t_J96_01
+  - text: with hypercapnia
+    code: with_hypercapnia
+    next: t_J96_02
+- id: q_J96_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified whether with hypoxia or hypercapnia
+    code: unspecified_whether_with_hypox
+    next: t_J96_10
+  - text: with hypoxia
+    code: with_hypoxia
+    next: t_J96_11
+  - text: with hypercapnia
+    code: with_hypercapnia
+    next: t_J96_12
+- id: q_J96_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified whether with hypoxia or hypercapnia
+    code: unspecified_whether_with_hypox
+    next: t_J96_20
+  - text: with hypoxia
+    code: with_hypoxia
+    next: t_J96_21
+  - text: with hypercapnia
+    code: with_hypercapnia
+    next: t_J96_22
+- id: q_J96_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified whether with hypoxia or hypercapnia
+    code: unspecified_whether_with_hypox
+    next: t_J96_90
+  - text: with hypoxia
+    code: with_hypoxia
+    next: t_J96_91
+  - text: with hypercapnia
+    code: with_hypercapnia
+    next: t_J96_92
+- id: t_J96_00
+  type: terminal
+  code: J96.00
+  description: Acute respiratory failure, unspecified whether with hypoxia or hypercapnia
+- id: t_J96_01
+  type: terminal
+  code: J96.01
+  description: Acute respiratory failure with hypoxia
+- id: t_J96_02
+  type: terminal
+  code: J96.02
+  description: Acute respiratory failure with hypercapnia
+- id: t_J96_10
+  type: terminal
+  code: J96.10
+  description: Chronic respiratory failure, unspecified whether with hypoxia or hypercapnia
+- id: t_J96_11
+  type: terminal
+  code: J96.11
+  description: Chronic respiratory failure with hypoxia
+- id: t_J96_12
+  type: terminal
+  code: J96.12
+  description: Chronic respiratory failure with hypercapnia
+- id: t_J96_20
+  type: terminal
+  code: J96.20
+  description: Acute and chronic respiratory failure, unspecified whether with hypoxia or hypercapnia
+- id: t_J96_21
+  type: terminal
+  code: J96.21
+  description: Acute and chronic respiratory failure with hypoxia
+- id: t_J96_22
+  type: terminal
+  code: J96.22
+  description: Acute and chronic respiratory failure with hypercapnia
+- id: t_J96_90
+  type: terminal
+  code: J96.90
+  description: Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia
+- id: t_J96_91
+  type: terminal
+  code: J96.91
+  description: Respiratory failure, unspecified with hypoxia
+- id: t_J96_92
+  type: terminal
+  code: J96.92
+  description: Respiratory failure, unspecified with hypercapnia

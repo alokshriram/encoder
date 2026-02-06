@@ -1,0 +1,426 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I97
+  title: Intraoperative and postprocedural complications and disorders of circulatory system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of circulatory system, not
+    elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I97
+nodes:
+- id: q_I97
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of circulatory system,
+    not elsewhere classified:'
+  answers:
+  - text: Postcardiotomy syndrome
+    code: postcardiotomy_syndrome
+    next: t_I97_0
+  - text: Other postprocedural cardiac functional disturbances
+    code: other_postprocedural_cardiac_f
+    next: q_I97_1
+  - text: Postmastectomy lymphedema syndrome
+    code: postmastectomy_lymphedema_synd
+    next: t_I97_2
+  - text: Postprocedural hypertension
+    code: postprocedural_hypertension
+    next: t_I97_3
+  - text: hemorrhage and hematoma of a circulatory system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_a_c
+    next: q_I97_4
+  - text: Accidental puncture and laceration of a circulatory system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_I97_5
+  - text: Postprocedural hemorrhage, hematoma and seroma of a circulatory system organ or structure following a procedure
+    code: postprocedural_hemorrhage_hema
+    next: q_I97_6
+  - text: cardiac functional disturbances
+    code: cardiac_functional_disturbance
+    next: q_I97_7
+  - text: Other intraoperative and postprocedural complications and disorders of the circulatory system, not elsewhere classified
+    code: other_intraoperative_and_postp
+    next: q_I97_8
+- id: q_I97_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: following cardiac surgery
+    code: following_cardiac_surgery
+    next: t_I97_110
+  - text: following other surgery
+    code: following_other_surgery
+    next: t_I97_111
+- id: q_I97_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: following cardiac surgery
+    code: following_cardiac_surgery
+    next: t_I97_120
+  - text: following other surgery
+    code: following_other_surgery
+    next: t_I97_121
+- id: q_I97_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: following cardiac surgery
+    code: following_cardiac_surgery
+    next: t_I97_130
+  - text: following other surgery
+    code: following_other_surgery
+    next: t_I97_131
+- id: q_I97_19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: following cardiac surgery
+    code: following_cardiac_surgery
+    next: t_I97_190
+  - text: following other surgery
+    code: following_other_surgery
+    next: t_I97_191
+- id: q_I97_1
+  type: question
+  question: 'Select the specific type of other postprocedural cardiac functional disturbances:'
+  answers:
+  - text: Postprocedural cardiac insufficiency
+    code: postprocedural_cardiac_insuffi
+    next: q_I97_11
+  - text: Postprocedural cardiac arrest
+    code: postprocedural_cardiac_arrest
+    next: q_I97_12
+  - text: Postprocedural heart failure
+    code: postprocedural_heart_failure
+    next: q_I97_13
+  - text: Other postprocedural cardiac functional disturbances
+    code: other_postprocedural_cardiac_f
+    next: q_I97_19
+- id: q_I97_41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cardiac catheterization
+    code: cardiac_catheterization
+    next: t_I97_410
+  - text: cardiac bypass
+    code: cardiac_bypass
+    next: t_I97_411
+  - text: other circulatory system procedure
+    code: other_circulatory_system_proce
+    next: t_I97_418
+- id: q_I97_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: circulatory system procedure
+    code: circulatory_system_procedure
+    next: q_I97_41
+  - text: other procedure
+    code: other_procedure
+    next: t_I97_42
+- id: q_I97_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: circulatory system procedure
+    code: circulatory_system_procedure
+    next: t_I97_51
+  - text: other procedure
+    code: other_procedure
+    next: t_I97_52
+- id: q_I97_61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cardiac catheterization
+    code: cardiac_catheterization
+    next: t_I97_610
+  - text: cardiac bypass
+    code: cardiac_bypass
+    next: t_I97_611
+  - text: other circulatory system procedure
+    code: other_circulatory_system_proce
+    next: t_I97_618
+- id: q_I97_62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hemorrhage of a circulatory system organ or structure following other procedure
+    code: hemorrhage_of_a_circulatory_sy
+    next: t_I97_620
+  - text: hematoma of a circulatory system organ or structure following other procedure
+    code: hematoma_of_a_circulatory_syst
+    next: t_I97_621
+  - text: seroma of a circulatory system organ or structure following other procedure
+    code: seroma_of_a_circulatory_system
+    next: t_I97_622
+- id: q_I97_63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cardiac catheterization
+    code: cardiac_catheterization
+    next: t_I97_630
+  - text: cardiac bypass
+    code: cardiac_bypass
+    next: t_I97_631
+  - text: other circulatory system procedure
+    code: other_circulatory_system_proce
+    next: t_I97_638
+- id: q_I97_64
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cardiac catheterization
+    code: cardiac_catheterization
+    next: t_I97_640
+  - text: cardiac bypass
+    code: cardiac_bypass
+    next: t_I97_641
+  - text: other circulatory system procedure
+    code: other_circulatory_system_proce
+    next: t_I97_648
+- id: q_I97_6
+  type: question
+  question: 'Select the specific type of postprocedural hemorrhage, hematoma and seroma of a circulatory system organ or structure
+    following a procedure:'
+  answers:
+  - text: hemorrhage of a circulatory system organ or structure following a circulatory system procedure
+    code: hemorrhage_of_a_circulatory_sy
+    next: q_I97_61
+  - text: other procedure
+    code: other_procedure
+    next: q_I97_62
+  - text: hematoma of a circulatory system organ or structure following a circulatory system procedure
+    code: hematoma_of_a_circulatory_syst
+    next: q_I97_63
+  - text: seroma of a circulatory system organ or structure following a circulatory system procedure
+    code: seroma_of_a_circulatory_system
+    next: q_I97_64
+- id: q_I97_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: during cardiac surgery
+    code: during_cardiac_surgery
+    next: t_I97_710
+  - text: during other surgery
+    code: during_other_surgery
+    next: t_I97_711
+- id: q_I97_79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: during cardiac surgery
+    code: during_cardiac_surgery
+    next: t_I97_790
+  - text: during other surgery
+    code: during_other_surgery
+    next: t_I97_791
+- id: q_I97_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: arrest
+    code: arrest
+    next: q_I97_71
+  - text: Other intraoperative cardiac functional disturbances
+    code: other_intraoperative_cardiac_f
+    next: q_I97_79
+- id: q_I97_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: during cardiac surgery
+    code: during_cardiac_surgery
+    next: t_I97_810
+  - text: during other surgery
+    code: during_other_surgery
+    next: t_I97_811
+- id: q_I97_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: following cardiac surgery
+    code: following_cardiac_surgery
+    next: t_I97_820
+  - text: following other surgery
+    code: following_other_surgery
+    next: t_I97_821
+- id: q_I97_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of the circulatory
+    system, not elsewhere classified:'
+  answers:
+  - text: Intraoperative cerebrovascular infarction
+    code: intraoperative_cerebrovascular
+    next: q_I97_81
+  - text: Postprocedural cerebrovascular infarction
+    code: postprocedural_cerebrovascular
+    next: q_I97_82
+  - text: complications of the circulatory system, not elsewhere classified
+    code: complications_of_the_circulato
+    next: t_I97_88
+  - text: postprocedural complications and disorders of the circulatory system, not elsewhere classified
+    code: postprocedural_complications_a
+    next: t_I97_89
+- id: t_I97_0
+  type: terminal
+  code: I97.0
+  description: Postcardiotomy syndrome
+- id: t_I97_110
+  type: terminal
+  code: I97.110
+  description: Postprocedural cardiac insufficiency following cardiac surgery
+- id: t_I97_111
+  type: terminal
+  code: I97.111
+  description: Postprocedural cardiac insufficiency following other surgery
+- id: t_I97_120
+  type: terminal
+  code: I97.120
+  description: Postprocedural cardiac arrest following cardiac surgery
+- id: t_I97_121
+  type: terminal
+  code: I97.121
+  description: Postprocedural cardiac arrest following other surgery
+- id: t_I97_130
+  type: terminal
+  code: I97.130
+  description: Postprocedural heart failure following cardiac surgery
+- id: t_I97_131
+  type: terminal
+  code: I97.131
+  description: Postprocedural heart failure following other surgery
+- id: t_I97_190
+  type: terminal
+  code: I97.190
+  description: Other postprocedural cardiac functional disturbances following cardiac surgery
+- id: t_I97_191
+  type: terminal
+  code: I97.191
+  description: Other postprocedural cardiac functional disturbances following other surgery
+- id: t_I97_2
+  type: terminal
+  code: I97.2
+  description: Postmastectomy lymphedema syndrome
+- id: t_I97_3
+  type: terminal
+  code: I97.3
+  description: Postprocedural hypertension
+- id: t_I97_410
+  type: terminal
+  code: I97.410
+  description: Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a cardiac catheterization
+- id: t_I97_411
+  type: terminal
+  code: I97.411
+  description: Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a cardiac bypass
+- id: t_I97_418
+  type: terminal
+  code: I97.418
+  description: Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating other circulatory
+    system procedure
+- id: t_I97_42
+  type: terminal
+  code: I97.42
+  description: Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating other procedure
+- id: t_I97_51
+  type: terminal
+  code: I97.51
+  description: Accidental puncture and laceration of a circulatory system organ or structure during a circulatory system procedure
+- id: t_I97_52
+  type: terminal
+  code: I97.52
+  description: Accidental puncture and laceration of a circulatory system organ or structure during other procedure
+- id: t_I97_610
+  type: terminal
+  code: I97.610
+  description: Postprocedural hemorrhage of a circulatory system organ or structure following a cardiac catheterization
+- id: t_I97_611
+  type: terminal
+  code: I97.611
+  description: Postprocedural hemorrhage of a circulatory system organ or structure following cardiac bypass
+- id: t_I97_618
+  type: terminal
+  code: I97.618
+  description: Postprocedural hemorrhage of a circulatory system organ or structure following other circulatory system procedure
+- id: t_I97_620
+  type: terminal
+  code: I97.620
+  description: Postprocedural hemorrhage of a circulatory system organ or structure following other procedure
+- id: t_I97_621
+  type: terminal
+  code: I97.621
+  description: Postprocedural hematoma of a circulatory system organ or structure following other procedure
+- id: t_I97_622
+  type: terminal
+  code: I97.622
+  description: Postprocedural seroma of a circulatory system organ or structure following other procedure
+- id: t_I97_630
+  type: terminal
+  code: I97.630
+  description: Postprocedural hematoma of a circulatory system organ or structure following a cardiac catheterization
+- id: t_I97_631
+  type: terminal
+  code: I97.631
+  description: Postprocedural hematoma of a circulatory system organ or structure following cardiac bypass
+- id: t_I97_638
+  type: terminal
+  code: I97.638
+  description: Postprocedural hematoma of a circulatory system organ or structure following other circulatory system procedure
+- id: t_I97_640
+  type: terminal
+  code: I97.640
+  description: Postprocedural seroma of a circulatory system organ or structure following a cardiac catheterization
+- id: t_I97_641
+  type: terminal
+  code: I97.641
+  description: Postprocedural seroma of a circulatory system organ or structure following cardiac bypass
+- id: t_I97_648
+  type: terminal
+  code: I97.648
+  description: Postprocedural seroma of a circulatory system organ or structure following other circulatory system procedure
+- id: t_I97_710
+  type: terminal
+  code: I97.710
+  description: Intraoperative cardiac arrest during cardiac surgery
+- id: t_I97_711
+  type: terminal
+  code: I97.711
+  description: Intraoperative cardiac arrest during other surgery
+- id: t_I97_790
+  type: terminal
+  code: I97.790
+  description: Other intraoperative cardiac functional disturbances during cardiac surgery
+- id: t_I97_791
+  type: terminal
+  code: I97.791
+  description: Other intraoperative cardiac functional disturbances during other surgery
+- id: t_I97_810
+  type: terminal
+  code: I97.810
+  description: Intraoperative cerebrovascular infarction during cardiac surgery
+- id: t_I97_811
+  type: terminal
+  code: I97.811
+  description: Intraoperative cerebrovascular infarction during other surgery
+- id: t_I97_820
+  type: terminal
+  code: I97.820
+  description: Postprocedural cerebrovascular infarction following cardiac surgery
+- id: t_I97_821
+  type: terminal
+  code: I97.821
+  description: Postprocedural cerebrovascular infarction following other surgery
+- id: t_I97_88
+  type: terminal
+  code: I97.88
+  description: Other intraoperative complications of the circulatory system, not elsewhere classified
+- id: t_I97_89
+  type: terminal
+  code: I97.89
+  description: Other postprocedural complications and disorders of the circulatory system, not elsewhere classified

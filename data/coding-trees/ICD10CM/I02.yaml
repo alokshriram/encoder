@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I02
+  title: Rheumatic chorea
+  description: Guided coding for rheumatic chorea
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I02
+nodes:
+- id: q_I02
+  type: question
+  question: 'Select the specific type of rheumatic chorea:'
+  answers:
+  - text: with heart involvement
+    code: with_heart_involvement
+    next: t_I02_0
+  - text: without heart involvement
+    code: without_heart_involvement
+    next: t_I02_9
+- id: t_I02_0
+  type: terminal
+  code: I02.0
+  description: Rheumatic chorea with heart involvement
+- id: t_I02_9
+  type: terminal
+  code: I02.9
+  description: Rheumatic chorea without heart involvement

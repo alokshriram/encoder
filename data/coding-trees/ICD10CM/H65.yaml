@@ -1,0 +1,393 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H65
+  title: Nonsuppurative otitis media
+  description: Guided coding for nonsuppurative otitis media
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H65
+nodes:
+- id: q_H65
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute serous otitis media
+    code: acute_serous_otitis_media
+    next: q_H65_0
+  - text: Other acute nonsuppurative otitis media
+    code: other_acute_nonsuppurative_oti
+    next: q_H65_1
+  - text: Chronic serous otitis media
+    code: chronic_serous_otitis_media
+    next: q_H65_2
+  - text: Chronic mucoid otitis media
+    code: chronic_mucoid_otitis_media
+    next: q_H65_3
+  - text: Other chronic nonsuppurative otitis media
+    code: other_chronic_nonsuppurative_o
+    next: q_H65_4
+  - text: Unspecified nonsuppurative otitis media
+    code: unspecified_nonsuppurative_oti
+    next: q_H65_9
+- id: q_H65_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_00
+  - text: right ear
+    code: right_ear
+    next: t_H65_01
+  - text: left ear
+    code: left_ear
+    next: t_H65_02
+  - text: bilateral
+    code: bilateral
+    next: t_H65_03
+  - text: recurrent, right ear
+    code: recurrent_right_ear
+    next: t_H65_04
+  - text: recurrent, left ear
+    code: recurrent_left_ear
+    next: t_H65_05
+  - text: recurrent, bilateral
+    code: recurrent_bilateral
+    next: t_H65_06
+  - text: recurrent, unspecified ear
+    code: recurrent_unspecified_ear
+    next: t_H65_07
+- id: q_H65_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H65_111
+  - text: left ear
+    code: left_ear
+    next: t_H65_112
+  - text: bilateral
+    code: bilateral
+    next: t_H65_113
+  - text: recurrent, right ear
+    code: recurrent_right_ear
+    next: t_H65_114
+  - text: recurrent, left ear
+    code: recurrent_left_ear
+    next: t_H65_115
+  - text: recurrent, bilateral
+    code: recurrent_bilateral
+    next: t_H65_116
+  - text: recurrent, unspecified ear
+    code: recurrent_unspecified_ear
+    next: t_H65_117
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_119
+- id: q_H65_19
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H65_191
+  - text: left ear
+    code: left_ear
+    next: t_H65_192
+  - text: bilateral
+    code: bilateral
+    next: t_H65_193
+  - text: recurrent, right ear
+    code: recurrent_right_ear
+    next: t_H65_194
+  - text: recurrent, left ear
+    code: recurrent_left_ear
+    next: t_H65_195
+  - text: recurrent, bilateral
+    code: recurrent_bilateral
+    next: t_H65_196
+  - text: recurrent, unspecified ear
+    code: recurrent_unspecified_ear
+    next: t_H65_197
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_199
+- id: q_H65_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous)
+    code: acute_and_subacute_allergic_ot
+    next: q_H65_11
+  - text: Other acute nonsuppurative otitis media
+    code: other_acute_nonsuppurative_oti
+    next: q_H65_19
+- id: q_H65_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_20
+  - text: right ear
+    code: right_ear
+    next: t_H65_21
+  - text: left ear
+    code: left_ear
+    next: t_H65_22
+  - text: bilateral
+    code: bilateral
+    next: t_H65_23
+- id: q_H65_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_30
+  - text: right ear
+    code: right_ear
+    next: t_H65_31
+  - text: left ear
+    code: left_ear
+    next: t_H65_32
+  - text: bilateral
+    code: bilateral
+    next: t_H65_33
+- id: q_H65_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H65_411
+  - text: left ear
+    code: left_ear
+    next: t_H65_412
+  - text: bilateral
+    code: bilateral
+    next: t_H65_413
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_419
+- id: q_H65_49
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H65_491
+  - text: left ear
+    code: left_ear
+    next: t_H65_492
+  - text: bilateral
+    code: bilateral
+    next: t_H65_493
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_499
+- id: q_H65_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic allergic otitis media
+    code: chronic_allergic_otitis_media
+    next: q_H65_41
+  - text: Other chronic nonsuppurative otitis media
+    code: other_chronic_nonsuppurative_o
+    next: q_H65_49
+- id: q_H65_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H65_90
+  - text: right ear
+    code: right_ear
+    next: t_H65_91
+  - text: left ear
+    code: left_ear
+    next: t_H65_92
+  - text: bilateral
+    code: bilateral
+    next: t_H65_93
+- id: t_H65_00
+  type: terminal
+  code: H65.00
+  description: Acute serous otitis media, unspecified ear
+- id: t_H65_01
+  type: terminal
+  code: H65.01
+  description: Acute serous otitis media, right ear
+- id: t_H65_02
+  type: terminal
+  code: H65.02
+  description: Acute serous otitis media, left ear
+- id: t_H65_03
+  type: terminal
+  code: H65.03
+  description: Acute serous otitis media, bilateral
+- id: t_H65_04
+  type: terminal
+  code: H65.04
+  description: Acute serous otitis media, recurrent, right ear
+- id: t_H65_05
+  type: terminal
+  code: H65.05
+  description: Acute serous otitis media, recurrent, left ear
+- id: t_H65_06
+  type: terminal
+  code: H65.06
+  description: Acute serous otitis media, recurrent, bilateral
+- id: t_H65_07
+  type: terminal
+  code: H65.07
+  description: Acute serous otitis media, recurrent, unspecified ear
+- id: t_H65_111
+  type: terminal
+  code: H65.111
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), right ear
+- id: t_H65_112
+  type: terminal
+  code: H65.112
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), left ear
+- id: t_H65_113
+  type: terminal
+  code: H65.113
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), bilateral
+- id: t_H65_114
+  type: terminal
+  code: H65.114
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), recurrent, right ear
+- id: t_H65_115
+  type: terminal
+  code: H65.115
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), recurrent, left ear
+- id: t_H65_116
+  type: terminal
+  code: H65.116
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), recurrent, bilateral
+- id: t_H65_117
+  type: terminal
+  code: H65.117
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), recurrent, unspecified ear
+- id: t_H65_119
+  type: terminal
+  code: H65.119
+  description: Acute and subacute allergic otitis media (mucoid) (sanguinous) (serous), unspecified ear
+- id: t_H65_191
+  type: terminal
+  code: H65.191
+  description: Other acute nonsuppurative otitis media, right ear
+- id: t_H65_192
+  type: terminal
+  code: H65.192
+  description: Other acute nonsuppurative otitis media, left ear
+- id: t_H65_193
+  type: terminal
+  code: H65.193
+  description: Other acute nonsuppurative otitis media, bilateral
+- id: t_H65_194
+  type: terminal
+  code: H65.194
+  description: Other acute nonsuppurative otitis media, recurrent, right ear
+- id: t_H65_195
+  type: terminal
+  code: H65.195
+  description: Other acute nonsuppurative otitis media, recurrent, left ear
+- id: t_H65_196
+  type: terminal
+  code: H65.196
+  description: Other acute nonsuppurative otitis media, recurrent, bilateral
+- id: t_H65_197
+  type: terminal
+  code: H65.197
+  description: Other acute nonsuppurative otitis media recurrent, unspecified ear
+- id: t_H65_199
+  type: terminal
+  code: H65.199
+  description: Other acute nonsuppurative otitis media, unspecified ear
+- id: t_H65_20
+  type: terminal
+  code: H65.20
+  description: Chronic serous otitis media, unspecified ear
+- id: t_H65_21
+  type: terminal
+  code: H65.21
+  description: Chronic serous otitis media, right ear
+- id: t_H65_22
+  type: terminal
+  code: H65.22
+  description: Chronic serous otitis media, left ear
+- id: t_H65_23
+  type: terminal
+  code: H65.23
+  description: Chronic serous otitis media, bilateral
+- id: t_H65_30
+  type: terminal
+  code: H65.30
+  description: Chronic mucoid otitis media, unspecified ear
+- id: t_H65_31
+  type: terminal
+  code: H65.31
+  description: Chronic mucoid otitis media, right ear
+- id: t_H65_32
+  type: terminal
+  code: H65.32
+  description: Chronic mucoid otitis media, left ear
+- id: t_H65_33
+  type: terminal
+  code: H65.33
+  description: Chronic mucoid otitis media, bilateral
+- id: t_H65_411
+  type: terminal
+  code: H65.411
+  description: Chronic allergic otitis media, right ear
+- id: t_H65_412
+  type: terminal
+  code: H65.412
+  description: Chronic allergic otitis media, left ear
+- id: t_H65_413
+  type: terminal
+  code: H65.413
+  description: Chronic allergic otitis media, bilateral
+- id: t_H65_419
+  type: terminal
+  code: H65.419
+  description: Chronic allergic otitis media, unspecified ear
+- id: t_H65_491
+  type: terminal
+  code: H65.491
+  description: Other chronic nonsuppurative otitis media, right ear
+- id: t_H65_492
+  type: terminal
+  code: H65.492
+  description: Other chronic nonsuppurative otitis media, left ear
+- id: t_H65_493
+  type: terminal
+  code: H65.493
+  description: Other chronic nonsuppurative otitis media, bilateral
+- id: t_H65_499
+  type: terminal
+  code: H65.499
+  description: Other chronic nonsuppurative otitis media, unspecified ear
+- id: t_H65_90
+  type: terminal
+  code: H65.90
+  description: Unspecified nonsuppurative otitis media, unspecified ear
+- id: t_H65_91
+  type: terminal
+  code: H65.91
+  description: Unspecified nonsuppurative otitis media, right ear
+- id: t_H65_92
+  type: terminal
+  code: H65.92
+  description: Unspecified nonsuppurative otitis media, left ear
+- id: t_H65_93
+  type: terminal
+  code: H65.93
+  description: Unspecified nonsuppurative otitis media, bilateral

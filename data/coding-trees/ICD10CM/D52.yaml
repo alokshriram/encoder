@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D52
+  title: Folate deficiency anemia
+  description: Guided coding for folate deficiency anemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D52
+nodes:
+- id: q_D52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dietary folate deficiency anemia
+    code: dietary_folate_deficiency_anem
+    next: t_D52_0
+  - text: Drug-induced folate deficiency anemia
+    code: drug_induced_folate_deficiency
+    next: t_D52_1
+  - text: Other folate deficiency anemias
+    code: other_folate_deficiency_anemia
+    next: t_D52_8
+  - text: unspecified
+    code: unspecified
+    next: t_D52_9
+- id: t_D52_0
+  type: terminal
+  code: D52.0
+  description: Dietary folate deficiency anemia
+- id: t_D52_1
+  type: terminal
+  code: D52.1
+  description: Drug-induced folate deficiency anemia
+- id: t_D52_8
+  type: terminal
+  code: D52.8
+  description: Other folate deficiency anemias
+- id: t_D52_9
+  type: terminal
+  code: D52.9
+  description: Folate deficiency anemia, unspecified

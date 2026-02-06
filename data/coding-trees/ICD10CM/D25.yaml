@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D25
+  title: Leiomyoma of uterus
+  description: Guided coding for leiomyoma of uterus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D25
+nodes:
+- id: q_D25
+  type: question
+  question: 'Select the specific type of leiomyoma of uterus:'
+  answers:
+  - text: Submucous leiomyoma of uterus
+    code: submucous_leiomyoma_of_uterus
+    next: t_D25_0
+  - text: Intramural leiomyoma of uterus
+    code: intramural_leiomyoma_of_uterus
+    next: t_D25_1
+  - text: Subserosal leiomyoma of uterus
+    code: subserosal_leiomyoma_of_uterus
+    next: t_D25_2
+  - text: unspecified
+    code: unspecified
+    next: t_D25_9
+- id: t_D25_0
+  type: terminal
+  code: D25.0
+  description: Submucous leiomyoma of uterus
+- id: t_D25_1
+  type: terminal
+  code: D25.1
+  description: Intramural leiomyoma of uterus
+- id: t_D25_2
+  type: terminal
+  code: D25.2
+  description: Subserosal leiomyoma of uterus
+- id: t_D25_9
+  type: terminal
+  code: D25.9
+  description: Leiomyoma of uterus, unspecified

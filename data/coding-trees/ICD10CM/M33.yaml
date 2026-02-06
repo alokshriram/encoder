@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M33
+  title: Dermatopolymyositis
+  description: Guided coding for dermatopolymyositis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M33
+nodes:
+- id: q_M33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Juvenile dermatomyositis
+    code: juvenile_dermatomyositis
+    next: q_M33_0
+  - text: Other dermatomyositis
+    code: other_dermatomyositis
+    next: q_M33_1
+  - text: Polymyositis
+    code: polymyositis
+    next: q_M33_2
+  - text: unspecified
+    code: unspecified
+    next: q_M33_9
+- id: q_M33_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: organ involvement unspecified
+    code: organ_involvement_unspecified
+    next: t_M33_00
+  - text: with respiratory involvement
+    code: with_respiratory_involvement
+    next: t_M33_01
+  - text: with myopathy
+    code: with_myopathy
+    next: t_M33_02
+  - text: without myopathy
+    code: without_myopathy
+    next: t_M33_03
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: t_M33_09
+- id: q_M33_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: organ involvement unspecified
+    code: organ_involvement_unspecified
+    next: t_M33_10
+  - text: with respiratory involvement
+    code: with_respiratory_involvement
+    next: t_M33_11
+  - text: with myopathy
+    code: with_myopathy
+    next: t_M33_12
+  - text: without myopathy
+    code: without_myopathy
+    next: t_M33_13
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: t_M33_19
+- id: q_M33_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: organ involvement unspecified
+    code: organ_involvement_unspecified
+    next: t_M33_20
+  - text: with respiratory involvement
+    code: with_respiratory_involvement
+    next: t_M33_21
+  - text: with myopathy
+    code: with_myopathy
+    next: t_M33_22
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: t_M33_29
+- id: q_M33_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: organ involvement unspecified
+    code: organ_involvement_unspecified
+    next: t_M33_90
+  - text: with respiratory involvement
+    code: with_respiratory_involvement
+    next: t_M33_91
+  - text: with myopathy
+    code: with_myopathy
+    next: t_M33_92
+  - text: without myopathy
+    code: without_myopathy
+    next: t_M33_93
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: t_M33_99
+- id: t_M33_00
+  type: terminal
+  code: M33.00
+  description: Juvenile dermatomyositis, organ involvement unspecified
+- id: t_M33_01
+  type: terminal
+  code: M33.01
+  description: Juvenile dermatomyositis with respiratory involvement
+- id: t_M33_02
+  type: terminal
+  code: M33.02
+  description: Juvenile dermatomyositis with myopathy
+- id: t_M33_03
+  type: terminal
+  code: M33.03
+  description: Juvenile dermatomyositis without myopathy
+- id: t_M33_09
+  type: terminal
+  code: M33.09
+  description: Juvenile dermatomyositis with other organ involvement
+- id: t_M33_10
+  type: terminal
+  code: M33.10
+  description: Other dermatomyositis, organ involvement unspecified
+- id: t_M33_11
+  type: terminal
+  code: M33.11
+  description: Other dermatomyositis with respiratory involvement
+- id: t_M33_12
+  type: terminal
+  code: M33.12
+  description: Other dermatomyositis with myopathy
+- id: t_M33_13
+  type: terminal
+  code: M33.13
+  description: Other dermatomyositis without myopathy
+- id: t_M33_19
+  type: terminal
+  code: M33.19
+  description: Other dermatomyositis with other organ involvement
+- id: t_M33_20
+  type: terminal
+  code: M33.20
+  description: Polymyositis, organ involvement unspecified
+- id: t_M33_21
+  type: terminal
+  code: M33.21
+  description: Polymyositis with respiratory involvement
+- id: t_M33_22
+  type: terminal
+  code: M33.22
+  description: Polymyositis with myopathy
+- id: t_M33_29
+  type: terminal
+  code: M33.29
+  description: Polymyositis with other organ involvement
+- id: t_M33_90
+  type: terminal
+  code: M33.90
+  description: Dermatopolymyositis, unspecified, organ involvement unspecified
+- id: t_M33_91
+  type: terminal
+  code: M33.91
+  description: Dermatopolymyositis, unspecified with respiratory involvement
+- id: t_M33_92
+  type: terminal
+  code: M33.92
+  description: Dermatopolymyositis, unspecified with myopathy
+- id: t_M33_93
+  type: terminal
+  code: M33.93
+  description: Dermatopolymyositis, unspecified without myopathy
+- id: t_M33_99
+  type: terminal
+  code: M33.99
+  description: Dermatopolymyositis, unspecified with other organ involvement

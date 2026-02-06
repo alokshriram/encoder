@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A18
+  title: Tuberculosis of other organs
+  description: Guided coding for tuberculosis of other organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A18
+nodes:
+- id: q_A18
+  type: question
+  question: 'Select the specific type of tuberculosis of other organs:'
+  answers:
+  - text: bones and joints
+    code: bones_and_joints
+    next: q_A18_0
+  - text: genitourinary system
+    code: genitourinary_system
+    next: q_A18_1
+  - text: Tuberculous peripheral lymphadenopathy
+    code: tuberculous_peripheral_lymphad
+    next: t_A18_2
+  - text: intestines, peritoneum and mesenteric glands
+    code: intestines_peritoneum_and_mese
+    next: q_A18_3
+  - text: skin and subcutaneous tissue
+    code: skin_and_subcutaneous_tissue
+    next: t_A18_4
+  - text: eye
+    code: eye
+    next: q_A18_5
+  - text: (inner) (middle) ear
+    code: inner_middle_ear
+    next: t_A18_6
+  - text: adrenal glands
+    code: adrenal_glands
+    next: t_A18_7
+  - text: specified organs
+    code: specified_organs
+    next: q_A18_8
+- id: q_A18_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: spine
+    code: spine
+    next: t_A18_01
+  - text: Tuberculous arthritis of other joints
+    code: tuberculous_arthritis_of_other
+    next: t_A18_02
+  - text: other bones
+    code: other_bones
+    next: t_A18_03
+  - text: Other musculoskeletal tuberculosis
+    code: other_musculoskeletal_tubercul
+    next: t_A18_09
+- id: q_A18_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A18_10
+  - text: kidney and ureter
+    code: kidney_and_ureter
+    next: t_A18_11
+  - text: bladder
+    code: bladder
+    next: t_A18_12
+  - text: other urinary organs
+    code: other_urinary_organs
+    next: t_A18_13
+  - text: prostate
+    code: prostate
+    next: t_A18_14
+  - text: other male genital organs
+    code: other_male_genital_organs
+    next: t_A18_15
+  - text: cervix
+    code: cervix
+    next: t_A18_16
+  - text: Tuberculous female pelvic inflammatory disease
+    code: tuberculous_female_pelvic_infl
+    next: t_A18_17
+  - text: other female genital organs
+    code: other_female_genital_organs
+    next: t_A18_18
+- id: q_A18_3
+  type: question
+  question: 'Select the specific type of tuberculosis of intestines, peritoneum and mesenteric glands:'
+  answers:
+  - text: Tuberculous peritonitis
+    code: tuberculous_peritonitis
+    next: t_A18_31
+  - text: Tuberculous enteritis
+    code: tuberculous_enteritis
+    next: t_A18_32
+  - text: Retroperitoneal tuberculosis
+    code: retroperitoneal_tuberculosis
+    next: t_A18_39
+- id: q_A18_5
+  type: question
+  question: 'Select the specific type of tuberculosis of eye:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A18_50
+  - text: Tuberculous episcleritis
+    code: tuberculous_episcleritis
+    next: t_A18_51
+  - text: Tuberculous keratitis
+    code: tuberculous_keratitis
+    next: t_A18_52
+  - text: Tuberculous chorioretinitis
+    code: tuberculous_chorioretinitis
+    next: t_A18_53
+  - text: Tuberculous iridocyclitis
+    code: tuberculous_iridocyclitis
+    next: t_A18_54
+  - text: Other tuberculosis of eye
+    code: other_tuberculosis_of_eye
+    next: t_A18_59
+- id: q_A18_8
+  type: question
+  question: 'Select the specific type of tuberculosis of other specified organs:'
+  answers:
+  - text: thyroid gland
+    code: thyroid_gland
+    next: t_A18_81
+  - text: endocrine glands
+    code: endocrine_glands
+    next: t_A18_82
+  - text: digestive tract organs, not elsewhere classified
+    code: digestive_tract_organs_not_els
+    next: t_A18_83
+  - text: heart
+    code: heart
+    next: t_A18_84
+  - text: spleen
+    code: spleen
+    next: t_A18_85
+  - text: sites
+    code: sites
+    next: t_A18_89
+- id: t_A18_01
+  type: terminal
+  code: A18.01
+  description: Tuberculosis of spine
+- id: t_A18_02
+  type: terminal
+  code: A18.02
+  description: Tuberculous arthritis of other joints
+- id: t_A18_03
+  type: terminal
+  code: A18.03
+  description: Tuberculosis of other bones
+- id: t_A18_09
+  type: terminal
+  code: A18.09
+  description: Other musculoskeletal tuberculosis
+- id: t_A18_10
+  type: terminal
+  code: A18.10
+  description: Tuberculosis of genitourinary system, unspecified
+- id: t_A18_11
+  type: terminal
+  code: A18.11
+  description: Tuberculosis of kidney and ureter
+- id: t_A18_12
+  type: terminal
+  code: A18.12
+  description: Tuberculosis of bladder
+- id: t_A18_13
+  type: terminal
+  code: A18.13
+  description: Tuberculosis of other urinary organs
+- id: t_A18_14
+  type: terminal
+  code: A18.14
+  description: Tuberculosis of prostate
+- id: t_A18_15
+  type: terminal
+  code: A18.15
+  description: Tuberculosis of other male genital organs
+- id: t_A18_16
+  type: terminal
+  code: A18.16
+  description: Tuberculosis of cervix
+- id: t_A18_17
+  type: terminal
+  code: A18.17
+  description: Tuberculous female pelvic inflammatory disease
+- id: t_A18_18
+  type: terminal
+  code: A18.18
+  description: Tuberculosis of other female genital organs
+- id: t_A18_2
+  type: terminal
+  code: A18.2
+  description: Tuberculous peripheral lymphadenopathy
+- id: t_A18_31
+  type: terminal
+  code: A18.31
+  description: Tuberculous peritonitis
+- id: t_A18_32
+  type: terminal
+  code: A18.32
+  description: Tuberculous enteritis
+- id: t_A18_39
+  type: terminal
+  code: A18.39
+  description: Retroperitoneal tuberculosis
+- id: t_A18_4
+  type: terminal
+  code: A18.4
+  description: Tuberculosis of skin and subcutaneous tissue
+- id: t_A18_50
+  type: terminal
+  code: A18.50
+  description: Tuberculosis of eye, unspecified
+- id: t_A18_51
+  type: terminal
+  code: A18.51
+  description: Tuberculous episcleritis
+- id: t_A18_52
+  type: terminal
+  code: A18.52
+  description: Tuberculous keratitis
+- id: t_A18_53
+  type: terminal
+  code: A18.53
+  description: Tuberculous chorioretinitis
+- id: t_A18_54
+  type: terminal
+  code: A18.54
+  description: Tuberculous iridocyclitis
+- id: t_A18_59
+  type: terminal
+  code: A18.59
+  description: Other tuberculosis of eye
+- id: t_A18_6
+  type: terminal
+  code: A18.6
+  description: Tuberculosis of (inner) (middle) ear
+- id: t_A18_7
+  type: terminal
+  code: A18.7
+  description: Tuberculosis of adrenal glands
+- id: t_A18_81
+  type: terminal
+  code: A18.81
+  description: Tuberculosis of thyroid gland
+- id: t_A18_82
+  type: terminal
+  code: A18.82
+  description: Tuberculosis of other endocrine glands
+- id: t_A18_83
+  type: terminal
+  code: A18.83
+  description: Tuberculosis of digestive tract organs, not elsewhere classified
+- id: t_A18_84
+  type: terminal
+  code: A18.84
+  description: Tuberculosis of heart
+- id: t_A18_85
+  type: terminal
+  code: A18.85
+  description: Tuberculosis of spleen
+- id: t_A18_89
+  type: terminal
+  code: A18.89
+  description: Tuberculosis of other sites

@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P03
+  title: Newborn affected by other complications of labor and delivery
+  description: Guided coding for newborn affected by other complications of labor and delivery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P03
+nodes:
+- id: q_P03
+  type: question
+  question: 'Select the specific type of newborn affected by other complications of labor and delivery:'
+  answers:
+  - text: breech delivery and extraction
+    code: breech_delivery_and_extraction
+    next: t_P03_0
+  - text: malpresentation, malposition and disproportion during labor and delivery
+    code: malpresentation_malposition_an
+    next: t_P03_1
+  - text: forceps delivery
+    code: forceps_delivery
+    next: t_P03_2
+  - text: delivery by vacuum extractor [ventouse]
+    code: delivery_by_vacuum_extractor_v
+    next: t_P03_3
+  - text: Cesarean delivery
+    code: cesarean_delivery
+    next: t_P03_4
+  - text: precipitate delivery
+    code: precipitate_delivery
+    next: t_P03_5
+  - text: abnormal uterine contractions
+    code: abnormal_uterine_contractions
+    next: t_P03_6
+  - text: specified complications of labor and delivery
+    code: specified_complications_of_lab
+    next: q_P03_8
+  - text: complication of labor and delivery, unspecified
+    code: complication_of_labor_and_deli
+    next: t_P03_9
+- id: q_P03_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: before the onset of labor
+    code: before_the_onset_of_labor
+    next: t_P03_810
+  - text: during labor
+    code: during_labor
+    next: t_P03_811
+  - text: unspecified as to time of onset
+    code: unspecified_as_to_time_of_onse
+    next: t_P03_819
+- id: q_P03_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abnormality in fetal (intrauterine) heart rate or rhythm
+    code: abnormality_in_fetal_intrauter
+    next: q_P03_81
+  - text: Meconium passage during delivery
+    code: meconium_passage_during_delive
+    next: t_P03_82
+  - text: Newborn affected by other specified complications of labor and delivery
+    code: newborn_affected_by_other_spec
+    next: t_P03_89
+- id: t_P03_0
+  type: terminal
+  code: P03.0
+  description: Newborn affected by breech delivery and extraction
+- id: t_P03_1
+  type: terminal
+  code: P03.1
+  description: Newborn affected by other malpresentation, malposition and disproportion during labor and delivery
+- id: t_P03_2
+  type: terminal
+  code: P03.2
+  description: Newborn affected by forceps delivery
+- id: t_P03_3
+  type: terminal
+  code: P03.3
+  description: Newborn affected by delivery by vacuum extractor [ventouse]
+- id: t_P03_4
+  type: terminal
+  code: P03.4
+  description: Newborn affected by Cesarean delivery
+- id: t_P03_5
+  type: terminal
+  code: P03.5
+  description: Newborn affected by precipitate delivery
+- id: t_P03_6
+  type: terminal
+  code: P03.6
+  description: Newborn affected by abnormal uterine contractions
+- id: t_P03_810
+  type: terminal
+  code: P03.810
+  description: Newborn affected by abnormality in fetal (intrauterine) heart rate or rhythm before the onset of labor
+- id: t_P03_811
+  type: terminal
+  code: P03.811
+  description: Newborn affected by abnormality in fetal (intrauterine) heart rate or rhythm during labor
+- id: t_P03_819
+  type: terminal
+  code: P03.819
+  description: Newborn affected by abnormality in fetal (intrauterine) heart rate or rhythm, unspecified as to time of onset
+- id: t_P03_82
+  type: terminal
+  code: P03.82
+  description: Meconium passage during delivery
+- id: t_P03_89
+  type: terminal
+  code: P03.89
+  description: Newborn affected by other specified complications of labor and delivery
+- id: t_P03_9
+  type: terminal
+  code: P03.9
+  description: Newborn affected by complication of labor and delivery, unspecified

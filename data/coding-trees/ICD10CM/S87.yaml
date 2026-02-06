@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S87
+  title: Crushing injury of lower leg
+  description: Guided coding for crushing injury of lower leg
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S87
+nodes:
+- id: q_S87
+  type: question
+  question: 'Select the specific type of crushing injury of lower leg:'
+  answers:
+  - text: knee
+    code: knee
+    next: q_S87_0
+  - text: Crushing injury of lower leg
+    code: crushing_injury_of_lower_leg
+    next: q_S87_8
+- id: q_S87_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_00XD
+  - text: sequela
+    code: sequela
+    next: t_S87_00XS
+- id: q_S87_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_01XD
+  - text: sequela
+    code: sequela
+    next: t_S87_01XS
+- id: q_S87_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_02XD
+  - text: sequela
+    code: sequela
+    next: t_S87_02XS
+- id: q_S87_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_S87_00
+  - text: right knee
+    code: right_knee
+    next: q_S87_01
+  - text: left knee
+    code: left_knee
+    next: q_S87_02
+- id: q_S87_80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_80XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_80XD
+  - text: sequela
+    code: sequela
+    next: t_S87_80XS
+- id: q_S87_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_81XD
+  - text: sequela
+    code: sequela
+    next: t_S87_81XS
+- id: q_S87_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S87_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S87_82XD
+  - text: sequela
+    code: sequela
+    next: t_S87_82XS
+- id: q_S87_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: q_S87_80
+  - text: right lower leg
+    code: right_lower_leg
+    next: q_S87_81
+  - text: left lower leg
+    code: left_lower_leg
+    next: q_S87_82
+- id: t_S87_00XA
+  type: terminal
+  code: S87.00XA
+  description: Crushing injury of unspecified knee, initial encounter
+- id: t_S87_00XD
+  type: terminal
+  code: S87.00XD
+  description: Crushing injury of unspecified knee, subsequent encounter
+- id: t_S87_00XS
+  type: terminal
+  code: S87.00XS
+  description: Crushing injury of unspecified knee, sequela
+- id: t_S87_01XA
+  type: terminal
+  code: S87.01XA
+  description: Crushing injury of right knee, initial encounter
+- id: t_S87_01XD
+  type: terminal
+  code: S87.01XD
+  description: Crushing injury of right knee, subsequent encounter
+- id: t_S87_01XS
+  type: terminal
+  code: S87.01XS
+  description: Crushing injury of right knee, sequela
+- id: t_S87_02XA
+  type: terminal
+  code: S87.02XA
+  description: Crushing injury of left knee, initial encounter
+- id: t_S87_02XD
+  type: terminal
+  code: S87.02XD
+  description: Crushing injury of left knee, subsequent encounter
+- id: t_S87_02XS
+  type: terminal
+  code: S87.02XS
+  description: Crushing injury of left knee, sequela
+- id: t_S87_80XA
+  type: terminal
+  code: S87.80XA
+  description: Crushing injury of unspecified lower leg, initial encounter
+- id: t_S87_80XD
+  type: terminal
+  code: S87.80XD
+  description: Crushing injury of unspecified lower leg, subsequent encounter
+- id: t_S87_80XS
+  type: terminal
+  code: S87.80XS
+  description: Crushing injury of unspecified lower leg, sequela
+- id: t_S87_81XA
+  type: terminal
+  code: S87.81XA
+  description: Crushing injury of right lower leg, initial encounter
+- id: t_S87_81XD
+  type: terminal
+  code: S87.81XD
+  description: Crushing injury of right lower leg, subsequent encounter
+- id: t_S87_81XS
+  type: terminal
+  code: S87.81XS
+  description: Crushing injury of right lower leg, sequela
+- id: t_S87_82XA
+  type: terminal
+  code: S87.82XA
+  description: Crushing injury of left lower leg, initial encounter
+- id: t_S87_82XD
+  type: terminal
+  code: S87.82XD
+  description: Crushing injury of left lower leg, subsequent encounter
+- id: t_S87_82XS
+  type: terminal
+  code: S87.82XS
+  description: Crushing injury of left lower leg, sequela

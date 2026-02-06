@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P54
+  title: Other neonatal hemorrhages
+  description: Guided coding for other neonatal hemorrhages
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P54
+nodes:
+- id: q_P54
+  type: question
+  question: 'Select the specific type of other neonatal hemorrhages:'
+  answers:
+  - text: Neonatal hematemesis
+    code: neonatal_hematemesis
+    next: t_P54_0
+  - text: Neonatal melena
+    code: neonatal_melena
+    next: t_P54_1
+  - text: Neonatal rectal hemorrhage
+    code: neonatal_rectal_hemorrhage
+    next: t_P54_2
+  - text: gastrointestinal hemorrhage
+    code: gastrointestinal_hemorrhage
+    next: t_P54_3
+  - text: Neonatal adrenal hemorrhage
+    code: neonatal_adrenal_hemorrhage
+    next: t_P54_4
+  - text: Neonatal cutaneous hemorrhage
+    code: neonatal_cutaneous_hemorrhage
+    next: t_P54_5
+  - text: Neonatal vaginal hemorrhage
+    code: neonatal_vaginal_hemorrhage
+    next: t_P54_6
+  - text: specified neonatal hemorrhages
+    code: specified_neonatal_hemorrhages
+    next: t_P54_8
+  - text: Neonatal hemorrhage, unspecified
+    code: neonatal_hemorrhage_unspecifie
+    next: t_P54_9
+- id: t_P54_0
+  type: terminal
+  code: P54.0
+  description: Neonatal hematemesis
+- id: t_P54_1
+  type: terminal
+  code: P54.1
+  description: Neonatal melena
+- id: t_P54_2
+  type: terminal
+  code: P54.2
+  description: Neonatal rectal hemorrhage
+- id: t_P54_3
+  type: terminal
+  code: P54.3
+  description: Other neonatal gastrointestinal hemorrhage
+- id: t_P54_4
+  type: terminal
+  code: P54.4
+  description: Neonatal adrenal hemorrhage
+- id: t_P54_5
+  type: terminal
+  code: P54.5
+  description: Neonatal cutaneous hemorrhage
+- id: t_P54_6
+  type: terminal
+  code: P54.6
+  description: Neonatal vaginal hemorrhage
+- id: t_P54_8
+  type: terminal
+  code: P54.8
+  description: Other specified neonatal hemorrhages
+- id: t_P54_9
+  type: terminal
+  code: P54.9
+  description: Neonatal hemorrhage, unspecified

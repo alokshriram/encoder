@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P96
+  title: Other conditions originating in the perinatal period
+  description: Guided coding for other conditions originating in the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P96
+nodes:
+- id: q_P96
+  type: question
+  question: 'Select the specific type of other conditions originating in the perinatal period:'
+  answers:
+  - text: Congenital renal failure
+    code: congenital_renal_failure
+    next: t_P96_0
+  - text: Neonatal withdrawal symptoms from maternal use of drugs of addiction
+    code: neonatal_withdrawal_symptoms_f
+    next: t_P96_1
+  - text: Withdrawal symptoms from therapeutic use of drugs in newborn
+    code: withdrawal_symptoms_from_thera
+    next: t_P96_2
+  - text: Wide cranial sutures of newborn
+    code: wide_cranial_sutures_of_newbor
+    next: t_P96_3
+  - text: Complication to newborn due to (fetal) intrauterine procedure
+    code: complication_to_newborn_due_to
+    next: t_P96_5
+  - text: specified conditions originating in the perinatal period
+    code: specified_conditions_originati
+    next: q_P96_8
+  - text: Condition originating in the perinatal period, unspecified
+    code: condition_originating_in_the_p
+    next: t_P96_9
+- id: q_P96_8
+  type: question
+  question: 'Select the specific type of other specified conditions originating in the perinatal period:'
+  answers:
+  - text: Exposure to (parental) (environmental) tobacco smoke in the perinatal period
+    code: exposure_to_parental_environme
+    next: t_P96_81
+  - text: Delayed separation of umbilical cord
+    code: delayed_separation_of_umbilica
+    next: t_P96_82
+  - text: Meconium staining
+    code: meconium_staining
+    next: t_P96_83
+  - text: Other specified conditions originating in the perinatal period
+    code: other_specified_conditions_ori
+    next: t_P96_89
+- id: t_P96_0
+  type: terminal
+  code: P96.0
+  description: Congenital renal failure
+- id: t_P96_1
+  type: terminal
+  code: P96.1
+  description: Neonatal withdrawal symptoms from maternal use of drugs of addiction
+- id: t_P96_2
+  type: terminal
+  code: P96.2
+  description: Withdrawal symptoms from therapeutic use of drugs in newborn
+- id: t_P96_3
+  type: terminal
+  code: P96.3
+  description: Wide cranial sutures of newborn
+- id: t_P96_5
+  type: terminal
+  code: P96.5
+  description: Complication to newborn due to (fetal) intrauterine procedure
+- id: t_P96_81
+  type: terminal
+  code: P96.81
+  description: Exposure to (parental) (environmental) tobacco smoke in the perinatal period
+- id: t_P96_82
+  type: terminal
+  code: P96.82
+  description: Delayed separation of umbilical cord
+- id: t_P96_83
+  type: terminal
+  code: P96.83
+  description: Meconium staining
+- id: t_P96_89
+  type: terminal
+  code: P96.89
+  description: Other specified conditions originating in the perinatal period
+- id: t_P96_9
+  type: terminal
+  code: P96.9
+  description: Condition originating in the perinatal period, unspecified

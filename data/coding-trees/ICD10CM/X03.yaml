@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X03
+  title: Exposure to controlled fire, not in building or structure
+  description: Guided coding for exposure to controlled fire, not in building or structure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X03
+nodes:
+- id: q_X03
+  type: question
+  question: 'Select the specific type of exposure to controlled fire, not in building or structure:'
+  answers:
+  - text: flames in controlled fire, not in building or structure
+    code: flames_in_controlled_fire_not_
+    next: q_X03_0
+  - text: smoke in controlled fire, not in building or structure
+    code: smoke_in_controlled_fire_not_i
+    next: q_X03_1
+  - text: Fall due to controlled fire, not in building or structure
+    code: fall_due_to_controlled_fire_no
+    next: q_X03_3
+  - text: Hit by object due to controlled fire, not in building or structure
+    code: hit_by_object_due_to_controlle
+    next: q_X03_4
+  - text: Other exposure to controlled fire, not in building or structure
+    code: other_exposure_to_controlled_f
+    next: q_X03_8
+- id: q_X03_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X03_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X03_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X03_0XXS
+- id: q_X03_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X03_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X03_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X03_1XXS
+- id: q_X03_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X03_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X03_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X03_3XXS
+- id: q_X03_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X03_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X03_4XXD
+  - text: sequela
+    code: sequela
+    next: t_X03_4XXS
+- id: q_X03_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X03_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X03_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X03_8XXS
+- id: t_X03_0XXA
+  type: terminal
+  code: X03.0XXA
+  description: Exposure to flames in controlled fire, not in building or structure, initial encounter
+- id: t_X03_0XXD
+  type: terminal
+  code: X03.0XXD
+  description: Exposure to flames in controlled fire, not in building or structure, subsequent encounter
+- id: t_X03_0XXS
+  type: terminal
+  code: X03.0XXS
+  description: Exposure to flames in controlled fire, not in building or structure, sequela
+- id: t_X03_1XXA
+  type: terminal
+  code: X03.1XXA
+  description: Exposure to smoke in controlled fire, not in building or structure, initial encounter
+- id: t_X03_1XXD
+  type: terminal
+  code: X03.1XXD
+  description: Exposure to smoke in controlled fire, not in building or structure, subsequent encounter
+- id: t_X03_1XXS
+  type: terminal
+  code: X03.1XXS
+  description: Exposure to smoke in controlled fire, not in building or structure, sequela
+- id: t_X03_3XXA
+  type: terminal
+  code: X03.3XXA
+  description: Fall due to controlled fire, not in building or structure, initial encounter
+- id: t_X03_3XXD
+  type: terminal
+  code: X03.3XXD
+  description: Fall due to controlled fire, not in building or structure, subsequent encounter
+- id: t_X03_3XXS
+  type: terminal
+  code: X03.3XXS
+  description: Fall due to controlled fire, not in building or structure, sequela
+- id: t_X03_4XXA
+  type: terminal
+  code: X03.4XXA
+  description: Hit by object due to controlled fire, not in building or structure, initial encounter
+- id: t_X03_4XXD
+  type: terminal
+  code: X03.4XXD
+  description: Hit by object due to controlled fire, not in building or structure, subsequent encounter
+- id: t_X03_4XXS
+  type: terminal
+  code: X03.4XXS
+  description: Hit by object due to controlled fire, not in building or structure, sequela
+- id: t_X03_8XXA
+  type: terminal
+  code: X03.8XXA
+  description: Other exposure to controlled fire, not in building or structure, initial encounter
+- id: t_X03_8XXD
+  type: terminal
+  code: X03.8XXD
+  description: Other exposure to controlled fire, not in building or structure, subsequent encounter
+- id: t_X03_8XXS
+  type: terminal
+  code: X03.8XXS
+  description: Other exposure to controlled fire, not in building or structure, sequela

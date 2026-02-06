@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C14
+  title: Malignant neoplasm of other and ill-defined sites in the lip, oral cavity and pharynx
+  description: Guided coding for malignant neoplasm of other and ill-defined sites in the lip, oral cavity and pharynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C14
+nodes:
+- id: q_C14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pharynx, unspecified
+    code: pharynx_unspecified
+    next: t_C14_0
+  - text: Waldeyer's ring
+    code: waldeyer_s_ring
+    next: t_C14_2
+  - text: overlapping sites of lip, oral cavity and pharynx
+    code: overlapping_sites_of_lip_oral_
+    next: t_C14_8
+- id: t_C14_0
+  type: terminal
+  code: C14.0
+  description: Malignant neoplasm of pharynx, unspecified
+- id: t_C14_2
+  type: terminal
+  code: C14.2
+  description: Malignant neoplasm of Waldeyer's ring
+- id: t_C14_8
+  type: terminal
+  code: C14.8
+  description: Malignant neoplasm of overlapping sites of lip, oral cavity and pharynx

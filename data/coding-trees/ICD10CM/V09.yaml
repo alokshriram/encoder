@@ -1,0 +1,281 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V09
+  title: Pedestrian injured in other and unspecified transport accidents
+  description: Guided coding for pedestrian injured in other and unspecified transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V09
+nodes:
+- id: q_V09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nontraffic accident involving other and unspecified motor vehicles
+    code: nontraffic_accident_involving_
+    next: q_V09_0
+  - text: unspecified nontraffic accident
+    code: unspecified_nontraffic_acciden
+    next: q_V09_1
+  - text: traffic accident involving other and unspecified motor vehicles
+    code: traffic_accident_involving_oth
+    next: q_V09_2
+  - text: unspecified traffic accident
+    code: unspecified_traffic_accident
+    next: q_V09_3
+  - text: unspecified transport accident
+    code: unspecified_transport_accident
+    next: q_V09_9
+- id: q_V09_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_00XD
+  - text: sequela
+    code: sequela
+    next: t_V09_00XS
+- id: q_V09_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_01XD
+  - text: sequela
+    code: sequela
+    next: t_V09_01XS
+- id: q_V09_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_09XD
+  - text: sequela
+    code: sequela
+    next: t_V09_09XS
+- id: q_V09_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles
+    code: unspecified_motor_vehicles
+    next: q_V09_00
+  - text: military vehicle
+    code: military_vehicle
+    next: q_V09_01
+  - text: motor vehicles
+    code: motor_vehicles
+    next: q_V09_09
+- id: q_V09_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V09_1XXS
+- id: q_V09_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_20XD
+  - text: sequela
+    code: sequela
+    next: t_V09_20XS
+- id: q_V09_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_21XD
+  - text: sequela
+    code: sequela
+    next: t_V09_21XS
+- id: q_V09_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_29XD
+  - text: sequela
+    code: sequela
+    next: t_V09_29XS
+- id: q_V09_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles
+    code: unspecified_motor_vehicles
+    next: q_V09_20
+  - text: military vehicle
+    code: military_vehicle
+    next: q_V09_21
+  - text: motor vehicles
+    code: motor_vehicles
+    next: q_V09_29
+- id: q_V09_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V09_3XXS
+- id: q_V09_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V09_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V09_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V09_9XXS
+- id: t_V09_00XA
+  type: terminal
+  code: V09.00XA
+  description: Pedestrian injured in nontraffic accident involving unspecified motor vehicles, initial encounter
+- id: t_V09_00XD
+  type: terminal
+  code: V09.00XD
+  description: Pedestrian injured in nontraffic accident involving unspecified motor vehicles, subsequent encounter
+- id: t_V09_00XS
+  type: terminal
+  code: V09.00XS
+  description: Pedestrian injured in nontraffic accident involving unspecified motor vehicles, sequela
+- id: t_V09_01XA
+  type: terminal
+  code: V09.01XA
+  description: Pedestrian injured in nontraffic accident involving military vehicle, initial encounter
+- id: t_V09_01XD
+  type: terminal
+  code: V09.01XD
+  description: Pedestrian injured in nontraffic accident involving military vehicle, subsequent encounter
+- id: t_V09_01XS
+  type: terminal
+  code: V09.01XS
+  description: Pedestrian injured in nontraffic accident involving military vehicle, sequela
+- id: t_V09_09XA
+  type: terminal
+  code: V09.09XA
+  description: Pedestrian injured in nontraffic accident involving other motor vehicles, initial encounter
+- id: t_V09_09XD
+  type: terminal
+  code: V09.09XD
+  description: Pedestrian injured in nontraffic accident involving other motor vehicles, subsequent encounter
+- id: t_V09_09XS
+  type: terminal
+  code: V09.09XS
+  description: Pedestrian injured in nontraffic accident involving other motor vehicles, sequela
+- id: t_V09_1XXA
+  type: terminal
+  code: V09.1XXA
+  description: Pedestrian injured in unspecified nontraffic accident, initial encounter
+- id: t_V09_1XXD
+  type: terminal
+  code: V09.1XXD
+  description: Pedestrian injured in unspecified nontraffic accident, subsequent encounter
+- id: t_V09_1XXS
+  type: terminal
+  code: V09.1XXS
+  description: Pedestrian injured in unspecified nontraffic accident, sequela
+- id: t_V09_20XA
+  type: terminal
+  code: V09.20XA
+  description: Pedestrian injured in traffic accident involving unspecified motor vehicles, initial encounter
+- id: t_V09_20XD
+  type: terminal
+  code: V09.20XD
+  description: Pedestrian injured in traffic accident involving unspecified motor vehicles, subsequent encounter
+- id: t_V09_20XS
+  type: terminal
+  code: V09.20XS
+  description: Pedestrian injured in traffic accident involving unspecified motor vehicles, sequela
+- id: t_V09_21XA
+  type: terminal
+  code: V09.21XA
+  description: Pedestrian injured in traffic accident involving military vehicle, initial encounter
+- id: t_V09_21XD
+  type: terminal
+  code: V09.21XD
+  description: Pedestrian injured in traffic accident involving military vehicle, subsequent encounter
+- id: t_V09_21XS
+  type: terminal
+  code: V09.21XS
+  description: Pedestrian injured in traffic accident involving military vehicle, sequela
+- id: t_V09_29XA
+  type: terminal
+  code: V09.29XA
+  description: Pedestrian injured in traffic accident involving other motor vehicles, initial encounter
+- id: t_V09_29XD
+  type: terminal
+  code: V09.29XD
+  description: Pedestrian injured in traffic accident involving other motor vehicles, subsequent encounter
+- id: t_V09_29XS
+  type: terminal
+  code: V09.29XS
+  description: Pedestrian injured in traffic accident involving other motor vehicles, sequela
+- id: t_V09_3XXA
+  type: terminal
+  code: V09.3XXA
+  description: Pedestrian injured in unspecified traffic accident, initial encounter
+- id: t_V09_3XXD
+  type: terminal
+  code: V09.3XXD
+  description: Pedestrian injured in unspecified traffic accident, subsequent encounter
+- id: t_V09_3XXS
+  type: terminal
+  code: V09.3XXS
+  description: Pedestrian injured in unspecified traffic accident, sequela
+- id: t_V09_9XXA
+  type: terminal
+  code: V09.9XXA
+  description: Pedestrian injured in unspecified transport accident, initial encounter
+- id: t_V09_9XXD
+  type: terminal
+  code: V09.9XXD
+  description: Pedestrian injured in unspecified transport accident, subsequent encounter
+- id: t_V09_9XXS
+  type: terminal
+  code: V09.9XXS
+  description: Pedestrian injured in unspecified transport accident, sequela

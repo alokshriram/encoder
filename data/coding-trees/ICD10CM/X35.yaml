@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X35
+  title: Volcanic eruption
+  description: Guided coding for volcanic eruption
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X35
+nodes:
+- id: q_X35
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X35_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X35_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X35_XXXS
+- id: t_X35_XXXA
+  type: terminal
+  code: X35.XXXA
+  description: Volcanic eruption, initial encounter
+- id: t_X35_XXXD
+  type: terminal
+  code: X35.XXXD
+  description: Volcanic eruption, subsequent encounter
+- id: t_X35_XXXS
+  type: terminal
+  code: X35.XXXS
+  description: Volcanic eruption, sequela

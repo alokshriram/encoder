@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J63
+  title: Pneumoconiosis due to other inorganic dusts
+  description: Guided coding for pneumoconiosis due to other inorganic dusts
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J63
+nodes:
+- id: q_J63
+  type: question
+  question: 'Select the specific type of pneumoconiosis due to other inorganic dusts:'
+  answers:
+  - text: Aluminosis (of lung)
+    code: aluminosis_of_lung
+    next: t_J63_0
+  - text: Bauxite fibrosis (of lung)
+    code: bauxite_fibrosis_of_lung
+    next: t_J63_1
+  - text: Berylliosis
+    code: berylliosis
+    next: t_J63_2
+  - text: Graphite fibrosis (of lung)
+    code: graphite_fibrosis_of_lung
+    next: t_J63_3
+  - text: Siderosis
+    code: siderosis
+    next: t_J63_4
+  - text: Stannosis
+    code: stannosis
+    next: t_J63_5
+  - text: specified inorganic dusts
+    code: specified_inorganic_dusts
+    next: t_J63_6
+- id: t_J63_0
+  type: terminal
+  code: J63.0
+  description: Aluminosis (of lung)
+- id: t_J63_1
+  type: terminal
+  code: J63.1
+  description: Bauxite fibrosis (of lung)
+- id: t_J63_2
+  type: terminal
+  code: J63.2
+  description: Berylliosis
+- id: t_J63_3
+  type: terminal
+  code: J63.3
+  description: Graphite fibrosis (of lung)
+- id: t_J63_4
+  type: terminal
+  code: J63.4
+  description: Siderosis
+- id: t_J63_5
+  type: terminal
+  code: J63.5
+  description: Stannosis
+- id: t_J63_6
+  type: terminal
+  code: J63.6
+  description: Pneumoconiosis due to other specified inorganic dusts

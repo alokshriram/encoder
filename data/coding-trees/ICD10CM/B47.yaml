@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B47
+  title: Mycetoma
+  description: Guided coding for mycetoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B47
+nodes:
+- id: q_B47
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Eumycetoma
+    code: eumycetoma
+    next: t_B47_0
+  - text: Actinomycetoma
+    code: actinomycetoma
+    next: t_B47_1
+  - text: unspecified
+    code: unspecified
+    next: t_B47_9
+- id: t_B47_0
+  type: terminal
+  code: B47.0
+  description: Eumycetoma
+- id: t_B47_1
+  type: terminal
+  code: B47.1
+  description: Actinomycetoma
+- id: t_B47_9
+  type: terminal
+  code: B47.9
+  description: Mycetoma, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J85
+  title: Abscess of lung and mediastinum
+  description: Guided coding for abscess of lung and mediastinum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J85
+nodes:
+- id: q_J85
+  type: question
+  question: 'Select the specific type of abscess of lung and mediastinum:'
+  answers:
+  - text: Gangrene and necrosis of lung
+    code: gangrene_and_necrosis_of_lung
+    next: t_J85_0
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_J85_1
+  - text: without pneumonia
+    code: without_pneumonia
+    next: t_J85_2
+  - text: mediastinum
+    code: mediastinum
+    next: t_J85_3
+- id: t_J85_0
+  type: terminal
+  code: J85.0
+  description: Gangrene and necrosis of lung
+- id: t_J85_1
+  type: terminal
+  code: J85.1
+  description: Abscess of lung with pneumonia
+- id: t_J85_2
+  type: terminal
+  code: J85.2
+  description: Abscess of lung without pneumonia
+- id: t_J85_3
+  type: terminal
+  code: J85.3
+  description: Abscess of mediastinum

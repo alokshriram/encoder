@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z46
+  title: Encounter for fitting and adjustment of other devices
+  description: Guided coding for encounter for fitting and adjustment of other devices
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z46
+nodes:
+- id: q_Z46
+  type: question
+  question: 'Select the specific type of encounter for fitting and adjustment of other devices:'
+  answers:
+  - text: spectacles and contact lenses
+    code: spectacles_and_contact_lenses
+    next: t_Z46_0
+  - text: hearing aid
+    code: hearing_aid
+    next: t_Z46_1
+  - text: related to nervous system and special senses
+    code: related_to_nervous_system_and_
+    next: t_Z46_2
+  - text: dental prosthetic device
+    code: dental_prosthetic_device
+    next: t_Z46_3
+  - text: orthodontic device
+    code: orthodontic_device
+    next: t_Z46_4
+  - text: gastrointestinal appliance and device
+    code: gastrointestinal_appliance_and
+    next: q_Z46_5
+  - text: urinary device
+    code: urinary_device
+    next: t_Z46_6
+  - text: specified devices
+    code: specified_devices
+    next: q_Z46_8
+  - text: unspecified device
+    code: unspecified_device
+    next: t_Z46_9
+- id: q_Z46_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: gastric lap band
+    code: gastric_lap_band
+    next: t_Z46_51
+  - text: Encounter for fitting and adjustment of other gastrointestinal appliance and device
+    code: encounter_for_fitting_and_adju
+    next: t_Z46_59
+- id: q_Z46_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: insulin pump
+    code: insulin_pump
+    next: t_Z46_81
+  - text: non-vascular catheter
+    code: non_vascular_catheter
+    next: t_Z46_82
+  - text: Encounter for fitting and adjustment of other specified devices
+    code: encounter_for_fitting_and_adju
+    next: t_Z46_89
+- id: t_Z46_0
+  type: terminal
+  code: Z46.0
+  description: Encounter for fitting and adjustment of spectacles and contact lenses
+- id: t_Z46_1
+  type: terminal
+  code: Z46.1
+  description: Encounter for fitting and adjustment of hearing aid
+- id: t_Z46_2
+  type: terminal
+  code: Z46.2
+  description: Encounter for fitting and adjustment of other devices related to nervous system and special senses
+- id: t_Z46_3
+  type: terminal
+  code: Z46.3
+  description: Encounter for fitting and adjustment of dental prosthetic device
+- id: t_Z46_4
+  type: terminal
+  code: Z46.4
+  description: Encounter for fitting and adjustment of orthodontic device
+- id: t_Z46_51
+  type: terminal
+  code: Z46.51
+  description: Encounter for fitting and adjustment of gastric lap band
+- id: t_Z46_59
+  type: terminal
+  code: Z46.59
+  description: Encounter for fitting and adjustment of other gastrointestinal appliance and device
+- id: t_Z46_6
+  type: terminal
+  code: Z46.6
+  description: Encounter for fitting and adjustment of urinary device
+- id: t_Z46_81
+  type: terminal
+  code: Z46.81
+  description: Encounter for fitting and adjustment of insulin pump
+- id: t_Z46_82
+  type: terminal
+  code: Z46.82
+  description: Encounter for fitting and adjustment of non-vascular catheter
+- id: t_Z46_89
+  type: terminal
+  code: Z46.89
+  description: Encounter for fitting and adjustment of other specified devices
+- id: t_Z46_9
+  type: terminal
+  code: Z46.9
+  description: Encounter for fitting and adjustment of unspecified device

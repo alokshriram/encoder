@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J62
+  title: Pneumoconiosis due to dust containing silica
+  description: Guided coding for pneumoconiosis due to dust containing silica
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J62
+nodes:
+- id: q_J62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: talc dust
+    code: talc_dust
+    next: t_J62_0
+  - text: other dust containing silica
+    code: other_dust_containing_silica
+    next: t_J62_8
+- id: t_J62_0
+  type: terminal
+  code: J62.0
+  description: Pneumoconiosis due to talc dust
+- id: t_J62_8
+  type: terminal
+  code: J62.8
+  description: Pneumoconiosis due to other dust containing silica

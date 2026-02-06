@@ -1,0 +1,379 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G47
+  title: Sleep disorders
+  description: Guided coding for sleep disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G47
+nodes:
+- id: q_G47
+  type: question
+  question: 'Select the specific type of sleep disorders:'
+  answers:
+  - text: Insomnia
+    code: insomnia
+    next: q_G47_0
+  - text: Hypersomnia
+    code: hypersomnia
+    next: q_G47_1
+  - text: Circadian rhythm sleep disorders
+    code: circadian_rhythm_sleep_disorde
+    next: q_G47_2
+  - text: apnea
+    code: apnea
+    next: q_G47_3
+  - text: Narcolepsy and cataplexy
+    code: narcolepsy_and_cataplexy
+    next: q_G47_4
+  - text: Parasomnia
+    code: parasomnia
+    next: q_G47_5
+  - text: related movement disorders
+    code: related_movement_disorders
+    next: q_G47_6
+  - text: Other sleep disorders
+    code: other_sleep_disorders
+    next: t_G47_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_G47_9
+- id: q_G47_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G47_00
+  - text: due to medical condition
+    code: due_to_medical_condition
+    next: t_G47_01
+  - text: Other insomnia
+    code: other_insomnia
+    next: t_G47_09
+- id: q_G47_1
+  type: question
+  question: 'Select the specific type of hypersomnia:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G47_10
+  - text: Idiopathic hypersomnia with long sleep time
+    code: idiopathic_hypersomnia_with_lo
+    next: t_G47_11
+  - text: Idiopathic hypersomnia without long sleep time
+    code: idiopathic_hypersomnia_without
+    next: t_G47_12
+  - text: Recurrent hypersomnia
+    code: recurrent_hypersomnia
+    next: t_G47_13
+  - text: due to medical condition
+    code: due_to_medical_condition
+    next: t_G47_14
+  - text: Other hypersomnia
+    code: other_hypersomnia
+    next: t_G47_19
+- id: q_G47_2
+  type: question
+  question: 'Select the specific type of circadian rhythm sleep disorders:'
+  answers:
+  - text: disorder, unspecified type
+    code: disorder_unspecified_type
+    next: t_G47_20
+  - text: disorder, delayed sleep phase type
+    code: disorder_delayed_sleep_phase_t
+    next: t_G47_21
+  - text: disorder, advanced sleep phase type
+    code: disorder_advanced_sleep_phase_
+    next: t_G47_22
+  - text: disorder, irregular sleep wake type
+    code: disorder_irregular_sleep_wake_
+    next: t_G47_23
+  - text: disorder, free running type
+    code: disorder_free_running_type
+    next: t_G47_24
+  - text: disorder, jet lag type
+    code: disorder_jet_lag_type
+    next: t_G47_25
+  - text: disorder, shift work type
+    code: disorder_shift_work_type
+    next: t_G47_26
+  - text: disorder in conditions classified elsewhere
+    code: disorder_in_conditions_classif
+    next: t_G47_27
+  - text: Other circadian rhythm sleep disorder
+    code: other_circadian_rhythm_sleep_d
+    next: t_G47_29
+- id: q_G47_3
+  type: question
+  question: 'Select the specific type of sleep apnea:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G47_30
+  - text: Primary central sleep apnea
+    code: primary_central_sleep_apnea
+    next: t_G47_31
+  - text: High altitude periodic breathing
+    code: high_altitude_periodic_breathi
+    next: t_G47_32
+  - text: Obstructive sleep apnea (adult) (pediatric)
+    code: obstructive_sleep_apnea_adult_
+    next: t_G47_33
+  - text: Idiopathic sleep related nonobstructive alveolar hypoventilation
+    code: idiopathic_sleep_related_nonob
+    next: t_G47_34
+  - text: Congenital central alveolar hypoventilation syndrome
+    code: congenital_central_alveolar_hy
+    next: t_G47_35
+  - text: related hypoventilation in conditions classified elsewhere
+    code: related_hypoventilation_in_con
+    next: t_G47_36
+  - text: Central sleep apnea in conditions classified elsewhere
+    code: central_sleep_apnea_in_conditi
+    next: t_G47_37
+  - text: Other sleep apnea
+    code: other_sleep_apnea
+    next: t_G47_39
+- id: q_G47_41
+  type: question
+  question: 'Select the specific type of narcolepsy:'
+  answers:
+  - text: with cataplexy
+    code: with_cataplexy
+    next: t_G47_411
+  - text: without cataplexy
+    code: without_cataplexy
+    next: t_G47_419
+- id: q_G47_42
+  type: question
+  question: 'Select the specific type of narcolepsy in conditions classified elsewhere:'
+  answers:
+  - text: with cataplexy
+    code: with_cataplexy
+    next: t_G47_421
+  - text: without cataplexy
+    code: without_cataplexy
+    next: t_G47_429
+- id: q_G47_4
+  type: question
+  question: 'Select the specific type of narcolepsy and cataplexy:'
+  answers:
+  - text: Narcolepsy
+    code: narcolepsy
+    next: q_G47_41
+  - text: in conditions classified elsewhere
+    code: in_conditions_classified_elsew
+    next: q_G47_42
+- id: q_G47_5
+  type: question
+  question: 'Select the specific type of parasomnia:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G47_50
+  - text: Confusional arousals
+    code: confusional_arousals
+    next: t_G47_51
+  - text: REM sleep behavior disorder
+    code: rem_sleep_behavior_disorder
+    next: t_G47_52
+  - text: Recurrent isolated sleep paralysis
+    code: recurrent_isolated_sleep_paral
+    next: t_G47_53
+  - text: in conditions classified elsewhere
+    code: in_conditions_classified_elsew
+    next: t_G47_54
+  - text: Other parasomnia
+    code: other_parasomnia
+    next: t_G47_59
+- id: q_G47_6
+  type: question
+  question: 'Select the specific type of sleep related movement disorders:'
+  answers:
+  - text: Periodic limb movement disorder
+    code: periodic_limb_movement_disorde
+    next: t_G47_61
+  - text: leg cramps
+    code: leg_cramps
+    next: t_G47_62
+  - text: bruxism
+    code: bruxism
+    next: t_G47_63
+  - text: Other sleep related movement disorders
+    code: other_sleep_related_movement_d
+    next: t_G47_69
+- id: t_G47_00
+  type: terminal
+  code: G47.00
+  description: Insomnia, unspecified
+- id: t_G47_01
+  type: terminal
+  code: G47.01
+  description: Insomnia due to medical condition
+- id: t_G47_09
+  type: terminal
+  code: G47.09
+  description: Other insomnia
+- id: t_G47_10
+  type: terminal
+  code: G47.10
+  description: Hypersomnia, unspecified
+- id: t_G47_11
+  type: terminal
+  code: G47.11
+  description: Idiopathic hypersomnia with long sleep time
+- id: t_G47_12
+  type: terminal
+  code: G47.12
+  description: Idiopathic hypersomnia without long sleep time
+- id: t_G47_13
+  type: terminal
+  code: G47.13
+  description: Recurrent hypersomnia
+- id: t_G47_14
+  type: terminal
+  code: G47.14
+  description: Hypersomnia due to medical condition
+- id: t_G47_19
+  type: terminal
+  code: G47.19
+  description: Other hypersomnia
+- id: t_G47_20
+  type: terminal
+  code: G47.20
+  description: Circadian rhythm sleep disorder, unspecified type
+- id: t_G47_21
+  type: terminal
+  code: G47.21
+  description: Circadian rhythm sleep disorder, delayed sleep phase type
+- id: t_G47_22
+  type: terminal
+  code: G47.22
+  description: Circadian rhythm sleep disorder, advanced sleep phase type
+- id: t_G47_23
+  type: terminal
+  code: G47.23
+  description: Circadian rhythm sleep disorder, irregular sleep wake type
+- id: t_G47_24
+  type: terminal
+  code: G47.24
+  description: Circadian rhythm sleep disorder, free running type
+- id: t_G47_25
+  type: terminal
+  code: G47.25
+  description: Circadian rhythm sleep disorder, jet lag type
+- id: t_G47_26
+  type: terminal
+  code: G47.26
+  description: Circadian rhythm sleep disorder, shift work type
+- id: t_G47_27
+  type: terminal
+  code: G47.27
+  description: Circadian rhythm sleep disorder in conditions classified elsewhere
+- id: t_G47_29
+  type: terminal
+  code: G47.29
+  description: Other circadian rhythm sleep disorder
+- id: t_G47_30
+  type: terminal
+  code: G47.30
+  description: Sleep apnea, unspecified
+- id: t_G47_31
+  type: terminal
+  code: G47.31
+  description: Primary central sleep apnea
+- id: t_G47_32
+  type: terminal
+  code: G47.32
+  description: High altitude periodic breathing
+- id: t_G47_33
+  type: terminal
+  code: G47.33
+  description: Obstructive sleep apnea (adult) (pediatric)
+- id: t_G47_34
+  type: terminal
+  code: G47.34
+  description: Idiopathic sleep related nonobstructive alveolar hypoventilation
+- id: t_G47_35
+  type: terminal
+  code: G47.35
+  description: Congenital central alveolar hypoventilation syndrome
+- id: t_G47_36
+  type: terminal
+  code: G47.36
+  description: Sleep related hypoventilation in conditions classified elsewhere
+- id: t_G47_37
+  type: terminal
+  code: G47.37
+  description: Central sleep apnea in conditions classified elsewhere
+- id: t_G47_39
+  type: terminal
+  code: G47.39
+  description: Other sleep apnea
+- id: t_G47_411
+  type: terminal
+  code: G47.411
+  description: Narcolepsy with cataplexy
+- id: t_G47_419
+  type: terminal
+  code: G47.419
+  description: Narcolepsy without cataplexy
+- id: t_G47_421
+  type: terminal
+  code: G47.421
+  description: Narcolepsy in conditions classified elsewhere with cataplexy
+- id: t_G47_429
+  type: terminal
+  code: G47.429
+  description: Narcolepsy in conditions classified elsewhere without cataplexy
+- id: t_G47_50
+  type: terminal
+  code: G47.50
+  description: Parasomnia, unspecified
+- id: t_G47_51
+  type: terminal
+  code: G47.51
+  description: Confusional arousals
+- id: t_G47_52
+  type: terminal
+  code: G47.52
+  description: REM sleep behavior disorder
+- id: t_G47_53
+  type: terminal
+  code: G47.53
+  description: Recurrent isolated sleep paralysis
+- id: t_G47_54
+  type: terminal
+  code: G47.54
+  description: Parasomnia in conditions classified elsewhere
+- id: t_G47_59
+  type: terminal
+  code: G47.59
+  description: Other parasomnia
+- id: t_G47_61
+  type: terminal
+  code: G47.61
+  description: Periodic limb movement disorder
+- id: t_G47_62
+  type: terminal
+  code: G47.62
+  description: Sleep related leg cramps
+- id: t_G47_63
+  type: terminal
+  code: G47.63
+  description: Sleep related bruxism
+- id: t_G47_69
+  type: terminal
+  code: G47.69
+  description: Other sleep related movement disorders
+- id: t_G47_8
+  type: terminal
+  code: G47.8
+  description: Other sleep disorders
+- id: t_G47_9
+  type: terminal
+  code: G47.9
+  description: Sleep disorder, unspecified

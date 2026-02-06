@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I34
+  title: Nonrheumatic mitral valve disorders
+  description: Guided coding for nonrheumatic mitral valve disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I34
+nodes:
+- id: q_I34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (valve) insufficiency
+    code: valve_insufficiency
+    next: t_I34_0
+  - text: (valve) prolapse
+    code: valve_prolapse
+    next: t_I34_1
+  - text: (valve) stenosis
+    code: valve_stenosis
+    next: t_I34_2
+  - text: Other nonrheumatic mitral valve disorders
+    code: other_nonrheumatic_mitral_valv
+    next: q_I34_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_I34_9
+- id: q_I34_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nonrheumatic mitral (valve) annulus calcification
+    code: nonrheumatic_mitral_valve_annu
+    next: t_I34_81
+  - text: Other nonrheumatic mitral valve disorders
+    code: other_nonrheumatic_mitral_valv
+    next: t_I34_89
+- id: t_I34_0
+  type: terminal
+  code: I34.0
+  description: Nonrheumatic mitral (valve) insufficiency
+- id: t_I34_1
+  type: terminal
+  code: I34.1
+  description: Nonrheumatic mitral (valve) prolapse
+- id: t_I34_2
+  type: terminal
+  code: I34.2
+  description: Nonrheumatic mitral (valve) stenosis
+- id: t_I34_81
+  type: terminal
+  code: I34.81
+  description: Nonrheumatic mitral (valve) annulus calcification
+- id: t_I34_89
+  type: terminal
+  code: I34.89
+  description: Other nonrheumatic mitral valve disorders
+- id: t_I34_9
+  type: terminal
+  code: I34.9
+  description: Nonrheumatic mitral valve disorder, unspecified

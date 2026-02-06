@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B82
+  title: Unspecified intestinal parasitism
+  description: Guided coding for unspecified intestinal parasitism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B82
+nodes:
+- id: q_B82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intestinal helminthiasis, unspecified
+    code: intestinal_helminthiasis_unspe
+    next: t_B82_0
+  - text: Intestinal parasitism, unspecified
+    code: intestinal_parasitism_unspecif
+    next: t_B82_9
+- id: t_B82_0
+  type: terminal
+  code: B82.0
+  description: Intestinal helminthiasis, unspecified
+- id: t_B82_9
+  type: terminal
+  code: B82.9
+  description: Intestinal parasitism, unspecified

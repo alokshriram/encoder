@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P74
+  title: Other transitory neonatal electrolyte and metabolic disturbances
+  description: Guided coding for other transitory neonatal electrolyte and metabolic disturbances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P74
+nodes:
+- id: q_P74
+  type: question
+  question: 'Select the specific type of other transitory neonatal electrolyte and metabolic disturbances:'
+  answers:
+  - text: Late metabolic acidosis of newborn
+    code: late_metabolic_acidosis_of_new
+    next: t_P74_0
+  - text: Dehydration of newborn
+    code: dehydration_of_newborn
+    next: t_P74_1
+  - text: Disturbances of sodium balance of newborn
+    code: disturbances_of_sodium_balance
+    next: q_P74_2
+  - text: Disturbances of potassium balance of newborn
+    code: disturbances_of_potassium_bala
+    next: q_P74_3
+  - text: electrolyte disturbances of newborn
+    code: electrolyte_disturbances_of_ne
+    next: q_P74_4
+  - text: Transitory tyrosinemia of newborn
+    code: transitory_tyrosinemia_of_newb
+    next: t_P74_5
+  - text: Transitory hyperammonemia of newborn
+    code: transitory_hyperammonemia_of_n
+    next: t_P74_6
+  - text: metabolic disturbances of newborn
+    code: metabolic_disturbances_of_newb
+    next: t_P74_8
+  - text: Transitory metabolic disturbance of newborn, unspecified
+    code: transitory_metabolic_disturban
+    next: t_P74_9
+- id: q_P74_2
+  type: question
+  question: 'Select the specific type of disturbances of sodium balance of newborn:'
+  answers:
+  - text: Hypernatremia of newborn
+    code: hypernatremia_of_newborn
+    next: t_P74_21
+  - text: Hyponatremia of newborn
+    code: hyponatremia_of_newborn
+    next: t_P74_22
+- id: q_P74_3
+  type: question
+  question: 'Select the specific type of disturbances of potassium balance of newborn:'
+  answers:
+  - text: Hyperkalemia of newborn
+    code: hyperkalemia_of_newborn
+    next: t_P74_31
+  - text: Hypokalemia of newborn
+    code: hypokalemia_of_newborn
+    next: t_P74_32
+- id: q_P74_42
+  type: question
+  question: 'Select the specific type of disturbances of chlorine balance of newborn:'
+  answers:
+  - text: Hyperchloremia of newborn
+    code: hyperchloremia_of_newborn
+    next: t_P74_421
+  - text: Hypochloremia of newborn
+    code: hypochloremia_of_newborn
+    next: t_P74_422
+- id: q_P74_4
+  type: question
+  question: 'Select the specific type of other transitory electrolyte disturbances of newborn:'
+  answers:
+  - text: Alkalosis of newborn
+    code: alkalosis_of_newborn
+    next: t_P74_41
+  - text: Disturbances of chlorine balance of newborn
+    code: disturbances_of_chlorine_balan
+    next: q_P74_42
+  - text: disturbance of newborn
+    code: disturbance_of_newborn
+    next: t_P74_49
+- id: t_P74_0
+  type: terminal
+  code: P74.0
+  description: Late metabolic acidosis of newborn
+- id: t_P74_1
+  type: terminal
+  code: P74.1
+  description: Dehydration of newborn
+- id: t_P74_21
+  type: terminal
+  code: P74.21
+  description: Hypernatremia of newborn
+- id: t_P74_22
+  type: terminal
+  code: P74.22
+  description: Hyponatremia of newborn
+- id: t_P74_31
+  type: terminal
+  code: P74.31
+  description: Hyperkalemia of newborn
+- id: t_P74_32
+  type: terminal
+  code: P74.32
+  description: Hypokalemia of newborn
+- id: t_P74_41
+  type: terminal
+  code: P74.41
+  description: Alkalosis of newborn
+- id: t_P74_421
+  type: terminal
+  code: P74.421
+  description: Hyperchloremia of newborn
+- id: t_P74_422
+  type: terminal
+  code: P74.422
+  description: Hypochloremia of newborn
+- id: t_P74_49
+  type: terminal
+  code: P74.49
+  description: Other transitory electrolyte disturbance of newborn
+- id: t_P74_5
+  type: terminal
+  code: P74.5
+  description: Transitory tyrosinemia of newborn
+- id: t_P74_6
+  type: terminal
+  code: P74.6
+  description: Transitory hyperammonemia of newborn
+- id: t_P74_8
+  type: terminal
+  code: P74.8
+  description: Other transitory metabolic disturbances of newborn
+- id: t_P74_9
+  type: terminal
+  code: P74.9
+  description: Transitory metabolic disturbance of newborn, unspecified

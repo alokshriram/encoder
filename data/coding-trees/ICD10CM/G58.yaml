@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G58
+  title: Other mononeuropathies
+  description: Guided coding for other mononeuropathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G58
+nodes:
+- id: q_G58
+  type: question
+  question: 'Select the specific type of other mononeuropathies:'
+  answers:
+  - text: Intercostal neuropathy
+    code: intercostal_neuropathy
+    next: t_G58_0
+  - text: Mononeuritis multiplex
+    code: mononeuritis_multiplex
+    next: t_G58_7
+  - text: specified mononeuropathies
+    code: specified_mononeuropathies
+    next: t_G58_8
+  - text: Mononeuropathy, unspecified
+    code: mononeuropathy_unspecified
+    next: t_G58_9
+- id: t_G58_0
+  type: terminal
+  code: G58.0
+  description: Intercostal neuropathy
+- id: t_G58_7
+  type: terminal
+  code: G58.7
+  description: Mononeuritis multiplex
+- id: t_G58_8
+  type: terminal
+  code: G58.8
+  description: Other specified mononeuropathies
+- id: t_G58_9
+  type: terminal
+  code: G58.9
+  description: Mononeuropathy, unspecified

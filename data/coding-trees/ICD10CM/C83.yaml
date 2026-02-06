@@ -1,0 +1,617 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C83
+  title: Non-follicular lymphoma
+  description: Guided coding for non-follicular lymphoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C83
+nodes:
+- id: q_C83
+  type: question
+  question: 'Select the specific type of non-follicular lymphoma:'
+  answers:
+  - text: Small cell B-cell lymphoma
+    code: small_cell_b_cell_lymphoma
+    next: q_C83_0
+  - text: Mantle cell lymphoma
+    code: mantle_cell_lymphoma
+    next: q_C83_1
+  - text: Diffuse large B-cell lymphoma
+    code: diffuse_large_b_cell_lymphoma
+    next: q_C83_3
+  - text: Lymphoblastic (diffuse) lymphoma
+    code: lymphoblastic_diffuse_lymphoma
+    next: q_C83_5
+  - text: Burkitt lymphoma
+    code: burkitt_lymphoma
+    next: q_C83_7
+  - text: Other non-follicular lymphoma
+    code: other_non_follicular_lymphoma
+    next: q_C83_8
+  - text: (diffuse) lymphoma, unspecified
+    code: diffuse_lymphoma_unspecified
+    next: q_C83_9
+- id: q_C83_0
+  type: question
+  question: 'Select the specific type of small cell b-cell lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_00
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_01
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_02
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_03
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_04
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_05
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_06
+  - text: spleen
+    code: spleen
+    next: t_C83_07
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_08
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_09
+  - text: in remission
+    code: in_remission
+    next: t_C83_0A
+- id: q_C83_1
+  type: question
+  question: 'Select the specific type of mantle cell lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_10
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_11
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_12
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_13
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_14
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_15
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_16
+  - text: spleen
+    code: spleen
+    next: t_C83_17
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_18
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_19
+  - text: in remission
+    code: in_remission
+    next: t_C83_1A
+- id: q_C83_39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary central nervous system lymphoma
+    code: primary_central_nervous_system
+    next: t_C83_390
+  - text: lymphoma of other extranodal and solid organ sites
+    code: lymphoma_of_other_extranodal_a
+    next: t_C83_398
+- id: q_C83_3
+  type: question
+  question: 'Select the specific type of diffuse large b-cell lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_30
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_31
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_32
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_33
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_34
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_35
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_36
+  - text: spleen
+    code: spleen
+    next: t_C83_37
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_38
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: q_C83_39
+  - text: in remission
+    code: in_remission
+    next: t_C83_3A
+- id: q_C83_5
+  type: question
+  question: 'Select the specific type of lymphoblastic (diffuse) lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_50
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_51
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_52
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_53
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_54
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_55
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_56
+  - text: spleen
+    code: spleen
+    next: t_C83_57
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_58
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_59
+  - text: in remission
+    code: in_remission
+    next: t_C83_5A
+- id: q_C83_7
+  type: question
+  question: 'Select the specific type of burkitt lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_70
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_71
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_72
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_73
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_74
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_75
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_76
+  - text: spleen
+    code: spleen
+    next: t_C83_77
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_78
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_79
+  - text: in remission
+    code: in_remission
+    next: t_C83_7A
+- id: q_C83_8
+  type: question
+  question: 'Select the specific type of other non-follicular lymphoma:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_80
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_81
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_82
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_83
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_84
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_85
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_86
+  - text: spleen
+    code: spleen
+    next: t_C83_87
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_88
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_89
+  - text: in remission
+    code: in_remission
+    next: t_C83_8A
+- id: q_C83_9
+  type: question
+  question: 'Select the specific type of non-follicular (diffuse) lymphoma, unspecified:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C83_90
+  - text: lymph nodes of head, face, and neck
+    code: lymph_nodes_of_head_face_and_n
+    next: t_C83_91
+  - text: intrathoracic lymph nodes
+    code: intrathoracic_lymph_nodes
+    next: t_C83_92
+  - text: intra-abdominal lymph nodes
+    code: intra_abdominal_lymph_nodes
+    next: t_C83_93
+  - text: lymph nodes of axilla and upper limb
+    code: lymph_nodes_of_axilla_and_uppe
+    next: t_C83_94
+  - text: lymph nodes of inguinal region and lower limb
+    code: lymph_nodes_of_inguinal_region
+    next: t_C83_95
+  - text: intrapelvic lymph nodes
+    code: intrapelvic_lymph_nodes
+    next: t_C83_96
+  - text: spleen
+    code: spleen
+    next: t_C83_97
+  - text: lymph nodes of multiple sites
+    code: lymph_nodes_of_multiple_sites
+    next: t_C83_98
+  - text: extranodal and solid organ sites
+    code: extranodal_and_solid_organ_sit
+    next: t_C83_99
+  - text: in remission
+    code: in_remission
+    next: t_C83_9A
+- id: t_C83_00
+  type: terminal
+  code: C83.00
+  description: Small cell B-cell lymphoma, unspecified site
+- id: t_C83_01
+  type: terminal
+  code: C83.01
+  description: Small cell B-cell lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_02
+  type: terminal
+  code: C83.02
+  description: Small cell B-cell lymphoma, intrathoracic lymph nodes
+- id: t_C83_03
+  type: terminal
+  code: C83.03
+  description: Small cell B-cell lymphoma, intra-abdominal lymph nodes
+- id: t_C83_04
+  type: terminal
+  code: C83.04
+  description: Small cell B-cell lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_05
+  type: terminal
+  code: C83.05
+  description: Small cell B-cell lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_06
+  type: terminal
+  code: C83.06
+  description: Small cell B-cell lymphoma, intrapelvic lymph nodes
+- id: t_C83_07
+  type: terminal
+  code: C83.07
+  description: Small cell B-cell lymphoma, spleen
+- id: t_C83_08
+  type: terminal
+  code: C83.08
+  description: Small cell B-cell lymphoma, lymph nodes of multiple sites
+- id: t_C83_09
+  type: terminal
+  code: C83.09
+  description: Small cell B-cell lymphoma, extranodal and solid organ sites
+- id: t_C83_0A
+  type: terminal
+  code: C83.0A
+  description: Small cell B-cell lymphoma, in remission
+- id: t_C83_10
+  type: terminal
+  code: C83.10
+  description: Mantle cell lymphoma, unspecified site
+- id: t_C83_11
+  type: terminal
+  code: C83.11
+  description: Mantle cell lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_12
+  type: terminal
+  code: C83.12
+  description: Mantle cell lymphoma, intrathoracic lymph nodes
+- id: t_C83_13
+  type: terminal
+  code: C83.13
+  description: Mantle cell lymphoma, intra-abdominal lymph nodes
+- id: t_C83_14
+  type: terminal
+  code: C83.14
+  description: Mantle cell lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_15
+  type: terminal
+  code: C83.15
+  description: Mantle cell lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_16
+  type: terminal
+  code: C83.16
+  description: Mantle cell lymphoma, intrapelvic lymph nodes
+- id: t_C83_17
+  type: terminal
+  code: C83.17
+  description: Mantle cell lymphoma, spleen
+- id: t_C83_18
+  type: terminal
+  code: C83.18
+  description: Mantle cell lymphoma, lymph nodes of multiple sites
+- id: t_C83_19
+  type: terminal
+  code: C83.19
+  description: Mantle cell lymphoma, extranodal and solid organ sites
+- id: t_C83_1A
+  type: terminal
+  code: C83.1A
+  description: Mantle cell lymphoma, in remission
+- id: t_C83_30
+  type: terminal
+  code: C83.30
+  description: Diffuse large B-cell lymphoma, unspecified site
+- id: t_C83_31
+  type: terminal
+  code: C83.31
+  description: Diffuse large B-cell lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_32
+  type: terminal
+  code: C83.32
+  description: Diffuse large B-cell lymphoma, intrathoracic lymph nodes
+- id: t_C83_33
+  type: terminal
+  code: C83.33
+  description: Diffuse large B-cell lymphoma, intra-abdominal lymph nodes
+- id: t_C83_34
+  type: terminal
+  code: C83.34
+  description: Diffuse large B-cell lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_35
+  type: terminal
+  code: C83.35
+  description: Diffuse large B-cell lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_36
+  type: terminal
+  code: C83.36
+  description: Diffuse large B-cell lymphoma, intrapelvic lymph nodes
+- id: t_C83_37
+  type: terminal
+  code: C83.37
+  description: Diffuse large B-cell lymphoma, spleen
+- id: t_C83_38
+  type: terminal
+  code: C83.38
+  description: Diffuse large B-cell lymphoma, lymph nodes of multiple sites
+- id: t_C83_390
+  type: terminal
+  code: C83.390
+  description: Primary central nervous system lymphoma
+- id: t_C83_398
+  type: terminal
+  code: C83.398
+  description: Diffuse large B-cell lymphoma of other extranodal and solid organ sites
+- id: t_C83_3A
+  type: terminal
+  code: C83.3A
+  description: Diffuse large B-cell lymphoma, in remission
+- id: t_C83_50
+  type: terminal
+  code: C83.50
+  description: Lymphoblastic (diffuse) lymphoma, unspecified site
+- id: t_C83_51
+  type: terminal
+  code: C83.51
+  description: Lymphoblastic (diffuse) lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_52
+  type: terminal
+  code: C83.52
+  description: Lymphoblastic (diffuse) lymphoma, intrathoracic lymph nodes
+- id: t_C83_53
+  type: terminal
+  code: C83.53
+  description: Lymphoblastic (diffuse) lymphoma, intra-abdominal lymph nodes
+- id: t_C83_54
+  type: terminal
+  code: C83.54
+  description: Lymphoblastic (diffuse) lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_55
+  type: terminal
+  code: C83.55
+  description: Lymphoblastic (diffuse) lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_56
+  type: terminal
+  code: C83.56
+  description: Lymphoblastic (diffuse) lymphoma, intrapelvic lymph nodes
+- id: t_C83_57
+  type: terminal
+  code: C83.57
+  description: Lymphoblastic (diffuse) lymphoma, spleen
+- id: t_C83_58
+  type: terminal
+  code: C83.58
+  description: Lymphoblastic (diffuse) lymphoma, lymph nodes of multiple sites
+- id: t_C83_59
+  type: terminal
+  code: C83.59
+  description: Lymphoblastic (diffuse) lymphoma, extranodal and solid organ sites
+- id: t_C83_5A
+  type: terminal
+  code: C83.5A
+  description: Lymphoblastic (diffuse) lymphoma, in remission
+- id: t_C83_70
+  type: terminal
+  code: C83.70
+  description: Burkitt lymphoma, unspecified site
+- id: t_C83_71
+  type: terminal
+  code: C83.71
+  description: Burkitt lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_72
+  type: terminal
+  code: C83.72
+  description: Burkitt lymphoma, intrathoracic lymph nodes
+- id: t_C83_73
+  type: terminal
+  code: C83.73
+  description: Burkitt lymphoma, intra-abdominal lymph nodes
+- id: t_C83_74
+  type: terminal
+  code: C83.74
+  description: Burkitt lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_75
+  type: terminal
+  code: C83.75
+  description: Burkitt lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_76
+  type: terminal
+  code: C83.76
+  description: Burkitt lymphoma, intrapelvic lymph nodes
+- id: t_C83_77
+  type: terminal
+  code: C83.77
+  description: Burkitt lymphoma, spleen
+- id: t_C83_78
+  type: terminal
+  code: C83.78
+  description: Burkitt lymphoma, lymph nodes of multiple sites
+- id: t_C83_79
+  type: terminal
+  code: C83.79
+  description: Burkitt lymphoma, extranodal and solid organ sites
+- id: t_C83_7A
+  type: terminal
+  code: C83.7A
+  description: Burkitt lymphoma, in remission
+- id: t_C83_80
+  type: terminal
+  code: C83.80
+  description: Other non-follicular lymphoma, unspecified site
+- id: t_C83_81
+  type: terminal
+  code: C83.81
+  description: Other non-follicular lymphoma, lymph nodes of head, face, and neck
+- id: t_C83_82
+  type: terminal
+  code: C83.82
+  description: Other non-follicular lymphoma, intrathoracic lymph nodes
+- id: t_C83_83
+  type: terminal
+  code: C83.83
+  description: Other non-follicular lymphoma, intra-abdominal lymph nodes
+- id: t_C83_84
+  type: terminal
+  code: C83.84
+  description: Other non-follicular lymphoma, lymph nodes of axilla and upper limb
+- id: t_C83_85
+  type: terminal
+  code: C83.85
+  description: Other non-follicular lymphoma, lymph nodes of inguinal region and lower limb
+- id: t_C83_86
+  type: terminal
+  code: C83.86
+  description: Other non-follicular lymphoma, intrapelvic lymph nodes
+- id: t_C83_87
+  type: terminal
+  code: C83.87
+  description: Other non-follicular lymphoma, spleen
+- id: t_C83_88
+  type: terminal
+  code: C83.88
+  description: Other non-follicular lymphoma, lymph nodes of multiple sites
+- id: t_C83_89
+  type: terminal
+  code: C83.89
+  description: Other non-follicular lymphoma, extranodal and solid organ sites
+- id: t_C83_8A
+  type: terminal
+  code: C83.8A
+  description: Other non-follicular lymphoma, in remission
+- id: t_C83_90
+  type: terminal
+  code: C83.90
+  description: Non-follicular (diffuse) lymphoma, unspecified, unspecified site
+- id: t_C83_91
+  type: terminal
+  code: C83.91
+  description: Non-follicular (diffuse) lymphoma, unspecified, lymph nodes of head, face, and neck
+- id: t_C83_92
+  type: terminal
+  code: C83.92
+  description: Non-follicular (diffuse) lymphoma, unspecified, intrathoracic lymph nodes
+- id: t_C83_93
+  type: terminal
+  code: C83.93
+  description: Non-follicular (diffuse) lymphoma, unspecified, intra-abdominal lymph nodes
+- id: t_C83_94
+  type: terminal
+  code: C83.94
+  description: Non-follicular (diffuse) lymphoma, unspecified, lymph nodes of axilla and upper limb
+- id: t_C83_95
+  type: terminal
+  code: C83.95
+  description: Non-follicular (diffuse) lymphoma, unspecified, lymph nodes of inguinal region and lower limb
+- id: t_C83_96
+  type: terminal
+  code: C83.96
+  description: Non-follicular (diffuse) lymphoma, unspecified, intrapelvic lymph nodes
+- id: t_C83_97
+  type: terminal
+  code: C83.97
+  description: Non-follicular (diffuse) lymphoma, unspecified, spleen
+- id: t_C83_98
+  type: terminal
+  code: C83.98
+  description: Non-follicular (diffuse) lymphoma, unspecified, lymph nodes of multiple sites
+- id: t_C83_99
+  type: terminal
+  code: C83.99
+  description: Non-follicular (diffuse) lymphoma, unspecified, extranodal and solid organ sites
+- id: t_C83_9A
+  type: terminal
+  code: C83.9A
+  description: Non-follicular (diffuse) lymphoma, unspecified, in remission

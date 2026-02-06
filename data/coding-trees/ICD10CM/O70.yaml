@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O70
+  title: Perineal laceration during delivery
+  description: Guided coding for perineal laceration during delivery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O70
+nodes:
+- id: q_O70
+  type: question
+  question: 'Select the specific type of perineal laceration during delivery:'
+  answers:
+  - text: First degree perineal laceration during delivery
+    code: first_degree_perineal_lacerati
+    next: t_O70_0
+  - text: Second degree perineal laceration during delivery
+    code: second_degree_perineal_lacerat
+    next: t_O70_1
+  - text: Third degree perineal laceration during delivery
+    code: third_degree_perineal_lacerati
+    next: q_O70_2
+  - text: Fourth degree perineal laceration during delivery
+    code: fourth_degree_perineal_lacerat
+    next: t_O70_3
+  - text: Anal sphincter tear complicating delivery, not associated with third degree laceration
+    code: anal_sphincter_tear_complicati
+    next: t_O70_4
+  - text: unspecified
+    code: unspecified
+    next: t_O70_9
+- id: q_O70_2
+  type: question
+  question: 'Select the specific type of third degree perineal laceration during delivery:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_O70_20
+  - text: IIIa
+    code: iiia
+    next: t_O70_21
+  - text: IIIb
+    code: iiib
+    next: t_O70_22
+  - text: IIIc
+    code: iiic
+    next: t_O70_23
+- id: t_O70_0
+  type: terminal
+  code: O70.0
+  description: First degree perineal laceration during delivery
+- id: t_O70_1
+  type: terminal
+  code: O70.1
+  description: Second degree perineal laceration during delivery
+- id: t_O70_20
+  type: terminal
+  code: O70.20
+  description: Third degree perineal laceration during delivery, unspecified
+- id: t_O70_21
+  type: terminal
+  code: O70.21
+  description: Third degree perineal laceration during delivery, IIIa
+- id: t_O70_22
+  type: terminal
+  code: O70.22
+  description: Third degree perineal laceration during delivery, IIIb
+- id: t_O70_23
+  type: terminal
+  code: O70.23
+  description: Third degree perineal laceration during delivery, IIIc
+- id: t_O70_3
+  type: terminal
+  code: O70.3
+  description: Fourth degree perineal laceration during delivery
+- id: t_O70_4
+  type: terminal
+  code: O70.4
+  description: Anal sphincter tear complicating delivery, not associated with third degree laceration
+- id: t_O70_9
+  type: terminal
+  code: O70.9
+  description: Perineal laceration during delivery, unspecified

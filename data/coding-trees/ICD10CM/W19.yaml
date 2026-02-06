@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W19
+  title: Unspecified fall
+  description: Guided coding for unspecified fall
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W19
+nodes:
+- id: q_W19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W19_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W19_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W19_XXXS
+- id: t_W19_XXXA
+  type: terminal
+  code: W19.XXXA
+  description: Unspecified fall, initial encounter
+- id: t_W19_XXXD
+  type: terminal
+  code: W19.XXXD
+  description: Unspecified fall, subsequent encounter
+- id: t_W19_XXXS
+  type: terminal
+  code: W19.XXXS
+  description: Unspecified fall, sequela

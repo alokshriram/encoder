@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W73
+  title: Other specified cause of accidental non-transport drowning and submersion
+  description: Guided coding for other specified cause of accidental non-transport drowning and submersion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W73
+nodes:
+- id: q_W73
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W73_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W73_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W73_XXXS
+- id: t_W73_XXXA
+  type: terminal
+  code: W73.XXXA
+  description: Other specified cause of accidental non-transport drowning and submersion, initial encounter
+- id: t_W73_XXXD
+  type: terminal
+  code: W73.XXXD
+  description: Other specified cause of accidental non-transport drowning and submersion, subsequent encounter
+- id: t_W73_XXXS
+  type: terminal
+  code: W73.XXXS
+  description: Other specified cause of accidental non-transport drowning and submersion, sequela

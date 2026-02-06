@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G11
+  title: Hereditary ataxia
+  description: Guided coding for hereditary ataxia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G11
+nodes:
+- id: q_G11
+  type: question
+  question: 'Select the specific type of hereditary ataxia:'
+  answers:
+  - text: Congenital nonprogressive ataxia
+    code: congenital_nonprogressive_atax
+    next: t_G11_0
+  - text: Early-onset cerebellar ataxia
+    code: early_onset_cerebellar_ataxia
+    next: q_G11_1
+  - text: Late-onset cerebellar ataxia
+    code: late_onset_cerebellar_ataxia
+    next: t_G11_2
+  - text: Cerebellar ataxia with defective DNA repair
+    code: cerebellar_ataxia_with_defecti
+    next: t_G11_3
+  - text: spastic paraplegia
+    code: spastic_paraplegia
+    next: t_G11_4
+  - text: Hypomyelination - hypogonadotropic hypogonadism - hypodontia
+    code: hypomyelination_hypogonadotrop
+    next: t_G11_5
+  - text: Leukodystrophy with vanishing white matter disease
+    code: leukodystrophy_with_vanishing_
+    next: t_G11_6
+  - text: Other hereditary ataxias
+    code: other_hereditary_ataxias
+    next: t_G11_8
+  - text: unspecified
+    code: unspecified
+    next: t_G11_9
+- id: q_G11_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G11_10
+  - text: Friedreich ataxia
+    code: friedreich_ataxia
+    next: t_G11_11
+  - text: Other early-onset cerebellar ataxia
+    code: other_early_onset_cerebellar_a
+    next: t_G11_19
+- id: t_G11_0
+  type: terminal
+  code: G11.0
+  description: Congenital nonprogressive ataxia
+- id: t_G11_10
+  type: terminal
+  code: G11.10
+  description: Early-onset cerebellar ataxia, unspecified
+- id: t_G11_11
+  type: terminal
+  code: G11.11
+  description: Friedreich ataxia
+- id: t_G11_19
+  type: terminal
+  code: G11.19
+  description: Other early-onset cerebellar ataxia
+- id: t_G11_2
+  type: terminal
+  code: G11.2
+  description: Late-onset cerebellar ataxia
+- id: t_G11_3
+  type: terminal
+  code: G11.3
+  description: Cerebellar ataxia with defective DNA repair
+- id: t_G11_4
+  type: terminal
+  code: G11.4
+  description: Hereditary spastic paraplegia
+- id: t_G11_5
+  type: terminal
+  code: G11.5
+  description: Hypomyelination - hypogonadotropic hypogonadism - hypodontia
+- id: t_G11_6
+  type: terminal
+  code: G11.6
+  description: Leukodystrophy with vanishing white matter disease
+- id: t_G11_8
+  type: terminal
+  code: G11.8
+  description: Other hereditary ataxias
+- id: t_G11_9
+  type: terminal
+  code: G11.9
+  description: Hereditary ataxia, unspecified

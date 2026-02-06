@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W62
+  title: Contact with nonvenomous amphibians
+  description: Guided coding for contact with nonvenomous amphibians
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W62
+nodes:
+- id: q_W62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: frogs
+    code: frogs
+    next: q_W62_0
+  - text: toads
+    code: toads
+    next: q_W62_1
+  - text: other nonvenomous amphibians
+    code: other_nonvenomous_amphibians
+    next: q_W62_9
+- id: q_W62_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W62_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W62_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W62_0XXS
+- id: q_W62_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W62_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W62_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W62_1XXS
+- id: q_W62_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W62_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W62_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W62_9XXS
+- id: t_W62_0XXA
+  type: terminal
+  code: W62.0XXA
+  description: Contact with nonvenomous frogs, initial encounter
+- id: t_W62_0XXD
+  type: terminal
+  code: W62.0XXD
+  description: Contact with nonvenomous frogs, subsequent encounter
+- id: t_W62_0XXS
+  type: terminal
+  code: W62.0XXS
+  description: Contact with nonvenomous frogs, sequela
+- id: t_W62_1XXA
+  type: terminal
+  code: W62.1XXA
+  description: Contact with nonvenomous toads, initial encounter
+- id: t_W62_1XXD
+  type: terminal
+  code: W62.1XXD
+  description: Contact with nonvenomous toads, subsequent encounter
+- id: t_W62_1XXS
+  type: terminal
+  code: W62.1XXS
+  description: Contact with nonvenomous toads, sequela
+- id: t_W62_9XXA
+  type: terminal
+  code: W62.9XXA
+  description: Contact with other nonvenomous amphibians, initial encounter
+- id: t_W62_9XXD
+  type: terminal
+  code: W62.9XXD
+  description: Contact with other nonvenomous amphibians, subsequent encounter
+- id: t_W62_9XXS
+  type: terminal
+  code: W62.9XXS
+  description: Contact with other nonvenomous amphibians, sequela

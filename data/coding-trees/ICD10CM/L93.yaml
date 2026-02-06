@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L93
+  title: Lupus erythematosus
+  description: Guided coding for lupus erythematosus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L93
+nodes:
+- id: q_L93
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Discoid lupus erythematosus
+    code: discoid_lupus_erythematosus
+    next: t_L93_0
+  - text: Subacute cutaneous lupus erythematosus
+    code: subacute_cutaneous_lupus_eryth
+    next: t_L93_1
+  - text: Other local lupus erythematosus
+    code: other_local_lupus_erythematosu
+    next: t_L93_2
+- id: t_L93_0
+  type: terminal
+  code: L93.0
+  description: Discoid lupus erythematosus
+- id: t_L93_1
+  type: terminal
+  code: L93.1
+  description: Subacute cutaneous lupus erythematosus
+- id: t_L93_2
+  type: terminal
+  code: L93.2
+  description: Other local lupus erythematosus

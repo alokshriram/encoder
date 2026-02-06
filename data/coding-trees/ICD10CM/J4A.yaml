@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J4A
+  title: Chronic lung allograft dysfunction
+  description: Guided coding for chronic lung allograft dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J4A
+nodes:
+- id: q_J4A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Restrictive allograft syndrome
+    code: restrictive_allograft_syndrome
+    next: t_J4A_0
+  - text: Other chronic lung allograft dysfunction
+    code: other_chronic_lung_allograft_d
+    next: t_J4A_8
+  - text: unspecified
+    code: unspecified
+    next: t_J4A_9
+- id: t_J4A_0
+  type: terminal
+  code: J4A.0
+  description: Restrictive allograft syndrome
+- id: t_J4A_8
+  type: terminal
+  code: J4A.8
+  description: Other chronic lung allograft dysfunction
+- id: t_J4A_9
+  type: terminal
+  code: J4A.9
+  description: Chronic lung allograft dysfunction, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D42
+  title: Neoplasm of uncertain behavior of meninges
+  description: Guided coding for neoplasm of uncertain behavior of meninges
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D42
+nodes:
+- id: q_D42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cerebral meninges
+    code: cerebral_meninges
+    next: t_D42_0
+  - text: spinal meninges
+    code: spinal_meninges
+    next: t_D42_1
+  - text: unspecified
+    code: unspecified
+    next: t_D42_9
+- id: t_D42_0
+  type: terminal
+  code: D42.0
+  description: Neoplasm of uncertain behavior of cerebral meninges
+- id: t_D42_1
+  type: terminal
+  code: D42.1
+  description: Neoplasm of uncertain behavior of spinal meninges
+- id: t_D42_9
+  type: terminal
+  code: D42.9
+  description: Neoplasm of uncertain behavior of meninges, unspecified

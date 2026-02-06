@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z48
+  title: Encounter for other postprocedural aftercare
+  description: Guided coding for encounter for other postprocedural aftercare
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z48
+nodes:
+- id: q_Z48
+  type: question
+  question: 'Select the specific type of encounter for other postprocedural aftercare:'
+  answers:
+  - text: attention to dressings, sutures and drains
+    code: attention_to_dressings_sutures
+    next: q_Z48_0
+  - text: planned postprocedural wound closure
+    code: planned_postprocedural_wound_c
+    next: t_Z48_1
+  - text: aftercare following organ transplant
+    code: aftercare_following_organ_tran
+    next: q_Z48_2
+  - text: Aftercare following surgery for neoplasm
+    code: aftercare_following_surgery_fo
+    next: t_Z48_3
+  - text: specified postprocedural aftercare
+    code: specified_postprocedural_after
+    next: q_Z48_8
+- id: q_Z48_0
+  type: question
+  question: 'Select the specific type of encounter for attention to dressings, sutures and drains:'
+  answers:
+  - text: change or removal of nonsurgical wound dressing
+    code: change_or_removal_of_nonsurgic
+    next: t_Z48_00
+  - text: change or removal of surgical wound dressing
+    code: change_or_removal_of_surgical_
+    next: t_Z48_01
+  - text: removal of sutures
+    code: removal_of_sutures
+    next: t_Z48_02
+  - text: change or removal of drains
+    code: change_or_removal_of_drains
+    next: t_Z48_03
+- id: q_Z48_28
+  type: question
+  question: 'Select the specific type of encounter for aftercare following multiple organ transplant:'
+  answers:
+  - text: heart-lung transplant
+    code: heart_lung_transplant
+    next: t_Z48_280
+  - text: Encounter for aftercare following multiple organ transplant
+    code: encounter_for_aftercare_follow
+    next: t_Z48_288
+- id: q_Z48_29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: bone marrow transplant
+    code: bone_marrow_transplant
+    next: t_Z48_290
+  - text: Encounter for aftercare following other organ transplant
+    code: encounter_for_aftercare_follow
+    next: t_Z48_298
+- id: q_Z48_2
+  type: question
+  question: 'Select the specific type of encounter for aftercare following organ transplant:'
+  answers:
+  - text: heart transplant
+    code: heart_transplant
+    next: t_Z48_21
+  - text: kidney transplant
+    code: kidney_transplant
+    next: t_Z48_22
+  - text: liver transplant
+    code: liver_transplant
+    next: t_Z48_23
+  - text: lung transplant
+    code: lung_transplant
+    next: t_Z48_24
+  - text: multiple organ transplant
+    code: multiple_organ_transplant
+    next: q_Z48_28
+  - text: other organ transplant
+    code: other_organ_transplant
+    next: q_Z48_29
+- id: q_Z48_81
+  type: question
+  question: 'Select the specific type of encounter for surgical aftercare following surgery on specified body systems:'
+  answers:
+  - text: the sense organs
+    code: the_sense_organs
+    next: t_Z48_810
+  - text: the nervous system
+    code: the_nervous_system
+    next: t_Z48_811
+  - text: the circulatory system
+    code: the_circulatory_system
+    next: t_Z48_812
+  - text: the respiratory system
+    code: the_respiratory_system
+    next: t_Z48_813
+  - text: the teeth or oral cavity
+    code: the_teeth_or_oral_cavity
+    next: t_Z48_814
+  - text: the digestive system
+    code: the_digestive_system
+    next: t_Z48_815
+  - text: the genitourinary system
+    code: the_genitourinary_system
+    next: t_Z48_816
+  - text: the skin and subcutaneous tissue
+    code: the_skin_and_subcutaneous_tiss
+    next: t_Z48_817
+- id: q_Z48_8
+  type: question
+  question: 'Select the specific type of encounter for other specified postprocedural aftercare:'
+  answers:
+  - text: surgical aftercare following surgery on specified body systems
+    code: surgical_aftercare_following_s
+    next: q_Z48_81
+  - text: surgical aftercare
+    code: surgical_aftercare
+    next: t_Z48_89
+- id: t_Z48_00
+  type: terminal
+  code: Z48.00
+  description: Encounter for change or removal of nonsurgical wound dressing
+- id: t_Z48_01
+  type: terminal
+  code: Z48.01
+  description: Encounter for change or removal of surgical wound dressing
+- id: t_Z48_02
+  type: terminal
+  code: Z48.02
+  description: Encounter for removal of sutures
+- id: t_Z48_03
+  type: terminal
+  code: Z48.03
+  description: Encounter for change or removal of drains
+- id: t_Z48_1
+  type: terminal
+  code: Z48.1
+  description: Encounter for planned postprocedural wound closure
+- id: t_Z48_21
+  type: terminal
+  code: Z48.21
+  description: Encounter for aftercare following heart transplant
+- id: t_Z48_22
+  type: terminal
+  code: Z48.22
+  description: Encounter for aftercare following kidney transplant
+- id: t_Z48_23
+  type: terminal
+  code: Z48.23
+  description: Encounter for aftercare following liver transplant
+- id: t_Z48_24
+  type: terminal
+  code: Z48.24
+  description: Encounter for aftercare following lung transplant
+- id: t_Z48_280
+  type: terminal
+  code: Z48.280
+  description: Encounter for aftercare following heart-lung transplant
+- id: t_Z48_288
+  type: terminal
+  code: Z48.288
+  description: Encounter for aftercare following multiple organ transplant
+- id: t_Z48_290
+  type: terminal
+  code: Z48.290
+  description: Encounter for aftercare following bone marrow transplant
+- id: t_Z48_298
+  type: terminal
+  code: Z48.298
+  description: Encounter for aftercare following other organ transplant
+- id: t_Z48_3
+  type: terminal
+  code: Z48.3
+  description: Aftercare following surgery for neoplasm
+- id: t_Z48_810
+  type: terminal
+  code: Z48.810
+  description: Encounter for surgical aftercare following surgery on the sense organs
+- id: t_Z48_811
+  type: terminal
+  code: Z48.811
+  description: Encounter for surgical aftercare following surgery on the nervous system
+- id: t_Z48_812
+  type: terminal
+  code: Z48.812
+  description: Encounter for surgical aftercare following surgery on the circulatory system
+- id: t_Z48_813
+  type: terminal
+  code: Z48.813
+  description: Encounter for surgical aftercare following surgery on the respiratory system
+- id: t_Z48_814
+  type: terminal
+  code: Z48.814
+  description: Encounter for surgical aftercare following surgery on the teeth or oral cavity
+- id: t_Z48_815
+  type: terminal
+  code: Z48.815
+  description: Encounter for surgical aftercare following surgery on the digestive system
+- id: t_Z48_816
+  type: terminal
+  code: Z48.816
+  description: Encounter for surgical aftercare following surgery on the genitourinary system
+- id: t_Z48_817
+  type: terminal
+  code: Z48.817
+  description: Encounter for surgical aftercare following surgery on the skin and subcutaneous tissue
+- id: t_Z48_89
+  type: terminal
+  code: Z48.89
+  description: Encounter for other specified surgical aftercare

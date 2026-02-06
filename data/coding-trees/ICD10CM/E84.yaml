@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E84
+  title: Cystic fibrosis
+  description: Guided coding for cystic fibrosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E84
+nodes:
+- id: q_E84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with pulmonary manifestations
+    code: with_pulmonary_manifestations
+    next: t_E84_0
+  - text: with intestinal manifestations
+    code: with_intestinal_manifestations
+    next: q_E84_1
+  - text: with other manifestations
+    code: with_other_manifestations
+    next: t_E84_8
+  - text: unspecified
+    code: unspecified
+    next: t_E84_9
+- id: q_E84_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Meconium ileus in cystic fibrosis
+    code: meconium_ileus_in_cystic_fibro
+    next: t_E84_11
+  - text: other intestinal manifestations
+    code: other_intestinal_manifestation
+    next: t_E84_19
+- id: t_E84_0
+  type: terminal
+  code: E84.0
+  description: Cystic fibrosis with pulmonary manifestations
+- id: t_E84_11
+  type: terminal
+  code: E84.11
+  description: Meconium ileus in cystic fibrosis
+- id: t_E84_19
+  type: terminal
+  code: E84.19
+  description: Cystic fibrosis with other intestinal manifestations
+- id: t_E84_8
+  type: terminal
+  code: E84.8
+  description: Cystic fibrosis with other manifestations
+- id: t_E84_9
+  type: terminal
+  code: E84.9
+  description: Cystic fibrosis, unspecified

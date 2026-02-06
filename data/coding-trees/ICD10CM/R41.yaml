@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R41
+  title: Other symptoms and signs involving cognitive functions and awareness
+  description: Guided coding for other symptoms and signs involving cognitive functions and awareness
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R41
+nodes:
+- id: q_R41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorientation, unspecified
+    code: disorientation_unspecified
+    next: t_R41_0
+  - text: Anterograde amnesia
+    code: anterograde_amnesia
+    next: t_R41_1
+  - text: Retrograde amnesia
+    code: retrograde_amnesia
+    next: t_R41_2
+  - text: amnesia
+    code: amnesia
+    next: t_R41_3
+  - text: Neurologic neglect syndrome
+    code: neurologic_neglect_syndrome
+    next: t_R41_4
+  - text: Other symptoms and signs involving cognitive functions and awareness
+    code: other_symptoms_and_signs_invol
+    next: q_R41_8
+  - text: Unspecified symptoms and signs involving cognitive functions and awareness
+    code: unspecified_symptoms_and_signs
+    next: t_R41_9
+- id: q_R41_84
+  type: question
+  question: 'Select the specific type of other specified cognitive deficit:'
+  answers:
+  - text: Attention and concentration deficit
+    code: attention_and_concentration_de
+    next: t_R41_840
+  - text: Cognitive communication deficit
+    code: cognitive_communication_defici
+    next: t_R41_841
+  - text: Visuospatial deficit
+    code: visuospatial_deficit
+    next: t_R41_842
+  - text: Psychomotor deficit
+    code: psychomotor_deficit
+    next: t_R41_843
+  - text: Frontal lobe and executive function deficit
+    code: frontal_lobe_and_executive_fun
+    next: t_R41_844
+- id: q_R41_8
+  type: question
+  question: 'Select the specific type of other symptoms and signs involving cognitive functions and awareness:'
+  answers:
+  - text: Age-related cognitive decline
+    code: age_related_cognitive_decline
+    next: t_R41_81
+  - text: Altered mental status, unspecified
+    code: altered_mental_status_unspecif
+    next: t_R41_82
+  - text: Borderline intellectual functioning
+    code: borderline_intellectual_functi
+    next: t_R41_83
+  - text: specified cognitive deficit
+    code: specified_cognitive_deficit
+    next: q_R41_84
+  - text: Anosognosia
+    code: anosognosia
+    next: t_R41_85
+  - text: Other symptoms and signs involving cognitive functions and awareness
+    code: other_symptoms_and_signs_invol
+    next: t_R41_89
+- id: t_R41_0
+  type: terminal
+  code: R41.0
+  description: Disorientation, unspecified
+- id: t_R41_1
+  type: terminal
+  code: R41.1
+  description: Anterograde amnesia
+- id: t_R41_2
+  type: terminal
+  code: R41.2
+  description: Retrograde amnesia
+- id: t_R41_3
+  type: terminal
+  code: R41.3
+  description: Other amnesia
+- id: t_R41_4
+  type: terminal
+  code: R41.4
+  description: Neurologic neglect syndrome
+- id: t_R41_81
+  type: terminal
+  code: R41.81
+  description: Age-related cognitive decline
+- id: t_R41_82
+  type: terminal
+  code: R41.82
+  description: Altered mental status, unspecified
+- id: t_R41_83
+  type: terminal
+  code: R41.83
+  description: Borderline intellectual functioning
+- id: t_R41_840
+  type: terminal
+  code: R41.840
+  description: Attention and concentration deficit
+- id: t_R41_841
+  type: terminal
+  code: R41.841
+  description: Cognitive communication deficit
+- id: t_R41_842
+  type: terminal
+  code: R41.842
+  description: Visuospatial deficit
+- id: t_R41_843
+  type: terminal
+  code: R41.843
+  description: Psychomotor deficit
+- id: t_R41_844
+  type: terminal
+  code: R41.844
+  description: Frontal lobe and executive function deficit
+- id: t_R41_85
+  type: terminal
+  code: R41.85
+  description: Anosognosia
+- id: t_R41_89
+  type: terminal
+  code: R41.89
+  description: Other symptoms and signs involving cognitive functions and awareness
+- id: t_R41_9
+  type: terminal
+  code: R41.9
+  description: Unspecified symptoms and signs involving cognitive functions and awareness

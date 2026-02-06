@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y90
+  title: Evidence of alcohol involvement determined by blood alcohol level
+  description: Guided coding for evidence of alcohol involvement determined by blood alcohol level
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y90
+nodes:
+- id: q_Y90
+  type: question
+  question: 'Select the specific type of evidence of alcohol involvement determined by blood alcohol level:'
+  answers:
+  - text: Blood alcohol level of less than 20 mg/100 ml
+    code: blood_alcohol_level_of_less_th
+    next: t_Y90_0
+  - text: Blood alcohol level of 20-39 mg/100 ml
+    code: blood_alcohol_level_of_20_39_m
+    next: t_Y90_1
+  - text: Blood alcohol level of 40-59 mg/100 ml
+    code: blood_alcohol_level_of_40_59_m
+    next: t_Y90_2
+  - text: Blood alcohol level of 60-79 mg/100 ml
+    code: blood_alcohol_level_of_60_79_m
+    next: t_Y90_3
+  - text: Blood alcohol level of 80-99 mg/100 ml
+    code: blood_alcohol_level_of_80_99_m
+    next: t_Y90_4
+  - text: Blood alcohol level of 100-119 mg/100 ml
+    code: blood_alcohol_level_of_100_119
+    next: t_Y90_5
+  - text: Blood alcohol level of 120-199 mg/100 ml
+    code: blood_alcohol_level_of_120_199
+    next: t_Y90_6
+  - text: Blood alcohol level of 200-239 mg/100 ml
+    code: blood_alcohol_level_of_200_239
+    next: t_Y90_7
+  - text: Blood alcohol level of 240 mg/100 ml or more
+    code: blood_alcohol_level_of_240_mg_
+    next: t_Y90_8
+  - text: Presence of alcohol in blood, level not specified
+    code: presence_of_alcohol_in_blood_l
+    next: t_Y90_9
+- id: t_Y90_0
+  type: terminal
+  code: Y90.0
+  description: Blood alcohol level of less than 20 mg/100 ml
+- id: t_Y90_1
+  type: terminal
+  code: Y90.1
+  description: Blood alcohol level of 20-39 mg/100 ml
+- id: t_Y90_2
+  type: terminal
+  code: Y90.2
+  description: Blood alcohol level of 40-59 mg/100 ml
+- id: t_Y90_3
+  type: terminal
+  code: Y90.3
+  description: Blood alcohol level of 60-79 mg/100 ml
+- id: t_Y90_4
+  type: terminal
+  code: Y90.4
+  description: Blood alcohol level of 80-99 mg/100 ml
+- id: t_Y90_5
+  type: terminal
+  code: Y90.5
+  description: Blood alcohol level of 100-119 mg/100 ml
+- id: t_Y90_6
+  type: terminal
+  code: Y90.6
+  description: Blood alcohol level of 120-199 mg/100 ml
+- id: t_Y90_7
+  type: terminal
+  code: Y90.7
+  description: Blood alcohol level of 200-239 mg/100 ml
+- id: t_Y90_8
+  type: terminal
+  code: Y90.8
+  description: Blood alcohol level of 240 mg/100 ml or more
+- id: t_Y90_9
+  type: terminal
+  code: Y90.9
+  description: Presence of alcohol in blood, level not specified

@@ -1,0 +1,357 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M96
+  title: Intraoperative and postprocedural complications and disorders of musculoskeletal system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of musculoskeletal system,
+    not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M96
+nodes:
+- id: q_M96
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of musculoskeletal
+    system, not elsewhere classified:'
+  answers:
+  - text: Pseudarthrosis after fusion or arthrodesis
+    code: pseudarthrosis_after_fusion_or
+    next: t_M96_0
+  - text: Postlaminectomy syndrome, not elsewhere classified
+    code: postlaminectomy_syndrome_not_e
+    next: t_M96_1
+  - text: Postradiation kyphosis
+    code: postradiation_kyphosis
+    next: t_M96_2
+  - text: Postlaminectomy kyphosis
+    code: postlaminectomy_kyphosis
+    next: t_M96_3
+  - text: Postsurgical lordosis
+    code: postsurgical_lordosis
+    next: t_M96_4
+  - text: Postradiation scoliosis
+    code: postradiation_scoliosis
+    next: t_M96_5
+  - text: Fracture of bone following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: fracture_of_bone_following_ins
+    next: q_M96_6
+  - text: Other intraoperative and postprocedural complications and disorders of musculoskeletal system, not elsewhere classified
+    code: other_intraoperative_and_postp
+    next: q_M96_8
+  - text: Fracture of ribs, sternum and thorax associated with compression of the chest and cardiopulmonary resuscitation
+    code: fracture_of_ribs_sternum_and_t
+    next: q_M96_A
+- id: q_M96_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right arm
+    code: right_arm
+    next: t_M96_621
+  - text: left arm
+    code: left_arm
+    next: t_M96_622
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_M96_629
+- id: q_M96_63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right arm
+    code: right_arm
+    next: t_M96_631
+  - text: left arm
+    code: left_arm
+    next: t_M96_632
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_M96_639
+- id: q_M96_66
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M96_661
+  - text: left leg
+    code: left_leg
+    next: t_M96_662
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M96_669
+- id: q_M96_67
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M96_671
+  - text: left leg
+    code: left_leg
+    next: t_M96_672
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M96_679
+- id: q_M96_6
+  type: question
+  question: 'Select the specific type of fracture of bone following insertion of orthopedic implant, joint prosthesis, or
+    bone plate:'
+  answers:
+  - text: humerus following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: humerus_following_insertion_of
+    next: q_M96_62
+  - text: radius or ulna following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: radius_or_ulna_following_inser
+    next: q_M96_63
+  - text: pelvis following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: pelvis_following_insertion_of_
+    next: t_M96_65
+  - text: femur following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: femur_following_insertion_of_o
+    next: q_M96_66
+  - text: tibia or fibula following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: tibia_or_fibula_following_inse
+    next: q_M96_67
+  - text: other bone following insertion of orthopedic implant, joint prosthesis, or bone plate
+    code: other_bone_following_insertion
+    next: t_M96_69
+- id: q_M96_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: musculoskeletal system procedure
+    code: musculoskeletal_system_procedu
+    next: t_M96_810
+  - text: other procedure
+    code: other_procedure
+    next: t_M96_811
+- id: q_M96_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: musculoskeletal system procedure
+    code: musculoskeletal_system_procedu
+    next: t_M96_820
+  - text: other procedure
+    code: other_procedure
+    next: t_M96_821
+- id: q_M96_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: musculoskeletal system procedure
+    code: musculoskeletal_system_procedu
+    next: t_M96_830
+  - text: other procedure
+    code: other_procedure
+    next: t_M96_831
+- id: q_M96_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of a musculoskeletal structure following a musculoskeletal system procedure
+    code: of_a_musculoskeletal_structure
+    next: t_M96_840
+  - text: of a musculoskeletal structure following other procedure
+    code: of_a_musculoskeletal_structure_2
+    next: t_M96_841
+  - text: seroma of a musculoskeletal structure following a musculoskeletal system procedure
+    code: seroma_of_a_musculoskeletal_st
+    next: t_M96_842
+  - text: seroma of a musculoskeletal structure following other procedure
+    code: seroma_of_a_musculoskeletal_st_2
+    next: t_M96_843
+- id: q_M96_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of musculoskeletal
+    system, not elsewhere classified:'
+  answers:
+  - text: Intraoperative hemorrhage and hematoma of a musculoskeletal structure complicating a procedure
+    code: intraoperative_hemorrhage_and_
+    next: q_M96_81
+  - text: Accidental puncture and laceration of a musculoskeletal structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_M96_82
+  - text: Postprocedural hemorrhage of a musculoskeletal structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_M96_83
+  - text: Postprocedural hematoma and seroma of a musculoskeletal structure following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_M96_84
+  - text: the musculoskeletal system
+    code: the_musculoskeletal_system
+    next: t_M96_89
+- id: q_M96_A
+  type: question
+  question: 'Select the specific type of fracture of ribs, sternum and thorax associated with compression of the chest and
+    cardiopulmonary resuscitation:'
+  answers:
+  - text: sternum associated with chest compression and cardiopulmonary resuscitation
+    code: sternum_associated_with_chest_
+    next: t_M96_A1
+  - text: one rib associated with chest compression and cardiopulmonary resuscitation
+    code: one_rib_associated_with_chest_
+    next: t_M96_A2
+  - text: Multiple fractures of ribs associated with chest compression and cardiopulmonary resuscitation
+    code: multiple_fractures_of_ribs_ass
+    next: t_M96_A3
+  - text: Flail chest associated with chest compression and cardiopulmonary resuscitation
+    code: flail_chest_associated_with_ch
+    next: t_M96_A4
+  - text: Other fracture associated with chest compression and cardiopulmonary resuscitation
+    code: other_fracture_associated_with
+    next: t_M96_A9
+- id: t_M96_0
+  type: terminal
+  code: M96.0
+  description: Pseudarthrosis after fusion or arthrodesis
+- id: t_M96_1
+  type: terminal
+  code: M96.1
+  description: Postlaminectomy syndrome, not elsewhere classified
+- id: t_M96_2
+  type: terminal
+  code: M96.2
+  description: Postradiation kyphosis
+- id: t_M96_3
+  type: terminal
+  code: M96.3
+  description: Postlaminectomy kyphosis
+- id: t_M96_4
+  type: terminal
+  code: M96.4
+  description: Postsurgical lordosis
+- id: t_M96_5
+  type: terminal
+  code: M96.5
+  description: Postradiation scoliosis
+- id: t_M96_621
+  type: terminal
+  code: M96.621
+  description: Fracture of humerus following insertion of orthopedic implant, joint prosthesis, or bone plate, right arm
+- id: t_M96_622
+  type: terminal
+  code: M96.622
+  description: Fracture of humerus following insertion of orthopedic implant, joint prosthesis, or bone plate, left arm
+- id: t_M96_629
+  type: terminal
+  code: M96.629
+  description: Fracture of humerus following insertion of orthopedic implant, joint prosthesis, or bone plate, unspecified
+    arm
+- id: t_M96_631
+  type: terminal
+  code: M96.631
+  description: Fracture of radius or ulna following insertion of orthopedic implant, joint prosthesis, or bone plate, right
+    arm
+- id: t_M96_632
+  type: terminal
+  code: M96.632
+  description: Fracture of radius or ulna following insertion of orthopedic implant, joint prosthesis, or bone plate, left
+    arm
+- id: t_M96_639
+  type: terminal
+  code: M96.639
+  description: Fracture of radius or ulna following insertion of orthopedic implant, joint prosthesis, or bone plate, unspecified
+    arm
+- id: t_M96_65
+  type: terminal
+  code: M96.65
+  description: Fracture of pelvis following insertion of orthopedic implant, joint prosthesis, or bone plate
+- id: t_M96_661
+  type: terminal
+  code: M96.661
+  description: Fracture of femur following insertion of orthopedic implant, joint prosthesis, or bone plate, right leg
+- id: t_M96_662
+  type: terminal
+  code: M96.662
+  description: Fracture of femur following insertion of orthopedic implant, joint prosthesis, or bone plate, left leg
+- id: t_M96_669
+  type: terminal
+  code: M96.669
+  description: Fracture of femur following insertion of orthopedic implant, joint prosthesis, or bone plate, unspecified leg
+- id: t_M96_671
+  type: terminal
+  code: M96.671
+  description: Fracture of tibia or fibula following insertion of orthopedic implant, joint prosthesis, or bone plate, right
+    leg
+- id: t_M96_672
+  type: terminal
+  code: M96.672
+  description: Fracture of tibia or fibula following insertion of orthopedic implant, joint prosthesis, or bone plate, left
+    leg
+- id: t_M96_679
+  type: terminal
+  code: M96.679
+  description: Fracture of tibia or fibula following insertion of orthopedic implant, joint prosthesis, or bone plate, unspecified
+    leg
+- id: t_M96_69
+  type: terminal
+  code: M96.69
+  description: Fracture of other bone following insertion of orthopedic implant, joint prosthesis, or bone plate
+- id: t_M96_810
+  type: terminal
+  code: M96.810
+  description: Intraoperative hemorrhage and hematoma of a musculoskeletal structure complicating a musculoskeletal system
+    procedure
+- id: t_M96_811
+  type: terminal
+  code: M96.811
+  description: Intraoperative hemorrhage and hematoma of a musculoskeletal structure complicating other procedure
+- id: t_M96_820
+  type: terminal
+  code: M96.820
+  description: Accidental puncture and laceration of a musculoskeletal structure during a musculoskeletal system procedure
+- id: t_M96_821
+  type: terminal
+  code: M96.821
+  description: Accidental puncture and laceration of a musculoskeletal structure during other procedure
+- id: t_M96_830
+  type: terminal
+  code: M96.830
+  description: Postprocedural hemorrhage of a musculoskeletal structure following a musculoskeletal system procedure
+- id: t_M96_831
+  type: terminal
+  code: M96.831
+  description: Postprocedural hemorrhage of a musculoskeletal structure following other procedure
+- id: t_M96_840
+  type: terminal
+  code: M96.840
+  description: Postprocedural hematoma of a musculoskeletal structure following a musculoskeletal system procedure
+- id: t_M96_841
+  type: terminal
+  code: M96.841
+  description: Postprocedural hematoma of a musculoskeletal structure following other procedure
+- id: t_M96_842
+  type: terminal
+  code: M96.842
+  description: Postprocedural seroma of a musculoskeletal structure following a musculoskeletal system procedure
+- id: t_M96_843
+  type: terminal
+  code: M96.843
+  description: Postprocedural seroma of a musculoskeletal structure following other procedure
+- id: t_M96_89
+  type: terminal
+  code: M96.89
+  description: Other intraoperative and postprocedural complications and disorders of the musculoskeletal system
+- id: t_M96_A1
+  type: terminal
+  code: M96.A1
+  description: Fracture of sternum associated with chest compression and cardiopulmonary resuscitation
+- id: t_M96_A2
+  type: terminal
+  code: M96.A2
+  description: Fracture of one rib associated with chest compression and cardiopulmonary resuscitation
+- id: t_M96_A3
+  type: terminal
+  code: M96.A3
+  description: Multiple fractures of ribs associated with chest compression and cardiopulmonary resuscitation
+- id: t_M96_A4
+  type: terminal
+  code: M96.A4
+  description: Flail chest associated with chest compression and cardiopulmonary resuscitation
+- id: t_M96_A9
+  type: terminal
+  code: M96.A9
+  description: Other fracture associated with chest compression and cardiopulmonary resuscitation

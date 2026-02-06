@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z30
+  title: Encounter for contraceptive management
+  description: Guided coding for encounter for contraceptive management
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z30
+nodes:
+- id: q_Z30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: general counseling and advice on contraception
+    code: general_counseling_and_advice_
+    next: q_Z30_0
+  - text: sterilization
+    code: sterilization
+    next: t_Z30_2
+  - text: surveillance of contraceptives
+    code: surveillance_of_contraceptives
+    next: q_Z30_4
+  - text: other contraceptive management
+    code: other_contraceptive_management
+    next: t_Z30_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z30_9
+- id: q_Z30_01
+  type: question
+  question: 'Select the specific type of encounter for initial prescription of contraceptives:'
+  answers:
+  - text: contraceptive pills
+    code: contraceptive_pills
+    next: t_Z30_011
+  - text: prescription of emergency contraception
+    code: prescription_of_emergency_cont
+    next: t_Z30_012
+  - text: injectable contraceptive
+    code: injectable_contraceptive
+    next: t_Z30_013
+  - text: intrauterine contraceptive device
+    code: intrauterine_contraceptive_dev
+    next: t_Z30_014
+  - text: vaginal ring hormonal contraceptive
+    code: vaginal_ring_hormonal_contrace
+    next: t_Z30_015
+  - text: transdermal patch hormonal contraceptive device
+    code: transdermal_patch_hormonal_con
+    next: t_Z30_016
+  - text: implantable subdermal contraceptive
+    code: implantable_subdermal_contrace
+    next: t_Z30_017
+  - text: other contraceptives
+    code: other_contraceptives
+    next: t_Z30_018
+  - text: unspecified
+    code: unspecified
+    next: t_Z30_019
+- id: q_Z30_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: initial prescription of contraceptives
+    code: initial_prescription_of_contra
+    next: q_Z30_01
+  - text: Counseling and instruction in natural family planning to avoid pregnancy
+    code: counseling_and_instruction_in_
+    next: t_Z30_02
+  - text: other general counseling and advice on contraception
+    code: other_general_counseling_and_a
+    next: t_Z30_09
+- id: q_Z30_43
+  type: question
+  question: 'Select the specific type of encounter for surveillance of intrauterine contraceptive device:'
+  answers:
+  - text: insertion of intrauterine contraceptive device
+    code: insertion_of_intrauterine_cont
+    next: t_Z30_430
+  - text: routine checking of intrauterine contraceptive device
+    code: routine_checking_of_intrauteri
+    next: t_Z30_431
+  - text: removal of intrauterine contraceptive device
+    code: removal_of_intrauterine_contra
+    next: t_Z30_432
+  - text: removal and reinsertion of intrauterine contraceptive device
+    code: removal_and_reinsertion_of_int
+    next: t_Z30_433
+- id: q_Z30_4
+  type: question
+  question: 'Select the specific type of encounter for surveillance of contraceptives:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z30_40
+  - text: contraceptive pills
+    code: contraceptive_pills
+    next: t_Z30_41
+  - text: injectable contraceptive
+    code: injectable_contraceptive
+    next: t_Z30_42
+  - text: intrauterine contraceptive device
+    code: intrauterine_contraceptive_dev
+    next: q_Z30_43
+  - text: vaginal ring hormonal contraceptive device
+    code: vaginal_ring_hormonal_contrace
+    next: t_Z30_44
+  - text: transdermal patch hormonal contraceptive device
+    code: transdermal_patch_hormonal_con
+    next: t_Z30_45
+  - text: implantable subdermal contraceptive
+    code: implantable_subdermal_contrace
+    next: t_Z30_46
+  - text: other contraceptives
+    code: other_contraceptives
+    next: t_Z30_49
+- id: t_Z30_011
+  type: terminal
+  code: Z30.011
+  description: Encounter for initial prescription of contraceptive pills
+- id: t_Z30_012
+  type: terminal
+  code: Z30.012
+  description: Encounter for prescription of emergency contraception
+- id: t_Z30_013
+  type: terminal
+  code: Z30.013
+  description: Encounter for initial prescription of injectable contraceptive
+- id: t_Z30_014
+  type: terminal
+  code: Z30.014
+  description: Encounter for initial prescription of intrauterine contraceptive device
+- id: t_Z30_015
+  type: terminal
+  code: Z30.015
+  description: Encounter for initial prescription of vaginal ring hormonal contraceptive
+- id: t_Z30_016
+  type: terminal
+  code: Z30.016
+  description: Encounter for initial prescription of transdermal patch hormonal contraceptive device
+- id: t_Z30_017
+  type: terminal
+  code: Z30.017
+  description: Encounter for initial prescription of implantable subdermal contraceptive
+- id: t_Z30_018
+  type: terminal
+  code: Z30.018
+  description: Encounter for initial prescription of other contraceptives
+- id: t_Z30_019
+  type: terminal
+  code: Z30.019
+  description: Encounter for initial prescription of contraceptives, unspecified
+- id: t_Z30_02
+  type: terminal
+  code: Z30.02
+  description: Counseling and instruction in natural family planning to avoid pregnancy
+- id: t_Z30_09
+  type: terminal
+  code: Z30.09
+  description: Encounter for other general counseling and advice on contraception
+- id: t_Z30_2
+  type: terminal
+  code: Z30.2
+  description: Encounter for sterilization
+- id: t_Z30_40
+  type: terminal
+  code: Z30.40
+  description: Encounter for surveillance of contraceptives, unspecified
+- id: t_Z30_41
+  type: terminal
+  code: Z30.41
+  description: Encounter for surveillance of contraceptive pills
+- id: t_Z30_42
+  type: terminal
+  code: Z30.42
+  description: Encounter for surveillance of injectable contraceptive
+- id: t_Z30_430
+  type: terminal
+  code: Z30.430
+  description: Encounter for insertion of intrauterine contraceptive device
+- id: t_Z30_431
+  type: terminal
+  code: Z30.431
+  description: Encounter for routine checking of intrauterine contraceptive device
+- id: t_Z30_432
+  type: terminal
+  code: Z30.432
+  description: Encounter for removal of intrauterine contraceptive device
+- id: t_Z30_433
+  type: terminal
+  code: Z30.433
+  description: Encounter for removal and reinsertion of intrauterine contraceptive device
+- id: t_Z30_44
+  type: terminal
+  code: Z30.44
+  description: Encounter for surveillance of vaginal ring hormonal contraceptive device
+- id: t_Z30_45
+  type: terminal
+  code: Z30.45
+  description: Encounter for surveillance of transdermal patch hormonal contraceptive device
+- id: t_Z30_46
+  type: terminal
+  code: Z30.46
+  description: Encounter for surveillance of implantable subdermal contraceptive
+- id: t_Z30_49
+  type: terminal
+  code: Z30.49
+  description: Encounter for surveillance of other contraceptives
+- id: t_Z30_8
+  type: terminal
+  code: Z30.8
+  description: Encounter for other contraceptive management
+- id: t_Z30_9
+  type: terminal
+  code: Z30.9
+  description: Encounter for contraceptive management, unspecified

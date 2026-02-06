@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C4A
+  title: Merkel cell carcinoma
+  description: Guided coding for merkel cell carcinoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C4A
+nodes:
+- id: q_C4A
+  type: question
+  question: 'Select the specific type of merkel cell carcinoma:'
+  answers:
+  - text: of lip
+    code: of_lip
+    next: t_C4A_0
+  - text: of eyelid, including canthus
+    code: of_eyelid_including_canthus
+    next: q_C4A_1
+  - text: of ear and external auricular canal
+    code: of_ear_and_external_auricular_
+    next: q_C4A_2
+  - text: of other and unspecified parts of face
+    code: of_other_and_unspecified_parts
+    next: q_C4A_3
+  - text: of scalp and neck
+    code: of_scalp_and_neck
+    next: t_C4A_4
+  - text: of trunk
+    code: of_trunk
+    next: q_C4A_5
+  - text: of upper limb, including shoulder
+    code: of_upper_limb_including_should
+    next: q_C4A_6
+  - text: of lower limb, including hip
+    code: of_lower_limb_including_hip
+    next: q_C4A_7
+  - text: of overlapping sites
+    code: of_overlapping_sites
+    next: t_C4A_8
+  - text: unspecified
+    code: unspecified
+    next: t_C4A_9
+- id: q_C4A_11
+  type: question
+  question: 'Select the specific type of merkel cell carcinoma of right eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_C4A_111
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_C4A_112
+- id: q_C4A_12
+  type: question
+  question: 'Select the specific type of merkel cell carcinoma of left eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_C4A_121
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_C4A_122
+- id: q_C4A_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eyelid, including canthus
+    code: unspecified_eyelid_including_c
+    next: t_C4A_10
+  - text: right eyelid, including canthus
+    code: right_eyelid_including_canthus
+    next: q_C4A_11
+  - text: left eyelid, including canthus
+    code: left_eyelid_including_canthus
+    next: q_C4A_12
+- id: q_C4A_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear and external auricular canal
+    code: unspecified_ear_and_external_a
+    next: t_C4A_20
+  - text: right ear and external auricular canal
+    code: right_ear_and_external_auricul
+    next: t_C4A_21
+  - text: left ear and external auricular canal
+    code: left_ear_and_external_auricula
+    next: t_C4A_22
+- id: q_C4A_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of face
+    code: unspecified_part_of_face
+    next: t_C4A_30
+  - text: nose
+    code: nose
+    next: t_C4A_31
+  - text: parts of face
+    code: parts_of_face
+    next: t_C4A_39
+- id: q_C4A_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: anal skin
+    code: anal_skin
+    next: t_C4A_51
+  - text: skin of breast
+    code: skin_of_breast
+    next: t_C4A_52
+  - text: other part of trunk
+    code: other_part_of_trunk
+    next: t_C4A_59
+- id: q_C4A_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_C4A_60
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_C4A_61
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_C4A_62
+- id: q_C4A_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_C4A_70
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_C4A_71
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_C4A_72
+- id: t_C4A_0
+  type: terminal
+  code: C4A.0
+  description: Merkel cell carcinoma of lip
+- id: t_C4A_10
+  type: terminal
+  code: C4A.10
+  description: Merkel cell carcinoma of unspecified eyelid, including canthus
+- id: t_C4A_111
+  type: terminal
+  code: C4A.111
+  description: Merkel cell carcinoma of right upper eyelid, including canthus
+- id: t_C4A_112
+  type: terminal
+  code: C4A.112
+  description: Merkel cell carcinoma of right lower eyelid, including canthus
+- id: t_C4A_121
+  type: terminal
+  code: C4A.121
+  description: Merkel cell carcinoma of left upper eyelid, including canthus
+- id: t_C4A_122
+  type: terminal
+  code: C4A.122
+  description: Merkel cell carcinoma of left lower eyelid, including canthus
+- id: t_C4A_20
+  type: terminal
+  code: C4A.20
+  description: Merkel cell carcinoma of unspecified ear and external auricular canal
+- id: t_C4A_21
+  type: terminal
+  code: C4A.21
+  description: Merkel cell carcinoma of right ear and external auricular canal
+- id: t_C4A_22
+  type: terminal
+  code: C4A.22
+  description: Merkel cell carcinoma of left ear and external auricular canal
+- id: t_C4A_30
+  type: terminal
+  code: C4A.30
+  description: Merkel cell carcinoma of unspecified part of face
+- id: t_C4A_31
+  type: terminal
+  code: C4A.31
+  description: Merkel cell carcinoma of nose
+- id: t_C4A_39
+  type: terminal
+  code: C4A.39
+  description: Merkel cell carcinoma of other parts of face
+- id: t_C4A_4
+  type: terminal
+  code: C4A.4
+  description: Merkel cell carcinoma of scalp and neck
+- id: t_C4A_51
+  type: terminal
+  code: C4A.51
+  description: Merkel cell carcinoma of anal skin
+- id: t_C4A_52
+  type: terminal
+  code: C4A.52
+  description: Merkel cell carcinoma of skin of breast
+- id: t_C4A_59
+  type: terminal
+  code: C4A.59
+  description: Merkel cell carcinoma of other part of trunk
+- id: t_C4A_60
+  type: terminal
+  code: C4A.60
+  description: Merkel cell carcinoma of unspecified upper limb, including shoulder
+- id: t_C4A_61
+  type: terminal
+  code: C4A.61
+  description: Merkel cell carcinoma of right upper limb, including shoulder
+- id: t_C4A_62
+  type: terminal
+  code: C4A.62
+  description: Merkel cell carcinoma of left upper limb, including shoulder
+- id: t_C4A_70
+  type: terminal
+  code: C4A.70
+  description: Merkel cell carcinoma of unspecified lower limb, including hip
+- id: t_C4A_71
+  type: terminal
+  code: C4A.71
+  description: Merkel cell carcinoma of right lower limb, including hip
+- id: t_C4A_72
+  type: terminal
+  code: C4A.72
+  description: Merkel cell carcinoma of left lower limb, including hip
+- id: t_C4A_8
+  type: terminal
+  code: C4A.8
+  description: Merkel cell carcinoma of overlapping sites
+- id: t_C4A_9
+  type: terminal
+  code: C4A.9
+  description: Merkel cell carcinoma, unspecified

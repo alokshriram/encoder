@@ -1,0 +1,358 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E71
+  title: Disorders of branched-chain amino-acid metabolism and fatty-acid metabolism
+  description: Guided coding for disorders of branched-chain amino-acid metabolism and fatty-acid metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E71
+nodes:
+- id: q_E71
+  type: question
+  question: 'Select the specific type of disorders of branched-chain amino-acid metabolism and fatty-acid metabolism:'
+  answers:
+  - text: Maple-syrup-urine disease
+    code: maple_syrup_urine_disease
+    next: t_E71_0
+  - text: Other disorders of branched-chain amino-acid metabolism
+    code: other_disorders_of_branched_ch
+    next: q_E71_1
+  - text: Disorder of branched-chain amino-acid metabolism, unspecified
+    code: disorder_of_branched_chain_ami
+    next: t_E71_2
+  - text: fatty-acid metabolism
+    code: fatty_acid_metabolism
+    next: q_E71_3
+  - text: carnitine metabolism
+    code: carnitine_metabolism
+    next: q_E71_4
+  - text: Peroxisomal disorders
+    code: peroxisomal_disorders
+    next: q_E71_5
+- id: q_E71_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Isovaleric acidemia
+    code: isovaleric_acidemia
+    next: t_E71_110
+  - text: 3-methylglutaconic aciduria
+    code: 3_methylglutaconic_aciduria
+    next: t_E71_111
+  - text: Other branched-chain organic acidurias
+    code: other_branched_chain_organic_a
+    next: t_E71_118
+- id: q_E71_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Methylmalonic acidemia
+    code: methylmalonic_acidemia
+    next: t_E71_120
+  - text: Propionic acidemia
+    code: propionic_acidemia
+    next: t_E71_121
+  - text: Other disorders of propionate metabolism
+    code: other_disorders_of_propionate_
+    next: t_E71_128
+- id: q_E71_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Branched-chain organic acidurias
+    code: branched_chain_organic_aciduri
+    next: q_E71_11
+  - text: Disorders of propionate metabolism
+    code: disorders_of_propionate_metabo
+    next: q_E71_12
+  - text: Other disorders of branched-chain amino-acid metabolism
+    code: other_disorders_of_branched_ch
+    next: t_E71_19
+- id: q_E71_31
+  type: question
+  question: 'Select the specific type of disorders of fatty-acid oxidation:'
+  answers:
+  - text: Long chain/very long chain acyl CoA dehydrogenase deficiency
+    code: long_chain_very_long_chain_acy
+    next: t_E71_310
+  - text: Medium chain acyl CoA dehydrogenase deficiency
+    code: medium_chain_acyl_coa_dehydrog
+    next: t_E71_311
+  - text: Short chain acyl CoA dehydrogenase deficiency
+    code: short_chain_acyl_coa_dehydroge
+    next: t_E71_312
+  - text: Glutaric aciduria type II
+    code: glutaric_aciduria_type_ii
+    next: t_E71_313
+  - text: Muscle carnitine palmitoyltransferase deficiency
+    code: muscle_carnitine_palmitoyltran
+    next: t_E71_314
+  - text: Other disorders of fatty-acid oxidation
+    code: other_disorders_of_fatty_acid_
+    next: t_E71_318
+- id: q_E71_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of fatty-acid metabolism, unspecified
+    code: disorder_of_fatty_acid_metabol
+    next: t_E71_30
+  - text: oxidation
+    code: oxidation
+    next: q_E71_31
+  - text: ketone metabolism
+    code: ketone_metabolism
+    next: t_E71_32
+  - text: Other disorders of fatty-acid metabolism
+    code: other_disorders_of_fatty_acid_
+    next: t_E71_39
+- id: q_E71_44
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ruvalcaba-Myhre-Smith syndrome
+    code: ruvalcaba_myhre_smith_syndrome
+    next: t_E71_440
+  - text: Other secondary carnitine deficiency
+    code: other_secondary_carnitine_defi
+    next: t_E71_448
+- id: q_E71_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of carnitine metabolism, unspecified
+    code: disorder_of_carnitine_metaboli
+    next: t_E71_40
+  - text: Primary carnitine deficiency
+    code: primary_carnitine_deficiency
+    next: t_E71_41
+  - text: Carnitine deficiency due to inborn errors of metabolism
+    code: carnitine_deficiency_due_to_in
+    next: t_E71_42
+  - text: Iatrogenic carnitine deficiency
+    code: iatrogenic_carnitine_deficienc
+    next: t_E71_43
+  - text: Other secondary carnitine deficiency
+    code: other_secondary_carnitine_defi
+    next: q_E71_44
+- id: q_E71_51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Zellweger syndrome
+    code: zellweger_syndrome
+    next: t_E71_510
+  - text: Neonatal adrenoleukodystrophy
+    code: neonatal_adrenoleukodystrophy
+    next: t_E71_511
+  - text: Other disorders of peroxisome biogenesis
+    code: other_disorders_of_peroxisome_
+    next: t_E71_518
+- id: q_E71_52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Childhood cerebral X-linked adrenoleukodystrophy
+    code: childhood_cerebral_x_linked_ad
+    next: t_E71_520
+  - text: Adolescent X-linked adrenoleukodystrophy
+    code: adolescent_x_linked_adrenoleuk
+    next: t_E71_521
+  - text: Adrenomyeloneuropathy
+    code: adrenomyeloneuropathy
+    next: t_E71_522
+  - text: Other X-linked adrenoleukodystrophy
+    code: other_x_linked_adrenoleukodyst
+    next: t_E71_528
+  - text: unspecified type
+    code: unspecified_type
+    next: t_E71_529
+- id: q_E71_54
+  type: question
+  question: 'Select the specific type of other peroxisomal disorders:'
+  answers:
+  - text: Rhizomelic chondrodysplasia punctata
+    code: rhizomelic_chondrodysplasia_pu
+    next: t_E71_540
+  - text: Zellweger-like syndrome
+    code: zellweger_like_syndrome
+    next: t_E71_541
+  - text: group 3 peroxisomal disorders
+    code: group_3_peroxisomal_disorders
+    next: t_E71_542
+  - text: Other peroxisomal disorders
+    code: other_peroxisomal_disorders
+    next: t_E71_548
+- id: q_E71_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_E71_50
+  - text: Disorders of peroxisome biogenesis
+    code: disorders_of_peroxisome_biogen
+    next: q_E71_51
+  - text: X-linked adrenoleukodystrophy
+    code: x_linked_adrenoleukodystrophy
+    next: q_E71_52
+  - text: Other group 2 peroxisomal disorders
+    code: other_group_2_peroxisomal_diso
+    next: t_E71_53
+  - text: Other peroxisomal disorders
+    code: other_peroxisomal_disorders
+    next: q_E71_54
+- id: t_E71_0
+  type: terminal
+  code: E71.0
+  description: Maple-syrup-urine disease
+- id: t_E71_110
+  type: terminal
+  code: E71.110
+  description: Isovaleric acidemia
+- id: t_E71_111
+  type: terminal
+  code: E71.111
+  description: 3-methylglutaconic aciduria
+- id: t_E71_118
+  type: terminal
+  code: E71.118
+  description: Other branched-chain organic acidurias
+- id: t_E71_120
+  type: terminal
+  code: E71.120
+  description: Methylmalonic acidemia
+- id: t_E71_121
+  type: terminal
+  code: E71.121
+  description: Propionic acidemia
+- id: t_E71_128
+  type: terminal
+  code: E71.128
+  description: Other disorders of propionate metabolism
+- id: t_E71_19
+  type: terminal
+  code: E71.19
+  description: Other disorders of branched-chain amino-acid metabolism
+- id: t_E71_2
+  type: terminal
+  code: E71.2
+  description: Disorder of branched-chain amino-acid metabolism, unspecified
+- id: t_E71_30
+  type: terminal
+  code: E71.30
+  description: Disorder of fatty-acid metabolism, unspecified
+- id: t_E71_310
+  type: terminal
+  code: E71.310
+  description: Long chain/very long chain acyl CoA dehydrogenase deficiency
+- id: t_E71_311
+  type: terminal
+  code: E71.311
+  description: Medium chain acyl CoA dehydrogenase deficiency
+- id: t_E71_312
+  type: terminal
+  code: E71.312
+  description: Short chain acyl CoA dehydrogenase deficiency
+- id: t_E71_313
+  type: terminal
+  code: E71.313
+  description: Glutaric aciduria type II
+- id: t_E71_314
+  type: terminal
+  code: E71.314
+  description: Muscle carnitine palmitoyltransferase deficiency
+- id: t_E71_318
+  type: terminal
+  code: E71.318
+  description: Other disorders of fatty-acid oxidation
+- id: t_E71_32
+  type: terminal
+  code: E71.32
+  description: Disorders of ketone metabolism
+- id: t_E71_39
+  type: terminal
+  code: E71.39
+  description: Other disorders of fatty-acid metabolism
+- id: t_E71_40
+  type: terminal
+  code: E71.40
+  description: Disorder of carnitine metabolism, unspecified
+- id: t_E71_41
+  type: terminal
+  code: E71.41
+  description: Primary carnitine deficiency
+- id: t_E71_42
+  type: terminal
+  code: E71.42
+  description: Carnitine deficiency due to inborn errors of metabolism
+- id: t_E71_43
+  type: terminal
+  code: E71.43
+  description: Iatrogenic carnitine deficiency
+- id: t_E71_440
+  type: terminal
+  code: E71.440
+  description: Ruvalcaba-Myhre-Smith syndrome
+- id: t_E71_448
+  type: terminal
+  code: E71.448
+  description: Other secondary carnitine deficiency
+- id: t_E71_50
+  type: terminal
+  code: E71.50
+  description: Peroxisomal disorder, unspecified
+- id: t_E71_510
+  type: terminal
+  code: E71.510
+  description: Zellweger syndrome
+- id: t_E71_511
+  type: terminal
+  code: E71.511
+  description: Neonatal adrenoleukodystrophy
+- id: t_E71_518
+  type: terminal
+  code: E71.518
+  description: Other disorders of peroxisome biogenesis
+- id: t_E71_520
+  type: terminal
+  code: E71.520
+  description: Childhood cerebral X-linked adrenoleukodystrophy
+- id: t_E71_521
+  type: terminal
+  code: E71.521
+  description: Adolescent X-linked adrenoleukodystrophy
+- id: t_E71_522
+  type: terminal
+  code: E71.522
+  description: Adrenomyeloneuropathy
+- id: t_E71_528
+  type: terminal
+  code: E71.528
+  description: Other X-linked adrenoleukodystrophy
+- id: t_E71_529
+  type: terminal
+  code: E71.529
+  description: X-linked adrenoleukodystrophy, unspecified type
+- id: t_E71_53
+  type: terminal
+  code: E71.53
+  description: Other group 2 peroxisomal disorders
+- id: t_E71_540
+  type: terminal
+  code: E71.540
+  description: Rhizomelic chondrodysplasia punctata
+- id: t_E71_541
+  type: terminal
+  code: E71.541
+  description: Zellweger-like syndrome
+- id: t_E71_542
+  type: terminal
+  code: E71.542
+  description: Other group 3 peroxisomal disorders
+- id: t_E71_548
+  type: terminal
+  code: E71.548
+  description: Other peroxisomal disorders

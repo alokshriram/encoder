@@ -1,0 +1,94 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z40
+  title: Encounter for prophylactic surgery
+  description: Guided coding for encounter for prophylactic surgery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z40
+nodes:
+- id: q_Z40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: for risk factors related to malignant neoplasms
+    code: for_risk_factors_related_to_ma
+    next: q_Z40_0
+  - text: other prophylactic surgery
+    code: other_prophylactic_surgery
+    next: q_Z40_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z40_9
+- id: q_Z40_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: removal of unspecified organ
+    code: removal_of_unspecified_organ
+    next: t_Z40_00
+  - text: removal of breast
+    code: removal_of_breast
+    next: t_Z40_01
+  - text: removal of ovary(s)
+    code: removal_of_ovary_s
+    next: t_Z40_02
+  - text: removal of fallopian tube(s)
+    code: removal_of_fallopian_tube_s
+    next: t_Z40_03
+  - text: removal of other organ
+    code: removal_of_other_organ
+    next: t_Z40_09
+- id: q_Z40_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: prophylactic surgery for removal of ovary(s) for persons without known genetic/familial risk factors
+    code: prophylactic_surgery_for_remov
+    next: t_Z40_81
+  - text: prophylactic surgery for removal of fallopian tube(s) for persons without known genetic/familial risk factors
+    code: prophylactic_surgery_for_remov_2
+    next: t_Z40_82
+  - text: Encounter for other prophylactic surgery
+    code: encounter_for_other_prophylact
+    next: t_Z40_89
+- id: t_Z40_00
+  type: terminal
+  code: Z40.00
+  description: Encounter for prophylactic removal of unspecified organ
+- id: t_Z40_01
+  type: terminal
+  code: Z40.01
+  description: Encounter for prophylactic removal of breast
+- id: t_Z40_02
+  type: terminal
+  code: Z40.02
+  description: Encounter for prophylactic removal of ovary(s)
+- id: t_Z40_03
+  type: terminal
+  code: Z40.03
+  description: Encounter for prophylactic removal of fallopian tube(s)
+- id: t_Z40_09
+  type: terminal
+  code: Z40.09
+  description: Encounter for prophylactic removal of other organ
+- id: t_Z40_81
+  type: terminal
+  code: Z40.81
+  description: Encounter for prophylactic surgery for removal of ovary(s) for persons without known genetic/familial risk
+    factors
+- id: t_Z40_82
+  type: terminal
+  code: Z40.82
+  description: Encounter for prophylactic surgery for removal of fallopian tube(s) for persons without known genetic/familial
+    risk factors
+- id: t_Z40_89
+  type: terminal
+  code: Z40.89
+  description: Encounter for other prophylactic surgery
+- id: t_Z40_9
+  type: terminal
+  code: Z40.9
+  description: Encounter for prophylactic surgery, unspecified

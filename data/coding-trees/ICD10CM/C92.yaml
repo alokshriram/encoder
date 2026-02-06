@@ -1,0 +1,295 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C92
+  title: Myeloid leukemia
+  description: Guided coding for myeloid leukemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C92
+nodes:
+- id: q_C92
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute myeloblastic leukemia
+    code: acute_myeloblastic_leukemia
+    next: q_C92_0
+  - text: Chronic myeloid leukemia, BCR/ABL-positive
+    code: chronic_myeloid_leukemia_bcr_a
+    next: q_C92_1
+  - text: Atypical chronic myeloid leukemia, BCR/ABL-negative
+    code: atypical_chronic_myeloid_leuke
+    next: q_C92_2
+  - text: sarcoma
+    code: sarcoma
+    next: q_C92_3
+  - text: Acute promyelocytic leukemia
+    code: acute_promyelocytic_leukemia
+    next: q_C92_4
+  - text: Acute myelomonocytic leukemia
+    code: acute_myelomonocytic_leukemia
+    next: q_C92_5
+  - text: Acute myeloid leukemia with 11q23-abnormality
+    code: acute_myeloid_leukemia_with_11
+    next: q_C92_6
+  - text: unspecified
+    code: unspecified
+    next: q_C92_9
+  - text: Acute myeloid leukemia with multilineage dysplasia
+    code: acute_myeloid_leukemia_with_mu
+    next: q_C92_A
+  - text: Other myeloid leukemia
+    code: other_myeloid_leukemia
+    next: q_C92_Z
+- id: q_C92_0
+  type: question
+  question: 'Select the specific type of acute myeloblastic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_00
+  - text: in remission
+    code: in_remission
+    next: t_C92_01
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_02
+- id: q_C92_1
+  type: question
+  question: 'Select the specific type of chronic myeloid leukemia, bcr/abl-positive:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_10
+  - text: in remission
+    code: in_remission
+    next: t_C92_11
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_12
+- id: q_C92_2
+  type: question
+  question: 'Select the specific type of atypical chronic myeloid leukemia, bcr/abl-negative:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_20
+  - text: in remission
+    code: in_remission
+    next: t_C92_21
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_22
+- id: q_C92_3
+  type: question
+  question: 'Select the specific type of myeloid sarcoma:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_30
+  - text: in remission
+    code: in_remission
+    next: t_C92_31
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_32
+- id: q_C92_4
+  type: question
+  question: 'Select the specific type of acute promyelocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_40
+  - text: in remission
+    code: in_remission
+    next: t_C92_41
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_42
+- id: q_C92_5
+  type: question
+  question: 'Select the specific type of acute myelomonocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_50
+  - text: in remission
+    code: in_remission
+    next: t_C92_51
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_52
+- id: q_C92_6
+  type: question
+  question: 'Select the specific type of acute myeloid leukemia with 11q23-abnormality:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_60
+  - text: in remission
+    code: in_remission
+    next: t_C92_61
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_62
+- id: q_C92_9
+  type: question
+  question: 'Select the specific type of myeloid leukemia, unspecified:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_90
+  - text: in remission
+    code: in_remission
+    next: t_C92_91
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_92
+- id: q_C92_A
+  type: question
+  question: 'Select the specific type of acute myeloid leukemia with multilineage dysplasia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_A0
+  - text: in remission
+    code: in_remission
+    next: t_C92_A1
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_A2
+- id: q_C92_Z
+  type: question
+  question: 'Select the specific type of other myeloid leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C92_Z0
+  - text: in remission
+    code: in_remission
+    next: t_C92_Z1
+  - text: in relapse
+    code: in_relapse
+    next: t_C92_Z2
+- id: t_C92_00
+  type: terminal
+  code: C92.00
+  description: Acute myeloblastic leukemia, not having achieved remission
+- id: t_C92_01
+  type: terminal
+  code: C92.01
+  description: Acute myeloblastic leukemia, in remission
+- id: t_C92_02
+  type: terminal
+  code: C92.02
+  description: Acute myeloblastic leukemia, in relapse
+- id: t_C92_10
+  type: terminal
+  code: C92.10
+  description: Chronic myeloid leukemia, BCR/ABL-positive, not having achieved remission
+- id: t_C92_11
+  type: terminal
+  code: C92.11
+  description: Chronic myeloid leukemia, BCR/ABL-positive, in remission
+- id: t_C92_12
+  type: terminal
+  code: C92.12
+  description: Chronic myeloid leukemia, BCR/ABL-positive, in relapse
+- id: t_C92_20
+  type: terminal
+  code: C92.20
+  description: Atypical chronic myeloid leukemia, BCR/ABL-negative, not having achieved remission
+- id: t_C92_21
+  type: terminal
+  code: C92.21
+  description: Atypical chronic myeloid leukemia, BCR/ABL-negative, in remission
+- id: t_C92_22
+  type: terminal
+  code: C92.22
+  description: Atypical chronic myeloid leukemia, BCR/ABL-negative, in relapse
+- id: t_C92_30
+  type: terminal
+  code: C92.30
+  description: Myeloid sarcoma, not having achieved remission
+- id: t_C92_31
+  type: terminal
+  code: C92.31
+  description: Myeloid sarcoma, in remission
+- id: t_C92_32
+  type: terminal
+  code: C92.32
+  description: Myeloid sarcoma, in relapse
+- id: t_C92_40
+  type: terminal
+  code: C92.40
+  description: Acute promyelocytic leukemia, not having achieved remission
+- id: t_C92_41
+  type: terminal
+  code: C92.41
+  description: Acute promyelocytic leukemia, in remission
+- id: t_C92_42
+  type: terminal
+  code: C92.42
+  description: Acute promyelocytic leukemia, in relapse
+- id: t_C92_50
+  type: terminal
+  code: C92.50
+  description: Acute myelomonocytic leukemia, not having achieved remission
+- id: t_C92_51
+  type: terminal
+  code: C92.51
+  description: Acute myelomonocytic leukemia, in remission
+- id: t_C92_52
+  type: terminal
+  code: C92.52
+  description: Acute myelomonocytic leukemia, in relapse
+- id: t_C92_60
+  type: terminal
+  code: C92.60
+  description: Acute myeloid leukemia with 11q23-abnormality not having achieved remission
+- id: t_C92_61
+  type: terminal
+  code: C92.61
+  description: Acute myeloid leukemia with 11q23-abnormality in remission
+- id: t_C92_62
+  type: terminal
+  code: C92.62
+  description: Acute myeloid leukemia with 11q23-abnormality in relapse
+- id: t_C92_90
+  type: terminal
+  code: C92.90
+  description: Myeloid leukemia, unspecified, not having achieved remission
+- id: t_C92_91
+  type: terminal
+  code: C92.91
+  description: Myeloid leukemia, unspecified in remission
+- id: t_C92_92
+  type: terminal
+  code: C92.92
+  description: Myeloid leukemia, unspecified in relapse
+- id: t_C92_A0
+  type: terminal
+  code: C92.A0
+  description: Acute myeloid leukemia with multilineage dysplasia, not having achieved remission
+- id: t_C92_A1
+  type: terminal
+  code: C92.A1
+  description: Acute myeloid leukemia with multilineage dysplasia, in remission
+- id: t_C92_A2
+  type: terminal
+  code: C92.A2
+  description: Acute myeloid leukemia with multilineage dysplasia, in relapse
+- id: t_C92_Z0
+  type: terminal
+  code: C92.Z0
+  description: Other myeloid leukemia not having achieved remission
+- id: t_C92_Z1
+  type: terminal
+  code: C92.Z1
+  description: Other myeloid leukemia, in remission
+- id: t_C92_Z2
+  type: terminal
+  code: C92.Z2
+  description: Other myeloid leukemia, in relapse

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B44
+  title: Aspergillosis
+  description: Guided coding for aspergillosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B44
+nodes:
+- id: q_B44
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Invasive pulmonary aspergillosis
+    code: invasive_pulmonary_aspergillos
+    next: t_B44_0
+  - text: Other pulmonary aspergillosis
+    code: other_pulmonary_aspergillosis
+    next: t_B44_1
+  - text: Tonsillar aspergillosis
+    code: tonsillar_aspergillosis
+    next: t_B44_2
+  - text: Disseminated aspergillosis
+    code: disseminated_aspergillosis
+    next: t_B44_7
+  - text: Other forms of aspergillosis
+    code: other_forms_of_aspergillosis
+    next: q_B44_8
+  - text: unspecified
+    code: unspecified
+    next: t_B44_9
+- id: q_B44_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Allergic bronchopulmonary aspergillosis
+    code: allergic_bronchopulmonary_aspe
+    next: t_B44_81
+  - text: Other forms of aspergillosis
+    code: other_forms_of_aspergillosis
+    next: t_B44_89
+- id: t_B44_0
+  type: terminal
+  code: B44.0
+  description: Invasive pulmonary aspergillosis
+- id: t_B44_1
+  type: terminal
+  code: B44.1
+  description: Other pulmonary aspergillosis
+- id: t_B44_2
+  type: terminal
+  code: B44.2
+  description: Tonsillar aspergillosis
+- id: t_B44_7
+  type: terminal
+  code: B44.7
+  description: Disseminated aspergillosis
+- id: t_B44_81
+  type: terminal
+  code: B44.81
+  description: Allergic bronchopulmonary aspergillosis
+- id: t_B44_89
+  type: terminal
+  code: B44.89
+  description: Other forms of aspergillosis
+- id: t_B44_9
+  type: terminal
+  code: B44.9
+  description: Aspergillosis, unspecified

@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W17
+  title: Other fall from one level to another
+  description: Guided coding for other fall from one level to another
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W17
+nodes:
+- id: q_W17
+  type: question
+  question: 'Select the specific type of other fall from one level to another:'
+  answers:
+  - text: Fall into well
+    code: fall_into_well
+    next: q_W17_0
+  - text: Fall into storm drain or manhole
+    code: fall_into_storm_drain_or_manho
+    next: q_W17_1
+  - text: Fall into hole
+    code: fall_into_hole
+    next: q_W17_2
+  - text: Fall into empty swimming pool
+    code: fall_into_empty_swimming_pool
+    next: q_W17_3
+  - text: Fall from dock
+    code: fall_from_dock
+    next: q_W17_4
+  - text: Other fall from one level to another
+    code: other_fall_from_one_level_to_a
+    next: q_W17_8
+- id: q_W17_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W17_0XXS
+- id: q_W17_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W17_1XXS
+- id: q_W17_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W17_2XXS
+- id: q_W17_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W17_3XXS
+- id: q_W17_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_4XXD
+  - text: sequela
+    code: sequela
+    next: t_W17_4XXS
+- id: q_W17_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_81XD
+  - text: sequela
+    code: sequela
+    next: t_W17_81XS
+- id: q_W17_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_82XD
+  - text: sequela
+    code: sequela
+    next: t_W17_82XS
+- id: q_W17_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W17_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W17_89XD
+  - text: sequela
+    code: sequela
+    next: t_W17_89XS
+- id: q_W17_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall down embankment (hill)
+    code: fall_down_embankment_hill
+    next: q_W17_81
+  - text: Fall from (out of) grocery cart
+    code: fall_from_out_of_grocery_cart
+    next: q_W17_82
+  - text: Other fall from one level to another
+    code: other_fall_from_one_level_to_a
+    next: q_W17_89
+- id: t_W17_0XXA
+  type: terminal
+  code: W17.0XXA
+  description: Fall into well, initial encounter
+- id: t_W17_0XXD
+  type: terminal
+  code: W17.0XXD
+  description: Fall into well, subsequent encounter
+- id: t_W17_0XXS
+  type: terminal
+  code: W17.0XXS
+  description: Fall into well, sequela
+- id: t_W17_1XXA
+  type: terminal
+  code: W17.1XXA
+  description: Fall into storm drain or manhole, initial encounter
+- id: t_W17_1XXD
+  type: terminal
+  code: W17.1XXD
+  description: Fall into storm drain or manhole, subsequent encounter
+- id: t_W17_1XXS
+  type: terminal
+  code: W17.1XXS
+  description: Fall into storm drain or manhole, sequela
+- id: t_W17_2XXA
+  type: terminal
+  code: W17.2XXA
+  description: Fall into hole, initial encounter
+- id: t_W17_2XXD
+  type: terminal
+  code: W17.2XXD
+  description: Fall into hole, subsequent encounter
+- id: t_W17_2XXS
+  type: terminal
+  code: W17.2XXS
+  description: Fall into hole, sequela
+- id: t_W17_3XXA
+  type: terminal
+  code: W17.3XXA
+  description: Fall into empty swimming pool, initial encounter
+- id: t_W17_3XXD
+  type: terminal
+  code: W17.3XXD
+  description: Fall into empty swimming pool, subsequent encounter
+- id: t_W17_3XXS
+  type: terminal
+  code: W17.3XXS
+  description: Fall into empty swimming pool, sequela
+- id: t_W17_4XXA
+  type: terminal
+  code: W17.4XXA
+  description: Fall from dock, initial encounter
+- id: t_W17_4XXD
+  type: terminal
+  code: W17.4XXD
+  description: Fall from dock, subsequent encounter
+- id: t_W17_4XXS
+  type: terminal
+  code: W17.4XXS
+  description: Fall from dock, sequela
+- id: t_W17_81XA
+  type: terminal
+  code: W17.81XA
+  description: Fall down embankment (hill), initial encounter
+- id: t_W17_81XD
+  type: terminal
+  code: W17.81XD
+  description: Fall down embankment (hill), subsequent encounter
+- id: t_W17_81XS
+  type: terminal
+  code: W17.81XS
+  description: Fall down embankment (hill), sequela
+- id: t_W17_82XA
+  type: terminal
+  code: W17.82XA
+  description: Fall from (out of) grocery cart, initial encounter
+- id: t_W17_82XD
+  type: terminal
+  code: W17.82XD
+  description: Fall from (out of) grocery cart, subsequent encounter
+- id: t_W17_82XS
+  type: terminal
+  code: W17.82XS
+  description: Fall from (out of) grocery cart, sequela
+- id: t_W17_89XA
+  type: terminal
+  code: W17.89XA
+  description: Other fall from one level to another, initial encounter
+- id: t_W17_89XD
+  type: terminal
+  code: W17.89XD
+  description: Other fall from one level to another, subsequent encounter
+- id: t_W17_89XS
+  type: terminal
+  code: W17.89XS
+  description: Other fall from one level to another, sequela

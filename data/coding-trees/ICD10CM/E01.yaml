@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E01
+  title: Iodine-deficiency related thyroid disorders and allied conditions
+  description: Guided coding for iodine-deficiency related thyroid disorders and allied conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E01
+nodes:
+- id: q_E01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diffuse (endemic) goiter
+    code: diffuse_endemic_goiter
+    next: t_E01_0
+  - text: multinodular (endemic) goiter
+    code: multinodular_endemic_goiter
+    next: t_E01_1
+  - text: (endemic) goiter, unspecified
+    code: endemic_goiter_unspecified
+    next: t_E01_2
+  - text: Other iodine-deficiency related thyroid disorders and allied conditions
+    code: other_iodine_deficiency_relate
+    next: t_E01_8
+- id: t_E01_0
+  type: terminal
+  code: E01.0
+  description: Iodine-deficiency related diffuse (endemic) goiter
+- id: t_E01_1
+  type: terminal
+  code: E01.1
+  description: Iodine-deficiency related multinodular (endemic) goiter
+- id: t_E01_2
+  type: terminal
+  code: E01.2
+  description: Iodine-deficiency related (endemic) goiter, unspecified
+- id: t_E01_8
+  type: terminal
+  code: E01.8
+  description: Other iodine-deficiency related thyroid disorders and allied conditions

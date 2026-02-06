@@ -1,0 +1,1747 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V00
+  title: Pedestrian conveyance accident
+  description: Guided coding for pedestrian conveyance accident
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V00
+nodes:
+- id: q_V00
+  type: question
+  question: 'Select the specific type of pedestrian conveyance accident:'
+  answers:
+  - text: on foot injured in collision with pedestrian conveyance
+    code: on_foot_injured_in_collision_w
+    next: q_V00_0
+  - text: Rolling-type pedestrian conveyance accident
+    code: rolling_type_pedestrian_convey
+    next: q_V00_1
+  - text: Gliding-type pedestrian conveyance accident
+    code: gliding_type_pedestrian_convey
+    next: q_V00_2
+  - text: Flat-bottomed pedestrian conveyance accident
+    code: flat_bottomed_pedestrian_conve
+    next: q_V00_3
+  - text: Accident on other pedestrian conveyance
+    code: accident_on_other_pedestrian_c
+    next: q_V00_8
+- id: q_V00_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_01XD
+  - text: sequela
+    code: sequela
+    next: t_V00_01XS
+- id: q_V00_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_02XD
+  - text: sequela
+    code: sequela
+    next: t_V00_02XS
+- id: q_V00_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_031D
+  - text: sequela
+    code: sequela
+    next: t_V00_031S
+- id: q_V00_038
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_038A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_038D
+  - text: sequela
+    code: sequela
+    next: t_V00_038S
+- id: q_V00_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: rider of standing electric scooter
+    code: rider_of_standing_electric_sco
+    next: q_V00_031
+  - text: rider of other standing micro-mobility pedestrian conveyance
+    code: rider_of_other_standing_micro_
+    next: q_V00_038
+- id: q_V00_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_09XD
+  - text: sequela
+    code: sequela
+    next: t_V00_09XS
+- id: q_V00_0
+  type: question
+  question: 'Select the specific type of pedestrian on foot injured in collision with pedestrian conveyance:'
+  answers:
+  - text: roller-skater
+    code: roller_skater
+    next: q_V00_01
+  - text: skateboarder
+    code: skateboarder
+    next: q_V00_02
+  - text: standing micro-mobility pedestrian conveyance
+    code: standing_micro_mobility_pedest
+    next: q_V00_03
+  - text: other pedestrian conveyance
+    code: other_pedestrian_conveyance
+    next: q_V00_09
+- id: q_V00_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_111D
+  - text: sequela
+    code: sequela
+    next: t_V00_111S
+- id: q_V00_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_112D
+  - text: sequela
+    code: sequela
+    next: t_V00_112S
+- id: q_V00_118
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_118A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_118D
+  - text: sequela
+    code: sequela
+    next: t_V00_118S
+- id: q_V00_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from in-line roller-skates
+    code: fall_from_in_line_roller_skate
+    next: q_V00_111
+  - text: roller-skater colliding with stationary object
+    code: roller_skater_colliding_with_s
+    next: q_V00_112
+  - text: Other in-line roller-skate accident
+    code: other_in_line_roller_skate_acc
+    next: q_V00_118
+- id: q_V00_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_121D
+  - text: sequela
+    code: sequela
+    next: t_V00_121S
+- id: q_V00_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_122D
+  - text: sequela
+    code: sequela
+    next: t_V00_122S
+- id: q_V00_128
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_128A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_128D
+  - text: sequela
+    code: sequela
+    next: t_V00_128S
+- id: q_V00_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from non-in-line roller-skates
+    code: fall_from_non_in_line_roller_s
+    next: q_V00_121
+  - text: Non-in-line roller-skater colliding with stationary object
+    code: non_in_line_roller_skater_coll
+    next: q_V00_122
+  - text: Other non-in-line roller-skating accident
+    code: other_non_in_line_roller_skati
+    next: q_V00_128
+- id: q_V00_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_131D
+  - text: sequela
+    code: sequela
+    next: t_V00_131S
+- id: q_V00_132
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_132A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_132D
+  - text: sequela
+    code: sequela
+    next: t_V00_132S
+- id: q_V00_138
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_138A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_138D
+  - text: sequela
+    code: sequela
+    next: t_V00_138S
+- id: q_V00_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from skateboard
+    code: fall_from_skateboard
+    next: q_V00_131
+  - text: Skateboarder colliding with stationary object
+    code: skateboarder_colliding_with_st
+    next: q_V00_132
+  - text: Other skateboard accident
+    code: other_skateboard_accident
+    next: q_V00_138
+- id: q_V00_141
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_141A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_141D
+  - text: sequela
+    code: sequela
+    next: t_V00_141S
+- id: q_V00_142
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_142A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_142D
+  - text: sequela
+    code: sequela
+    next: t_V00_142S
+- id: q_V00_148
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_148A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_148D
+  - text: sequela
+    code: sequela
+    next: t_V00_148S
+- id: q_V00_14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from scooter (nonmotorized)
+    code: fall_from_scooter_nonmotorized
+    next: q_V00_141
+  - text: colliding with stationary object
+    code: colliding_with_stationary_obje
+    next: q_V00_142
+  - text: Other scooter (nonmotorized) accident
+    code: other_scooter_nonmotorized_acc
+    next: q_V00_148
+- id: q_V00_151
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_151A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_151D
+  - text: sequela
+    code: sequela
+    next: t_V00_151S
+- id: q_V00_152
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_152A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_152D
+  - text: sequela
+    code: sequela
+    next: t_V00_152S
+- id: q_V00_158
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_158A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_158D
+  - text: sequela
+    code: sequela
+    next: t_V00_158S
+- id: q_V00_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from heelies
+    code: fall_from_heelies
+    next: q_V00_151
+  - text: colliding with stationary object
+    code: colliding_with_stationary_obje
+    next: q_V00_152
+  - text: Other heelies accident
+    code: other_heelies_accident
+    next: q_V00_158
+- id: q_V00_181
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_181A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_181D
+  - text: sequela
+    code: sequela
+    next: t_V00_181S
+- id: q_V00_182
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_182A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_182D
+  - text: sequela
+    code: sequela
+    next: t_V00_182S
+- id: q_V00_188
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_188A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_188D
+  - text: sequela
+    code: sequela
+    next: t_V00_188S
+- id: q_V00_18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from other rolling-type pedestrian conveyance
+    code: fall_from_other_rolling_type_p
+    next: q_V00_181
+  - text: Pedestrian on other rolling-type pedestrian conveyance colliding with stationary object
+    code: pedestrian_on_other_rolling_ty
+    next: q_V00_182
+  - text: Other accident on other rolling-type pedestrian conveyance
+    code: other_accident_on_other_rollin
+    next: q_V00_188
+- id: q_V00_1
+  type: question
+  question: 'Select the specific type of rolling-type pedestrian conveyance accident:'
+  answers:
+  - text: In-line roller-skate accident
+    code: in_line_roller_skate_accident
+    next: q_V00_11
+  - text: Non-in- line roller-skate accident
+    code: non_in_line_roller_skate_accid
+    next: q_V00_12
+  - text: Skateboard accident
+    code: skateboard_accident
+    next: q_V00_13
+  - text: Scooter (nonmotorized) accident
+    code: scooter_nonmotorized_accident
+    next: q_V00_14
+  - text: Heelies accident
+    code: heelies_accident
+    next: q_V00_15
+  - text: Accident on other rolling-type pedestrian conveyance
+    code: accident_on_other_rolling_type
+    next: q_V00_18
+- id: q_V00_211
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_211A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_211D
+  - text: sequela
+    code: sequela
+    next: t_V00_211S
+- id: q_V00_212
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_212A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_212D
+  - text: sequela
+    code: sequela
+    next: t_V00_212S
+- id: q_V00_218
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_218A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_218D
+  - text: sequela
+    code: sequela
+    next: t_V00_218S
+- id: q_V00_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from ice-skates
+    code: fall_from_ice_skates
+    next: q_V00_211
+  - text: Ice-skater colliding with stationary object
+    code: ice_skater_colliding_with_stat
+    next: q_V00_212
+  - text: Other ice-skates accident
+    code: other_ice_skates_accident
+    next: q_V00_218
+- id: q_V00_221
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_221A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_221D
+  - text: sequela
+    code: sequela
+    next: t_V00_221S
+- id: q_V00_222
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_222A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_222D
+  - text: sequela
+    code: sequela
+    next: t_V00_222S
+- id: q_V00_228
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_228A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_228D
+  - text: sequela
+    code: sequela
+    next: t_V00_228S
+- id: q_V00_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from sled
+    code: fall_from_sled
+    next: q_V00_221
+  - text: Sledder colliding with stationary object
+    code: sledder_colliding_with_station
+    next: q_V00_222
+  - text: Other sled accident
+    code: other_sled_accident
+    next: q_V00_228
+- id: q_V00_281
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_281A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_281D
+  - text: sequela
+    code: sequela
+    next: t_V00_281S
+- id: q_V00_282
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_282A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_282D
+  - text: sequela
+    code: sequela
+    next: t_V00_282S
+- id: q_V00_288
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_288A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_288D
+  - text: sequela
+    code: sequela
+    next: t_V00_288S
+- id: q_V00_28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from other gliding-type pedestrian conveyance
+    code: fall_from_other_gliding_type_p
+    next: q_V00_281
+  - text: Pedestrian on other gliding-type pedestrian conveyance colliding with stationary object
+    code: pedestrian_on_other_gliding_ty
+    next: q_V00_282
+  - text: accident on other gliding-type pedestrian conveyance
+    code: accident_on_other_gliding_type
+    next: q_V00_288
+- id: q_V00_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ice-skates accident
+    code: ice_skates_accident
+    next: q_V00_21
+  - text: Sled accident
+    code: sled_accident
+    next: q_V00_22
+  - text: Other gliding-type pedestrian conveyance accident
+    code: other_gliding_type_pedestrian_
+    next: q_V00_28
+- id: q_V00_311
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_311A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_311D
+  - text: sequela
+    code: sequela
+    next: t_V00_311S
+- id: q_V00_312
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_312A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_312D
+  - text: sequela
+    code: sequela
+    next: t_V00_312S
+- id: q_V00_318
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_318A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_318D
+  - text: sequela
+    code: sequela
+    next: t_V00_318S
+- id: q_V00_31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from snowboard
+    code: fall_from_snowboard
+    next: q_V00_311
+  - text: Snowboarder colliding with stationary object
+    code: snowboarder_colliding_with_sta
+    next: q_V00_312
+  - text: Other snowboard accident
+    code: other_snowboard_accident
+    next: q_V00_318
+- id: q_V00_321
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_321A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_321D
+  - text: sequela
+    code: sequela
+    next: t_V00_321S
+- id: q_V00_322
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_322A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_322D
+  - text: sequela
+    code: sequela
+    next: t_V00_322S
+- id: q_V00_328
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_328A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_328D
+  - text: sequela
+    code: sequela
+    next: t_V00_328S
+- id: q_V00_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from snow-skis
+    code: fall_from_snow_skis
+    next: q_V00_321
+  - text: Snow-skier colliding with stationary object
+    code: snow_skier_colliding_with_stat
+    next: q_V00_322
+  - text: Other snow-ski accident
+    code: other_snow_ski_accident
+    next: q_V00_328
+- id: q_V00_381
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_381A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_381D
+  - text: sequela
+    code: sequela
+    next: t_V00_381S
+- id: q_V00_382
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_382A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_382D
+  - text: sequela
+    code: sequela
+    next: t_V00_382S
+- id: q_V00_388
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_388A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_388D
+  - text: sequela
+    code: sequela
+    next: t_V00_388S
+- id: q_V00_38
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from other flat-bottomed pedestrian conveyance
+    code: fall_from_other_flat_bottomed_
+    next: q_V00_381
+  - text: Pedestrian on other flat-bottomed pedestrian conveyance colliding with stationary object
+    code: pedestrian_on_other_flat_botto
+    next: q_V00_382
+  - text: accident on other flat-bottomed pedestrian conveyance
+    code: accident_on_other_flat_bottome
+    next: q_V00_388
+- id: q_V00_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Snowboard accident
+    code: snowboard_accident
+    next: q_V00_31
+  - text: Snow-ski accident
+    code: snow_ski_accident
+    next: q_V00_32
+  - text: Other flat-bottomed pedestrian conveyance accident
+    code: other_flat_bottomed_pedestrian
+    next: q_V00_38
+- id: q_V00_811
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_811A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_811D
+  - text: sequela
+    code: sequela
+    next: t_V00_811S
+- id: q_V00_812
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_812A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_812D
+  - text: sequela
+    code: sequela
+    next: t_V00_812S
+- id: q_V00_818
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_818A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_818D
+  - text: sequela
+    code: sequela
+    next: t_V00_818S
+- id: q_V00_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from moving wheelchair (powered)
+    code: fall_from_moving_wheelchair_po
+    next: q_V00_811
+  - text: Wheelchair (powered) colliding with stationary object
+    code: wheelchair_powered_colliding_w
+    next: q_V00_812
+  - text: Other accident with wheelchair (powered)
+    code: other_accident_with_wheelchair
+    next: q_V00_818
+- id: q_V00_821
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_821A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_821D
+  - text: sequela
+    code: sequela
+    next: t_V00_821S
+- id: q_V00_822
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_822A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_822D
+  - text: sequela
+    code: sequela
+    next: t_V00_822S
+- id: q_V00_828
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_828A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_828D
+  - text: sequela
+    code: sequela
+    next: t_V00_828S
+- id: q_V00_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from baby stroller
+    code: fall_from_baby_stroller
+    next: q_V00_821
+  - text: Baby stroller colliding with stationary object
+    code: baby_stroller_colliding_with_s
+    next: q_V00_822
+  - text: Other accident with baby stroller
+    code: other_accident_with_baby_strol
+    next: q_V00_828
+- id: q_V00_831
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_831A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_831D
+  - text: sequela
+    code: sequela
+    next: t_V00_831S
+- id: q_V00_832
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_832A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_832D
+  - text: sequela
+    code: sequela
+    next: t_V00_832S
+- id: q_V00_838
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_838A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_838D
+  - text: sequela
+    code: sequela
+    next: t_V00_838S
+- id: q_V00_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from motorized mobility scooter
+    code: fall_from_motorized_mobility_s
+    next: q_V00_831
+  - text: Motorized mobility scooter colliding with stationary object
+    code: motorized_mobility_scooter_col
+    next: q_V00_832
+  - text: Other accident with motorized mobility scooter
+    code: other_accident_with_motorized_
+    next: q_V00_838
+- id: q_V00_841
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_841A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_841D
+  - text: sequela
+    code: sequela
+    next: t_V00_841S
+- id: q_V00_842
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_842A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_842D
+  - text: sequela
+    code: sequela
+    next: t_V00_842S
+- id: q_V00_848
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_848A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_848D
+  - text: sequela
+    code: sequela
+    next: t_V00_848S
+- id: q_V00_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from standing electric scooter
+    code: fall_from_standing_electric_sc
+    next: q_V00_841
+  - text: Pedestrian on standing electric scooter colliding with stationary object
+    code: pedestrian_on_standing_electri
+    next: q_V00_842
+  - text: Other accident with standing micro-mobility pedestrian conveyance
+    code: other_accident_with_standing_m
+    next: q_V00_848
+- id: q_V00_891
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_891A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_891D
+  - text: sequela
+    code: sequela
+    next: t_V00_891S
+- id: q_V00_892
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_892A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_892D
+  - text: sequela
+    code: sequela
+    next: t_V00_892S
+- id: q_V00_898
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V00_898A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V00_898D
+  - text: sequela
+    code: sequela
+    next: t_V00_898S
+- id: q_V00_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fall from other pedestrian conveyance
+    code: fall_from_other_pedestrian_con
+    next: q_V00_891
+  - text: Pedestrian on other pedestrian conveyance colliding with stationary object
+    code: pedestrian_on_other_pedestrian
+    next: q_V00_892
+  - text: Other accident on other pedestrian conveyance
+    code: other_accident_on_other_pedest
+    next: q_V00_898
+- id: q_V00_8
+  type: question
+  question: 'Select the specific type of accident on other pedestrian conveyance:'
+  answers:
+  - text: with wheelchair (powered)
+    code: with_wheelchair_powered
+    next: q_V00_81
+  - text: with baby stroller
+    code: with_baby_stroller
+    next: q_V00_82
+  - text: with motorized mobility scooter
+    code: with_motorized_mobility_scoote
+    next: q_V00_83
+  - text: with standing micro-mobility pedestrian conveyance
+    code: with_standing_micro_mobility_p
+    next: q_V00_84
+  - text: Accident on other pedestrian conveyance
+    code: accident_on_other_pedestrian_c
+    next: q_V00_89
+- id: t_V00_01XA
+  type: terminal
+  code: V00.01XA
+  description: Pedestrian on foot injured in collision with roller-skater, initial encounter
+- id: t_V00_01XD
+  type: terminal
+  code: V00.01XD
+  description: Pedestrian on foot injured in collision with roller-skater, subsequent encounter
+- id: t_V00_01XS
+  type: terminal
+  code: V00.01XS
+  description: Pedestrian on foot injured in collision with roller-skater, sequela
+- id: t_V00_02XA
+  type: terminal
+  code: V00.02XA
+  description: Pedestrian on foot injured in collision with skateboarder, initial encounter
+- id: t_V00_02XD
+  type: terminal
+  code: V00.02XD
+  description: Pedestrian on foot injured in collision with skateboarder, subsequent encounter
+- id: t_V00_02XS
+  type: terminal
+  code: V00.02XS
+  description: Pedestrian on foot injured in collision with skateboarder, sequela
+- id: t_V00_031A
+  type: terminal
+  code: V00.031A
+  description: Pedestrian on foot injured in collision with rider of standing electric scooter, initial encounter
+- id: t_V00_031D
+  type: terminal
+  code: V00.031D
+  description: Pedestrian on foot injured in collision with rider of standing electric scooter, subsequent encounter
+- id: t_V00_031S
+  type: terminal
+  code: V00.031S
+  description: Pedestrian on foot injured in collision with rider of standing electric scooter, sequela
+- id: t_V00_038A
+  type: terminal
+  code: V00.038A
+  description: Pedestrian on foot injured in collision with rider of other standing micro-mobility pedestrian conveyance,
+    initial encounter
+- id: t_V00_038D
+  type: terminal
+  code: V00.038D
+  description: Pedestrian on foot injured in collision with rider of other standing micro-mobility pedestrian conveyance,
+    subsequent encounter
+- id: t_V00_038S
+  type: terminal
+  code: V00.038S
+  description: Pedestrian on foot injured in collision with rider of other standing micro-mobility pedestrian conveyance,
+    sequela
+- id: t_V00_09XA
+  type: terminal
+  code: V00.09XA
+  description: Pedestrian on foot injured in collision with other pedestrian conveyance, initial encounter
+- id: t_V00_09XD
+  type: terminal
+  code: V00.09XD
+  description: Pedestrian on foot injured in collision with other pedestrian conveyance, subsequent encounter
+- id: t_V00_09XS
+  type: terminal
+  code: V00.09XS
+  description: Pedestrian on foot injured in collision with other pedestrian conveyance, sequela
+- id: t_V00_111A
+  type: terminal
+  code: V00.111A
+  description: Fall from in-line roller-skates, initial encounter
+- id: t_V00_111D
+  type: terminal
+  code: V00.111D
+  description: Fall from in-line roller-skates, subsequent encounter
+- id: t_V00_111S
+  type: terminal
+  code: V00.111S
+  description: Fall from in-line roller-skates, sequela
+- id: t_V00_112A
+  type: terminal
+  code: V00.112A
+  description: In-line roller-skater colliding with stationary object, initial encounter
+- id: t_V00_112D
+  type: terminal
+  code: V00.112D
+  description: In-line roller-skater colliding with stationary object, subsequent encounter
+- id: t_V00_112S
+  type: terminal
+  code: V00.112S
+  description: In-line roller-skater colliding with stationary object, sequela
+- id: t_V00_118A
+  type: terminal
+  code: V00.118A
+  description: Other in-line roller-skate accident, initial encounter
+- id: t_V00_118D
+  type: terminal
+  code: V00.118D
+  description: Other in-line roller-skate accident, subsequent encounter
+- id: t_V00_118S
+  type: terminal
+  code: V00.118S
+  description: Other in-line roller-skate accident, sequela
+- id: t_V00_121A
+  type: terminal
+  code: V00.121A
+  description: Fall from non-in-line roller-skates, initial encounter
+- id: t_V00_121D
+  type: terminal
+  code: V00.121D
+  description: Fall from non-in-line roller-skates, subsequent encounter
+- id: t_V00_121S
+  type: terminal
+  code: V00.121S
+  description: Fall from non-in-line roller-skates, sequela
+- id: t_V00_122A
+  type: terminal
+  code: V00.122A
+  description: Non-in-line roller-skater colliding with stationary object, initial encounter
+- id: t_V00_122D
+  type: terminal
+  code: V00.122D
+  description: Non-in-line roller-skater colliding with stationary object, subsequent encounter
+- id: t_V00_122S
+  type: terminal
+  code: V00.122S
+  description: Non-in-line roller-skater colliding with stationary object, sequela
+- id: t_V00_128A
+  type: terminal
+  code: V00.128A
+  description: Other non-in-line roller-skating accident, initial encounter
+- id: t_V00_128D
+  type: terminal
+  code: V00.128D
+  description: Other non-in-line roller-skating accident, subsequent encounter
+- id: t_V00_128S
+  type: terminal
+  code: V00.128S
+  description: Other non-in-line roller-skating accident, sequela
+- id: t_V00_131A
+  type: terminal
+  code: V00.131A
+  description: Fall from skateboard, initial encounter
+- id: t_V00_131D
+  type: terminal
+  code: V00.131D
+  description: Fall from skateboard, subsequent encounter
+- id: t_V00_131S
+  type: terminal
+  code: V00.131S
+  description: Fall from skateboard, sequela
+- id: t_V00_132A
+  type: terminal
+  code: V00.132A
+  description: Skateboarder colliding with stationary object, initial encounter
+- id: t_V00_132D
+  type: terminal
+  code: V00.132D
+  description: Skateboarder colliding with stationary object, subsequent encounter
+- id: t_V00_132S
+  type: terminal
+  code: V00.132S
+  description: Skateboarder colliding with stationary object, sequela
+- id: t_V00_138A
+  type: terminal
+  code: V00.138A
+  description: Other skateboard accident, initial encounter
+- id: t_V00_138D
+  type: terminal
+  code: V00.138D
+  description: Other skateboard accident, subsequent encounter
+- id: t_V00_138S
+  type: terminal
+  code: V00.138S
+  description: Other skateboard accident, sequela
+- id: t_V00_141A
+  type: terminal
+  code: V00.141A
+  description: Fall from scooter (nonmotorized), initial encounter
+- id: t_V00_141D
+  type: terminal
+  code: V00.141D
+  description: Fall from scooter (nonmotorized), subsequent encounter
+- id: t_V00_141S
+  type: terminal
+  code: V00.141S
+  description: Fall from scooter (nonmotorized), sequela
+- id: t_V00_142A
+  type: terminal
+  code: V00.142A
+  description: Scooter (nonmotorized) colliding with stationary object, initial encounter
+- id: t_V00_142D
+  type: terminal
+  code: V00.142D
+  description: Scooter (nonmotorized) colliding with stationary object, subsequent encounter
+- id: t_V00_142S
+  type: terminal
+  code: V00.142S
+  description: Scooter (nonmotorized) colliding with stationary object, sequela
+- id: t_V00_148A
+  type: terminal
+  code: V00.148A
+  description: Other scooter (nonmotorized) accident, initial encounter
+- id: t_V00_148D
+  type: terminal
+  code: V00.148D
+  description: Other scooter (nonmotorized) accident, subsequent encounter
+- id: t_V00_148S
+  type: terminal
+  code: V00.148S
+  description: Other scooter (nonmotorized) accident, sequela
+- id: t_V00_151A
+  type: terminal
+  code: V00.151A
+  description: Fall from heelies, initial encounter
+- id: t_V00_151D
+  type: terminal
+  code: V00.151D
+  description: Fall from heelies, subsequent encounter
+- id: t_V00_151S
+  type: terminal
+  code: V00.151S
+  description: Fall from heelies, sequela
+- id: t_V00_152A
+  type: terminal
+  code: V00.152A
+  description: Heelies colliding with stationary object, initial encounter
+- id: t_V00_152D
+  type: terminal
+  code: V00.152D
+  description: Heelies colliding with stationary object, subsequent encounter
+- id: t_V00_152S
+  type: terminal
+  code: V00.152S
+  description: Heelies colliding with stationary object, sequela
+- id: t_V00_158A
+  type: terminal
+  code: V00.158A
+  description: Other heelies accident, initial encounter
+- id: t_V00_158D
+  type: terminal
+  code: V00.158D
+  description: Other heelies accident, subsequent encounter
+- id: t_V00_158S
+  type: terminal
+  code: V00.158S
+  description: Other heelies accident, sequela
+- id: t_V00_181A
+  type: terminal
+  code: V00.181A
+  description: Fall from other rolling-type pedestrian conveyance, initial encounter
+- id: t_V00_181D
+  type: terminal
+  code: V00.181D
+  description: Fall from other rolling-type pedestrian conveyance, subsequent encounter
+- id: t_V00_181S
+  type: terminal
+  code: V00.181S
+  description: Fall from other rolling-type pedestrian conveyance, sequela
+- id: t_V00_182A
+  type: terminal
+  code: V00.182A
+  description: Pedestrian on other rolling-type pedestrian conveyance colliding with stationary object, initial encounter
+- id: t_V00_182D
+  type: terminal
+  code: V00.182D
+  description: Pedestrian on other rolling-type pedestrian conveyance colliding with stationary object, subsequent encounter
+- id: t_V00_182S
+  type: terminal
+  code: V00.182S
+  description: Pedestrian on other rolling-type pedestrian conveyance colliding with stationary object, sequela
+- id: t_V00_188A
+  type: terminal
+  code: V00.188A
+  description: Other accident on other rolling-type pedestrian conveyance, initial encounter
+- id: t_V00_188D
+  type: terminal
+  code: V00.188D
+  description: Other accident on other rolling-type pedestrian conveyance, subsequent encounter
+- id: t_V00_188S
+  type: terminal
+  code: V00.188S
+  description: Other accident on other rolling-type pedestrian conveyance, sequela
+- id: t_V00_211A
+  type: terminal
+  code: V00.211A
+  description: Fall from ice-skates, initial encounter
+- id: t_V00_211D
+  type: terminal
+  code: V00.211D
+  description: Fall from ice-skates, subsequent encounter
+- id: t_V00_211S
+  type: terminal
+  code: V00.211S
+  description: Fall from ice-skates, sequela
+- id: t_V00_212A
+  type: terminal
+  code: V00.212A
+  description: Ice-skater colliding with stationary object, initial encounter
+- id: t_V00_212D
+  type: terminal
+  code: V00.212D
+  description: Ice-skater colliding with stationary object, subsequent encounter
+- id: t_V00_212S
+  type: terminal
+  code: V00.212S
+  description: Ice-skater colliding with stationary object, sequela
+- id: t_V00_218A
+  type: terminal
+  code: V00.218A
+  description: Other ice-skates accident, initial encounter
+- id: t_V00_218D
+  type: terminal
+  code: V00.218D
+  description: Other ice-skates accident, subsequent encounter
+- id: t_V00_218S
+  type: terminal
+  code: V00.218S
+  description: Other ice-skates accident, sequela
+- id: t_V00_221A
+  type: terminal
+  code: V00.221A
+  description: Fall from sled, initial encounter
+- id: t_V00_221D
+  type: terminal
+  code: V00.221D
+  description: Fall from sled, subsequent encounter
+- id: t_V00_221S
+  type: terminal
+  code: V00.221S
+  description: Fall from sled, sequela
+- id: t_V00_222A
+  type: terminal
+  code: V00.222A
+  description: Sledder colliding with stationary object, initial encounter
+- id: t_V00_222D
+  type: terminal
+  code: V00.222D
+  description: Sledder colliding with stationary object, subsequent encounter
+- id: t_V00_222S
+  type: terminal
+  code: V00.222S
+  description: Sledder colliding with stationary object, sequela
+- id: t_V00_228A
+  type: terminal
+  code: V00.228A
+  description: Other sled accident, initial encounter
+- id: t_V00_228D
+  type: terminal
+  code: V00.228D
+  description: Other sled accident, subsequent encounter
+- id: t_V00_228S
+  type: terminal
+  code: V00.228S
+  description: Other sled accident, sequela
+- id: t_V00_281A
+  type: terminal
+  code: V00.281A
+  description: Fall from other gliding-type pedestrian conveyance, initial encounter
+- id: t_V00_281D
+  type: terminal
+  code: V00.281D
+  description: Fall from other gliding-type pedestrian conveyance, subsequent encounter
+- id: t_V00_281S
+  type: terminal
+  code: V00.281S
+  description: Fall from other gliding-type pedestrian conveyance, sequela
+- id: t_V00_282A
+  type: terminal
+  code: V00.282A
+  description: Pedestrian on other gliding-type pedestrian conveyance colliding with stationary object, initial encounter
+- id: t_V00_282D
+  type: terminal
+  code: V00.282D
+  description: Pedestrian on other gliding-type pedestrian conveyance colliding with stationary object, subsequent encounter
+- id: t_V00_282S
+  type: terminal
+  code: V00.282S
+  description: Pedestrian on other gliding-type pedestrian conveyance colliding with stationary object, sequela
+- id: t_V00_288A
+  type: terminal
+  code: V00.288A
+  description: Other accident on other gliding-type pedestrian conveyance, initial encounter
+- id: t_V00_288D
+  type: terminal
+  code: V00.288D
+  description: Other accident on other gliding-type pedestrian conveyance, subsequent encounter
+- id: t_V00_288S
+  type: terminal
+  code: V00.288S
+  description: Other accident on other gliding-type pedestrian conveyance, sequela
+- id: t_V00_311A
+  type: terminal
+  code: V00.311A
+  description: Fall from snowboard, initial encounter
+- id: t_V00_311D
+  type: terminal
+  code: V00.311D
+  description: Fall from snowboard, subsequent encounter
+- id: t_V00_311S
+  type: terminal
+  code: V00.311S
+  description: Fall from snowboard, sequela
+- id: t_V00_312A
+  type: terminal
+  code: V00.312A
+  description: Snowboarder colliding with stationary object, initial encounter
+- id: t_V00_312D
+  type: terminal
+  code: V00.312D
+  description: Snowboarder colliding with stationary object, subsequent encounter
+- id: t_V00_312S
+  type: terminal
+  code: V00.312S
+  description: Snowboarder colliding with stationary object, sequela
+- id: t_V00_318A
+  type: terminal
+  code: V00.318A
+  description: Other snowboard accident, initial encounter
+- id: t_V00_318D
+  type: terminal
+  code: V00.318D
+  description: Other snowboard accident, subsequent encounter
+- id: t_V00_318S
+  type: terminal
+  code: V00.318S
+  description: Other snowboard accident, sequela
+- id: t_V00_321A
+  type: terminal
+  code: V00.321A
+  description: Fall from snow-skis, initial encounter
+- id: t_V00_321D
+  type: terminal
+  code: V00.321D
+  description: Fall from snow-skis, subsequent encounter
+- id: t_V00_321S
+  type: terminal
+  code: V00.321S
+  description: Fall from snow-skis, sequela
+- id: t_V00_322A
+  type: terminal
+  code: V00.322A
+  description: Snow-skier colliding with stationary object, initial encounter
+- id: t_V00_322D
+  type: terminal
+  code: V00.322D
+  description: Snow-skier colliding with stationary object, subsequent encounter
+- id: t_V00_322S
+  type: terminal
+  code: V00.322S
+  description: Snow-skier colliding with stationary object, sequela
+- id: t_V00_328A
+  type: terminal
+  code: V00.328A
+  description: Other snow-ski accident, initial encounter
+- id: t_V00_328D
+  type: terminal
+  code: V00.328D
+  description: Other snow-ski accident, subsequent encounter
+- id: t_V00_328S
+  type: terminal
+  code: V00.328S
+  description: Other snow-ski accident, sequela
+- id: t_V00_381A
+  type: terminal
+  code: V00.381A
+  description: Fall from other flat-bottomed pedestrian conveyance, initial encounter
+- id: t_V00_381D
+  type: terminal
+  code: V00.381D
+  description: Fall from other flat-bottomed pedestrian conveyance, subsequent encounter
+- id: t_V00_381S
+  type: terminal
+  code: V00.381S
+  description: Fall from other flat-bottomed pedestrian conveyance, sequela
+- id: t_V00_382A
+  type: terminal
+  code: V00.382A
+  description: Pedestrian on other flat-bottomed pedestrian conveyance colliding with stationary object, initial encounter
+- id: t_V00_382D
+  type: terminal
+  code: V00.382D
+  description: Pedestrian on other flat-bottomed pedestrian conveyance colliding with stationary object, subsequent encounter
+- id: t_V00_382S
+  type: terminal
+  code: V00.382S
+  description: Pedestrian on other flat-bottomed pedestrian conveyance colliding with stationary object, sequela
+- id: t_V00_388A
+  type: terminal
+  code: V00.388A
+  description: Other accident on other flat-bottomed pedestrian conveyance, initial encounter
+- id: t_V00_388D
+  type: terminal
+  code: V00.388D
+  description: Other accident on other flat-bottomed pedestrian conveyance, subsequent encounter
+- id: t_V00_388S
+  type: terminal
+  code: V00.388S
+  description: Other accident on other flat-bottomed pedestrian conveyance, sequela
+- id: t_V00_811A
+  type: terminal
+  code: V00.811A
+  description: Fall from moving wheelchair (powered), initial encounter
+- id: t_V00_811D
+  type: terminal
+  code: V00.811D
+  description: Fall from moving wheelchair (powered), subsequent encounter
+- id: t_V00_811S
+  type: terminal
+  code: V00.811S
+  description: Fall from moving wheelchair (powered), sequela
+- id: t_V00_812A
+  type: terminal
+  code: V00.812A
+  description: Wheelchair (powered) colliding with stationary object, initial encounter
+- id: t_V00_812D
+  type: terminal
+  code: V00.812D
+  description: Wheelchair (powered) colliding with stationary object, subsequent encounter
+- id: t_V00_812S
+  type: terminal
+  code: V00.812S
+  description: Wheelchair (powered) colliding with stationary object, sequela
+- id: t_V00_818A
+  type: terminal
+  code: V00.818A
+  description: Other accident with wheelchair (powered), initial encounter
+- id: t_V00_818D
+  type: terminal
+  code: V00.818D
+  description: Other accident with wheelchair (powered), subsequent encounter
+- id: t_V00_818S
+  type: terminal
+  code: V00.818S
+  description: Other accident with wheelchair (powered), sequela
+- id: t_V00_821A
+  type: terminal
+  code: V00.821A
+  description: Fall from baby stroller, initial encounter
+- id: t_V00_821D
+  type: terminal
+  code: V00.821D
+  description: Fall from baby stroller, subsequent encounter
+- id: t_V00_821S
+  type: terminal
+  code: V00.821S
+  description: Fall from baby stroller, sequela
+- id: t_V00_822A
+  type: terminal
+  code: V00.822A
+  description: Baby stroller colliding with stationary object, initial encounter
+- id: t_V00_822D
+  type: terminal
+  code: V00.822D
+  description: Baby stroller colliding with stationary object, subsequent encounter
+- id: t_V00_822S
+  type: terminal
+  code: V00.822S
+  description: Baby stroller colliding with stationary object, sequela
+- id: t_V00_828A
+  type: terminal
+  code: V00.828A
+  description: Other accident with baby stroller, initial encounter
+- id: t_V00_828D
+  type: terminal
+  code: V00.828D
+  description: Other accident with baby stroller, subsequent encounter
+- id: t_V00_828S
+  type: terminal
+  code: V00.828S
+  description: Other accident with baby stroller, sequela
+- id: t_V00_831A
+  type: terminal
+  code: V00.831A
+  description: Fall from motorized mobility scooter, initial encounter
+- id: t_V00_831D
+  type: terminal
+  code: V00.831D
+  description: Fall from motorized mobility scooter, subsequent encounter
+- id: t_V00_831S
+  type: terminal
+  code: V00.831S
+  description: Fall from motorized mobility scooter, sequela
+- id: t_V00_832A
+  type: terminal
+  code: V00.832A
+  description: Motorized mobility scooter colliding with stationary object, initial encounter
+- id: t_V00_832D
+  type: terminal
+  code: V00.832D
+  description: Motorized mobility scooter colliding with stationary object, subsequent encounter
+- id: t_V00_832S
+  type: terminal
+  code: V00.832S
+  description: Motorized mobility scooter colliding with stationary object, sequela
+- id: t_V00_838A
+  type: terminal
+  code: V00.838A
+  description: Other accident with motorized mobility scooter, initial encounter
+- id: t_V00_838D
+  type: terminal
+  code: V00.838D
+  description: Other accident with motorized mobility scooter, subsequent encounter
+- id: t_V00_838S
+  type: terminal
+  code: V00.838S
+  description: Other accident with motorized mobility scooter, sequela
+- id: t_V00_841A
+  type: terminal
+  code: V00.841A
+  description: Fall from standing electric scooter, initial encounter
+- id: t_V00_841D
+  type: terminal
+  code: V00.841D
+  description: Fall from standing electric scooter, subsequent encounter
+- id: t_V00_841S
+  type: terminal
+  code: V00.841S
+  description: Fall from standing electric scooter, sequela
+- id: t_V00_842A
+  type: terminal
+  code: V00.842A
+  description: Pedestrian on standing electric scooter colliding with stationary object, initial encounter
+- id: t_V00_842D
+  type: terminal
+  code: V00.842D
+  description: Pedestrian on standing electric scooter colliding with stationary object, subsequent encounter
+- id: t_V00_842S
+  type: terminal
+  code: V00.842S
+  description: Pedestrian on standing electric scooter colliding with stationary object, sequela
+- id: t_V00_848A
+  type: terminal
+  code: V00.848A
+  description: Other accident with standing micro-mobility pedestrian conveyance, initial encounter
+- id: t_V00_848D
+  type: terminal
+  code: V00.848D
+  description: Other accident with standing micro-mobility pedestrian conveyance, subsequent encounter
+- id: t_V00_848S
+  type: terminal
+  code: V00.848S
+  description: Other accident with standing micro-mobility pedestrian conveyance, sequela
+- id: t_V00_891A
+  type: terminal
+  code: V00.891A
+  description: Fall from other pedestrian conveyance, initial encounter
+- id: t_V00_891D
+  type: terminal
+  code: V00.891D
+  description: Fall from other pedestrian conveyance, subsequent encounter
+- id: t_V00_891S
+  type: terminal
+  code: V00.891S
+  description: Fall from other pedestrian conveyance, sequela
+- id: t_V00_892A
+  type: terminal
+  code: V00.892A
+  description: Pedestrian on other pedestrian conveyance colliding with stationary object, initial encounter
+- id: t_V00_892D
+  type: terminal
+  code: V00.892D
+  description: Pedestrian on other pedestrian conveyance colliding with stationary object, subsequent encounter
+- id: t_V00_892S
+  type: terminal
+  code: V00.892S
+  description: Pedestrian on other pedestrian conveyance colliding with stationary object, sequela
+- id: t_V00_898A
+  type: terminal
+  code: V00.898A
+  description: Other accident on other pedestrian conveyance, initial encounter
+- id: t_V00_898D
+  type: terminal
+  code: V00.898D
+  description: Other accident on other pedestrian conveyance, subsequent encounter
+- id: t_V00_898S
+  type: terminal
+  code: V00.898S
+  description: Other accident on other pedestrian conveyance, sequela

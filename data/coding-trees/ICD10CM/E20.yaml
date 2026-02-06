@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E20
+  title: Hypoparathyroidism
+  description: Guided coding for hypoparathyroidism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E20
+nodes:
+- id: q_E20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Idiopathic hypoparathyroidism
+    code: idiopathic_hypoparathyroidism
+    next: t_E20_0
+  - text: Pseudohypoparathyroidism
+    code: pseudohypoparathyroidism
+    next: t_E20_1
+  - text: Other hypoparathyroidism
+    code: other_hypoparathyroidism
+    next: q_E20_8
+  - text: unspecified
+    code: unspecified
+    next: t_E20_9
+- id: q_E20_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Autosomal dominant hypocalcemia
+    code: autosomal_dominant_hypocalcemi
+    next: t_E20_810
+  - text: Secondary hypoparathyroidism in diseases classified elsewhere
+    code: secondary_hypoparathyroidism_i
+    next: t_E20_811
+  - text: Autoimmune hypoparathyroidism
+    code: autoimmune_hypoparathyroidism
+    next: t_E20_812
+  - text: Other specified hypoparathyroidism due to impaired parathyroid hormone secretion
+    code: other_specified_hypoparathyroi
+    next: t_E20_818
+  - text: unspecified
+    code: unspecified
+    next: t_E20_819
+- id: q_E20_8
+  type: question
+  question: 'Select the specific type of other hypoparathyroidism:'
+  answers:
+  - text: Hypoparathyroidism due to impaired parathyroid hormone secretion
+    code: hypoparathyroidism_due_to_impa
+    next: q_E20_81
+  - text: specified hypoparathyroidism
+    code: specified_hypoparathyroidism
+    next: t_E20_89
+- id: t_E20_0
+  type: terminal
+  code: E20.0
+  description: Idiopathic hypoparathyroidism
+- id: t_E20_1
+  type: terminal
+  code: E20.1
+  description: Pseudohypoparathyroidism
+- id: t_E20_810
+  type: terminal
+  code: E20.810
+  description: Autosomal dominant hypocalcemia
+- id: t_E20_811
+  type: terminal
+  code: E20.811
+  description: Secondary hypoparathyroidism in diseases classified elsewhere
+- id: t_E20_812
+  type: terminal
+  code: E20.812
+  description: Autoimmune hypoparathyroidism
+- id: t_E20_818
+  type: terminal
+  code: E20.818
+  description: Other specified hypoparathyroidism due to impaired parathyroid hormone secretion
+- id: t_E20_819
+  type: terminal
+  code: E20.819
+  description: Hypoparathyroidism due to impaired parathyroid hormone secretion, unspecified
+- id: t_E20_89
+  type: terminal
+  code: E20.89
+  description: Other specified hypoparathyroidism
+- id: t_E20_9
+  type: terminal
+  code: E20.9
+  description: Hypoparathyroidism, unspecified

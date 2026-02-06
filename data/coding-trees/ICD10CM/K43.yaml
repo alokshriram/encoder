@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K43
+  title: Ventral hernia
+  description: Guided coding for ventral hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K43
+nodes:
+- id: q_K43
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Incisional hernia with obstruction, without gangrene
+    code: incisional_hernia_with_obstruc
+    next: t_K43_0
+  - text: Incisional hernia with gangrene
+    code: incisional_hernia_with_gangren
+    next: t_K43_1
+  - text: Incisional hernia without obstruction or gangrene
+    code: incisional_hernia_without_obst
+    next: t_K43_2
+  - text: Parastomal hernia with obstruction, without gangrene
+    code: parastomal_hernia_with_obstruc
+    next: t_K43_3
+  - text: Parastomal hernia with gangrene
+    code: parastomal_hernia_with_gangren
+    next: t_K43_4
+  - text: Parastomal hernia without obstruction or gangrene
+    code: parastomal_hernia_without_obst
+    next: t_K43_5
+  - text: Other and unspecified ventral hernia with obstruction, without gangrene
+    code: other_and_unspecified_ventral_
+    next: t_K43_6
+  - text: Other and unspecified ventral hernia with gangrene
+    code: other_and_unspecified_ventral__2
+    next: t_K43_7
+  - text: without obstruction or gangrene
+    code: without_obstruction_or_gangren
+    next: t_K43_9
+- id: t_K43_0
+  type: terminal
+  code: K43.0
+  description: Incisional hernia with obstruction, without gangrene
+- id: t_K43_1
+  type: terminal
+  code: K43.1
+  description: Incisional hernia with gangrene
+- id: t_K43_2
+  type: terminal
+  code: K43.2
+  description: Incisional hernia without obstruction or gangrene
+- id: t_K43_3
+  type: terminal
+  code: K43.3
+  description: Parastomal hernia with obstruction, without gangrene
+- id: t_K43_4
+  type: terminal
+  code: K43.4
+  description: Parastomal hernia with gangrene
+- id: t_K43_5
+  type: terminal
+  code: K43.5
+  description: Parastomal hernia without obstruction or gangrene
+- id: t_K43_6
+  type: terminal
+  code: K43.6
+  description: Other and unspecified ventral hernia with obstruction, without gangrene
+- id: t_K43_7
+  type: terminal
+  code: K43.7
+  description: Other and unspecified ventral hernia with gangrene
+- id: t_K43_9
+  type: terminal
+  code: K43.9
+  description: Ventral hernia without obstruction or gangrene

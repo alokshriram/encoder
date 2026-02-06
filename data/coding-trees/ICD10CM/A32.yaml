@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A32
+  title: Listeriosis
+  description: Guided coding for listeriosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A32
+nodes:
+- id: q_A32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cutaneous listeriosis
+    code: cutaneous_listeriosis
+    next: t_A32_0
+  - text: Listerial meningitis and meningoencephalitis
+    code: listerial_meningitis_and_menin
+    next: q_A32_1
+  - text: Listerial sepsis
+    code: listerial_sepsis
+    next: t_A32_7
+  - text: Other forms of listeriosis
+    code: other_forms_of_listeriosis
+    next: q_A32_8
+  - text: unspecified
+    code: unspecified
+    next: t_A32_9
+- id: q_A32_1
+  type: question
+  question: 'Select the specific type of listerial meningitis and meningoencephalitis:'
+  answers:
+  - text: Listerial meningitis
+    code: listerial_meningitis
+    next: t_A32_11
+  - text: meningoencephalitis
+    code: meningoencephalitis
+    next: t_A32_12
+- id: q_A32_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Oculoglandular listeriosis
+    code: oculoglandular_listeriosis
+    next: t_A32_81
+  - text: Listerial endocarditis
+    code: listerial_endocarditis
+    next: t_A32_82
+  - text: Other forms of listeriosis
+    code: other_forms_of_listeriosis
+    next: t_A32_89
+- id: t_A32_0
+  type: terminal
+  code: A32.0
+  description: Cutaneous listeriosis
+- id: t_A32_11
+  type: terminal
+  code: A32.11
+  description: Listerial meningitis
+- id: t_A32_12
+  type: terminal
+  code: A32.12
+  description: Listerial meningoencephalitis
+- id: t_A32_7
+  type: terminal
+  code: A32.7
+  description: Listerial sepsis
+- id: t_A32_81
+  type: terminal
+  code: A32.81
+  description: Oculoglandular listeriosis
+- id: t_A32_82
+  type: terminal
+  code: A32.82
+  description: Listerial endocarditis
+- id: t_A32_89
+  type: terminal
+  code: A32.89
+  description: Other forms of listeriosis
+- id: t_A32_9
+  type: terminal
+  code: A32.9
+  description: Listeriosis, unspecified

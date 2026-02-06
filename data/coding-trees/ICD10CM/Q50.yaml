@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q50
+  title: Congenital malformations of ovaries, fallopian tubes and broad ligaments
+  description: Guided coding for congenital malformations of ovaries, fallopian tubes and broad ligaments
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q50
+nodes:
+- id: q_Q50
+  type: question
+  question: 'Select the specific type of congenital malformations of ovaries, fallopian tubes and broad ligaments:'
+  answers:
+  - text: absence of ovary
+    code: absence_of_ovary
+    next: q_Q50_0
+  - text: Developmental ovarian cyst
+    code: developmental_ovarian_cyst
+    next: t_Q50_1
+  - text: torsion of ovary
+    code: torsion_of_ovary
+    next: t_Q50_2
+  - text: Other congenital malformations of ovary
+    code: other_congenital_malformations
+    next: q_Q50_3
+  - text: Embryonic cyst of fallopian tube
+    code: embryonic_cyst_of_fallopian_tu
+    next: t_Q50_4
+  - text: Embryonic cyst of broad ligament
+    code: embryonic_cyst_of_broad_ligame
+    next: t_Q50_5
+  - text: Other congenital malformations of fallopian tube and broad ligament
+    code: other_congenital_malformations_2
+    next: t_Q50_6
+- id: q_Q50_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unilateral
+    code: unilateral
+    next: t_Q50_01
+  - text: bilateral
+    code: bilateral
+    next: t_Q50_02
+- id: q_Q50_3
+  type: question
+  question: 'Select the specific type of other congenital malformations of ovary:'
+  answers:
+  - text: Accessory ovary
+    code: accessory_ovary
+    next: t_Q50_31
+  - text: Ovarian streak
+    code: ovarian_streak
+    next: t_Q50_32
+  - text: malformation of ovary
+    code: malformation_of_ovary
+    next: t_Q50_39
+- id: t_Q50_01
+  type: terminal
+  code: Q50.01
+  description: Congenital absence of ovary, unilateral
+- id: t_Q50_02
+  type: terminal
+  code: Q50.02
+  description: Congenital absence of ovary, bilateral
+- id: t_Q50_1
+  type: terminal
+  code: Q50.1
+  description: Developmental ovarian cyst
+- id: t_Q50_2
+  type: terminal
+  code: Q50.2
+  description: Congenital torsion of ovary
+- id: t_Q50_31
+  type: terminal
+  code: Q50.31
+  description: Accessory ovary
+- id: t_Q50_32
+  type: terminal
+  code: Q50.32
+  description: Ovarian streak
+- id: t_Q50_39
+  type: terminal
+  code: Q50.39
+  description: Other congenital malformation of ovary
+- id: t_Q50_4
+  type: terminal
+  code: Q50.4
+  description: Embryonic cyst of fallopian tube
+- id: t_Q50_5
+  type: terminal
+  code: Q50.5
+  description: Embryonic cyst of broad ligament
+- id: t_Q50_6
+  type: terminal
+  code: Q50.6
+  description: Other congenital malformations of fallopian tube and broad ligament

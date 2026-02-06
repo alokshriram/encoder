@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D59
+  title: Acquired hemolytic anemia
+  description: Guided coding for acquired hemolytic anemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D59
+nodes:
+- id: q_D59
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug-induced autoimmune hemolytic anemia
+    code: drug_induced_autoimmune_hemoly
+    next: t_D59_0
+  - text: Other autoimmune hemolytic anemias
+    code: other_autoimmune_hemolytic_ane
+    next: q_D59_1
+  - text: Drug-induced nonautoimmune hemolytic anemia
+    code: drug_induced_nonautoimmune_hem
+    next: t_D59_2
+  - text: Hemolytic-uremic syndrome
+    code: hemolytic_uremic_syndrome
+    next: q_D59_3
+  - text: Other nonautoimmune hemolytic anemias
+    code: other_nonautoimmune_hemolytic_
+    next: t_D59_4
+  - text: Paroxysmal nocturnal hemoglobinuria [Marchiafava-Micheli]
+    code: paroxysmal_nocturnal_hemoglobi
+    next: t_D59_5
+  - text: Hemoglobinuria due to hemolysis from other external causes
+    code: hemoglobinuria_due_to_hemolysi
+    next: t_D59_6
+  - text: Other acquired hemolytic anemias
+    code: other_acquired_hemolytic_anemi
+    next: t_D59_8
+  - text: unspecified
+    code: unspecified
+    next: t_D59_9
+- id: q_D59_1
+  type: question
+  question: 'Select the specific type of other autoimmune hemolytic anemias:'
+  answers:
+  - text: Autoimmune hemolytic anemia, unspecified
+    code: autoimmune_hemolytic_anemia_un
+    next: t_D59_10
+  - text: Warm autoimmune hemolytic anemia
+    code: warm_autoimmune_hemolytic_anem
+    next: t_D59_11
+  - text: Cold autoimmune hemolytic anemia
+    code: cold_autoimmune_hemolytic_anem
+    next: t_D59_12
+  - text: Mixed type autoimmune hemolytic anemia
+    code: mixed_type_autoimmune_hemolyti
+    next: t_D59_13
+  - text: anemia
+    code: anemia
+    next: t_D59_19
+- id: q_D59_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_D59_30
+  - text: Infection-associated hemolytic-uremic syndrome
+    code: infection_associated_hemolytic
+    next: t_D59_31
+  - text: Hereditary hemolytic-uremic syndrome
+    code: hereditary_hemolytic_uremic_sy
+    next: t_D59_32
+  - text: Other hemolytic-uremic syndrome
+    code: other_hemolytic_uremic_syndrom
+    next: t_D59_39
+- id: t_D59_0
+  type: terminal
+  code: D59.0
+  description: Drug-induced autoimmune hemolytic anemia
+- id: t_D59_10
+  type: terminal
+  code: D59.10
+  description: Autoimmune hemolytic anemia, unspecified
+- id: t_D59_11
+  type: terminal
+  code: D59.11
+  description: Warm autoimmune hemolytic anemia
+- id: t_D59_12
+  type: terminal
+  code: D59.12
+  description: Cold autoimmune hemolytic anemia
+- id: t_D59_13
+  type: terminal
+  code: D59.13
+  description: Mixed type autoimmune hemolytic anemia
+- id: t_D59_19
+  type: terminal
+  code: D59.19
+  description: Other autoimmune hemolytic anemia
+- id: t_D59_2
+  type: terminal
+  code: D59.2
+  description: Drug-induced nonautoimmune hemolytic anemia
+- id: t_D59_30
+  type: terminal
+  code: D59.30
+  description: Hemolytic-uremic syndrome, unspecified
+- id: t_D59_31
+  type: terminal
+  code: D59.31
+  description: Infection-associated hemolytic-uremic syndrome
+- id: t_D59_32
+  type: terminal
+  code: D59.32
+  description: Hereditary hemolytic-uremic syndrome
+- id: t_D59_39
+  type: terminal
+  code: D59.39
+  description: Other hemolytic-uremic syndrome
+- id: t_D59_4
+  type: terminal
+  code: D59.4
+  description: Other nonautoimmune hemolytic anemias
+- id: t_D59_5
+  type: terminal
+  code: D59.5
+  description: Paroxysmal nocturnal hemoglobinuria [Marchiafava-Micheli]
+- id: t_D59_6
+  type: terminal
+  code: D59.6
+  description: Hemoglobinuria due to hemolysis from other external causes
+- id: t_D59_8
+  type: terminal
+  code: D59.8
+  description: Other acquired hemolytic anemias
+- id: t_D59_9
+  type: terminal
+  code: D59.9
+  description: Acquired hemolytic anemia, unspecified

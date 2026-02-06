@@ -1,0 +1,94 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O75
+  title: Other complications of labor and delivery, not elsewhere classified
+  description: Guided coding for other complications of labor and delivery, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O75
+nodes:
+- id: q_O75
+  type: question
+  question: 'Select the specific type of other complications of labor and delivery, not elsewhere classified:'
+  answers:
+  - text: Maternal distress during labor and delivery
+    code: maternal_distress_during_labor
+    next: t_O75_0
+  - text: Shock during or following labor and delivery
+    code: shock_during_or_following_labo
+    next: t_O75_1
+  - text: Pyrexia during labor, not elsewhere classified
+    code: pyrexia_during_labor_not_elsew
+    next: t_O75_2
+  - text: infection during labor
+    code: infection_during_labor
+    next: t_O75_3
+  - text: obstetric surgery and procedures
+    code: obstetric_surgery_and_procedur
+    next: t_O75_4
+  - text: Delayed delivery after artificial rupture of membranes
+    code: delayed_delivery_after_artific
+    next: t_O75_5
+  - text: specified complications of labor and delivery
+    code: specified_complications_of_lab
+    next: q_O75_8
+  - text: Complication of labor and delivery, unspecified
+    code: complication_of_labor_and_deli
+    next: t_O75_9
+- id: q_O75_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Maternal exhaustion complicating labor and delivery
+    code: maternal_exhaustion_complicati
+    next: t_O75_81
+  - text: Onset (spontaneous) of labor after 37 completed weeks of gestation but before 39 completed weeks gestation, with
+      delivery by (planned) cesarean section
+    code: onset_spontaneous_of_labor_aft
+    next: t_O75_82
+  - text: Other specified complications of labor and delivery
+    code: other_specified_complications_
+    next: t_O75_89
+- id: t_O75_0
+  type: terminal
+  code: O75.0
+  description: Maternal distress during labor and delivery
+- id: t_O75_1
+  type: terminal
+  code: O75.1
+  description: Shock during or following labor and delivery
+- id: t_O75_2
+  type: terminal
+  code: O75.2
+  description: Pyrexia during labor, not elsewhere classified
+- id: t_O75_3
+  type: terminal
+  code: O75.3
+  description: Other infection during labor
+- id: t_O75_4
+  type: terminal
+  code: O75.4
+  description: Other complications of obstetric surgery and procedures
+- id: t_O75_5
+  type: terminal
+  code: O75.5
+  description: Delayed delivery after artificial rupture of membranes
+- id: t_O75_81
+  type: terminal
+  code: O75.81
+  description: Maternal exhaustion complicating labor and delivery
+- id: t_O75_82
+  type: terminal
+  code: O75.82
+  description: Onset (spontaneous) of labor after 37 completed weeks of gestation but before 39 completed weeks gestation,
+    with delivery by (planned) cesarean section
+- id: t_O75_89
+  type: terminal
+  code: O75.89
+  description: Other specified complications of labor and delivery
+- id: t_O75_9
+  type: terminal
+  code: O75.9
+  description: Complication of labor and delivery, unspecified

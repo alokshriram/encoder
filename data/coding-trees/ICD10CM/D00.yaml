@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D00
+  title: Carcinoma in situ of oral cavity, esophagus and stomach
+  description: Guided coding for carcinoma in situ of oral cavity, esophagus and stomach
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D00
+nodes:
+- id: q_D00
+  type: question
+  question: 'Select the specific type of carcinoma in situ of oral cavity, esophagus and stomach:'
+  answers:
+  - text: lip, oral cavity and pharynx
+    code: lip_oral_cavity_and_pharynx
+    next: q_D00_0
+  - text: esophagus
+    code: esophagus
+    next: t_D00_1
+  - text: stomach
+    code: stomach
+    next: t_D00_2
+- id: q_D00_0
+  type: question
+  question: 'Select the specific type of carcinoma in situ of lip, oral cavity and pharynx:'
+  answers:
+  - text: oral cavity, unspecified site
+    code: oral_cavity_unspecified_site
+    next: t_D00_00
+  - text: labial mucosa and vermilion border
+    code: labial_mucosa_and_vermilion_bo
+    next: t_D00_01
+  - text: buccal mucosa
+    code: buccal_mucosa
+    next: t_D00_02
+  - text: gingiva and edentulous alveolar ridge
+    code: gingiva_and_edentulous_alveola
+    next: t_D00_03
+  - text: soft palate
+    code: soft_palate
+    next: t_D00_04
+  - text: hard palate
+    code: hard_palate
+    next: t_D00_05
+  - text: floor of mouth
+    code: floor_of_mouth
+    next: t_D00_06
+  - text: tongue
+    code: tongue
+    next: t_D00_07
+  - text: pharynx
+    code: pharynx
+    next: t_D00_08
+- id: t_D00_00
+  type: terminal
+  code: D00.00
+  description: Carcinoma in situ of oral cavity, unspecified site
+- id: t_D00_01
+  type: terminal
+  code: D00.01
+  description: Carcinoma in situ of labial mucosa and vermilion border
+- id: t_D00_02
+  type: terminal
+  code: D00.02
+  description: Carcinoma in situ of buccal mucosa
+- id: t_D00_03
+  type: terminal
+  code: D00.03
+  description: Carcinoma in situ of gingiva and edentulous alveolar ridge
+- id: t_D00_04
+  type: terminal
+  code: D00.04
+  description: Carcinoma in situ of soft palate
+- id: t_D00_05
+  type: terminal
+  code: D00.05
+  description: Carcinoma in situ of hard palate
+- id: t_D00_06
+  type: terminal
+  code: D00.06
+  description: Carcinoma in situ of floor of mouth
+- id: t_D00_07
+  type: terminal
+  code: D00.07
+  description: Carcinoma in situ of tongue
+- id: t_D00_08
+  type: terminal
+  code: D00.08
+  description: Carcinoma in situ of pharynx
+- id: t_D00_1
+  type: terminal
+  code: D00.1
+  description: Carcinoma in situ of esophagus
+- id: t_D00_2
+  type: terminal
+  code: D00.2
+  description: Carcinoma in situ of stomach

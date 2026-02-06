@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K86
+  title: Other diseases of pancreas
+  description: Guided coding for other diseases of pancreas
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K86
+nodes:
+- id: q_K86
+  type: question
+  question: 'Select the specific type of other diseases of pancreas:'
+  answers:
+  - text: Alcohol-induced chronic pancreatitis
+    code: alcohol_induced_chronic_pancre
+    next: t_K86_0
+  - text: chronic pancreatitis
+    code: chronic_pancreatitis
+    next: t_K86_1
+  - text: Cyst of pancreas
+    code: cyst_of_pancreas
+    next: t_K86_2
+  - text: Pseudocyst of pancreas
+    code: pseudocyst_of_pancreas
+    next: t_K86_3
+  - text: specified diseases of pancreas
+    code: specified_diseases_of_pancreas
+    next: q_K86_8
+  - text: Disease of pancreas, unspecified
+    code: disease_of_pancreas_unspecifie
+    next: t_K86_9
+- id: q_K86_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Exocrine pancreatic insufficiency
+    code: exocrine_pancreatic_insufficie
+    next: t_K86_81
+  - text: Other specified diseases of pancreas
+    code: other_specified_diseases_of_pa
+    next: t_K86_89
+- id: t_K86_0
+  type: terminal
+  code: K86.0
+  description: Alcohol-induced chronic pancreatitis
+- id: t_K86_1
+  type: terminal
+  code: K86.1
+  description: Other chronic pancreatitis
+- id: t_K86_2
+  type: terminal
+  code: K86.2
+  description: Cyst of pancreas
+- id: t_K86_3
+  type: terminal
+  code: K86.3
+  description: Pseudocyst of pancreas
+- id: t_K86_81
+  type: terminal
+  code: K86.81
+  description: Exocrine pancreatic insufficiency
+- id: t_K86_89
+  type: terminal
+  code: K86.89
+  description: Other specified diseases of pancreas
+- id: t_K86_9
+  type: terminal
+  code: K86.9
+  description: Disease of pancreas, unspecified

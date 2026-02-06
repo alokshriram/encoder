@@ -2,86 +2,49 @@ tree:
   code_system: ICD10CM
   entry_code: J18
   title: Pneumonia, unspecified organism
-  description: Guided coding for pneumonia when the causative organism is not specified
+  description: Guided coding for pneumonia, unspecified organism
   version: '1.0'
   generated: '2026-02-05'
-  reviewed: true
-  generator: manual
-
-root: q1_organism_known
-
+  reviewed: false
+  generator: rules
+root: q_J18
 nodes:
-  # First question: Is organism known?
-  - id: q1_organism_known
-    type: question
-    question: Is the causative organism identified?
-    help: >
-      If the organism is identified (e.g., Streptococcus, Staphylococcus, Klebsiella),
-      use codes from J13-J16 instead. J18 is for pneumonia where the organism is
-      not specified or documented.
-    answers:
-      - text: No - organism not identified
-        code: not_identified
-        next: q2_pneumonia_type
-      - text: Yes - organism identified
-        code: identified
-        next: t_redirect
-
-  # Redirect note for identified organisms
-  - id: t_redirect
-    type: terminal
-    code: J13-J16
-    description: >
-      Use specific organism codes: J13 (Streptococcus pneumoniae), J14 (H. influenzae),
-      J15 (bacterial), or J16 (other organisms)
-
-  # Type of pneumonia
-  - id: q2_pneumonia_type
-    type: question
-    question: What type of pneumonia?
-    help: >
-      Lobar pneumonia affects one or more lobes. Bronchopneumonia (lobular) is patchy
-      consolidation affecting bronchi and surrounding alveoli. Hypostatic pneumonia
-      occurs in bedridden patients due to pooling of secretions.
-    answers:
-      - text: Bronchopneumonia
-        code: broncho
-        next: t_J18_0
-      - text: Lobar pneumonia
-        code: lobar
-        next: t_J18_1
-      - text: Hypostatic pneumonia
-        code: hypostatic
-        next: t_J18_2
-      - text: Other pneumonia
-        code: other
-        next: t_J18_8
-      - text: Pneumonia, unspecified
-        code: unspecified
-        next: t_J18_9
-
-  # Terminal nodes
-  - id: t_J18_0
-    type: terminal
-    code: J18.0
-    description: Bronchopneumonia, unspecified organism
-
-  - id: t_J18_1
-    type: terminal
-    code: J18.1
-    description: Lobar pneumonia, unspecified organism
-
-  - id: t_J18_2
-    type: terminal
-    code: J18.2
-    description: Hypostatic pneumonia, unspecified organism
-
-  - id: t_J18_8
-    type: terminal
-    code: J18.8
-    description: Other pneumonia, unspecified organism
-
-  - id: t_J18_9
-    type: terminal
-    code: J18.9
-    description: Pneumonia, unspecified organism
+- id: q_J18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bronchopneumonia, unspecified organism
+    code: bronchopneumonia_unspecified_o
+    next: t_J18_0
+  - text: Lobar pneumonia, unspecified organism
+    code: lobar_pneumonia_unspecified_or
+    next: t_J18_1
+  - text: Hypostatic pneumonia, unspecified organism
+    code: hypostatic_pneumonia_unspecifi
+    next: t_J18_2
+  - text: Other pneumonia, unspecified organism
+    code: other_pneumonia_unspecified_or
+    next: t_J18_8
+  - text: Pneumonia, unspecified organism
+    code: pneumonia_unspecified_organism
+    next: t_J18_9
+- id: t_J18_0
+  type: terminal
+  code: J18.0
+  description: Bronchopneumonia, unspecified organism
+- id: t_J18_1
+  type: terminal
+  code: J18.1
+  description: Lobar pneumonia, unspecified organism
+- id: t_J18_2
+  type: terminal
+  code: J18.2
+  description: Hypostatic pneumonia, unspecified organism
+- id: t_J18_8
+  type: terminal
+  code: J18.8
+  description: Other pneumonia, unspecified organism
+- id: t_J18_9
+  type: terminal
+  code: J18.9
+  description: Pneumonia, unspecified organism

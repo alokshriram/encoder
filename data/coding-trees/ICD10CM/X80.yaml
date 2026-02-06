@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X80
+  title: Intentional self-harm by jumping from a high place
+  description: Guided coding for intentional self-harm by jumping from a high place
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X80
+nodes:
+- id: q_X80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X80_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X80_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X80_XXXS
+- id: t_X80_XXXA
+  type: terminal
+  code: X80.XXXA
+  description: Intentional self-harm by jumping from a high place, initial encounter
+- id: t_X80_XXXD
+  type: terminal
+  code: X80.XXXD
+  description: Intentional self-harm by jumping from a high place, subsequent encounter
+- id: t_X80_XXXS
+  type: terminal
+  code: X80.XXXS
+  description: Intentional self-harm by jumping from a high place, sequela

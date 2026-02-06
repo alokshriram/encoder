@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O21
+  title: Excessive vomiting in pregnancy
+  description: Guided coding for excessive vomiting in pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O21
+nodes:
+- id: q_O21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mild hyperemesis gravidarum
+    code: mild_hyperemesis_gravidarum
+    next: t_O21_0
+  - text: Hyperemesis gravidarum with metabolic disturbance
+    code: hyperemesis_gravidarum_with_me
+    next: t_O21_1
+  - text: Late vomiting of pregnancy
+    code: late_vomiting_of_pregnancy
+    next: t_O21_2
+  - text: Other vomiting complicating pregnancy
+    code: other_vomiting_complicating_pr
+    next: t_O21_8
+  - text: Vomiting of pregnancy, unspecified
+    code: vomiting_of_pregnancy_unspecif
+    next: t_O21_9
+- id: t_O21_0
+  type: terminal
+  code: O21.0
+  description: Mild hyperemesis gravidarum
+- id: t_O21_1
+  type: terminal
+  code: O21.1
+  description: Hyperemesis gravidarum with metabolic disturbance
+- id: t_O21_2
+  type: terminal
+  code: O21.2
+  description: Late vomiting of pregnancy
+- id: t_O21_8
+  type: terminal
+  code: O21.8
+  description: Other vomiting complicating pregnancy
+- id: t_O21_9
+  type: terminal
+  code: O21.9
+  description: Vomiting of pregnancy, unspecified

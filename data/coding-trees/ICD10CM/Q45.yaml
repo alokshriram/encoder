@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q45
+  title: Other congenital malformations of digestive system
+  description: Guided coding for other congenital malformations of digestive system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q45
+nodes:
+- id: q_Q45
+  type: question
+  question: 'Select the specific type of other congenital malformations of digestive system:'
+  answers:
+  - text: Agenesis, aplasia and hypoplasia of pancreas
+    code: agenesis_aplasia_and_hypoplasi
+    next: t_Q45_0
+  - text: Annular pancreas
+    code: annular_pancreas
+    next: t_Q45_1
+  - text: Congenital pancreatic cyst
+    code: congenital_pancreatic_cyst
+    next: t_Q45_2
+  - text: pancreas and pancreatic duct
+    code: pancreas_and_pancreatic_duct
+    next: t_Q45_3
+  - text: specified congenital malformations of digestive system
+    code: specified_congenital_malformat
+    next: t_Q45_8
+  - text: Congenital malformation of digestive system, unspecified
+    code: congenital_malformation_of_dig
+    next: t_Q45_9
+- id: t_Q45_0
+  type: terminal
+  code: Q45.0
+  description: Agenesis, aplasia and hypoplasia of pancreas
+- id: t_Q45_1
+  type: terminal
+  code: Q45.1
+  description: Annular pancreas
+- id: t_Q45_2
+  type: terminal
+  code: Q45.2
+  description: Congenital pancreatic cyst
+- id: t_Q45_3
+  type: terminal
+  code: Q45.3
+  description: Other congenital malformations of pancreas and pancreatic duct
+- id: t_Q45_8
+  type: terminal
+  code: Q45.8
+  description: Other specified congenital malformations of digestive system
+- id: t_Q45_9
+  type: terminal
+  code: Q45.9
+  description: Congenital malformation of digestive system, unspecified

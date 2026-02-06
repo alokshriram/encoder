@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D26
+  title: Other benign neoplasms of uterus
+  description: Guided coding for other benign neoplasms of uterus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D26
+nodes:
+- id: q_D26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: neoplasm of cervix uteri
+    code: neoplasm_of_cervix_uteri
+    next: t_D26_0
+  - text: neoplasm of corpus uteri
+    code: neoplasm_of_corpus_uteri
+    next: t_D26_1
+  - text: neoplasm of other parts of uterus
+    code: neoplasm_of_other_parts_of_ute
+    next: t_D26_7
+  - text: neoplasm of uterus, unspecified
+    code: neoplasm_of_uterus_unspecified
+    next: t_D26_9
+- id: t_D26_0
+  type: terminal
+  code: D26.0
+  description: Other benign neoplasm of cervix uteri
+- id: t_D26_1
+  type: terminal
+  code: D26.1
+  description: Other benign neoplasm of corpus uteri
+- id: t_D26_7
+  type: terminal
+  code: D26.7
+  description: Other benign neoplasm of other parts of uterus
+- id: t_D26_9
+  type: terminal
+  code: D26.9
+  description: Other benign neoplasm of uterus, unspecified

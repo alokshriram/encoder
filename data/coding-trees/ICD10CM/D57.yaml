@@ -1,0 +1,379 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D57
+  title: Sickle-cell disorders
+  description: Guided coding for sickle-cell disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D57
+nodes:
+- id: q_D57
+  type: question
+  question: 'Select the specific type of sickle-cell disorders:'
+  answers:
+  - text: Hb-SS disease with crisis
+    code: hb_ss_disease_with_crisis
+    next: q_D57_0
+  - text: disease without crisis
+    code: disease_without_crisis
+    next: t_D57_1
+  - text: Sickle-cell/Hb-C disease
+    code: sickle_cell_hb_c_disease
+    next: q_D57_2
+  - text: trait
+    code: trait
+    next: t_D57_3
+  - text: thalassemia
+    code: thalassemia
+    next: q_D57_4
+  - text: Other sickle-cell disorders
+    code: other_sickle_cell_disorders
+    next: q_D57_8
+- id: q_D57_0
+  type: question
+  question: 'Select the specific type of hb-ss disease with crisis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_D57_00
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_01
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_02
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_03
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_04
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_09
+- id: q_D57_21
+  type: question
+  question: 'Select the specific type of sickle-cell/hb-c disease with crisis:'
+  answers:
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_211
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_212
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_213
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_214
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_218
+  - text: unspecified
+    code: unspecified
+    next: t_D57_219
+- id: q_D57_2
+  type: question
+  question: 'Select the specific type of sickle-cell/hb-c disease:'
+  answers:
+  - text: without crisis
+    code: without_crisis
+    next: t_D57_20
+  - text: with crisis
+    code: with_crisis
+    next: q_D57_21
+- id: q_D57_41
+  type: question
+  question: 'Select the specific type of sickle-cell thalassemia, unspecified, with crisis:'
+  answers:
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_411
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_412
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_413
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_414
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_418
+  - text: Sickle-cell thalassemia, unspecified, with crisis
+    code: sickle_cell_thalassemia_unspec
+    next: t_D57_419
+- id: q_D57_43
+  type: question
+  question: 'Select the specific type of sickle-cell thalassemia beta zero with crisis:'
+  answers:
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_431
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_432
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_433
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_434
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_438
+  - text: unspecified
+    code: unspecified
+    next: t_D57_439
+- id: q_D57_45
+  type: question
+  question: 'Select the specific type of sickle-cell thalassemia beta plus with crisis:'
+  answers:
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_451
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_452
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_453
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_454
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_458
+  - text: unspecified
+    code: unspecified
+    next: t_D57_459
+- id: q_D57_4
+  type: question
+  question: 'Select the specific type of sickle-cell thalassemia:'
+  answers:
+  - text: without crisis
+    code: without_crisis
+    next: t_D57_40
+  - text: unspecified, with crisis
+    code: unspecified_with_crisis
+    next: q_D57_41
+  - text: beta zero without crisis
+    code: beta_zero_without_crisis
+    next: t_D57_42
+  - text: beta zero with crisis
+    code: beta_zero_with_crisis
+    next: q_D57_43
+  - text: beta plus without crisis
+    code: beta_plus_without_crisis
+    next: t_D57_44
+  - text: beta plus with crisis
+    code: beta_plus_with_crisis
+    next: q_D57_45
+- id: q_D57_81
+  type: question
+  question: 'Select the specific type of other sickle-cell disorders with crisis:'
+  answers:
+  - text: acute chest syndrome
+    code: acute_chest_syndrome
+    next: t_D57_811
+  - text: splenic sequestration
+    code: splenic_sequestration
+    next: t_D57_812
+  - text: cerebral vascular involvement
+    code: cerebral_vascular_involvement
+    next: t_D57_813
+  - text: dactylitis
+    code: dactylitis
+    next: t_D57_814
+  - text: with other specified complication
+    code: with_other_specified_complicat
+    next: t_D57_818
+  - text: unspecified
+    code: unspecified
+    next: t_D57_819
+- id: q_D57_8
+  type: question
+  question: 'Select the specific type of other sickle-cell disorders:'
+  answers:
+  - text: without crisis
+    code: without_crisis
+    next: t_D57_80
+  - text: with crisis
+    code: with_crisis
+    next: q_D57_81
+- id: t_D57_00
+  type: terminal
+  code: D57.00
+  description: Hb-SS disease with crisis, unspecified
+- id: t_D57_01
+  type: terminal
+  code: D57.01
+  description: Hb-SS disease with acute chest syndrome
+- id: t_D57_02
+  type: terminal
+  code: D57.02
+  description: Hb-SS disease with splenic sequestration
+- id: t_D57_03
+  type: terminal
+  code: D57.03
+  description: Hb-SS disease with cerebral vascular involvement
+- id: t_D57_04
+  type: terminal
+  code: D57.04
+  description: Hb-SS disease with dactylitis
+- id: t_D57_09
+  type: terminal
+  code: D57.09
+  description: Hb-SS disease with crisis with other specified complication
+- id: t_D57_1
+  type: terminal
+  code: D57.1
+  description: Sickle-cell disease without crisis
+- id: t_D57_20
+  type: terminal
+  code: D57.20
+  description: Sickle-cell/Hb-C disease without crisis
+- id: t_D57_211
+  type: terminal
+  code: D57.211
+  description: Sickle-cell/Hb-C disease with acute chest syndrome
+- id: t_D57_212
+  type: terminal
+  code: D57.212
+  description: Sickle-cell/Hb-C disease with splenic sequestration
+- id: t_D57_213
+  type: terminal
+  code: D57.213
+  description: Sickle-cell/Hb-C disease with cerebral vascular involvement
+- id: t_D57_214
+  type: terminal
+  code: D57.214
+  description: Sickle-cell/Hb-C disease with dactylitis
+- id: t_D57_218
+  type: terminal
+  code: D57.218
+  description: Sickle-cell/Hb-C disease with crisis with other specified complication
+- id: t_D57_219
+  type: terminal
+  code: D57.219
+  description: Sickle-cell/Hb-C disease with crisis, unspecified
+- id: t_D57_3
+  type: terminal
+  code: D57.3
+  description: Sickle-cell trait
+- id: t_D57_40
+  type: terminal
+  code: D57.40
+  description: Sickle-cell thalassemia without crisis
+- id: t_D57_411
+  type: terminal
+  code: D57.411
+  description: Sickle-cell thalassemia, unspecified, with acute chest syndrome
+- id: t_D57_412
+  type: terminal
+  code: D57.412
+  description: Sickle-cell thalassemia, unspecified, with splenic sequestration
+- id: t_D57_413
+  type: terminal
+  code: D57.413
+  description: Sickle-cell thalassemia, unspecified, with cerebral vascular involvement
+- id: t_D57_414
+  type: terminal
+  code: D57.414
+  description: Sickle-cell thalassemia, unspecified, with dactylitis
+- id: t_D57_418
+  type: terminal
+  code: D57.418
+  description: Sickle-cell thalassemia, unspecified, with crisis with other specified complication
+- id: t_D57_419
+  type: terminal
+  code: D57.419
+  description: Sickle-cell thalassemia, unspecified, with crisis
+- id: t_D57_42
+  type: terminal
+  code: D57.42
+  description: Sickle-cell thalassemia beta zero without crisis
+- id: t_D57_431
+  type: terminal
+  code: D57.431
+  description: Sickle-cell thalassemia beta zero with acute chest syndrome
+- id: t_D57_432
+  type: terminal
+  code: D57.432
+  description: Sickle-cell thalassemia beta zero with splenic sequestration
+- id: t_D57_433
+  type: terminal
+  code: D57.433
+  description: Sickle-cell thalassemia beta zero with cerebral vascular involvement
+- id: t_D57_434
+  type: terminal
+  code: D57.434
+  description: Sickle-cell thalassemia beta zero with dactylitis
+- id: t_D57_438
+  type: terminal
+  code: D57.438
+  description: Sickle-cell thalassemia beta zero with crisis with other specified complication
+- id: t_D57_439
+  type: terminal
+  code: D57.439
+  description: Sickle-cell thalassemia beta zero with crisis, unspecified
+- id: t_D57_44
+  type: terminal
+  code: D57.44
+  description: Sickle-cell thalassemia beta plus without crisis
+- id: t_D57_451
+  type: terminal
+  code: D57.451
+  description: Sickle-cell thalassemia beta plus with acute chest syndrome
+- id: t_D57_452
+  type: terminal
+  code: D57.452
+  description: Sickle-cell thalassemia beta plus with splenic sequestration
+- id: t_D57_453
+  type: terminal
+  code: D57.453
+  description: Sickle-cell thalassemia beta plus with cerebral vascular involvement
+- id: t_D57_454
+  type: terminal
+  code: D57.454
+  description: Sickle-cell thalassemia beta plus with dactylitis
+- id: t_D57_458
+  type: terminal
+  code: D57.458
+  description: Sickle-cell thalassemia beta plus with crisis with other specified complication
+- id: t_D57_459
+  type: terminal
+  code: D57.459
+  description: Sickle-cell thalassemia beta plus with crisis, unspecified
+- id: t_D57_80
+  type: terminal
+  code: D57.80
+  description: Other sickle-cell disorders without crisis
+- id: t_D57_811
+  type: terminal
+  code: D57.811
+  description: Other sickle-cell disorders with acute chest syndrome
+- id: t_D57_812
+  type: terminal
+  code: D57.812
+  description: Other sickle-cell disorders with splenic sequestration
+- id: t_D57_813
+  type: terminal
+  code: D57.813
+  description: Other sickle-cell disorders with cerebral vascular involvement
+- id: t_D57_814
+  type: terminal
+  code: D57.814
+  description: Other sickle-cell disorders with dactylitis
+- id: t_D57_818
+  type: terminal
+  code: D57.818
+  description: Other sickle-cell disorders with crisis with other specified complication
+- id: t_D57_819
+  type: terminal
+  code: D57.819
+  description: Other sickle-cell disorders with crisis, unspecified

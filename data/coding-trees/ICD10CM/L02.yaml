@@ -1,0 +1,743 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L02
+  title: Cutaneous abscess, furuncle and carbuncle
+  description: Guided coding for cutaneous abscess, furuncle and carbuncle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L02
+nodes:
+- id: q_L02
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle:'
+  answers:
+  - text: of face
+    code: of_face
+    next: q_L02_0
+  - text: of neck
+    code: of_neck
+    next: q_L02_1
+  - text: of trunk
+    code: of_trunk
+    next: q_L02_2
+  - text: of buttock
+    code: of_buttock
+    next: q_L02_3
+  - text: of limb
+    code: of_limb
+    next: q_L02_4
+  - text: of hand
+    code: of_hand
+    next: q_L02_5
+  - text: of foot
+    code: of_foot
+    next: q_L02_6
+  - text: of other sites
+    code: of_other_sites
+    next: q_L02_8
+  - text: unspecified
+    code: unspecified
+    next: q_L02_9
+- id: q_L02_0
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of face:'
+  answers:
+  - text: abscess of face
+    code: abscess_of_face
+    next: t_L02_01
+  - text: Furuncle of face
+    code: furuncle_of_face
+    next: t_L02_02
+  - text: Carbuncle of face
+    code: carbuncle_of_face
+    next: t_L02_03
+- id: q_L02_1
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of neck:'
+  answers:
+  - text: abscess of neck
+    code: abscess_of_neck
+    next: t_L02_11
+  - text: Furuncle of neck
+    code: furuncle_of_neck
+    next: t_L02_12
+  - text: Carbuncle of neck
+    code: carbuncle_of_neck
+    next: t_L02_13
+- id: q_L02_21
+  type: question
+  question: 'Select the specific type of cutaneous abscess of trunk:'
+  answers:
+  - text: abdominal wall
+    code: abdominal_wall
+    next: t_L02_211
+  - text: back [any part, except buttock and flank]
+    code: back_any_part_except_buttock_a
+    next: t_L02_212
+  - text: chest wall
+    code: chest_wall
+    next: t_L02_213
+  - text: groin
+    code: groin
+    next: t_L02_214
+  - text: perineum
+    code: perineum
+    next: t_L02_215
+  - text: umbilicus
+    code: umbilicus
+    next: t_L02_216
+  - text: flank
+    code: flank
+    next: t_L02_217
+  - text: unspecified
+    code: unspecified
+    next: t_L02_219
+- id: q_L02_22
+  type: question
+  question: 'Select the specific type of furuncle of trunk:'
+  answers:
+  - text: abdominal wall
+    code: abdominal_wall
+    next: t_L02_221
+  - text: back [any part, except buttock and flank]
+    code: back_any_part_except_buttock_a
+    next: t_L02_222
+  - text: chest wall
+    code: chest_wall
+    next: t_L02_223
+  - text: groin
+    code: groin
+    next: t_L02_224
+  - text: perineum
+    code: perineum
+    next: t_L02_225
+  - text: umbilicus
+    code: umbilicus
+    next: t_L02_226
+  - text: flank
+    code: flank
+    next: t_L02_227
+  - text: unspecified
+    code: unspecified
+    next: t_L02_229
+- id: q_L02_23
+  type: question
+  question: 'Select the specific type of carbuncle of trunk:'
+  answers:
+  - text: abdominal wall
+    code: abdominal_wall
+    next: t_L02_231
+  - text: back [any part, except buttock]
+    code: back_any_part_except_buttock
+    next: t_L02_232
+  - text: chest wall
+    code: chest_wall
+    next: t_L02_233
+  - text: groin
+    code: groin
+    next: t_L02_234
+  - text: perineum
+    code: perineum
+    next: t_L02_235
+  - text: umbilicus
+    code: umbilicus
+    next: t_L02_236
+  - text: unspecified
+    code: unspecified
+    next: t_L02_239
+- id: q_L02_2
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of trunk:'
+  answers:
+  - text: abscess of trunk
+    code: abscess_of_trunk
+    next: q_L02_21
+  - text: Furuncle of trunk
+    code: furuncle_of_trunk
+    next: q_L02_22
+  - text: Carbuncle of trunk
+    code: carbuncle_of_trunk
+    next: q_L02_23
+- id: q_L02_3
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of buttock:'
+  answers:
+  - text: abscess of buttock
+    code: abscess_of_buttock
+    next: t_L02_31
+  - text: Furuncle of buttock
+    code: furuncle_of_buttock
+    next: t_L02_32
+  - text: Carbuncle of buttock
+    code: carbuncle_of_buttock
+    next: t_L02_33
+- id: q_L02_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axilla
+    code: right_axilla
+    next: t_L02_411
+  - text: left axilla
+    code: left_axilla
+    next: t_L02_412
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_L02_413
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_L02_414
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_L02_415
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_L02_416
+  - text: unspecified
+    code: unspecified
+    next: t_L02_419
+- id: q_L02_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axilla
+    code: right_axilla
+    next: t_L02_421
+  - text: left axilla
+    code: left_axilla
+    next: t_L02_422
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_L02_423
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_L02_424
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_L02_425
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_L02_426
+  - text: unspecified
+    code: unspecified
+    next: t_L02_429
+- id: q_L02_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axilla
+    code: right_axilla
+    next: t_L02_431
+  - text: left axilla
+    code: left_axilla
+    next: t_L02_432
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_L02_433
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_L02_434
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_L02_435
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_L02_436
+  - text: unspecified
+    code: unspecified
+    next: t_L02_439
+- id: q_L02_4
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of limb:'
+  answers:
+  - text: abscess of limb
+    code: abscess_of_limb
+    next: q_L02_41
+  - text: Furuncle of limb
+    code: furuncle_of_limb
+    next: q_L02_42
+  - text: Carbuncle of limb
+    code: carbuncle_of_limb
+    next: q_L02_43
+- id: q_L02_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_L02_511
+  - text: left hand
+    code: left_hand
+    next: t_L02_512
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_L02_519
+- id: q_L02_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_L02_521
+  - text: left hand
+    code: left_hand
+    next: t_L02_522
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_L02_529
+- id: q_L02_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_L02_531
+  - text: left hand
+    code: left_hand
+    next: t_L02_532
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_L02_539
+- id: q_L02_5
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of hand:'
+  answers:
+  - text: abscess of hand
+    code: abscess_of_hand
+    next: q_L02_51
+  - text: Furuncle hand
+    code: furuncle_hand
+    next: q_L02_52
+  - text: Carbuncle of hand
+    code: carbuncle_of_hand
+    next: q_L02_53
+- id: q_L02_61
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_L02_611
+  - text: left foot
+    code: left_foot
+    next: t_L02_612
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_L02_619
+- id: q_L02_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_L02_621
+  - text: left foot
+    code: left_foot
+    next: t_L02_622
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_L02_629
+- id: q_L02_63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_L02_631
+  - text: left foot
+    code: left_foot
+    next: t_L02_632
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_L02_639
+- id: q_L02_6
+  type: question
+  question: 'Select the specific type of cutaneous abscess, furuncle and carbuncle of foot:'
+  answers:
+  - text: abscess of foot
+    code: abscess_of_foot
+    next: q_L02_61
+  - text: Furuncle of foot
+    code: furuncle_of_foot
+    next: q_L02_62
+  - text: Carbuncle of foot
+    code: carbuncle_of_foot
+    next: q_L02_63
+- id: q_L02_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head [any part, except face]
+    code: head_any_part_except_face
+    next: t_L02_811
+  - text: Cutaneous abscess of other sites
+    code: cutaneous_abscess_of_other_sit
+    next: t_L02_818
+- id: q_L02_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head [any part, except face]
+    code: head_any_part_except_face
+    next: t_L02_821
+  - text: Furuncle of other sites
+    code: furuncle_of_other_sites
+    next: t_L02_828
+- id: q_L02_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head [any part, except face]
+    code: head_any_part_except_face
+    next: t_L02_831
+  - text: Carbuncle of other sites
+    code: carbuncle_of_other_sites
+    next: t_L02_838
+- id: q_L02_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abscess of other sites
+    code: abscess_of_other_sites
+    next: q_L02_81
+  - text: Furuncle of other sites
+    code: furuncle_of_other_sites
+    next: q_L02_82
+  - text: Carbuncle of other sites
+    code: carbuncle_of_other_sites
+    next: q_L02_83
+- id: q_L02_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L02_91
+  - text: Furuncle, unspecified
+    code: furuncle_unspecified
+    next: t_L02_92
+  - text: Carbuncle, unspecified
+    code: carbuncle_unspecified
+    next: t_L02_93
+- id: t_L02_01
+  type: terminal
+  code: L02.01
+  description: Cutaneous abscess of face
+- id: t_L02_02
+  type: terminal
+  code: L02.02
+  description: Furuncle of face
+- id: t_L02_03
+  type: terminal
+  code: L02.03
+  description: Carbuncle of face
+- id: t_L02_11
+  type: terminal
+  code: L02.11
+  description: Cutaneous abscess of neck
+- id: t_L02_12
+  type: terminal
+  code: L02.12
+  description: Furuncle of neck
+- id: t_L02_13
+  type: terminal
+  code: L02.13
+  description: Carbuncle of neck
+- id: t_L02_211
+  type: terminal
+  code: L02.211
+  description: Cutaneous abscess of abdominal wall
+- id: t_L02_212
+  type: terminal
+  code: L02.212
+  description: Cutaneous abscess of back [any part, except buttock and flank]
+- id: t_L02_213
+  type: terminal
+  code: L02.213
+  description: Cutaneous abscess of chest wall
+- id: t_L02_214
+  type: terminal
+  code: L02.214
+  description: Cutaneous abscess of groin
+- id: t_L02_215
+  type: terminal
+  code: L02.215
+  description: Cutaneous abscess of perineum
+- id: t_L02_216
+  type: terminal
+  code: L02.216
+  description: Cutaneous abscess of umbilicus
+- id: t_L02_217
+  type: terminal
+  code: L02.217
+  description: Cutaneous abscess of flank
+- id: t_L02_219
+  type: terminal
+  code: L02.219
+  description: Cutaneous abscess of trunk, unspecified
+- id: t_L02_221
+  type: terminal
+  code: L02.221
+  description: Furuncle of abdominal wall
+- id: t_L02_222
+  type: terminal
+  code: L02.222
+  description: Furuncle of back [any part, except buttock and flank]
+- id: t_L02_223
+  type: terminal
+  code: L02.223
+  description: Furuncle of chest wall
+- id: t_L02_224
+  type: terminal
+  code: L02.224
+  description: Furuncle of groin
+- id: t_L02_225
+  type: terminal
+  code: L02.225
+  description: Furuncle of perineum
+- id: t_L02_226
+  type: terminal
+  code: L02.226
+  description: Furuncle of umbilicus
+- id: t_L02_227
+  type: terminal
+  code: L02.227
+  description: Furuncle of flank
+- id: t_L02_229
+  type: terminal
+  code: L02.229
+  description: Furuncle of trunk, unspecified
+- id: t_L02_231
+  type: terminal
+  code: L02.231
+  description: Carbuncle of abdominal wall
+- id: t_L02_232
+  type: terminal
+  code: L02.232
+  description: Carbuncle of back [any part, except buttock]
+- id: t_L02_233
+  type: terminal
+  code: L02.233
+  description: Carbuncle of chest wall
+- id: t_L02_234
+  type: terminal
+  code: L02.234
+  description: Carbuncle of groin
+- id: t_L02_235
+  type: terminal
+  code: L02.235
+  description: Carbuncle of perineum
+- id: t_L02_236
+  type: terminal
+  code: L02.236
+  description: Carbuncle of umbilicus
+- id: t_L02_239
+  type: terminal
+  code: L02.239
+  description: Carbuncle of trunk, unspecified
+- id: t_L02_31
+  type: terminal
+  code: L02.31
+  description: Cutaneous abscess of buttock
+- id: t_L02_32
+  type: terminal
+  code: L02.32
+  description: Furuncle of buttock
+- id: t_L02_33
+  type: terminal
+  code: L02.33
+  description: Carbuncle of buttock
+- id: t_L02_411
+  type: terminal
+  code: L02.411
+  description: Cutaneous abscess of right axilla
+- id: t_L02_412
+  type: terminal
+  code: L02.412
+  description: Cutaneous abscess of left axilla
+- id: t_L02_413
+  type: terminal
+  code: L02.413
+  description: Cutaneous abscess of right upper limb
+- id: t_L02_414
+  type: terminal
+  code: L02.414
+  description: Cutaneous abscess of left upper limb
+- id: t_L02_415
+  type: terminal
+  code: L02.415
+  description: Cutaneous abscess of right lower limb
+- id: t_L02_416
+  type: terminal
+  code: L02.416
+  description: Cutaneous abscess of left lower limb
+- id: t_L02_419
+  type: terminal
+  code: L02.419
+  description: Cutaneous abscess of limb, unspecified
+- id: t_L02_421
+  type: terminal
+  code: L02.421
+  description: Furuncle of right axilla
+- id: t_L02_422
+  type: terminal
+  code: L02.422
+  description: Furuncle of left axilla
+- id: t_L02_423
+  type: terminal
+  code: L02.423
+  description: Furuncle of right upper limb
+- id: t_L02_424
+  type: terminal
+  code: L02.424
+  description: Furuncle of left upper limb
+- id: t_L02_425
+  type: terminal
+  code: L02.425
+  description: Furuncle of right lower limb
+- id: t_L02_426
+  type: terminal
+  code: L02.426
+  description: Furuncle of left lower limb
+- id: t_L02_429
+  type: terminal
+  code: L02.429
+  description: Furuncle of limb, unspecified
+- id: t_L02_431
+  type: terminal
+  code: L02.431
+  description: Carbuncle of right axilla
+- id: t_L02_432
+  type: terminal
+  code: L02.432
+  description: Carbuncle of left axilla
+- id: t_L02_433
+  type: terminal
+  code: L02.433
+  description: Carbuncle of right upper limb
+- id: t_L02_434
+  type: terminal
+  code: L02.434
+  description: Carbuncle of left upper limb
+- id: t_L02_435
+  type: terminal
+  code: L02.435
+  description: Carbuncle of right lower limb
+- id: t_L02_436
+  type: terminal
+  code: L02.436
+  description: Carbuncle of left lower limb
+- id: t_L02_439
+  type: terminal
+  code: L02.439
+  description: Carbuncle of limb, unspecified
+- id: t_L02_511
+  type: terminal
+  code: L02.511
+  description: Cutaneous abscess of right hand
+- id: t_L02_512
+  type: terminal
+  code: L02.512
+  description: Cutaneous abscess of left hand
+- id: t_L02_519
+  type: terminal
+  code: L02.519
+  description: Cutaneous abscess of unspecified hand
+- id: t_L02_521
+  type: terminal
+  code: L02.521
+  description: Furuncle right hand
+- id: t_L02_522
+  type: terminal
+  code: L02.522
+  description: Furuncle left hand
+- id: t_L02_529
+  type: terminal
+  code: L02.529
+  description: Furuncle unspecified hand
+- id: t_L02_531
+  type: terminal
+  code: L02.531
+  description: Carbuncle of right hand
+- id: t_L02_532
+  type: terminal
+  code: L02.532
+  description: Carbuncle of left hand
+- id: t_L02_539
+  type: terminal
+  code: L02.539
+  description: Carbuncle of unspecified hand
+- id: t_L02_611
+  type: terminal
+  code: L02.611
+  description: Cutaneous abscess of right foot
+- id: t_L02_612
+  type: terminal
+  code: L02.612
+  description: Cutaneous abscess of left foot
+- id: t_L02_619
+  type: terminal
+  code: L02.619
+  description: Cutaneous abscess of unspecified foot
+- id: t_L02_621
+  type: terminal
+  code: L02.621
+  description: Furuncle of right foot
+- id: t_L02_622
+  type: terminal
+  code: L02.622
+  description: Furuncle of left foot
+- id: t_L02_629
+  type: terminal
+  code: L02.629
+  description: Furuncle of unspecified foot
+- id: t_L02_631
+  type: terminal
+  code: L02.631
+  description: Carbuncle of right foot
+- id: t_L02_632
+  type: terminal
+  code: L02.632
+  description: Carbuncle of left foot
+- id: t_L02_639
+  type: terminal
+  code: L02.639
+  description: Carbuncle of unspecified foot
+- id: t_L02_811
+  type: terminal
+  code: L02.811
+  description: Cutaneous abscess of head [any part, except face]
+- id: t_L02_818
+  type: terminal
+  code: L02.818
+  description: Cutaneous abscess of other sites
+- id: t_L02_821
+  type: terminal
+  code: L02.821
+  description: Furuncle of head [any part, except face]
+- id: t_L02_828
+  type: terminal
+  code: L02.828
+  description: Furuncle of other sites
+- id: t_L02_831
+  type: terminal
+  code: L02.831
+  description: Carbuncle of head [any part, except face]
+- id: t_L02_838
+  type: terminal
+  code: L02.838
+  description: Carbuncle of other sites
+- id: t_L02_91
+  type: terminal
+  code: L02.91
+  description: Cutaneous abscess, unspecified
+- id: t_L02_92
+  type: terminal
+  code: L02.92
+  description: Furuncle, unspecified
+- id: t_L02_93
+  type: terminal
+  code: L02.93
+  description: Carbuncle, unspecified

@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J01
+  title: Acute sinusitis
+  description: Guided coding for acute sinusitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J01
+nodes:
+- id: q_J01
+  type: question
+  question: 'Select the specific type of acute sinusitis:'
+  answers:
+  - text: maxillary sinusitis
+    code: maxillary_sinusitis
+    next: q_J01_0
+  - text: frontal sinusitis
+    code: frontal_sinusitis
+    next: q_J01_1
+  - text: ethmoidal sinusitis
+    code: ethmoidal_sinusitis
+    next: q_J01_2
+  - text: sphenoidal sinusitis
+    code: sphenoidal_sinusitis
+    next: q_J01_3
+  - text: pansinusitis
+    code: pansinusitis
+    next: q_J01_4
+  - text: Other acute sinusitis
+    code: other_acute_sinusitis
+    next: q_J01_8
+  - text: unspecified
+    code: unspecified
+    next: q_J01_9
+- id: q_J01_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J01_00
+  - text: recurrent maxillary sinusitis
+    code: recurrent_maxillary_sinusitis
+    next: t_J01_01
+- id: q_J01_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J01_10
+  - text: recurrent frontal sinusitis
+    code: recurrent_frontal_sinusitis
+    next: t_J01_11
+- id: q_J01_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J01_20
+  - text: recurrent ethmoidal sinusitis
+    code: recurrent_ethmoidal_sinusitis
+    next: t_J01_21
+- id: q_J01_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J01_30
+  - text: recurrent sphenoidal sinusitis
+    code: recurrent_sphenoidal_sinusitis
+    next: t_J01_31
+- id: q_J01_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J01_40
+  - text: recurrent pansinusitis
+    code: recurrent_pansinusitis
+    next: t_J01_41
+- id: q_J01_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Other acute sinusitis
+    code: other_acute_sinusitis
+    next: t_J01_80
+  - text: recurrent sinusitis
+    code: recurrent_sinusitis
+    next: t_J01_81
+- id: q_J01_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute sinusitis, unspecified
+    code: acute_sinusitis_unspecified
+    next: t_J01_90
+  - text: recurrent sinusitis, unspecified
+    code: recurrent_sinusitis_unspecifie
+    next: t_J01_91
+- id: t_J01_00
+  type: terminal
+  code: J01.00
+  description: Acute maxillary sinusitis, unspecified
+- id: t_J01_01
+  type: terminal
+  code: J01.01
+  description: Acute recurrent maxillary sinusitis
+- id: t_J01_10
+  type: terminal
+  code: J01.10
+  description: Acute frontal sinusitis, unspecified
+- id: t_J01_11
+  type: terminal
+  code: J01.11
+  description: Acute recurrent frontal sinusitis
+- id: t_J01_20
+  type: terminal
+  code: J01.20
+  description: Acute ethmoidal sinusitis, unspecified
+- id: t_J01_21
+  type: terminal
+  code: J01.21
+  description: Acute recurrent ethmoidal sinusitis
+- id: t_J01_30
+  type: terminal
+  code: J01.30
+  description: Acute sphenoidal sinusitis, unspecified
+- id: t_J01_31
+  type: terminal
+  code: J01.31
+  description: Acute recurrent sphenoidal sinusitis
+- id: t_J01_40
+  type: terminal
+  code: J01.40
+  description: Acute pansinusitis, unspecified
+- id: t_J01_41
+  type: terminal
+  code: J01.41
+  description: Acute recurrent pansinusitis
+- id: t_J01_80
+  type: terminal
+  code: J01.80
+  description: Other acute sinusitis
+- id: t_J01_81
+  type: terminal
+  code: J01.81
+  description: Other acute recurrent sinusitis
+- id: t_J01_90
+  type: terminal
+  code: J01.90
+  description: Acute sinusitis, unspecified
+- id: t_J01_91
+  type: terminal
+  code: J01.91
+  description: Acute recurrent sinusitis, unspecified

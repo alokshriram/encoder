@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z60
+  title: Problems related to social environment
+  description: Guided coding for problems related to social environment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z60
+nodes:
+- id: q_Z60
+  type: question
+  question: 'Select the specific type of problems related to social environment:'
+  answers:
+  - text: of adjustment to life-cycle transitions
+    code: of_adjustment_to_life_cycle_tr
+    next: t_Z60_0
+  - text: living alone
+    code: living_alone
+    next: t_Z60_2
+  - text: Acculturation difficulty
+    code: acculturation_difficulty
+    next: t_Z60_3
+  - text: Social exclusion and rejection
+    code: social_exclusion_and_rejection
+    next: t_Z60_4
+  - text: Target of (perceived) adverse discrimination and persecution
+    code: target_of_perceived_adverse_di
+    next: t_Z60_5
+  - text: Other problems related to social environment
+    code: other_problems_related_to_soci
+    next: t_Z60_8
+  - text: Problem related to social environment, unspecified
+    code: problem_related_to_social_envi
+    next: t_Z60_9
+- id: t_Z60_0
+  type: terminal
+  code: Z60.0
+  description: Problems of adjustment to life-cycle transitions
+- id: t_Z60_2
+  type: terminal
+  code: Z60.2
+  description: Problems related to living alone
+- id: t_Z60_3
+  type: terminal
+  code: Z60.3
+  description: Acculturation difficulty
+- id: t_Z60_4
+  type: terminal
+  code: Z60.4
+  description: Social exclusion and rejection
+- id: t_Z60_5
+  type: terminal
+  code: Z60.5
+  description: Target of (perceived) adverse discrimination and persecution
+- id: t_Z60_8
+  type: terminal
+  code: Z60.8
+  description: Other problems related to social environment
+- id: t_Z60_9
+  type: terminal
+  code: Z60.9
+  description: Problem related to social environment, unspecified

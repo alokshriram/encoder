@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K28
+  title: Gastrojejunal ulcer
+  description: Guided coding for gastrojejunal ulcer
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K28
+nodes:
+- id: q_K28
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute gastrojejunal ulcer with hemorrhage
+    code: acute_gastrojejunal_ulcer_with
+    next: t_K28_0
+  - text: Acute gastrojejunal ulcer with perforation
+    code: acute_gastrojejunal_ulcer_with_2
+    next: t_K28_1
+  - text: Acute gastrojejunal ulcer with both hemorrhage and perforation
+    code: acute_gastrojejunal_ulcer_with_3
+    next: t_K28_2
+  - text: Acute gastrojejunal ulcer without hemorrhage or perforation
+    code: acute_gastrojejunal_ulcer_with_4
+    next: t_K28_3
+  - text: Chronic or unspecified gastrojejunal ulcer with hemorrhage
+    code: chronic_or_unspecified_gastroj
+    next: t_K28_4
+  - text: Chronic or unspecified gastrojejunal ulcer with perforation
+    code: chronic_or_unspecified_gastroj_2
+    next: t_K28_5
+  - text: Chronic or unspecified gastrojejunal ulcer with both hemorrhage and perforation
+    code: chronic_or_unspecified_gastroj_3
+    next: t_K28_6
+  - text: Chronic gastrojejunal ulcer without hemorrhage or perforation
+    code: chronic_gastrojejunal_ulcer_wi
+    next: t_K28_7
+  - text: unspecified as acute or chronic, without hemorrhage or perforation
+    code: unspecified_as_acute_or_chroni
+    next: t_K28_9
+- id: t_K28_0
+  type: terminal
+  code: K28.0
+  description: Acute gastrojejunal ulcer with hemorrhage
+- id: t_K28_1
+  type: terminal
+  code: K28.1
+  description: Acute gastrojejunal ulcer with perforation
+- id: t_K28_2
+  type: terminal
+  code: K28.2
+  description: Acute gastrojejunal ulcer with both hemorrhage and perforation
+- id: t_K28_3
+  type: terminal
+  code: K28.3
+  description: Acute gastrojejunal ulcer without hemorrhage or perforation
+- id: t_K28_4
+  type: terminal
+  code: K28.4
+  description: Chronic or unspecified gastrojejunal ulcer with hemorrhage
+- id: t_K28_5
+  type: terminal
+  code: K28.5
+  description: Chronic or unspecified gastrojejunal ulcer with perforation
+- id: t_K28_6
+  type: terminal
+  code: K28.6
+  description: Chronic or unspecified gastrojejunal ulcer with both hemorrhage and perforation
+- id: t_K28_7
+  type: terminal
+  code: K28.7
+  description: Chronic gastrojejunal ulcer without hemorrhage or perforation
+- id: t_K28_9
+  type: terminal
+  code: K28.9
+  description: Gastrojejunal ulcer, unspecified as acute or chronic, without hemorrhage or perforation

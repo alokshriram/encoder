@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D46
+  title: Myelodysplastic syndromes
+  description: Guided coding for myelodysplastic syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D46
+nodes:
+- id: q_D46
+  type: question
+  question: 'Select the specific type of myelodysplastic syndromes:'
+  answers:
+  - text: Refractory anemia without ring sideroblasts, so stated
+    code: refractory_anemia_without_ring
+    next: t_D46_0
+  - text: Refractory anemia with ring sideroblasts
+    code: refractory_anemia_with_ring_si
+    next: t_D46_1
+  - text: Refractory anemia with excess of blasts [RAEB]
+    code: refractory_anemia_with_excess_
+    next: q_D46_2
+  - text: Refractory anemia, unspecified
+    code: refractory_anemia_unspecified
+    next: t_D46_4
+  - text: syndrome, unspecified
+    code: syndrome_unspecified
+    next: t_D46_9
+  - text: Refractory cytopenia with multilineage dysplasia
+    code: refractory_cytopenia_with_mult
+    next: t_D46_A
+  - text: Refractory cytopenia with multilineage dysplasia and ring sideroblasts
+    code: refractory_cytopenia_with_mult_2
+    next: t_D46_B
+  - text: syndrome with isolated del(5q) chromosomal abnormality
+    code: syndrome_with_isolated_del_5q_
+    next: t_D46_C
+  - text: Other myelodysplastic syndromes
+    code: other_myelodysplastic_syndrome
+    next: t_D46_Z
+- id: q_D46_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: blasts, unspecified
+    code: blasts_unspecified
+    next: t_D46_20
+  - text: '1'
+    code: '1'
+    next: t_D46_21
+  - text: '2'
+    code: '2'
+    next: t_D46_22
+- id: t_D46_0
+  type: terminal
+  code: D46.0
+  description: Refractory anemia without ring sideroblasts, so stated
+- id: t_D46_1
+  type: terminal
+  code: D46.1
+  description: Refractory anemia with ring sideroblasts
+- id: t_D46_20
+  type: terminal
+  code: D46.20
+  description: Refractory anemia with excess of blasts, unspecified
+- id: t_D46_21
+  type: terminal
+  code: D46.21
+  description: Refractory anemia with excess of blasts 1
+- id: t_D46_22
+  type: terminal
+  code: D46.22
+  description: Refractory anemia with excess of blasts 2
+- id: t_D46_4
+  type: terminal
+  code: D46.4
+  description: Refractory anemia, unspecified
+- id: t_D46_9
+  type: terminal
+  code: D46.9
+  description: Myelodysplastic syndrome, unspecified
+- id: t_D46_A
+  type: terminal
+  code: D46.A
+  description: Refractory cytopenia with multilineage dysplasia
+- id: t_D46_B
+  type: terminal
+  code: D46.B
+  description: Refractory cytopenia with multilineage dysplasia and ring sideroblasts
+- id: t_D46_C
+  type: terminal
+  code: D46.C
+  description: Myelodysplastic syndrome with isolated del(5q) chromosomal abnormality
+- id: t_D46_Z
+  type: terminal
+  code: D46.Z
+  description: Other myelodysplastic syndromes

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N48
+  title: Other disorders of penis
+  description: Guided coding for other disorders of penis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N48
+nodes:
+- id: q_N48
+  type: question
+  question: 'Select the specific type of other disorders of penis:'
+  answers:
+  - text: Leukoplakia of penis
+    code: leukoplakia_of_penis
+    next: t_N48_0
+  - text: Balanitis
+    code: balanitis
+    next: t_N48_1
+  - text: inflammatory disorders of penis
+    code: inflammatory_disorders_of_peni
+    next: q_N48_2
+  - text: Priapism
+    code: priapism
+    next: q_N48_3
+  - text: Ulcer of penis
+    code: ulcer_of_penis
+    next: t_N48_5
+  - text: Induration penis plastica
+    code: induration_penis_plastica
+    next: t_N48_6
+  - text: specified disorders of penis
+    code: specified_disorders_of_penis
+    next: q_N48_8
+  - text: Disorder of penis, unspecified
+    code: disorder_of_penis_unspecified
+    next: t_N48_9
+- id: q_N48_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abscess of corpus cavernosum and penis
+    code: abscess_of_corpus_cavernosum_a
+    next: t_N48_21
+  - text: Cellulitis of corpus cavernosum and penis
+    code: cellulitis_of_corpus_cavernosu
+    next: t_N48_22
+  - text: Other inflammatory disorders of penis
+    code: other_inflammatory_disorders_o
+    next: t_N48_29
+- id: q_N48_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N48_30
+  - text: due to trauma
+    code: due_to_trauma
+    next: t_N48_31
+  - text: due to disease classified elsewhere
+    code: due_to_disease_classified_else
+    next: t_N48_32
+  - text: drug-induced
+    code: drug_induced
+    next: t_N48_33
+  - text: Other priapism
+    code: other_priapism
+    next: t_N48_39
+- id: q_N48_8
+  type: question
+  question: 'Select the specific type of other specified disorders of penis:'
+  answers:
+  - text: Thrombosis of superficial vein of penis
+    code: thrombosis_of_superficial_vein
+    next: t_N48_81
+  - text: Acquired torsion of penis
+    code: acquired_torsion_of_penis
+    next: t_N48_82
+  - text: Acquired buried penis
+    code: acquired_buried_penis
+    next: t_N48_83
+  - text: Other specified disorders of penis
+    code: other_specified_disorders_of_p
+    next: t_N48_89
+- id: t_N48_0
+  type: terminal
+  code: N48.0
+  description: Leukoplakia of penis
+- id: t_N48_1
+  type: terminal
+  code: N48.1
+  description: Balanitis
+- id: t_N48_21
+  type: terminal
+  code: N48.21
+  description: Abscess of corpus cavernosum and penis
+- id: t_N48_22
+  type: terminal
+  code: N48.22
+  description: Cellulitis of corpus cavernosum and penis
+- id: t_N48_29
+  type: terminal
+  code: N48.29
+  description: Other inflammatory disorders of penis
+- id: t_N48_30
+  type: terminal
+  code: N48.30
+  description: Priapism, unspecified
+- id: t_N48_31
+  type: terminal
+  code: N48.31
+  description: Priapism due to trauma
+- id: t_N48_32
+  type: terminal
+  code: N48.32
+  description: Priapism due to disease classified elsewhere
+- id: t_N48_33
+  type: terminal
+  code: N48.33
+  description: Priapism, drug-induced
+- id: t_N48_39
+  type: terminal
+  code: N48.39
+  description: Other priapism
+- id: t_N48_5
+  type: terminal
+  code: N48.5
+  description: Ulcer of penis
+- id: t_N48_6
+  type: terminal
+  code: N48.6
+  description: Induration penis plastica
+- id: t_N48_81
+  type: terminal
+  code: N48.81
+  description: Thrombosis of superficial vein of penis
+- id: t_N48_82
+  type: terminal
+  code: N48.82
+  description: Acquired torsion of penis
+- id: t_N48_83
+  type: terminal
+  code: N48.83
+  description: Acquired buried penis
+- id: t_N48_89
+  type: terminal
+  code: N48.89
+  description: Other specified disorders of penis
+- id: t_N48_9
+  type: terminal
+  code: N48.9
+  description: Disorder of penis, unspecified

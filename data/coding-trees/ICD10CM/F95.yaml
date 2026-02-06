@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F95
+  title: Tic disorder
+  description: Guided coding for tic disorder
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F95
+nodes:
+- id: q_F95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Transient tic disorder
+    code: transient_tic_disorder
+    next: t_F95_0
+  - text: Chronic motor or vocal tic disorder
+    code: chronic_motor_or_vocal_tic_dis
+    next: t_F95_1
+  - text: Tourette's disorder
+    code: tourette_s_disorder
+    next: t_F95_2
+  - text: Other tic disorders
+    code: other_tic_disorders
+    next: t_F95_8
+  - text: unspecified
+    code: unspecified
+    next: t_F95_9
+- id: t_F95_0
+  type: terminal
+  code: F95.0
+  description: Transient tic disorder
+- id: t_F95_1
+  type: terminal
+  code: F95.1
+  description: Chronic motor or vocal tic disorder
+- id: t_F95_2
+  type: terminal
+  code: F95.2
+  description: Tourette's disorder
+- id: t_F95_8
+  type: terminal
+  code: F95.8
+  description: Other tic disorders
+- id: t_F95_9
+  type: terminal
+  code: F95.9
+  description: Tic disorder, unspecified

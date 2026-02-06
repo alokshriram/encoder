@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T87
+  title: Complications peculiar to reattachment and amputation
+  description: Guided coding for complications peculiar to reattachment and amputation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T87
+nodes:
+- id: q_T87
+  type: question
+  question: 'Select the specific type of complications peculiar to reattachment and amputation:'
+  answers:
+  - text: of reattached (part of) upper extremity
+    code: of_reattached_part_of_upper_ex
+    next: q_T87_0X
+  - text: of reattached (part of) lower extremity
+    code: of_reattached_part_of_lower_ex
+    next: q_T87_1X
+  - text: of other reattached body part
+    code: of_other_reattached_body_part
+    next: t_T87_2
+  - text: Neuroma of amputation stump
+    code: neuroma_of_amputation_stump
+    next: q_T87_3
+  - text: Infection of amputation stump
+    code: infection_of_amputation_stump
+    next: q_T87_4
+  - text: Necrosis of amputation stump
+    code: necrosis_of_amputation_stump
+    next: q_T87_5
+  - text: Other complications of amputation stump
+    code: other_complications_of_amputat
+    next: q_T87_8
+  - text: Unspecified complications of amputation stump
+    code: unspecified_complications_of_a
+    next: t_T87_9
+- id: q_T87_0X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_T87_0X1
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_T87_0X2
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_T87_0X9
+- id: q_T87_1X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_T87_1X1
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_T87_1X2
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_T87_1X9
+- id: q_T87_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified extremity
+    code: unspecified_extremity
+    next: t_T87_30
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_T87_31
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_T87_32
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_T87_33
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_T87_34
+- id: q_T87_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified extremity
+    code: unspecified_extremity
+    next: t_T87_40
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_T87_41
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_T87_42
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_T87_43
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_T87_44
+- id: q_T87_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified extremity
+    code: unspecified_extremity
+    next: t_T87_50
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_T87_51
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_T87_52
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_T87_53
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_T87_54
+- id: q_T87_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dehiscence of amputation stump
+    code: dehiscence_of_amputation_stump
+    next: t_T87_81
+  - text: Other complications of amputation stump
+    code: other_complications_of_amputat
+    next: t_T87_89
+- id: t_T87_0X1
+  type: terminal
+  code: T87.0X1
+  description: Complications of reattached (part of) right upper extremity
+- id: t_T87_0X2
+  type: terminal
+  code: T87.0X2
+  description: Complications of reattached (part of) left upper extremity
+- id: t_T87_0X9
+  type: terminal
+  code: T87.0X9
+  description: Complications of reattached (part of) unspecified upper extremity
+- id: t_T87_1X1
+  type: terminal
+  code: T87.1X1
+  description: Complications of reattached (part of) right lower extremity
+- id: t_T87_1X2
+  type: terminal
+  code: T87.1X2
+  description: Complications of reattached (part of) left lower extremity
+- id: t_T87_1X9
+  type: terminal
+  code: T87.1X9
+  description: Complications of reattached (part of) unspecified lower extremity
+- id: t_T87_2
+  type: terminal
+  code: T87.2
+  description: Complications of other reattached body part
+- id: t_T87_30
+  type: terminal
+  code: T87.30
+  description: Neuroma of amputation stump, unspecified extremity
+- id: t_T87_31
+  type: terminal
+  code: T87.31
+  description: Neuroma of amputation stump, right upper extremity
+- id: t_T87_32
+  type: terminal
+  code: T87.32
+  description: Neuroma of amputation stump, left upper extremity
+- id: t_T87_33
+  type: terminal
+  code: T87.33
+  description: Neuroma of amputation stump, right lower extremity
+- id: t_T87_34
+  type: terminal
+  code: T87.34
+  description: Neuroma of amputation stump, left lower extremity
+- id: t_T87_40
+  type: terminal
+  code: T87.40
+  description: Infection of amputation stump, unspecified extremity
+- id: t_T87_41
+  type: terminal
+  code: T87.41
+  description: Infection of amputation stump, right upper extremity
+- id: t_T87_42
+  type: terminal
+  code: T87.42
+  description: Infection of amputation stump, left upper extremity
+- id: t_T87_43
+  type: terminal
+  code: T87.43
+  description: Infection of amputation stump, right lower extremity
+- id: t_T87_44
+  type: terminal
+  code: T87.44
+  description: Infection of amputation stump, left lower extremity
+- id: t_T87_50
+  type: terminal
+  code: T87.50
+  description: Necrosis of amputation stump, unspecified extremity
+- id: t_T87_51
+  type: terminal
+  code: T87.51
+  description: Necrosis of amputation stump, right upper extremity
+- id: t_T87_52
+  type: terminal
+  code: T87.52
+  description: Necrosis of amputation stump, left upper extremity
+- id: t_T87_53
+  type: terminal
+  code: T87.53
+  description: Necrosis of amputation stump, right lower extremity
+- id: t_T87_54
+  type: terminal
+  code: T87.54
+  description: Necrosis of amputation stump, left lower extremity
+- id: t_T87_81
+  type: terminal
+  code: T87.81
+  description: Dehiscence of amputation stump
+- id: t_T87_89
+  type: terminal
+  code: T87.89
+  description: Other complications of amputation stump
+- id: t_T87_9
+  type: terminal
+  code: T87.9
+  description: Unspecified complications of amputation stump

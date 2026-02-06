@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X76
+  title: Intentional self-harm by smoke, fire and flames
+  description: Guided coding for intentional self-harm by smoke, fire and flames
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X76
+nodes:
+- id: q_X76
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X76_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X76_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X76_XXXS
+- id: t_X76_XXXA
+  type: terminal
+  code: X76.XXXA
+  description: Intentional self-harm by smoke, fire and flames, initial encounter
+- id: t_X76_XXXD
+  type: terminal
+  code: X76.XXXD
+  description: Intentional self-harm by smoke, fire and flames, subsequent encounter
+- id: t_X76_XXXS
+  type: terminal
+  code: X76.XXXS
+  description: Intentional self-harm by smoke, fire and flames, sequela

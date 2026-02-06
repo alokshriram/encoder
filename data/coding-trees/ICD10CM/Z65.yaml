@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z65
+  title: Problems related to other psychosocial circumstances
+  description: Guided coding for problems related to other psychosocial circumstances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z65
+nodes:
+- id: q_Z65
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Conviction in civil and criminal proceedings without imprisonment
+    code: conviction_in_civil_and_crimin
+    next: t_Z65_0
+  - text: Imprisonment and other incarceration
+    code: imprisonment_and_other_incarce
+    next: t_Z65_1
+  - text: release from prison
+    code: release_from_prison
+    next: t_Z65_2
+  - text: legal circumstances
+    code: legal_circumstances
+    next: t_Z65_3
+  - text: Victim of crime and terrorism
+    code: victim_of_crime_and_terrorism
+    next: t_Z65_4
+  - text: Exposure to disaster, war and other hostilities
+    code: exposure_to_disaster_war_and_o
+    next: t_Z65_5
+  - text: Other specified problems related to psychosocial circumstances
+    code: other_specified_problems_relat
+    next: t_Z65_8
+  - text: Problem related to unspecified psychosocial circumstances
+    code: problem_related_to_unspecified
+    next: t_Z65_9
+- id: t_Z65_0
+  type: terminal
+  code: Z65.0
+  description: Conviction in civil and criminal proceedings without imprisonment
+- id: t_Z65_1
+  type: terminal
+  code: Z65.1
+  description: Imprisonment and other incarceration
+- id: t_Z65_2
+  type: terminal
+  code: Z65.2
+  description: Problems related to release from prison
+- id: t_Z65_3
+  type: terminal
+  code: Z65.3
+  description: Problems related to other legal circumstances
+- id: t_Z65_4
+  type: terminal
+  code: Z65.4
+  description: Victim of crime and terrorism
+- id: t_Z65_5
+  type: terminal
+  code: Z65.5
+  description: Exposure to disaster, war and other hostilities
+- id: t_Z65_8
+  type: terminal
+  code: Z65.8
+  description: Other specified problems related to psychosocial circumstances
+- id: t_Z65_9
+  type: terminal
+  code: Z65.9
+  description: Problem related to unspecified psychosocial circumstances

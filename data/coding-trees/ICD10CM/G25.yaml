@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G25
+  title: Other extrapyramidal and movement disorders
+  description: Guided coding for other extrapyramidal and movement disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G25
+nodes:
+- id: q_G25
+  type: question
+  question: 'Select the specific type of other extrapyramidal and movement disorders:'
+  answers:
+  - text: Essential tremor
+    code: essential_tremor
+    next: t_G25_0
+  - text: Drug-induced tremor
+    code: drug_induced_tremor
+    next: t_G25_1
+  - text: specified forms of tremor
+    code: specified_forms_of_tremor
+    next: t_G25_2
+  - text: Myoclonus
+    code: myoclonus
+    next: t_G25_3
+  - text: Drug-induced chorea
+    code: drug_induced_chorea
+    next: t_G25_4
+  - text: chorea
+    code: chorea
+    next: t_G25_5
+  - text: Drug induced tics and other tics of organic origin
+    code: drug_induced_tics_and_other_ti
+    next: q_G25_6
+  - text: and unspecified drug induced movement disorders
+    code: and_unspecified_drug_induced_m
+    next: q_G25_7
+  - text: specified extrapyramidal and movement disorders
+    code: specified_extrapyramidal_and_m
+    next: q_G25_8
+  - text: Extrapyramidal and movement disorder, unspecified
+    code: extrapyramidal_and_movement_di
+    next: t_G25_9
+- id: q_G25_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug induced tics
+    code: drug_induced_tics
+    next: t_G25_61
+  - text: Other tics of organic origin
+    code: other_tics_of_organic_origin
+    next: t_G25_69
+- id: q_G25_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug induced movement disorder, unspecified
+    code: drug_induced_movement_disorder
+    next: t_G25_70
+  - text: Drug induced akathisia
+    code: drug_induced_akathisia
+    next: t_G25_71
+  - text: drug induced movement disorders
+    code: drug_induced_movement_disorder_2
+    next: t_G25_79
+- id: q_G25_8
+  type: question
+  question: 'Select the specific type of other specified extrapyramidal and movement disorders:'
+  answers:
+  - text: Restless legs syndrome
+    code: restless_legs_syndrome
+    next: t_G25_81
+  - text: Stiff-man syndrome
+    code: stiff_man_syndrome
+    next: t_G25_82
+  - text: Benign shuddering attacks
+    code: benign_shuddering_attacks
+    next: t_G25_83
+  - text: Other specified extrapyramidal and movement disorders
+    code: other_specified_extrapyramidal
+    next: t_G25_89
+- id: t_G25_0
+  type: terminal
+  code: G25.0
+  description: Essential tremor
+- id: t_G25_1
+  type: terminal
+  code: G25.1
+  description: Drug-induced tremor
+- id: t_G25_2
+  type: terminal
+  code: G25.2
+  description: Other specified forms of tremor
+- id: t_G25_3
+  type: terminal
+  code: G25.3
+  description: Myoclonus
+- id: t_G25_4
+  type: terminal
+  code: G25.4
+  description: Drug-induced chorea
+- id: t_G25_5
+  type: terminal
+  code: G25.5
+  description: Other chorea
+- id: t_G25_61
+  type: terminal
+  code: G25.61
+  description: Drug induced tics
+- id: t_G25_69
+  type: terminal
+  code: G25.69
+  description: Other tics of organic origin
+- id: t_G25_70
+  type: terminal
+  code: G25.70
+  description: Drug induced movement disorder, unspecified
+- id: t_G25_71
+  type: terminal
+  code: G25.71
+  description: Drug induced akathisia
+- id: t_G25_79
+  type: terminal
+  code: G25.79
+  description: Other drug induced movement disorders
+- id: t_G25_81
+  type: terminal
+  code: G25.81
+  description: Restless legs syndrome
+- id: t_G25_82
+  type: terminal
+  code: G25.82
+  description: Stiff-man syndrome
+- id: t_G25_83
+  type: terminal
+  code: G25.83
+  description: Benign shuddering attacks
+- id: t_G25_89
+  type: terminal
+  code: G25.89
+  description: Other specified extrapyramidal and movement disorders
+- id: t_G25_9
+  type: terminal
+  code: G25.9
+  description: Extrapyramidal and movement disorder, unspecified

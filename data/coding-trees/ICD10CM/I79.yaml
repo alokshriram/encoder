@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I79
+  title: Disorders of arteries, arterioles and capillaries in diseases classified elsewhere
+  description: Guided coding for disorders of arteries, arterioles and capillaries in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I79
+nodes:
+- id: q_I79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aneurysm of aorta in diseases classified elsewhere
+    code: aneurysm_of_aorta_in_diseases_
+    next: t_I79_0
+  - text: Aortitis in diseases classified elsewhere
+    code: aortitis_in_diseases_classifie
+    next: t_I79_1
+  - text: Other disorders of arteries, arterioles and capillaries in diseases classified elsewhere
+    code: other_disorders_of_arteries_ar
+    next: t_I79_8
+- id: t_I79_0
+  type: terminal
+  code: I79.0
+  description: Aneurysm of aorta in diseases classified elsewhere
+- id: t_I79_1
+  type: terminal
+  code: I79.1
+  description: Aortitis in diseases classified elsewhere
+- id: t_I79_8
+  type: terminal
+  code: I79.8
+  description: Other disorders of arteries, arterioles and capillaries in diseases classified elsewhere

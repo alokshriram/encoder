@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F34
+  title: Persistent mood [affective] disorders
+  description: Guided coding for persistent mood [affective] disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F34
+nodes:
+- id: q_F34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cyclothymic disorder
+    code: cyclothymic_disorder
+    next: t_F34_0
+  - text: Dysthymic disorder
+    code: dysthymic_disorder
+    next: t_F34_1
+  - text: Other persistent mood [affective] disorders
+    code: other_persistent_mood_affectiv
+    next: q_F34_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F34_9
+- id: q_F34_8
+  type: question
+  question: 'Select the specific type of other persistent mood [affective] disorders:'
+  answers:
+  - text: Disruptive mood dysregulation disorder
+    code: disruptive_mood_dysregulation_
+    next: t_F34_81
+  - text: specified persistent mood disorders
+    code: specified_persistent_mood_diso
+    next: t_F34_89
+- id: t_F34_0
+  type: terminal
+  code: F34.0
+  description: Cyclothymic disorder
+- id: t_F34_1
+  type: terminal
+  code: F34.1
+  description: Dysthymic disorder
+- id: t_F34_81
+  type: terminal
+  code: F34.81
+  description: Disruptive mood dysregulation disorder
+- id: t_F34_89
+  type: terminal
+  code: F34.89
+  description: Other specified persistent mood disorders
+- id: t_F34_9
+  type: terminal
+  code: F34.9
+  description: Persistent mood [affective] disorder, unspecified

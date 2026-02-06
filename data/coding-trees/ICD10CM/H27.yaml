@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H27
+  title: Other disorders of lens
+  description: Guided coding for other disorders of lens
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H27
+nodes:
+- id: q_H27
+  type: question
+  question: 'Select the specific type of other disorders of lens:'
+  answers:
+  - text: Aphakia
+    code: aphakia
+    next: q_H27_0
+  - text: Dislocation of lens
+    code: dislocation_of_lens
+    next: q_H27_1
+  - text: specified disorders of lens
+    code: specified_disorders_of_lens
+    next: t_H27_8
+  - text: Unspecified disorder of lens
+    code: unspecified_disorder_of_lens
+    next: t_H27_9
+- id: q_H27_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H27_00
+  - text: right eye
+    code: right_eye
+    next: t_H27_01
+  - text: left eye
+    code: left_eye
+    next: t_H27_02
+  - text: bilateral
+    code: bilateral
+    next: t_H27_03
+- id: q_H27_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H27_111
+  - text: left eye
+    code: left_eye
+    next: t_H27_112
+  - text: bilateral
+    code: bilateral
+    next: t_H27_113
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H27_119
+- id: q_H27_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H27_121
+  - text: left eye
+    code: left_eye
+    next: t_H27_122
+  - text: bilateral
+    code: bilateral
+    next: t_H27_123
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H27_129
+- id: q_H27_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H27_131
+  - text: left eye
+    code: left_eye
+    next: t_H27_132
+  - text: bilateral
+    code: bilateral
+    next: t_H27_133
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H27_139
+- id: q_H27_1
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Unspecified dislocation of lens
+    code: unspecified_dislocation_of_len
+    next: t_H27_10
+  - text: Subluxation of lens
+    code: subluxation_of_lens
+    next: q_H27_11
+  - text: Anterior dislocation of lens
+    code: anterior_dislocation_of_lens
+    next: q_H27_12
+  - text: Posterior dislocation of lens
+    code: posterior_dislocation_of_lens
+    next: q_H27_13
+- id: t_H27_00
+  type: terminal
+  code: H27.00
+  description: Aphakia, unspecified eye
+- id: t_H27_01
+  type: terminal
+  code: H27.01
+  description: Aphakia, right eye
+- id: t_H27_02
+  type: terminal
+  code: H27.02
+  description: Aphakia, left eye
+- id: t_H27_03
+  type: terminal
+  code: H27.03
+  description: Aphakia, bilateral
+- id: t_H27_10
+  type: terminal
+  code: H27.10
+  description: Unspecified dislocation of lens
+- id: t_H27_111
+  type: terminal
+  code: H27.111
+  description: Subluxation of lens, right eye
+- id: t_H27_112
+  type: terminal
+  code: H27.112
+  description: Subluxation of lens, left eye
+- id: t_H27_113
+  type: terminal
+  code: H27.113
+  description: Subluxation of lens, bilateral
+- id: t_H27_119
+  type: terminal
+  code: H27.119
+  description: Subluxation of lens, unspecified eye
+- id: t_H27_121
+  type: terminal
+  code: H27.121
+  description: Anterior dislocation of lens, right eye
+- id: t_H27_122
+  type: terminal
+  code: H27.122
+  description: Anterior dislocation of lens, left eye
+- id: t_H27_123
+  type: terminal
+  code: H27.123
+  description: Anterior dislocation of lens, bilateral
+- id: t_H27_129
+  type: terminal
+  code: H27.129
+  description: Anterior dislocation of lens, unspecified eye
+- id: t_H27_131
+  type: terminal
+  code: H27.131
+  description: Posterior dislocation of lens, right eye
+- id: t_H27_132
+  type: terminal
+  code: H27.132
+  description: Posterior dislocation of lens, left eye
+- id: t_H27_133
+  type: terminal
+  code: H27.133
+  description: Posterior dislocation of lens, bilateral
+- id: t_H27_139
+  type: terminal
+  code: H27.139
+  description: Posterior dislocation of lens, unspecified eye
+- id: t_H27_8
+  type: terminal
+  code: H27.8
+  description: Other specified disorders of lens
+- id: t_H27_9
+  type: terminal
+  code: H27.9
+  description: Unspecified disorder of lens

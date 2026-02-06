@@ -1,0 +1,316 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W94
+  title: Exposure to high and low air pressure and changes in air pressure
+  description: Guided coding for exposure to high and low air pressure and changes in air pressure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W94
+nodes:
+- id: q_W94
+  type: question
+  question: 'Select the specific type of exposure to high and low air pressure and changes in air pressure:'
+  answers:
+  - text: prolonged high air pressure
+    code: prolonged_high_air_pressure
+    next: q_W94_0
+  - text: prolonged low air pressure
+    code: prolonged_low_air_pressure
+    next: q_W94_1
+  - text: rapid changes in air pressure during ascent
+    code: rapid_changes_in_air_pressure_
+    next: q_W94_2
+  - text: rapid changes in air pressure during descent
+    code: rapid_changes_in_air_pressure__2
+    next: q_W94_3
+- id: q_W94_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W94_0XXS
+- id: q_W94_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_11XD
+  - text: sequela
+    code: sequela
+    next: t_W94_11XS
+- id: q_W94_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_12XD
+  - text: sequela
+    code: sequela
+    next: t_W94_12XS
+- id: q_W94_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: residence or prolonged visit at high altitude
+    code: residence_or_prolonged_visit_a
+    next: q_W94_11
+  - text: other prolonged low air pressure
+    code: other_prolonged_low_air_pressu
+    next: q_W94_12
+- id: q_W94_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_21XD
+  - text: sequela
+    code: sequela
+    next: t_W94_21XS
+- id: q_W94_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_22XD
+  - text: sequela
+    code: sequela
+    next: t_W94_22XS
+- id: q_W94_23
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_23XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_23XD
+  - text: sequela
+    code: sequela
+    next: t_W94_23XS
+- id: q_W94_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_29XD
+  - text: sequela
+    code: sequela
+    next: t_W94_29XS
+- id: q_W94_2
+  type: question
+  question: 'Select the specific type of exposure to rapid changes in air pressure during ascent:'
+  answers:
+  - text: reduction in atmospheric pressure while surfacing from deep-water diving
+    code: reduction_in_atmospheric_press
+    next: q_W94_21
+  - text: reduction in atmospheric pressure while surfacing from underground
+    code: reduction_in_atmospheric_press_2
+    next: q_W94_22
+  - text: sudden change in air pressure in aircraft during ascent
+    code: sudden_change_in_air_pressure_
+    next: q_W94_23
+  - text: other rapid changes in air pressure during ascent
+    code: other_rapid_changes_in_air_pre
+    next: q_W94_29
+- id: q_W94_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_31XD
+  - text: sequela
+    code: sequela
+    next: t_W94_31XS
+- id: q_W94_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_32XD
+  - text: sequela
+    code: sequela
+    next: t_W94_32XS
+- id: q_W94_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W94_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W94_39XD
+  - text: sequela
+    code: sequela
+    next: t_W94_39XS
+- id: q_W94_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: sudden change in air pressure in aircraft during descent
+    code: sudden_change_in_air_pressure_
+    next: q_W94_31
+  - text: high air pressure from rapid descent in water
+    code: high_air_pressure_from_rapid_d
+    next: q_W94_32
+  - text: other rapid changes in air pressure during descent
+    code: other_rapid_changes_in_air_pre
+    next: q_W94_39
+- id: t_W94_0XXA
+  type: terminal
+  code: W94.0XXA
+  description: Exposure to prolonged high air pressure, initial encounter
+- id: t_W94_0XXD
+  type: terminal
+  code: W94.0XXD
+  description: Exposure to prolonged high air pressure, subsequent encounter
+- id: t_W94_0XXS
+  type: terminal
+  code: W94.0XXS
+  description: Exposure to prolonged high air pressure, sequela
+- id: t_W94_11XA
+  type: terminal
+  code: W94.11XA
+  description: Exposure to residence or prolonged visit at high altitude, initial encounter
+- id: t_W94_11XD
+  type: terminal
+  code: W94.11XD
+  description: Exposure to residence or prolonged visit at high altitude, subsequent encounter
+- id: t_W94_11XS
+  type: terminal
+  code: W94.11XS
+  description: Exposure to residence or prolonged visit at high altitude, sequela
+- id: t_W94_12XA
+  type: terminal
+  code: W94.12XA
+  description: Exposure to other prolonged low air pressure, initial encounter
+- id: t_W94_12XD
+  type: terminal
+  code: W94.12XD
+  description: Exposure to other prolonged low air pressure, subsequent encounter
+- id: t_W94_12XS
+  type: terminal
+  code: W94.12XS
+  description: Exposure to other prolonged low air pressure, sequela
+- id: t_W94_21XA
+  type: terminal
+  code: W94.21XA
+  description: Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, initial encounter
+- id: t_W94_21XD
+  type: terminal
+  code: W94.21XD
+  description: Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, subsequent encounter
+- id: t_W94_21XS
+  type: terminal
+  code: W94.21XS
+  description: Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, sequela
+- id: t_W94_22XA
+  type: terminal
+  code: W94.22XA
+  description: Exposure to reduction in atmospheric pressure while surfacing from underground, initial encounter
+- id: t_W94_22XD
+  type: terminal
+  code: W94.22XD
+  description: Exposure to reduction in atmospheric pressure while surfacing from underground, subsequent encounter
+- id: t_W94_22XS
+  type: terminal
+  code: W94.22XS
+  description: Exposure to reduction in atmospheric pressure while surfacing from underground, sequela
+- id: t_W94_23XA
+  type: terminal
+  code: W94.23XA
+  description: Exposure to sudden change in air pressure in aircraft during ascent, initial encounter
+- id: t_W94_23XD
+  type: terminal
+  code: W94.23XD
+  description: Exposure to sudden change in air pressure in aircraft during ascent, subsequent encounter
+- id: t_W94_23XS
+  type: terminal
+  code: W94.23XS
+  description: Exposure to sudden change in air pressure in aircraft during ascent, sequela
+- id: t_W94_29XA
+  type: terminal
+  code: W94.29XA
+  description: Exposure to other rapid changes in air pressure during ascent, initial encounter
+- id: t_W94_29XD
+  type: terminal
+  code: W94.29XD
+  description: Exposure to other rapid changes in air pressure during ascent, subsequent encounter
+- id: t_W94_29XS
+  type: terminal
+  code: W94.29XS
+  description: Exposure to other rapid changes in air pressure during ascent, sequela
+- id: t_W94_31XA
+  type: terminal
+  code: W94.31XA
+  description: Exposure to sudden change in air pressure in aircraft during descent, initial encounter
+- id: t_W94_31XD
+  type: terminal
+  code: W94.31XD
+  description: Exposure to sudden change in air pressure in aircraft during descent, subsequent encounter
+- id: t_W94_31XS
+  type: terminal
+  code: W94.31XS
+  description: Exposure to sudden change in air pressure in aircraft during descent, sequela
+- id: t_W94_32XA
+  type: terminal
+  code: W94.32XA
+  description: Exposure to high air pressure from rapid descent in water, initial encounter
+- id: t_W94_32XD
+  type: terminal
+  code: W94.32XD
+  description: Exposure to high air pressure from rapid descent in water, subsequent encounter
+- id: t_W94_32XS
+  type: terminal
+  code: W94.32XS
+  description: Exposure to high air pressure from rapid descent in water, sequela
+- id: t_W94_39XA
+  type: terminal
+  code: W94.39XA
+  description: Exposure to other rapid changes in air pressure during descent, initial encounter
+- id: t_W94_39XD
+  type: terminal
+  code: W94.39XD
+  description: Exposure to other rapid changes in air pressure during descent, subsequent encounter
+- id: t_W94_39XS
+  type: terminal
+  code: W94.39XS
+  description: Exposure to other rapid changes in air pressure during descent, sequela

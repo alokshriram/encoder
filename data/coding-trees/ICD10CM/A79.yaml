@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A79
+  title: Other rickettsioses
+  description: Guided coding for other rickettsioses
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A79
+nodes:
+- id: q_A79
+  type: question
+  question: 'Select the specific type of other rickettsioses:'
+  answers:
+  - text: Trench fever
+    code: trench_fever
+    next: t_A79_0
+  - text: Rickettsialpox due to Rickettsia akari
+    code: rickettsialpox_due_to_ricketts
+    next: t_A79_1
+  - text: specified rickettsioses
+    code: specified_rickettsioses
+    next: q_A79_8
+  - text: Rickettsiosis, unspecified
+    code: rickettsiosis_unspecified
+    next: t_A79_9
+- id: q_A79_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rickettsiosis due to Ehrlichia sennetsu
+    code: rickettsiosis_due_to_ehrlichia
+    next: t_A79_81
+  - text: Anaplasmosis [A. phagocytophilum]
+    code: anaplasmosis_a_phagocytophilum
+    next: t_A79_82
+  - text: Other specified rickettsioses
+    code: other_specified_rickettsioses
+    next: t_A79_89
+- id: t_A79_0
+  type: terminal
+  code: A79.0
+  description: Trench fever
+- id: t_A79_1
+  type: terminal
+  code: A79.1
+  description: Rickettsialpox due to Rickettsia akari
+- id: t_A79_81
+  type: terminal
+  code: A79.81
+  description: Rickettsiosis due to Ehrlichia sennetsu
+- id: t_A79_82
+  type: terminal
+  code: A79.82
+  description: Anaplasmosis [A. phagocytophilum]
+- id: t_A79_89
+  type: terminal
+  code: A79.89
+  description: Other specified rickettsioses
+- id: t_A79_9
+  type: terminal
+  code: A79.9
+  description: Rickettsiosis, unspecified

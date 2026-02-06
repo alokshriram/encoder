@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P76
+  title: Other intestinal obstruction of newborn
+  description: Guided coding for other intestinal obstruction of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P76
+nodes:
+- id: q_P76
+  type: question
+  question: 'Select the specific type of other intestinal obstruction of newborn:'
+  answers:
+  - text: Meconium plug syndrome
+    code: meconium_plug_syndrome
+    next: t_P76_0
+  - text: Transitory ileus of newborn
+    code: transitory_ileus_of_newborn
+    next: t_P76_1
+  - text: Intestinal obstruction due to inspissated milk
+    code: intestinal_obstruction_due_to_
+    next: t_P76_2
+  - text: specified intestinal obstruction of newborn
+    code: specified_intestinal_obstructi
+    next: t_P76_8
+  - text: Intestinal obstruction of newborn, unspecified
+    code: intestinal_obstruction_of_newb
+    next: t_P76_9
+- id: t_P76_0
+  type: terminal
+  code: P76.0
+  description: Meconium plug syndrome
+- id: t_P76_1
+  type: terminal
+  code: P76.1
+  description: Transitory ileus of newborn
+- id: t_P76_2
+  type: terminal
+  code: P76.2
+  description: Intestinal obstruction due to inspissated milk
+- id: t_P76_8
+  type: terminal
+  code: P76.8
+  description: Other specified intestinal obstruction of newborn
+- id: t_P76_9
+  type: terminal
+  code: P76.9
+  description: Intestinal obstruction of newborn, unspecified

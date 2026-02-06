@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K09
+  title: Cysts of oral region, not elsewhere classified
+  description: Guided coding for cysts of oral region, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K09
+nodes:
+- id: q_K09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Developmental odontogenic cysts
+    code: developmental_odontogenic_cyst
+    next: t_K09_0
+  - text: Developmental (nonodontogenic) cysts of oral region
+    code: developmental_nonodontogenic_c
+    next: t_K09_1
+  - text: Other cysts of oral region, not elsewhere classified
+    code: other_cysts_of_oral_region_not
+    next: t_K09_8
+  - text: Cyst of oral region, unspecified
+    code: cyst_of_oral_region_unspecifie
+    next: t_K09_9
+- id: t_K09_0
+  type: terminal
+  code: K09.0
+  description: Developmental odontogenic cysts
+- id: t_K09_1
+  type: terminal
+  code: K09.1
+  description: Developmental (nonodontogenic) cysts of oral region
+- id: t_K09_8
+  type: terminal
+  code: K09.8
+  description: Other cysts of oral region, not elsewhere classified
+- id: t_K09_9
+  type: terminal
+  code: K09.9
+  description: Cyst of oral region, unspecified

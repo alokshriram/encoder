@@ -1,0 +1,357 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H95
+  title: Intraoperative and postprocedural complications and disorders of ear and mastoid process, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of ear and mastoid process,
+    not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H95
+nodes:
+- id: q_H95
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of ear and mastoid
+    process, not elsewhere classified:'
+  answers:
+  - text: Recurrent cholesteatoma of postmastoidectomy cavity
+    code: recurrent_cholesteatoma_of_pos
+    next: q_H95_0
+  - text: Other disorders of ear and mastoid process following mastoidectomy
+    code: other_disorders_of_ear_and_mas
+    next: q_H95_1
+  - text: hemorrhage and hematoma of ear and mastoid process complicating a procedure
+    code: hemorrhage_and_hematoma_of_ear
+    next: q_H95_2
+  - text: Accidental puncture and laceration of ear and mastoid process during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_H95_3
+  - text: Postprocedural hemorrhage of ear and mastoid process following a procedure
+    code: postprocedural_hemorrhage_of_e
+    next: q_H95_4
+  - text: Postprocedural hematoma and seroma of ear and mastoid process following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_H95_5
+  - text: Other intraoperative and postprocedural complications and disorders of the ear and mastoid process, not elsewhere
+      classified
+    code: other_intraoperative_and_postp
+    next: q_H95_8
+- id: q_H95_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H95_00
+  - text: right ear
+    code: right_ear
+    next: t_H95_01
+  - text: left ear
+    code: left_ear
+    next: t_H95_02
+  - text: bilateral ears
+    code: bilateral_ears
+    next: t_H95_03
+- id: q_H95_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H95_111
+  - text: left ear
+    code: left_ear
+    next: t_H95_112
+  - text: bilateral ears
+    code: bilateral_ears
+    next: t_H95_113
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H95_119
+- id: q_H95_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H95_121
+  - text: left ear
+    code: left_ear
+    next: t_H95_122
+  - text: bilateral ears
+    code: bilateral_ears
+    next: t_H95_123
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H95_129
+- id: q_H95_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H95_131
+  - text: left ear
+    code: left_ear
+    next: t_H95_132
+  - text: bilateral ears
+    code: bilateral_ears
+    next: t_H95_133
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H95_139
+- id: q_H95_19
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H95_191
+  - text: left ear
+    code: left_ear
+    next: t_H95_192
+  - text: bilateral ears
+    code: bilateral_ears
+    next: t_H95_193
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H95_199
+- id: q_H95_1
+  type: question
+  question: 'Select the specific type of other disorders of ear and mastoid process following mastoidectomy:'
+  answers:
+  - text: Chronic inflammation of postmastoidectomy cavity
+    code: chronic_inflammation_of_postma
+    next: q_H95_11
+  - text: Granulation of postmastoidectomy cavity
+    code: granulation_of_postmastoidecto
+    next: q_H95_12
+  - text: Mucosal cyst of postmastoidectomy cavity
+    code: mucosal_cyst_of_postmastoidect
+    next: q_H95_13
+  - text: following mastoidectomy
+    code: following_mastoidectomy
+    next: q_H95_19
+- id: q_H95_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on the ear and mastoid process
+    code: on_the_ear_and_mastoid_process
+    next: t_H95_21
+  - text: other procedure
+    code: other_procedure
+    next: t_H95_22
+- id: q_H95_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: the ear and mastoid process during a procedure on the ear and mastoid process
+    code: the_ear_and_mastoid_process_du
+    next: t_H95_31
+  - text: the ear and mastoid process during other procedure
+    code: the_ear_and_mastoid_process_du_2
+    next: t_H95_32
+- id: q_H95_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on the ear and mastoid process
+    code: on_the_ear_and_mastoid_process
+    next: t_H95_41
+  - text: other procedure
+    code: other_procedure
+    next: t_H95_42
+- id: q_H95_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of ear and mastoid process following a procedure on the ear and mastoid process
+    code: of_ear_and_mastoid_process_fol
+    next: t_H95_51
+  - text: of ear and mastoid process following other procedure
+    code: of_ear_and_mastoid_process_fol_2
+    next: t_H95_52
+  - text: seroma of ear and mastoid process following a procedure on the ear and mastoid process
+    code: seroma_of_ear_and_mastoid_proc
+    next: t_H95_53
+  - text: seroma of ear and mastoid process following other procedure
+    code: seroma_of_ear_and_mastoid_proc_2
+    next: t_H95_54
+- id: q_H95_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear canal
+    code: right_external_ear_canal
+    next: t_H95_811
+  - text: left external ear canal
+    code: left_external_ear_canal
+    next: t_H95_812
+  - text: bilateral
+    code: bilateral
+    next: t_H95_813
+  - text: unspecified external ear canal
+    code: unspecified_external_ear_canal
+    next: t_H95_819
+- id: q_H95_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of the ear and
+    mastoid process, not elsewhere classified:'
+  answers:
+  - text: Postprocedural stenosis of external ear canal
+    code: postprocedural_stenosis_of_ext
+    next: q_H95_81
+  - text: complications and disorders of the ear and mastoid process, not elsewhere classified
+    code: complications_and_disorders_of
+    next: t_H95_88
+  - text: postprocedural complications and disorders of the ear and mastoid process, not elsewhere classified
+    code: postprocedural_complications_a
+    next: t_H95_89
+- id: t_H95_00
+  type: terminal
+  code: H95.00
+  description: Recurrent cholesteatoma of postmastoidectomy cavity, unspecified ear
+- id: t_H95_01
+  type: terminal
+  code: H95.01
+  description: Recurrent cholesteatoma of postmastoidectomy cavity, right ear
+- id: t_H95_02
+  type: terminal
+  code: H95.02
+  description: Recurrent cholesteatoma of postmastoidectomy cavity, left ear
+- id: t_H95_03
+  type: terminal
+  code: H95.03
+  description: Recurrent cholesteatoma of postmastoidectomy cavity, bilateral ears
+- id: t_H95_111
+  type: terminal
+  code: H95.111
+  description: Chronic inflammation of postmastoidectomy cavity, right ear
+- id: t_H95_112
+  type: terminal
+  code: H95.112
+  description: Chronic inflammation of postmastoidectomy cavity, left ear
+- id: t_H95_113
+  type: terminal
+  code: H95.113
+  description: Chronic inflammation of postmastoidectomy cavity, bilateral ears
+- id: t_H95_119
+  type: terminal
+  code: H95.119
+  description: Chronic inflammation of postmastoidectomy cavity, unspecified ear
+- id: t_H95_121
+  type: terminal
+  code: H95.121
+  description: Granulation of postmastoidectomy cavity, right ear
+- id: t_H95_122
+  type: terminal
+  code: H95.122
+  description: Granulation of postmastoidectomy cavity, left ear
+- id: t_H95_123
+  type: terminal
+  code: H95.123
+  description: Granulation of postmastoidectomy cavity, bilateral ears
+- id: t_H95_129
+  type: terminal
+  code: H95.129
+  description: Granulation of postmastoidectomy cavity, unspecified ear
+- id: t_H95_131
+  type: terminal
+  code: H95.131
+  description: Mucosal cyst of postmastoidectomy cavity, right ear
+- id: t_H95_132
+  type: terminal
+  code: H95.132
+  description: Mucosal cyst of postmastoidectomy cavity, left ear
+- id: t_H95_133
+  type: terminal
+  code: H95.133
+  description: Mucosal cyst of postmastoidectomy cavity, bilateral ears
+- id: t_H95_139
+  type: terminal
+  code: H95.139
+  description: Mucosal cyst of postmastoidectomy cavity, unspecified ear
+- id: t_H95_191
+  type: terminal
+  code: H95.191
+  description: Other disorders following mastoidectomy, right ear
+- id: t_H95_192
+  type: terminal
+  code: H95.192
+  description: Other disorders following mastoidectomy, left ear
+- id: t_H95_193
+  type: terminal
+  code: H95.193
+  description: Other disorders following mastoidectomy, bilateral ears
+- id: t_H95_199
+  type: terminal
+  code: H95.199
+  description: Other disorders following mastoidectomy, unspecified ear
+- id: t_H95_21
+  type: terminal
+  code: H95.21
+  description: Intraoperative hemorrhage and hematoma of ear and mastoid process complicating a procedure on the ear and mastoid
+    process
+- id: t_H95_22
+  type: terminal
+  code: H95.22
+  description: Intraoperative hemorrhage and hematoma of ear and mastoid process complicating other procedure
+- id: t_H95_31
+  type: terminal
+  code: H95.31
+  description: Accidental puncture and laceration of the ear and mastoid process during a procedure on the ear and mastoid
+    process
+- id: t_H95_32
+  type: terminal
+  code: H95.32
+  description: Accidental puncture and laceration of the ear and mastoid process during other procedure
+- id: t_H95_41
+  type: terminal
+  code: H95.41
+  description: Postprocedural hemorrhage of ear and mastoid process following a procedure on the ear and mastoid process
+- id: t_H95_42
+  type: terminal
+  code: H95.42
+  description: Postprocedural hemorrhage of ear and mastoid process following other procedure
+- id: t_H95_51
+  type: terminal
+  code: H95.51
+  description: Postprocedural hematoma of ear and mastoid process following a procedure on the ear and mastoid process
+- id: t_H95_52
+  type: terminal
+  code: H95.52
+  description: Postprocedural hematoma of ear and mastoid process following other procedure
+- id: t_H95_53
+  type: terminal
+  code: H95.53
+  description: Postprocedural seroma of ear and mastoid process following a procedure on the ear and mastoid process
+- id: t_H95_54
+  type: terminal
+  code: H95.54
+  description: Postprocedural seroma of ear and mastoid process following other procedure
+- id: t_H95_811
+  type: terminal
+  code: H95.811
+  description: Postprocedural stenosis of right external ear canal
+- id: t_H95_812
+  type: terminal
+  code: H95.812
+  description: Postprocedural stenosis of left external ear canal
+- id: t_H95_813
+  type: terminal
+  code: H95.813
+  description: Postprocedural stenosis of external ear canal, bilateral
+- id: t_H95_819
+  type: terminal
+  code: H95.819
+  description: Postprocedural stenosis of unspecified external ear canal
+- id: t_H95_88
+  type: terminal
+  code: H95.88
+  description: Other intraoperative complications and disorders of the ear and mastoid process, not elsewhere classified
+- id: t_H95_89
+  type: terminal
+  code: H95.89
+  description: Other postprocedural complications and disorders of the ear and mastoid process, not elsewhere classified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P08
+  title: Disorders of newborn related to long gestation and high birth weight
+  description: Guided coding for disorders of newborn related to long gestation and high birth weight
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P08
+nodes:
+- id: q_P08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Exceptionally large newborn baby
+    code: exceptionally_large_newborn_ba
+    next: t_P08_0
+  - text: Other heavy for gestational age newborn
+    code: other_heavy_for_gestational_ag
+    next: t_P08_1
+  - text: Late newborn, not heavy for gestational age
+    code: late_newborn_not_heavy_for_ges
+    next: q_P08_2
+- id: q_P08_2
+  type: question
+  question: 'Select the specific type of late newborn, not heavy for gestational age:'
+  answers:
+  - text: Post-term newborn
+    code: post_term_newborn
+    next: t_P08_21
+  - text: Prolonged gestation of newborn
+    code: prolonged_gestation_of_newborn
+    next: t_P08_22
+- id: t_P08_0
+  type: terminal
+  code: P08.0
+  description: Exceptionally large newborn baby
+- id: t_P08_1
+  type: terminal
+  code: P08.1
+  description: Other heavy for gestational age newborn
+- id: t_P08_21
+  type: terminal
+  code: P08.21
+  description: Post-term newborn
+- id: t_P08_22
+  type: terminal
+  code: P08.22
+  description: Prolonged gestation of newborn

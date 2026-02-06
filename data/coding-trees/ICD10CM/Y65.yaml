@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y65
+  title: Other misadventures during surgical and medical care
+  description: Guided coding for other misadventures during surgical and medical care
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y65
+nodes:
+- id: q_Y65
+  type: question
+  question: 'Select the specific type of other misadventures during surgical and medical care:'
+  answers:
+  - text: Mismatched blood in transfusion
+    code: mismatched_blood_in_transfusio
+    next: t_Y65_0
+  - text: Wrong fluid used in infusion
+    code: wrong_fluid_used_in_infusion
+    next: t_Y65_1
+  - text: Failure in suture or ligature during surgical operation
+    code: failure_in_suture_or_ligature_
+    next: t_Y65_2
+  - text: Endotracheal tube wrongly placed during anesthetic procedure
+    code: endotracheal_tube_wrongly_plac
+    next: t_Y65_3
+  - text: Failure to introduce or to remove other tube or instrument
+    code: failure_to_introduce_or_to_rem
+    next: t_Y65_4
+  - text: Performance of wrong procedure (operation)
+    code: performance_of_wrong_procedure
+    next: q_Y65_5
+  - text: specified misadventures during surgical and medical care
+    code: specified_misadventures_during
+    next: t_Y65_8
+- id: q_Y65_5
+  type: question
+  question: 'Select the specific type of performance of wrong procedure (operation):'
+  answers:
+  - text: on correct patient
+    code: on_correct_patient
+    next: t_Y65_51
+  - text: procedure (operation) on patient not scheduled for surgery
+    code: procedure_operation_on_patient
+    next: t_Y65_52
+  - text: correct procedure (operation) on wrong side or body part
+    code: correct_procedure_operation_on
+    next: t_Y65_53
+- id: t_Y65_0
+  type: terminal
+  code: Y65.0
+  description: Mismatched blood in transfusion
+- id: t_Y65_1
+  type: terminal
+  code: Y65.1
+  description: Wrong fluid used in infusion
+- id: t_Y65_2
+  type: terminal
+  code: Y65.2
+  description: Failure in suture or ligature during surgical operation
+- id: t_Y65_3
+  type: terminal
+  code: Y65.3
+  description: Endotracheal tube wrongly placed during anesthetic procedure
+- id: t_Y65_4
+  type: terminal
+  code: Y65.4
+  description: Failure to introduce or to remove other tube or instrument
+- id: t_Y65_51
+  type: terminal
+  code: Y65.51
+  description: Performance of wrong procedure (operation) on correct patient
+- id: t_Y65_52
+  type: terminal
+  code: Y65.52
+  description: Performance of procedure (operation) on patient not scheduled for surgery
+- id: t_Y65_53
+  type: terminal
+  code: Y65.53
+  description: Performance of correct procedure (operation) on wrong side or body part
+- id: t_Y65_8
+  type: terminal
+  code: Y65.8
+  description: Other specified misadventures during surgical and medical care

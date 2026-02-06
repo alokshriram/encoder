@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A28
+  title: Other zoonotic bacterial diseases, not elsewhere classified
+  description: Guided coding for other zoonotic bacterial diseases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A28
+nodes:
+- id: q_A28
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: Pasteurellosis
+    code: pasteurellosis
+    next: t_A28_0
+  - text: Cat-scratch disease
+    code: cat_scratch_disease
+    next: t_A28_1
+  - text: Extraintestinal yersiniosis
+    code: extraintestinal_yersiniosis
+    next: t_A28_2
+  - text: specified zoonotic bacterial diseases, not elsewhere classified
+    code: specified_zoonotic_bacterial_d
+    next: t_A28_8
+  - text: Zoonotic bacterial disease, unspecified
+    code: zoonotic_bacterial_disease_uns
+    next: t_A28_9
+- id: t_A28_0
+  type: terminal
+  code: A28.0
+  description: Pasteurellosis
+- id: t_A28_1
+  type: terminal
+  code: A28.1
+  description: Cat-scratch disease
+- id: t_A28_2
+  type: terminal
+  code: A28.2
+  description: Extraintestinal yersiniosis
+- id: t_A28_8
+  type: terminal
+  code: A28.8
+  description: Other specified zoonotic bacterial diseases, not elsewhere classified
+- id: t_A28_9
+  type: terminal
+  code: A28.9
+  description: Zoonotic bacterial disease, unspecified

@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q87
+  title: Other specified congenital malformation syndromes affecting multiple systems
+  description: Guided coding for other specified congenital malformation syndromes affecting multiple systems
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q87
+nodes:
+- id: q_Q87
+  type: question
+  question: 'Select the specific type of other specified congenital malformation syndromes affecting multiple systems:'
+  answers:
+  - text: Congenital malformation syndromes predominantly affecting facial appearance
+    code: congenital_malformation_syndro
+    next: t_Q87_0
+  - text: Congenital malformation syndromes predominantly associated with short stature
+    code: congenital_malformation_syndro_2
+    next: q_Q87_1
+  - text: Congenital malformation syndromes predominantly involving limbs
+    code: congenital_malformation_syndro_3
+    next: t_Q87_2
+  - text: Congenital malformation syndromes involving early overgrowth
+    code: congenital_malformation_syndro_4
+    next: t_Q87_3
+  - text: Marfan syndrome
+    code: marfan_syndrome
+    next: q_Q87_4
+  - text: congenital malformation syndromes with other skeletal changes
+    code: congenital_malformation_syndro_5
+    next: t_Q87_5
+  - text: syndromes, not elsewhere classified
+    code: syndromes_not_elsewhere_classi
+    next: q_Q87_8
+- id: q_Q87_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Prader-Willi syndrome
+    code: prader_willi_syndrome
+    next: t_Q87_11
+  - text: Other congenital malformation syndromes predominantly associated with short stature
+    code: other_congenital_malformation_
+    next: t_Q87_19
+- id: q_Q87_41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: aortic dilation
+    code: aortic_dilation
+    next: t_Q87_410
+  - text: other cardiovascular manifestations
+    code: other_cardiovascular_manifesta
+    next: t_Q87_418
+- id: q_Q87_4
+  type: question
+  question: 'Select the specific type of marfan syndrome:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q87_40
+  - text: with cardiovascular manifestations
+    code: with_cardiovascular_manifestat
+    next: q_Q87_41
+  - text: with ocular manifestations
+    code: with_ocular_manifestations
+    next: t_Q87_42
+  - text: with skeletal manifestation
+    code: with_skeletal_manifestation
+    next: t_Q87_43
+- id: q_Q87_8
+  type: question
+  question: 'Select the specific type of other specified congenital malformation syndromes, not elsewhere classified:'
+  answers:
+  - text: Alport syndrome
+    code: alport_syndrome
+    next: t_Q87_81
+  - text: Arterial tortuosity syndrome
+    code: arterial_tortuosity_syndrome
+    next: t_Q87_82
+  - text: Bardet-Biedl syndrome
+    code: bardet_biedl_syndrome
+    next: t_Q87_83
+  - text: Laurence-Moon syndrome
+    code: laurence_moon_syndrome
+    next: t_Q87_84
+  - text: MED13L syndrome
+    code: med13l_syndrome
+    next: t_Q87_85
+  - text: Kleefstra syndrome
+    code: kleefstra_syndrome
+    next: t_Q87_86
+  - text: Hao-Fountain Syndrome
+    code: hao_fountain_syndrome
+    next: t_Q87_87
+  - text: CTNNB1 syndrome
+    code: ctnnb1_syndrome
+    next: t_Q87_88
+  - text: Other specified congenital malformation syndromes, not elsewhere classified
+    code: other_specified_congenital_mal
+    next: t_Q87_89
+- id: t_Q87_0
+  type: terminal
+  code: Q87.0
+  description: Congenital malformation syndromes predominantly affecting facial appearance
+- id: t_Q87_11
+  type: terminal
+  code: Q87.11
+  description: Prader-Willi syndrome
+- id: t_Q87_19
+  type: terminal
+  code: Q87.19
+  description: Other congenital malformation syndromes predominantly associated with short stature
+- id: t_Q87_2
+  type: terminal
+  code: Q87.2
+  description: Congenital malformation syndromes predominantly involving limbs
+- id: t_Q87_3
+  type: terminal
+  code: Q87.3
+  description: Congenital malformation syndromes involving early overgrowth
+- id: t_Q87_40
+  type: terminal
+  code: Q87.40
+  description: Marfan syndrome, unspecified
+- id: t_Q87_410
+  type: terminal
+  code: Q87.410
+  description: Marfan syndrome with aortic dilation
+- id: t_Q87_418
+  type: terminal
+  code: Q87.418
+  description: Marfan syndrome with other cardiovascular manifestations
+- id: t_Q87_42
+  type: terminal
+  code: Q87.42
+  description: Marfan syndrome with ocular manifestations
+- id: t_Q87_43
+  type: terminal
+  code: Q87.43
+  description: Marfan syndrome with skeletal manifestation
+- id: t_Q87_5
+  type: terminal
+  code: Q87.5
+  description: Other congenital malformation syndromes with other skeletal changes
+- id: t_Q87_81
+  type: terminal
+  code: Q87.81
+  description: Alport syndrome
+- id: t_Q87_82
+  type: terminal
+  code: Q87.82
+  description: Arterial tortuosity syndrome
+- id: t_Q87_83
+  type: terminal
+  code: Q87.83
+  description: Bardet-Biedl syndrome
+- id: t_Q87_84
+  type: terminal
+  code: Q87.84
+  description: Laurence-Moon syndrome
+- id: t_Q87_85
+  type: terminal
+  code: Q87.85
+  description: MED13L syndrome
+- id: t_Q87_86
+  type: terminal
+  code: Q87.86
+  description: Kleefstra syndrome
+- id: t_Q87_87
+  type: terminal
+  code: Q87.87
+  description: Hao-Fountain Syndrome
+- id: t_Q87_88
+  type: terminal
+  code: Q87.88
+  description: CTNNB1 syndrome
+- id: t_Q87_89
+  type: terminal
+  code: Q87.89
+  description: Other specified congenital malformation syndromes, not elsewhere classified

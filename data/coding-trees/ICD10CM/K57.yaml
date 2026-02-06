@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K57
+  title: Diverticular disease of intestine
+  description: Guided coding for diverticular disease of intestine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K57
+nodes:
+- id: q_K57
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Diverticulitis of small intestine with perforation and abscess
+    code: diverticulitis_of_small_intest
+    next: q_K57_0
+  - text: small intestine without perforation or abscess
+    code: small_intestine_without_perfor
+    next: q_K57_1
+  - text: Diverticulitis of large intestine with perforation and abscess
+    code: diverticulitis_of_large_intest
+    next: q_K57_2
+  - text: large intestine without perforation or abscess
+    code: large_intestine_without_perfor
+    next: q_K57_3
+  - text: Diverticulitis of both small and large intestine with perforation and abscess
+    code: diverticulitis_of_both_small_a
+    next: q_K57_4
+  - text: both small and large intestine without perforation or abscess
+    code: both_small_and_large_intestine
+    next: q_K57_5
+  - text: Diverticulitis of intestine, part unspecified, with perforation and abscess
+    code: diverticulitis_of_intestine_pa
+    next: q_K57_8
+  - text: part unspecified, without perforation or abscess
+    code: part_unspecified_without_perfo
+    next: q_K57_9
+- id: q_K57_0
+  type: question
+  question: 'Select the specific type of diverticulitis of small intestine with perforation and abscess:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K57_00
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K57_01
+- id: q_K57_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Diverticulosis of small intestine without perforation or abscess without bleeding
+    code: diverticulosis_of_small_intest
+    next: t_K57_10
+  - text: Diverticulosis of small intestine without perforation or abscess with bleeding
+    code: diverticulosis_of_small_intest_2
+    next: t_K57_11
+  - text: Diverticulitis of small intestine without perforation or abscess without bleeding
+    code: diverticulitis_of_small_intest
+    next: t_K57_12
+  - text: Diverticulitis of small intestine without perforation or abscess with bleeding
+    code: diverticulitis_of_small_intest_2
+    next: t_K57_13
+- id: q_K57_2
+  type: question
+  question: 'Select the specific type of diverticulitis of large intestine with perforation and abscess:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K57_20
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K57_21
+- id: q_K57_3
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Diverticulosis of large intestine without perforation or abscess without bleeding
+    code: diverticulosis_of_large_intest
+    next: t_K57_30
+  - text: Diverticulosis of large intestine without perforation or abscess with bleeding
+    code: diverticulosis_of_large_intest_2
+    next: t_K57_31
+  - text: Diverticulitis of large intestine without perforation or abscess without bleeding
+    code: diverticulitis_of_large_intest
+    next: t_K57_32
+  - text: Diverticulitis of large intestine without perforation or abscess with bleeding
+    code: diverticulitis_of_large_intest_2
+    next: t_K57_33
+- id: q_K57_4
+  type: question
+  question: 'Select the specific type of diverticulitis of both small and large intestine with perforation and abscess:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K57_40
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K57_41
+- id: q_K57_5
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Diverticulosis of both small and large intestine without perforation or abscess without bleeding
+    code: diverticulosis_of_both_small_a
+    next: t_K57_50
+  - text: Diverticulosis of both small and large intestine without perforation or abscess with bleeding
+    code: diverticulosis_of_both_small_a_2
+    next: t_K57_51
+  - text: Diverticulitis of both small and large intestine without perforation or abscess without bleeding
+    code: diverticulitis_of_both_small_a
+    next: t_K57_52
+  - text: Diverticulitis of both small and large intestine without perforation or abscess with bleeding
+    code: diverticulitis_of_both_small_a_2
+    next: t_K57_53
+- id: q_K57_8
+  type: question
+  question: 'Select the specific type of diverticulitis of intestine, part unspecified, with perforation and abscess:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K57_80
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K57_81
+- id: q_K57_9
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Diverticulosis of intestine, part unspecified, without perforation or abscess without bleeding
+    code: diverticulosis_of_intestine_pa
+    next: t_K57_90
+  - text: Diverticulosis of intestine, part unspecified, without perforation or abscess with bleeding
+    code: diverticulosis_of_intestine_pa_2
+    next: t_K57_91
+  - text: Diverticulitis of intestine, part unspecified, without perforation or abscess without bleeding
+    code: diverticulitis_of_intestine_pa
+    next: t_K57_92
+  - text: Diverticulitis of intestine, part unspecified, without perforation or abscess with bleeding
+    code: diverticulitis_of_intestine_pa_2
+    next: t_K57_93
+- id: t_K57_00
+  type: terminal
+  code: K57.00
+  description: Diverticulitis of small intestine with perforation and abscess without bleeding
+- id: t_K57_01
+  type: terminal
+  code: K57.01
+  description: Diverticulitis of small intestine with perforation and abscess with bleeding
+- id: t_K57_10
+  type: terminal
+  code: K57.10
+  description: Diverticulosis of small intestine without perforation or abscess without bleeding
+- id: t_K57_11
+  type: terminal
+  code: K57.11
+  description: Diverticulosis of small intestine without perforation or abscess with bleeding
+- id: t_K57_12
+  type: terminal
+  code: K57.12
+  description: Diverticulitis of small intestine without perforation or abscess without bleeding
+- id: t_K57_13
+  type: terminal
+  code: K57.13
+  description: Diverticulitis of small intestine without perforation or abscess with bleeding
+- id: t_K57_20
+  type: terminal
+  code: K57.20
+  description: Diverticulitis of large intestine with perforation and abscess without bleeding
+- id: t_K57_21
+  type: terminal
+  code: K57.21
+  description: Diverticulitis of large intestine with perforation and abscess with bleeding
+- id: t_K57_30
+  type: terminal
+  code: K57.30
+  description: Diverticulosis of large intestine without perforation or abscess without bleeding
+- id: t_K57_31
+  type: terminal
+  code: K57.31
+  description: Diverticulosis of large intestine without perforation or abscess with bleeding
+- id: t_K57_32
+  type: terminal
+  code: K57.32
+  description: Diverticulitis of large intestine without perforation or abscess without bleeding
+- id: t_K57_33
+  type: terminal
+  code: K57.33
+  description: Diverticulitis of large intestine without perforation or abscess with bleeding
+- id: t_K57_40
+  type: terminal
+  code: K57.40
+  description: Diverticulitis of both small and large intestine with perforation and abscess without bleeding
+- id: t_K57_41
+  type: terminal
+  code: K57.41
+  description: Diverticulitis of both small and large intestine with perforation and abscess with bleeding
+- id: t_K57_50
+  type: terminal
+  code: K57.50
+  description: Diverticulosis of both small and large intestine without perforation or abscess without bleeding
+- id: t_K57_51
+  type: terminal
+  code: K57.51
+  description: Diverticulosis of both small and large intestine without perforation or abscess with bleeding
+- id: t_K57_52
+  type: terminal
+  code: K57.52
+  description: Diverticulitis of both small and large intestine without perforation or abscess without bleeding
+- id: t_K57_53
+  type: terminal
+  code: K57.53
+  description: Diverticulitis of both small and large intestine without perforation or abscess with bleeding
+- id: t_K57_80
+  type: terminal
+  code: K57.80
+  description: Diverticulitis of intestine, part unspecified, with perforation and abscess without bleeding
+- id: t_K57_81
+  type: terminal
+  code: K57.81
+  description: Diverticulitis of intestine, part unspecified, with perforation and abscess with bleeding
+- id: t_K57_90
+  type: terminal
+  code: K57.90
+  description: Diverticulosis of intestine, part unspecified, without perforation or abscess without bleeding
+- id: t_K57_91
+  type: terminal
+  code: K57.91
+  description: Diverticulosis of intestine, part unspecified, without perforation or abscess with bleeding
+- id: t_K57_92
+  type: terminal
+  code: K57.92
+  description: Diverticulitis of intestine, part unspecified, without perforation or abscess without bleeding
+- id: t_K57_93
+  type: terminal
+  code: K57.93
+  description: Diverticulitis of intestine, part unspecified, without perforation or abscess with bleeding

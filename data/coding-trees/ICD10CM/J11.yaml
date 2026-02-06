@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J11
+  title: Influenza due to unidentified influenza virus
+  description: Guided coding for influenza due to unidentified influenza virus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J11
+nodes:
+- id: q_J11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with pneumonia
+    code: with_pneumonia
+    next: q_J11_0
+  - text: with other respiratory manifestations
+    code: with_other_respiratory_manifes
+    next: t_J11_1
+  - text: with gastrointestinal manifestations
+    code: with_gastrointestinal_manifest
+    next: t_J11_2
+  - text: with other manifestations
+    code: with_other_manifestations
+    next: q_J11_8
+- id: q_J11_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified type of pneumonia
+    code: unspecified_type_of_pneumonia
+    next: t_J11_00
+  - text: specified pneumonia
+    code: specified_pneumonia
+    next: t_J11_08
+- id: q_J11_8
+  type: question
+  question: 'Select the specific type of influenza due to unidentified influenza virus with other manifestations:'
+  answers:
+  - text: encephalopathy
+    code: encephalopathy
+    next: t_J11_81
+  - text: myocarditis
+    code: myocarditis
+    next: t_J11_82
+  - text: otitis media
+    code: otitis_media
+    next: t_J11_83
+  - text: Influenza due to unidentified influenza virus with other manifestations
+    code: influenza_due_to_unidentified_
+    next: t_J11_89
+- id: t_J11_00
+  type: terminal
+  code: J11.00
+  description: Influenza due to unidentified influenza virus with unspecified type of pneumonia
+- id: t_J11_08
+  type: terminal
+  code: J11.08
+  description: Influenza due to unidentified influenza virus with specified pneumonia
+- id: t_J11_1
+  type: terminal
+  code: J11.1
+  description: Influenza due to unidentified influenza virus with other respiratory manifestations
+- id: t_J11_2
+  type: terminal
+  code: J11.2
+  description: Influenza due to unidentified influenza virus with gastrointestinal manifestations
+- id: t_J11_81
+  type: terminal
+  code: J11.81
+  description: Influenza due to unidentified influenza virus with encephalopathy
+- id: t_J11_82
+  type: terminal
+  code: J11.82
+  description: Influenza due to unidentified influenza virus with myocarditis
+- id: t_J11_83
+  type: terminal
+  code: J11.83
+  description: Influenza due to unidentified influenza virus with otitis media
+- id: t_J11_89
+  type: terminal
+  code: J11.89
+  description: Influenza due to unidentified influenza virus with other manifestations

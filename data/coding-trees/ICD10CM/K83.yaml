@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K83
+  title: Other diseases of biliary tract
+  description: Guided coding for other diseases of biliary tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K83
+nodes:
+- id: q_K83
+  type: question
+  question: 'Select the specific type of other diseases of biliary tract:'
+  answers:
+  - text: Cholangitis
+    code: cholangitis
+    next: q_K83_0
+  - text: Obstruction of bile duct
+    code: obstruction_of_bile_duct
+    next: t_K83_1
+  - text: Perforation of bile duct
+    code: perforation_of_bile_duct
+    next: t_K83_2
+  - text: Fistula of bile duct
+    code: fistula_of_bile_duct
+    next: t_K83_3
+  - text: Spasm of sphincter of Oddi
+    code: spasm_of_sphincter_of_oddi
+    next: t_K83_4
+  - text: Biliary cyst
+    code: biliary_cyst
+    next: t_K83_5
+  - text: specified diseases of biliary tract
+    code: specified_diseases_of_biliary_
+    next: t_K83_8
+  - text: Disease of biliary tract, unspecified
+    code: disease_of_biliary_tract_unspe
+    next: t_K83_9
+- id: q_K83_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary sclerosing cholangitis
+    code: primary_sclerosing_cholangitis
+    next: t_K83_01
+  - text: Other cholangitis
+    code: other_cholangitis
+    next: t_K83_09
+- id: t_K83_01
+  type: terminal
+  code: K83.01
+  description: Primary sclerosing cholangitis
+- id: t_K83_09
+  type: terminal
+  code: K83.09
+  description: Other cholangitis
+- id: t_K83_1
+  type: terminal
+  code: K83.1
+  description: Obstruction of bile duct
+- id: t_K83_2
+  type: terminal
+  code: K83.2
+  description: Perforation of bile duct
+- id: t_K83_3
+  type: terminal
+  code: K83.3
+  description: Fistula of bile duct
+- id: t_K83_4
+  type: terminal
+  code: K83.4
+  description: Spasm of sphincter of Oddi
+- id: t_K83_5
+  type: terminal
+  code: K83.5
+  description: Biliary cyst
+- id: t_K83_8
+  type: terminal
+  code: K83.8
+  description: Other specified diseases of biliary tract
+- id: t_K83_9
+  type: terminal
+  code: K83.9
+  description: Disease of biliary tract, unspecified

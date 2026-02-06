@@ -1,0 +1,372 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q71
+  title: Reduction defects of upper limb
+  description: Guided coding for reduction defects of upper limb
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q71
+nodes:
+- id: q_Q71
+  type: question
+  question: 'Select the specific type of reduction defects of upper limb:'
+  answers:
+  - text: Congenital complete absence of upper limb
+    code: congenital_complete_absence_of
+    next: q_Q71_0
+  - text: Congenital absence of upper arm and forearm with hand present
+    code: congenital_absence_of_upper_ar
+    next: q_Q71_1
+  - text: Congenital absence of both forearm and hand
+    code: congenital_absence_of_both_for
+    next: q_Q71_2
+  - text: Congenital absence of hand and finger
+    code: congenital_absence_of_hand_and
+    next: q_Q71_3
+  - text: Longitudinal reduction defect of radius
+    code: longitudinal_reduction_defect_
+    next: q_Q71_4
+  - text: Longitudinal reduction defect of ulna
+    code: longitudinal_reduction_defect__2
+    next: q_Q71_5
+  - text: Lobster-claw hand
+    code: lobster_claw_hand
+    next: q_Q71_6
+  - text: Other reduction defects of upper limb
+    code: other_reduction_defects_of_upp
+    next: q_Q71_8
+  - text: Unspecified reduction defect of upper limb
+    code: unspecified_reduction_defect_o
+    next: q_Q71_9
+- id: q_Q71_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_Q71_00
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_Q71_01
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_Q71_02
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_03
+- id: q_Q71_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper arm and forearm with hand present
+    code: unspecified_upper_arm_and_fore
+    next: t_Q71_10
+  - text: right upper arm and forearm with hand present
+    code: right_upper_arm_and_forearm_wi
+    next: t_Q71_11
+  - text: left upper arm and forearm with hand present
+    code: left_upper_arm_and_forearm_wit
+    next: t_Q71_12
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_13
+- id: q_Q71_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_Q71_20
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_Q71_21
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_Q71_22
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_23
+- id: q_Q71_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand and finger
+    code: unspecified_hand_and_finger
+    next: t_Q71_30
+  - text: right hand and finger
+    code: right_hand_and_finger
+    next: t_Q71_31
+  - text: left hand and finger
+    code: left_hand_and_finger
+    next: t_Q71_32
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_33
+- id: q_Q71_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified radius
+    code: unspecified_radius
+    next: t_Q71_40
+  - text: right radius
+    code: right_radius
+    next: t_Q71_41
+  - text: left radius
+    code: left_radius
+    next: t_Q71_42
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_43
+- id: q_Q71_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ulna
+    code: unspecified_ulna
+    next: t_Q71_50
+  - text: right ulna
+    code: right_ulna
+    next: t_Q71_51
+  - text: left ulna
+    code: left_ulna
+    next: t_Q71_52
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_53
+- id: q_Q71_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_Q71_60
+  - text: right hand
+    code: right_hand
+    next: t_Q71_61
+  - text: left hand
+    code: left_hand
+    next: t_Q71_62
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_63
+- id: q_Q71_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_Q71_811
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_Q71_812
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_813
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_Q71_819
+- id: q_Q71_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_Q71_891
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_Q71_892
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_893
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_Q71_899
+- id: q_Q71_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital shortening of upper limb
+    code: congenital_shortening_of_upper
+    next: q_Q71_81
+  - text: Other reduction defects of upper limb
+    code: other_reduction_defects_of_upp
+    next: q_Q71_89
+- id: q_Q71_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_Q71_90
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_Q71_91
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_Q71_92
+  - text: bilateral
+    code: bilateral
+    next: t_Q71_93
+- id: t_Q71_00
+  type: terminal
+  code: Q71.00
+  description: Congenital complete absence of unspecified upper limb
+- id: t_Q71_01
+  type: terminal
+  code: Q71.01
+  description: Congenital complete absence of right upper limb
+- id: t_Q71_02
+  type: terminal
+  code: Q71.02
+  description: Congenital complete absence of left upper limb
+- id: t_Q71_03
+  type: terminal
+  code: Q71.03
+  description: Congenital complete absence of upper limb, bilateral
+- id: t_Q71_10
+  type: terminal
+  code: Q71.10
+  description: Congenital absence of unspecified upper arm and forearm with hand present
+- id: t_Q71_11
+  type: terminal
+  code: Q71.11
+  description: Congenital absence of right upper arm and forearm with hand present
+- id: t_Q71_12
+  type: terminal
+  code: Q71.12
+  description: Congenital absence of left upper arm and forearm with hand present
+- id: t_Q71_13
+  type: terminal
+  code: Q71.13
+  description: Congenital absence of upper arm and forearm with hand present, bilateral
+- id: t_Q71_20
+  type: terminal
+  code: Q71.20
+  description: Congenital absence of both forearm and hand, unspecified upper limb
+- id: t_Q71_21
+  type: terminal
+  code: Q71.21
+  description: Congenital absence of both forearm and hand, right upper limb
+- id: t_Q71_22
+  type: terminal
+  code: Q71.22
+  description: Congenital absence of both forearm and hand, left upper limb
+- id: t_Q71_23
+  type: terminal
+  code: Q71.23
+  description: Congenital absence of both forearm and hand, bilateral
+- id: t_Q71_30
+  type: terminal
+  code: Q71.30
+  description: Congenital absence of unspecified hand and finger
+- id: t_Q71_31
+  type: terminal
+  code: Q71.31
+  description: Congenital absence of right hand and finger
+- id: t_Q71_32
+  type: terminal
+  code: Q71.32
+  description: Congenital absence of left hand and finger
+- id: t_Q71_33
+  type: terminal
+  code: Q71.33
+  description: Congenital absence of hand and finger, bilateral
+- id: t_Q71_40
+  type: terminal
+  code: Q71.40
+  description: Longitudinal reduction defect of unspecified radius
+- id: t_Q71_41
+  type: terminal
+  code: Q71.41
+  description: Longitudinal reduction defect of right radius
+- id: t_Q71_42
+  type: terminal
+  code: Q71.42
+  description: Longitudinal reduction defect of left radius
+- id: t_Q71_43
+  type: terminal
+  code: Q71.43
+  description: Longitudinal reduction defect of radius, bilateral
+- id: t_Q71_50
+  type: terminal
+  code: Q71.50
+  description: Longitudinal reduction defect of unspecified ulna
+- id: t_Q71_51
+  type: terminal
+  code: Q71.51
+  description: Longitudinal reduction defect of right ulna
+- id: t_Q71_52
+  type: terminal
+  code: Q71.52
+  description: Longitudinal reduction defect of left ulna
+- id: t_Q71_53
+  type: terminal
+  code: Q71.53
+  description: Longitudinal reduction defect of ulna, bilateral
+- id: t_Q71_60
+  type: terminal
+  code: Q71.60
+  description: Lobster-claw hand, unspecified hand
+- id: t_Q71_61
+  type: terminal
+  code: Q71.61
+  description: Lobster-claw right hand
+- id: t_Q71_62
+  type: terminal
+  code: Q71.62
+  description: Lobster-claw left hand
+- id: t_Q71_63
+  type: terminal
+  code: Q71.63
+  description: Lobster-claw hand, bilateral
+- id: t_Q71_811
+  type: terminal
+  code: Q71.811
+  description: Congenital shortening of right upper limb
+- id: t_Q71_812
+  type: terminal
+  code: Q71.812
+  description: Congenital shortening of left upper limb
+- id: t_Q71_813
+  type: terminal
+  code: Q71.813
+  description: Congenital shortening of upper limb, bilateral
+- id: t_Q71_819
+  type: terminal
+  code: Q71.819
+  description: Congenital shortening of unspecified upper limb
+- id: t_Q71_891
+  type: terminal
+  code: Q71.891
+  description: Other reduction defects of right upper limb
+- id: t_Q71_892
+  type: terminal
+  code: Q71.892
+  description: Other reduction defects of left upper limb
+- id: t_Q71_893
+  type: terminal
+  code: Q71.893
+  description: Other reduction defects of upper limb, bilateral
+- id: t_Q71_899
+  type: terminal
+  code: Q71.899
+  description: Other reduction defects of unspecified upper limb
+- id: t_Q71_90
+  type: terminal
+  code: Q71.90
+  description: Unspecified reduction defect of unspecified upper limb
+- id: t_Q71_91
+  type: terminal
+  code: Q71.91
+  description: Unspecified reduction defect of right upper limb
+- id: t_Q71_92
+  type: terminal
+  code: Q71.92
+  description: Unspecified reduction defect of left upper limb
+- id: t_Q71_93
+  type: terminal
+  code: Q71.93
+  description: Unspecified reduction defect of upper limb, bilateral

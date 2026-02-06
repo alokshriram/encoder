@@ -1,0 +1,284 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V42
+  title: Car occupant injured in collision with two- or three-wheeled motor vehicle
+  description: Guided coding for car occupant injured in collision with two- or three-wheeled motor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V42
+nodes:
+- id: q_V42
+  type: question
+  question: 'Select the specific type of car occupant injured in collision with two- or three-wheeled motor vehicle:'
+  answers:
+  - text: driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V42_0
+  - text: passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V42_1
+  - text: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: person_on_outside_of_car_injur
+    next: q_V42_2
+  - text: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: unspecified_car_occupant_injur
+    next: q_V42_3
+  - text: Person boarding or alighting a car injured in collision with two- or three-wheeled motor vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V42_4
+  - text: driver injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V42_5
+  - text: passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V42_6
+  - text: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: person_on_outside_of_car_injur_2
+    next: q_V42_7
+  - text: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: unspecified_car_occupant_injur_2
+    next: q_V42_9
+- id: q_V42_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_0XXS
+- id: q_V42_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_1XXS
+- id: q_V42_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_2XXS
+- id: q_V42_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_3XXS
+- id: q_V42_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_4XXS
+- id: q_V42_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_5XXS
+- id: q_V42_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_6XXS
+- id: q_V42_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_7XXS
+- id: q_V42_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V42_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V42_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V42_9XXS
+- id: t_V42_0XXA
+  type: terminal
+  code: V42.0XXA
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, initial encounter
+- id: t_V42_0XXD
+  type: terminal
+  code: V42.0XXD
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V42_0XXS
+  type: terminal
+  code: V42.0XXS
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, sequela
+- id: t_V42_1XXA
+  type: terminal
+  code: V42.1XXA
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V42_1XXD
+  type: terminal
+  code: V42.1XXD
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V42_1XXS
+  type: terminal
+  code: V42.1XXS
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, sequela
+- id: t_V42_2XXA
+  type: terminal
+  code: V42.2XXA
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V42_2XXD
+  type: terminal
+  code: V42.2XXD
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V42_2XXS
+  type: terminal
+  code: V42.2XXS
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V42_3XXA
+  type: terminal
+  code: V42.3XXA
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V42_3XXD
+  type: terminal
+  code: V42.3XXD
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V42_3XXS
+  type: terminal
+  code: V42.3XXS
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V42_4XXA
+  type: terminal
+  code: V42.4XXA
+  description: Person boarding or alighting a car injured in collision with two- or three-wheeled motor vehicle, initial encounter
+- id: t_V42_4XXD
+  type: terminal
+  code: V42.4XXD
+  description: Person boarding or alighting a car injured in collision with two- or three-wheeled motor vehicle, subsequent
+    encounter
+- id: t_V42_4XXS
+  type: terminal
+  code: V42.4XXS
+  description: Person boarding or alighting a car injured in collision with two- or three-wheeled motor vehicle, sequela
+- id: t_V42_5XXA
+  type: terminal
+  code: V42.5XXA
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, initial encounter
+- id: t_V42_5XXD
+  type: terminal
+  code: V42.5XXD
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, subsequent encounter
+- id: t_V42_5XXS
+  type: terminal
+  code: V42.5XXS
+  description: Car driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, sequela
+- id: t_V42_6XXA
+  type: terminal
+  code: V42.6XXA
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, initial encounter
+- id: t_V42_6XXD
+  type: terminal
+  code: V42.6XXD
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V42_6XXS
+  type: terminal
+  code: V42.6XXS
+  description: Car passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, sequela
+- id: t_V42_7XXA
+  type: terminal
+  code: V42.7XXA
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V42_7XXD
+  type: terminal
+  code: V42.7XXD
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V42_7XXS
+  type: terminal
+  code: V42.7XXS
+  description: Person on outside of car injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela
+- id: t_V42_9XXA
+  type: terminal
+  code: V42.9XXA
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V42_9XXD
+  type: terminal
+  code: V42.9XXD
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V42_9XXS
+  type: terminal
+  code: V42.9XXS
+  description: Unspecified car occupant injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A05
+  title: Other bacterial foodborne intoxications, not elsewhere classified
+  description: Guided coding for other bacterial foodborne intoxications, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A05
+nodes:
+- id: q_A05
+  type: question
+  question: 'Select the specific type of other bacterial foodborne intoxications, not elsewhere classified:'
+  answers:
+  - text: Foodborne staphylococcal intoxication
+    code: foodborne_staphylococcal_intox
+    next: t_A05_0
+  - text: Botulism food poisoning
+    code: botulism_food_poisoning
+    next: t_A05_1
+  - text: Foodborne Clostridium perfringens [Clostridium welchii] intoxication
+    code: foodborne_clostridium_perfring
+    next: t_A05_2
+  - text: Foodborne Vibrio parahaemolyticus intoxication
+    code: foodborne_vibrio_parahaemolyti
+    next: t_A05_3
+  - text: Foodborne Bacillus cereus intoxication
+    code: foodborne_bacillus_cereus_into
+    next: t_A05_4
+  - text: Foodborne Vibrio vulnificus intoxication
+    code: foodborne_vibrio_vulnificus_in
+    next: t_A05_5
+  - text: specified bacterial foodborne intoxications
+    code: specified_bacterial_foodborne_
+    next: t_A05_8
+  - text: Bacterial foodborne intoxication, unspecified
+    code: bacterial_foodborne_intoxicati
+    next: t_A05_9
+- id: t_A05_0
+  type: terminal
+  code: A05.0
+  description: Foodborne staphylococcal intoxication
+- id: t_A05_1
+  type: terminal
+  code: A05.1
+  description: Botulism food poisoning
+- id: t_A05_2
+  type: terminal
+  code: A05.2
+  description: Foodborne Clostridium perfringens [Clostridium welchii] intoxication
+- id: t_A05_3
+  type: terminal
+  code: A05.3
+  description: Foodborne Vibrio parahaemolyticus intoxication
+- id: t_A05_4
+  type: terminal
+  code: A05.4
+  description: Foodborne Bacillus cereus intoxication
+- id: t_A05_5
+  type: terminal
+  code: A05.5
+  description: Foodborne Vibrio vulnificus intoxication
+- id: t_A05_8
+  type: terminal
+  code: A05.8
+  description: Other specified bacterial foodborne intoxications
+- id: t_A05_9
+  type: terminal
+  code: A05.9
+  description: Bacterial foodborne intoxication, unspecified

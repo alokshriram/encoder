@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M04
+  title: Autoinflammatory syndromes
+  description: Guided coding for autoinflammatory syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M04
+nodes:
+- id: q_M04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Periodic fever syndromes
+    code: periodic_fever_syndromes
+    next: t_M04_1
+  - text: Cryopyrin-associated periodic syndromes
+    code: cryopyrin_associated_periodic_
+    next: t_M04_2
+  - text: Other autoinflammatory syndromes
+    code: other_autoinflammatory_syndrom
+    next: t_M04_8
+  - text: syndrome, unspecified
+    code: syndrome_unspecified
+    next: t_M04_9
+- id: t_M04_1
+  type: terminal
+  code: M04.1
+  description: Periodic fever syndromes
+- id: t_M04_2
+  type: terminal
+  code: M04.2
+  description: Cryopyrin-associated periodic syndromes
+- id: t_M04_8
+  type: terminal
+  code: M04.8
+  description: Other autoinflammatory syndromes
+- id: t_M04_9
+  type: terminal
+  code: M04.9
+  description: Autoinflammatory syndrome, unspecified

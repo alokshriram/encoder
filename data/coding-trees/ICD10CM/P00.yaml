@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P00
+  title: Newborn affected by maternal conditions that may be unrelated to present pregnancy
+  description: Guided coding for newborn affected by maternal conditions that may be unrelated to present pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P00
+nodes:
+- id: q_P00
+  type: question
+  question: 'Select the specific type of newborn affected by maternal conditions that may be unrelated to present pregnancy:'
+  answers:
+  - text: hypertensive disorders
+    code: hypertensive_disorders
+    next: t_P00_0
+  - text: renal and urinary tract diseases
+    code: renal_and_urinary_tract_diseas
+    next: t_P00_1
+  - text: infectious and parasitic diseases
+    code: infectious_and_parasitic_disea
+    next: t_P00_2
+  - text: other maternal circulatory and respiratory diseases
+    code: other_maternal_circulatory_and
+    next: t_P00_3
+  - text: nutritional disorders
+    code: nutritional_disorders
+    next: t_P00_4
+  - text: injury
+    code: injury
+    next: t_P00_5
+  - text: surgical procedure on mother
+    code: surgical_procedure_on_mother
+    next: t_P00_6
+  - text: other medical procedures on mother, not elsewhere classified
+    code: other_medical_procedures_on_mo
+    next: t_P00_7
+  - text: other maternal conditions
+    code: other_maternal_conditions
+    next: q_P00_8
+  - text: unspecified maternal condition
+    code: unspecified_maternal_condition
+    next: t_P00_9
+- id: q_P00_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: periodontal disease in mother
+    code: periodontal_disease_in_mother
+    next: t_P00_81
+  - text: (positive) maternal group B streptococcus (GBS) colonization
+    code: positive_maternal_group_b_stre
+    next: t_P00_82
+  - text: Newborn affected by other maternal conditions
+    code: newborn_affected_by_other_mate
+    next: t_P00_89
+- id: t_P00_0
+  type: terminal
+  code: P00.0
+  description: Newborn affected by maternal hypertensive disorders
+- id: t_P00_1
+  type: terminal
+  code: P00.1
+  description: Newborn affected by maternal renal and urinary tract diseases
+- id: t_P00_2
+  type: terminal
+  code: P00.2
+  description: Newborn affected by maternal infectious and parasitic diseases
+- id: t_P00_3
+  type: terminal
+  code: P00.3
+  description: Newborn affected by other maternal circulatory and respiratory diseases
+- id: t_P00_4
+  type: terminal
+  code: P00.4
+  description: Newborn affected by maternal nutritional disorders
+- id: t_P00_5
+  type: terminal
+  code: P00.5
+  description: Newborn affected by maternal injury
+- id: t_P00_6
+  type: terminal
+  code: P00.6
+  description: Newborn affected by surgical procedure on mother
+- id: t_P00_7
+  type: terminal
+  code: P00.7
+  description: Newborn affected by other medical procedures on mother, not elsewhere classified
+- id: t_P00_81
+  type: terminal
+  code: P00.81
+  description: Newborn affected by periodontal disease in mother
+- id: t_P00_82
+  type: terminal
+  code: P00.82
+  description: Newborn affected by (positive) maternal group B streptococcus (GBS) colonization
+- id: t_P00_89
+  type: terminal
+  code: P00.89
+  description: Newborn affected by other maternal conditions
+- id: t_P00_9
+  type: terminal
+  code: P00.9
+  description: Newborn affected by unspecified maternal condition

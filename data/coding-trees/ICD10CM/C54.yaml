@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C54
+  title: Malignant neoplasm of corpus uteri
+  description: Guided coding for malignant neoplasm of corpus uteri
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C54
+nodes:
+- id: q_C54
+  type: question
+  question: 'Select the specific type of malignant neoplasm of corpus uteri:'
+  answers:
+  - text: isthmus uteri
+    code: isthmus_uteri
+    next: t_C54_0
+  - text: endometrium
+    code: endometrium
+    next: t_C54_1
+  - text: myometrium
+    code: myometrium
+    next: t_C54_2
+  - text: fundus uteri
+    code: fundus_uteri
+    next: t_C54_3
+  - text: overlapping sites of corpus uteri
+    code: overlapping_sites_of_corpus_ut
+    next: t_C54_8
+  - text: unspecified
+    code: unspecified
+    next: t_C54_9
+- id: t_C54_0
+  type: terminal
+  code: C54.0
+  description: Malignant neoplasm of isthmus uteri
+- id: t_C54_1
+  type: terminal
+  code: C54.1
+  description: Malignant neoplasm of endometrium
+- id: t_C54_2
+  type: terminal
+  code: C54.2
+  description: Malignant neoplasm of myometrium
+- id: t_C54_3
+  type: terminal
+  code: C54.3
+  description: Malignant neoplasm of fundus uteri
+- id: t_C54_8
+  type: terminal
+  code: C54.8
+  description: Malignant neoplasm of overlapping sites of corpus uteri
+- id: t_C54_9
+  type: terminal
+  code: C54.9
+  description: Malignant neoplasm of corpus uteri, unspecified

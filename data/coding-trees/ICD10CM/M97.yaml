@@ -1,0 +1,386 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M97
+  title: Periprosthetic fracture around internal prosthetic joint
+  description: Guided coding for periprosthetic fracture around internal prosthetic joint
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M97
+nodes:
+- id: q_M97
+  type: question
+  question: 'Select the specific type of periprosthetic fracture around internal prosthetic joint:'
+  answers:
+  - text: hip joint
+    code: hip_joint
+    next: q_M97_0
+  - text: knee joint
+    code: knee_joint
+    next: q_M97_1
+  - text: ankle joint
+    code: ankle_joint
+    next: q_M97_2
+  - text: shoulder joint
+    code: shoulder_joint
+    next: q_M97_3
+  - text: elbow joint
+    code: elbow_joint
+    next: q_M97_4
+  - text: other internal prosthetic joint
+    code: other_internal_prosthetic_join
+    next: q_M97_8
+  - text: unspecified internal prosthetic joint
+    code: unspecified_internal_prostheti
+    next: q_M97_9
+- id: q_M97_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_01XD
+  - text: sequela
+    code: sequela
+    next: t_M97_01XS
+- id: q_M97_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_02XD
+  - text: sequela
+    code: sequela
+    next: t_M97_02XS
+- id: q_M97_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip joint
+    code: right_hip_joint
+    next: q_M97_01
+  - text: left hip joint
+    code: left_hip_joint
+    next: q_M97_02
+- id: q_M97_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_11XD
+  - text: sequela
+    code: sequela
+    next: t_M97_11XS
+- id: q_M97_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_12XD
+  - text: sequela
+    code: sequela
+    next: t_M97_12XS
+- id: q_M97_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee joint
+    code: right_knee_joint
+    next: q_M97_11
+  - text: left knee joint
+    code: left_knee_joint
+    next: q_M97_12
+- id: q_M97_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_21XD
+  - text: sequela
+    code: sequela
+    next: t_M97_21XS
+- id: q_M97_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_22XD
+  - text: sequela
+    code: sequela
+    next: t_M97_22XS
+- id: q_M97_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle joint
+    code: right_ankle_joint
+    next: q_M97_21
+  - text: left ankle joint
+    code: left_ankle_joint
+    next: q_M97_22
+- id: q_M97_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_31XD
+  - text: sequela
+    code: sequela
+    next: t_M97_31XS
+- id: q_M97_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_32XD
+  - text: sequela
+    code: sequela
+    next: t_M97_32XS
+- id: q_M97_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder joint
+    code: right_shoulder_joint
+    next: q_M97_31
+  - text: left shoulder joint
+    code: left_shoulder_joint
+    next: q_M97_32
+- id: q_M97_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_41XD
+  - text: sequela
+    code: sequela
+    next: t_M97_41XS
+- id: q_M97_42
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_42XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_42XD
+  - text: sequela
+    code: sequela
+    next: t_M97_42XS
+- id: q_M97_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow joint
+    code: right_elbow_joint
+    next: q_M97_41
+  - text: left elbow joint
+    code: left_elbow_joint
+    next: q_M97_42
+- id: q_M97_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_8XXD
+  - text: sequela
+    code: sequela
+    next: t_M97_8XXS
+- id: q_M97_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_M97_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_M97_9XXD
+  - text: sequela
+    code: sequela
+    next: t_M97_9XXS
+- id: t_M97_01XA
+  type: terminal
+  code: M97.01XA
+  description: Periprosthetic fracture around internal prosthetic right hip joint, initial encounter
+- id: t_M97_01XD
+  type: terminal
+  code: M97.01XD
+  description: Periprosthetic fracture around internal prosthetic right hip joint, subsequent encounter
+- id: t_M97_01XS
+  type: terminal
+  code: M97.01XS
+  description: Periprosthetic fracture around internal prosthetic right hip joint, sequela
+- id: t_M97_02XA
+  type: terminal
+  code: M97.02XA
+  description: Periprosthetic fracture around internal prosthetic left hip joint, initial encounter
+- id: t_M97_02XD
+  type: terminal
+  code: M97.02XD
+  description: Periprosthetic fracture around internal prosthetic left hip joint, subsequent encounter
+- id: t_M97_02XS
+  type: terminal
+  code: M97.02XS
+  description: Periprosthetic fracture around internal prosthetic left hip joint, sequela
+- id: t_M97_11XA
+  type: terminal
+  code: M97.11XA
+  description: Periprosthetic fracture around internal prosthetic right knee joint, initial encounter
+- id: t_M97_11XD
+  type: terminal
+  code: M97.11XD
+  description: Periprosthetic fracture around internal prosthetic right knee joint, subsequent encounter
+- id: t_M97_11XS
+  type: terminal
+  code: M97.11XS
+  description: Periprosthetic fracture around internal prosthetic right knee joint, sequela
+- id: t_M97_12XA
+  type: terminal
+  code: M97.12XA
+  description: Periprosthetic fracture around internal prosthetic left knee joint, initial encounter
+- id: t_M97_12XD
+  type: terminal
+  code: M97.12XD
+  description: Periprosthetic fracture around internal prosthetic left knee joint, subsequent encounter
+- id: t_M97_12XS
+  type: terminal
+  code: M97.12XS
+  description: Periprosthetic fracture around internal prosthetic left knee joint, sequela
+- id: t_M97_21XA
+  type: terminal
+  code: M97.21XA
+  description: Periprosthetic fracture around internal prosthetic right ankle joint, initial encounter
+- id: t_M97_21XD
+  type: terminal
+  code: M97.21XD
+  description: Periprosthetic fracture around internal prosthetic right ankle joint, subsequent encounter
+- id: t_M97_21XS
+  type: terminal
+  code: M97.21XS
+  description: Periprosthetic fracture around internal prosthetic right ankle joint, sequela
+- id: t_M97_22XA
+  type: terminal
+  code: M97.22XA
+  description: Periprosthetic fracture around internal prosthetic left ankle joint, initial encounter
+- id: t_M97_22XD
+  type: terminal
+  code: M97.22XD
+  description: Periprosthetic fracture around internal prosthetic left ankle joint, subsequent encounter
+- id: t_M97_22XS
+  type: terminal
+  code: M97.22XS
+  description: Periprosthetic fracture around internal prosthetic left ankle joint, sequela
+- id: t_M97_31XA
+  type: terminal
+  code: M97.31XA
+  description: Periprosthetic fracture around internal prosthetic right shoulder joint, initial encounter
+- id: t_M97_31XD
+  type: terminal
+  code: M97.31XD
+  description: Periprosthetic fracture around internal prosthetic right shoulder joint, subsequent encounter
+- id: t_M97_31XS
+  type: terminal
+  code: M97.31XS
+  description: Periprosthetic fracture around internal prosthetic right shoulder joint, sequela
+- id: t_M97_32XA
+  type: terminal
+  code: M97.32XA
+  description: Periprosthetic fracture around internal prosthetic left shoulder joint, initial encounter
+- id: t_M97_32XD
+  type: terminal
+  code: M97.32XD
+  description: Periprosthetic fracture around internal prosthetic left shoulder joint, subsequent encounter
+- id: t_M97_32XS
+  type: terminal
+  code: M97.32XS
+  description: Periprosthetic fracture around internal prosthetic left shoulder joint, sequela
+- id: t_M97_41XA
+  type: terminal
+  code: M97.41XA
+  description: Periprosthetic fracture around internal prosthetic right elbow joint, initial encounter
+- id: t_M97_41XD
+  type: terminal
+  code: M97.41XD
+  description: Periprosthetic fracture around internal prosthetic right elbow joint, subsequent encounter
+- id: t_M97_41XS
+  type: terminal
+  code: M97.41XS
+  description: Periprosthetic fracture around internal prosthetic right elbow joint, sequela
+- id: t_M97_42XA
+  type: terminal
+  code: M97.42XA
+  description: Periprosthetic fracture around internal prosthetic left elbow joint, initial encounter
+- id: t_M97_42XD
+  type: terminal
+  code: M97.42XD
+  description: Periprosthetic fracture around internal prosthetic left elbow joint, subsequent encounter
+- id: t_M97_42XS
+  type: terminal
+  code: M97.42XS
+  description: Periprosthetic fracture around internal prosthetic left elbow joint, sequela
+- id: t_M97_8XXA
+  type: terminal
+  code: M97.8XXA
+  description: Periprosthetic fracture around other internal prosthetic joint, initial encounter
+- id: t_M97_8XXD
+  type: terminal
+  code: M97.8XXD
+  description: Periprosthetic fracture around other internal prosthetic joint, subsequent encounter
+- id: t_M97_8XXS
+  type: terminal
+  code: M97.8XXS
+  description: Periprosthetic fracture around other internal prosthetic joint, sequela
+- id: t_M97_9XXA
+  type: terminal
+  code: M97.9XXA
+  description: Periprosthetic fracture around unspecified internal prosthetic joint, initial encounter
+- id: t_M97_9XXD
+  type: terminal
+  code: M97.9XXD
+  description: Periprosthetic fracture around unspecified internal prosthetic joint, subsequent encounter
+- id: t_M97_9XXS
+  type: terminal
+  code: M97.9XXS
+  description: Periprosthetic fracture around unspecified internal prosthetic joint, sequela

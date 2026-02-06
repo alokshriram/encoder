@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z49
+  title: Encounter for care involving renal dialysis
+  description: Guided coding for encounter for care involving renal dialysis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z49
+nodes:
+- id: q_Z49
+  type: question
+  question: 'Select the specific type of encounter for care involving renal dialysis:'
+  answers:
+  - text: Preparatory care for renal dialysis
+    code: preparatory_care_for_renal_dia
+    next: q_Z49_0
+  - text: adequacy testing for dialysis
+    code: adequacy_testing_for_dialysis
+    next: q_Z49_3
+- id: q_Z49_0
+  type: question
+  question: 'Select the specific type of preparatory care for renal dialysis:'
+  answers:
+  - text: Encounter for fitting and adjustment of extracorporeal dialysis catheter
+    code: encounter_for_fitting_and_adju
+    next: t_Z49_01
+  - text: Encounter for fitting and adjustment of peritoneal dialysis catheter
+    code: encounter_for_fitting_and_adju_2
+    next: t_Z49_02
+- id: q_Z49_3
+  type: question
+  question: 'Select the specific type of encounter for adequacy testing for dialysis:'
+  answers:
+  - text: hemodialysis
+    code: hemodialysis
+    next: t_Z49_31
+  - text: peritoneal dialysis
+    code: peritoneal_dialysis
+    next: t_Z49_32
+- id: t_Z49_01
+  type: terminal
+  code: Z49.01
+  description: Encounter for fitting and adjustment of extracorporeal dialysis catheter
+- id: t_Z49_02
+  type: terminal
+  code: Z49.02
+  description: Encounter for fitting and adjustment of peritoneal dialysis catheter
+- id: t_Z49_31
+  type: terminal
+  code: Z49.31
+  description: Encounter for adequacy testing for hemodialysis
+- id: t_Z49_32
+  type: terminal
+  code: Z49.32
+  description: Encounter for adequacy testing for peritoneal dialysis

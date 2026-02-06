@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A04
+  title: Other bacterial intestinal infections
+  description: Guided coding for other bacterial intestinal infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A04
+nodes:
+- id: q_A04
+  type: question
+  question: 'Select the specific type of other bacterial intestinal infections:'
+  answers:
+  - text: Enteropathogenic Escherichia coli infection
+    code: enteropathogenic_escherichia_c
+    next: t_A04_0
+  - text: Enterotoxigenic Escherichia coli infection
+    code: enterotoxigenic_escherichia_co
+    next: t_A04_1
+  - text: Enteroinvasive Escherichia coli infection
+    code: enteroinvasive_escherichia_col
+    next: t_A04_2
+  - text: Enterohemorrhagic Escherichia coli infection
+    code: enterohemorrhagic_escherichia_
+    next: t_A04_3
+  - text: intestinal Escherichia coli infections
+    code: intestinal_escherichia_coli_in
+    next: t_A04_4
+  - text: Campylobacter enteritis
+    code: campylobacter_enteritis
+    next: t_A04_5
+  - text: Enteritis due to Yersinia enterocolitica
+    code: enteritis_due_to_yersinia_ente
+    next: t_A04_6
+  - text: Enterocolitis due to Clostridium difficile
+    code: enterocolitis_due_to_clostridi
+    next: q_A04_7
+  - text: specified bacterial intestinal infections
+    code: specified_bacterial_intestinal
+    next: t_A04_8
+  - text: Bacterial intestinal infection, unspecified
+    code: bacterial_intestinal_infection
+    next: t_A04_9
+- id: q_A04_7
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: recurrent
+    code: recurrent
+    next: t_A04_71
+  - text: not specified as recurrent
+    code: not_specified_as_recurrent
+    next: t_A04_72
+- id: t_A04_0
+  type: terminal
+  code: A04.0
+  description: Enteropathogenic Escherichia coli infection
+- id: t_A04_1
+  type: terminal
+  code: A04.1
+  description: Enterotoxigenic Escherichia coli infection
+- id: t_A04_2
+  type: terminal
+  code: A04.2
+  description: Enteroinvasive Escherichia coli infection
+- id: t_A04_3
+  type: terminal
+  code: A04.3
+  description: Enterohemorrhagic Escherichia coli infection
+- id: t_A04_4
+  type: terminal
+  code: A04.4
+  description: Other intestinal Escherichia coli infections
+- id: t_A04_5
+  type: terminal
+  code: A04.5
+  description: Campylobacter enteritis
+- id: t_A04_6
+  type: terminal
+  code: A04.6
+  description: Enteritis due to Yersinia enterocolitica
+- id: t_A04_71
+  type: terminal
+  code: A04.71
+  description: Enterocolitis due to Clostridium difficile, recurrent
+- id: t_A04_72
+  type: terminal
+  code: A04.72
+  description: Enterocolitis due to Clostridium difficile, not specified as recurrent
+- id: t_A04_8
+  type: terminal
+  code: A04.8
+  description: Other specified bacterial intestinal infections
+- id: t_A04_9
+  type: terminal
+  code: A04.9
+  description: Bacterial intestinal infection, unspecified

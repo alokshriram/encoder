@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D60
+  title: Acquired pure red cell aplasia [erythroblastopenia]
+  description: Guided coding for acquired pure red cell aplasia [erythroblastopenia]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D60
+nodes:
+- id: q_D60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chronic acquired pure red cell aplasia
+    code: chronic_acquired_pure_red_cell
+    next: t_D60_0
+  - text: Transient acquired pure red cell aplasia
+    code: transient_acquired_pure_red_ce
+    next: t_D60_1
+  - text: Other acquired pure red cell aplasias
+    code: other_acquired_pure_red_cell_a
+    next: t_D60_8
+  - text: aplasia, unspecified
+    code: aplasia_unspecified
+    next: t_D60_9
+- id: t_D60_0
+  type: terminal
+  code: D60.0
+  description: Chronic acquired pure red cell aplasia
+- id: t_D60_1
+  type: terminal
+  code: D60.1
+  description: Transient acquired pure red cell aplasia
+- id: t_D60_8
+  type: terminal
+  code: D60.8
+  description: Other acquired pure red cell aplasias
+- id: t_D60_9
+  type: terminal
+  code: D60.9
+  description: Acquired pure red cell aplasia, unspecified

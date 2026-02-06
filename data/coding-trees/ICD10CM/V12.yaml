@@ -1,0 +1,228 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V12
+  title: Pedal cycle rider injured in collision with two- or three-wheeled motor vehicle
+  description: Guided coding for pedal cycle rider injured in collision with two- or three-wheeled motor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V12
+nodes:
+- id: q_V12
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in collision with two- or three-wheeled motor vehicle:'
+  answers:
+  - text: driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V12_0
+  - text: passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V12_1
+  - text: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V12_2
+  - text: Person boarding or alighting a pedal cycle injured in collision with two- or three-wheeled motor vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V12_3
+  - text: driver injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V12_4
+  - text: passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V12_5
+  - text: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V12_9
+- id: q_V12_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_0XXS
+- id: q_V12_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_1XXS
+- id: q_V12_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_2XXS
+- id: q_V12_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_3XXS
+- id: q_V12_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_4XXS
+- id: q_V12_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_5XXS
+- id: q_V12_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V12_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V12_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V12_9XXS
+- id: t_V12_0XXA
+  type: terminal
+  code: V12.0XXA
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V12_0XXD
+  type: terminal
+  code: V12.0XXD
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V12_0XXS
+  type: terminal
+  code: V12.0XXS
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, sequela
+- id: t_V12_1XXA
+  type: terminal
+  code: V12.1XXA
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V12_1XXD
+  type: terminal
+  code: V12.1XXD
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V12_1XXS
+  type: terminal
+  code: V12.1XXS
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V12_2XXA
+  type: terminal
+  code: V12.2XXA
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V12_2XXD
+  type: terminal
+  code: V12.2XXD
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V12_2XXS
+  type: terminal
+  code: V12.2XXS
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V12_3XXA
+  type: terminal
+  code: V12.3XXA
+  description: Person boarding or alighting a pedal cycle injured in collision with two- or three-wheeled motor vehicle, initial
+    encounter
+- id: t_V12_3XXD
+  type: terminal
+  code: V12.3XXD
+  description: Person boarding or alighting a pedal cycle injured in collision with two- or three-wheeled motor vehicle, subsequent
+    encounter
+- id: t_V12_3XXS
+  type: terminal
+  code: V12.3XXS
+  description: Person boarding or alighting a pedal cycle injured in collision with two- or three-wheeled motor vehicle, sequela
+- id: t_V12_4XXA
+  type: terminal
+  code: V12.4XXA
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, initial
+    encounter
+- id: t_V12_4XXD
+  type: terminal
+  code: V12.4XXD
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V12_4XXS
+  type: terminal
+  code: V12.4XXS
+  description: Pedal cycle driver injured in collision with two- or three-wheeled motor vehicle in traffic accident, sequela
+- id: t_V12_5XXA
+  type: terminal
+  code: V12.5XXA
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, initial
+    encounter
+- id: t_V12_5XXD
+  type: terminal
+  code: V12.5XXD
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V12_5XXS
+  type: terminal
+  code: V12.5XXS
+  description: Pedal cycle passenger injured in collision with two- or three-wheeled motor vehicle in traffic accident, sequela
+- id: t_V12_9XXA
+  type: terminal
+  code: V12.9XXA
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V12_9XXD
+  type: terminal
+  code: V12.9XXD
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V12_9XXS
+  type: terminal
+  code: V12.9XXS
+  description: Unspecified pedal cyclist injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela

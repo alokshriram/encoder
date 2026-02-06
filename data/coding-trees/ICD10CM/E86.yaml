@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E86
+  title: Volume depletion
+  description: Guided coding for volume depletion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E86
+nodes:
+- id: q_E86
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dehydration
+    code: dehydration
+    next: t_E86_0
+  - text: Hypovolemia
+    code: hypovolemia
+    next: t_E86_1
+  - text: unspecified
+    code: unspecified
+    next: t_E86_9
+- id: t_E86_0
+  type: terminal
+  code: E86.0
+  description: Dehydration
+- id: t_E86_1
+  type: terminal
+  code: E86.1
+  description: Hypovolemia
+- id: t_E86_9
+  type: terminal
+  code: E86.9
+  description: Volume depletion, unspecified

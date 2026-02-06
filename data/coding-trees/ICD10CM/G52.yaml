@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G52
+  title: Disorders of other cranial nerves
+  description: Guided coding for disorders of other cranial nerves
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G52
+nodes:
+- id: q_G52
+  type: question
+  question: 'Select the specific type of disorders of other cranial nerves:'
+  answers:
+  - text: olfactory nerve
+    code: olfactory_nerve
+    next: t_G52_0
+  - text: glossopharyngeal nerve
+    code: glossopharyngeal_nerve
+    next: t_G52_1
+  - text: vagus nerve
+    code: vagus_nerve
+    next: t_G52_2
+  - text: hypoglossal nerve
+    code: hypoglossal_nerve
+    next: t_G52_3
+  - text: multiple cranial nerves
+    code: multiple_cranial_nerves
+    next: t_G52_7
+  - text: specified cranial nerves
+    code: specified_cranial_nerves
+    next: t_G52_8
+  - text: Cranial nerve disorder, unspecified
+    code: cranial_nerve_disorder_unspeci
+    next: t_G52_9
+- id: t_G52_0
+  type: terminal
+  code: G52.0
+  description: Disorders of olfactory nerve
+- id: t_G52_1
+  type: terminal
+  code: G52.1
+  description: Disorders of glossopharyngeal nerve
+- id: t_G52_2
+  type: terminal
+  code: G52.2
+  description: Disorders of vagus nerve
+- id: t_G52_3
+  type: terminal
+  code: G52.3
+  description: Disorders of hypoglossal nerve
+- id: t_G52_7
+  type: terminal
+  code: G52.7
+  description: Disorders of multiple cranial nerves
+- id: t_G52_8
+  type: terminal
+  code: G52.8
+  description: Disorders of other specified cranial nerves
+- id: t_G52_9
+  type: terminal
+  code: G52.9
+  description: Cranial nerve disorder, unspecified

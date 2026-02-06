@@ -1,0 +1,332 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M51
+  title: Thoracic, thoracolumbar, and lumbosacral intervertebral disc disorders
+  description: Guided coding for thoracic, thoracolumbar, and lumbosacral intervertebral disc disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M51
+nodes:
+- id: q_M51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: thoracolumbar and lumbosacral intervertebral disc disorders with myelopathy
+    code: thoracolumbar_and_lumbosacral_
+    next: q_M51_0
+  - text: thoracolumbar and lumbosacral intervertebral disc disorders with radiculopathy
+    code: thoracolumbar_and_lumbosacral__2
+    next: q_M51_1
+  - text: Other thoracic, thoracolumbar and lumbosacral intervertebral disc displacement
+    code: other_thoracic_thoracolumbar_a
+    next: q_M51_2
+  - text: Other thoracic, thoracolumbar and lumbosacral intervertebral disc degeneration
+    code: other_thoracic_thoracolumbar_a_2
+    next: q_M51_3
+  - text: Schmorl's nodes
+    code: schmorl_s_nodes
+    next: q_M51_4
+  - text: Other thoracic, thoracolumbar and lumbosacral intervertebral disc disorders
+    code: other_thoracic_thoracolumbar_a_3
+    next: q_M51_8
+  - text: Unspecified thoracic, thoracolumbar and lumbosacral intervertebral disc disorder
+    code: unspecified_thoracic_thoracolu
+    next: t_M51_9
+  - text: Other lumbar and lumbosacral annulus fibrosus disc defects
+    code: other_lumbar_and_lumbosacral_a
+    next: q_M51_A
+- id: q_M51_0
+  type: question
+  question: 'Select the specific type of thoracic, thoracolumbar and lumbosacral intervertebral disc disorders with myelopathy:'
+  answers:
+  - text: Intervertebral disc disorders with myelopathy, thoracic region
+    code: intervertebral_disc_disorders_
+    next: t_M51_04
+  - text: Intervertebral disc disorders with myelopathy, thoracolumbar region
+    code: intervertebral_disc_disorders__2
+    next: t_M51_05
+  - text: Intervertebral disc disorders with myelopathy, lumbar region
+    code: intervertebral_disc_disorders__3
+    next: t_M51_06
+- id: q_M51_1
+  type: question
+  question: 'Select the specific type of thoracic, thoracolumbar and lumbosacral intervertebral disc disorders with radiculopathy:'
+  answers:
+  - text: Intervertebral disc disorders with radiculopathy, thoracic region
+    code: intervertebral_disc_disorders_
+    next: t_M51_14
+  - text: Intervertebral disc disorders with radiculopathy, thoracolumbar region
+    code: intervertebral_disc_disorders__2
+    next: t_M51_15
+  - text: Intervertebral disc disorders with radiculopathy, lumbar region
+    code: intervertebral_disc_disorders__3
+    next: t_M51_16
+  - text: Intervertebral disc disorders with radiculopathy, lumbosacral region
+    code: intervertebral_disc_disorders__4
+    next: t_M51_17
+- id: q_M51_2
+  type: question
+  question: 'Select the specific type of other thoracic, thoracolumbar and lumbosacral intervertebral disc displacement:'
+  answers:
+  - text: intervertebral disc displacement, thoracic region
+    code: intervertebral_disc_displaceme
+    next: t_M51_24
+  - text: intervertebral disc displacement, thoracolumbar region
+    code: intervertebral_disc_displaceme_2
+    next: t_M51_25
+  - text: intervertebral disc displacement, lumbar region
+    code: intervertebral_disc_displaceme_3
+    next: t_M51_26
+  - text: intervertebral disc displacement, lumbosacral region
+    code: intervertebral_disc_displaceme_4
+    next: t_M51_27
+- id: q_M51_36
+  type: question
+  question: 'Select the specific type of other intervertebral disc degeneration, lumbar region:'
+  answers:
+  - text: with discogenic back pain only
+    code: with_discogenic_back_pain_only
+    next: t_M51_360
+  - text: with lower extremity pain only
+    code: with_lower_extremity_pain_only
+    next: t_M51_361
+  - text: with discogenic back pain and lower extremity pain
+    code: with_discogenic_back_pain_and_
+    next: t_M51_362
+  - text: without mention of lumbar back pain or lower extremity pain
+    code: without_mention_of_lumbar_back
+    next: t_M51_369
+- id: q_M51_37
+  type: question
+  question: 'Select the specific type of other intervertebral disc degeneration, lumbosacral region:'
+  answers:
+  - text: with discogenic back pain only
+    code: with_discogenic_back_pain_only
+    next: t_M51_370
+  - text: with lower extremity pain only
+    code: with_lower_extremity_pain_only
+    next: t_M51_371
+  - text: with discogenic back pain and lower extremity pain
+    code: with_discogenic_back_pain_and_
+    next: t_M51_372
+  - text: without mention of lumbar back pain or lower extremity pain
+    code: without_mention_of_lumbar_back
+    next: t_M51_379
+- id: q_M51_3
+  type: question
+  question: 'Select the specific type of other thoracic, thoracolumbar and lumbosacral intervertebral disc degeneration:'
+  answers:
+  - text: intervertebral disc degeneration, thoracic region
+    code: intervertebral_disc_degenerati
+    next: t_M51_34
+  - text: intervertebral disc degeneration, thoracolumbar region
+    code: intervertebral_disc_degenerati_2
+    next: t_M51_35
+  - text: intervertebral disc degeneration, lumbar region
+    code: intervertebral_disc_degenerati_3
+    next: q_M51_36
+  - text: intervertebral disc degeneration, lumbosacral region
+    code: intervertebral_disc_degenerati_4
+    next: q_M51_37
+- id: q_M51_4
+  type: question
+  question: 'Select the specific type of schmorl''s nodes:'
+  answers:
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M51_44
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M51_45
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M51_46
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M51_47
+- id: q_M51_8
+  type: question
+  question: 'Select the specific type of other thoracic, thoracolumbar and lumbosacral intervertebral disc disorders:'
+  answers:
+  - text: intervertebral disc disorders, thoracic region
+    code: intervertebral_disc_disorders_
+    next: t_M51_84
+  - text: intervertebral disc disorders, thoracolumbar region
+    code: intervertebral_disc_disorders__2
+    next: t_M51_85
+  - text: intervertebral disc disorders, lumbar region
+    code: intervertebral_disc_disorders__3
+    next: t_M51_86
+  - text: intervertebral disc disorders, lumbosacral region
+    code: intervertebral_disc_disorders__4
+    next: t_M51_87
+- id: q_M51_A
+  type: question
+  question: 'Select the specific type of other lumbar and lumbosacral annulus fibrosus disc defects:'
+  answers:
+  - text: Intervertebral annulus fibrosus defect, lumbar region, unspecified size
+    code: intervertebral_annulus_fibrosu
+    next: t_M51_A0
+  - text: Intervertebral annulus fibrosus defect, small, lumbar region
+    code: intervertebral_annulus_fibrosu_2
+    next: t_M51_A1
+  - text: Intervertebral annulus fibrosus defect, large, lumbar region
+    code: intervertebral_annulus_fibrosu_3
+    next: t_M51_A2
+  - text: Intervertebral annulus fibrosus defect, lumbosacral region, unspecified size
+    code: intervertebral_annulus_fibrosu_4
+    next: t_M51_A3
+  - text: Intervertebral annulus fibrosus defect, small, lumbosacral region
+    code: intervertebral_annulus_fibrosu_5
+    next: t_M51_A4
+  - text: Intervertebral annulus fibrosus defect, large, lumbosacral region
+    code: intervertebral_annulus_fibrosu_6
+    next: t_M51_A5
+- id: t_M51_04
+  type: terminal
+  code: M51.04
+  description: Intervertebral disc disorders with myelopathy, thoracic region
+- id: t_M51_05
+  type: terminal
+  code: M51.05
+  description: Intervertebral disc disorders with myelopathy, thoracolumbar region
+- id: t_M51_06
+  type: terminal
+  code: M51.06
+  description: Intervertebral disc disorders with myelopathy, lumbar region
+- id: t_M51_14
+  type: terminal
+  code: M51.14
+  description: Intervertebral disc disorders with radiculopathy, thoracic region
+- id: t_M51_15
+  type: terminal
+  code: M51.15
+  description: Intervertebral disc disorders with radiculopathy, thoracolumbar region
+- id: t_M51_16
+  type: terminal
+  code: M51.16
+  description: Intervertebral disc disorders with radiculopathy, lumbar region
+- id: t_M51_17
+  type: terminal
+  code: M51.17
+  description: Intervertebral disc disorders with radiculopathy, lumbosacral region
+- id: t_M51_24
+  type: terminal
+  code: M51.24
+  description: Other intervertebral disc displacement, thoracic region
+- id: t_M51_25
+  type: terminal
+  code: M51.25
+  description: Other intervertebral disc displacement, thoracolumbar region
+- id: t_M51_26
+  type: terminal
+  code: M51.26
+  description: Other intervertebral disc displacement, lumbar region
+- id: t_M51_27
+  type: terminal
+  code: M51.27
+  description: Other intervertebral disc displacement, lumbosacral region
+- id: t_M51_34
+  type: terminal
+  code: M51.34
+  description: Other intervertebral disc degeneration, thoracic region
+- id: t_M51_35
+  type: terminal
+  code: M51.35
+  description: Other intervertebral disc degeneration, thoracolumbar region
+- id: t_M51_360
+  type: terminal
+  code: M51.360
+  description: Other intervertebral disc degeneration, lumbar region with discogenic back pain only
+- id: t_M51_361
+  type: terminal
+  code: M51.361
+  description: Other intervertebral disc degeneration, lumbar region with lower extremity pain only
+- id: t_M51_362
+  type: terminal
+  code: M51.362
+  description: Other intervertebral disc degeneration, lumbar region with discogenic back pain and lower extremity pain
+- id: t_M51_369
+  type: terminal
+  code: M51.369
+  description: Other intervertebral disc degeneration, lumbar region without mention of lumbar back pain or lower extremity
+    pain
+- id: t_M51_370
+  type: terminal
+  code: M51.370
+  description: Other intervertebral disc degeneration, lumbosacral region with discogenic back pain only
+- id: t_M51_371
+  type: terminal
+  code: M51.371
+  description: Other intervertebral disc degeneration, lumbosacral region with lower extremity pain only
+- id: t_M51_372
+  type: terminal
+  code: M51.372
+  description: Other intervertebral disc degeneration, lumbosacral region with discogenic back pain and lower extremity pain
+- id: t_M51_379
+  type: terminal
+  code: M51.379
+  description: Other intervertebral disc degeneration, lumbosacral region without mention of lumbar back pain or lower extremity
+    pain
+- id: t_M51_44
+  type: terminal
+  code: M51.44
+  description: Schmorl's nodes, thoracic region
+- id: t_M51_45
+  type: terminal
+  code: M51.45
+  description: Schmorl's nodes, thoracolumbar region
+- id: t_M51_46
+  type: terminal
+  code: M51.46
+  description: Schmorl's nodes, lumbar region
+- id: t_M51_47
+  type: terminal
+  code: M51.47
+  description: Schmorl's nodes, lumbosacral region
+- id: t_M51_84
+  type: terminal
+  code: M51.84
+  description: Other intervertebral disc disorders, thoracic region
+- id: t_M51_85
+  type: terminal
+  code: M51.85
+  description: Other intervertebral disc disorders, thoracolumbar region
+- id: t_M51_86
+  type: terminal
+  code: M51.86
+  description: Other intervertebral disc disorders, lumbar region
+- id: t_M51_87
+  type: terminal
+  code: M51.87
+  description: Other intervertebral disc disorders, lumbosacral region
+- id: t_M51_9
+  type: terminal
+  code: M51.9
+  description: Unspecified thoracic, thoracolumbar and lumbosacral intervertebral disc disorder
+- id: t_M51_A0
+  type: terminal
+  code: M51.A0
+  description: Intervertebral annulus fibrosus defect, lumbar region, unspecified size
+- id: t_M51_A1
+  type: terminal
+  code: M51.A1
+  description: Intervertebral annulus fibrosus defect, small, lumbar region
+- id: t_M51_A2
+  type: terminal
+  code: M51.A2
+  description: Intervertebral annulus fibrosus defect, large, lumbar region
+- id: t_M51_A3
+  type: terminal
+  code: M51.A3
+  description: Intervertebral annulus fibrosus defect, lumbosacral region, unspecified size
+- id: t_M51_A4
+  type: terminal
+  code: M51.A4
+  description: Intervertebral annulus fibrosus defect, small, lumbosacral region
+- id: t_M51_A5
+  type: terminal
+  code: M51.A5
+  description: Intervertebral annulus fibrosus defect, large, lumbosacral region

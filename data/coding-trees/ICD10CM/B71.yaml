@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B71
+  title: Other cestode infections
+  description: Guided coding for other cestode infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B71
+nodes:
+- id: q_B71
+  type: question
+  question: 'Select the specific type of other cestode infections:'
+  answers:
+  - text: Hymenolepiasis
+    code: hymenolepiasis
+    next: t_B71_0
+  - text: Dipylidiasis
+    code: dipylidiasis
+    next: t_B71_1
+  - text: specified cestode infections
+    code: specified_cestode_infections
+    next: t_B71_8
+  - text: Cestode infection, unspecified
+    code: cestode_infection_unspecified
+    next: t_B71_9
+- id: t_B71_0
+  type: terminal
+  code: B71.0
+  description: Hymenolepiasis
+- id: t_B71_1
+  type: terminal
+  code: B71.1
+  description: Dipylidiasis
+- id: t_B71_8
+  type: terminal
+  code: B71.8
+  description: Other specified cestode infections
+- id: t_B71_9
+  type: terminal
+  code: B71.9
+  description: Cestode infection, unspecified

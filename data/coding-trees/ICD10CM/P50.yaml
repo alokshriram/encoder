@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P50
+  title: Newborn affected by intrauterine (fetal) blood loss
+  description: Guided coding for newborn affected by intrauterine (fetal) blood loss
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P50
+nodes:
+- id: q_P50
+  type: question
+  question: 'Select the specific type of newborn affected by intrauterine (fetal) blood loss:'
+  answers:
+  - text: from vasa previa
+    code: from_vasa_previa
+    next: t_P50_0
+  - text: from ruptured cord
+    code: from_ruptured_cord
+    next: t_P50_1
+  - text: from placenta
+    code: from_placenta
+    next: t_P50_2
+  - text: hemorrhage into co-twin
+    code: hemorrhage_into_co_twin
+    next: t_P50_3
+  - text: hemorrhage into maternal circulation
+    code: hemorrhage_into_maternal_circu
+    next: t_P50_4
+  - text: from cut end of co-twin's cord
+    code: from_cut_end_of_co_twin_s_cord
+    next: t_P50_5
+  - text: other intrauterine (fetal) blood loss
+    code: other_intrauterine_fetal_blood
+    next: t_P50_8
+  - text: unspecified
+    code: unspecified
+    next: t_P50_9
+- id: t_P50_0
+  type: terminal
+  code: P50.0
+  description: Newborn affected by intrauterine (fetal) blood loss from vasa previa
+- id: t_P50_1
+  type: terminal
+  code: P50.1
+  description: Newborn affected by intrauterine (fetal) blood loss from ruptured cord
+- id: t_P50_2
+  type: terminal
+  code: P50.2
+  description: Newborn affected by intrauterine (fetal) blood loss from placenta
+- id: t_P50_3
+  type: terminal
+  code: P50.3
+  description: Newborn affected by hemorrhage into co-twin
+- id: t_P50_4
+  type: terminal
+  code: P50.4
+  description: Newborn affected by hemorrhage into maternal circulation
+- id: t_P50_5
+  type: terminal
+  code: P50.5
+  description: Newborn affected by intrauterine (fetal) blood loss from cut end of co-twin's cord
+- id: t_P50_8
+  type: terminal
+  code: P50.8
+  description: Newborn affected by other intrauterine (fetal) blood loss
+- id: t_P50_9
+  type: terminal
+  code: P50.9
+  description: Newborn affected by intrauterine (fetal) blood loss, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C09
+  title: Malignant neoplasm of tonsil
+  description: Guided coding for malignant neoplasm of tonsil
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C09
+nodes:
+- id: q_C09
+  type: question
+  question: 'Select the specific type of malignant neoplasm of tonsil:'
+  answers:
+  - text: lar fossa
+    code: lar_fossa
+    next: t_C09_0
+  - text: lar pillar (anterior) (posterior)
+    code: lar_pillar_anterior_posterior
+    next: t_C09_1
+  - text: overlapping sites of tonsil
+    code: overlapping_sites_of_tonsil
+    next: t_C09_8
+  - text: unspecified
+    code: unspecified
+    next: t_C09_9
+- id: t_C09_0
+  type: terminal
+  code: C09.0
+  description: Malignant neoplasm of tonsillar fossa
+- id: t_C09_1
+  type: terminal
+  code: C09.1
+  description: Malignant neoplasm of tonsillar pillar (anterior) (posterior)
+- id: t_C09_8
+  type: terminal
+  code: C09.8
+  description: Malignant neoplasm of overlapping sites of tonsil
+- id: t_C09_9
+  type: terminal
+  code: C09.9
+  description: Malignant neoplasm of tonsil, unspecified

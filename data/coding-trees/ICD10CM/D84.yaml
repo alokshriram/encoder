@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D84
+  title: Other immunodeficiencies
+  description: Guided coding for other immunodeficiencies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D84
+nodes:
+- id: q_D84
+  type: question
+  question: 'Select the specific type of other immunodeficiencies:'
+  answers:
+  - text: Lymphocyte function antigen-1 [LFA-1] defect
+    code: lymphocyte_function_antigen_1_
+    next: t_D84_0
+  - text: Defects in the complement system
+    code: defects_in_the_complement_syst
+    next: t_D84_1
+  - text: specified immunodeficiencies
+    code: specified_immunodeficiencies
+    next: q_D84_8
+  - text: Immunodeficiency, unspecified
+    code: immunodeficiency_unspecified
+    next: t_D84_9
+- id: q_D84_82
+  type: question
+  question: 'Select the specific type of immunodeficiency due to drugs and external causes:'
+  answers:
+  - text: Immunodeficiency due to drugs
+    code: immunodeficiency_due_to_drugs
+    next: t_D84_821
+  - text: external causes
+    code: external_causes
+    next: t_D84_822
+- id: q_D84_8
+  type: question
+  question: 'Select the specific type of other specified immunodeficiencies:'
+  answers:
+  - text: Immunodeficiency due to conditions classified elsewhere
+    code: immunodeficiency_due_to_condit
+    next: t_D84_81
+  - text: Immunodeficiency due to drugs and external causes
+    code: immunodeficiency_due_to_drugs_
+    next: q_D84_82
+  - text: immunodeficiencies
+    code: immunodeficiencies
+    next: t_D84_89
+- id: t_D84_0
+  type: terminal
+  code: D84.0
+  description: Lymphocyte function antigen-1 [LFA-1] defect
+- id: t_D84_1
+  type: terminal
+  code: D84.1
+  description: Defects in the complement system
+- id: t_D84_81
+  type: terminal
+  code: D84.81
+  description: Immunodeficiency due to conditions classified elsewhere
+- id: t_D84_821
+  type: terminal
+  code: D84.821
+  description: Immunodeficiency due to drugs
+- id: t_D84_822
+  type: terminal
+  code: D84.822
+  description: Immunodeficiency due to external causes
+- id: t_D84_89
+  type: terminal
+  code: D84.89
+  description: Other immunodeficiencies
+- id: t_D84_9
+  type: terminal
+  code: D84.9
+  description: Immunodeficiency, unspecified

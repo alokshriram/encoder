@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P24
+  title: Neonatal aspiration
+  description: Guided coding for neonatal aspiration
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P24
+nodes:
+- id: q_P24
+  type: question
+  question: 'Select the specific type of neonatal aspiration:'
+  answers:
+  - text: Meconium aspiration
+    code: meconium_aspiration
+    next: q_P24_0
+  - text: of (clear) amniotic fluid and mucus
+    code: of_clear_amniotic_fluid_and_mu
+    next: q_P24_1
+  - text: of blood
+    code: of_blood
+    next: q_P24_2
+  - text: of milk and regurgitated food
+    code: of_milk_and_regurgitated_food
+    next: q_P24_3
+  - text: Other neonatal aspiration
+    code: other_neonatal_aspiration
+    next: q_P24_8
+  - text: unspecified
+    code: unspecified
+    next: t_P24_9
+- id: q_P24_0
+  type: question
+  question: 'Select the specific type of meconium aspiration:'
+  answers:
+  - text: without respiratory symptoms
+    code: without_respiratory_symptoms
+    next: t_P24_00
+  - text: with respiratory symptoms
+    code: with_respiratory_symptoms
+    next: t_P24_01
+- id: q_P24_1
+  type: question
+  question: 'Select the specific type of neonatal aspiration of (clear) amniotic fluid and mucus:'
+  answers:
+  - text: without respiratory symptoms
+    code: without_respiratory_symptoms
+    next: t_P24_10
+  - text: with respiratory symptoms
+    code: with_respiratory_symptoms
+    next: t_P24_11
+- id: q_P24_2
+  type: question
+  question: 'Select the specific type of neonatal aspiration of blood:'
+  answers:
+  - text: without respiratory symptoms
+    code: without_respiratory_symptoms
+    next: t_P24_20
+  - text: with respiratory symptoms
+    code: with_respiratory_symptoms
+    next: t_P24_21
+- id: q_P24_3
+  type: question
+  question: 'Select the specific type of neonatal aspiration of milk and regurgitated food:'
+  answers:
+  - text: without respiratory symptoms
+    code: without_respiratory_symptoms
+    next: t_P24_30
+  - text: with respiratory symptoms
+    code: with_respiratory_symptoms
+    next: t_P24_31
+- id: q_P24_8
+  type: question
+  question: 'Select the specific type of other neonatal aspiration:'
+  answers:
+  - text: without respiratory symptoms
+    code: without_respiratory_symptoms
+    next: t_P24_80
+  - text: with respiratory symptoms
+    code: with_respiratory_symptoms
+    next: t_P24_81
+- id: t_P24_00
+  type: terminal
+  code: P24.00
+  description: Meconium aspiration without respiratory symptoms
+- id: t_P24_01
+  type: terminal
+  code: P24.01
+  description: Meconium aspiration with respiratory symptoms
+- id: t_P24_10
+  type: terminal
+  code: P24.10
+  description: Neonatal aspiration of (clear) amniotic fluid and mucus without respiratory symptoms
+- id: t_P24_11
+  type: terminal
+  code: P24.11
+  description: Neonatal aspiration of (clear) amniotic fluid and mucus with respiratory symptoms
+- id: t_P24_20
+  type: terminal
+  code: P24.20
+  description: Neonatal aspiration of blood without respiratory symptoms
+- id: t_P24_21
+  type: terminal
+  code: P24.21
+  description: Neonatal aspiration of blood with respiratory symptoms
+- id: t_P24_30
+  type: terminal
+  code: P24.30
+  description: Neonatal aspiration of milk and regurgitated food without respiratory symptoms
+- id: t_P24_31
+  type: terminal
+  code: P24.31
+  description: Neonatal aspiration of milk and regurgitated food with respiratory symptoms
+- id: t_P24_80
+  type: terminal
+  code: P24.80
+  description: Other neonatal aspiration without respiratory symptoms
+- id: t_P24_81
+  type: terminal
+  code: P24.81
+  description: Other neonatal aspiration with respiratory symptoms
+- id: t_P24_9
+  type: terminal
+  code: P24.9
+  description: Neonatal aspiration, unspecified

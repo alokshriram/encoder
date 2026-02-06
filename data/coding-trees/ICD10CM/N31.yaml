@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N31
+  title: Neuromuscular dysfunction of bladder, not elsewhere classified
+  description: Guided coding for neuromuscular dysfunction of bladder, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N31
+nodes:
+- id: q_N31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Uninhibited neuropathic bladder, not elsewhere classified
+    code: uninhibited_neuropathic_bladde
+    next: t_N31_0
+  - text: Reflex neuropathic bladder, not elsewhere classified
+    code: reflex_neuropathic_bladder_not
+    next: t_N31_1
+  - text: Flaccid neuropathic bladder, not elsewhere classified
+    code: flaccid_neuropathic_bladder_no
+    next: t_N31_2
+  - text: Other neuromuscular dysfunction of bladder
+    code: other_neuromuscular_dysfunctio
+    next: t_N31_8
+  - text: unspecified
+    code: unspecified
+    next: t_N31_9
+- id: t_N31_0
+  type: terminal
+  code: N31.0
+  description: Uninhibited neuropathic bladder, not elsewhere classified
+- id: t_N31_1
+  type: terminal
+  code: N31.1
+  description: Reflex neuropathic bladder, not elsewhere classified
+- id: t_N31_2
+  type: terminal
+  code: N31.2
+  description: Flaccid neuropathic bladder, not elsewhere classified
+- id: t_N31_8
+  type: terminal
+  code: N31.8
+  description: Other neuromuscular dysfunction of bladder
+- id: t_N31_9
+  type: terminal
+  code: N31.9
+  description: Neuromuscular dysfunction of bladder, unspecified

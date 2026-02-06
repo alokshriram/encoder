@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C47
+  title: Malignant neoplasm of peripheral nerves and autonomic nervous system
+  description: Guided coding for malignant neoplasm of peripheral nerves and autonomic nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C47
+nodes:
+- id: q_C47
+  type: question
+  question: 'Select the specific type of malignant neoplasm of peripheral nerves and autonomic nervous system:'
+  answers:
+  - text: of head, face and neck
+    code: of_head_face_and_neck
+    next: t_C47_0
+  - text: of upper limb, including shoulder
+    code: of_upper_limb_including_should
+    next: q_C47_1
+  - text: of lower limb, including hip
+    code: of_lower_limb_including_hip
+    next: q_C47_2
+  - text: of thorax
+    code: of_thorax
+    next: t_C47_3
+  - text: of abdomen
+    code: of_abdomen
+    next: t_C47_4
+  - text: of pelvis
+    code: of_pelvis
+    next: t_C47_5
+  - text: of trunk, unspecified
+    code: of_trunk_unspecified
+    next: t_C47_6
+  - text: overlapping sites of peripheral nerves and autonomic nervous system
+    code: overlapping_sites_of_periphera
+    next: t_C47_8
+  - text: unspecified
+    code: unspecified
+    next: t_C47_9
+- id: q_C47_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_C47_10
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_C47_11
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_C47_12
+- id: q_C47_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_C47_20
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_C47_21
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_C47_22
+- id: t_C47_0
+  type: terminal
+  code: C47.0
+  description: Malignant neoplasm of peripheral nerves of head, face and neck
+- id: t_C47_10
+  type: terminal
+  code: C47.10
+  description: Malignant neoplasm of peripheral nerves of unspecified upper limb, including shoulder
+- id: t_C47_11
+  type: terminal
+  code: C47.11
+  description: Malignant neoplasm of peripheral nerves of right upper limb, including shoulder
+- id: t_C47_12
+  type: terminal
+  code: C47.12
+  description: Malignant neoplasm of peripheral nerves of left upper limb, including shoulder
+- id: t_C47_20
+  type: terminal
+  code: C47.20
+  description: Malignant neoplasm of peripheral nerves of unspecified lower limb, including hip
+- id: t_C47_21
+  type: terminal
+  code: C47.21
+  description: Malignant neoplasm of peripheral nerves of right lower limb, including hip
+- id: t_C47_22
+  type: terminal
+  code: C47.22
+  description: Malignant neoplasm of peripheral nerves of left lower limb, including hip
+- id: t_C47_3
+  type: terminal
+  code: C47.3
+  description: Malignant neoplasm of peripheral nerves of thorax
+- id: t_C47_4
+  type: terminal
+  code: C47.4
+  description: Malignant neoplasm of peripheral nerves of abdomen
+- id: t_C47_5
+  type: terminal
+  code: C47.5
+  description: Malignant neoplasm of peripheral nerves of pelvis
+- id: t_C47_6
+  type: terminal
+  code: C47.6
+  description: Malignant neoplasm of peripheral nerves of trunk, unspecified
+- id: t_C47_8
+  type: terminal
+  code: C47.8
+  description: Malignant neoplasm of overlapping sites of peripheral nerves and autonomic nervous system
+- id: t_C47_9
+  type: terminal
+  code: C47.9
+  description: Malignant neoplasm of peripheral nerves and autonomic nervous system, unspecified

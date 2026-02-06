@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C49
+  title: Malignant neoplasm of other connective and soft tissue
+  description: Guided coding for malignant neoplasm of other connective and soft tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C49
+nodes:
+- id: q_C49
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other connective and soft tissue:'
+  answers:
+  - text: connective and soft tissue of head, face and neck
+    code: connective_and_soft_tissue_of_
+    next: t_C49_0
+  - text: connective and soft tissue of upper limb, including shoulder
+    code: connective_and_soft_tissue_of__2
+    next: q_C49_1
+  - text: connective and soft tissue of lower limb, including hip
+    code: connective_and_soft_tissue_of__3
+    next: q_C49_2
+  - text: connective and soft tissue of thorax
+    code: connective_and_soft_tissue_of__4
+    next: t_C49_3
+  - text: connective and soft tissue of abdomen
+    code: connective_and_soft_tissue_of__5
+    next: t_C49_4
+  - text: connective and soft tissue of pelvis
+    code: connective_and_soft_tissue_of__6
+    next: t_C49_5
+  - text: connective and soft tissue of trunk, unspecified
+    code: connective_and_soft_tissue_of__7
+    next: t_C49_6
+  - text: overlapping sites of connective and soft tissue
+    code: overlapping_sites_of_connectiv
+    next: t_C49_8
+  - text: connective and soft tissue, unspecified
+    code: connective_and_soft_tissue_uns
+    next: t_C49_9
+  - text: Gastrointestinal stromal tumor
+    code: gastrointestinal_stromal_tumor
+    next: q_C49_A
+- id: q_C49_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_C49_10
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_C49_11
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_C49_12
+- id: q_C49_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_C49_20
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_C49_21
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_C49_22
+- id: q_C49_A
+  type: question
+  question: 'Select the specific type of gastrointestinal stromal tumor:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C49_A0
+  - text: of esophagus
+    code: of_esophagus
+    next: t_C49_A1
+  - text: of stomach
+    code: of_stomach
+    next: t_C49_A2
+  - text: of small intestine
+    code: of_small_intestine
+    next: t_C49_A3
+  - text: of large intestine
+    code: of_large_intestine
+    next: t_C49_A4
+  - text: of rectum
+    code: of_rectum
+    next: t_C49_A5
+  - text: of other sites
+    code: of_other_sites
+    next: t_C49_A9
+- id: t_C49_0
+  type: terminal
+  code: C49.0
+  description: Malignant neoplasm of connective and soft tissue of head, face and neck
+- id: t_C49_10
+  type: terminal
+  code: C49.10
+  description: Malignant neoplasm of connective and soft tissue of unspecified upper limb, including shoulder
+- id: t_C49_11
+  type: terminal
+  code: C49.11
+  description: Malignant neoplasm of connective and soft tissue of right upper limb, including shoulder
+- id: t_C49_12
+  type: terminal
+  code: C49.12
+  description: Malignant neoplasm of connective and soft tissue of left upper limb, including shoulder
+- id: t_C49_20
+  type: terminal
+  code: C49.20
+  description: Malignant neoplasm of connective and soft tissue of unspecified lower limb, including hip
+- id: t_C49_21
+  type: terminal
+  code: C49.21
+  description: Malignant neoplasm of connective and soft tissue of right lower limb, including hip
+- id: t_C49_22
+  type: terminal
+  code: C49.22
+  description: Malignant neoplasm of connective and soft tissue of left lower limb, including hip
+- id: t_C49_3
+  type: terminal
+  code: C49.3
+  description: Malignant neoplasm of connective and soft tissue of thorax
+- id: t_C49_4
+  type: terminal
+  code: C49.4
+  description: Malignant neoplasm of connective and soft tissue of abdomen
+- id: t_C49_5
+  type: terminal
+  code: C49.5
+  description: Malignant neoplasm of connective and soft tissue of pelvis
+- id: t_C49_6
+  type: terminal
+  code: C49.6
+  description: Malignant neoplasm of connective and soft tissue of trunk, unspecified
+- id: t_C49_8
+  type: terminal
+  code: C49.8
+  description: Malignant neoplasm of overlapping sites of connective and soft tissue
+- id: t_C49_9
+  type: terminal
+  code: C49.9
+  description: Malignant neoplasm of connective and soft tissue, unspecified
+- id: t_C49_A0
+  type: terminal
+  code: C49.A0
+  description: Gastrointestinal stromal tumor, unspecified site
+- id: t_C49_A1
+  type: terminal
+  code: C49.A1
+  description: Gastrointestinal stromal tumor of esophagus
+- id: t_C49_A2
+  type: terminal
+  code: C49.A2
+  description: Gastrointestinal stromal tumor of stomach
+- id: t_C49_A3
+  type: terminal
+  code: C49.A3
+  description: Gastrointestinal stromal tumor of small intestine
+- id: t_C49_A4
+  type: terminal
+  code: C49.A4
+  description: Gastrointestinal stromal tumor of large intestine
+- id: t_C49_A5
+  type: terminal
+  code: C49.A5
+  description: Gastrointestinal stromal tumor of rectum
+- id: t_C49_A9
+  type: terminal
+  code: C49.A9
+  description: Gastrointestinal stromal tumor of other sites

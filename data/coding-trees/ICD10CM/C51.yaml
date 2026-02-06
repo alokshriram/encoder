@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C51
+  title: Malignant neoplasm of vulva
+  description: Guided coding for malignant neoplasm of vulva
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C51
+nodes:
+- id: q_C51
+  type: question
+  question: 'Select the specific type of malignant neoplasm of vulva:'
+  answers:
+  - text: labium majus
+    code: labium_majus
+    next: t_C51_0
+  - text: labium minus
+    code: labium_minus
+    next: t_C51_1
+  - text: clitoris
+    code: clitoris
+    next: t_C51_2
+  - text: overlapping sites of vulva
+    code: overlapping_sites_of_vulva
+    next: t_C51_8
+  - text: unspecified
+    code: unspecified
+    next: t_C51_9
+- id: t_C51_0
+  type: terminal
+  code: C51.0
+  description: Malignant neoplasm of labium majus
+- id: t_C51_1
+  type: terminal
+  code: C51.1
+  description: Malignant neoplasm of labium minus
+- id: t_C51_2
+  type: terminal
+  code: C51.2
+  description: Malignant neoplasm of clitoris
+- id: t_C51_8
+  type: terminal
+  code: C51.8
+  description: Malignant neoplasm of overlapping sites of vulva
+- id: t_C51_9
+  type: terminal
+  code: C51.9
+  description: Malignant neoplasm of vulva, unspecified

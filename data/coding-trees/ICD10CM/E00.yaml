@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E00
+  title: Congenital iodine-deficiency syndrome
+  description: Guided coding for congenital iodine-deficiency syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E00
+nodes:
+- id: q_E00
+  type: question
+  question: 'Select the specific type of congenital iodine-deficiency syndrome:'
+  answers:
+  - text: neurological type
+    code: neurological_type
+    next: t_E00_0
+  - text: myxedematous type
+    code: myxedematous_type
+    next: t_E00_1
+  - text: mixed type
+    code: mixed_type
+    next: t_E00_2
+  - text: unspecified
+    code: unspecified
+    next: t_E00_9
+- id: t_E00_0
+  type: terminal
+  code: E00.0
+  description: Congenital iodine-deficiency syndrome, neurological type
+- id: t_E00_1
+  type: terminal
+  code: E00.1
+  description: Congenital iodine-deficiency syndrome, myxedematous type
+- id: t_E00_2
+  type: terminal
+  code: E00.2
+  description: Congenital iodine-deficiency syndrome, mixed type
+- id: t_E00_9
+  type: terminal
+  code: E00.9
+  description: Congenital iodine-deficiency syndrome, unspecified

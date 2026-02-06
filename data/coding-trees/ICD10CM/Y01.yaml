@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y01
+  title: Assault by pushing from high place
+  description: Guided coding for assault by pushing from high place
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y01
+nodes:
+- id: q_Y01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y01_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y01_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y01_XXXS
+- id: t_Y01_XXXA
+  type: terminal
+  code: Y01.XXXA
+  description: Assault by pushing from high place, initial encounter
+- id: t_Y01_XXXD
+  type: terminal
+  code: Y01.XXXD
+  description: Assault by pushing from high place, subsequent encounter
+- id: t_Y01_XXXS
+  type: terminal
+  code: Y01.XXXS
+  description: Assault by pushing from high place, sequela

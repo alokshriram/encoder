@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D22
+  title: Melanocytic nevi
+  description: Guided coding for melanocytic nevi
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D22
+nodes:
+- id: q_D22
+  type: question
+  question: 'Select the specific type of melanocytic nevi:'
+  answers:
+  - text: of lip
+    code: of_lip
+    next: t_D22_0
+  - text: of eyelid, including canthus
+    code: of_eyelid_including_canthus
+    next: q_D22_1
+  - text: of ear and external auricular canal
+    code: of_ear_and_external_auricular_
+    next: q_D22_2
+  - text: of other and unspecified parts of face
+    code: of_other_and_unspecified_parts
+    next: q_D22_3
+  - text: of scalp and neck
+    code: of_scalp_and_neck
+    next: t_D22_4
+  - text: of trunk
+    code: of_trunk
+    next: t_D22_5
+  - text: of upper limb, including shoulder
+    code: of_upper_limb_including_should
+    next: q_D22_6
+  - text: of lower limb, including hip
+    code: of_lower_limb_including_hip
+    next: q_D22_7
+  - text: unspecified
+    code: unspecified
+    next: t_D22_9
+- id: q_D22_11
+  type: question
+  question: 'Select the specific type of melanocytic nevi of right eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_D22_111
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_D22_112
+- id: q_D22_12
+  type: question
+  question: 'Select the specific type of melanocytic nevi of left eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_D22_121
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_D22_122
+- id: q_D22_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eyelid, including canthus
+    code: unspecified_eyelid_including_c
+    next: t_D22_10
+  - text: right eyelid, including canthus
+    code: right_eyelid_including_canthus
+    next: q_D22_11
+  - text: left eyelid, including canthus
+    code: left_eyelid_including_canthus
+    next: q_D22_12
+- id: q_D22_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear and external auricular canal
+    code: unspecified_ear_and_external_a
+    next: t_D22_20
+  - text: right ear and external auricular canal
+    code: right_ear_and_external_auricul
+    next: t_D22_21
+  - text: left ear and external auricular canal
+    code: left_ear_and_external_auricula
+    next: t_D22_22
+- id: q_D22_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of face
+    code: unspecified_part_of_face
+    next: t_D22_30
+  - text: parts of face
+    code: parts_of_face
+    next: t_D22_39
+- id: q_D22_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_D22_60
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_D22_61
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_D22_62
+- id: q_D22_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_D22_70
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_D22_71
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_D22_72
+- id: t_D22_0
+  type: terminal
+  code: D22.0
+  description: Melanocytic nevi of lip
+- id: t_D22_10
+  type: terminal
+  code: D22.10
+  description: Melanocytic nevi of unspecified eyelid, including canthus
+- id: t_D22_111
+  type: terminal
+  code: D22.111
+  description: Melanocytic nevi of right upper eyelid, including canthus
+- id: t_D22_112
+  type: terminal
+  code: D22.112
+  description: Melanocytic nevi of right lower eyelid, including canthus
+- id: t_D22_121
+  type: terminal
+  code: D22.121
+  description: Melanocytic nevi of left upper eyelid, including canthus
+- id: t_D22_122
+  type: terminal
+  code: D22.122
+  description: Melanocytic nevi of left lower eyelid, including canthus
+- id: t_D22_20
+  type: terminal
+  code: D22.20
+  description: Melanocytic nevi of unspecified ear and external auricular canal
+- id: t_D22_21
+  type: terminal
+  code: D22.21
+  description: Melanocytic nevi of right ear and external auricular canal
+- id: t_D22_22
+  type: terminal
+  code: D22.22
+  description: Melanocytic nevi of left ear and external auricular canal
+- id: t_D22_30
+  type: terminal
+  code: D22.30
+  description: Melanocytic nevi of unspecified part of face
+- id: t_D22_39
+  type: terminal
+  code: D22.39
+  description: Melanocytic nevi of other parts of face
+- id: t_D22_4
+  type: terminal
+  code: D22.4
+  description: Melanocytic nevi of scalp and neck
+- id: t_D22_5
+  type: terminal
+  code: D22.5
+  description: Melanocytic nevi of trunk
+- id: t_D22_60
+  type: terminal
+  code: D22.60
+  description: Melanocytic nevi of unspecified upper limb, including shoulder
+- id: t_D22_61
+  type: terminal
+  code: D22.61
+  description: Melanocytic nevi of right upper limb, including shoulder
+- id: t_D22_62
+  type: terminal
+  code: D22.62
+  description: Melanocytic nevi of left upper limb, including shoulder
+- id: t_D22_70
+  type: terminal
+  code: D22.70
+  description: Melanocytic nevi of unspecified lower limb, including hip
+- id: t_D22_71
+  type: terminal
+  code: D22.71
+  description: Melanocytic nevi of right lower limb, including hip
+- id: t_D22_72
+  type: terminal
+  code: D22.72
+  description: Melanocytic nevi of left lower limb, including hip
+- id: t_D22_9
+  type: terminal
+  code: D22.9
+  description: Melanocytic nevi, unspecified

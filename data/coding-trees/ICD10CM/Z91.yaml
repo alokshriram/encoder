@@ -1,0 +1,617 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z91
+  title: Personal risk factors, not elsewhere classified
+  description: Guided coding for personal risk factors, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z91
+nodes:
+- id: q_Z91
+  type: question
+  question: 'Select the specific type of personal risk factors, not elsewhere classified:'
+  answers:
+  - text: Allergy status, other than to drugs and biological substances
+    code: allergy_status_other_than_to_d
+    next: q_Z91_0
+  - text: Patient's noncompliance with medical treatment and regimen
+    code: patient_s_noncompliance_with_m
+    next: q_Z91_1
+  - text: history of psychological trauma, not elsewhere classified
+    code: history_of_psychological_traum
+    next: q_Z91_4
+  - text: history of self-harm
+    code: history_of_self_harm
+    next: q_Z91_5
+  - text: Other specified personal risk factors, not elsewhere classified
+    code: other_specified_personal_risk_
+    next: q_Z91_8
+  - text: Caregiver's noncompliance with patient's medical treatment and regimen
+    code: caregiver_s_noncompliance_with
+    next: q_Z91_A
+  - text: factor of exposure to diethylstilbestrol
+    code: factor_of_exposure_to_diethyls
+    next: t_Z91_B
+- id: q_Z91_011
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z91_0110
+  - text: with tolerance to baked milk
+    code: with_tolerance_to_baked_milk
+    next: t_Z91_0111
+  - text: with reactivity to baked milk
+    code: with_reactivity_to_baked_milk
+    next: t_Z91_0112
+- id: q_Z91_012
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z91_0120
+  - text: with tolerance to baked egg
+    code: with_tolerance_to_baked_egg
+    next: t_Z91_0121
+  - text: with reactivity to baked egg
+    code: with_reactivity_to_baked_egg
+    next: t_Z91_0122
+- id: q_Z91_01
+  type: question
+  question: 'Select the specific type of food allergy status:'
+  answers:
+  - text: Allergy to peanuts
+    code: allergy_to_peanuts
+    next: t_Z91_010
+  - text: Allergy to milk products
+    code: allergy_to_milk_products
+    next: q_Z91_011
+  - text: Allergy to eggs
+    code: allergy_to_eggs
+    next: q_Z91_012
+  - text: Allergy to seafood
+    code: allergy_to_seafood
+    next: t_Z91_013
+  - text: Allergy to mammalian meats
+    code: allergy_to_mammalian_meats
+    next: t_Z91_014
+  - text: Allergy to other foods
+    code: allergy_to_other_foods
+    next: t_Z91_018
+- id: q_Z91_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bee allergy status
+    code: bee_allergy_status
+    next: t_Z91_030
+  - text: Other insect allergy status
+    code: other_insect_allergy_status
+    next: t_Z91_038
+- id: q_Z91_04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Latex allergy status
+    code: latex_allergy_status
+    next: t_Z91_040
+  - text: Radiographic dye allergy status
+    code: radiographic_dye_allergy_statu
+    next: t_Z91_041
+  - text: Other nonmedicinal substance allergy status
+    code: other_nonmedicinal_substance_a
+    next: t_Z91_048
+- id: q_Z91_0
+  type: question
+  question: 'Select the specific type of allergy status, other than to drugs and biological substances:'
+  answers:
+  - text: Food allergy status
+    code: food_allergy_status
+    next: q_Z91_01
+  - text: Food additives allergy status
+    code: food_additives_allergy_status
+    next: t_Z91_02
+  - text: Insect allergy status
+    code: insect_allergy_status
+    next: q_Z91_03
+  - text: Nonmedicinal substance allergy status
+    code: nonmedicinal_substance_allergy
+    next: q_Z91_04
+  - text: Other allergy status, other than to drugs and biological substances
+    code: other_allergy_status_other_tha
+    next: t_Z91_09
+- id: q_Z91_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_110
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_118
+  - text: due to unspecified reason
+    code: due_to_unspecified_reason
+    next: t_Z91_119
+- id: q_Z91_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_120
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_128
+- id: q_Z91_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to age-related debility
+    code: due_to_age_related_debility
+    next: t_Z91_130
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_138
+- id: q_Z91_14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_141
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_148
+- id: q_Z91_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_151
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_158
+- id: q_Z91_19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_190
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_198
+  - text: due to unspecified reason
+    code: due_to_unspecified_reason
+    next: t_Z91_199
+- id: q_Z91_1
+  type: question
+  question: 'Select the specific type of patient''s noncompliance with medical treatment and regimen:'
+  answers:
+  - text: dietary regimen
+    code: dietary_regimen
+    next: q_Z91_11
+  - text: intentional underdosing of medication regimen
+    code: intentional_underdosing_of_med
+    next: q_Z91_12
+  - text: unintentional underdosing of medication regimen
+    code: unintentional_underdosing_of_m
+    next: q_Z91_13
+  - text: other noncompliance with medication regimen
+    code: other_noncompliance_with_medic
+    next: q_Z91_14
+  - text: renal dialysis
+    code: renal_dialysis
+    next: q_Z91_15
+  - text: other medical treatment and regimen
+    code: other_medical_treatment_and_re
+    next: q_Z91_19
+- id: q_Z91_41
+  type: question
+  question: 'Select the specific type of personal history of adult abuse:'
+  answers:
+  - text: physical and sexual abuse
+    code: physical_and_sexual_abuse
+    next: t_Z91_410
+  - text: psychological abuse
+    code: psychological_abuse
+    next: t_Z91_411
+  - text: neglect
+    code: neglect
+    next: t_Z91_412
+  - text: financial abuse
+    code: financial_abuse
+    next: t_Z91_413
+  - text: intimate partner abuse
+    code: intimate_partner_abuse
+    next: t_Z91_414
+  - text: unspecified adult abuse
+    code: unspecified_adult_abuse
+    next: t_Z91_419
+- id: q_Z91_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: adult abuse
+    code: adult_abuse
+    next: q_Z91_41
+  - text: forced labor or sexual exploitation
+    code: forced_labor_or_sexual_exploit
+    next: t_Z91_42
+  - text: Other personal history of psychological trauma, not elsewhere classified
+    code: other_personal_history_of_psyc
+    next: t_Z91_49
+- id: q_Z91_5
+  type: question
+  question: 'Select the specific type of personal history of self-harm:'
+  answers:
+  - text: suicidal behavior
+    code: suicidal_behavior
+    next: t_Z91_51
+  - text: nonsuicidal self-harm
+    code: nonsuicidal_self_harm
+    next: t_Z91_52
+- id: q_Z91_84
+  type: question
+  question: 'Select the specific type of oral health risk factors:'
+  answers:
+  - text: Risk for dental caries, low
+    code: risk_for_dental_caries_low
+    next: t_Z91_841
+  - text: Risk for dental caries, moderate
+    code: risk_for_dental_caries_moderat
+    next: t_Z91_842
+  - text: Risk for dental caries, high
+    code: risk_for_dental_caries_high
+    next: t_Z91_843
+  - text: Unspecified risk for dental caries
+    code: unspecified_risk_for_dental_ca
+    next: t_Z91_849
+- id: q_Z91_8
+  type: question
+  question: 'Select the specific type of other specified personal risk factors, not elsewhere classified:'
+  answers:
+  - text: History of falling
+    code: history_of_falling
+    next: t_Z91_81
+  - text: Personal history of military deployment
+    code: personal_history_of_military_d
+    next: t_Z91_82
+  - text: Wandering in diseases classified elsewhere
+    code: wandering_in_diseases_classifi
+    next: t_Z91_83
+  - text: Oral health risk factors
+    code: oral_health_risk_factors
+    next: q_Z91_84
+  - text: Personal history of military service
+    code: personal_history_of_military_s
+    next: t_Z91_85
+  - text: Other specified personal risk factors, not elsewhere classified
+    code: other_specified_personal_risk_
+    next: t_Z91_89
+- id: q_Z91_A1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_A10
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_A18
+- id: q_Z91_A2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_A20
+  - text: medication regimen for other reason
+    code: medication_regimen_for_other_r
+    next: t_Z91_A28
+- id: q_Z91_A4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_A41
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_A48
+- id: q_Z91_A5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_A51
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_A58
+- id: q_Z91_A9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to financial hardship
+    code: due_to_financial_hardship
+    next: t_Z91_A91
+  - text: for other reason
+    code: for_other_reason
+    next: t_Z91_A98
+- id: q_Z91_A
+  type: question
+  question: 'Select the specific type of caregiver''s noncompliance with patient''s medical treatment and regimen:'
+  answers:
+  - text: dietary regimen
+    code: dietary_regimen
+    next: q_Z91_A1
+  - text: intentional underdosing of patient's medication regimen
+    code: intentional_underdosing_of_pat
+    next: q_Z91_A2
+  - text: unintentional underdosing of patient's medication regimen
+    code: unintentional_underdosing_of_p
+    next: t_Z91_A3
+  - text: other noncompliance with patient's medication regimen
+    code: other_noncompliance_with_patie
+    next: q_Z91_A4
+  - text: renal dialysis
+    code: renal_dialysis
+    next: q_Z91_A5
+  - text: other medical treatment and regimen
+    code: other_medical_treatment_and_re
+    next: q_Z91_A9
+- id: t_Z91_010
+  type: terminal
+  code: Z91.010
+  description: Allergy to peanuts
+- id: t_Z91_0110
+  type: terminal
+  code: Z91.0110
+  description: Allergy to milk products, unspecified
+- id: t_Z91_0111
+  type: terminal
+  code: Z91.0111
+  description: Allergy to milk products with tolerance to baked milk
+- id: t_Z91_0112
+  type: terminal
+  code: Z91.0112
+  description: Allergy to milk products with reactivity to baked milk
+- id: t_Z91_0120
+  type: terminal
+  code: Z91.0120
+  description: Allergy to eggs, unspecified
+- id: t_Z91_0121
+  type: terminal
+  code: Z91.0121
+  description: Allergy to eggs with tolerance to baked egg
+- id: t_Z91_0122
+  type: terminal
+  code: Z91.0122
+  description: Allergy to eggs with reactivity to baked egg
+- id: t_Z91_013
+  type: terminal
+  code: Z91.013
+  description: Allergy to seafood
+- id: t_Z91_014
+  type: terminal
+  code: Z91.014
+  description: Allergy to mammalian meats
+- id: t_Z91_018
+  type: terminal
+  code: Z91.018
+  description: Allergy to other foods
+- id: t_Z91_02
+  type: terminal
+  code: Z91.02
+  description: Food additives allergy status
+- id: t_Z91_030
+  type: terminal
+  code: Z91.030
+  description: Bee allergy status
+- id: t_Z91_038
+  type: terminal
+  code: Z91.038
+  description: Other insect allergy status
+- id: t_Z91_040
+  type: terminal
+  code: Z91.040
+  description: Latex allergy status
+- id: t_Z91_041
+  type: terminal
+  code: Z91.041
+  description: Radiographic dye allergy status
+- id: t_Z91_048
+  type: terminal
+  code: Z91.048
+  description: Other nonmedicinal substance allergy status
+- id: t_Z91_09
+  type: terminal
+  code: Z91.09
+  description: Other allergy status, other than to drugs and biological substances
+- id: t_Z91_110
+  type: terminal
+  code: Z91.110
+  description: Patient's noncompliance with dietary regimen due to financial hardship
+- id: t_Z91_118
+  type: terminal
+  code: Z91.118
+  description: Patient's noncompliance with dietary regimen for other reason
+- id: t_Z91_119
+  type: terminal
+  code: Z91.119
+  description: Patient's noncompliance with dietary regimen due to unspecified reason
+- id: t_Z91_120
+  type: terminal
+  code: Z91.120
+  description: Patient's intentional underdosing of medication regimen due to financial hardship
+- id: t_Z91_128
+  type: terminal
+  code: Z91.128
+  description: Patient's intentional underdosing of medication regimen for other reason
+- id: t_Z91_130
+  type: terminal
+  code: Z91.130
+  description: Patient's unintentional underdosing of medication regimen due to age-related debility
+- id: t_Z91_138
+  type: terminal
+  code: Z91.138
+  description: Patient's unintentional underdosing of medication regimen for other reason
+- id: t_Z91_141
+  type: terminal
+  code: Z91.141
+  description: Patient's other noncompliance with medication regimen due to financial hardship
+- id: t_Z91_148
+  type: terminal
+  code: Z91.148
+  description: Patient's other noncompliance with medication regimen for other reason
+- id: t_Z91_151
+  type: terminal
+  code: Z91.151
+  description: Patient's noncompliance with renal dialysis due to financial hardship
+- id: t_Z91_158
+  type: terminal
+  code: Z91.158
+  description: Patient's noncompliance with renal dialysis for other reason
+- id: t_Z91_190
+  type: terminal
+  code: Z91.190
+  description: Patient's noncompliance with other medical treatment and regimen due to financial hardship
+- id: t_Z91_198
+  type: terminal
+  code: Z91.198
+  description: Patient's noncompliance with other medical treatment and regimen for other reason
+- id: t_Z91_199
+  type: terminal
+  code: Z91.199
+  description: Patient's noncompliance with other medical treatment and regimen due to unspecified reason
+- id: t_Z91_410
+  type: terminal
+  code: Z91.410
+  description: Personal history of adult physical and sexual abuse
+- id: t_Z91_411
+  type: terminal
+  code: Z91.411
+  description: Personal history of adult psychological abuse
+- id: t_Z91_412
+  type: terminal
+  code: Z91.412
+  description: Personal history of adult neglect
+- id: t_Z91_413
+  type: terminal
+  code: Z91.413
+  description: Personal history of adult financial abuse
+- id: t_Z91_414
+  type: terminal
+  code: Z91.414
+  description: Personal history of adult intimate partner abuse
+- id: t_Z91_419
+  type: terminal
+  code: Z91.419
+  description: Personal history of unspecified adult abuse
+- id: t_Z91_42
+  type: terminal
+  code: Z91.42
+  description: Personal history of forced labor or sexual exploitation
+- id: t_Z91_49
+  type: terminal
+  code: Z91.49
+  description: Other personal history of psychological trauma, not elsewhere classified
+- id: t_Z91_51
+  type: terminal
+  code: Z91.51
+  description: Personal history of suicidal behavior
+- id: t_Z91_52
+  type: terminal
+  code: Z91.52
+  description: Personal history of nonsuicidal self-harm
+- id: t_Z91_81
+  type: terminal
+  code: Z91.81
+  description: History of falling
+- id: t_Z91_82
+  type: terminal
+  code: Z91.82
+  description: Personal history of military deployment
+- id: t_Z91_83
+  type: terminal
+  code: Z91.83
+  description: Wandering in diseases classified elsewhere
+- id: t_Z91_841
+  type: terminal
+  code: Z91.841
+  description: Risk for dental caries, low
+- id: t_Z91_842
+  type: terminal
+  code: Z91.842
+  description: Risk for dental caries, moderate
+- id: t_Z91_843
+  type: terminal
+  code: Z91.843
+  description: Risk for dental caries, high
+- id: t_Z91_849
+  type: terminal
+  code: Z91.849
+  description: Unspecified risk for dental caries
+- id: t_Z91_85
+  type: terminal
+  code: Z91.85
+  description: Personal history of military service
+- id: t_Z91_89
+  type: terminal
+  code: Z91.89
+  description: Other specified personal risk factors, not elsewhere classified
+- id: t_Z91_A10
+  type: terminal
+  code: Z91.A10
+  description: Caregiver's noncompliance with patient's dietary regimen due to financial hardship
+- id: t_Z91_A18
+  type: terminal
+  code: Z91.A18
+  description: Caregiver's noncompliance with patient's dietary regimen for other reason
+- id: t_Z91_A20
+  type: terminal
+  code: Z91.A20
+  description: Caregiver's intentional underdosing of patient's medication regimen due to financial hardship
+- id: t_Z91_A28
+  type: terminal
+  code: Z91.A28
+  description: Caregiver's intentional underdosing of medication regimen for other reason
+- id: t_Z91_A3
+  type: terminal
+  code: Z91.A3
+  description: Caregiver's unintentional underdosing of patient's medication regimen
+- id: t_Z91_A41
+  type: terminal
+  code: Z91.A41
+  description: Caregiver's other noncompliance with patient's medication regimen due to financial hardship
+- id: t_Z91_A48
+  type: terminal
+  code: Z91.A48
+  description: Caregiver's other noncompliance with patient's medication regimen for other reason
+- id: t_Z91_A51
+  type: terminal
+  code: Z91.A51
+  description: Caregiver's noncompliance with patient's renal dialysis due to financial hardship
+- id: t_Z91_A58
+  type: terminal
+  code: Z91.A58
+  description: Caregiver's noncompliance with patient's renal dialysis for other reason
+- id: t_Z91_A91
+  type: terminal
+  code: Z91.A91
+  description: Caregiver's noncompliance with patient's other medical treatment and regimen due to financial hardship
+- id: t_Z91_A98
+  type: terminal
+  code: Z91.A98
+  description: Caregiver's noncompliance with patient's other medical treatment and regimen for other reason
+- id: t_Z91_B
+  type: terminal
+  code: Z91.B
+  description: Personal risk factor of exposure to diethylstilbestrol

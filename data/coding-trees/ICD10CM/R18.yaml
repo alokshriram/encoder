@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R18
+  title: Ascites
+  description: Guided coding for ascites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R18
+nodes:
+- id: q_R18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Malignant ascites
+    code: malignant_ascites
+    next: t_R18_0
+  - text: Other ascites
+    code: other_ascites
+    next: t_R18_8
+- id: t_R18_0
+  type: terminal
+  code: R18.0
+  description: Malignant ascites
+- id: t_R18_8
+  type: terminal
+  code: R18.8
+  description: Other ascites

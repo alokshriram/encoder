@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J09
+  title: Influenza due to certain identified influenza viruses
+  description: Guided coding for influenza due to certain identified influenza viruses
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J09_X
+nodes:
+- id: q_J09_X
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_J09_X1
+  - text: with other respiratory manifestations
+    code: with_other_respiratory_manifes
+    next: t_J09_X2
+  - text: with gastrointestinal manifestations
+    code: with_gastrointestinal_manifest
+    next: t_J09_X3
+  - text: with other manifestations
+    code: with_other_manifestations
+    next: t_J09_X9
+- id: t_J09_X1
+  type: terminal
+  code: J09.X1
+  description: Influenza due to identified novel influenza A virus with pneumonia
+- id: t_J09_X2
+  type: terminal
+  code: J09.X2
+  description: Influenza due to identified novel influenza A virus with other respiratory manifestations
+- id: t_J09_X3
+  type: terminal
+  code: J09.X3
+  description: Influenza due to identified novel influenza A virus with gastrointestinal manifestations
+- id: t_J09_X9
+  type: terminal
+  code: J09.X9
+  description: Influenza due to identified novel influenza A virus with other manifestations

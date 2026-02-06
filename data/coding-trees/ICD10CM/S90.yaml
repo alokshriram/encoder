@@ -1,0 +1,3102 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S90
+  title: Superficial injury of ankle, foot and toes
+  description: Guided coding for superficial injury of ankle, foot and toes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S90
+nodes:
+- id: q_S90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contusion of ankle
+    code: contusion_of_ankle
+    next: q_S90_0
+  - text: Contusion of toe without damage to nail
+    code: contusion_of_toe_without_damag
+    next: q_S90_1
+  - text: Contusion of toe with damage to nail
+    code: contusion_of_toe_with_damage_t
+    next: q_S90_2
+  - text: Contusion of foot
+    code: contusion_of_foot
+    next: q_S90_3
+  - text: Other superficial injuries of toe
+    code: other_superficial_injuries_of_
+    next: q_S90_4
+  - text: Other superficial injuries of ankle
+    code: other_superficial_injuries_of__2
+    next: q_S90_5
+  - text: Other superficial injuries of foot
+    code: other_superficial_injuries_of__3
+    next: q_S90_8
+  - text: Unspecified superficial injury of ankle, foot and toe
+    code: unspecified_superficial_injury
+    next: q_S90_9
+- id: q_S90_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_00XD
+  - text: sequela
+    code: sequela
+    next: t_S90_00XS
+- id: q_S90_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_01XD
+  - text: sequela
+    code: sequela
+    next: t_S90_01XS
+- id: q_S90_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_02XD
+  - text: sequela
+    code: sequela
+    next: t_S90_02XS
+- id: q_S90_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: q_S90_00
+  - text: right ankle
+    code: right_ankle
+    next: q_S90_01
+  - text: left ankle
+    code: left_ankle
+    next: q_S90_02
+- id: q_S90_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_111D
+  - text: sequela
+    code: sequela
+    next: t_S90_111S
+- id: q_S90_112
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_112A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_112D
+  - text: sequela
+    code: sequela
+    next: t_S90_112S
+- id: q_S90_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_119D
+  - text: sequela
+    code: sequela
+    next: t_S90_119S
+- id: q_S90_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe without damage to nail
+    code: right_great_toe_without_damage
+    next: q_S90_111
+  - text: left great toe without damage to nail
+    code: left_great_toe_without_damage_
+    next: q_S90_112
+  - text: unspecified great toe without damage to nail
+    code: unspecified_great_toe_without_
+    next: q_S90_119
+- id: q_S90_121
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_121A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_121D
+  - text: sequela
+    code: sequela
+    next: t_S90_121S
+- id: q_S90_122
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_122A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_122D
+  - text: sequela
+    code: sequela
+    next: t_S90_122S
+- id: q_S90_129
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_129A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_129D
+  - text: sequela
+    code: sequela
+    next: t_S90_129S
+- id: q_S90_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lesser toe(s) without damage to nail
+    code: right_lesser_toe_s_without_dam
+    next: q_S90_121
+  - text: left lesser toe(s) without damage to nail
+    code: left_lesser_toe_s_without_dama
+    next: q_S90_122
+  - text: unspecified lesser toe(s) without damage to nail
+    code: unspecified_lesser_toe_s_witho
+    next: q_S90_129
+- id: q_S90_1
+  type: question
+  question: 'Select the specific type of contusion of toe without damage to nail:'
+  answers:
+  - text: great toe without damage to nail
+    code: great_toe_without_damage_to_na
+    next: q_S90_11
+  - text: lesser toe without damage to nail
+    code: lesser_toe_without_damage_to_n
+    next: q_S90_12
+- id: q_S90_211
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_211A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_211D
+  - text: sequela
+    code: sequela
+    next: t_S90_211S
+- id: q_S90_212
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_212A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_212D
+  - text: sequela
+    code: sequela
+    next: t_S90_212S
+- id: q_S90_219
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_219A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_219D
+  - text: sequela
+    code: sequela
+    next: t_S90_219S
+- id: q_S90_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe with damage to nail
+    code: right_great_toe_with_damage_to
+    next: q_S90_211
+  - text: left great toe with damage to nail
+    code: left_great_toe_with_damage_to_
+    next: q_S90_212
+  - text: unspecified great toe with damage to nail
+    code: unspecified_great_toe_with_dam
+    next: q_S90_219
+- id: q_S90_221
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_221A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_221D
+  - text: sequela
+    code: sequela
+    next: t_S90_221S
+- id: q_S90_222
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_222A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_222D
+  - text: sequela
+    code: sequela
+    next: t_S90_222S
+- id: q_S90_229
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_229A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_229D
+  - text: sequela
+    code: sequela
+    next: t_S90_229S
+- id: q_S90_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lesser toe(s) with damage to nail
+    code: right_lesser_toe_s_with_damage
+    next: q_S90_221
+  - text: left lesser toe(s) with damage to nail
+    code: left_lesser_toe_s_with_damage_
+    next: q_S90_222
+  - text: unspecified lesser toe(s) with damage to nail
+    code: unspecified_lesser_toe_s_with_
+    next: q_S90_229
+- id: q_S90_2
+  type: question
+  question: 'Select the specific type of contusion of toe with damage to nail:'
+  answers:
+  - text: great toe with damage to nail
+    code: great_toe_with_damage_to_nail
+    next: q_S90_21
+  - text: lesser toe with damage to nail
+    code: lesser_toe_with_damage_to_nail
+    next: q_S90_22
+- id: q_S90_30
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_30XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_30XD
+  - text: sequela
+    code: sequela
+    next: t_S90_30XS
+- id: q_S90_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_31XD
+  - text: sequela
+    code: sequela
+    next: t_S90_31XS
+- id: q_S90_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_32XD
+  - text: sequela
+    code: sequela
+    next: t_S90_32XS
+- id: q_S90_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: q_S90_30
+  - text: right foot
+    code: right_foot
+    next: q_S90_31
+  - text: left foot
+    code: left_foot
+    next: q_S90_32
+- id: q_S90_411
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_411A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_411D
+  - text: sequela
+    code: sequela
+    next: t_S90_411S
+- id: q_S90_412
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_412A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_412D
+  - text: sequela
+    code: sequela
+    next: t_S90_412S
+- id: q_S90_413
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_413A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_413D
+  - text: sequela
+    code: sequela
+    next: t_S90_413S
+- id: q_S90_414
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_414A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_414D
+  - text: sequela
+    code: sequela
+    next: t_S90_414S
+- id: q_S90_415
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_415A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_415D
+  - text: sequela
+    code: sequela
+    next: t_S90_415S
+- id: q_S90_416
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_416A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_416D
+  - text: sequela
+    code: sequela
+    next: t_S90_416S
+- id: q_S90_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Abrasion, right great toe
+    code: abrasion_right_great_toe
+    next: q_S90_411
+  - text: Abrasion, left great toe
+    code: abrasion_left_great_toe
+    next: q_S90_412
+  - text: Abrasion, unspecified great toe
+    code: abrasion_unspecified_great_toe
+    next: q_S90_413
+  - text: Abrasion, right lesser toe(s)
+    code: abrasion_right_lesser_toe_s
+    next: q_S90_414
+  - text: Abrasion, left lesser toe(s)
+    code: abrasion_left_lesser_toe_s
+    next: q_S90_415
+  - text: Abrasion, unspecified lesser toe(s)
+    code: abrasion_unspecified_lesser_to
+    next: q_S90_416
+- id: q_S90_421
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_421A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_421D
+  - text: sequela
+    code: sequela
+    next: t_S90_421S
+- id: q_S90_422
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_422A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_422D
+  - text: sequela
+    code: sequela
+    next: t_S90_422S
+- id: q_S90_423
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_423A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_423D
+  - text: sequela
+    code: sequela
+    next: t_S90_423S
+- id: q_S90_424
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_424A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_424D
+  - text: sequela
+    code: sequela
+    next: t_S90_424S
+- id: q_S90_425
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_425A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_425D
+  - text: sequela
+    code: sequela
+    next: t_S90_425S
+- id: q_S90_426
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_426A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_426D
+  - text: sequela
+    code: sequela
+    next: t_S90_426S
+- id: q_S90_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonthermal), right great toe
+    code: nonthermal_right_great_toe
+    next: q_S90_421
+  - text: (nonthermal), left great toe
+    code: nonthermal_left_great_toe
+    next: q_S90_422
+  - text: (nonthermal), unspecified great toe
+    code: nonthermal_unspecified_great_t
+    next: q_S90_423
+  - text: (nonthermal), right lesser toe(s)
+    code: nonthermal_right_lesser_toe_s
+    next: q_S90_424
+  - text: (nonthermal), left lesser toe(s)
+    code: nonthermal_left_lesser_toe_s
+    next: q_S90_425
+  - text: (nonthermal), unspecified lesser toe(s)
+    code: nonthermal_unspecified_lesser_
+    next: q_S90_426
+- id: q_S90_441
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_441A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_441D
+  - text: sequela
+    code: sequela
+    next: t_S90_441S
+- id: q_S90_442
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_442A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_442D
+  - text: sequela
+    code: sequela
+    next: t_S90_442S
+- id: q_S90_443
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_443A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_443D
+  - text: sequela
+    code: sequela
+    next: t_S90_443S
+- id: q_S90_444
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_444A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_444D
+  - text: sequela
+    code: sequela
+    next: t_S90_444S
+- id: q_S90_445
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_445A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_445D
+  - text: sequela
+    code: sequela
+    next: t_S90_445S
+- id: q_S90_446
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_446A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_446D
+  - text: sequela
+    code: sequela
+    next: t_S90_446S
+- id: q_S90_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: constriction, right great toe
+    code: constriction_right_great_toe
+    next: q_S90_441
+  - text: constriction, left great toe
+    code: constriction_left_great_toe
+    next: q_S90_442
+  - text: constriction, unspecified great toe
+    code: constriction_unspecified_great
+    next: q_S90_443
+  - text: constriction, right lesser toe(s)
+    code: constriction_right_lesser_toe_
+    next: q_S90_444
+  - text: constriction, left lesser toe(s)
+    code: constriction_left_lesser_toe_s
+    next: q_S90_445
+  - text: constriction, unspecified lesser toe(s)
+    code: constriction_unspecified_lesse
+    next: q_S90_446
+- id: q_S90_451
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_451A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_451D
+  - text: sequela
+    code: sequela
+    next: t_S90_451S
+- id: q_S90_452
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_452A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_452D
+  - text: sequela
+    code: sequela
+    next: t_S90_452S
+- id: q_S90_453
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_453A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_453D
+  - text: sequela
+    code: sequela
+    next: t_S90_453S
+- id: q_S90_454
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_454A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_454D
+  - text: sequela
+    code: sequela
+    next: t_S90_454S
+- id: q_S90_455
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_455A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_455D
+  - text: sequela
+    code: sequela
+    next: t_S90_455S
+- id: q_S90_456
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_456A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_456D
+  - text: sequela
+    code: sequela
+    next: t_S90_456S
+- id: q_S90_45
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: body, right great toe
+    code: body_right_great_toe
+    next: q_S90_451
+  - text: body, left great toe
+    code: body_left_great_toe
+    next: q_S90_452
+  - text: body, unspecified great toe
+    code: body_unspecified_great_toe
+    next: q_S90_453
+  - text: body, right lesser toe(s)
+    code: body_right_lesser_toe_s
+    next: q_S90_454
+  - text: body, left lesser toe(s)
+    code: body_left_lesser_toe_s
+    next: q_S90_455
+  - text: body, unspecified lesser toe(s)
+    code: body_unspecified_lesser_toe_s
+    next: q_S90_456
+- id: q_S90_461
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_461A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_461D
+  - text: sequela
+    code: sequela
+    next: t_S90_461S
+- id: q_S90_462
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_462A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_462D
+  - text: sequela
+    code: sequela
+    next: t_S90_462S
+- id: q_S90_463
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_463A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_463D
+  - text: sequela
+    code: sequela
+    next: t_S90_463S
+- id: q_S90_464
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_464A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_464D
+  - text: sequela
+    code: sequela
+    next: t_S90_464S
+- id: q_S90_465
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_465A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_465D
+  - text: sequela
+    code: sequela
+    next: t_S90_465S
+- id: q_S90_466
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_466A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_466D
+  - text: sequela
+    code: sequela
+    next: t_S90_466S
+- id: q_S90_46
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonvenomous), right great toe
+    code: nonvenomous_right_great_toe
+    next: q_S90_461
+  - text: (nonvenomous), left great toe
+    code: nonvenomous_left_great_toe
+    next: q_S90_462
+  - text: (nonvenomous), unspecified great toe
+    code: nonvenomous_unspecified_great_
+    next: q_S90_463
+  - text: (nonvenomous), right lesser toe(s)
+    code: nonvenomous_right_lesser_toe_s
+    next: q_S90_464
+  - text: (nonvenomous), left lesser toe(s)
+    code: nonvenomous_left_lesser_toe_s
+    next: q_S90_465
+  - text: (nonvenomous), unspecified lesser toe(s)
+    code: nonvenomous_unspecified_lesser
+    next: q_S90_466
+- id: q_S90_471
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_471A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_471D
+  - text: sequela
+    code: sequela
+    next: t_S90_471S
+- id: q_S90_472
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_472A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_472D
+  - text: sequela
+    code: sequela
+    next: t_S90_472S
+- id: q_S90_473
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_473A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_473D
+  - text: sequela
+    code: sequela
+    next: t_S90_473S
+- id: q_S90_474
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_474A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_474D
+  - text: sequela
+    code: sequela
+    next: t_S90_474S
+- id: q_S90_475
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_475A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_475D
+  - text: sequela
+    code: sequela
+    next: t_S90_475S
+- id: q_S90_476
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_476A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_476D
+  - text: sequela
+    code: sequela
+    next: t_S90_476S
+- id: q_S90_47
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe
+    code: right_great_toe
+    next: q_S90_471
+  - text: left great toe
+    code: left_great_toe
+    next: q_S90_472
+  - text: unspecified great toe
+    code: unspecified_great_toe
+    next: q_S90_473
+  - text: right lesser toe(s)
+    code: right_lesser_toe_s
+    next: q_S90_474
+  - text: left lesser toe(s)
+    code: left_lesser_toe_s
+    next: q_S90_475
+  - text: unspecified lesser toe(s)
+    code: unspecified_lesser_toe_s
+    next: q_S90_476
+- id: q_S90_4
+  type: question
+  question: 'Select the specific type of other superficial injuries of toe:'
+  answers:
+  - text: Abrasion of toe
+    code: abrasion_of_toe
+    next: q_S90_41
+  - text: Blister (nonthermal) of toe
+    code: blister_nonthermal_of_toe
+    next: q_S90_42
+  - text: External constriction of toe
+    code: external_constriction_of_toe
+    next: q_S90_44
+  - text: Superficial foreign body of toe
+    code: superficial_foreign_body_of_to
+    next: q_S90_45
+  - text: Insect bite (nonvenomous) of toe
+    code: insect_bite_nonvenomous_of_toe
+    next: q_S90_46
+  - text: bite of toe
+    code: bite_of_toe
+    next: q_S90_47
+- id: q_S90_511
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_511A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_511D
+  - text: sequela
+    code: sequela
+    next: t_S90_511S
+- id: q_S90_512
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_512A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_512D
+  - text: sequela
+    code: sequela
+    next: t_S90_512S
+- id: q_S90_519
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_519A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_519D
+  - text: sequela
+    code: sequela
+    next: t_S90_519S
+- id: q_S90_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Abrasion, right ankle
+    code: abrasion_right_ankle
+    next: q_S90_511
+  - text: Abrasion, left ankle
+    code: abrasion_left_ankle
+    next: q_S90_512
+  - text: Abrasion, unspecified ankle
+    code: abrasion_unspecified_ankle
+    next: q_S90_519
+- id: q_S90_521
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_521A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_521D
+  - text: sequela
+    code: sequela
+    next: t_S90_521S
+- id: q_S90_522
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_522A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_522D
+  - text: sequela
+    code: sequela
+    next: t_S90_522S
+- id: q_S90_529
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_529A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_529D
+  - text: sequela
+    code: sequela
+    next: t_S90_529S
+- id: q_S90_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonthermal), right ankle
+    code: nonthermal_right_ankle
+    next: q_S90_521
+  - text: (nonthermal), left ankle
+    code: nonthermal_left_ankle
+    next: q_S90_522
+  - text: (nonthermal), unspecified ankle
+    code: nonthermal_unspecified_ankle
+    next: q_S90_529
+- id: q_S90_541
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_541A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_541D
+  - text: sequela
+    code: sequela
+    next: t_S90_541S
+- id: q_S90_542
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_542A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_542D
+  - text: sequela
+    code: sequela
+    next: t_S90_542S
+- id: q_S90_549
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_549A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_549D
+  - text: sequela
+    code: sequela
+    next: t_S90_549S
+- id: q_S90_54
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: constriction, right ankle
+    code: constriction_right_ankle
+    next: q_S90_541
+  - text: constriction, left ankle
+    code: constriction_left_ankle
+    next: q_S90_542
+  - text: constriction, unspecified ankle
+    code: constriction_unspecified_ankle
+    next: q_S90_549
+- id: q_S90_551
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_551A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_551D
+  - text: sequela
+    code: sequela
+    next: t_S90_551S
+- id: q_S90_552
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_552A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_552D
+  - text: sequela
+    code: sequela
+    next: t_S90_552S
+- id: q_S90_559
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_559A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_559D
+  - text: sequela
+    code: sequela
+    next: t_S90_559S
+- id: q_S90_55
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: body, right ankle
+    code: body_right_ankle
+    next: q_S90_551
+  - text: body, left ankle
+    code: body_left_ankle
+    next: q_S90_552
+  - text: body, unspecified ankle
+    code: body_unspecified_ankle
+    next: q_S90_559
+- id: q_S90_561
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_561A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_561D
+  - text: sequela
+    code: sequela
+    next: t_S90_561S
+- id: q_S90_562
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_562A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_562D
+  - text: sequela
+    code: sequela
+    next: t_S90_562S
+- id: q_S90_569
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_569A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_569D
+  - text: sequela
+    code: sequela
+    next: t_S90_569S
+- id: q_S90_56
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonvenomous), right ankle
+    code: nonvenomous_right_ankle
+    next: q_S90_561
+  - text: (nonvenomous), left ankle
+    code: nonvenomous_left_ankle
+    next: q_S90_562
+  - text: (nonvenomous), unspecified ankle
+    code: nonvenomous_unspecified_ankle
+    next: q_S90_569
+- id: q_S90_571
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_571A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_571D
+  - text: sequela
+    code: sequela
+    next: t_S90_571S
+- id: q_S90_572
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_572A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_572D
+  - text: sequela
+    code: sequela
+    next: t_S90_572S
+- id: q_S90_579
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_579A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_579D
+  - text: sequela
+    code: sequela
+    next: t_S90_579S
+- id: q_S90_57
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: q_S90_571
+  - text: left ankle
+    code: left_ankle
+    next: q_S90_572
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: q_S90_579
+- id: q_S90_5
+  type: question
+  question: 'Select the specific type of other superficial injuries of ankle:'
+  answers:
+  - text: Abrasion of ankle
+    code: abrasion_of_ankle
+    next: q_S90_51
+  - text: Blister (nonthermal) of ankle
+    code: blister_nonthermal_of_ankle
+    next: q_S90_52
+  - text: External constriction of ankle
+    code: external_constriction_of_ankle
+    next: q_S90_54
+  - text: Superficial foreign body of ankle
+    code: superficial_foreign_body_of_an
+    next: q_S90_55
+  - text: Insect bite (nonvenomous) of ankle
+    code: insect_bite_nonvenomous_of_ank
+    next: q_S90_56
+  - text: bite of ankle
+    code: bite_of_ankle
+    next: q_S90_57
+- id: q_S90_811
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_811A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_811D
+  - text: sequela
+    code: sequela
+    next: t_S90_811S
+- id: q_S90_812
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_812A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_812D
+  - text: sequela
+    code: sequela
+    next: t_S90_812S
+- id: q_S90_819
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_819A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_819D
+  - text: sequela
+    code: sequela
+    next: t_S90_819S
+- id: q_S90_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Abrasion, right foot
+    code: abrasion_right_foot
+    next: q_S90_811
+  - text: Abrasion, left foot
+    code: abrasion_left_foot
+    next: q_S90_812
+  - text: Abrasion, unspecified foot
+    code: abrasion_unspecified_foot
+    next: q_S90_819
+- id: q_S90_821
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_821A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_821D
+  - text: sequela
+    code: sequela
+    next: t_S90_821S
+- id: q_S90_822
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_822A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_822D
+  - text: sequela
+    code: sequela
+    next: t_S90_822S
+- id: q_S90_829
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_829A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_829D
+  - text: sequela
+    code: sequela
+    next: t_S90_829S
+- id: q_S90_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonthermal), right foot
+    code: nonthermal_right_foot
+    next: q_S90_821
+  - text: (nonthermal), left foot
+    code: nonthermal_left_foot
+    next: q_S90_822
+  - text: (nonthermal), unspecified foot
+    code: nonthermal_unspecified_foot
+    next: q_S90_829
+- id: q_S90_841
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_841A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_841D
+  - text: sequela
+    code: sequela
+    next: t_S90_841S
+- id: q_S90_842
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_842A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_842D
+  - text: sequela
+    code: sequela
+    next: t_S90_842S
+- id: q_S90_849
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_849A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_849D
+  - text: sequela
+    code: sequela
+    next: t_S90_849S
+- id: q_S90_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: constriction, right foot
+    code: constriction_right_foot
+    next: q_S90_841
+  - text: constriction, left foot
+    code: constriction_left_foot
+    next: q_S90_842
+  - text: constriction, unspecified foot
+    code: constriction_unspecified_foot
+    next: q_S90_849
+- id: q_S90_851
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_851A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_851D
+  - text: sequela
+    code: sequela
+    next: t_S90_851S
+- id: q_S90_852
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_852A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_852D
+  - text: sequela
+    code: sequela
+    next: t_S90_852S
+- id: q_S90_859
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_859A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_859D
+  - text: sequela
+    code: sequela
+    next: t_S90_859S
+- id: q_S90_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: body, right foot
+    code: body_right_foot
+    next: q_S90_851
+  - text: body, left foot
+    code: body_left_foot
+    next: q_S90_852
+  - text: body, unspecified foot
+    code: body_unspecified_foot
+    next: q_S90_859
+- id: q_S90_861
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_861A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_861D
+  - text: sequela
+    code: sequela
+    next: t_S90_861S
+- id: q_S90_862
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_862A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_862D
+  - text: sequela
+    code: sequela
+    next: t_S90_862S
+- id: q_S90_869
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_869A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_869D
+  - text: sequela
+    code: sequela
+    next: t_S90_869S
+- id: q_S90_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: (nonvenomous), right foot
+    code: nonvenomous_right_foot
+    next: q_S90_861
+  - text: (nonvenomous), left foot
+    code: nonvenomous_left_foot
+    next: q_S90_862
+  - text: (nonvenomous), unspecified foot
+    code: nonvenomous_unspecified_foot
+    next: q_S90_869
+- id: q_S90_871
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_871A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_871D
+  - text: sequela
+    code: sequela
+    next: t_S90_871S
+- id: q_S90_872
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_872A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_872D
+  - text: sequela
+    code: sequela
+    next: t_S90_872S
+- id: q_S90_879
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_879A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_879D
+  - text: sequela
+    code: sequela
+    next: t_S90_879S
+- id: q_S90_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: q_S90_871
+  - text: left foot
+    code: left_foot
+    next: q_S90_872
+  - text: unspecified foot
+    code: unspecified_foot
+    next: q_S90_879
+- id: q_S90_8
+  type: question
+  question: 'Select the specific type of other superficial injuries of foot:'
+  answers:
+  - text: Abrasion of foot
+    code: abrasion_of_foot
+    next: q_S90_81
+  - text: Blister (nonthermal) of foot
+    code: blister_nonthermal_of_foot
+    next: q_S90_82
+  - text: External constriction of foot
+    code: external_constriction_of_foot
+    next: q_S90_84
+  - text: Superficial foreign body of foot
+    code: superficial_foreign_body_of_fo
+    next: q_S90_85
+  - text: Insect bite (nonvenomous) of foot
+    code: insect_bite_nonvenomous_of_foo
+    next: q_S90_86
+  - text: bite of foot
+    code: bite_of_foot
+    next: q_S90_87
+- id: q_S90_911
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_911A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_911D
+  - text: sequela
+    code: sequela
+    next: t_S90_911S
+- id: q_S90_912
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_912A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_912D
+  - text: sequela
+    code: sequela
+    next: t_S90_912S
+- id: q_S90_919
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_919A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_919D
+  - text: sequela
+    code: sequela
+    next: t_S90_919S
+- id: q_S90_91
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: q_S90_911
+  - text: left ankle
+    code: left_ankle
+    next: q_S90_912
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: q_S90_919
+- id: q_S90_921
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_921A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_921D
+  - text: sequela
+    code: sequela
+    next: t_S90_921S
+- id: q_S90_922
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_922A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_922D
+  - text: sequela
+    code: sequela
+    next: t_S90_922S
+- id: q_S90_929
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_929A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_929D
+  - text: sequela
+    code: sequela
+    next: t_S90_929S
+- id: q_S90_92
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: q_S90_921
+  - text: left foot
+    code: left_foot
+    next: q_S90_922
+  - text: unspecified foot
+    code: unspecified_foot
+    next: q_S90_929
+- id: q_S90_931
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_931A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_931D
+  - text: sequela
+    code: sequela
+    next: t_S90_931S
+- id: q_S90_932
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_932A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_932D
+  - text: sequela
+    code: sequela
+    next: t_S90_932S
+- id: q_S90_933
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_933A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_933D
+  - text: sequela
+    code: sequela
+    next: t_S90_933S
+- id: q_S90_934
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_934A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_934D
+  - text: sequela
+    code: sequela
+    next: t_S90_934S
+- id: q_S90_935
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_935A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_935D
+  - text: sequela
+    code: sequela
+    next: t_S90_935S
+- id: q_S90_936
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S90_936A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S90_936D
+  - text: sequela
+    code: sequela
+    next: t_S90_936S
+- id: q_S90_93
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe
+    code: right_great_toe
+    next: q_S90_931
+  - text: left great toe
+    code: left_great_toe
+    next: q_S90_932
+  - text: unspecified great toe
+    code: unspecified_great_toe
+    next: q_S90_933
+  - text: right lesser toe(s)
+    code: right_lesser_toe_s
+    next: q_S90_934
+  - text: left lesser toe(s)
+    code: left_lesser_toe_s
+    next: q_S90_935
+  - text: unspecified lesser toe(s)
+    code: unspecified_lesser_toe_s
+    next: q_S90_936
+- id: q_S90_9
+  type: question
+  question: 'Select the specific type of unspecified superficial injury of ankle, foot and toe:'
+  answers:
+  - text: ankle
+    code: ankle
+    next: q_S90_91
+  - text: foot
+    code: foot
+    next: q_S90_92
+  - text: toes
+    code: toes
+    next: q_S90_93
+- id: t_S90_00XA
+  type: terminal
+  code: S90.00XA
+  description: Contusion of unspecified ankle, initial encounter
+- id: t_S90_00XD
+  type: terminal
+  code: S90.00XD
+  description: Contusion of unspecified ankle, subsequent encounter
+- id: t_S90_00XS
+  type: terminal
+  code: S90.00XS
+  description: Contusion of unspecified ankle, sequela
+- id: t_S90_01XA
+  type: terminal
+  code: S90.01XA
+  description: Contusion of right ankle, initial encounter
+- id: t_S90_01XD
+  type: terminal
+  code: S90.01XD
+  description: Contusion of right ankle, subsequent encounter
+- id: t_S90_01XS
+  type: terminal
+  code: S90.01XS
+  description: Contusion of right ankle, sequela
+- id: t_S90_02XA
+  type: terminal
+  code: S90.02XA
+  description: Contusion of left ankle, initial encounter
+- id: t_S90_02XD
+  type: terminal
+  code: S90.02XD
+  description: Contusion of left ankle, subsequent encounter
+- id: t_S90_02XS
+  type: terminal
+  code: S90.02XS
+  description: Contusion of left ankle, sequela
+- id: t_S90_111A
+  type: terminal
+  code: S90.111A
+  description: Contusion of right great toe without damage to nail, initial encounter
+- id: t_S90_111D
+  type: terminal
+  code: S90.111D
+  description: Contusion of right great toe without damage to nail, subsequent encounter
+- id: t_S90_111S
+  type: terminal
+  code: S90.111S
+  description: Contusion of right great toe without damage to nail, sequela
+- id: t_S90_112A
+  type: terminal
+  code: S90.112A
+  description: Contusion of left great toe without damage to nail, initial encounter
+- id: t_S90_112D
+  type: terminal
+  code: S90.112D
+  description: Contusion of left great toe without damage to nail, subsequent encounter
+- id: t_S90_112S
+  type: terminal
+  code: S90.112S
+  description: Contusion of left great toe without damage to nail, sequela
+- id: t_S90_119A
+  type: terminal
+  code: S90.119A
+  description: Contusion of unspecified great toe without damage to nail, initial encounter
+- id: t_S90_119D
+  type: terminal
+  code: S90.119D
+  description: Contusion of unspecified great toe without damage to nail, subsequent encounter
+- id: t_S90_119S
+  type: terminal
+  code: S90.119S
+  description: Contusion of unspecified great toe without damage to nail, sequela
+- id: t_S90_121A
+  type: terminal
+  code: S90.121A
+  description: Contusion of right lesser toe(s) without damage to nail, initial encounter
+- id: t_S90_121D
+  type: terminal
+  code: S90.121D
+  description: Contusion of right lesser toe(s) without damage to nail, subsequent encounter
+- id: t_S90_121S
+  type: terminal
+  code: S90.121S
+  description: Contusion of right lesser toe(s) without damage to nail, sequela
+- id: t_S90_122A
+  type: terminal
+  code: S90.122A
+  description: Contusion of left lesser toe(s) without damage to nail, initial encounter
+- id: t_S90_122D
+  type: terminal
+  code: S90.122D
+  description: Contusion of left lesser toe(s) without damage to nail, subsequent encounter
+- id: t_S90_122S
+  type: terminal
+  code: S90.122S
+  description: Contusion of left lesser toe(s) without damage to nail, sequela
+- id: t_S90_129A
+  type: terminal
+  code: S90.129A
+  description: Contusion of unspecified lesser toe(s) without damage to nail, initial encounter
+- id: t_S90_129D
+  type: terminal
+  code: S90.129D
+  description: Contusion of unspecified lesser toe(s) without damage to nail, subsequent encounter
+- id: t_S90_129S
+  type: terminal
+  code: S90.129S
+  description: Contusion of unspecified lesser toe(s) without damage to nail, sequela
+- id: t_S90_211A
+  type: terminal
+  code: S90.211A
+  description: Contusion of right great toe with damage to nail, initial encounter
+- id: t_S90_211D
+  type: terminal
+  code: S90.211D
+  description: Contusion of right great toe with damage to nail, subsequent encounter
+- id: t_S90_211S
+  type: terminal
+  code: S90.211S
+  description: Contusion of right great toe with damage to nail, sequela
+- id: t_S90_212A
+  type: terminal
+  code: S90.212A
+  description: Contusion of left great toe with damage to nail, initial encounter
+- id: t_S90_212D
+  type: terminal
+  code: S90.212D
+  description: Contusion of left great toe with damage to nail, subsequent encounter
+- id: t_S90_212S
+  type: terminal
+  code: S90.212S
+  description: Contusion of left great toe with damage to nail, sequela
+- id: t_S90_219A
+  type: terminal
+  code: S90.219A
+  description: Contusion of unspecified great toe with damage to nail, initial encounter
+- id: t_S90_219D
+  type: terminal
+  code: S90.219D
+  description: Contusion of unspecified great toe with damage to nail, subsequent encounter
+- id: t_S90_219S
+  type: terminal
+  code: S90.219S
+  description: Contusion of unspecified great toe with damage to nail, sequela
+- id: t_S90_221A
+  type: terminal
+  code: S90.221A
+  description: Contusion of right lesser toe(s) with damage to nail, initial encounter
+- id: t_S90_221D
+  type: terminal
+  code: S90.221D
+  description: Contusion of right lesser toe(s) with damage to nail, subsequent encounter
+- id: t_S90_221S
+  type: terminal
+  code: S90.221S
+  description: Contusion of right lesser toe(s) with damage to nail, sequela
+- id: t_S90_222A
+  type: terminal
+  code: S90.222A
+  description: Contusion of left lesser toe(s) with damage to nail, initial encounter
+- id: t_S90_222D
+  type: terminal
+  code: S90.222D
+  description: Contusion of left lesser toe(s) with damage to nail, subsequent encounter
+- id: t_S90_222S
+  type: terminal
+  code: S90.222S
+  description: Contusion of left lesser toe(s) with damage to nail, sequela
+- id: t_S90_229A
+  type: terminal
+  code: S90.229A
+  description: Contusion of unspecified lesser toe(s) with damage to nail, initial encounter
+- id: t_S90_229D
+  type: terminal
+  code: S90.229D
+  description: Contusion of unspecified lesser toe(s) with damage to nail, subsequent encounter
+- id: t_S90_229S
+  type: terminal
+  code: S90.229S
+  description: Contusion of unspecified lesser toe(s) with damage to nail, sequela
+- id: t_S90_30XA
+  type: terminal
+  code: S90.30XA
+  description: Contusion of unspecified foot, initial encounter
+- id: t_S90_30XD
+  type: terminal
+  code: S90.30XD
+  description: Contusion of unspecified foot, subsequent encounter
+- id: t_S90_30XS
+  type: terminal
+  code: S90.30XS
+  description: Contusion of unspecified foot, sequela
+- id: t_S90_31XA
+  type: terminal
+  code: S90.31XA
+  description: Contusion of right foot, initial encounter
+- id: t_S90_31XD
+  type: terminal
+  code: S90.31XD
+  description: Contusion of right foot, subsequent encounter
+- id: t_S90_31XS
+  type: terminal
+  code: S90.31XS
+  description: Contusion of right foot, sequela
+- id: t_S90_32XA
+  type: terminal
+  code: S90.32XA
+  description: Contusion of left foot, initial encounter
+- id: t_S90_32XD
+  type: terminal
+  code: S90.32XD
+  description: Contusion of left foot, subsequent encounter
+- id: t_S90_32XS
+  type: terminal
+  code: S90.32XS
+  description: Contusion of left foot, sequela
+- id: t_S90_411A
+  type: terminal
+  code: S90.411A
+  description: Abrasion, right great toe, initial encounter
+- id: t_S90_411D
+  type: terminal
+  code: S90.411D
+  description: Abrasion, right great toe, subsequent encounter
+- id: t_S90_411S
+  type: terminal
+  code: S90.411S
+  description: Abrasion, right great toe, sequela
+- id: t_S90_412A
+  type: terminal
+  code: S90.412A
+  description: Abrasion, left great toe, initial encounter
+- id: t_S90_412D
+  type: terminal
+  code: S90.412D
+  description: Abrasion, left great toe, subsequent encounter
+- id: t_S90_412S
+  type: terminal
+  code: S90.412S
+  description: Abrasion, left great toe, sequela
+- id: t_S90_413A
+  type: terminal
+  code: S90.413A
+  description: Abrasion, unspecified great toe, initial encounter
+- id: t_S90_413D
+  type: terminal
+  code: S90.413D
+  description: Abrasion, unspecified great toe, subsequent encounter
+- id: t_S90_413S
+  type: terminal
+  code: S90.413S
+  description: Abrasion, unspecified great toe, sequela
+- id: t_S90_414A
+  type: terminal
+  code: S90.414A
+  description: Abrasion, right lesser toe(s), initial encounter
+- id: t_S90_414D
+  type: terminal
+  code: S90.414D
+  description: Abrasion, right lesser toe(s), subsequent encounter
+- id: t_S90_414S
+  type: terminal
+  code: S90.414S
+  description: Abrasion, right lesser toe(s), sequela
+- id: t_S90_415A
+  type: terminal
+  code: S90.415A
+  description: Abrasion, left lesser toe(s), initial encounter
+- id: t_S90_415D
+  type: terminal
+  code: S90.415D
+  description: Abrasion, left lesser toe(s), subsequent encounter
+- id: t_S90_415S
+  type: terminal
+  code: S90.415S
+  description: Abrasion, left lesser toe(s), sequela
+- id: t_S90_416A
+  type: terminal
+  code: S90.416A
+  description: Abrasion, unspecified lesser toe(s), initial encounter
+- id: t_S90_416D
+  type: terminal
+  code: S90.416D
+  description: Abrasion, unspecified lesser toe(s), subsequent encounter
+- id: t_S90_416S
+  type: terminal
+  code: S90.416S
+  description: Abrasion, unspecified lesser toe(s), sequela
+- id: t_S90_421A
+  type: terminal
+  code: S90.421A
+  description: Blister (nonthermal), right great toe, initial encounter
+- id: t_S90_421D
+  type: terminal
+  code: S90.421D
+  description: Blister (nonthermal), right great toe, subsequent encounter
+- id: t_S90_421S
+  type: terminal
+  code: S90.421S
+  description: Blister (nonthermal), right great toe, sequela
+- id: t_S90_422A
+  type: terminal
+  code: S90.422A
+  description: Blister (nonthermal), left great toe, initial encounter
+- id: t_S90_422D
+  type: terminal
+  code: S90.422D
+  description: Blister (nonthermal), left great toe, subsequent encounter
+- id: t_S90_422S
+  type: terminal
+  code: S90.422S
+  description: Blister (nonthermal), left great toe, sequela
+- id: t_S90_423A
+  type: terminal
+  code: S90.423A
+  description: Blister (nonthermal), unspecified great toe, initial encounter
+- id: t_S90_423D
+  type: terminal
+  code: S90.423D
+  description: Blister (nonthermal), unspecified great toe, subsequent encounter
+- id: t_S90_423S
+  type: terminal
+  code: S90.423S
+  description: Blister (nonthermal), unspecified great toe, sequela
+- id: t_S90_424A
+  type: terminal
+  code: S90.424A
+  description: Blister (nonthermal), right lesser toe(s), initial encounter
+- id: t_S90_424D
+  type: terminal
+  code: S90.424D
+  description: Blister (nonthermal), right lesser toe(s), subsequent encounter
+- id: t_S90_424S
+  type: terminal
+  code: S90.424S
+  description: Blister (nonthermal), right lesser toe(s), sequela
+- id: t_S90_425A
+  type: terminal
+  code: S90.425A
+  description: Blister (nonthermal), left lesser toe(s), initial encounter
+- id: t_S90_425D
+  type: terminal
+  code: S90.425D
+  description: Blister (nonthermal), left lesser toe(s), subsequent encounter
+- id: t_S90_425S
+  type: terminal
+  code: S90.425S
+  description: Blister (nonthermal), left lesser toe(s), sequela
+- id: t_S90_426A
+  type: terminal
+  code: S90.426A
+  description: Blister (nonthermal), unspecified lesser toe(s), initial encounter
+- id: t_S90_426D
+  type: terminal
+  code: S90.426D
+  description: Blister (nonthermal), unspecified lesser toe(s), subsequent encounter
+- id: t_S90_426S
+  type: terminal
+  code: S90.426S
+  description: Blister (nonthermal), unspecified lesser toe(s), sequela
+- id: t_S90_441A
+  type: terminal
+  code: S90.441A
+  description: External constriction, right great toe, initial encounter
+- id: t_S90_441D
+  type: terminal
+  code: S90.441D
+  description: External constriction, right great toe, subsequent encounter
+- id: t_S90_441S
+  type: terminal
+  code: S90.441S
+  description: External constriction, right great toe, sequela
+- id: t_S90_442A
+  type: terminal
+  code: S90.442A
+  description: External constriction, left great toe, initial encounter
+- id: t_S90_442D
+  type: terminal
+  code: S90.442D
+  description: External constriction, left great toe, subsequent encounter
+- id: t_S90_442S
+  type: terminal
+  code: S90.442S
+  description: External constriction, left great toe, sequela
+- id: t_S90_443A
+  type: terminal
+  code: S90.443A
+  description: External constriction, unspecified great toe, initial encounter
+- id: t_S90_443D
+  type: terminal
+  code: S90.443D
+  description: External constriction, unspecified great toe, subsequent encounter
+- id: t_S90_443S
+  type: terminal
+  code: S90.443S
+  description: External constriction, unspecified great toe, sequela
+- id: t_S90_444A
+  type: terminal
+  code: S90.444A
+  description: External constriction, right lesser toe(s), initial encounter
+- id: t_S90_444D
+  type: terminal
+  code: S90.444D
+  description: External constriction, right lesser toe(s), subsequent encounter
+- id: t_S90_444S
+  type: terminal
+  code: S90.444S
+  description: External constriction, right lesser toe(s), sequela
+- id: t_S90_445A
+  type: terminal
+  code: S90.445A
+  description: External constriction, left lesser toe(s), initial encounter
+- id: t_S90_445D
+  type: terminal
+  code: S90.445D
+  description: External constriction, left lesser toe(s), subsequent encounter
+- id: t_S90_445S
+  type: terminal
+  code: S90.445S
+  description: External constriction, left lesser toe(s), sequela
+- id: t_S90_446A
+  type: terminal
+  code: S90.446A
+  description: External constriction, unspecified lesser toe(s), initial encounter
+- id: t_S90_446D
+  type: terminal
+  code: S90.446D
+  description: External constriction, unspecified lesser toe(s), subsequent encounter
+- id: t_S90_446S
+  type: terminal
+  code: S90.446S
+  description: External constriction, unspecified lesser toe(s), sequela
+- id: t_S90_451A
+  type: terminal
+  code: S90.451A
+  description: Superficial foreign body, right great toe, initial encounter
+- id: t_S90_451D
+  type: terminal
+  code: S90.451D
+  description: Superficial foreign body, right great toe, subsequent encounter
+- id: t_S90_451S
+  type: terminal
+  code: S90.451S
+  description: Superficial foreign body, right great toe, sequela
+- id: t_S90_452A
+  type: terminal
+  code: S90.452A
+  description: Superficial foreign body, left great toe, initial encounter
+- id: t_S90_452D
+  type: terminal
+  code: S90.452D
+  description: Superficial foreign body, left great toe, subsequent encounter
+- id: t_S90_452S
+  type: terminal
+  code: S90.452S
+  description: Superficial foreign body, left great toe, sequela
+- id: t_S90_453A
+  type: terminal
+  code: S90.453A
+  description: Superficial foreign body, unspecified great toe, initial encounter
+- id: t_S90_453D
+  type: terminal
+  code: S90.453D
+  description: Superficial foreign body, unspecified great toe, subsequent encounter
+- id: t_S90_453S
+  type: terminal
+  code: S90.453S
+  description: Superficial foreign body, unspecified great toe, sequela
+- id: t_S90_454A
+  type: terminal
+  code: S90.454A
+  description: Superficial foreign body, right lesser toe(s), initial encounter
+- id: t_S90_454D
+  type: terminal
+  code: S90.454D
+  description: Superficial foreign body, right lesser toe(s), subsequent encounter
+- id: t_S90_454S
+  type: terminal
+  code: S90.454S
+  description: Superficial foreign body, right lesser toe(s), sequela
+- id: t_S90_455A
+  type: terminal
+  code: S90.455A
+  description: Superficial foreign body, left lesser toe(s), initial encounter
+- id: t_S90_455D
+  type: terminal
+  code: S90.455D
+  description: Superficial foreign body, left lesser toe(s), subsequent encounter
+- id: t_S90_455S
+  type: terminal
+  code: S90.455S
+  description: Superficial foreign body, left lesser toe(s), sequela
+- id: t_S90_456A
+  type: terminal
+  code: S90.456A
+  description: Superficial foreign body, unspecified lesser toe(s), initial encounter
+- id: t_S90_456D
+  type: terminal
+  code: S90.456D
+  description: Superficial foreign body, unspecified lesser toe(s), subsequent encounter
+- id: t_S90_456S
+  type: terminal
+  code: S90.456S
+  description: Superficial foreign body, unspecified lesser toe(s), sequela
+- id: t_S90_461A
+  type: terminal
+  code: S90.461A
+  description: Insect bite (nonvenomous), right great toe, initial encounter
+- id: t_S90_461D
+  type: terminal
+  code: S90.461D
+  description: Insect bite (nonvenomous), right great toe, subsequent encounter
+- id: t_S90_461S
+  type: terminal
+  code: S90.461S
+  description: Insect bite (nonvenomous), right great toe, sequela
+- id: t_S90_462A
+  type: terminal
+  code: S90.462A
+  description: Insect bite (nonvenomous), left great toe, initial encounter
+- id: t_S90_462D
+  type: terminal
+  code: S90.462D
+  description: Insect bite (nonvenomous), left great toe, subsequent encounter
+- id: t_S90_462S
+  type: terminal
+  code: S90.462S
+  description: Insect bite (nonvenomous), left great toe, sequela
+- id: t_S90_463A
+  type: terminal
+  code: S90.463A
+  description: Insect bite (nonvenomous), unspecified great toe, initial encounter
+- id: t_S90_463D
+  type: terminal
+  code: S90.463D
+  description: Insect bite (nonvenomous), unspecified great toe, subsequent encounter
+- id: t_S90_463S
+  type: terminal
+  code: S90.463S
+  description: Insect bite (nonvenomous), unspecified great toe, sequela
+- id: t_S90_464A
+  type: terminal
+  code: S90.464A
+  description: Insect bite (nonvenomous), right lesser toe(s), initial encounter
+- id: t_S90_464D
+  type: terminal
+  code: S90.464D
+  description: Insect bite (nonvenomous), right lesser toe(s), subsequent encounter
+- id: t_S90_464S
+  type: terminal
+  code: S90.464S
+  description: Insect bite (nonvenomous), right lesser toe(s), sequela
+- id: t_S90_465A
+  type: terminal
+  code: S90.465A
+  description: Insect bite (nonvenomous), left lesser toe(s), initial encounter
+- id: t_S90_465D
+  type: terminal
+  code: S90.465D
+  description: Insect bite (nonvenomous), left lesser toe(s), subsequent encounter
+- id: t_S90_465S
+  type: terminal
+  code: S90.465S
+  description: Insect bite (nonvenomous), left lesser toe(s), sequela
+- id: t_S90_466A
+  type: terminal
+  code: S90.466A
+  description: Insect bite (nonvenomous), unspecified lesser toe(s), initial encounter
+- id: t_S90_466D
+  type: terminal
+  code: S90.466D
+  description: Insect bite (nonvenomous), unspecified lesser toe(s), subsequent encounter
+- id: t_S90_466S
+  type: terminal
+  code: S90.466S
+  description: Insect bite (nonvenomous), unspecified lesser toe(s), sequela
+- id: t_S90_471A
+  type: terminal
+  code: S90.471A
+  description: Other superficial bite of right great toe, initial encounter
+- id: t_S90_471D
+  type: terminal
+  code: S90.471D
+  description: Other superficial bite of right great toe, subsequent encounter
+- id: t_S90_471S
+  type: terminal
+  code: S90.471S
+  description: Other superficial bite of right great toe, sequela
+- id: t_S90_472A
+  type: terminal
+  code: S90.472A
+  description: Other superficial bite of left great toe, initial encounter
+- id: t_S90_472D
+  type: terminal
+  code: S90.472D
+  description: Other superficial bite of left great toe, subsequent encounter
+- id: t_S90_472S
+  type: terminal
+  code: S90.472S
+  description: Other superficial bite of left great toe, sequela
+- id: t_S90_473A
+  type: terminal
+  code: S90.473A
+  description: Other superficial bite of unspecified great toe, initial encounter
+- id: t_S90_473D
+  type: terminal
+  code: S90.473D
+  description: Other superficial bite of unspecified great toe, subsequent encounter
+- id: t_S90_473S
+  type: terminal
+  code: S90.473S
+  description: Other superficial bite of unspecified great toe, sequela
+- id: t_S90_474A
+  type: terminal
+  code: S90.474A
+  description: Other superficial bite of right lesser toe(s), initial encounter
+- id: t_S90_474D
+  type: terminal
+  code: S90.474D
+  description: Other superficial bite of right lesser toe(s), subsequent encounter
+- id: t_S90_474S
+  type: terminal
+  code: S90.474S
+  description: Other superficial bite of right lesser toe(s), sequela
+- id: t_S90_475A
+  type: terminal
+  code: S90.475A
+  description: Other superficial bite of left lesser toe(s), initial encounter
+- id: t_S90_475D
+  type: terminal
+  code: S90.475D
+  description: Other superficial bite of left lesser toe(s), subsequent encounter
+- id: t_S90_475S
+  type: terminal
+  code: S90.475S
+  description: Other superficial bite of left lesser toe(s), sequela
+- id: t_S90_476A
+  type: terminal
+  code: S90.476A
+  description: Other superficial bite of unspecified lesser toe(s), initial encounter
+- id: t_S90_476D
+  type: terminal
+  code: S90.476D
+  description: Other superficial bite of unspecified lesser toe(s), subsequent encounter
+- id: t_S90_476S
+  type: terminal
+  code: S90.476S
+  description: Other superficial bite of unspecified lesser toe(s), sequela
+- id: t_S90_511A
+  type: terminal
+  code: S90.511A
+  description: Abrasion, right ankle, initial encounter
+- id: t_S90_511D
+  type: terminal
+  code: S90.511D
+  description: Abrasion, right ankle, subsequent encounter
+- id: t_S90_511S
+  type: terminal
+  code: S90.511S
+  description: Abrasion, right ankle, sequela
+- id: t_S90_512A
+  type: terminal
+  code: S90.512A
+  description: Abrasion, left ankle, initial encounter
+- id: t_S90_512D
+  type: terminal
+  code: S90.512D
+  description: Abrasion, left ankle, subsequent encounter
+- id: t_S90_512S
+  type: terminal
+  code: S90.512S
+  description: Abrasion, left ankle, sequela
+- id: t_S90_519A
+  type: terminal
+  code: S90.519A
+  description: Abrasion, unspecified ankle, initial encounter
+- id: t_S90_519D
+  type: terminal
+  code: S90.519D
+  description: Abrasion, unspecified ankle, subsequent encounter
+- id: t_S90_519S
+  type: terminal
+  code: S90.519S
+  description: Abrasion, unspecified ankle, sequela
+- id: t_S90_521A
+  type: terminal
+  code: S90.521A
+  description: Blister (nonthermal), right ankle, initial encounter
+- id: t_S90_521D
+  type: terminal
+  code: S90.521D
+  description: Blister (nonthermal), right ankle, subsequent encounter
+- id: t_S90_521S
+  type: terminal
+  code: S90.521S
+  description: Blister (nonthermal), right ankle, sequela
+- id: t_S90_522A
+  type: terminal
+  code: S90.522A
+  description: Blister (nonthermal), left ankle, initial encounter
+- id: t_S90_522D
+  type: terminal
+  code: S90.522D
+  description: Blister (nonthermal), left ankle, subsequent encounter
+- id: t_S90_522S
+  type: terminal
+  code: S90.522S
+  description: Blister (nonthermal), left ankle, sequela
+- id: t_S90_529A
+  type: terminal
+  code: S90.529A
+  description: Blister (nonthermal), unspecified ankle, initial encounter
+- id: t_S90_529D
+  type: terminal
+  code: S90.529D
+  description: Blister (nonthermal), unspecified ankle, subsequent encounter
+- id: t_S90_529S
+  type: terminal
+  code: S90.529S
+  description: Blister (nonthermal), unspecified ankle, sequela
+- id: t_S90_541A
+  type: terminal
+  code: S90.541A
+  description: External constriction, right ankle, initial encounter
+- id: t_S90_541D
+  type: terminal
+  code: S90.541D
+  description: External constriction, right ankle, subsequent encounter
+- id: t_S90_541S
+  type: terminal
+  code: S90.541S
+  description: External constriction, right ankle, sequela
+- id: t_S90_542A
+  type: terminal
+  code: S90.542A
+  description: External constriction, left ankle, initial encounter
+- id: t_S90_542D
+  type: terminal
+  code: S90.542D
+  description: External constriction, left ankle, subsequent encounter
+- id: t_S90_542S
+  type: terminal
+  code: S90.542S
+  description: External constriction, left ankle, sequela
+- id: t_S90_549A
+  type: terminal
+  code: S90.549A
+  description: External constriction, unspecified ankle, initial encounter
+- id: t_S90_549D
+  type: terminal
+  code: S90.549D
+  description: External constriction, unspecified ankle, subsequent encounter
+- id: t_S90_549S
+  type: terminal
+  code: S90.549S
+  description: External constriction, unspecified ankle, sequela
+- id: t_S90_551A
+  type: terminal
+  code: S90.551A
+  description: Superficial foreign body, right ankle, initial encounter
+- id: t_S90_551D
+  type: terminal
+  code: S90.551D
+  description: Superficial foreign body, right ankle, subsequent encounter
+- id: t_S90_551S
+  type: terminal
+  code: S90.551S
+  description: Superficial foreign body, right ankle, sequela
+- id: t_S90_552A
+  type: terminal
+  code: S90.552A
+  description: Superficial foreign body, left ankle, initial encounter
+- id: t_S90_552D
+  type: terminal
+  code: S90.552D
+  description: Superficial foreign body, left ankle, subsequent encounter
+- id: t_S90_552S
+  type: terminal
+  code: S90.552S
+  description: Superficial foreign body, left ankle, sequela
+- id: t_S90_559A
+  type: terminal
+  code: S90.559A
+  description: Superficial foreign body, unspecified ankle, initial encounter
+- id: t_S90_559D
+  type: terminal
+  code: S90.559D
+  description: Superficial foreign body, unspecified ankle, subsequent encounter
+- id: t_S90_559S
+  type: terminal
+  code: S90.559S
+  description: Superficial foreign body, unspecified ankle, sequela
+- id: t_S90_561A
+  type: terminal
+  code: S90.561A
+  description: Insect bite (nonvenomous), right ankle, initial encounter
+- id: t_S90_561D
+  type: terminal
+  code: S90.561D
+  description: Insect bite (nonvenomous), right ankle, subsequent encounter
+- id: t_S90_561S
+  type: terminal
+  code: S90.561S
+  description: Insect bite (nonvenomous), right ankle, sequela
+- id: t_S90_562A
+  type: terminal
+  code: S90.562A
+  description: Insect bite (nonvenomous), left ankle, initial encounter
+- id: t_S90_562D
+  type: terminal
+  code: S90.562D
+  description: Insect bite (nonvenomous), left ankle, subsequent encounter
+- id: t_S90_562S
+  type: terminal
+  code: S90.562S
+  description: Insect bite (nonvenomous), left ankle, sequela
+- id: t_S90_569A
+  type: terminal
+  code: S90.569A
+  description: Insect bite (nonvenomous), unspecified ankle, initial encounter
+- id: t_S90_569D
+  type: terminal
+  code: S90.569D
+  description: Insect bite (nonvenomous), unspecified ankle, subsequent encounter
+- id: t_S90_569S
+  type: terminal
+  code: S90.569S
+  description: Insect bite (nonvenomous), unspecified ankle, sequela
+- id: t_S90_571A
+  type: terminal
+  code: S90.571A
+  description: Other superficial bite of ankle, right ankle, initial encounter
+- id: t_S90_571D
+  type: terminal
+  code: S90.571D
+  description: Other superficial bite of ankle, right ankle, subsequent encounter
+- id: t_S90_571S
+  type: terminal
+  code: S90.571S
+  description: Other superficial bite of ankle, right ankle, sequela
+- id: t_S90_572A
+  type: terminal
+  code: S90.572A
+  description: Other superficial bite of ankle, left ankle, initial encounter
+- id: t_S90_572D
+  type: terminal
+  code: S90.572D
+  description: Other superficial bite of ankle, left ankle, subsequent encounter
+- id: t_S90_572S
+  type: terminal
+  code: S90.572S
+  description: Other superficial bite of ankle, left ankle, sequela
+- id: t_S90_579A
+  type: terminal
+  code: S90.579A
+  description: Other superficial bite of ankle, unspecified ankle, initial encounter
+- id: t_S90_579D
+  type: terminal
+  code: S90.579D
+  description: Other superficial bite of ankle, unspecified ankle, subsequent encounter
+- id: t_S90_579S
+  type: terminal
+  code: S90.579S
+  description: Other superficial bite of ankle, unspecified ankle, sequela
+- id: t_S90_811A
+  type: terminal
+  code: S90.811A
+  description: Abrasion, right foot, initial encounter
+- id: t_S90_811D
+  type: terminal
+  code: S90.811D
+  description: Abrasion, right foot, subsequent encounter
+- id: t_S90_811S
+  type: terminal
+  code: S90.811S
+  description: Abrasion, right foot, sequela
+- id: t_S90_812A
+  type: terminal
+  code: S90.812A
+  description: Abrasion, left foot, initial encounter
+- id: t_S90_812D
+  type: terminal
+  code: S90.812D
+  description: Abrasion, left foot, subsequent encounter
+- id: t_S90_812S
+  type: terminal
+  code: S90.812S
+  description: Abrasion, left foot, sequela
+- id: t_S90_819A
+  type: terminal
+  code: S90.819A
+  description: Abrasion, unspecified foot, initial encounter
+- id: t_S90_819D
+  type: terminal
+  code: S90.819D
+  description: Abrasion, unspecified foot, subsequent encounter
+- id: t_S90_819S
+  type: terminal
+  code: S90.819S
+  description: Abrasion, unspecified foot, sequela
+- id: t_S90_821A
+  type: terminal
+  code: S90.821A
+  description: Blister (nonthermal), right foot, initial encounter
+- id: t_S90_821D
+  type: terminal
+  code: S90.821D
+  description: Blister (nonthermal), right foot, subsequent encounter
+- id: t_S90_821S
+  type: terminal
+  code: S90.821S
+  description: Blister (nonthermal), right foot, sequela
+- id: t_S90_822A
+  type: terminal
+  code: S90.822A
+  description: Blister (nonthermal), left foot, initial encounter
+- id: t_S90_822D
+  type: terminal
+  code: S90.822D
+  description: Blister (nonthermal), left foot, subsequent encounter
+- id: t_S90_822S
+  type: terminal
+  code: S90.822S
+  description: Blister (nonthermal), left foot, sequela
+- id: t_S90_829A
+  type: terminal
+  code: S90.829A
+  description: Blister (nonthermal), unspecified foot, initial encounter
+- id: t_S90_829D
+  type: terminal
+  code: S90.829D
+  description: Blister (nonthermal), unspecified foot, subsequent encounter
+- id: t_S90_829S
+  type: terminal
+  code: S90.829S
+  description: Blister (nonthermal), unspecified foot, sequela
+- id: t_S90_841A
+  type: terminal
+  code: S90.841A
+  description: External constriction, right foot, initial encounter
+- id: t_S90_841D
+  type: terminal
+  code: S90.841D
+  description: External constriction, right foot, subsequent encounter
+- id: t_S90_841S
+  type: terminal
+  code: S90.841S
+  description: External constriction, right foot, sequela
+- id: t_S90_842A
+  type: terminal
+  code: S90.842A
+  description: External constriction, left foot, initial encounter
+- id: t_S90_842D
+  type: terminal
+  code: S90.842D
+  description: External constriction, left foot, subsequent encounter
+- id: t_S90_842S
+  type: terminal
+  code: S90.842S
+  description: External constriction, left foot, sequela
+- id: t_S90_849A
+  type: terminal
+  code: S90.849A
+  description: External constriction, unspecified foot, initial encounter
+- id: t_S90_849D
+  type: terminal
+  code: S90.849D
+  description: External constriction, unspecified foot, subsequent encounter
+- id: t_S90_849S
+  type: terminal
+  code: S90.849S
+  description: External constriction, unspecified foot, sequela
+- id: t_S90_851A
+  type: terminal
+  code: S90.851A
+  description: Superficial foreign body, right foot, initial encounter
+- id: t_S90_851D
+  type: terminal
+  code: S90.851D
+  description: Superficial foreign body, right foot, subsequent encounter
+- id: t_S90_851S
+  type: terminal
+  code: S90.851S
+  description: Superficial foreign body, right foot, sequela
+- id: t_S90_852A
+  type: terminal
+  code: S90.852A
+  description: Superficial foreign body, left foot, initial encounter
+- id: t_S90_852D
+  type: terminal
+  code: S90.852D
+  description: Superficial foreign body, left foot, subsequent encounter
+- id: t_S90_852S
+  type: terminal
+  code: S90.852S
+  description: Superficial foreign body, left foot, sequela
+- id: t_S90_859A
+  type: terminal
+  code: S90.859A
+  description: Superficial foreign body, unspecified foot, initial encounter
+- id: t_S90_859D
+  type: terminal
+  code: S90.859D
+  description: Superficial foreign body, unspecified foot, subsequent encounter
+- id: t_S90_859S
+  type: terminal
+  code: S90.859S
+  description: Superficial foreign body, unspecified foot, sequela
+- id: t_S90_861A
+  type: terminal
+  code: S90.861A
+  description: Insect bite (nonvenomous), right foot, initial encounter
+- id: t_S90_861D
+  type: terminal
+  code: S90.861D
+  description: Insect bite (nonvenomous), right foot, subsequent encounter
+- id: t_S90_861S
+  type: terminal
+  code: S90.861S
+  description: Insect bite (nonvenomous), right foot, sequela
+- id: t_S90_862A
+  type: terminal
+  code: S90.862A
+  description: Insect bite (nonvenomous), left foot, initial encounter
+- id: t_S90_862D
+  type: terminal
+  code: S90.862D
+  description: Insect bite (nonvenomous), left foot, subsequent encounter
+- id: t_S90_862S
+  type: terminal
+  code: S90.862S
+  description: Insect bite (nonvenomous), left foot, sequela
+- id: t_S90_869A
+  type: terminal
+  code: S90.869A
+  description: Insect bite (nonvenomous), unspecified foot, initial encounter
+- id: t_S90_869D
+  type: terminal
+  code: S90.869D
+  description: Insect bite (nonvenomous), unspecified foot, subsequent encounter
+- id: t_S90_869S
+  type: terminal
+  code: S90.869S
+  description: Insect bite (nonvenomous), unspecified foot, sequela
+- id: t_S90_871A
+  type: terminal
+  code: S90.871A
+  description: Other superficial bite of right foot, initial encounter
+- id: t_S90_871D
+  type: terminal
+  code: S90.871D
+  description: Other superficial bite of right foot, subsequent encounter
+- id: t_S90_871S
+  type: terminal
+  code: S90.871S
+  description: Other superficial bite of right foot, sequela
+- id: t_S90_872A
+  type: terminal
+  code: S90.872A
+  description: Other superficial bite of left foot, initial encounter
+- id: t_S90_872D
+  type: terminal
+  code: S90.872D
+  description: Other superficial bite of left foot, subsequent encounter
+- id: t_S90_872S
+  type: terminal
+  code: S90.872S
+  description: Other superficial bite of left foot, sequela
+- id: t_S90_879A
+  type: terminal
+  code: S90.879A
+  description: Other superficial bite of unspecified foot, initial encounter
+- id: t_S90_879D
+  type: terminal
+  code: S90.879D
+  description: Other superficial bite of unspecified foot, subsequent encounter
+- id: t_S90_879S
+  type: terminal
+  code: S90.879S
+  description: Other superficial bite of unspecified foot, sequela
+- id: t_S90_911A
+  type: terminal
+  code: S90.911A
+  description: Unspecified superficial injury of right ankle, initial encounter
+- id: t_S90_911D
+  type: terminal
+  code: S90.911D
+  description: Unspecified superficial injury of right ankle, subsequent encounter
+- id: t_S90_911S
+  type: terminal
+  code: S90.911S
+  description: Unspecified superficial injury of right ankle, sequela
+- id: t_S90_912A
+  type: terminal
+  code: S90.912A
+  description: Unspecified superficial injury of left ankle, initial encounter
+- id: t_S90_912D
+  type: terminal
+  code: S90.912D
+  description: Unspecified superficial injury of left ankle, subsequent encounter
+- id: t_S90_912S
+  type: terminal
+  code: S90.912S
+  description: Unspecified superficial injury of left ankle, sequela
+- id: t_S90_919A
+  type: terminal
+  code: S90.919A
+  description: Unspecified superficial injury of unspecified ankle, initial encounter
+- id: t_S90_919D
+  type: terminal
+  code: S90.919D
+  description: Unspecified superficial injury of unspecified ankle, subsequent encounter
+- id: t_S90_919S
+  type: terminal
+  code: S90.919S
+  description: Unspecified superficial injury of unspecified ankle, sequela
+- id: t_S90_921A
+  type: terminal
+  code: S90.921A
+  description: Unspecified superficial injury of right foot, initial encounter
+- id: t_S90_921D
+  type: terminal
+  code: S90.921D
+  description: Unspecified superficial injury of right foot, subsequent encounter
+- id: t_S90_921S
+  type: terminal
+  code: S90.921S
+  description: Unspecified superficial injury of right foot, sequela
+- id: t_S90_922A
+  type: terminal
+  code: S90.922A
+  description: Unspecified superficial injury of left foot, initial encounter
+- id: t_S90_922D
+  type: terminal
+  code: S90.922D
+  description: Unspecified superficial injury of left foot, subsequent encounter
+- id: t_S90_922S
+  type: terminal
+  code: S90.922S
+  description: Unspecified superficial injury of left foot, sequela
+- id: t_S90_929A
+  type: terminal
+  code: S90.929A
+  description: Unspecified superficial injury of unspecified foot, initial encounter
+- id: t_S90_929D
+  type: terminal
+  code: S90.929D
+  description: Unspecified superficial injury of unspecified foot, subsequent encounter
+- id: t_S90_929S
+  type: terminal
+  code: S90.929S
+  description: Unspecified superficial injury of unspecified foot, sequela
+- id: t_S90_931A
+  type: terminal
+  code: S90.931A
+  description: Unspecified superficial injury of right great toe, initial encounter
+- id: t_S90_931D
+  type: terminal
+  code: S90.931D
+  description: Unspecified superficial injury of right great toe, subsequent encounter
+- id: t_S90_931S
+  type: terminal
+  code: S90.931S
+  description: Unspecified superficial injury of right great toe, sequela
+- id: t_S90_932A
+  type: terminal
+  code: S90.932A
+  description: Unspecified superficial injury of left great toe, initial encounter
+- id: t_S90_932D
+  type: terminal
+  code: S90.932D
+  description: Unspecified superficial injury of left great toe, subsequent encounter
+- id: t_S90_932S
+  type: terminal
+  code: S90.932S
+  description: Unspecified superficial injury of left great toe, sequela
+- id: t_S90_933A
+  type: terminal
+  code: S90.933A
+  description: Unspecified superficial injury of unspecified great toe, initial encounter
+- id: t_S90_933D
+  type: terminal
+  code: S90.933D
+  description: Unspecified superficial injury of unspecified great toe, subsequent encounter
+- id: t_S90_933S
+  type: terminal
+  code: S90.933S
+  description: Unspecified superficial injury of unspecified great toe, sequela
+- id: t_S90_934A
+  type: terminal
+  code: S90.934A
+  description: Unspecified superficial injury of right lesser toe(s), initial encounter
+- id: t_S90_934D
+  type: terminal
+  code: S90.934D
+  description: Unspecified superficial injury of right lesser toe(s), subsequent encounter
+- id: t_S90_934S
+  type: terminal
+  code: S90.934S
+  description: Unspecified superficial injury of right lesser toe(s), sequela
+- id: t_S90_935A
+  type: terminal
+  code: S90.935A
+  description: Unspecified superficial injury of left lesser toe(s), initial encounter
+- id: t_S90_935D
+  type: terminal
+  code: S90.935D
+  description: Unspecified superficial injury of left lesser toe(s), subsequent encounter
+- id: t_S90_935S
+  type: terminal
+  code: S90.935S
+  description: Unspecified superficial injury of left lesser toe(s), sequela
+- id: t_S90_936A
+  type: terminal
+  code: S90.936A
+  description: Unspecified superficial injury of unspecified lesser toe(s), initial encounter
+- id: t_S90_936D
+  type: terminal
+  code: S90.936D
+  description: Unspecified superficial injury of unspecified lesser toe(s), subsequent encounter
+- id: t_S90_936S
+  type: terminal
+  code: S90.936S
+  description: Unspecified superficial injury of unspecified lesser toe(s), sequela

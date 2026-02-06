@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F42
+  title: Obsessive-compulsive disorder
+  description: Guided coding for obsessive-compulsive disorder
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F42
+nodes:
+- id: q_F42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mixed obsessional thoughts and acts
+    code: mixed_obsessional_thoughts_and
+    next: t_F42_2
+  - text: Hoarding disorder
+    code: hoarding_disorder
+    next: t_F42_3
+  - text: Excoriation (skin-picking) disorder
+    code: excoriation_skin_picking_disor
+    next: t_F42_4
+  - text: Other obsessive-compulsive disorder
+    code: other_obsessive_compulsive_dis
+    next: t_F42_8
+  - text: unspecified
+    code: unspecified
+    next: t_F42_9
+- id: t_F42_2
+  type: terminal
+  code: F42.2
+  description: Mixed obsessional thoughts and acts
+- id: t_F42_3
+  type: terminal
+  code: F42.3
+  description: Hoarding disorder
+- id: t_F42_4
+  type: terminal
+  code: F42.4
+  description: Excoriation (skin-picking) disorder
+- id: t_F42_8
+  type: terminal
+  code: F42.8
+  description: Other obsessive-compulsive disorder
+- id: t_F42_9
+  type: terminal
+  code: F42.9
+  description: Obsessive-compulsive disorder, unspecified

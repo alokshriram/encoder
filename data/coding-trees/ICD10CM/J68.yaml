@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J68
+  title: Respiratory conditions due to inhalation of chemicals, gases, fumes and vapors
+  description: Guided coding for respiratory conditions due to inhalation of chemicals, gases, fumes and vapors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J68
+nodes:
+- id: q_J68
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bronchitis and pneumonitis due to chemicals, gases, fumes and vapors
+    code: bronchitis_and_pneumonitis_due
+    next: t_J68_0
+  - text: Pulmonary edema due to chemicals, gases, fumes and vapors
+    code: pulmonary_edema_due_to_chemica
+    next: t_J68_1
+  - text: Upper respiratory inflammation due to chemicals, gases, fumes and vapors, not elsewhere classified
+    code: upper_respiratory_inflammation
+    next: t_J68_2
+  - text: Other acute and subacute respiratory conditions due to chemicals, gases, fumes and vapors
+    code: other_acute_and_subacute_respi
+    next: t_J68_3
+  - text: Chronic respiratory conditions due to chemicals, gases, fumes and vapors
+    code: chronic_respiratory_conditions
+    next: t_J68_4
+  - text: Other respiratory conditions due to chemicals, gases, fumes and vapors
+    code: other_respiratory_conditions_d
+    next: t_J68_8
+  - text: Unspecified respiratory condition due to chemicals, gases, fumes and vapors
+    code: unspecified_respiratory_condit
+    next: t_J68_9
+- id: t_J68_0
+  type: terminal
+  code: J68.0
+  description: Bronchitis and pneumonitis due to chemicals, gases, fumes and vapors
+- id: t_J68_1
+  type: terminal
+  code: J68.1
+  description: Pulmonary edema due to chemicals, gases, fumes and vapors
+- id: t_J68_2
+  type: terminal
+  code: J68.2
+  description: Upper respiratory inflammation due to chemicals, gases, fumes and vapors, not elsewhere classified
+- id: t_J68_3
+  type: terminal
+  code: J68.3
+  description: Other acute and subacute respiratory conditions due to chemicals, gases, fumes and vapors
+- id: t_J68_4
+  type: terminal
+  code: J68.4
+  description: Chronic respiratory conditions due to chemicals, gases, fumes and vapors
+- id: t_J68_8
+  type: terminal
+  code: J68.8
+  description: Other respiratory conditions due to chemicals, gases, fumes and vapors
+- id: t_J68_9
+  type: terminal
+  code: J68.9
+  description: Unspecified respiratory condition due to chemicals, gases, fumes and vapors

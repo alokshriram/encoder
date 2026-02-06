@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S47
+  title: Crushing injury of shoulder and upper arm
+  description: Guided coding for crushing injury of shoulder and upper arm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S47
+nodes:
+- id: q_S47
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder and upper arm
+    code: right_shoulder_and_upper_arm
+    next: q_S47_1
+  - text: left shoulder and upper arm
+    code: left_shoulder_and_upper_arm
+    next: q_S47_2
+  - text: unspecified arm
+    code: unspecified_arm
+    next: q_S47_9
+- id: q_S47_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S47_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S47_1XXD
+  - text: sequela
+    code: sequela
+    next: t_S47_1XXS
+- id: q_S47_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S47_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S47_2XXD
+  - text: sequela
+    code: sequela
+    next: t_S47_2XXS
+- id: q_S47_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S47_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S47_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S47_9XXS
+- id: t_S47_1XXA
+  type: terminal
+  code: S47.1XXA
+  description: Crushing injury of right shoulder and upper arm, initial encounter
+- id: t_S47_1XXD
+  type: terminal
+  code: S47.1XXD
+  description: Crushing injury of right shoulder and upper arm, subsequent encounter
+- id: t_S47_1XXS
+  type: terminal
+  code: S47.1XXS
+  description: Crushing injury of right shoulder and upper arm, sequela
+- id: t_S47_2XXA
+  type: terminal
+  code: S47.2XXA
+  description: Crushing injury of left shoulder and upper arm, initial encounter
+- id: t_S47_2XXD
+  type: terminal
+  code: S47.2XXD
+  description: Crushing injury of left shoulder and upper arm, subsequent encounter
+- id: t_S47_2XXS
+  type: terminal
+  code: S47.2XXS
+  description: Crushing injury of left shoulder and upper arm, sequela
+- id: t_S47_9XXA
+  type: terminal
+  code: S47.9XXA
+  description: Crushing injury of shoulder and upper arm, unspecified arm, initial encounter
+- id: t_S47_9XXD
+  type: terminal
+  code: S47.9XXD
+  description: Crushing injury of shoulder and upper arm, unspecified arm, subsequent encounter
+- id: t_S47_9XXS
+  type: terminal
+  code: S47.9XXS
+  description: Crushing injury of shoulder and upper arm, unspecified arm, sequela

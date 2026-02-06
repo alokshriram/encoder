@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M32
+  title: Systemic lupus erythematosus (SLE)
+  description: Guided coding for systemic lupus erythematosus (sle)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M32
+nodes:
+- id: q_M32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug-induced systemic lupus erythematosus
+    code: drug_induced_systemic_lupus_er
+    next: t_M32_0
+  - text: with organ or system involvement
+    code: with_organ_or_system_involveme
+    next: q_M32_1
+  - text: Other forms of systemic lupus erythematosus
+    code: other_forms_of_systemic_lupus_
+    next: t_M32_8
+  - text: erythematosus, unspecified
+    code: erythematosus_unspecified
+    next: t_M32_9
+- id: q_M32_1
+  type: question
+  question: 'Select the specific type of systemic lupus erythematosus with organ or system involvement:'
+  answers:
+  - text: erythematosus, organ or system involvement unspecified
+    code: erythematosus_organ_or_system_
+    next: t_M32_10
+  - text: Endocarditis in systemic lupus erythematosus
+    code: endocarditis_in_systemic_lupus
+    next: t_M32_11
+  - text: Pericarditis in systemic lupus erythematosus
+    code: pericarditis_in_systemic_lupus
+    next: t_M32_12
+  - text: Lung involvement in systemic lupus erythematosus
+    code: lung_involvement_in_systemic_l
+    next: t_M32_13
+  - text: Glomerular disease in systemic lupus erythematosus
+    code: glomerular_disease_in_systemic
+    next: t_M32_14
+  - text: Tubulo-interstitial nephropathy in systemic lupus erythematosus
+    code: tubulo_interstitial_nephropath
+    next: t_M32_15
+  - text: Other organ or system involvement in systemic lupus erythematosus
+    code: other_organ_or_system_involvem
+    next: t_M32_19
+- id: t_M32_0
+  type: terminal
+  code: M32.0
+  description: Drug-induced systemic lupus erythematosus
+- id: t_M32_10
+  type: terminal
+  code: M32.10
+  description: Systemic lupus erythematosus, organ or system involvement unspecified
+- id: t_M32_11
+  type: terminal
+  code: M32.11
+  description: Endocarditis in systemic lupus erythematosus
+- id: t_M32_12
+  type: terminal
+  code: M32.12
+  description: Pericarditis in systemic lupus erythematosus
+- id: t_M32_13
+  type: terminal
+  code: M32.13
+  description: Lung involvement in systemic lupus erythematosus
+- id: t_M32_14
+  type: terminal
+  code: M32.14
+  description: Glomerular disease in systemic lupus erythematosus
+- id: t_M32_15
+  type: terminal
+  code: M32.15
+  description: Tubulo-interstitial nephropathy in systemic lupus erythematosus
+- id: t_M32_19
+  type: terminal
+  code: M32.19
+  description: Other organ or system involvement in systemic lupus erythematosus
+- id: t_M32_8
+  type: terminal
+  code: M32.8
+  description: Other forms of systemic lupus erythematosus
+- id: t_M32_9
+  type: terminal
+  code: M32.9
+  description: Systemic lupus erythematosus, unspecified

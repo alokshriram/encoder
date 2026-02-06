@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E51
+  title: Thiamine deficiency
+  description: Guided coding for thiamine deficiency
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E51
+nodes:
+- id: q_E51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Beriberi
+    code: beriberi
+    next: q_E51_1
+  - text: Wernicke's encephalopathy
+    code: wernicke_s_encephalopathy
+    next: t_E51_2
+  - text: Other manifestations of thiamine deficiency
+    code: other_manifestations_of_thiami
+    next: t_E51_8
+  - text: unspecified
+    code: unspecified
+    next: t_E51_9
+- id: q_E51_1
+  type: question
+  question: 'Select the specific type of beriberi:'
+  answers:
+  - text: Dry beriberi
+    code: dry_beriberi
+    next: t_E51_11
+  - text: Wet beriberi
+    code: wet_beriberi
+    next: t_E51_12
+- id: t_E51_11
+  type: terminal
+  code: E51.11
+  description: Dry beriberi
+- id: t_E51_12
+  type: terminal
+  code: E51.12
+  description: Wet beriberi
+- id: t_E51_2
+  type: terminal
+  code: E51.2
+  description: Wernicke's encephalopathy
+- id: t_E51_8
+  type: terminal
+  code: E51.8
+  description: Other manifestations of thiamine deficiency
+- id: t_E51_9
+  type: terminal
+  code: E51.9
+  description: Thiamine deficiency, unspecified

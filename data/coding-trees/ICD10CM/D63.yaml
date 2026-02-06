@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D63
+  title: Anemia in chronic diseases classified elsewhere
+  description: Guided coding for anemia in chronic diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D63
+nodes:
+- id: q_D63
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: neoplastic disease
+    code: neoplastic_disease
+    next: t_D63_0
+  - text: kidney disease
+    code: kidney_disease
+    next: t_D63_1
+  - text: other chronic diseases classified elsewhere
+    code: other_chronic_diseases_classif
+    next: t_D63_8
+- id: t_D63_0
+  type: terminal
+  code: D63.0
+  description: Anemia in neoplastic disease
+- id: t_D63_1
+  type: terminal
+  code: D63.1
+  description: Anemia in chronic kidney disease
+- id: t_D63_8
+  type: terminal
+  code: D63.8
+  description: Anemia in other chronic diseases classified elsewhere

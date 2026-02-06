@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A44
+  title: Bartonellosis
+  description: Guided coding for bartonellosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A44
+nodes:
+- id: q_A44
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Systemic bartonellosis
+    code: systemic_bartonellosis
+    next: t_A44_0
+  - text: Cutaneous and mucocutaneous bartonellosis
+    code: cutaneous_and_mucocutaneous_ba
+    next: t_A44_1
+  - text: Other forms of bartonellosis
+    code: other_forms_of_bartonellosis
+    next: t_A44_8
+  - text: unspecified
+    code: unspecified
+    next: t_A44_9
+- id: t_A44_0
+  type: terminal
+  code: A44.0
+  description: Systemic bartonellosis
+- id: t_A44_1
+  type: terminal
+  code: A44.1
+  description: Cutaneous and mucocutaneous bartonellosis
+- id: t_A44_8
+  type: terminal
+  code: A44.8
+  description: Other forms of bartonellosis
+- id: t_A44_9
+  type: terminal
+  code: A44.9
+  description: Bartonellosis, unspecified

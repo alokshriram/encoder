@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D72
+  title: Other disorders of white blood cells
+  description: Guided coding for other disorders of white blood cells
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D72
+nodes:
+- id: q_D72
+  type: question
+  question: 'Select the specific type of other disorders of white blood cells:'
+  answers:
+  - text: Genetic anomalies of leukocytes
+    code: genetic_anomalies_of_leukocyte
+    next: t_D72_0
+  - text: Eosinophilia
+    code: eosinophilia
+    next: q_D72_1
+  - text: specified disorders of white blood cells
+    code: specified_disorders_of_white_b
+    next: q_D72_8
+  - text: Disorder of white blood cells, unspecified
+    code: disorder_of_white_blood_cells_
+    next: t_D72_9
+- id: q_D72_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Idiopathic hypereosinophilic syndrome [IHES]
+    code: idiopathic_hypereosinophilic_s
+    next: t_D72_110
+  - text: Lymphocytic Variant Hypereosinophilic Syndrome [LHES]
+    code: lymphocytic_variant_hypereosin
+    next: t_D72_111
+  - text: Other hypereosinophilic syndrome
+    code: other_hypereosinophilic_syndro
+    next: t_D72_118
+  - text: unspecified
+    code: unspecified
+    next: t_D72_119
+- id: q_D72_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_D72_10
+  - text: Hypereosinophilic syndrome [HES]
+    code: hypereosinophilic_syndrome_hes
+    next: q_D72_11
+  - text: Drug rash with eosinophilia and systemic symptoms syndrome
+    code: drug_rash_with_eosinophilia_an
+    next: t_D72_12
+  - text: in diseases classified elsewhere
+    code: in_diseases_classified_elsewhe
+    next: t_D72_18
+  - text: Other eosinophilia
+    code: other_eosinophilia
+    next: t_D72_19
+- id: q_D72_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lymphocytopenia
+    code: lymphocytopenia
+    next: t_D72_810
+  - text: Other decreased white blood cell count
+    code: other_decreased_white_blood_ce
+    next: t_D72_818
+  - text: unspecified
+    code: unspecified
+    next: t_D72_819
+- id: q_D72_82
+  type: question
+  question: 'Select the specific type of elevated white blood cell count:'
+  answers:
+  - text: Lymphocytosis (symptomatic)
+    code: lymphocytosis_symptomatic
+    next: t_D72_820
+  - text: Monocytosis (symptomatic)
+    code: monocytosis_symptomatic
+    next: t_D72_821
+  - text: Plasmacytosis
+    code: plasmacytosis
+    next: t_D72_822
+  - text: Leukemoid reaction
+    code: leukemoid_reaction
+    next: t_D72_823
+  - text: Basophilia
+    code: basophilia
+    next: t_D72_824
+  - text: Bandemia
+    code: bandemia
+    next: t_D72_825
+  - text: Other elevated white blood cell count
+    code: other_elevated_white_blood_cel
+    next: t_D72_828
+  - text: unspecified
+    code: unspecified
+    next: t_D72_829
+- id: q_D72_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Decreased white blood cell count
+    code: decreased_white_blood_cell_cou
+    next: q_D72_81
+  - text: Elevated white blood cell count
+    code: elevated_white_blood_cell_coun
+    next: q_D72_82
+  - text: Other specified disorders of white blood cells
+    code: other_specified_disorders_of_w
+    next: t_D72_89
+- id: t_D72_0
+  type: terminal
+  code: D72.0
+  description: Genetic anomalies of leukocytes
+- id: t_D72_10
+  type: terminal
+  code: D72.10
+  description: Eosinophilia, unspecified
+- id: t_D72_110
+  type: terminal
+  code: D72.110
+  description: Idiopathic hypereosinophilic syndrome [IHES]
+- id: t_D72_111
+  type: terminal
+  code: D72.111
+  description: Lymphocytic Variant Hypereosinophilic Syndrome [LHES]
+- id: t_D72_118
+  type: terminal
+  code: D72.118
+  description: Other hypereosinophilic syndrome
+- id: t_D72_119
+  type: terminal
+  code: D72.119
+  description: Hypereosinophilic syndrome [HES], unspecified
+- id: t_D72_12
+  type: terminal
+  code: D72.12
+  description: Drug rash with eosinophilia and systemic symptoms syndrome
+- id: t_D72_18
+  type: terminal
+  code: D72.18
+  description: Eosinophilia in diseases classified elsewhere
+- id: t_D72_19
+  type: terminal
+  code: D72.19
+  description: Other eosinophilia
+- id: t_D72_810
+  type: terminal
+  code: D72.810
+  description: Lymphocytopenia
+- id: t_D72_818
+  type: terminal
+  code: D72.818
+  description: Other decreased white blood cell count
+- id: t_D72_819
+  type: terminal
+  code: D72.819
+  description: Decreased white blood cell count, unspecified
+- id: t_D72_820
+  type: terminal
+  code: D72.820
+  description: Lymphocytosis (symptomatic)
+- id: t_D72_821
+  type: terminal
+  code: D72.821
+  description: Monocytosis (symptomatic)
+- id: t_D72_822
+  type: terminal
+  code: D72.822
+  description: Plasmacytosis
+- id: t_D72_823
+  type: terminal
+  code: D72.823
+  description: Leukemoid reaction
+- id: t_D72_824
+  type: terminal
+  code: D72.824
+  description: Basophilia
+- id: t_D72_825
+  type: terminal
+  code: D72.825
+  description: Bandemia
+- id: t_D72_828
+  type: terminal
+  code: D72.828
+  description: Other elevated white blood cell count
+- id: t_D72_829
+  type: terminal
+  code: D72.829
+  description: Elevated white blood cell count, unspecified
+- id: t_D72_89
+  type: terminal
+  code: D72.89
+  description: Other specified disorders of white blood cells
+- id: t_D72_9
+  type: terminal
+  code: D72.9
+  description: Disorder of white blood cells, unspecified

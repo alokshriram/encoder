@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R19
+  title: Other symptoms and signs involving the digestive system and abdomen
+  description: Guided coding for other symptoms and signs involving the digestive system and abdomen
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R19
+nodes:
+- id: q_R19
+  type: question
+  question: 'Select the specific type of other symptoms and signs involving the digestive system and abdomen:'
+  answers:
+  - text: Intra-abdominal and pelvic swelling, mass and lump
+    code: intra_abdominal_and_pelvic_swe
+    next: q_R19_0
+  - text: Abnormal bowel sounds
+    code: abnormal_bowel_sounds
+    next: q_R19_1
+  - text: Visible peristalsis
+    code: visible_peristalsis
+    next: t_R19_2
+  - text: Abdominal rigidity
+    code: abdominal_rigidity
+    next: q_R19_3
+  - text: Change in bowel habit
+    code: change_in_bowel_habit
+    next: t_R19_4
+  - text: fecal abnormalities
+    code: fecal_abnormalities
+    next: t_R19_5
+  - text: Halitosis
+    code: halitosis
+    next: t_R19_6
+  - text: Diarrhea, unspecified
+    code: diarrhea_unspecified
+    next: t_R19_7
+  - text: specified symptoms and signs involving the digestive system and abdomen
+    code: specified_symptoms_and_signs_i
+    next: t_R19_8
+- id: q_R19_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_R19_00
+  - text: Right upper quadrant abdominal swelling, mass and lump
+    code: right_upper_quadrant_abdominal
+    next: t_R19_01
+  - text: Left upper quadrant abdominal swelling, mass and lump
+    code: left_upper_quadrant_abdominal_
+    next: t_R19_02
+  - text: Right lower quadrant abdominal swelling, mass and lump
+    code: right_lower_quadrant_abdominal
+    next: t_R19_03
+  - text: Left lower quadrant abdominal swelling, mass and lump
+    code: left_lower_quadrant_abdominal_
+    next: t_R19_04
+  - text: Periumbilic swelling, mass or lump
+    code: periumbilic_swelling_mass_or_l
+    next: t_R19_05
+  - text: Epigastric swelling, mass or lump
+    code: epigastric_swelling_mass_or_lu
+    next: t_R19_06
+  - text: Generalized intra-abdominal and pelvic swelling, mass and lump
+    code: generalized_intra_abdominal_an
+    next: t_R19_07
+  - text: Other intra-abdominal and pelvic swelling, mass and lump
+    code: other_intra_abdominal_and_pelv
+    next: t_R19_09
+- id: q_R19_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Absent bowel sounds
+    code: absent_bowel_sounds
+    next: t_R19_11
+  - text: Hyperactive bowel sounds
+    code: hyperactive_bowel_sounds
+    next: t_R19_12
+  - text: Other abnormal bowel sounds
+    code: other_abnormal_bowel_sounds
+    next: t_R19_15
+- id: q_R19_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_R19_30
+  - text: Right upper quadrant abdominal rigidity
+    code: right_upper_quadrant_abdominal
+    next: t_R19_31
+  - text: Left upper quadrant abdominal rigidity
+    code: left_upper_quadrant_abdominal_
+    next: t_R19_32
+  - text: Right lower quadrant abdominal rigidity
+    code: right_lower_quadrant_abdominal
+    next: t_R19_33
+  - text: Left lower quadrant abdominal rigidity
+    code: left_lower_quadrant_abdominal_
+    next: t_R19_34
+  - text: Periumbilic abdominal rigidity
+    code: periumbilic_abdominal_rigidity
+    next: t_R19_35
+  - text: Epigastric abdominal rigidity
+    code: epigastric_abdominal_rigidity
+    next: t_R19_36
+  - text: Generalized abdominal rigidity
+    code: generalized_abdominal_rigidity
+    next: t_R19_37
+- id: t_R19_00
+  type: terminal
+  code: R19.00
+  description: Intra-abdominal and pelvic swelling, mass and lump, unspecified site
+- id: t_R19_01
+  type: terminal
+  code: R19.01
+  description: Right upper quadrant abdominal swelling, mass and lump
+- id: t_R19_02
+  type: terminal
+  code: R19.02
+  description: Left upper quadrant abdominal swelling, mass and lump
+- id: t_R19_03
+  type: terminal
+  code: R19.03
+  description: Right lower quadrant abdominal swelling, mass and lump
+- id: t_R19_04
+  type: terminal
+  code: R19.04
+  description: Left lower quadrant abdominal swelling, mass and lump
+- id: t_R19_05
+  type: terminal
+  code: R19.05
+  description: Periumbilic swelling, mass or lump
+- id: t_R19_06
+  type: terminal
+  code: R19.06
+  description: Epigastric swelling, mass or lump
+- id: t_R19_07
+  type: terminal
+  code: R19.07
+  description: Generalized intra-abdominal and pelvic swelling, mass and lump
+- id: t_R19_09
+  type: terminal
+  code: R19.09
+  description: Other intra-abdominal and pelvic swelling, mass and lump
+- id: t_R19_11
+  type: terminal
+  code: R19.11
+  description: Absent bowel sounds
+- id: t_R19_12
+  type: terminal
+  code: R19.12
+  description: Hyperactive bowel sounds
+- id: t_R19_15
+  type: terminal
+  code: R19.15
+  description: Other abnormal bowel sounds
+- id: t_R19_2
+  type: terminal
+  code: R19.2
+  description: Visible peristalsis
+- id: t_R19_30
+  type: terminal
+  code: R19.30
+  description: Abdominal rigidity, unspecified site
+- id: t_R19_31
+  type: terminal
+  code: R19.31
+  description: Right upper quadrant abdominal rigidity
+- id: t_R19_32
+  type: terminal
+  code: R19.32
+  description: Left upper quadrant abdominal rigidity
+- id: t_R19_33
+  type: terminal
+  code: R19.33
+  description: Right lower quadrant abdominal rigidity
+- id: t_R19_34
+  type: terminal
+  code: R19.34
+  description: Left lower quadrant abdominal rigidity
+- id: t_R19_35
+  type: terminal
+  code: R19.35
+  description: Periumbilic abdominal rigidity
+- id: t_R19_36
+  type: terminal
+  code: R19.36
+  description: Epigastric abdominal rigidity
+- id: t_R19_37
+  type: terminal
+  code: R19.37
+  description: Generalized abdominal rigidity
+- id: t_R19_4
+  type: terminal
+  code: R19.4
+  description: Change in bowel habit
+- id: t_R19_5
+  type: terminal
+  code: R19.5
+  description: Other fecal abnormalities
+- id: t_R19_6
+  type: terminal
+  code: R19.6
+  description: Halitosis
+- id: t_R19_7
+  type: terminal
+  code: R19.7
+  description: Diarrhea, unspecified
+- id: t_R19_8
+  type: terminal
+  code: R19.8
+  description: Other specified symptoms and signs involving the digestive system and abdomen

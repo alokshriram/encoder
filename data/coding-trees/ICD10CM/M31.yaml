@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M31
+  title: Other necrotizing vasculopathies
+  description: Guided coding for other necrotizing vasculopathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M31
+nodes:
+- id: q_M31
+  type: question
+  question: 'Select the specific type of other necrotizing vasculopathies:'
+  answers:
+  - text: Hypersensitivity angiitis
+    code: hypersensitivity_angiitis
+    next: t_M31_0
+  - text: Thrombotic microangiopathy
+    code: thrombotic_microangiopathy
+    next: q_M31_1
+  - text: Lethal midline granuloma
+    code: lethal_midline_granuloma
+    next: t_M31_2
+  - text: Wegener's granulomatosis
+    code: wegener_s_granulomatosis
+    next: q_M31_3
+  - text: Aortic arch syndrome [Takayasu]
+    code: aortic_arch_syndrome_takayasu
+    next: t_M31_4
+  - text: Giant cell arteritis with polymyalgia rheumatica
+    code: giant_cell_arteritis_with_poly
+    next: t_M31_5
+  - text: giant cell arteritis
+    code: giant_cell_arteritis
+    next: t_M31_6
+  - text: Microscopic polyangiitis
+    code: microscopic_polyangiitis
+    next: t_M31_7
+  - text: specified necrotizing vasculopathies
+    code: specified_necrotizing_vasculop
+    next: t_M31_8
+  - text: Necrotizing vasculopathy, unspecified
+    code: necrotizing_vasculopathy_unspe
+    next: t_M31_9
+- id: q_M31_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_M31_10
+  - text: Hematopoietic stem cell transplantation-associated thrombotic microangiopathy [HSCT-TMA]
+    code: hematopoietic_stem_cell_transp
+    next: t_M31_11
+  - text: Other thrombotic microangiopathy
+    code: other_thrombotic_microangiopat
+    next: t_M31_19
+- id: q_M31_3
+  type: question
+  question: 'Select the specific type of wegener''s granulomatosis:'
+  answers:
+  - text: without renal involvement
+    code: without_renal_involvement
+    next: t_M31_30
+  - text: with renal involvement
+    code: with_renal_involvement
+    next: t_M31_31
+- id: t_M31_0
+  type: terminal
+  code: M31.0
+  description: Hypersensitivity angiitis
+- id: t_M31_10
+  type: terminal
+  code: M31.10
+  description: Thrombotic microangiopathy, unspecified
+- id: t_M31_11
+  type: terminal
+  code: M31.11
+  description: Hematopoietic stem cell transplantation-associated thrombotic microangiopathy [HSCT-TMA]
+- id: t_M31_19
+  type: terminal
+  code: M31.19
+  description: Other thrombotic microangiopathy
+- id: t_M31_2
+  type: terminal
+  code: M31.2
+  description: Lethal midline granuloma
+- id: t_M31_30
+  type: terminal
+  code: M31.30
+  description: Wegener's granulomatosis without renal involvement
+- id: t_M31_31
+  type: terminal
+  code: M31.31
+  description: Wegener's granulomatosis with renal involvement
+- id: t_M31_4
+  type: terminal
+  code: M31.4
+  description: Aortic arch syndrome [Takayasu]
+- id: t_M31_5
+  type: terminal
+  code: M31.5
+  description: Giant cell arteritis with polymyalgia rheumatica
+- id: t_M31_6
+  type: terminal
+  code: M31.6
+  description: Other giant cell arteritis
+- id: t_M31_7
+  type: terminal
+  code: M31.7
+  description: Microscopic polyangiitis
+- id: t_M31_8
+  type: terminal
+  code: M31.8
+  description: Other specified necrotizing vasculopathies
+- id: t_M31_9
+  type: terminal
+  code: M31.9
+  description: Necrotizing vasculopathy, unspecified

@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J16
+  title: Pneumonia due to other infectious organisms, not elsewhere classified
+  description: Guided coding for pneumonia due to other infectious organisms, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J16
+nodes:
+- id: q_J16
+  type: question
+  question: 'Select the specific type of pneumonia due to other infectious organisms, not elsewhere classified:'
+  answers:
+  - text: Chlamydial pneumonia
+    code: chlamydial_pneumonia
+    next: t_J16_0
+  - text: specified infectious organisms
+    code: specified_infectious_organisms
+    next: t_J16_8
+- id: t_J16_0
+  type: terminal
+  code: J16.0
+  description: Chlamydial pneumonia
+- id: t_J16_8
+  type: terminal
+  code: J16.8
+  description: Pneumonia due to other specified infectious organisms

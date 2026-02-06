@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z52
+  title: Donors of organs and tissues
+  description: Guided coding for donors of organs and tissues
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z52
+nodes:
+- id: q_Z52
+  type: question
+  question: 'Select the specific type of donors of organs and tissues:'
+  answers:
+  - text: Blood donor
+    code: blood_donor
+    next: q_Z52_0
+  - text: Skin donor
+    code: skin_donor
+    next: q_Z52_1
+  - text: Bone donor
+    code: bone_donor
+    next: q_Z52_2
+  - text: Bone marrow donor
+    code: bone_marrow_donor
+    next: t_Z52_3
+  - text: Kidney donor
+    code: kidney_donor
+    next: t_Z52_4
+  - text: Cornea donor
+    code: cornea_donor
+    next: t_Z52_5
+  - text: Liver donor
+    code: liver_donor
+    next: t_Z52_6
+  - text: Donor of other specified organs or tissues
+    code: donor_of_other_specified_organ
+    next: q_Z52_8
+  - text: Donor of unspecified organ or tissue
+    code: donor_of_unspecified_organ_or_
+    next: t_Z52_9
+- id: q_Z52_00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: donor, whole blood
+    code: donor_whole_blood
+    next: t_Z52_000
+  - text: donor, stem cells
+    code: donor_stem_cells
+    next: t_Z52_001
+  - text: donor, other blood
+    code: donor_other_blood
+    next: t_Z52_008
+- id: q_Z52_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: donor, whole blood
+    code: donor_whole_blood
+    next: t_Z52_010
+  - text: donor, stem cells
+    code: donor_stem_cells
+    next: t_Z52_011
+  - text: donor, other blood
+    code: donor_other_blood
+    next: t_Z52_018
+- id: q_Z52_09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: whole blood
+    code: whole_blood
+    next: t_Z52_090
+  - text: stem cells
+    code: stem_cells
+    next: t_Z52_091
+  - text: other blood
+    code: other_blood
+    next: t_Z52_098
+- id: q_Z52_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified blood donor
+    code: unspecified_blood_donor
+    next: q_Z52_00
+  - text: Autologous blood donor
+    code: autologous_blood_donor
+    next: q_Z52_01
+  - text: Other blood donor
+    code: other_blood_donor
+    next: q_Z52_09
+- id: q_Z52_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z52_10
+  - text: autologous
+    code: autologous
+    next: t_Z52_11
+  - text: other
+    code: other
+    next: t_Z52_19
+- id: q_Z52_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z52_20
+  - text: autologous
+    code: autologous
+    next: t_Z52_21
+  - text: other
+    code: other
+    next: t_Z52_29
+- id: q_Z52_81
+  type: question
+  question: 'Select the specific type of egg (oocyte) donor:'
+  answers:
+  - text: under age 35, anonymous recipient
+    code: under_age_35_anonymous_recipie
+    next: t_Z52_810
+  - text: under age 35, designated recipient
+    code: under_age_35_designated_recipi
+    next: t_Z52_811
+  - text: age 35 and over, anonymous recipient
+    code: age_35_and_over_anonymous_reci
+    next: t_Z52_812
+  - text: age 35 and over, designated recipient
+    code: age_35_and_over_designated_rec
+    next: t_Z52_813
+  - text: unspecified
+    code: unspecified
+    next: t_Z52_819
+- id: q_Z52_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Egg (Oocyte) donor
+    code: egg_oocyte_donor
+    next: q_Z52_81
+  - text: Donor of other specified organs or tissues
+    code: donor_of_other_specified_organ
+    next: t_Z52_89
+- id: t_Z52_000
+  type: terminal
+  code: Z52.000
+  description: Unspecified donor, whole blood
+- id: t_Z52_001
+  type: terminal
+  code: Z52.001
+  description: Unspecified donor, stem cells
+- id: t_Z52_008
+  type: terminal
+  code: Z52.008
+  description: Unspecified donor, other blood
+- id: t_Z52_010
+  type: terminal
+  code: Z52.010
+  description: Autologous donor, whole blood
+- id: t_Z52_011
+  type: terminal
+  code: Z52.011
+  description: Autologous donor, stem cells
+- id: t_Z52_018
+  type: terminal
+  code: Z52.018
+  description: Autologous donor, other blood
+- id: t_Z52_090
+  type: terminal
+  code: Z52.090
+  description: Other blood donor, whole blood
+- id: t_Z52_091
+  type: terminal
+  code: Z52.091
+  description: Other blood donor, stem cells
+- id: t_Z52_098
+  type: terminal
+  code: Z52.098
+  description: Other blood donor, other blood
+- id: t_Z52_10
+  type: terminal
+  code: Z52.10
+  description: Skin donor, unspecified
+- id: t_Z52_11
+  type: terminal
+  code: Z52.11
+  description: Skin donor, autologous
+- id: t_Z52_19
+  type: terminal
+  code: Z52.19
+  description: Skin donor, other
+- id: t_Z52_20
+  type: terminal
+  code: Z52.20
+  description: Bone donor, unspecified
+- id: t_Z52_21
+  type: terminal
+  code: Z52.21
+  description: Bone donor, autologous
+- id: t_Z52_29
+  type: terminal
+  code: Z52.29
+  description: Bone donor, other
+- id: t_Z52_3
+  type: terminal
+  code: Z52.3
+  description: Bone marrow donor
+- id: t_Z52_4
+  type: terminal
+  code: Z52.4
+  description: Kidney donor
+- id: t_Z52_5
+  type: terminal
+  code: Z52.5
+  description: Cornea donor
+- id: t_Z52_6
+  type: terminal
+  code: Z52.6
+  description: Liver donor
+- id: t_Z52_810
+  type: terminal
+  code: Z52.810
+  description: Egg (Oocyte) donor under age 35, anonymous recipient
+- id: t_Z52_811
+  type: terminal
+  code: Z52.811
+  description: Egg (Oocyte) donor under age 35, designated recipient
+- id: t_Z52_812
+  type: terminal
+  code: Z52.812
+  description: Egg (Oocyte) donor age 35 and over, anonymous recipient
+- id: t_Z52_813
+  type: terminal
+  code: Z52.813
+  description: Egg (Oocyte) donor age 35 and over, designated recipient
+- id: t_Z52_819
+  type: terminal
+  code: Z52.819
+  description: Egg (Oocyte) donor, unspecified
+- id: t_Z52_89
+  type: terminal
+  code: Z52.89
+  description: Donor of other specified organs or tissues
+- id: t_Z52_9
+  type: terminal
+  code: Z52.9
+  description: Donor of unspecified organ or tissue

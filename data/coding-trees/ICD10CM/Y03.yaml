@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y03
+  title: Assault by crashing of motor vehicle
+  description: Guided coding for assault by crashing of motor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y03
+nodes:
+- id: q_Y03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: being hit or run over by motor vehicle
+    code: being_hit_or_run_over_by_motor
+    next: q_Y03_0
+  - text: Other assault by crashing of motor vehicle
+    code: other_assault_by_crashing_of_m
+    next: q_Y03_8
+- id: q_Y03_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y03_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y03_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y03_0XXS
+- id: q_Y03_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y03_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y03_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y03_8XXS
+- id: t_Y03_0XXA
+  type: terminal
+  code: Y03.0XXA
+  description: Assault by being hit or run over by motor vehicle, initial encounter
+- id: t_Y03_0XXD
+  type: terminal
+  code: Y03.0XXD
+  description: Assault by being hit or run over by motor vehicle, subsequent encounter
+- id: t_Y03_0XXS
+  type: terminal
+  code: Y03.0XXS
+  description: Assault by being hit or run over by motor vehicle, sequela
+- id: t_Y03_8XXA
+  type: terminal
+  code: Y03.8XXA
+  description: Other assault by crashing of motor vehicle, initial encounter
+- id: t_Y03_8XXD
+  type: terminal
+  code: Y03.8XXD
+  description: Other assault by crashing of motor vehicle, subsequent encounter
+- id: t_Y03_8XXS
+  type: terminal
+  code: Y03.8XXS
+  description: Other assault by crashing of motor vehicle, sequela

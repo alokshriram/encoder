@@ -1,0 +1,435 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F15
+  title: Other stimulant related disorders
+  description: Guided coding for other stimulant related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F15
+nodes:
+- id: q_F15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F15_1
+  - text: dependence
+    code: dependence
+    next: q_F15_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F15_9
+- id: q_F15_12
+  type: question
+  question: 'Select the specific type of other stimulant abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_120
+  - text: delirium
+    code: delirium
+    next: t_F15_121
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F15_122
+  - text: unspecified
+    code: unspecified
+    next: t_F15_129
+- id: q_F15_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F15_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F15_151
+  - text: unspecified
+    code: unspecified
+    next: t_F15_159
+- id: q_F15_18
+  type: question
+  question: 'Select the specific type of other stimulant abuse with other stimulant-induced disorder:'
+  answers:
+  - text: stimulant-induced anxiety disorder
+    code: stimulant_induced_anxiety_diso
+    next: t_F15_180
+  - text: stimulant-induced sexual dysfunction
+    code: stimulant_induced_sexual_dysfu
+    next: t_F15_181
+  - text: stimulant-induced sleep disorder
+    code: stimulant_induced_sleep_disord
+    next: t_F15_182
+  - text: Other stimulant abuse with other stimulant-induced disorder
+    code: other_stimulant_abuse_with_oth
+    next: t_F15_188
+- id: q_F15_1
+  type: question
+  question: 'Select the specific type of other stimulant abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_10
+  - text: in remission
+    code: in_remission
+    next: t_F15_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F15_12
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F15_13
+  - text: with stimulant-induced mood disorder
+    code: with_stimulant_induced_mood_di
+    next: t_F15_14
+  - text: with stimulant-induced psychotic disorder
+    code: with_stimulant_induced_psychot
+    next: q_F15_15
+  - text: with other stimulant-induced disorder
+    code: with_other_stimulant_induced_d
+    next: q_F15_18
+  - text: with unspecified stimulant-induced disorder
+    code: with_unspecified_stimulant_ind
+    next: t_F15_19
+- id: q_F15_22
+  type: question
+  question: 'Select the specific type of other stimulant dependence with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_220
+  - text: delirium
+    code: delirium
+    next: t_F15_221
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F15_222
+  - text: unspecified
+    code: unspecified
+    next: t_F15_229
+- id: q_F15_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F15_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F15_251
+  - text: unspecified
+    code: unspecified
+    next: t_F15_259
+- id: q_F15_28
+  type: question
+  question: 'Select the specific type of other stimulant dependence with other stimulant-induced disorder:'
+  answers:
+  - text: stimulant-induced anxiety disorder
+    code: stimulant_induced_anxiety_diso
+    next: t_F15_280
+  - text: stimulant-induced sexual dysfunction
+    code: stimulant_induced_sexual_dysfu
+    next: t_F15_281
+  - text: stimulant-induced sleep disorder
+    code: stimulant_induced_sleep_disord
+    next: t_F15_282
+  - text: Other stimulant dependence with other stimulant-induced disorder
+    code: other_stimulant_dependence_wit
+    next: t_F15_288
+- id: q_F15_2
+  type: question
+  question: 'Select the specific type of other stimulant dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_20
+  - text: in remission
+    code: in_remission
+    next: t_F15_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F15_22
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F15_23
+  - text: with stimulant-induced mood disorder
+    code: with_stimulant_induced_mood_di
+    next: t_F15_24
+  - text: with stimulant-induced psychotic disorder
+    code: with_stimulant_induced_psychot
+    next: q_F15_25
+  - text: with other stimulant-induced disorder
+    code: with_other_stimulant_induced_d
+    next: q_F15_28
+  - text: with unspecified stimulant-induced disorder
+    code: with_unspecified_stimulant_ind
+    next: t_F15_29
+- id: q_F15_92
+  type: question
+  question: 'Select the specific type of other stimulant use, unspecified with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_920
+  - text: delirium
+    code: delirium
+    next: t_F15_921
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F15_922
+  - text: unspecified
+    code: unspecified
+    next: t_F15_929
+- id: q_F15_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F15_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F15_951
+  - text: unspecified
+    code: unspecified
+    next: t_F15_959
+- id: q_F15_98
+  type: question
+  question: 'Select the specific type of other stimulant use, unspecified with other stimulant-induced disorder:'
+  answers:
+  - text: stimulant-induced anxiety disorder
+    code: stimulant_induced_anxiety_diso
+    next: t_F15_980
+  - text: stimulant-induced sexual dysfunction
+    code: stimulant_induced_sexual_dysfu
+    next: t_F15_981
+  - text: stimulant-induced sleep disorder
+    code: stimulant_induced_sleep_disord
+    next: t_F15_982
+  - text: Other stimulant use, unspecified with other stimulant-induced disorder
+    code: other_stimulant_use_unspecifie
+    next: t_F15_988
+- id: q_F15_9
+  type: question
+  question: 'Select the specific type of other stimulant use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F15_90
+  - text: in remission
+    code: in_remission
+    next: t_F15_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F15_92
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F15_93
+  - text: with stimulant-induced mood disorder
+    code: with_stimulant_induced_mood_di
+    next: t_F15_94
+  - text: with stimulant-induced psychotic disorder
+    code: with_stimulant_induced_psychot
+    next: q_F15_95
+  - text: with other stimulant-induced disorder
+    code: with_other_stimulant_induced_d
+    next: q_F15_98
+  - text: with unspecified stimulant-induced disorder
+    code: with_unspecified_stimulant_ind
+    next: t_F15_99
+- id: t_F15_10
+  type: terminal
+  code: F15.10
+  description: Other stimulant abuse, uncomplicated
+- id: t_F15_11
+  type: terminal
+  code: F15.11
+  description: Other stimulant abuse, in remission
+- id: t_F15_120
+  type: terminal
+  code: F15.120
+  description: Other stimulant abuse with intoxication, uncomplicated
+- id: t_F15_121
+  type: terminal
+  code: F15.121
+  description: Other stimulant abuse with intoxication delirium
+- id: t_F15_122
+  type: terminal
+  code: F15.122
+  description: Other stimulant abuse with intoxication with perceptual disturbance
+- id: t_F15_129
+  type: terminal
+  code: F15.129
+  description: Other stimulant abuse with intoxication, unspecified
+- id: t_F15_13
+  type: terminal
+  code: F15.13
+  description: Other stimulant abuse with withdrawal
+- id: t_F15_14
+  type: terminal
+  code: F15.14
+  description: Other stimulant abuse with stimulant-induced mood disorder
+- id: t_F15_150
+  type: terminal
+  code: F15.150
+  description: Other stimulant abuse with stimulant-induced psychotic disorder with delusions
+- id: t_F15_151
+  type: terminal
+  code: F15.151
+  description: Other stimulant abuse with stimulant-induced psychotic disorder with hallucinations
+- id: t_F15_159
+  type: terminal
+  code: F15.159
+  description: Other stimulant abuse with stimulant-induced psychotic disorder, unspecified
+- id: t_F15_180
+  type: terminal
+  code: F15.180
+  description: Other stimulant abuse with stimulant-induced anxiety disorder
+- id: t_F15_181
+  type: terminal
+  code: F15.181
+  description: Other stimulant abuse with stimulant-induced sexual dysfunction
+- id: t_F15_182
+  type: terminal
+  code: F15.182
+  description: Other stimulant abuse with stimulant-induced sleep disorder
+- id: t_F15_188
+  type: terminal
+  code: F15.188
+  description: Other stimulant abuse with other stimulant-induced disorder
+- id: t_F15_19
+  type: terminal
+  code: F15.19
+  description: Other stimulant abuse with unspecified stimulant-induced disorder
+- id: t_F15_20
+  type: terminal
+  code: F15.20
+  description: Other stimulant dependence, uncomplicated
+- id: t_F15_21
+  type: terminal
+  code: F15.21
+  description: Other stimulant dependence, in remission
+- id: t_F15_220
+  type: terminal
+  code: F15.220
+  description: Other stimulant dependence with intoxication, uncomplicated
+- id: t_F15_221
+  type: terminal
+  code: F15.221
+  description: Other stimulant dependence with intoxication delirium
+- id: t_F15_222
+  type: terminal
+  code: F15.222
+  description: Other stimulant dependence with intoxication with perceptual disturbance
+- id: t_F15_229
+  type: terminal
+  code: F15.229
+  description: Other stimulant dependence with intoxication, unspecified
+- id: t_F15_23
+  type: terminal
+  code: F15.23
+  description: Other stimulant dependence with withdrawal
+- id: t_F15_24
+  type: terminal
+  code: F15.24
+  description: Other stimulant dependence with stimulant-induced mood disorder
+- id: t_F15_250
+  type: terminal
+  code: F15.250
+  description: Other stimulant dependence with stimulant-induced psychotic disorder with delusions
+- id: t_F15_251
+  type: terminal
+  code: F15.251
+  description: Other stimulant dependence with stimulant-induced psychotic disorder with hallucinations
+- id: t_F15_259
+  type: terminal
+  code: F15.259
+  description: Other stimulant dependence with stimulant-induced psychotic disorder, unspecified
+- id: t_F15_280
+  type: terminal
+  code: F15.280
+  description: Other stimulant dependence with stimulant-induced anxiety disorder
+- id: t_F15_281
+  type: terminal
+  code: F15.281
+  description: Other stimulant dependence with stimulant-induced sexual dysfunction
+- id: t_F15_282
+  type: terminal
+  code: F15.282
+  description: Other stimulant dependence with stimulant-induced sleep disorder
+- id: t_F15_288
+  type: terminal
+  code: F15.288
+  description: Other stimulant dependence with other stimulant-induced disorder
+- id: t_F15_29
+  type: terminal
+  code: F15.29
+  description: Other stimulant dependence with unspecified stimulant-induced disorder
+- id: t_F15_90
+  type: terminal
+  code: F15.90
+  description: Other stimulant use, unspecified, uncomplicated
+- id: t_F15_91
+  type: terminal
+  code: F15.91
+  description: Other stimulant use, unspecified, in remission
+- id: t_F15_920
+  type: terminal
+  code: F15.920
+  description: Other stimulant use, unspecified with intoxication, uncomplicated
+- id: t_F15_921
+  type: terminal
+  code: F15.921
+  description: Other stimulant use, unspecified with intoxication delirium
+- id: t_F15_922
+  type: terminal
+  code: F15.922
+  description: Other stimulant use, unspecified with intoxication with perceptual disturbance
+- id: t_F15_929
+  type: terminal
+  code: F15.929
+  description: Other stimulant use, unspecified with intoxication, unspecified
+- id: t_F15_93
+  type: terminal
+  code: F15.93
+  description: Other stimulant use, unspecified with withdrawal
+- id: t_F15_94
+  type: terminal
+  code: F15.94
+  description: Other stimulant use, unspecified with stimulant-induced mood disorder
+- id: t_F15_950
+  type: terminal
+  code: F15.950
+  description: Other stimulant use, unspecified with stimulant-induced psychotic disorder with delusions
+- id: t_F15_951
+  type: terminal
+  code: F15.951
+  description: Other stimulant use, unspecified with stimulant-induced psychotic disorder with hallucinations
+- id: t_F15_959
+  type: terminal
+  code: F15.959
+  description: Other stimulant use, unspecified with stimulant-induced psychotic disorder, unspecified
+- id: t_F15_980
+  type: terminal
+  code: F15.980
+  description: Other stimulant use, unspecified with stimulant-induced anxiety disorder
+- id: t_F15_981
+  type: terminal
+  code: F15.981
+  description: Other stimulant use, unspecified with stimulant-induced sexual dysfunction
+- id: t_F15_982
+  type: terminal
+  code: F15.982
+  description: Other stimulant use, unspecified with stimulant-induced sleep disorder
+- id: t_F15_988
+  type: terminal
+  code: F15.988
+  description: Other stimulant use, unspecified with other stimulant-induced disorder
+- id: t_F15_99
+  type: terminal
+  code: F15.99
+  description: Other stimulant use, unspecified with unspecified stimulant-induced disorder

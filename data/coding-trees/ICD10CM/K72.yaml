@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K72
+  title: Hepatic failure, not elsewhere classified
+  description: Guided coding for hepatic failure, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K72
+nodes:
+- id: q_K72
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute and subacute hepatic failure
+    code: acute_and_subacute_hepatic_fai
+    next: q_K72_0
+  - text: Chronic hepatic failure
+    code: chronic_hepatic_failure
+    next: q_K72_1
+  - text: unspecified
+    code: unspecified
+    next: q_K72_9
+- id: q_K72_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_K72_00
+  - text: with coma
+    code: with_coma
+    next: t_K72_01
+- id: q_K72_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_K72_10
+  - text: with coma
+    code: with_coma
+    next: t_K72_11
+- id: q_K72_9
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_K72_90
+  - text: with coma
+    code: with_coma
+    next: t_K72_91
+- id: t_K72_00
+  type: terminal
+  code: K72.00
+  description: Acute and subacute hepatic failure without coma
+- id: t_K72_01
+  type: terminal
+  code: K72.01
+  description: Acute and subacute hepatic failure with coma
+- id: t_K72_10
+  type: terminal
+  code: K72.10
+  description: Chronic hepatic failure without coma
+- id: t_K72_11
+  type: terminal
+  code: K72.11
+  description: Chronic hepatic failure with coma
+- id: t_K72_90
+  type: terminal
+  code: K72.90
+  description: Hepatic failure, unspecified without coma
+- id: t_K72_91
+  type: terminal
+  code: K72.91
+  description: Hepatic failure, unspecified with coma

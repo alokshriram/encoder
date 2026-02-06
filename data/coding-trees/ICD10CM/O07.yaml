@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O07
+  title: Failed attempted termination of pregnancy
+  description: Guided coding for failed attempted termination of pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O07
+nodes:
+- id: q_O07
+  type: question
+  question: 'Select the specific type of failed attempted termination of pregnancy:'
+  answers:
+  - text: Genital tract and pelvic infection following failed attempted termination of pregnancy
+    code: genital_tract_and_pelvic_infec
+    next: t_O07_0
+  - text: Delayed or excessive hemorrhage following failed attempted termination of pregnancy
+    code: delayed_or_excessive_hemorrhag
+    next: t_O07_1
+  - text: Embolism following failed attempted termination of pregnancy
+    code: embolism_following_failed_atte
+    next: t_O07_2
+  - text: with other and unspecified complications
+    code: with_other_and_unspecified_com
+    next: q_O07_3
+  - text: without complication
+    code: without_complication
+    next: t_O07_4
+- id: q_O07_3
+  type: question
+  question: 'Select the specific type of failed attempted termination of pregnancy with other and unspecified complications:'
+  answers:
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_O07_30
+  - text: Shock following failed attempted termination of pregnancy
+    code: shock_following_failed_attempt
+    next: t_O07_31
+  - text: Renal failure following failed attempted termination of pregnancy
+    code: renal_failure_following_failed
+    next: t_O07_32
+  - text: Metabolic disorder following failed attempted termination of pregnancy
+    code: metabolic_disorder_following_f
+    next: t_O07_33
+  - text: Damage to pelvic organs following failed attempted termination of pregnancy
+    code: damage_to_pelvic_organs_follow
+    next: t_O07_34
+  - text: Other venous complications following failed attempted termination of pregnancy
+    code: other_venous_complications_fol
+    next: t_O07_35
+  - text: Cardiac arrest following failed attempted termination of pregnancy
+    code: cardiac_arrest_following_faile
+    next: t_O07_36
+  - text: Sepsis following failed attempted termination of pregnancy
+    code: sepsis_following_failed_attemp
+    next: t_O07_37
+  - text: Urinary tract infection following failed attempted termination of pregnancy
+    code: urinary_tract_infection_follow
+    next: t_O07_38
+  - text: complications
+    code: complications
+    next: t_O07_39
+- id: t_O07_0
+  type: terminal
+  code: O07.0
+  description: Genital tract and pelvic infection following failed attempted termination of pregnancy
+- id: t_O07_1
+  type: terminal
+  code: O07.1
+  description: Delayed or excessive hemorrhage following failed attempted termination of pregnancy
+- id: t_O07_2
+  type: terminal
+  code: O07.2
+  description: Embolism following failed attempted termination of pregnancy
+- id: t_O07_30
+  type: terminal
+  code: O07.30
+  description: Failed attempted termination of pregnancy with unspecified complications
+- id: t_O07_31
+  type: terminal
+  code: O07.31
+  description: Shock following failed attempted termination of pregnancy
+- id: t_O07_32
+  type: terminal
+  code: O07.32
+  description: Renal failure following failed attempted termination of pregnancy
+- id: t_O07_33
+  type: terminal
+  code: O07.33
+  description: Metabolic disorder following failed attempted termination of pregnancy
+- id: t_O07_34
+  type: terminal
+  code: O07.34
+  description: Damage to pelvic organs following failed attempted termination of pregnancy
+- id: t_O07_35
+  type: terminal
+  code: O07.35
+  description: Other venous complications following failed attempted termination of pregnancy
+- id: t_O07_36
+  type: terminal
+  code: O07.36
+  description: Cardiac arrest following failed attempted termination of pregnancy
+- id: t_O07_37
+  type: terminal
+  code: O07.37
+  description: Sepsis following failed attempted termination of pregnancy
+- id: t_O07_38
+  type: terminal
+  code: O07.38
+  description: Urinary tract infection following failed attempted termination of pregnancy
+- id: t_O07_39
+  type: terminal
+  code: O07.39
+  description: Failed attempted termination of pregnancy with other complications
+- id: t_O07_4
+  type: terminal
+  code: O07.4
+  description: Failed attempted termination of pregnancy without complication

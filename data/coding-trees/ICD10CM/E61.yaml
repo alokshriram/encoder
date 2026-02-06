@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E61
+  title: Deficiency of other nutrient elements
+  description: Guided coding for deficiency of other nutrient elements
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E61
+nodes:
+- id: q_E61
+  type: question
+  question: 'Select the specific type of deficiency of other nutrient elements:'
+  answers:
+  - text: Copper deficiency
+    code: copper_deficiency
+    next: t_E61_0
+  - text: Iron deficiency
+    code: iron_deficiency
+    next: t_E61_1
+  - text: Magnesium deficiency
+    code: magnesium_deficiency
+    next: t_E61_2
+  - text: Manganese deficiency
+    code: manganese_deficiency
+    next: t_E61_3
+  - text: Chromium deficiency
+    code: chromium_deficiency
+    next: t_E61_4
+  - text: Molybdenum deficiency
+    code: molybdenum_deficiency
+    next: t_E61_5
+  - text: Vanadium deficiency
+    code: vanadium_deficiency
+    next: t_E61_6
+  - text: multiple nutrient elements
+    code: multiple_nutrient_elements
+    next: t_E61_7
+  - text: specified nutrient elements
+    code: specified_nutrient_elements
+    next: t_E61_8
+  - text: nutrient element, unspecified
+    code: nutrient_element_unspecified
+    next: t_E61_9
+- id: t_E61_0
+  type: terminal
+  code: E61.0
+  description: Copper deficiency
+- id: t_E61_1
+  type: terminal
+  code: E61.1
+  description: Iron deficiency
+- id: t_E61_2
+  type: terminal
+  code: E61.2
+  description: Magnesium deficiency
+- id: t_E61_3
+  type: terminal
+  code: E61.3
+  description: Manganese deficiency
+- id: t_E61_4
+  type: terminal
+  code: E61.4
+  description: Chromium deficiency
+- id: t_E61_5
+  type: terminal
+  code: E61.5
+  description: Molybdenum deficiency
+- id: t_E61_6
+  type: terminal
+  code: E61.6
+  description: Vanadium deficiency
+- id: t_E61_7
+  type: terminal
+  code: E61.7
+  description: Deficiency of multiple nutrient elements
+- id: t_E61_8
+  type: terminal
+  code: E61.8
+  description: Deficiency of other specified nutrient elements
+- id: t_E61_9
+  type: terminal
+  code: E61.9
+  description: Deficiency of nutrient element, unspecified

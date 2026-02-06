@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K11
+  title: Diseases of salivary glands
+  description: Guided coding for diseases of salivary glands
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K11
+nodes:
+- id: q_K11
+  type: question
+  question: 'Select the specific type of diseases of salivary glands:'
+  answers:
+  - text: Atrophy of salivary gland
+    code: atrophy_of_salivary_gland
+    next: t_K11_0
+  - text: Hypertrophy of salivary gland
+    code: hypertrophy_of_salivary_gland
+    next: t_K11_1
+  - text: Sialoadenitis
+    code: sialoadenitis
+    next: q_K11_2
+  - text: Abscess of salivary gland
+    code: abscess_of_salivary_gland
+    next: t_K11_3
+  - text: Fistula of salivary gland
+    code: fistula_of_salivary_gland
+    next: t_K11_4
+  - text: Sialolithiasis
+    code: sialolithiasis
+    next: t_K11_5
+  - text: Mucocele of salivary gland
+    code: mucocele_of_salivary_gland
+    next: t_K11_6
+  - text: Disturbances of salivary secretion
+    code: disturbances_of_salivary_secre
+    next: t_K11_7
+  - text: Other diseases of salivary glands
+    code: other_diseases_of_salivary_gla
+    next: t_K11_8
+  - text: Disease of salivary gland, unspecified
+    code: disease_of_salivary_gland_unsp
+    next: t_K11_9
+- id: q_K11_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K11_20
+  - text: Acute sialoadenitis
+    code: acute_sialoadenitis
+    next: t_K11_21
+  - text: Acute recurrent sialoadenitis
+    code: acute_recurrent_sialoadenitis
+    next: t_K11_22
+  - text: Chronic sialoadenitis
+    code: chronic_sialoadenitis
+    next: t_K11_23
+- id: t_K11_0
+  type: terminal
+  code: K11.0
+  description: Atrophy of salivary gland
+- id: t_K11_1
+  type: terminal
+  code: K11.1
+  description: Hypertrophy of salivary gland
+- id: t_K11_20
+  type: terminal
+  code: K11.20
+  description: Sialoadenitis, unspecified
+- id: t_K11_21
+  type: terminal
+  code: K11.21
+  description: Acute sialoadenitis
+- id: t_K11_22
+  type: terminal
+  code: K11.22
+  description: Acute recurrent sialoadenitis
+- id: t_K11_23
+  type: terminal
+  code: K11.23
+  description: Chronic sialoadenitis
+- id: t_K11_3
+  type: terminal
+  code: K11.3
+  description: Abscess of salivary gland
+- id: t_K11_4
+  type: terminal
+  code: K11.4
+  description: Fistula of salivary gland
+- id: t_K11_5
+  type: terminal
+  code: K11.5
+  description: Sialolithiasis
+- id: t_K11_6
+  type: terminal
+  code: K11.6
+  description: Mucocele of salivary gland
+- id: t_K11_7
+  type: terminal
+  code: K11.7
+  description: Disturbances of salivary secretion
+- id: t_K11_8
+  type: terminal
+  code: K11.8
+  description: Other diseases of salivary glands
+- id: t_K11_9
+  type: terminal
+  code: K11.9
+  description: Disease of salivary gland, unspecified

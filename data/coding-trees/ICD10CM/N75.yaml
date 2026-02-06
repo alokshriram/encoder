@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N75
+  title: Diseases of Bartholin's gland
+  description: Guided coding for diseases of bartholin's gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N75
+nodes:
+- id: q_N75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cyst of Bartholin's gland
+    code: cyst_of_bartholin_s_gland
+    next: t_N75_0
+  - text: Abscess of Bartholin's gland
+    code: abscess_of_bartholin_s_gland
+    next: t_N75_1
+  - text: Other diseases of Bartholin's gland
+    code: other_diseases_of_bartholin_s_
+    next: t_N75_8
+  - text: Disease of Bartholin's gland, unspecified
+    code: disease_of_bartholin_s_gland_u
+    next: t_N75_9
+- id: t_N75_0
+  type: terminal
+  code: N75.0
+  description: Cyst of Bartholin's gland
+- id: t_N75_1
+  type: terminal
+  code: N75.1
+  description: Abscess of Bartholin's gland
+- id: t_N75_8
+  type: terminal
+  code: N75.8
+  description: Other diseases of Bartholin's gland
+- id: t_N75_9
+  type: terminal
+  code: N75.9
+  description: Disease of Bartholin's gland, unspecified

@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L24
+  title: Irritant contact dermatitis
+  description: Guided coding for irritant contact dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L24
+nodes:
+- id: q_L24
+  type: question
+  question: 'Select the specific type of irritant contact dermatitis:'
+  answers:
+  - text: due to detergents
+    code: due_to_detergents
+    next: t_L24_0
+  - text: due to oils and greases
+    code: due_to_oils_and_greases
+    next: t_L24_1
+  - text: due to solvents
+    code: due_to_solvents
+    next: t_L24_2
+  - text: due to cosmetics
+    code: due_to_cosmetics
+    next: t_L24_3
+  - text: due to drugs in contact with skin
+    code: due_to_drugs_in_contact_with_s
+    next: t_L24_4
+  - text: due to other chemical products
+    code: due_to_other_chemical_products
+    next: t_L24_5
+  - text: due to food in contact with skin
+    code: due_to_food_in_contact_with_sk
+    next: t_L24_6
+  - text: due to plants, except food
+    code: due_to_plants_except_food
+    next: t_L24_7
+  - text: due to other agents
+    code: due_to_other_agents
+    next: q_L24_8
+  - text: unspecified cause
+    code: unspecified_cause
+    next: t_L24_9
+  - text: due to friction or contact with body fluids
+    code: due_to_friction_or_contact_wit
+    next: q_L24_A
+  - text: related to stoma or fistula
+    code: related_to_stoma_or_fistula
+    next: q_L24_B
+- id: q_L24_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: metals
+    code: metals
+    next: t_L24_81
+  - text: Irritant contact dermatitis due to other agents
+    code: irritant_contact_dermatitis_du
+    next: t_L24_89
+- id: q_L24_A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L24_A0
+  - text: saliva
+    code: saliva
+    next: t_L24_A1
+  - text: fecal, urinary or dual incontinence
+    code: fecal_urinary_or_dual_incontin
+    next: t_L24_A2
+  - text: friction or contact with other specified body fluids
+    code: friction_or_contact_with_other
+    next: t_L24_A9
+- id: q_L24_B
+  type: question
+  question: 'Select the specific type of irritant contact dermatitis related to stoma or fistula:'
+  answers:
+  - text: unspecified stoma or fistula
+    code: unspecified_stoma_or_fistula
+    next: t_L24_B0
+  - text: digestive stoma or fistula
+    code: digestive_stoma_or_fistula
+    next: t_L24_B1
+  - text: respiratory stoma or fistula
+    code: respiratory_stoma_or_fistula
+    next: t_L24_B2
+  - text: fecal or urinary stoma or fistula
+    code: fecal_or_urinary_stoma_or_fist
+    next: t_L24_B3
+- id: t_L24_0
+  type: terminal
+  code: L24.0
+  description: Irritant contact dermatitis due to detergents
+- id: t_L24_1
+  type: terminal
+  code: L24.1
+  description: Irritant contact dermatitis due to oils and greases
+- id: t_L24_2
+  type: terminal
+  code: L24.2
+  description: Irritant contact dermatitis due to solvents
+- id: t_L24_3
+  type: terminal
+  code: L24.3
+  description: Irritant contact dermatitis due to cosmetics
+- id: t_L24_4
+  type: terminal
+  code: L24.4
+  description: Irritant contact dermatitis due to drugs in contact with skin
+- id: t_L24_5
+  type: terminal
+  code: L24.5
+  description: Irritant contact dermatitis due to other chemical products
+- id: t_L24_6
+  type: terminal
+  code: L24.6
+  description: Irritant contact dermatitis due to food in contact with skin
+- id: t_L24_7
+  type: terminal
+  code: L24.7
+  description: Irritant contact dermatitis due to plants, except food
+- id: t_L24_81
+  type: terminal
+  code: L24.81
+  description: Irritant contact dermatitis due to metals
+- id: t_L24_89
+  type: terminal
+  code: L24.89
+  description: Irritant contact dermatitis due to other agents
+- id: t_L24_9
+  type: terminal
+  code: L24.9
+  description: Irritant contact dermatitis, unspecified cause
+- id: t_L24_A0
+  type: terminal
+  code: L24.A0
+  description: Irritant contact dermatitis due to friction or contact with body fluids, unspecified
+- id: t_L24_A1
+  type: terminal
+  code: L24.A1
+  description: Irritant contact dermatitis due to saliva
+- id: t_L24_A2
+  type: terminal
+  code: L24.A2
+  description: Irritant contact dermatitis due to fecal, urinary or dual incontinence
+- id: t_L24_A9
+  type: terminal
+  code: L24.A9
+  description: Irritant contact dermatitis due friction or contact with other specified body fluids
+- id: t_L24_B0
+  type: terminal
+  code: L24.B0
+  description: Irritant contact dermatitis related to unspecified stoma or fistula
+- id: t_L24_B1
+  type: terminal
+  code: L24.B1
+  description: Irritant contact dermatitis related to digestive stoma or fistula
+- id: t_L24_B2
+  type: terminal
+  code: L24.B2
+  description: Irritant contact dermatitis related to respiratory stoma or fistula
+- id: t_L24_B3
+  type: terminal
+  code: L24.B3
+  description: Irritant contact dermatitis related to fecal or urinary stoma or fistula

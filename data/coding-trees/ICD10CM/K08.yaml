@@ -1,0 +1,638 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K08
+  title: Other disorders of teeth and supporting structures
+  description: Guided coding for other disorders of teeth and supporting structures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K08
+nodes:
+- id: q_K08
+  type: question
+  question: 'Select the specific type of other disorders of teeth and supporting structures:'
+  answers:
+  - text: Exfoliation of teeth due to systemic causes
+    code: exfoliation_of_teeth_due_to_sy
+    next: t_K08_0
+  - text: Complete loss of teeth
+    code: complete_loss_of_teeth
+    next: q_K08_1
+  - text: Atrophy of edentulous alveolar ridge
+    code: atrophy_of_edentulous_alveolar
+    next: q_K08_2
+  - text: Retained dental root
+    code: retained_dental_root
+    next: t_K08_3
+  - text: Partial loss of teeth
+    code: partial_loss_of_teeth
+    next: q_K08_4
+  - text: Unsatisfactory restoration of tooth
+    code: unsatisfactory_restoration_of_
+    next: q_K08_5
+  - text: specified disorders of teeth and supporting structures
+    code: specified_disorders_of_teeth_a
+    next: q_K08_8
+  - text: Disorder of teeth and supporting structures, unspecified
+    code: disorder_of_teeth_and_supporti
+    next: t_K08_9
+- id: q_K08_10
+  type: question
+  question: 'Select the specific type of complete loss of teeth, unspecified cause:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_101
+  - text: class II
+    code: class_ii
+    next: t_K08_102
+  - text: class III
+    code: class_iii
+    next: t_K08_103
+  - text: class IV
+    code: class_iv
+    next: t_K08_104
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_109
+- id: q_K08_11
+  type: question
+  question: 'Select the specific type of complete loss of teeth due to trauma:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_111
+  - text: class II
+    code: class_ii
+    next: t_K08_112
+  - text: class III
+    code: class_iii
+    next: t_K08_113
+  - text: class IV
+    code: class_iv
+    next: t_K08_114
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_119
+- id: q_K08_12
+  type: question
+  question: 'Select the specific type of complete loss of teeth due to periodontal diseases:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_121
+  - text: class II
+    code: class_ii
+    next: t_K08_122
+  - text: class III
+    code: class_iii
+    next: t_K08_123
+  - text: class IV
+    code: class_iv
+    next: t_K08_124
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_129
+- id: q_K08_13
+  type: question
+  question: 'Select the specific type of complete loss of teeth due to caries:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_131
+  - text: class II
+    code: class_ii
+    next: t_K08_132
+  - text: class III
+    code: class_iii
+    next: t_K08_133
+  - text: class IV
+    code: class_iv
+    next: t_K08_134
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_139
+- id: q_K08_19
+  type: question
+  question: 'Select the specific type of complete loss of teeth due to other specified cause:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_191
+  - text: class II
+    code: class_ii
+    next: t_K08_192
+  - text: class III
+    code: class_iii
+    next: t_K08_193
+  - text: class IV
+    code: class_iv
+    next: t_K08_194
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_199
+- id: q_K08_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified cause
+    code: unspecified_cause
+    next: q_K08_10
+  - text: due to trauma
+    code: due_to_trauma
+    next: q_K08_11
+  - text: due to periodontal diseases
+    code: due_to_periodontal_diseases
+    next: q_K08_12
+  - text: due to caries
+    code: due_to_caries
+    next: q_K08_13
+  - text: due to other specified cause
+    code: due_to_other_specified_cause
+    next: q_K08_19
+- id: q_K08_2
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Unspecified atrophy of edentulous alveolar ridge
+    code: unspecified_atrophy_of_edentul
+    next: t_K08_20
+  - text: Minimal atrophy of the mandible
+    code: minimal_atrophy_of_the_mandibl
+    next: t_K08_21
+  - text: Moderate atrophy of the mandible
+    code: moderate_atrophy_of_the_mandib
+    next: t_K08_22
+  - text: Severe atrophy of the mandible
+    code: severe_atrophy_of_the_mandible
+    next: t_K08_23
+  - text: Minimal atrophy of maxilla
+    code: minimal_atrophy_of_maxilla
+    next: t_K08_24
+  - text: Moderate atrophy of the maxilla
+    code: moderate_atrophy_of_the_maxill
+    next: t_K08_25
+  - text: Severe atrophy of the maxilla
+    code: severe_atrophy_of_the_maxilla
+    next: t_K08_26
+- id: q_K08_40
+  type: question
+  question: 'Select the specific type of partial loss of teeth, unspecified cause:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_401
+  - text: class II
+    code: class_ii
+    next: t_K08_402
+  - text: class III
+    code: class_iii
+    next: t_K08_403
+  - text: class IV
+    code: class_iv
+    next: t_K08_404
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_409
+- id: q_K08_41
+  type: question
+  question: 'Select the specific type of partial loss of teeth due to trauma:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_411
+  - text: class II
+    code: class_ii
+    next: t_K08_412
+  - text: class III
+    code: class_iii
+    next: t_K08_413
+  - text: class IV
+    code: class_iv
+    next: t_K08_414
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_419
+- id: q_K08_42
+  type: question
+  question: 'Select the specific type of partial loss of teeth due to periodontal diseases:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_421
+  - text: class II
+    code: class_ii
+    next: t_K08_422
+  - text: class III
+    code: class_iii
+    next: t_K08_423
+  - text: class IV
+    code: class_iv
+    next: t_K08_424
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_429
+- id: q_K08_43
+  type: question
+  question: 'Select the specific type of partial loss of teeth due to caries:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_431
+  - text: class II
+    code: class_ii
+    next: t_K08_432
+  - text: class III
+    code: class_iii
+    next: t_K08_433
+  - text: class IV
+    code: class_iv
+    next: t_K08_434
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_439
+- id: q_K08_49
+  type: question
+  question: 'Select the specific type of partial loss of teeth due to other specified cause:'
+  answers:
+  - text: class I
+    code: class_i
+    next: t_K08_491
+  - text: class II
+    code: class_ii
+    next: t_K08_492
+  - text: class III
+    code: class_iii
+    next: t_K08_493
+  - text: class IV
+    code: class_iv
+    next: t_K08_494
+  - text: unspecified class
+    code: unspecified_class
+    next: t_K08_499
+- id: q_K08_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified cause
+    code: unspecified_cause
+    next: q_K08_40
+  - text: due to trauma
+    code: due_to_trauma
+    next: q_K08_41
+  - text: due to periodontal diseases
+    code: due_to_periodontal_diseases
+    next: q_K08_42
+  - text: due to caries
+    code: due_to_caries
+    next: q_K08_43
+  - text: due to other specified cause
+    code: due_to_other_specified_cause
+    next: q_K08_49
+- id: q_K08_53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: without loss of material
+    code: without_loss_of_material
+    next: t_K08_530
+  - text: with loss of material
+    code: with_loss_of_material
+    next: t_K08_531
+  - text: unspecified
+    code: unspecified
+    next: t_K08_539
+- id: q_K08_5
+  type: question
+  question: 'Select the specific type of unsatisfactory restoration of tooth:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K08_50
+  - text: Open restoration margins of tooth
+    code: open_restoration_margins_of_to
+    next: t_K08_51
+  - text: Unrepairable overhanging of dental restorative materials
+    code: unrepairable_overhanging_of_de
+    next: t_K08_52
+  - text: Fractured dental restorative material
+    code: fractured_dental_restorative_m
+    next: q_K08_53
+  - text: Contour of existing restoration of tooth biologically incompatible with oral health
+    code: contour_of_existing_restoratio
+    next: t_K08_54
+  - text: Allergy to existing dental restorative material
+    code: allergy_to_existing_dental_res
+    next: t_K08_55
+  - text: Poor aesthetic of existing restoration of tooth
+    code: poor_aesthetic_of_existing_res
+    next: t_K08_56
+  - text: Other unsatisfactory restoration of tooth
+    code: other_unsatisfactory_restorati
+    next: t_K08_59
+- id: q_K08_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary occlusal trauma
+    code: primary_occlusal_trauma
+    next: t_K08_81
+  - text: Secondary occlusal trauma
+    code: secondary_occlusal_trauma
+    next: t_K08_82
+  - text: Other specified disorders of teeth and supporting structures
+    code: other_specified_disorders_of_t
+    next: t_K08_89
+- id: t_K08_0
+  type: terminal
+  code: K08.0
+  description: Exfoliation of teeth due to systemic causes
+- id: t_K08_101
+  type: terminal
+  code: K08.101
+  description: Complete loss of teeth, unspecified cause, class I
+- id: t_K08_102
+  type: terminal
+  code: K08.102
+  description: Complete loss of teeth, unspecified cause, class II
+- id: t_K08_103
+  type: terminal
+  code: K08.103
+  description: Complete loss of teeth, unspecified cause, class III
+- id: t_K08_104
+  type: terminal
+  code: K08.104
+  description: Complete loss of teeth, unspecified cause, class IV
+- id: t_K08_109
+  type: terminal
+  code: K08.109
+  description: Complete loss of teeth, unspecified cause, unspecified class
+- id: t_K08_111
+  type: terminal
+  code: K08.111
+  description: Complete loss of teeth due to trauma, class I
+- id: t_K08_112
+  type: terminal
+  code: K08.112
+  description: Complete loss of teeth due to trauma, class II
+- id: t_K08_113
+  type: terminal
+  code: K08.113
+  description: Complete loss of teeth due to trauma, class III
+- id: t_K08_114
+  type: terminal
+  code: K08.114
+  description: Complete loss of teeth due to trauma, class IV
+- id: t_K08_119
+  type: terminal
+  code: K08.119
+  description: Complete loss of teeth due to trauma, unspecified class
+- id: t_K08_121
+  type: terminal
+  code: K08.121
+  description: Complete loss of teeth due to periodontal diseases, class I
+- id: t_K08_122
+  type: terminal
+  code: K08.122
+  description: Complete loss of teeth due to periodontal diseases, class II
+- id: t_K08_123
+  type: terminal
+  code: K08.123
+  description: Complete loss of teeth due to periodontal diseases, class III
+- id: t_K08_124
+  type: terminal
+  code: K08.124
+  description: Complete loss of teeth due to periodontal diseases, class IV
+- id: t_K08_129
+  type: terminal
+  code: K08.129
+  description: Complete loss of teeth due to periodontal diseases, unspecified class
+- id: t_K08_131
+  type: terminal
+  code: K08.131
+  description: Complete loss of teeth due to caries, class I
+- id: t_K08_132
+  type: terminal
+  code: K08.132
+  description: Complete loss of teeth due to caries, class II
+- id: t_K08_133
+  type: terminal
+  code: K08.133
+  description: Complete loss of teeth due to caries, class III
+- id: t_K08_134
+  type: terminal
+  code: K08.134
+  description: Complete loss of teeth due to caries, class IV
+- id: t_K08_139
+  type: terminal
+  code: K08.139
+  description: Complete loss of teeth due to caries, unspecified class
+- id: t_K08_191
+  type: terminal
+  code: K08.191
+  description: Complete loss of teeth due to other specified cause, class I
+- id: t_K08_192
+  type: terminal
+  code: K08.192
+  description: Complete loss of teeth due to other specified cause, class II
+- id: t_K08_193
+  type: terminal
+  code: K08.193
+  description: Complete loss of teeth due to other specified cause, class III
+- id: t_K08_194
+  type: terminal
+  code: K08.194
+  description: Complete loss of teeth due to other specified cause, class IV
+- id: t_K08_199
+  type: terminal
+  code: K08.199
+  description: Complete loss of teeth due to other specified cause, unspecified class
+- id: t_K08_20
+  type: terminal
+  code: K08.20
+  description: Unspecified atrophy of edentulous alveolar ridge
+- id: t_K08_21
+  type: terminal
+  code: K08.21
+  description: Minimal atrophy of the mandible
+- id: t_K08_22
+  type: terminal
+  code: K08.22
+  description: Moderate atrophy of the mandible
+- id: t_K08_23
+  type: terminal
+  code: K08.23
+  description: Severe atrophy of the mandible
+- id: t_K08_24
+  type: terminal
+  code: K08.24
+  description: Minimal atrophy of maxilla
+- id: t_K08_25
+  type: terminal
+  code: K08.25
+  description: Moderate atrophy of the maxilla
+- id: t_K08_26
+  type: terminal
+  code: K08.26
+  description: Severe atrophy of the maxilla
+- id: t_K08_3
+  type: terminal
+  code: K08.3
+  description: Retained dental root
+- id: t_K08_401
+  type: terminal
+  code: K08.401
+  description: Partial loss of teeth, unspecified cause, class I
+- id: t_K08_402
+  type: terminal
+  code: K08.402
+  description: Partial loss of teeth, unspecified cause, class II
+- id: t_K08_403
+  type: terminal
+  code: K08.403
+  description: Partial loss of teeth, unspecified cause, class III
+- id: t_K08_404
+  type: terminal
+  code: K08.404
+  description: Partial loss of teeth, unspecified cause, class IV
+- id: t_K08_409
+  type: terminal
+  code: K08.409
+  description: Partial loss of teeth, unspecified cause, unspecified class
+- id: t_K08_411
+  type: terminal
+  code: K08.411
+  description: Partial loss of teeth due to trauma, class I
+- id: t_K08_412
+  type: terminal
+  code: K08.412
+  description: Partial loss of teeth due to trauma, class II
+- id: t_K08_413
+  type: terminal
+  code: K08.413
+  description: Partial loss of teeth due to trauma, class III
+- id: t_K08_414
+  type: terminal
+  code: K08.414
+  description: Partial loss of teeth due to trauma, class IV
+- id: t_K08_419
+  type: terminal
+  code: K08.419
+  description: Partial loss of teeth due to trauma, unspecified class
+- id: t_K08_421
+  type: terminal
+  code: K08.421
+  description: Partial loss of teeth due to periodontal diseases, class I
+- id: t_K08_422
+  type: terminal
+  code: K08.422
+  description: Partial loss of teeth due to periodontal diseases, class II
+- id: t_K08_423
+  type: terminal
+  code: K08.423
+  description: Partial loss of teeth due to periodontal diseases, class III
+- id: t_K08_424
+  type: terminal
+  code: K08.424
+  description: Partial loss of teeth due to periodontal diseases, class IV
+- id: t_K08_429
+  type: terminal
+  code: K08.429
+  description: Partial loss of teeth due to periodontal diseases, unspecified class
+- id: t_K08_431
+  type: terminal
+  code: K08.431
+  description: Partial loss of teeth due to caries, class I
+- id: t_K08_432
+  type: terminal
+  code: K08.432
+  description: Partial loss of teeth due to caries, class II
+- id: t_K08_433
+  type: terminal
+  code: K08.433
+  description: Partial loss of teeth due to caries, class III
+- id: t_K08_434
+  type: terminal
+  code: K08.434
+  description: Partial loss of teeth due to caries, class IV
+- id: t_K08_439
+  type: terminal
+  code: K08.439
+  description: Partial loss of teeth due to caries, unspecified class
+- id: t_K08_491
+  type: terminal
+  code: K08.491
+  description: Partial loss of teeth due to other specified cause, class I
+- id: t_K08_492
+  type: terminal
+  code: K08.492
+  description: Partial loss of teeth due to other specified cause, class II
+- id: t_K08_493
+  type: terminal
+  code: K08.493
+  description: Partial loss of teeth due to other specified cause, class III
+- id: t_K08_494
+  type: terminal
+  code: K08.494
+  description: Partial loss of teeth due to other specified cause, class IV
+- id: t_K08_499
+  type: terminal
+  code: K08.499
+  description: Partial loss of teeth due to other specified cause, unspecified class
+- id: t_K08_50
+  type: terminal
+  code: K08.50
+  description: Unsatisfactory restoration of tooth, unspecified
+- id: t_K08_51
+  type: terminal
+  code: K08.51
+  description: Open restoration margins of tooth
+- id: t_K08_52
+  type: terminal
+  code: K08.52
+  description: Unrepairable overhanging of dental restorative materials
+- id: t_K08_530
+  type: terminal
+  code: K08.530
+  description: Fractured dental restorative material without loss of material
+- id: t_K08_531
+  type: terminal
+  code: K08.531
+  description: Fractured dental restorative material with loss of material
+- id: t_K08_539
+  type: terminal
+  code: K08.539
+  description: Fractured dental restorative material, unspecified
+- id: t_K08_54
+  type: terminal
+  code: K08.54
+  description: Contour of existing restoration of tooth biologically incompatible with oral health
+- id: t_K08_55
+  type: terminal
+  code: K08.55
+  description: Allergy to existing dental restorative material
+- id: t_K08_56
+  type: terminal
+  code: K08.56
+  description: Poor aesthetic of existing restoration of tooth
+- id: t_K08_59
+  type: terminal
+  code: K08.59
+  description: Other unsatisfactory restoration of tooth
+- id: t_K08_81
+  type: terminal
+  code: K08.81
+  description: Primary occlusal trauma
+- id: t_K08_82
+  type: terminal
+  code: K08.82
+  description: Secondary occlusal trauma
+- id: t_K08_89
+  type: terminal
+  code: K08.89
+  description: Other specified disorders of teeth and supporting structures
+- id: t_K08_9
+  type: terminal
+  code: K08.9
+  description: Disorder of teeth and supporting structures, unspecified

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X83
+  title: Intentional self-harm by other specified means
+  description: Guided coding for intentional self-harm by other specified means
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X83
+nodes:
+- id: q_X83
+  type: question
+  question: 'Select the specific type of intentional self-harm by other specified means:'
+  answers:
+  - text: crashing of aircraft
+    code: crashing_of_aircraft
+    next: q_X83_0
+  - text: electrocution
+    code: electrocution
+    next: q_X83_1
+  - text: exposure to extremes of cold
+    code: exposure_to_extremes_of_cold
+    next: q_X83_2
+  - text: Intentional self-harm by other specified means
+    code: intentional_self_harm_by_other
+    next: q_X83_8
+- id: q_X83_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X83_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X83_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X83_0XXS
+- id: q_X83_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X83_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X83_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X83_1XXS
+- id: q_X83_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X83_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X83_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X83_2XXS
+- id: q_X83_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X83_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X83_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X83_8XXS
+- id: t_X83_0XXA
+  type: terminal
+  code: X83.0XXA
+  description: Intentional self-harm by crashing of aircraft, initial encounter
+- id: t_X83_0XXD
+  type: terminal
+  code: X83.0XXD
+  description: Intentional self-harm by crashing of aircraft, subsequent encounter
+- id: t_X83_0XXS
+  type: terminal
+  code: X83.0XXS
+  description: Intentional self-harm by crashing of aircraft, sequela
+- id: t_X83_1XXA
+  type: terminal
+  code: X83.1XXA
+  description: Intentional self-harm by electrocution, initial encounter
+- id: t_X83_1XXD
+  type: terminal
+  code: X83.1XXD
+  description: Intentional self-harm by electrocution, subsequent encounter
+- id: t_X83_1XXS
+  type: terminal
+  code: X83.1XXS
+  description: Intentional self-harm by electrocution, sequela
+- id: t_X83_2XXA
+  type: terminal
+  code: X83.2XXA
+  description: Intentional self-harm by exposure to extremes of cold, initial encounter
+- id: t_X83_2XXD
+  type: terminal
+  code: X83.2XXD
+  description: Intentional self-harm by exposure to extremes of cold, subsequent encounter
+- id: t_X83_2XXS
+  type: terminal
+  code: X83.2XXS
+  description: Intentional self-harm by exposure to extremes of cold, sequela
+- id: t_X83_8XXA
+  type: terminal
+  code: X83.8XXA
+  description: Intentional self-harm by other specified means, initial encounter
+- id: t_X83_8XXD
+  type: terminal
+  code: X83.8XXD
+  description: Intentional self-harm by other specified means, subsequent encounter
+- id: t_X83_8XXS
+  type: terminal
+  code: X83.8XXS
+  description: Intentional self-harm by other specified means, sequela

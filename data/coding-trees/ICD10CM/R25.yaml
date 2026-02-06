@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R25
+  title: Abnormal involuntary movements
+  description: Guided coding for abnormal involuntary movements
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R25
+nodes:
+- id: q_R25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head movements
+    code: head_movements
+    next: t_R25_0
+  - text: Tremor, unspecified
+    code: tremor_unspecified
+    next: t_R25_1
+  - text: Cramp and spasm
+    code: cramp_and_spasm
+    next: t_R25_2
+  - text: Fasciculation
+    code: fasciculation
+    next: t_R25_3
+  - text: Other abnormal involuntary movements
+    code: other_abnormal_involuntary_mov
+    next: t_R25_8
+  - text: Unspecified abnormal involuntary movements
+    code: unspecified_abnormal_involunta
+    next: t_R25_9
+- id: t_R25_0
+  type: terminal
+  code: R25.0
+  description: Abnormal head movements
+- id: t_R25_1
+  type: terminal
+  code: R25.1
+  description: Tremor, unspecified
+- id: t_R25_2
+  type: terminal
+  code: R25.2
+  description: Cramp and spasm
+- id: t_R25_3
+  type: terminal
+  code: R25.3
+  description: Fasciculation
+- id: t_R25_8
+  type: terminal
+  code: R25.8
+  description: Other abnormal involuntary movements
+- id: t_R25_9
+  type: terminal
+  code: R25.9
+  description: Unspecified abnormal involuntary movements

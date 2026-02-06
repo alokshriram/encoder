@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G80
+  title: Cerebral palsy
+  description: Guided coding for cerebral palsy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G80
+nodes:
+- id: q_G80
+  type: question
+  question: 'Select the specific type of cerebral palsy:'
+  answers:
+  - text: Spastic quadriplegic cerebral palsy
+    code: spastic_quadriplegic_cerebral_
+    next: t_G80_0
+  - text: Spastic diplegic cerebral palsy
+    code: spastic_diplegic_cerebral_pals
+    next: t_G80_1
+  - text: Spastic hemiplegic cerebral palsy
+    code: spastic_hemiplegic_cerebral_pa
+    next: t_G80_2
+  - text: Athetoid cerebral palsy
+    code: athetoid_cerebral_palsy
+    next: t_G80_3
+  - text: Ataxic cerebral palsy
+    code: ataxic_cerebral_palsy
+    next: t_G80_4
+  - text: Other cerebral palsy
+    code: other_cerebral_palsy
+    next: t_G80_8
+  - text: unspecified
+    code: unspecified
+    next: t_G80_9
+- id: t_G80_0
+  type: terminal
+  code: G80.0
+  description: Spastic quadriplegic cerebral palsy
+- id: t_G80_1
+  type: terminal
+  code: G80.1
+  description: Spastic diplegic cerebral palsy
+- id: t_G80_2
+  type: terminal
+  code: G80.2
+  description: Spastic hemiplegic cerebral palsy
+- id: t_G80_3
+  type: terminal
+  code: G80.3
+  description: Athetoid cerebral palsy
+- id: t_G80_4
+  type: terminal
+  code: G80.4
+  description: Ataxic cerebral palsy
+- id: t_G80_8
+  type: terminal
+  code: G80.8
+  description: Other cerebral palsy
+- id: t_G80_9
+  type: terminal
+  code: G80.9
+  description: Cerebral palsy, unspecified

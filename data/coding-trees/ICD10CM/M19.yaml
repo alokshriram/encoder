@@ -1,0 +1,512 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M19
+  title: Other and unspecified osteoarthritis
+  description: Guided coding for other and unspecified osteoarthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M19
+nodes:
+- id: q_M19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary osteoarthritis of other joints
+    code: primary_osteoarthritis_of_othe
+    next: q_M19_0
+  - text: Post-traumatic osteoarthritis of other joints
+    code: post_traumatic_osteoarthritis_
+    next: q_M19_1
+  - text: Secondary osteoarthritis of other joints
+    code: secondary_osteoarthritis_of_ot
+    next: q_M19_2
+  - text: Osteoarthritis, unspecified site
+    code: osteoarthritis_unspecified_sit
+    next: q_M19_9
+- id: q_M19_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M19_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M19_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M19_019
+- id: q_M19_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M19_021
+  - text: left elbow
+    code: left_elbow
+    next: t_M19_022
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M19_029
+- id: q_M19_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M19_031
+  - text: left wrist
+    code: left_wrist
+    next: t_M19_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M19_039
+- id: q_M19_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M19_041
+  - text: left hand
+    code: left_hand
+    next: t_M19_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M19_049
+- id: q_M19_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteoarthritis, right ankle and foot
+    code: osteoarthritis_right_ankle_and
+    next: t_M19_071
+  - text: osteoarthritis, left ankle and foot
+    code: osteoarthritis_left_ankle_and_
+    next: t_M19_072
+  - text: osteoarthritis, unspecified ankle and foot
+    code: osteoarthritis_unspecified_ank
+    next: t_M19_079
+- id: q_M19_0
+  type: question
+  question: 'Select the specific type of primary osteoarthritis of other joints:'
+  answers:
+  - text: osteoarthritis, shoulder
+    code: osteoarthritis_shoulder
+    next: q_M19_01
+  - text: osteoarthritis, elbow
+    code: osteoarthritis_elbow
+    next: q_M19_02
+  - text: osteoarthritis, wrist
+    code: osteoarthritis_wrist
+    next: q_M19_03
+  - text: osteoarthritis, hand
+    code: osteoarthritis_hand
+    next: q_M19_04
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M19_07
+  - text: osteoarthritis, other specified site
+    code: osteoarthritis_other_specified
+    next: t_M19_09
+- id: q_M19_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M19_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M19_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M19_119
+- id: q_M19_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M19_121
+  - text: left elbow
+    code: left_elbow
+    next: t_M19_122
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M19_129
+- id: q_M19_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M19_131
+  - text: left wrist
+    code: left_wrist
+    next: t_M19_132
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M19_139
+- id: q_M19_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M19_141
+  - text: left hand
+    code: left_hand
+    next: t_M19_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M19_149
+- id: q_M19_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M19_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M19_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M19_179
+- id: q_M19_1
+  type: question
+  question: 'Select the specific type of post-traumatic osteoarthritis of other joints:'
+  answers:
+  - text: osteoarthritis, shoulder
+    code: osteoarthritis_shoulder
+    next: q_M19_11
+  - text: osteoarthritis, elbow
+    code: osteoarthritis_elbow
+    next: q_M19_12
+  - text: osteoarthritis, wrist
+    code: osteoarthritis_wrist
+    next: q_M19_13
+  - text: osteoarthritis, hand
+    code: osteoarthritis_hand
+    next: q_M19_14
+  - text: osteoarthritis, ankle and foot
+    code: osteoarthritis_ankle_and_foot
+    next: q_M19_17
+  - text: osteoarthritis, other specified site
+    code: osteoarthritis_other_specified
+    next: t_M19_19
+- id: q_M19_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M19_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M19_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M19_219
+- id: q_M19_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M19_221
+  - text: left elbow
+    code: left_elbow
+    next: t_M19_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M19_229
+- id: q_M19_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M19_231
+  - text: left wrist
+    code: left_wrist
+    next: t_M19_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M19_239
+- id: q_M19_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M19_241
+  - text: left hand
+    code: left_hand
+    next: t_M19_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M19_249
+- id: q_M19_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M19_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M19_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M19_279
+- id: q_M19_2
+  type: question
+  question: 'Select the specific type of secondary osteoarthritis of other joints:'
+  answers:
+  - text: osteoarthritis, shoulder
+    code: osteoarthritis_shoulder
+    next: q_M19_21
+  - text: osteoarthritis, elbow
+    code: osteoarthritis_elbow
+    next: q_M19_22
+  - text: osteoarthritis, wrist
+    code: osteoarthritis_wrist
+    next: q_M19_23
+  - text: osteoarthritis, hand
+    code: osteoarthritis_hand
+    next: q_M19_24
+  - text: osteoarthritis, ankle and foot
+    code: osteoarthritis_ankle_and_foot
+    next: q_M19_27
+  - text: osteoarthritis, other specified site
+    code: osteoarthritis_other_specified
+    next: t_M19_29
+- id: q_M19_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified osteoarthritis, unspecified site
+    code: unspecified_osteoarthritis_uns
+    next: t_M19_90
+  - text: Primary osteoarthritis, unspecified site
+    code: primary_osteoarthritis_unspeci
+    next: t_M19_91
+  - text: Post-traumatic osteoarthritis, unspecified site
+    code: post_traumatic_osteoarthritis_
+    next: t_M19_92
+  - text: Secondary osteoarthritis, unspecified site
+    code: secondary_osteoarthritis_unspe
+    next: t_M19_93
+- id: t_M19_011
+  type: terminal
+  code: M19.011
+  description: Primary osteoarthritis, right shoulder
+- id: t_M19_012
+  type: terminal
+  code: M19.012
+  description: Primary osteoarthritis, left shoulder
+- id: t_M19_019
+  type: terminal
+  code: M19.019
+  description: Primary osteoarthritis, unspecified shoulder
+- id: t_M19_021
+  type: terminal
+  code: M19.021
+  description: Primary osteoarthritis, right elbow
+- id: t_M19_022
+  type: terminal
+  code: M19.022
+  description: Primary osteoarthritis, left elbow
+- id: t_M19_029
+  type: terminal
+  code: M19.029
+  description: Primary osteoarthritis, unspecified elbow
+- id: t_M19_031
+  type: terminal
+  code: M19.031
+  description: Primary osteoarthritis, right wrist
+- id: t_M19_032
+  type: terminal
+  code: M19.032
+  description: Primary osteoarthritis, left wrist
+- id: t_M19_039
+  type: terminal
+  code: M19.039
+  description: Primary osteoarthritis, unspecified wrist
+- id: t_M19_041
+  type: terminal
+  code: M19.041
+  description: Primary osteoarthritis, right hand
+- id: t_M19_042
+  type: terminal
+  code: M19.042
+  description: Primary osteoarthritis, left hand
+- id: t_M19_049
+  type: terminal
+  code: M19.049
+  description: Primary osteoarthritis, unspecified hand
+- id: t_M19_071
+  type: terminal
+  code: M19.071
+  description: Primary osteoarthritis, right ankle and foot
+- id: t_M19_072
+  type: terminal
+  code: M19.072
+  description: Primary osteoarthritis, left ankle and foot
+- id: t_M19_079
+  type: terminal
+  code: M19.079
+  description: Primary osteoarthritis, unspecified ankle and foot
+- id: t_M19_09
+  type: terminal
+  code: M19.09
+  description: Primary osteoarthritis, other specified site
+- id: t_M19_111
+  type: terminal
+  code: M19.111
+  description: Post-traumatic osteoarthritis, right shoulder
+- id: t_M19_112
+  type: terminal
+  code: M19.112
+  description: Post-traumatic osteoarthritis, left shoulder
+- id: t_M19_119
+  type: terminal
+  code: M19.119
+  description: Post-traumatic osteoarthritis, unspecified shoulder
+- id: t_M19_121
+  type: terminal
+  code: M19.121
+  description: Post-traumatic osteoarthritis, right elbow
+- id: t_M19_122
+  type: terminal
+  code: M19.122
+  description: Post-traumatic osteoarthritis, left elbow
+- id: t_M19_129
+  type: terminal
+  code: M19.129
+  description: Post-traumatic osteoarthritis, unspecified elbow
+- id: t_M19_131
+  type: terminal
+  code: M19.131
+  description: Post-traumatic osteoarthritis, right wrist
+- id: t_M19_132
+  type: terminal
+  code: M19.132
+  description: Post-traumatic osteoarthritis, left wrist
+- id: t_M19_139
+  type: terminal
+  code: M19.139
+  description: Post-traumatic osteoarthritis, unspecified wrist
+- id: t_M19_141
+  type: terminal
+  code: M19.141
+  description: Post-traumatic osteoarthritis, right hand
+- id: t_M19_142
+  type: terminal
+  code: M19.142
+  description: Post-traumatic osteoarthritis, left hand
+- id: t_M19_149
+  type: terminal
+  code: M19.149
+  description: Post-traumatic osteoarthritis, unspecified hand
+- id: t_M19_171
+  type: terminal
+  code: M19.171
+  description: Post-traumatic osteoarthritis, right ankle and foot
+- id: t_M19_172
+  type: terminal
+  code: M19.172
+  description: Post-traumatic osteoarthritis, left ankle and foot
+- id: t_M19_179
+  type: terminal
+  code: M19.179
+  description: Post-traumatic osteoarthritis, unspecified ankle and foot
+- id: t_M19_19
+  type: terminal
+  code: M19.19
+  description: Post-traumatic osteoarthritis, other specified site
+- id: t_M19_211
+  type: terminal
+  code: M19.211
+  description: Secondary osteoarthritis, right shoulder
+- id: t_M19_212
+  type: terminal
+  code: M19.212
+  description: Secondary osteoarthritis, left shoulder
+- id: t_M19_219
+  type: terminal
+  code: M19.219
+  description: Secondary osteoarthritis, unspecified shoulder
+- id: t_M19_221
+  type: terminal
+  code: M19.221
+  description: Secondary osteoarthritis, right elbow
+- id: t_M19_222
+  type: terminal
+  code: M19.222
+  description: Secondary osteoarthritis, left elbow
+- id: t_M19_229
+  type: terminal
+  code: M19.229
+  description: Secondary osteoarthritis, unspecified elbow
+- id: t_M19_231
+  type: terminal
+  code: M19.231
+  description: Secondary osteoarthritis, right wrist
+- id: t_M19_232
+  type: terminal
+  code: M19.232
+  description: Secondary osteoarthritis, left wrist
+- id: t_M19_239
+  type: terminal
+  code: M19.239
+  description: Secondary osteoarthritis, unspecified wrist
+- id: t_M19_241
+  type: terminal
+  code: M19.241
+  description: Secondary osteoarthritis, right hand
+- id: t_M19_242
+  type: terminal
+  code: M19.242
+  description: Secondary osteoarthritis, left hand
+- id: t_M19_249
+  type: terminal
+  code: M19.249
+  description: Secondary osteoarthritis, unspecified hand
+- id: t_M19_271
+  type: terminal
+  code: M19.271
+  description: Secondary osteoarthritis, right ankle and foot
+- id: t_M19_272
+  type: terminal
+  code: M19.272
+  description: Secondary osteoarthritis, left ankle and foot
+- id: t_M19_279
+  type: terminal
+  code: M19.279
+  description: Secondary osteoarthritis, unspecified ankle and foot
+- id: t_M19_29
+  type: terminal
+  code: M19.29
+  description: Secondary osteoarthritis, other specified site
+- id: t_M19_90
+  type: terminal
+  code: M19.90
+  description: Unspecified osteoarthritis, unspecified site
+- id: t_M19_91
+  type: terminal
+  code: M19.91
+  description: Primary osteoarthritis, unspecified site
+- id: t_M19_92
+  type: terminal
+  code: M19.92
+  description: Post-traumatic osteoarthritis, unspecified site
+- id: t_M19_93
+  type: terminal
+  code: M19.93
+  description: Secondary osteoarthritis, unspecified site

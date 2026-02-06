@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z81
+  title: Family history of mental and behavioral disorders
+  description: Guided coding for family history of mental and behavioral disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z81
+nodes:
+- id: q_Z81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: intellectual disabilities
+    code: intellectual_disabilities
+    next: t_Z81_0
+  - text: alcohol abuse and dependence
+    code: alcohol_abuse_and_dependence
+    next: t_Z81_1
+  - text: tobacco abuse and dependence
+    code: tobacco_abuse_and_dependence
+    next: t_Z81_2
+  - text: other psychoactive substance abuse and dependence
+    code: other_psychoactive_substance_a
+    next: t_Z81_3
+  - text: other substance abuse and dependence
+    code: other_substance_abuse_and_depe
+    next: t_Z81_4
+  - text: other mental and behavioral disorders
+    code: other_mental_and_behavioral_di
+    next: t_Z81_8
+- id: t_Z81_0
+  type: terminal
+  code: Z81.0
+  description: Family history of intellectual disabilities
+- id: t_Z81_1
+  type: terminal
+  code: Z81.1
+  description: Family history of alcohol abuse and dependence
+- id: t_Z81_2
+  type: terminal
+  code: Z81.2
+  description: Family history of tobacco abuse and dependence
+- id: t_Z81_3
+  type: terminal
+  code: Z81.3
+  description: Family history of other psychoactive substance abuse and dependence
+- id: t_Z81_4
+  type: terminal
+  code: Z81.4
+  description: Family history of other substance abuse and dependence
+- id: t_Z81_8
+  type: terminal
+  code: Z81.8
+  description: Family history of other mental and behavioral disorders

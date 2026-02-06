@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q15
+  title: Other congenital malformations of eye
+  description: Guided coding for other congenital malformations of eye
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q15
+nodes:
+- id: q_Q15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital glaucoma
+    code: congenital_glaucoma
+    next: t_Q15_0
+  - text: specified congenital malformations of eye
+    code: specified_congenital_malformat
+    next: t_Q15_8
+  - text: Congenital malformation of eye, unspecified
+    code: congenital_malformation_of_eye
+    next: t_Q15_9
+- id: t_Q15_0
+  type: terminal
+  code: Q15.0
+  description: Congenital glaucoma
+- id: t_Q15_8
+  type: terminal
+  code: Q15.8
+  description: Other specified congenital malformations of eye
+- id: t_Q15_9
+  type: terminal
+  code: Q15.9
+  description: Congenital malformation of eye, unspecified

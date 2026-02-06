@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z04
+  title: Encounter for examination and observation for other reasons
+  description: Guided coding for encounter for examination and observation for other reasons
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z04
+nodes:
+- id: q_Z04
+  type: question
+  question: 'Select the specific type of encounter for examination and observation for other reasons:'
+  answers:
+  - text: following transport accident
+    code: following_transport_accident
+    next: t_Z04_1
+  - text: following work accident
+    code: following_work_accident
+    next: t_Z04_2
+  - text: following other accident
+    code: following_other_accident
+    next: t_Z04_3
+  - text: following alleged rape
+    code: following_alleged_rape
+    next: q_Z04_4
+  - text: general psychiatric examination, requested by authority
+    code: general_psychiatric_examinatio
+    next: t_Z04_6
+  - text: following alleged physical abuse
+    code: following_alleged_physical_abu
+    next: q_Z04_7
+  - text: specified reasons
+    code: specified_reasons
+    next: q_Z04_8
+  - text: unspecified reason
+    code: unspecified_reason
+    next: t_Z04_9
+- id: q_Z04_4
+  type: question
+  question: 'Select the specific type of encounter for examination and observation following alleged rape:'
+  answers:
+  - text: adult rape
+    code: adult_rape
+    next: t_Z04_41
+  - text: child rape
+    code: child_rape
+    next: t_Z04_42
+- id: q_Z04_7
+  type: question
+  question: 'Select the specific type of encounter for examination and observation following alleged physical abuse:'
+  answers:
+  - text: adult physical abuse
+    code: adult_physical_abuse
+    next: t_Z04_71
+  - text: child physical abuse
+    code: child_physical_abuse
+    next: t_Z04_72
+- id: q_Z04_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of victim following forced sexual exploitation
+    code: of_victim_following_forced_sex
+    next: t_Z04_81
+  - text: of victim following forced labor exploitation
+    code: of_victim_following_forced_lab
+    next: t_Z04_82
+  - text: Encounter for examination and observation for other specified reasons
+    code: encounter_for_examination_and_
+    next: t_Z04_89
+- id: t_Z04_1
+  type: terminal
+  code: Z04.1
+  description: Encounter for examination and observation following transport accident
+- id: t_Z04_2
+  type: terminal
+  code: Z04.2
+  description: Encounter for examination and observation following work accident
+- id: t_Z04_3
+  type: terminal
+  code: Z04.3
+  description: Encounter for examination and observation following other accident
+- id: t_Z04_41
+  type: terminal
+  code: Z04.41
+  description: Encounter for examination and observation following alleged adult rape
+- id: t_Z04_42
+  type: terminal
+  code: Z04.42
+  description: Encounter for examination and observation following alleged child rape
+- id: t_Z04_6
+  type: terminal
+  code: Z04.6
+  description: Encounter for general psychiatric examination, requested by authority
+- id: t_Z04_71
+  type: terminal
+  code: Z04.71
+  description: Encounter for examination and observation following alleged adult physical abuse
+- id: t_Z04_72
+  type: terminal
+  code: Z04.72
+  description: Encounter for examination and observation following alleged child physical abuse
+- id: t_Z04_81
+  type: terminal
+  code: Z04.81
+  description: Encounter for examination and observation of victim following forced sexual exploitation
+- id: t_Z04_82
+  type: terminal
+  code: Z04.82
+  description: Encounter for examination and observation of victim following forced labor exploitation
+- id: t_Z04_89
+  type: terminal
+  code: Z04.89
+  description: Encounter for examination and observation for other specified reasons
+- id: t_Z04_9
+  type: terminal
+  code: Z04.9
+  description: Encounter for examination and observation for unspecified reason

@@ -1,0 +1,463 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M92
+  title: Other juvenile osteochondrosis
+  description: Guided coding for other juvenile osteochondrosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M92
+nodes:
+- id: q_M92
+  type: question
+  question: 'Select the specific type of other juvenile osteochondrosis:'
+  answers:
+  - text: Juvenile osteochondrosis of humerus
+    code: juvenile_osteochondrosis_of_hu
+    next: q_M92_0
+  - text: Juvenile osteochondrosis of radius and ulna
+    code: juvenile_osteochondrosis_of_ra
+    next: q_M92_1
+  - text: Juvenile osteochondrosis, hand
+    code: juvenile_osteochondrosis_hand
+    next: q_M92_2
+  - text: upper limb
+    code: upper_limb
+    next: q_M92_3
+  - text: Juvenile osteochondrosis of patella
+    code: juvenile_osteochondrosis_of_pa
+    next: q_M92_4
+  - text: Juvenile osteochondrosis of tibia and fibula
+    code: juvenile_osteochondrosis_of_ti
+    next: q_M92_5
+  - text: Juvenile osteochondrosis of tarsus
+    code: juvenile_osteochondrosis_of_ta
+    next: q_M92_6
+  - text: Juvenile osteochondrosis of metatarsus
+    code: juvenile_osteochondrosis_of_me
+    next: q_M92_7
+  - text: specified juvenile osteochondrosis
+    code: specified_juvenile_osteochondr
+    next: t_M92_8
+  - text: Juvenile osteochondrosis, unspecified
+    code: juvenile_osteochondrosis_unspe
+    next: t_M92_9
+- id: q_M92_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_M92_00
+  - text: right arm
+    code: right_arm
+    next: t_M92_01
+  - text: left arm
+    code: left_arm
+    next: t_M92_02
+- id: q_M92_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_M92_10
+  - text: right arm
+    code: right_arm
+    next: t_M92_11
+  - text: left arm
+    code: left_arm
+    next: t_M92_12
+- id: q_M92_20
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M92_201
+  - text: left hand
+    code: left_hand
+    next: t_M92_202
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M92_209
+- id: q_M92_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M92_211
+  - text: left hand
+    code: left_hand
+    next: t_M92_212
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M92_219
+- id: q_M92_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M92_221
+  - text: left hand
+    code: left_hand
+    next: t_M92_222
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M92_229
+- id: q_M92_29
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M92_291
+  - text: left hand
+    code: left_hand
+    next: t_M92_292
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M92_299
+- id: q_M92_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified juvenile osteochondrosis, hand
+    code: unspecified_juvenile_osteochon
+    next: q_M92_20
+  - text: Osteochondrosis (juvenile) of carpal lunate [Kienbock]
+    code: osteochondrosis_juvenile_of_ca
+    next: q_M92_21
+  - text: Osteochondrosis (juvenile) of metacarpal heads [Mauclaire]
+    code: osteochondrosis_juvenile_of_me
+    next: q_M92_22
+  - text: Other juvenile osteochondrosis, hand
+    code: other_juvenile_osteochondrosis
+    next: q_M92_29
+- id: q_M92_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_M92_30
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_M92_31
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_M92_32
+- id: q_M92_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M92_40
+  - text: right knee
+    code: right_knee
+    next: t_M92_41
+  - text: left knee
+    code: left_knee
+    next: t_M92_42
+- id: q_M92_50
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteochondrosis, right leg
+    code: osteochondrosis_right_leg
+    next: t_M92_501
+  - text: osteochondrosis, left leg
+    code: osteochondrosis_left_leg
+    next: t_M92_502
+  - text: osteochondrosis, bilateral leg
+    code: osteochondrosis_bilateral_leg
+    next: t_M92_503
+  - text: osteochondrosis, unspecified leg
+    code: osteochondrosis_unspecified_le
+    next: t_M92_509
+- id: q_M92_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M92_511
+  - text: left leg
+    code: left_leg
+    next: t_M92_512
+  - text: bilateral
+    code: bilateral
+    next: t_M92_513
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M92_519
+- id: q_M92_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M92_521
+  - text: left leg
+    code: left_leg
+    next: t_M92_522
+  - text: bilateral
+    code: bilateral
+    next: t_M92_523
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M92_529
+- id: q_M92_59
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M92_591
+  - text: left leg
+    code: left_leg
+    next: t_M92_592
+  - text: bilateral
+    code: bilateral
+    next: t_M92_593
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M92_599
+- id: q_M92_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified juvenile osteochondrosis of tibia and fibula
+    code: unspecified_juvenile_osteochon
+    next: q_M92_50
+  - text: proximal tibia
+    code: proximal_tibia
+    next: q_M92_51
+  - text: tubercle
+    code: tubercle
+    next: q_M92_52
+  - text: Other juvenile osteochondrosis of tibia and fibula
+    code: other_juvenile_osteochondrosis
+    next: q_M92_59
+- id: q_M92_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M92_60
+  - text: right ankle
+    code: right_ankle
+    next: t_M92_61
+  - text: left ankle
+    code: left_ankle
+    next: t_M92_62
+- id: q_M92_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M92_70
+  - text: right foot
+    code: right_foot
+    next: t_M92_71
+  - text: left foot
+    code: left_foot
+    next: t_M92_72
+- id: t_M92_00
+  type: terminal
+  code: M92.00
+  description: Juvenile osteochondrosis of humerus, unspecified arm
+- id: t_M92_01
+  type: terminal
+  code: M92.01
+  description: Juvenile osteochondrosis of humerus, right arm
+- id: t_M92_02
+  type: terminal
+  code: M92.02
+  description: Juvenile osteochondrosis of humerus, left arm
+- id: t_M92_10
+  type: terminal
+  code: M92.10
+  description: Juvenile osteochondrosis of radius and ulna, unspecified arm
+- id: t_M92_11
+  type: terminal
+  code: M92.11
+  description: Juvenile osteochondrosis of radius and ulna, right arm
+- id: t_M92_12
+  type: terminal
+  code: M92.12
+  description: Juvenile osteochondrosis of radius and ulna, left arm
+- id: t_M92_201
+  type: terminal
+  code: M92.201
+  description: Unspecified juvenile osteochondrosis, right hand
+- id: t_M92_202
+  type: terminal
+  code: M92.202
+  description: Unspecified juvenile osteochondrosis, left hand
+- id: t_M92_209
+  type: terminal
+  code: M92.209
+  description: Unspecified juvenile osteochondrosis, unspecified hand
+- id: t_M92_211
+  type: terminal
+  code: M92.211
+  description: Osteochondrosis (juvenile) of carpal lunate [Kienbock], right hand
+- id: t_M92_212
+  type: terminal
+  code: M92.212
+  description: Osteochondrosis (juvenile) of carpal lunate [Kienbock], left hand
+- id: t_M92_219
+  type: terminal
+  code: M92.219
+  description: Osteochondrosis (juvenile) of carpal lunate [Kienbock], unspecified hand
+- id: t_M92_221
+  type: terminal
+  code: M92.221
+  description: Osteochondrosis (juvenile) of metacarpal heads [Mauclaire], right hand
+- id: t_M92_222
+  type: terminal
+  code: M92.222
+  description: Osteochondrosis (juvenile) of metacarpal heads [Mauclaire], left hand
+- id: t_M92_229
+  type: terminal
+  code: M92.229
+  description: Osteochondrosis (juvenile) of metacarpal heads [Mauclaire], unspecified hand
+- id: t_M92_291
+  type: terminal
+  code: M92.291
+  description: Other juvenile osteochondrosis, right hand
+- id: t_M92_292
+  type: terminal
+  code: M92.292
+  description: Other juvenile osteochondrosis, left hand
+- id: t_M92_299
+  type: terminal
+  code: M92.299
+  description: Other juvenile osteochondrosis, unspecified hand
+- id: t_M92_30
+  type: terminal
+  code: M92.30
+  description: Other juvenile osteochondrosis, unspecified upper limb
+- id: t_M92_31
+  type: terminal
+  code: M92.31
+  description: Other juvenile osteochondrosis, right upper limb
+- id: t_M92_32
+  type: terminal
+  code: M92.32
+  description: Other juvenile osteochondrosis, left upper limb
+- id: t_M92_40
+  type: terminal
+  code: M92.40
+  description: Juvenile osteochondrosis of patella, unspecified knee
+- id: t_M92_41
+  type: terminal
+  code: M92.41
+  description: Juvenile osteochondrosis of patella, right knee
+- id: t_M92_42
+  type: terminal
+  code: M92.42
+  description: Juvenile osteochondrosis of patella, left knee
+- id: t_M92_501
+  type: terminal
+  code: M92.501
+  description: Unspecified juvenile osteochondrosis, right leg
+- id: t_M92_502
+  type: terminal
+  code: M92.502
+  description: Unspecified juvenile osteochondrosis, left leg
+- id: t_M92_503
+  type: terminal
+  code: M92.503
+  description: Unspecified juvenile osteochondrosis, bilateral leg
+- id: t_M92_509
+  type: terminal
+  code: M92.509
+  description: Unspecified juvenile osteochondrosis, unspecified leg
+- id: t_M92_511
+  type: terminal
+  code: M92.511
+  description: Juvenile osteochondrosis of proximal tibia, right leg
+- id: t_M92_512
+  type: terminal
+  code: M92.512
+  description: Juvenile osteochondrosis of proximal tibia, left leg
+- id: t_M92_513
+  type: terminal
+  code: M92.513
+  description: Juvenile osteochondrosis of proximal tibia, bilateral
+- id: t_M92_519
+  type: terminal
+  code: M92.519
+  description: Juvenile osteochondrosis of proximal tibia, unspecified leg
+- id: t_M92_521
+  type: terminal
+  code: M92.521
+  description: Juvenile osteochondrosis of tibia tubercle, right leg
+- id: t_M92_522
+  type: terminal
+  code: M92.522
+  description: Juvenile osteochondrosis of tibia tubercle, left leg
+- id: t_M92_523
+  type: terminal
+  code: M92.523
+  description: Juvenile osteochondrosis of tibia tubercle, bilateral
+- id: t_M92_529
+  type: terminal
+  code: M92.529
+  description: Juvenile osteochondrosis of tibia tubercle, unspecified leg
+- id: t_M92_591
+  type: terminal
+  code: M92.591
+  description: Other juvenile osteochondrosis of tibia and fibula, right leg
+- id: t_M92_592
+  type: terminal
+  code: M92.592
+  description: Other juvenile osteochondrosis of tibia and fibula, left leg
+- id: t_M92_593
+  type: terminal
+  code: M92.593
+  description: Other juvenile osteochondrosis of tibia and fibula, bilateral
+- id: t_M92_599
+  type: terminal
+  code: M92.599
+  description: Other juvenile osteochondrosis of tibia and fibula, unspecified leg
+- id: t_M92_60
+  type: terminal
+  code: M92.60
+  description: Juvenile osteochondrosis of tarsus, unspecified ankle
+- id: t_M92_61
+  type: terminal
+  code: M92.61
+  description: Juvenile osteochondrosis of tarsus, right ankle
+- id: t_M92_62
+  type: terminal
+  code: M92.62
+  description: Juvenile osteochondrosis of tarsus, left ankle
+- id: t_M92_70
+  type: terminal
+  code: M92.70
+  description: Juvenile osteochondrosis of metatarsus, unspecified foot
+- id: t_M92_71
+  type: terminal
+  code: M92.71
+  description: Juvenile osteochondrosis of metatarsus, right foot
+- id: t_M92_72
+  type: terminal
+  code: M92.72
+  description: Juvenile osteochondrosis of metatarsus, left foot
+- id: t_M92_8
+  type: terminal
+  code: M92.8
+  description: Other specified juvenile osteochondrosis
+- id: t_M92_9
+  type: terminal
+  code: M92.9
+  description: Juvenile osteochondrosis, unspecified

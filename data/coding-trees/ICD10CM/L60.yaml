@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L60
+  title: Nail disorders
+  description: Guided coding for nail disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L60
+nodes:
+- id: q_L60
+  type: question
+  question: 'Select the specific type of nail disorders:'
+  answers:
+  - text: Ingrowing nail
+    code: ingrowing_nail
+    next: t_L60_0
+  - text: Onycholysis
+    code: onycholysis
+    next: t_L60_1
+  - text: Onychogryphosis
+    code: onychogryphosis
+    next: t_L60_2
+  - text: dystrophy
+    code: dystrophy
+    next: t_L60_3
+  - text: Beau's lines
+    code: beau_s_lines
+    next: t_L60_4
+  - text: Yellow nail syndrome
+    code: yellow_nail_syndrome
+    next: t_L60_5
+  - text: Other nail disorders
+    code: other_nail_disorders
+    next: t_L60_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_L60_9
+- id: t_L60_0
+  type: terminal
+  code: L60.0
+  description: Ingrowing nail
+- id: t_L60_1
+  type: terminal
+  code: L60.1
+  description: Onycholysis
+- id: t_L60_2
+  type: terminal
+  code: L60.2
+  description: Onychogryphosis
+- id: t_L60_3
+  type: terminal
+  code: L60.3
+  description: Nail dystrophy
+- id: t_L60_4
+  type: terminal
+  code: L60.4
+  description: Beau's lines
+- id: t_L60_5
+  type: terminal
+  code: L60.5
+  description: Yellow nail syndrome
+- id: t_L60_8
+  type: terminal
+  code: L60.8
+  description: Other nail disorders
+- id: t_L60_9
+  type: terminal
+  code: L60.9
+  description: Nail disorder, unspecified

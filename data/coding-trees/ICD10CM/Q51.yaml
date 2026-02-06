@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q51
+  title: Congenital malformations of uterus and cervix
+  description: Guided coding for congenital malformations of uterus and cervix
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q51
+nodes:
+- id: q_Q51
+  type: question
+  question: 'Select the specific type of congenital malformations of uterus and cervix:'
+  answers:
+  - text: Agenesis and aplasia of uterus
+    code: agenesis_and_aplasia_of_uterus
+    next: t_Q51_0
+  - text: Doubling of uterus with doubling of cervix and vagina
+    code: doubling_of_uterus_with_doubli
+    next: q_Q51_1
+  - text: Other doubling of uterus
+    code: other_doubling_of_uterus
+    next: q_Q51_2
+  - text: Bicornate uterus
+    code: bicornate_uterus
+    next: t_Q51_3
+  - text: Unicornate uterus
+    code: unicornate_uterus
+    next: t_Q51_4
+  - text: Agenesis and aplasia of cervix
+    code: agenesis_and_aplasia_of_cervix
+    next: t_Q51_5
+  - text: Embryonic cyst of cervix
+    code: embryonic_cyst_of_cervix
+    next: t_Q51_6
+  - text: fistulae between uterus and digestive and urinary tracts
+    code: fistulae_between_uterus_and_di
+    next: t_Q51_7
+  - text: Other congenital malformations of uterus and cervix
+    code: other_congenital_malformations
+    next: q_Q51_8
+  - text: malformation of uterus and cervix, unspecified
+    code: malformation_of_uterus_and_cer
+    next: t_Q51_9
+- id: q_Q51_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_Q51_10
+  - text: with obstruction
+    code: with_obstruction
+    next: t_Q51_11
+- id: q_Q51_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Complete doubling of uterus
+    code: complete_doubling_of_uterus
+    next: t_Q51_21
+  - text: Partial doubling of uterus
+    code: partial_doubling_of_uterus
+    next: t_Q51_22
+  - text: and unspecified doubling of uterus
+    code: and_unspecified_doubling_of_ut
+    next: t_Q51_28
+- id: q_Q51_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Arcuate uterus
+    code: arcuate_uterus
+    next: t_Q51_810
+  - text: Hypoplasia of uterus
+    code: hypoplasia_of_uterus
+    next: t_Q51_811
+  - text: Other congenital malformations of uterus
+    code: other_congenital_malformations
+    next: t_Q51_818
+- id: q_Q51_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cervical duplication
+    code: cervical_duplication
+    next: t_Q51_820
+  - text: Hypoplasia of cervix
+    code: hypoplasia_of_cervix
+    next: t_Q51_821
+  - text: Other congenital malformations of cervix
+    code: other_congenital_malformations
+    next: t_Q51_828
+- id: q_Q51_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other congenital malformations of uterus
+    code: other_congenital_malformations
+    next: q_Q51_81
+  - text: cervix
+    code: cervix
+    next: q_Q51_82
+- id: t_Q51_0
+  type: terminal
+  code: Q51.0
+  description: Agenesis and aplasia of uterus
+- id: t_Q51_10
+  type: terminal
+  code: Q51.10
+  description: Doubling of uterus with doubling of cervix and vagina without obstruction
+- id: t_Q51_11
+  type: terminal
+  code: Q51.11
+  description: Doubling of uterus with doubling of cervix and vagina with obstruction
+- id: t_Q51_21
+  type: terminal
+  code: Q51.21
+  description: Complete doubling of uterus
+- id: t_Q51_22
+  type: terminal
+  code: Q51.22
+  description: Partial doubling of uterus
+- id: t_Q51_28
+  type: terminal
+  code: Q51.28
+  description: Other and unspecified doubling of uterus
+- id: t_Q51_3
+  type: terminal
+  code: Q51.3
+  description: Bicornate uterus
+- id: t_Q51_4
+  type: terminal
+  code: Q51.4
+  description: Unicornate uterus
+- id: t_Q51_5
+  type: terminal
+  code: Q51.5
+  description: Agenesis and aplasia of cervix
+- id: t_Q51_6
+  type: terminal
+  code: Q51.6
+  description: Embryonic cyst of cervix
+- id: t_Q51_7
+  type: terminal
+  code: Q51.7
+  description: Congenital fistulae between uterus and digestive and urinary tracts
+- id: t_Q51_810
+  type: terminal
+  code: Q51.810
+  description: Arcuate uterus
+- id: t_Q51_811
+  type: terminal
+  code: Q51.811
+  description: Hypoplasia of uterus
+- id: t_Q51_818
+  type: terminal
+  code: Q51.818
+  description: Other congenital malformations of uterus
+- id: t_Q51_820
+  type: terminal
+  code: Q51.820
+  description: Cervical duplication
+- id: t_Q51_821
+  type: terminal
+  code: Q51.821
+  description: Hypoplasia of cervix
+- id: t_Q51_828
+  type: terminal
+  code: Q51.828
+  description: Other congenital malformations of cervix
+- id: t_Q51_9
+  type: terminal
+  code: Q51.9
+  description: Congenital malformation of uterus and cervix, unspecified

@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H80
+  title: Otosclerosis
+  description: Guided coding for otosclerosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H80
+nodes:
+- id: q_H80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: involving oval window, nonobliterative
+    code: involving_oval_window_nonoblit
+    next: q_H80_0
+  - text: involving oval window, obliterative
+    code: involving_oval_window_oblitera
+    next: q_H80_1
+  - text: Cochlear otosclerosis
+    code: cochlear_otosclerosis
+    next: q_H80_2
+  - text: Other otosclerosis
+    code: other_otosclerosis
+    next: q_H80_8
+  - text: Unspecified otosclerosis
+    code: unspecified_otosclerosis
+    next: q_H80_9
+- id: q_H80_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H80_00
+  - text: right ear
+    code: right_ear
+    next: t_H80_01
+  - text: left ear
+    code: left_ear
+    next: t_H80_02
+  - text: bilateral
+    code: bilateral
+    next: t_H80_03
+- id: q_H80_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H80_10
+  - text: right ear
+    code: right_ear
+    next: t_H80_11
+  - text: left ear
+    code: left_ear
+    next: t_H80_12
+  - text: bilateral
+    code: bilateral
+    next: t_H80_13
+- id: q_H80_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H80_20
+  - text: right ear
+    code: right_ear
+    next: t_H80_21
+  - text: left ear
+    code: left_ear
+    next: t_H80_22
+  - text: bilateral
+    code: bilateral
+    next: t_H80_23
+- id: q_H80_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H80_80
+  - text: right ear
+    code: right_ear
+    next: t_H80_81
+  - text: left ear
+    code: left_ear
+    next: t_H80_82
+  - text: bilateral
+    code: bilateral
+    next: t_H80_83
+- id: q_H80_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H80_90
+  - text: right ear
+    code: right_ear
+    next: t_H80_91
+  - text: left ear
+    code: left_ear
+    next: t_H80_92
+  - text: bilateral
+    code: bilateral
+    next: t_H80_93
+- id: t_H80_00
+  type: terminal
+  code: H80.00
+  description: Otosclerosis involving oval window, nonobliterative, unspecified ear
+- id: t_H80_01
+  type: terminal
+  code: H80.01
+  description: Otosclerosis involving oval window, nonobliterative, right ear
+- id: t_H80_02
+  type: terminal
+  code: H80.02
+  description: Otosclerosis involving oval window, nonobliterative, left ear
+- id: t_H80_03
+  type: terminal
+  code: H80.03
+  description: Otosclerosis involving oval window, nonobliterative, bilateral
+- id: t_H80_10
+  type: terminal
+  code: H80.10
+  description: Otosclerosis involving oval window, obliterative, unspecified ear
+- id: t_H80_11
+  type: terminal
+  code: H80.11
+  description: Otosclerosis involving oval window, obliterative, right ear
+- id: t_H80_12
+  type: terminal
+  code: H80.12
+  description: Otosclerosis involving oval window, obliterative, left ear
+- id: t_H80_13
+  type: terminal
+  code: H80.13
+  description: Otosclerosis involving oval window, obliterative, bilateral
+- id: t_H80_20
+  type: terminal
+  code: H80.20
+  description: Cochlear otosclerosis, unspecified ear
+- id: t_H80_21
+  type: terminal
+  code: H80.21
+  description: Cochlear otosclerosis, right ear
+- id: t_H80_22
+  type: terminal
+  code: H80.22
+  description: Cochlear otosclerosis, left ear
+- id: t_H80_23
+  type: terminal
+  code: H80.23
+  description: Cochlear otosclerosis, bilateral
+- id: t_H80_80
+  type: terminal
+  code: H80.80
+  description: Other otosclerosis, unspecified ear
+- id: t_H80_81
+  type: terminal
+  code: H80.81
+  description: Other otosclerosis, right ear
+- id: t_H80_82
+  type: terminal
+  code: H80.82
+  description: Other otosclerosis, left ear
+- id: t_H80_83
+  type: terminal
+  code: H80.83
+  description: Other otosclerosis, bilateral
+- id: t_H80_90
+  type: terminal
+  code: H80.90
+  description: Unspecified otosclerosis, unspecified ear
+- id: t_H80_91
+  type: terminal
+  code: H80.91
+  description: Unspecified otosclerosis, right ear
+- id: t_H80_92
+  type: terminal
+  code: H80.92
+  description: Unspecified otosclerosis, left ear
+- id: t_H80_93
+  type: terminal
+  code: H80.93
+  description: Unspecified otosclerosis, bilateral

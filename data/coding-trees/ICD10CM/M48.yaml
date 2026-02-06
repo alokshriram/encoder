@@ -1,0 +1,1052 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M48
+  title: Other spondylopathies
+  description: Guided coding for other spondylopathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M48
+nodes:
+- id: q_M48
+  type: question
+  question: 'Select the specific type of other spondylopathies:'
+  answers:
+  - text: Spinal stenosis
+    code: spinal_stenosis
+    next: q_M48_0
+  - text: Ankylosing hyperostosis [Forestier]
+    code: ankylosing_hyperostosis_forest
+    next: q_M48_1
+  - text: Kissing spine
+    code: kissing_spine
+    next: q_M48_2
+  - text: Traumatic spondylopathy
+    code: traumatic_spondylopathy
+    next: q_M48_3
+  - text: Fatigue fracture of vertebra
+    code: fatigue_fracture_of_vertebra
+    next: q_M48_4
+  - text: Collapsed vertebra, not elsewhere classified
+    code: collapsed_vertebra_not_elsewhe
+    next: q_M48_5
+  - text: specified spondylopathies
+    code: specified_spondylopathies
+    next: q_M48_8X
+  - text: Spondylopathy, unspecified
+    code: spondylopathy_unspecified
+    next: t_M48_9
+- id: q_M48_06
+  type: question
+  question: 'Select the specific type of spinal stenosis, lumbar region:'
+  answers:
+  - text: without neurogenic claudication
+    code: without_neurogenic_claudicatio
+    next: t_M48_061
+  - text: with neurogenic claudication
+    code: with_neurogenic_claudication
+    next: t_M48_062
+- id: q_M48_0
+  type: question
+  question: 'Select the specific type of spinal stenosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M48_00
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M48_01
+  - text: cervical region
+    code: cervical_region
+    next: t_M48_02
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M48_03
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M48_04
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M48_05
+  - text: lumbar region
+    code: lumbar_region
+    next: q_M48_06
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M48_07
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M48_08
+- id: q_M48_1
+  type: question
+  question: 'Select the specific type of ankylosing hyperostosis [forestier]:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M48_10
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M48_11
+  - text: cervical region
+    code: cervical_region
+    next: t_M48_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M48_13
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M48_14
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M48_15
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M48_16
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M48_17
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M48_18
+  - text: multiple sites in spine
+    code: multiple_sites_in_spine
+    next: t_M48_19
+- id: q_M48_2
+  type: question
+  question: 'Select the specific type of kissing spine:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M48_20
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M48_21
+  - text: cervical region
+    code: cervical_region
+    next: t_M48_22
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M48_23
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M48_24
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M48_25
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M48_26
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M48_27
+- id: q_M48_3
+  type: question
+  question: 'Select the specific type of traumatic spondylopathy:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M48_30
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M48_31
+  - text: cervical region
+    code: cervical_region
+    next: t_M48_32
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M48_33
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M48_34
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M48_35
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M48_36
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M48_37
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M48_38
+- id: q_M48_40
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, site unspecified:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_40XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_40XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_40XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_40XS
+- id: q_M48_41
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, occipito-atlanto-axial region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_41XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_41XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_41XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_41XS
+- id: q_M48_42
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, cervical region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_42XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_42XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_42XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_42XS
+- id: q_M48_43
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, cervicothoracic region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_43XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_43XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_43XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_43XS
+- id: q_M48_44
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, thoracic region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_44XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_44XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_44XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_44XS
+- id: q_M48_45
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, thoracolumbar region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_45XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_45XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_45XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_45XS
+- id: q_M48_46
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, lumbar region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_46XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_46XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_46XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_46XS
+- id: q_M48_47
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, lumbosacral region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_47XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_47XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_47XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_47XS
+- id: q_M48_48
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra, sacral and sacrococcygeal region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_48XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_48XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_48XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_48XS
+- id: q_M48_4
+  type: question
+  question: 'Select the specific type of fatigue fracture of vertebra:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: q_M48_40
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: q_M48_41
+  - text: cervical region
+    code: cervical_region
+    next: q_M48_42
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: q_M48_43
+  - text: thoracic region
+    code: thoracic_region
+    next: q_M48_44
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: q_M48_45
+  - text: lumbar region
+    code: lumbar_region
+    next: q_M48_46
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: q_M48_47
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: q_M48_48
+- id: q_M48_50
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, site unspecified:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_50XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_50XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_50XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_50XS
+- id: q_M48_51
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, occipito-atlanto-axial region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_51XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_51XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_51XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_51XS
+- id: q_M48_52
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, cervical region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_52XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_52XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_52XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_52XS
+- id: q_M48_53
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, cervicothoracic region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_53XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_53XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_53XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_53XS
+- id: q_M48_54
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, thoracic region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_54XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_54XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_54XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_54XS
+- id: q_M48_55
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, thoracolumbar region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_55XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_55XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_55XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_55XS
+- id: q_M48_56
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, lumbar region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_56XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_56XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_56XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_56XS
+- id: q_M48_57
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, lumbosacral region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_57XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_57XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_57XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_57XS
+- id: q_M48_58
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified, sacral and sacrococcygeal region:'
+  answers:
+  - text: initial encounter for fracture
+    code: initial_encounter_for_fracture
+    next: t_M48_58XA
+  - text: subsequent encounter for fracture with routine healing
+    code: subsequent_encounter_for_fract
+    next: t_M48_58XD
+  - text: subsequent encounter for fracture with delayed healing
+    code: subsequent_encounter_for_fract_2
+    next: t_M48_58XG
+  - text: sequela of fracture
+    code: sequela_of_fracture
+    next: t_M48_58XS
+- id: q_M48_5
+  type: question
+  question: 'Select the specific type of collapsed vertebra, not elsewhere classified:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: q_M48_50
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: q_M48_51
+  - text: cervical region
+    code: cervical_region
+    next: q_M48_52
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: q_M48_53
+  - text: thoracic region
+    code: thoracic_region
+    next: q_M48_54
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: q_M48_55
+  - text: lumbar region
+    code: lumbar_region
+    next: q_M48_56
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: q_M48_57
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: q_M48_58
+- id: q_M48_8X
+  type: question
+  question: 'Select the specific type of other specified spondylopathies:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M48_8X1
+  - text: cervical region
+    code: cervical_region
+    next: t_M48_8X2
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M48_8X3
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M48_8X4
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M48_8X5
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M48_8X6
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M48_8X7
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M48_8X8
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M48_8X9
+- id: t_M48_00
+  type: terminal
+  code: M48.00
+  description: Spinal stenosis, site unspecified
+- id: t_M48_01
+  type: terminal
+  code: M48.01
+  description: Spinal stenosis, occipito-atlanto-axial region
+- id: t_M48_02
+  type: terminal
+  code: M48.02
+  description: Spinal stenosis, cervical region
+- id: t_M48_03
+  type: terminal
+  code: M48.03
+  description: Spinal stenosis, cervicothoracic region
+- id: t_M48_04
+  type: terminal
+  code: M48.04
+  description: Spinal stenosis, thoracic region
+- id: t_M48_05
+  type: terminal
+  code: M48.05
+  description: Spinal stenosis, thoracolumbar region
+- id: t_M48_061
+  type: terminal
+  code: M48.061
+  description: Spinal stenosis, lumbar region without neurogenic claudication
+- id: t_M48_062
+  type: terminal
+  code: M48.062
+  description: Spinal stenosis, lumbar region with neurogenic claudication
+- id: t_M48_07
+  type: terminal
+  code: M48.07
+  description: Spinal stenosis, lumbosacral region
+- id: t_M48_08
+  type: terminal
+  code: M48.08
+  description: Spinal stenosis, sacral and sacrococcygeal region
+- id: t_M48_10
+  type: terminal
+  code: M48.10
+  description: Ankylosing hyperostosis [Forestier], site unspecified
+- id: t_M48_11
+  type: terminal
+  code: M48.11
+  description: Ankylosing hyperostosis [Forestier], occipito-atlanto-axial region
+- id: t_M48_12
+  type: terminal
+  code: M48.12
+  description: Ankylosing hyperostosis [Forestier], cervical region
+- id: t_M48_13
+  type: terminal
+  code: M48.13
+  description: Ankylosing hyperostosis [Forestier], cervicothoracic region
+- id: t_M48_14
+  type: terminal
+  code: M48.14
+  description: Ankylosing hyperostosis [Forestier], thoracic region
+- id: t_M48_15
+  type: terminal
+  code: M48.15
+  description: Ankylosing hyperostosis [Forestier], thoracolumbar region
+- id: t_M48_16
+  type: terminal
+  code: M48.16
+  description: Ankylosing hyperostosis [Forestier], lumbar region
+- id: t_M48_17
+  type: terminal
+  code: M48.17
+  description: Ankylosing hyperostosis [Forestier], lumbosacral region
+- id: t_M48_18
+  type: terminal
+  code: M48.18
+  description: Ankylosing hyperostosis [Forestier], sacral and sacrococcygeal region
+- id: t_M48_19
+  type: terminal
+  code: M48.19
+  description: Ankylosing hyperostosis [Forestier], multiple sites in spine
+- id: t_M48_20
+  type: terminal
+  code: M48.20
+  description: Kissing spine, site unspecified
+- id: t_M48_21
+  type: terminal
+  code: M48.21
+  description: Kissing spine, occipito-atlanto-axial region
+- id: t_M48_22
+  type: terminal
+  code: M48.22
+  description: Kissing spine, cervical region
+- id: t_M48_23
+  type: terminal
+  code: M48.23
+  description: Kissing spine, cervicothoracic region
+- id: t_M48_24
+  type: terminal
+  code: M48.24
+  description: Kissing spine, thoracic region
+- id: t_M48_25
+  type: terminal
+  code: M48.25
+  description: Kissing spine, thoracolumbar region
+- id: t_M48_26
+  type: terminal
+  code: M48.26
+  description: Kissing spine, lumbar region
+- id: t_M48_27
+  type: terminal
+  code: M48.27
+  description: Kissing spine, lumbosacral region
+- id: t_M48_30
+  type: terminal
+  code: M48.30
+  description: Traumatic spondylopathy, site unspecified
+- id: t_M48_31
+  type: terminal
+  code: M48.31
+  description: Traumatic spondylopathy, occipito-atlanto-axial region
+- id: t_M48_32
+  type: terminal
+  code: M48.32
+  description: Traumatic spondylopathy, cervical region
+- id: t_M48_33
+  type: terminal
+  code: M48.33
+  description: Traumatic spondylopathy, cervicothoracic region
+- id: t_M48_34
+  type: terminal
+  code: M48.34
+  description: Traumatic spondylopathy, thoracic region
+- id: t_M48_35
+  type: terminal
+  code: M48.35
+  description: Traumatic spondylopathy, thoracolumbar region
+- id: t_M48_36
+  type: terminal
+  code: M48.36
+  description: Traumatic spondylopathy, lumbar region
+- id: t_M48_37
+  type: terminal
+  code: M48.37
+  description: Traumatic spondylopathy, lumbosacral region
+- id: t_M48_38
+  type: terminal
+  code: M48.38
+  description: Traumatic spondylopathy, sacral and sacrococcygeal region
+- id: t_M48_40XA
+  type: terminal
+  code: M48.40XA
+  description: Fatigue fracture of vertebra, site unspecified, initial encounter for fracture
+- id: t_M48_40XD
+  type: terminal
+  code: M48.40XD
+  description: Fatigue fracture of vertebra, site unspecified, subsequent encounter for fracture with routine healing
+- id: t_M48_40XG
+  type: terminal
+  code: M48.40XG
+  description: Fatigue fracture of vertebra, site unspecified, subsequent encounter for fracture with delayed healing
+- id: t_M48_40XS
+  type: terminal
+  code: M48.40XS
+  description: Fatigue fracture of vertebra, site unspecified, sequela of fracture
+- id: t_M48_41XA
+  type: terminal
+  code: M48.41XA
+  description: Fatigue fracture of vertebra, occipito-atlanto-axial region, initial encounter for fracture
+- id: t_M48_41XD
+  type: terminal
+  code: M48.41XD
+  description: Fatigue fracture of vertebra, occipito-atlanto-axial region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_41XG
+  type: terminal
+  code: M48.41XG
+  description: Fatigue fracture of vertebra, occipito-atlanto-axial region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_41XS
+  type: terminal
+  code: M48.41XS
+  description: Fatigue fracture of vertebra, occipito-atlanto-axial region, sequela of fracture
+- id: t_M48_42XA
+  type: terminal
+  code: M48.42XA
+  description: Fatigue fracture of vertebra, cervical region, initial encounter for fracture
+- id: t_M48_42XD
+  type: terminal
+  code: M48.42XD
+  description: Fatigue fracture of vertebra, cervical region, subsequent encounter for fracture with routine healing
+- id: t_M48_42XG
+  type: terminal
+  code: M48.42XG
+  description: Fatigue fracture of vertebra, cervical region, subsequent encounter for fracture with delayed healing
+- id: t_M48_42XS
+  type: terminal
+  code: M48.42XS
+  description: Fatigue fracture of vertebra, cervical region, sequela of fracture
+- id: t_M48_43XA
+  type: terminal
+  code: M48.43XA
+  description: Fatigue fracture of vertebra, cervicothoracic region, initial encounter for fracture
+- id: t_M48_43XD
+  type: terminal
+  code: M48.43XD
+  description: Fatigue fracture of vertebra, cervicothoracic region, subsequent encounter for fracture with routine healing
+- id: t_M48_43XG
+  type: terminal
+  code: M48.43XG
+  description: Fatigue fracture of vertebra, cervicothoracic region, subsequent encounter for fracture with delayed healing
+- id: t_M48_43XS
+  type: terminal
+  code: M48.43XS
+  description: Fatigue fracture of vertebra, cervicothoracic region, sequela of fracture
+- id: t_M48_44XA
+  type: terminal
+  code: M48.44XA
+  description: Fatigue fracture of vertebra, thoracic region, initial encounter for fracture
+- id: t_M48_44XD
+  type: terminal
+  code: M48.44XD
+  description: Fatigue fracture of vertebra, thoracic region, subsequent encounter for fracture with routine healing
+- id: t_M48_44XG
+  type: terminal
+  code: M48.44XG
+  description: Fatigue fracture of vertebra, thoracic region, subsequent encounter for fracture with delayed healing
+- id: t_M48_44XS
+  type: terminal
+  code: M48.44XS
+  description: Fatigue fracture of vertebra, thoracic region, sequela of fracture
+- id: t_M48_45XA
+  type: terminal
+  code: M48.45XA
+  description: Fatigue fracture of vertebra, thoracolumbar region, initial encounter for fracture
+- id: t_M48_45XD
+  type: terminal
+  code: M48.45XD
+  description: Fatigue fracture of vertebra, thoracolumbar region, subsequent encounter for fracture with routine healing
+- id: t_M48_45XG
+  type: terminal
+  code: M48.45XG
+  description: Fatigue fracture of vertebra, thoracolumbar region, subsequent encounter for fracture with delayed healing
+- id: t_M48_45XS
+  type: terminal
+  code: M48.45XS
+  description: Fatigue fracture of vertebra, thoracolumbar region, sequela of fracture
+- id: t_M48_46XA
+  type: terminal
+  code: M48.46XA
+  description: Fatigue fracture of vertebra, lumbar region, initial encounter for fracture
+- id: t_M48_46XD
+  type: terminal
+  code: M48.46XD
+  description: Fatigue fracture of vertebra, lumbar region, subsequent encounter for fracture with routine healing
+- id: t_M48_46XG
+  type: terminal
+  code: M48.46XG
+  description: Fatigue fracture of vertebra, lumbar region, subsequent encounter for fracture with delayed healing
+- id: t_M48_46XS
+  type: terminal
+  code: M48.46XS
+  description: Fatigue fracture of vertebra, lumbar region, sequela of fracture
+- id: t_M48_47XA
+  type: terminal
+  code: M48.47XA
+  description: Fatigue fracture of vertebra, lumbosacral region, initial encounter for fracture
+- id: t_M48_47XD
+  type: terminal
+  code: M48.47XD
+  description: Fatigue fracture of vertebra, lumbosacral region, subsequent encounter for fracture with routine healing
+- id: t_M48_47XG
+  type: terminal
+  code: M48.47XG
+  description: Fatigue fracture of vertebra, lumbosacral region, subsequent encounter for fracture with delayed healing
+- id: t_M48_47XS
+  type: terminal
+  code: M48.47XS
+  description: Fatigue fracture of vertebra, lumbosacral region, sequela of fracture
+- id: t_M48_48XA
+  type: terminal
+  code: M48.48XA
+  description: Fatigue fracture of vertebra, sacral and sacrococcygeal region, initial encounter for fracture
+- id: t_M48_48XD
+  type: terminal
+  code: M48.48XD
+  description: Fatigue fracture of vertebra, sacral and sacrococcygeal region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_48XG
+  type: terminal
+  code: M48.48XG
+  description: Fatigue fracture of vertebra, sacral and sacrococcygeal region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_48XS
+  type: terminal
+  code: M48.48XS
+  description: Fatigue fracture of vertebra, sacral and sacrococcygeal region, sequela of fracture
+- id: t_M48_50XA
+  type: terminal
+  code: M48.50XA
+  description: Collapsed vertebra, not elsewhere classified, site unspecified, initial encounter for fracture
+- id: t_M48_50XD
+  type: terminal
+  code: M48.50XD
+  description: Collapsed vertebra, not elsewhere classified, site unspecified, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_50XG
+  type: terminal
+  code: M48.50XG
+  description: Collapsed vertebra, not elsewhere classified, site unspecified, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_50XS
+  type: terminal
+  code: M48.50XS
+  description: Collapsed vertebra, not elsewhere classified, site unspecified, sequela of fracture
+- id: t_M48_51XA
+  type: terminal
+  code: M48.51XA
+  description: Collapsed vertebra, not elsewhere classified, occipito-atlanto-axial region, initial encounter for fracture
+- id: t_M48_51XD
+  type: terminal
+  code: M48.51XD
+  description: Collapsed vertebra, not elsewhere classified, occipito-atlanto-axial region, subsequent encounter for fracture
+    with routine healing
+- id: t_M48_51XG
+  type: terminal
+  code: M48.51XG
+  description: Collapsed vertebra, not elsewhere classified, occipito-atlanto-axial region, subsequent encounter for fracture
+    with delayed healing
+- id: t_M48_51XS
+  type: terminal
+  code: M48.51XS
+  description: Collapsed vertebra, not elsewhere classified, occipito-atlanto-axial region, sequela of fracture
+- id: t_M48_52XA
+  type: terminal
+  code: M48.52XA
+  description: Collapsed vertebra, not elsewhere classified, cervical region, initial encounter for fracture
+- id: t_M48_52XD
+  type: terminal
+  code: M48.52XD
+  description: Collapsed vertebra, not elsewhere classified, cervical region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_52XG
+  type: terminal
+  code: M48.52XG
+  description: Collapsed vertebra, not elsewhere classified, cervical region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_52XS
+  type: terminal
+  code: M48.52XS
+  description: Collapsed vertebra, not elsewhere classified, cervical region, sequela of fracture
+- id: t_M48_53XA
+  type: terminal
+  code: M48.53XA
+  description: Collapsed vertebra, not elsewhere classified, cervicothoracic region, initial encounter for fracture
+- id: t_M48_53XD
+  type: terminal
+  code: M48.53XD
+  description: Collapsed vertebra, not elsewhere classified, cervicothoracic region, subsequent encounter for fracture with
+    routine healing
+- id: t_M48_53XG
+  type: terminal
+  code: M48.53XG
+  description: Collapsed vertebra, not elsewhere classified, cervicothoracic region, subsequent encounter for fracture with
+    delayed healing
+- id: t_M48_53XS
+  type: terminal
+  code: M48.53XS
+  description: Collapsed vertebra, not elsewhere classified, cervicothoracic region, sequela of fracture
+- id: t_M48_54XA
+  type: terminal
+  code: M48.54XA
+  description: Collapsed vertebra, not elsewhere classified, thoracic region, initial encounter for fracture
+- id: t_M48_54XD
+  type: terminal
+  code: M48.54XD
+  description: Collapsed vertebra, not elsewhere classified, thoracic region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_54XG
+  type: terminal
+  code: M48.54XG
+  description: Collapsed vertebra, not elsewhere classified, thoracic region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_54XS
+  type: terminal
+  code: M48.54XS
+  description: Collapsed vertebra, not elsewhere classified, thoracic region, sequela of fracture
+- id: t_M48_55XA
+  type: terminal
+  code: M48.55XA
+  description: Collapsed vertebra, not elsewhere classified, thoracolumbar region, initial encounter for fracture
+- id: t_M48_55XD
+  type: terminal
+  code: M48.55XD
+  description: Collapsed vertebra, not elsewhere classified, thoracolumbar region, subsequent encounter for fracture with
+    routine healing
+- id: t_M48_55XG
+  type: terminal
+  code: M48.55XG
+  description: Collapsed vertebra, not elsewhere classified, thoracolumbar region, subsequent encounter for fracture with
+    delayed healing
+- id: t_M48_55XS
+  type: terminal
+  code: M48.55XS
+  description: Collapsed vertebra, not elsewhere classified, thoracolumbar region, sequela of fracture
+- id: t_M48_56XA
+  type: terminal
+  code: M48.56XA
+  description: Collapsed vertebra, not elsewhere classified, lumbar region, initial encounter for fracture
+- id: t_M48_56XD
+  type: terminal
+  code: M48.56XD
+  description: Collapsed vertebra, not elsewhere classified, lumbar region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_56XG
+  type: terminal
+  code: M48.56XG
+  description: Collapsed vertebra, not elsewhere classified, lumbar region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_56XS
+  type: terminal
+  code: M48.56XS
+  description: Collapsed vertebra, not elsewhere classified, lumbar region, sequela of fracture
+- id: t_M48_57XA
+  type: terminal
+  code: M48.57XA
+  description: Collapsed vertebra, not elsewhere classified, lumbosacral region, initial encounter for fracture
+- id: t_M48_57XD
+  type: terminal
+  code: M48.57XD
+  description: Collapsed vertebra, not elsewhere classified, lumbosacral region, subsequent encounter for fracture with routine
+    healing
+- id: t_M48_57XG
+  type: terminal
+  code: M48.57XG
+  description: Collapsed vertebra, not elsewhere classified, lumbosacral region, subsequent encounter for fracture with delayed
+    healing
+- id: t_M48_57XS
+  type: terminal
+  code: M48.57XS
+  description: Collapsed vertebra, not elsewhere classified, lumbosacral region, sequela of fracture
+- id: t_M48_58XA
+  type: terminal
+  code: M48.58XA
+  description: Collapsed vertebra, not elsewhere classified, sacral and sacrococcygeal region, initial encounter for fracture
+- id: t_M48_58XD
+  type: terminal
+  code: M48.58XD
+  description: Collapsed vertebra, not elsewhere classified, sacral and sacrococcygeal region, subsequent encounter for fracture
+    with routine healing
+- id: t_M48_58XG
+  type: terminal
+  code: M48.58XG
+  description: Collapsed vertebra, not elsewhere classified, sacral and sacrococcygeal region, subsequent encounter for fracture
+    with delayed healing
+- id: t_M48_58XS
+  type: terminal
+  code: M48.58XS
+  description: Collapsed vertebra, not elsewhere classified, sacral and sacrococcygeal region, sequela of fracture
+- id: t_M48_8X1
+  type: terminal
+  code: M48.8X1
+  description: Other specified spondylopathies, occipito-atlanto-axial region
+- id: t_M48_8X2
+  type: terminal
+  code: M48.8X2
+  description: Other specified spondylopathies, cervical region
+- id: t_M48_8X3
+  type: terminal
+  code: M48.8X3
+  description: Other specified spondylopathies, cervicothoracic region
+- id: t_M48_8X4
+  type: terminal
+  code: M48.8X4
+  description: Other specified spondylopathies, thoracic region
+- id: t_M48_8X5
+  type: terminal
+  code: M48.8X5
+  description: Other specified spondylopathies, thoracolumbar region
+- id: t_M48_8X6
+  type: terminal
+  code: M48.8X6
+  description: Other specified spondylopathies, lumbar region
+- id: t_M48_8X7
+  type: terminal
+  code: M48.8X7
+  description: Other specified spondylopathies, lumbosacral region
+- id: t_M48_8X8
+  type: terminal
+  code: M48.8X8
+  description: Other specified spondylopathies, sacral and sacrococcygeal region
+- id: t_M48_8X9
+  type: terminal
+  code: M48.8X9
+  description: Other specified spondylopathies, site unspecified
+- id: t_M48_9
+  type: terminal
+  code: M48.9
+  description: Spondylopathy, unspecified

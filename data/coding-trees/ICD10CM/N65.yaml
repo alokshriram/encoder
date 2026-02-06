@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N65
+  title: Deformity and disproportion of reconstructed breast
+  description: Guided coding for deformity and disproportion of reconstructed breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N65
+nodes:
+- id: q_N65
+  type: question
+  question: 'Select the specific type of deformity and disproportion of reconstructed breast:'
+  answers:
+  - text: of reconstructed breast
+    code: of_reconstructed_breast
+    next: t_N65_0
+  - text: Disproportion of reconstructed breast
+    code: disproportion_of_reconstructed
+    next: t_N65_1
+- id: t_N65_0
+  type: terminal
+  code: N65.0
+  description: Deformity of reconstructed breast
+- id: t_N65_1
+  type: terminal
+  code: N65.1
+  description: Disproportion of reconstructed breast

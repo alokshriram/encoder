@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E16
+  title: Other disorders of pancreatic internal secretion
+  description: Guided coding for other disorders of pancreatic internal secretion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E16
+nodes:
+- id: q_E16
+  type: question
+  question: 'Select the specific type of other disorders of pancreatic internal secretion:'
+  answers:
+  - text: Drug-induced hypoglycemia without coma
+    code: drug_induced_hypoglycemia_with
+    next: t_E16_0
+  - text: hypoglycemia
+    code: hypoglycemia
+    next: t_E16_1
+  - text: Hypoglycemia, unspecified
+    code: hypoglycemia_unspecified
+    next: t_E16_2
+  - text: Increased secretion of glucagon
+    code: increased_secretion_of_glucago
+    next: t_E16_3
+  - text: Increased secretion of gastrin
+    code: increased_secretion_of_gastrin
+    next: t_E16_4
+  - text: specified disorders of pancreatic internal secretion
+    code: specified_disorders_of_pancrea
+    next: t_E16_8
+  - text: Disorder of pancreatic internal secretion, unspecified
+    code: disorder_of_pancreatic_interna
+    next: t_E16_9
+  - text: Hypoglycemia level
+    code: hypoglycemia_level
+    next: q_E16_A
+- id: q_E16_A
+  type: question
+  question: 'Select the specific type of hypoglycemia level:'
+  answers:
+  - text: '1'
+    code: '1'
+    next: t_E16_A1
+  - text: '2'
+    code: '2'
+    next: t_E16_A2
+  - text: '3'
+    code: '3'
+    next: t_E16_A3
+- id: t_E16_0
+  type: terminal
+  code: E16.0
+  description: Drug-induced hypoglycemia without coma
+- id: t_E16_1
+  type: terminal
+  code: E16.1
+  description: Other hypoglycemia
+- id: t_E16_2
+  type: terminal
+  code: E16.2
+  description: Hypoglycemia, unspecified
+- id: t_E16_3
+  type: terminal
+  code: E16.3
+  description: Increased secretion of glucagon
+- id: t_E16_4
+  type: terminal
+  code: E16.4
+  description: Increased secretion of gastrin
+- id: t_E16_8
+  type: terminal
+  code: E16.8
+  description: Other specified disorders of pancreatic internal secretion
+- id: t_E16_9
+  type: terminal
+  code: E16.9
+  description: Disorder of pancreatic internal secretion, unspecified
+- id: t_E16_A1
+  type: terminal
+  code: E16.A1
+  description: Hypoglycemia level 1
+- id: t_E16_A2
+  type: terminal
+  code: E16.A2
+  description: Hypoglycemia level 2
+- id: t_E16_A3
+  type: terminal
+  code: E16.A3
+  description: Hypoglycemia level 3

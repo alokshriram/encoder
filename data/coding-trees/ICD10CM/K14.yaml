@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K14
+  title: Diseases of tongue
+  description: Guided coding for diseases of tongue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K14
+nodes:
+- id: q_K14
+  type: question
+  question: 'Select the specific type of diseases of tongue:'
+  answers:
+  - text: Glossitis
+    code: glossitis
+    next: t_K14_0
+  - text: Geographic tongue
+    code: geographic_tongue
+    next: t_K14_1
+  - text: Median rhomboid glossitis
+    code: median_rhomboid_glossitis
+    next: t_K14_2
+  - text: Hypertrophy of tongue papillae
+    code: hypertrophy_of_tongue_papillae
+    next: t_K14_3
+  - text: Atrophy of tongue papillae
+    code: atrophy_of_tongue_papillae
+    next: t_K14_4
+  - text: Plicated tongue
+    code: plicated_tongue
+    next: t_K14_5
+  - text: Glossodynia
+    code: glossodynia
+    next: t_K14_6
+  - text: Other diseases of tongue
+    code: other_diseases_of_tongue
+    next: t_K14_8
+  - text: Disease of tongue, unspecified
+    code: disease_of_tongue_unspecified
+    next: t_K14_9
+- id: t_K14_0
+  type: terminal
+  code: K14.0
+  description: Glossitis
+- id: t_K14_1
+  type: terminal
+  code: K14.1
+  description: Geographic tongue
+- id: t_K14_2
+  type: terminal
+  code: K14.2
+  description: Median rhomboid glossitis
+- id: t_K14_3
+  type: terminal
+  code: K14.3
+  description: Hypertrophy of tongue papillae
+- id: t_K14_4
+  type: terminal
+  code: K14.4
+  description: Atrophy of tongue papillae
+- id: t_K14_5
+  type: terminal
+  code: K14.5
+  description: Plicated tongue
+- id: t_K14_6
+  type: terminal
+  code: K14.6
+  description: Glossodynia
+- id: t_K14_8
+  type: terminal
+  code: K14.8
+  description: Other diseases of tongue
+- id: t_K14_9
+  type: terminal
+  code: K14.9
+  description: Disease of tongue, unspecified

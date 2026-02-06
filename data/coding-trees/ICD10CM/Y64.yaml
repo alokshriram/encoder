@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y64
+  title: Contaminated medical or biological substances
+  description: Guided coding for contaminated medical or biological substances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y64
+nodes:
+- id: q_Y64
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: substance, transfused or infused
+    code: substance_transfused_or_infuse
+    next: t_Y64_0
+  - text: substance, injected or used for immunization
+    code: substance_injected_or_used_for
+    next: t_Y64_1
+  - text: substance administered by other means
+    code: substance_administered_by_othe
+    next: t_Y64_8
+  - text: substance administered by unspecified means
+    code: substance_administered_by_unsp
+    next: t_Y64_9
+- id: t_Y64_0
+  type: terminal
+  code: Y64.0
+  description: Contaminated medical or biological substance, transfused or infused
+- id: t_Y64_1
+  type: terminal
+  code: Y64.1
+  description: Contaminated medical or biological substance, injected or used for immunization
+- id: t_Y64_8
+  type: terminal
+  code: Y64.8
+  description: Contaminated medical or biological substance administered by other means
+- id: t_Y64_9
+  type: terminal
+  code: Y64.9
+  description: Contaminated medical or biological substance administered by unspecified means

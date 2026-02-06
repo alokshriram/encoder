@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W10
+  title: Fall on and from stairs and steps
+  description: Guided coding for fall on and from stairs and steps
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W10
+nodes:
+- id: q_W10
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (on)(from) escalator
+    code: on_from_escalator
+    next: q_W10_0
+  - text: (on)(from) sidewalk curb
+    code: on_from_sidewalk_curb
+    next: q_W10_1
+  - text: (on)(from) incline
+    code: on_from_incline
+    next: q_W10_2
+  - text: (on) (from) other stairs and steps
+    code: on_from_other_stairs_and_steps
+    next: q_W10_8
+  - text: (on) (from) unspecified stairs and steps
+    code: on_from_unspecified_stairs_and
+    next: q_W10_9
+- id: q_W10_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W10_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W10_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W10_0XXS
+- id: q_W10_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W10_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W10_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W10_1XXS
+- id: q_W10_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W10_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W10_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W10_2XXS
+- id: q_W10_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W10_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W10_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W10_8XXS
+- id: q_W10_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W10_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W10_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W10_9XXS
+- id: t_W10_0XXA
+  type: terminal
+  code: W10.0XXA
+  description: Fall (on)(from) escalator, initial encounter
+- id: t_W10_0XXD
+  type: terminal
+  code: W10.0XXD
+  description: Fall (on)(from) escalator, subsequent encounter
+- id: t_W10_0XXS
+  type: terminal
+  code: W10.0XXS
+  description: Fall (on)(from) escalator, sequela
+- id: t_W10_1XXA
+  type: terminal
+  code: W10.1XXA
+  description: Fall (on)(from) sidewalk curb, initial encounter
+- id: t_W10_1XXD
+  type: terminal
+  code: W10.1XXD
+  description: Fall (on)(from) sidewalk curb, subsequent encounter
+- id: t_W10_1XXS
+  type: terminal
+  code: W10.1XXS
+  description: Fall (on)(from) sidewalk curb, sequela
+- id: t_W10_2XXA
+  type: terminal
+  code: W10.2XXA
+  description: Fall (on)(from) incline, initial encounter
+- id: t_W10_2XXD
+  type: terminal
+  code: W10.2XXD
+  description: Fall (on)(from) incline, subsequent encounter
+- id: t_W10_2XXS
+  type: terminal
+  code: W10.2XXS
+  description: Fall (on)(from) incline, sequela
+- id: t_W10_8XXA
+  type: terminal
+  code: W10.8XXA
+  description: Fall (on) (from) other stairs and steps, initial encounter
+- id: t_W10_8XXD
+  type: terminal
+  code: W10.8XXD
+  description: Fall (on) (from) other stairs and steps, subsequent encounter
+- id: t_W10_8XXS
+  type: terminal
+  code: W10.8XXS
+  description: Fall (on) (from) other stairs and steps, sequela
+- id: t_W10_9XXA
+  type: terminal
+  code: W10.9XXA
+  description: Fall (on) (from) unspecified stairs and steps, initial encounter
+- id: t_W10_9XXD
+  type: terminal
+  code: W10.9XXD
+  description: Fall (on) (from) unspecified stairs and steps, subsequent encounter
+- id: t_W10_9XXS
+  type: terminal
+  code: W10.9XXS
+  description: Fall (on) (from) unspecified stairs and steps, sequela

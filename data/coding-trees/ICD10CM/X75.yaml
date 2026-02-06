@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X75
+  title: Intentional self-harm by explosive material
+  description: Guided coding for intentional self-harm by explosive material
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X75
+nodes:
+- id: q_X75
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X75_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X75_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X75_XXXS
+- id: t_X75_XXXA
+  type: terminal
+  code: X75.XXXA
+  description: Intentional self-harm by explosive material, initial encounter
+- id: t_X75_XXXD
+  type: terminal
+  code: X75.XXXD
+  description: Intentional self-harm by explosive material, subsequent encounter
+- id: t_X75_XXXS
+  type: terminal
+  code: X75.XXXS
+  description: Intentional self-harm by explosive material, sequela

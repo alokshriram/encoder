@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C46
+  title: Kaposi's sarcoma
+  description: Guided coding for kaposi's sarcoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C46
+nodes:
+- id: q_C46
+  type: question
+  question: 'Select the specific type of kaposi''s sarcoma:'
+  answers:
+  - text: of skin
+    code: of_skin
+    next: t_C46_0
+  - text: of soft tissue
+    code: of_soft_tissue
+    next: t_C46_1
+  - text: of palate
+    code: of_palate
+    next: t_C46_2
+  - text: of lymph nodes
+    code: of_lymph_nodes
+    next: t_C46_3
+  - text: of gastrointestinal sites
+    code: of_gastrointestinal_sites
+    next: t_C46_4
+  - text: of lung
+    code: of_lung
+    next: q_C46_5
+  - text: of other sites
+    code: of_other_sites
+    next: t_C46_7
+  - text: unspecified
+    code: unspecified
+    next: t_C46_9
+- id: q_C46_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lung
+    code: unspecified_lung
+    next: t_C46_50
+  - text: right lung
+    code: right_lung
+    next: t_C46_51
+  - text: left lung
+    code: left_lung
+    next: t_C46_52
+- id: t_C46_0
+  type: terminal
+  code: C46.0
+  description: Kaposi's sarcoma of skin
+- id: t_C46_1
+  type: terminal
+  code: C46.1
+  description: Kaposi's sarcoma of soft tissue
+- id: t_C46_2
+  type: terminal
+  code: C46.2
+  description: Kaposi's sarcoma of palate
+- id: t_C46_3
+  type: terminal
+  code: C46.3
+  description: Kaposi's sarcoma of lymph nodes
+- id: t_C46_4
+  type: terminal
+  code: C46.4
+  description: Kaposi's sarcoma of gastrointestinal sites
+- id: t_C46_50
+  type: terminal
+  code: C46.50
+  description: Kaposi's sarcoma of unspecified lung
+- id: t_C46_51
+  type: terminal
+  code: C46.51
+  description: Kaposi's sarcoma of right lung
+- id: t_C46_52
+  type: terminal
+  code: C46.52
+  description: Kaposi's sarcoma of left lung
+- id: t_C46_7
+  type: terminal
+  code: C46.7
+  description: Kaposi's sarcoma of other sites
+- id: t_C46_9
+  type: terminal
+  code: C46.9
+  description: Kaposi's sarcoma, unspecified

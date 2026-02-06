@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M22
+  title: Disorder of patella
+  description: Guided coding for disorder of patella
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M22
+nodes:
+- id: q_M22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Recurrent dislocation of patella
+    code: recurrent_dislocation_of_patel
+    next: q_M22_0
+  - text: Recurrent subluxation of patella
+    code: recurrent_subluxation_of_patel
+    next: q_M22_1
+  - text: Patellofemoral disorders
+    code: patellofemoral_disorders
+    next: q_M22_2X
+  - text: Other derangements of patella
+    code: other_derangements_of_patella
+    next: q_M22_3X
+  - text: Chondromalacia patellae
+    code: chondromalacia_patellae
+    next: q_M22_4
+  - text: Other disorders of patella
+    code: other_disorders_of_patella
+    next: q_M22_8X
+  - text: Unspecified disorder of patella
+    code: unspecified_disorder_of_patell
+    next: q_M22_9
+- id: q_M22_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_00
+  - text: right knee
+    code: right_knee
+    next: t_M22_01
+  - text: left knee
+    code: left_knee
+    next: t_M22_02
+- id: q_M22_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_10
+  - text: right knee
+    code: right_knee
+    next: t_M22_11
+  - text: left knee
+    code: left_knee
+    next: t_M22_12
+- id: q_M22_2X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M22_2X1
+  - text: left knee
+    code: left_knee
+    next: t_M22_2X2
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_2X9
+- id: q_M22_3X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M22_3X1
+  - text: left knee
+    code: left_knee
+    next: t_M22_3X2
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_3X9
+- id: q_M22_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_40
+  - text: right knee
+    code: right_knee
+    next: t_M22_41
+  - text: left knee
+    code: left_knee
+    next: t_M22_42
+- id: q_M22_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M22_8X1
+  - text: left knee
+    code: left_knee
+    next: t_M22_8X2
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_8X9
+- id: q_M22_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M22_90
+  - text: right knee
+    code: right_knee
+    next: t_M22_91
+  - text: left knee
+    code: left_knee
+    next: t_M22_92
+- id: t_M22_00
+  type: terminal
+  code: M22.00
+  description: Recurrent dislocation of patella, unspecified knee
+- id: t_M22_01
+  type: terminal
+  code: M22.01
+  description: Recurrent dislocation of patella, right knee
+- id: t_M22_02
+  type: terminal
+  code: M22.02
+  description: Recurrent dislocation of patella, left knee
+- id: t_M22_10
+  type: terminal
+  code: M22.10
+  description: Recurrent subluxation of patella, unspecified knee
+- id: t_M22_11
+  type: terminal
+  code: M22.11
+  description: Recurrent subluxation of patella, right knee
+- id: t_M22_12
+  type: terminal
+  code: M22.12
+  description: Recurrent subluxation of patella, left knee
+- id: t_M22_2X1
+  type: terminal
+  code: M22.2X1
+  description: Patellofemoral disorders, right knee
+- id: t_M22_2X2
+  type: terminal
+  code: M22.2X2
+  description: Patellofemoral disorders, left knee
+- id: t_M22_2X9
+  type: terminal
+  code: M22.2X9
+  description: Patellofemoral disorders, unspecified knee
+- id: t_M22_3X1
+  type: terminal
+  code: M22.3X1
+  description: Other derangements of patella, right knee
+- id: t_M22_3X2
+  type: terminal
+  code: M22.3X2
+  description: Other derangements of patella, left knee
+- id: t_M22_3X9
+  type: terminal
+  code: M22.3X9
+  description: Other derangements of patella, unspecified knee
+- id: t_M22_40
+  type: terminal
+  code: M22.40
+  description: Chondromalacia patellae, unspecified knee
+- id: t_M22_41
+  type: terminal
+  code: M22.41
+  description: Chondromalacia patellae, right knee
+- id: t_M22_42
+  type: terminal
+  code: M22.42
+  description: Chondromalacia patellae, left knee
+- id: t_M22_8X1
+  type: terminal
+  code: M22.8X1
+  description: Other disorders of patella, right knee
+- id: t_M22_8X2
+  type: terminal
+  code: M22.8X2
+  description: Other disorders of patella, left knee
+- id: t_M22_8X9
+  type: terminal
+  code: M22.8X9
+  description: Other disorders of patella, unspecified knee
+- id: t_M22_90
+  type: terminal
+  code: M22.90
+  description: Unspecified disorder of patella, unspecified knee
+- id: t_M22_91
+  type: terminal
+  code: M22.91
+  description: Unspecified disorder of patella, right knee
+- id: t_M22_92
+  type: terminal
+  code: M22.92
+  description: Unspecified disorder of patella, left knee

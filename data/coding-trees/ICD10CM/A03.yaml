@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A03
+  title: Shigellosis
+  description: Guided coding for shigellosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A03
+nodes:
+- id: q_A03
+  type: question
+  question: 'Select the specific type of shigellosis:'
+  answers:
+  - text: due to Shigella dysenteriae
+    code: due_to_shigella_dysenteriae
+    next: t_A03_0
+  - text: due to Shigella flexneri
+    code: due_to_shigella_flexneri
+    next: t_A03_1
+  - text: due to Shigella boydii
+    code: due_to_shigella_boydii
+    next: t_A03_2
+  - text: due to Shigella sonnei
+    code: due_to_shigella_sonnei
+    next: t_A03_3
+  - text: Other shigellosis
+    code: other_shigellosis
+    next: t_A03_8
+  - text: unspecified
+    code: unspecified
+    next: t_A03_9
+- id: t_A03_0
+  type: terminal
+  code: A03.0
+  description: Shigellosis due to Shigella dysenteriae
+- id: t_A03_1
+  type: terminal
+  code: A03.1
+  description: Shigellosis due to Shigella flexneri
+- id: t_A03_2
+  type: terminal
+  code: A03.2
+  description: Shigellosis due to Shigella boydii
+- id: t_A03_3
+  type: terminal
+  code: A03.3
+  description: Shigellosis due to Shigella sonnei
+- id: t_A03_8
+  type: terminal
+  code: A03.8
+  description: Other shigellosis
+- id: t_A03_9
+  type: terminal
+  code: A03.9
+  description: Shigellosis, unspecified

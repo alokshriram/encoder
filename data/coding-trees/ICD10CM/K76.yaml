@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K76
+  title: Other diseases of liver
+  description: Guided coding for other diseases of liver
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K76
+nodes:
+- id: q_K76
+  type: question
+  question: 'Select the specific type of other diseases of liver:'
+  answers:
+  - text: Fatty (change of) liver, not elsewhere classified
+    code: fatty_change_of_liver_not_else
+    next: t_K76_0
+  - text: Chronic passive congestion of liver
+    code: chronic_passive_congestion_of_
+    next: t_K76_1
+  - text: Central hemorrhagic necrosis of liver
+    code: central_hemorrhagic_necrosis_o
+    next: t_K76_2
+  - text: Infarction of liver
+    code: infarction_of_liver
+    next: t_K76_3
+  - text: Peliosis hepatis
+    code: peliosis_hepatis
+    next: t_K76_4
+  - text: Hepatic veno-occlusive disease
+    code: hepatic_veno_occlusive_disease
+    next: t_K76_5
+  - text: Portal hypertension
+    code: portal_hypertension
+    next: t_K76_6
+  - text: Hepatorenal syndrome
+    code: hepatorenal_syndrome
+    next: t_K76_7
+  - text: specified diseases of liver
+    code: specified_diseases_of_liver
+    next: q_K76_8
+  - text: Liver disease, unspecified
+    code: liver_disease_unspecified
+    next: t_K76_9
+- id: q_K76_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hepatopulmonary syndrome
+    code: hepatopulmonary_syndrome
+    next: t_K76_81
+  - text: Hepatic encephalopathy
+    code: hepatic_encephalopathy
+    next: t_K76_82
+  - text: Other specified diseases of liver
+    code: other_specified_diseases_of_li
+    next: t_K76_89
+- id: t_K76_0
+  type: terminal
+  code: K76.0
+  description: Fatty (change of) liver, not elsewhere classified
+- id: t_K76_1
+  type: terminal
+  code: K76.1
+  description: Chronic passive congestion of liver
+- id: t_K76_2
+  type: terminal
+  code: K76.2
+  description: Central hemorrhagic necrosis of liver
+- id: t_K76_3
+  type: terminal
+  code: K76.3
+  description: Infarction of liver
+- id: t_K76_4
+  type: terminal
+  code: K76.4
+  description: Peliosis hepatis
+- id: t_K76_5
+  type: terminal
+  code: K76.5
+  description: Hepatic veno-occlusive disease
+- id: t_K76_6
+  type: terminal
+  code: K76.6
+  description: Portal hypertension
+- id: t_K76_7
+  type: terminal
+  code: K76.7
+  description: Hepatorenal syndrome
+- id: t_K76_81
+  type: terminal
+  code: K76.81
+  description: Hepatopulmonary syndrome
+- id: t_K76_82
+  type: terminal
+  code: K76.82
+  description: Hepatic encephalopathy
+- id: t_K76_89
+  type: terminal
+  code: K76.89
+  description: Other specified diseases of liver
+- id: t_K76_9
+  type: terminal
+  code: K76.9
+  description: Liver disease, unspecified

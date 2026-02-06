@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K20
+  title: Esophagitis
+  description: Guided coding for esophagitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K20
+nodes:
+- id: q_K20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Eosinophilic esophagitis
+    code: eosinophilic_esophagitis
+    next: t_K20_0
+  - text: Other esophagitis
+    code: other_esophagitis
+    next: q_K20_8
+  - text: unspecified
+    code: unspecified
+    next: q_K20_9
+- id: q_K20_8
+  type: question
+  question: 'Select the specific type of other esophagitis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K20_80
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K20_81
+- id: q_K20_9
+  type: question
+  question: 'Select the specific type of esophagitis, unspecified:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K20_90
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K20_91
+- id: t_K20_0
+  type: terminal
+  code: K20.0
+  description: Eosinophilic esophagitis
+- id: t_K20_80
+  type: terminal
+  code: K20.80
+  description: Other esophagitis without bleeding
+- id: t_K20_81
+  type: terminal
+  code: K20.81
+  description: Other esophagitis with bleeding
+- id: t_K20_90
+  type: terminal
+  code: K20.90
+  description: Esophagitis, unspecified without bleeding
+- id: t_K20_91
+  type: terminal
+  code: K20.91
+  description: Esophagitis, unspecified with bleeding

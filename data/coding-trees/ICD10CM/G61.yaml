@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G61
+  title: Inflammatory polyneuropathy
+  description: Guided coding for inflammatory polyneuropathy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G61
+nodes:
+- id: q_G61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Guillain-Barre syndrome
+    code: guillain_barre_syndrome
+    next: t_G61_0
+  - text: Serum neuropathy
+    code: serum_neuropathy
+    next: t_G61_1
+  - text: Other inflammatory polyneuropathies
+    code: other_inflammatory_polyneuropa
+    next: q_G61_8
+  - text: unspecified
+    code: unspecified
+    next: t_G61_9
+- id: q_G61_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic inflammatory demyelinating polyneuritis
+    code: chronic_inflammatory_demyelina
+    next: t_G61_81
+  - text: Multifocal motor neuropathy
+    code: multifocal_motor_neuropathy
+    next: t_G61_82
+  - text: Other inflammatory polyneuropathies
+    code: other_inflammatory_polyneuropa
+    next: t_G61_89
+- id: t_G61_0
+  type: terminal
+  code: G61.0
+  description: Guillain-Barre syndrome
+- id: t_G61_1
+  type: terminal
+  code: G61.1
+  description: Serum neuropathy
+- id: t_G61_81
+  type: terminal
+  code: G61.81
+  description: Chronic inflammatory demyelinating polyneuritis
+- id: t_G61_82
+  type: terminal
+  code: G61.82
+  description: Multifocal motor neuropathy
+- id: t_G61_89
+  type: terminal
+  code: G61.89
+  description: Other inflammatory polyneuropathies
+- id: t_G61_9
+  type: terminal
+  code: G61.9
+  description: Inflammatory polyneuropathy, unspecified

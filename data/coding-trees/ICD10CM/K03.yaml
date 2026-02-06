@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K03
+  title: Other diseases of hard tissues of teeth
+  description: Guided coding for other diseases of hard tissues of teeth
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K03
+nodes:
+- id: q_K03
+  type: question
+  question: 'Select the specific type of other diseases of hard tissues of teeth:'
+  answers:
+  - text: Excessive attrition of teeth
+    code: excessive_attrition_of_teeth
+    next: t_K03_0
+  - text: Abrasion of teeth
+    code: abrasion_of_teeth
+    next: t_K03_1
+  - text: Erosion of teeth
+    code: erosion_of_teeth
+    next: t_K03_2
+  - text: Pathological resorption of teeth
+    code: pathological_resorption_of_tee
+    next: t_K03_3
+  - text: Hypercementosis
+    code: hypercementosis
+    next: t_K03_4
+  - text: Ankylosis of teeth
+    code: ankylosis_of_teeth
+    next: t_K03_5
+  - text: Deposits [accretions] on teeth
+    code: deposits_accretions_on_teeth
+    next: t_K03_6
+  - text: Posteruptive color changes of dental hard tissues
+    code: posteruptive_color_changes_of_
+    next: t_K03_7
+  - text: specified diseases of hard tissues of teeth
+    code: specified_diseases_of_hard_tis
+    next: q_K03_8
+  - text: Disease of hard tissues of teeth, unspecified
+    code: disease_of_hard_tissues_of_tee
+    next: t_K03_9
+- id: q_K03_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cracked tooth
+    code: cracked_tooth
+    next: t_K03_81
+  - text: Other specified diseases of hard tissues of teeth
+    code: other_specified_diseases_of_ha
+    next: t_K03_89
+- id: t_K03_0
+  type: terminal
+  code: K03.0
+  description: Excessive attrition of teeth
+- id: t_K03_1
+  type: terminal
+  code: K03.1
+  description: Abrasion of teeth
+- id: t_K03_2
+  type: terminal
+  code: K03.2
+  description: Erosion of teeth
+- id: t_K03_3
+  type: terminal
+  code: K03.3
+  description: Pathological resorption of teeth
+- id: t_K03_4
+  type: terminal
+  code: K03.4
+  description: Hypercementosis
+- id: t_K03_5
+  type: terminal
+  code: K03.5
+  description: Ankylosis of teeth
+- id: t_K03_6
+  type: terminal
+  code: K03.6
+  description: Deposits [accretions] on teeth
+- id: t_K03_7
+  type: terminal
+  code: K03.7
+  description: Posteruptive color changes of dental hard tissues
+- id: t_K03_81
+  type: terminal
+  code: K03.81
+  description: Cracked tooth
+- id: t_K03_89
+  type: terminal
+  code: K03.89
+  description: Other specified diseases of hard tissues of teeth
+- id: t_K03_9
+  type: terminal
+  code: K03.9
+  description: Disease of hard tissues of teeth, unspecified

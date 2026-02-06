@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I88
+  title: Nonspecific lymphadenitis
+  description: Guided coding for nonspecific lymphadenitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I88
+nodes:
+- id: q_I88
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: mesenteric lymphadenitis
+    code: mesenteric_lymphadenitis
+    next: t_I88_0
+  - text: Chronic lymphadenitis, except mesenteric
+    code: chronic_lymphadenitis_except_m
+    next: t_I88_1
+  - text: Other nonspecific lymphadenitis
+    code: other_nonspecific_lymphadeniti
+    next: t_I88_8
+  - text: unspecified
+    code: unspecified
+    next: t_I88_9
+- id: t_I88_0
+  type: terminal
+  code: I88.0
+  description: Nonspecific mesenteric lymphadenitis
+- id: t_I88_1
+  type: terminal
+  code: I88.1
+  description: Chronic lymphadenitis, except mesenteric
+- id: t_I88_8
+  type: terminal
+  code: I88.8
+  description: Other nonspecific lymphadenitis
+- id: t_I88_9
+  type: terminal
+  code: I88.9
+  description: Nonspecific lymphadenitis, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E22
+  title: Hyperfunction of pituitary gland
+  description: Guided coding for hyperfunction of pituitary gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E22
+nodes:
+- id: q_E22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acromegaly and pituitary gigantism
+    code: acromegaly_and_pituitary_gigan
+    next: t_E22_0
+  - text: Hyperprolactinemia
+    code: hyperprolactinemia
+    next: t_E22_1
+  - text: Syndrome of inappropriate secretion of antidiuretic hormone
+    code: syndrome_of_inappropriate_secr
+    next: t_E22_2
+  - text: Other hyperfunction of pituitary gland
+    code: other_hyperfunction_of_pituita
+    next: t_E22_8
+  - text: unspecified
+    code: unspecified
+    next: t_E22_9
+- id: t_E22_0
+  type: terminal
+  code: E22.0
+  description: Acromegaly and pituitary gigantism
+- id: t_E22_1
+  type: terminal
+  code: E22.1
+  description: Hyperprolactinemia
+- id: t_E22_2
+  type: terminal
+  code: E22.2
+  description: Syndrome of inappropriate secretion of antidiuretic hormone
+- id: t_E22_8
+  type: terminal
+  code: E22.8
+  description: Other hyperfunction of pituitary gland
+- id: t_E22_9
+  type: terminal
+  code: E22.9
+  description: Hyperfunction of pituitary gland, unspecified

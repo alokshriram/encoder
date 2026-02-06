@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P38
+  title: Omphalitis of newborn
+  description: Guided coding for omphalitis of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P38
+nodes:
+- id: q_P38
+  type: question
+  question: What is the severity?
+  answers:
+  - text: with mild hemorrhage
+    code: with_mild_hemorrhage
+    next: t_P38_1
+  - text: without hemorrhage
+    code: without_hemorrhage
+    next: t_P38_9
+- id: t_P38_1
+  type: terminal
+  code: P38.1
+  description: Omphalitis with mild hemorrhage
+- id: t_P38_9
+  type: terminal
+  code: P38.9
+  description: Omphalitis without hemorrhage

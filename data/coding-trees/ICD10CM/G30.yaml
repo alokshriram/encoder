@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G30
+  title: Alzheimer's disease
+  description: Guided coding for alzheimer's disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G30
+nodes:
+- id: q_G30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with early onset
+    code: with_early_onset
+    next: t_G30_0
+  - text: with late onset
+    code: with_late_onset
+    next: t_G30_1
+  - text: Other Alzheimer's disease
+    code: other_alzheimer_s_disease
+    next: t_G30_8
+  - text: unspecified
+    code: unspecified
+    next: t_G30_9
+- id: t_G30_0
+  type: terminal
+  code: G30.0
+  description: Alzheimer's disease with early onset
+- id: t_G30_1
+  type: terminal
+  code: G30.1
+  description: Alzheimer's disease with late onset
+- id: t_G30_8
+  type: terminal
+  code: G30.8
+  description: Other Alzheimer's disease
+- id: t_G30_9
+  type: terminal
+  code: G30.9
+  description: Alzheimer's disease, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R56
+  title: Convulsions, not elsewhere classified
+  description: Guided coding for convulsions, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R56
+nodes:
+- id: q_R56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Febrile convulsions
+    code: febrile_convulsions
+    next: q_R56_0
+  - text: Post traumatic seizures
+    code: post_traumatic_seizures
+    next: t_R56_1
+  - text: Unspecified convulsions
+    code: unspecified_convulsions
+    next: t_R56_9
+- id: q_R56_0
+  type: question
+  question: 'Select the specific type of febrile convulsions:'
+  answers:
+  - text: Simple febrile convulsions
+    code: simple_febrile_convulsions
+    next: t_R56_00
+  - text: Complex febrile convulsions
+    code: complex_febrile_convulsions
+    next: t_R56_01
+- id: t_R56_00
+  type: terminal
+  code: R56.00
+  description: Simple febrile convulsions
+- id: t_R56_01
+  type: terminal
+  code: R56.01
+  description: Complex febrile convulsions
+- id: t_R56_1
+  type: terminal
+  code: R56.1
+  description: Post traumatic seizures
+- id: t_R56_9
+  type: terminal
+  code: R56.9
+  description: Unspecified convulsions

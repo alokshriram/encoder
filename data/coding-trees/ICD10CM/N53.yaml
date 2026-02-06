@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N53
+  title: Other male sexual dysfunction
+  description: Guided coding for other male sexual dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N53
+nodes:
+- id: q_N53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ejaculatory dysfunction
+    code: ejaculatory_dysfunction
+    next: q_N53_1
+  - text: Other male sexual dysfunction
+    code: other_male_sexual_dysfunction
+    next: t_N53_8
+  - text: Unspecified male sexual dysfunction
+    code: unspecified_male_sexual_dysfun
+    next: t_N53_9
+- id: q_N53_1
+  type: question
+  question: 'Select the specific type of ejaculatory dysfunction:'
+  answers:
+  - text: Retarded ejaculation
+    code: retarded_ejaculation
+    next: t_N53_11
+  - text: Painful ejaculation
+    code: painful_ejaculation
+    next: t_N53_12
+  - text: Anejaculatory orgasm
+    code: anejaculatory_orgasm
+    next: t_N53_13
+  - text: Retrograde ejaculation
+    code: retrograde_ejaculation
+    next: t_N53_14
+  - text: Other ejaculatory dysfunction
+    code: other_ejaculatory_dysfunction
+    next: t_N53_19
+- id: t_N53_11
+  type: terminal
+  code: N53.11
+  description: Retarded ejaculation
+- id: t_N53_12
+  type: terminal
+  code: N53.12
+  description: Painful ejaculation
+- id: t_N53_13
+  type: terminal
+  code: N53.13
+  description: Anejaculatory orgasm
+- id: t_N53_14
+  type: terminal
+  code: N53.14
+  description: Retrograde ejaculation
+- id: t_N53_19
+  type: terminal
+  code: N53.19
+  description: Other ejaculatory dysfunction
+- id: t_N53_8
+  type: terminal
+  code: N53.8
+  description: Other male sexual dysfunction
+- id: t_N53_9
+  type: terminal
+  code: N53.9
+  description: Unspecified male sexual dysfunction

@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N60
+  title: Benign mammary dysplasia
+  description: Guided coding for benign mammary dysplasia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N60
+nodes:
+- id: q_N60
+  type: question
+  question: 'Select the specific type of benign mammary dysplasia:'
+  answers:
+  - text: Solitary cyst of breast
+    code: solitary_cyst_of_breast
+    next: q_N60_0
+  - text: Diffuse cystic mastopathy
+    code: diffuse_cystic_mastopathy
+    next: q_N60_1
+  - text: Fibroadenosis of breast
+    code: fibroadenosis_of_breast
+    next: q_N60_2
+  - text: Fibrosclerosis of breast
+    code: fibrosclerosis_of_breast
+    next: q_N60_3
+  - text: Mammary duct ectasia
+    code: mammary_duct_ectasia
+    next: q_N60_4
+  - text: Other benign mammary dysplasias
+    code: other_benign_mammary_dysplasia
+    next: q_N60_8
+  - text: Unspecified benign mammary dysplasia
+    code: unspecified_benign_mammary_dys
+    next: q_N60_9
+- id: q_N60_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: t_N60_01
+  - text: left breast
+    code: left_breast
+    next: t_N60_02
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_N60_09
+- id: q_N60_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right breast
+    code: of_right_breast
+    next: t_N60_11
+  - text: of left breast
+    code: of_left_breast
+    next: t_N60_12
+  - text: of unspecified breast
+    code: of_unspecified_breast
+    next: t_N60_19
+- id: q_N60_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: t_N60_21
+  - text: left breast
+    code: left_breast
+    next: t_N60_22
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_N60_29
+- id: q_N60_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: t_N60_31
+  - text: left breast
+    code: left_breast
+    next: t_N60_32
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_N60_39
+- id: q_N60_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right breast
+    code: of_right_breast
+    next: t_N60_41
+  - text: of left breast
+    code: of_left_breast
+    next: t_N60_42
+  - text: of unspecified breast
+    code: of_unspecified_breast
+    next: t_N60_49
+- id: q_N60_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right breast
+    code: of_right_breast
+    next: t_N60_81
+  - text: of left breast
+    code: of_left_breast
+    next: t_N60_82
+  - text: of unspecified breast
+    code: of_unspecified_breast
+    next: t_N60_89
+- id: q_N60_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right breast
+    code: of_right_breast
+    next: t_N60_91
+  - text: of left breast
+    code: of_left_breast
+    next: t_N60_92
+  - text: of unspecified breast
+    code: of_unspecified_breast
+    next: t_N60_99
+- id: t_N60_01
+  type: terminal
+  code: N60.01
+  description: Solitary cyst of right breast
+- id: t_N60_02
+  type: terminal
+  code: N60.02
+  description: Solitary cyst of left breast
+- id: t_N60_09
+  type: terminal
+  code: N60.09
+  description: Solitary cyst of unspecified breast
+- id: t_N60_11
+  type: terminal
+  code: N60.11
+  description: Diffuse cystic mastopathy of right breast
+- id: t_N60_12
+  type: terminal
+  code: N60.12
+  description: Diffuse cystic mastopathy of left breast
+- id: t_N60_19
+  type: terminal
+  code: N60.19
+  description: Diffuse cystic mastopathy of unspecified breast
+- id: t_N60_21
+  type: terminal
+  code: N60.21
+  description: Fibroadenosis of right breast
+- id: t_N60_22
+  type: terminal
+  code: N60.22
+  description: Fibroadenosis of left breast
+- id: t_N60_29
+  type: terminal
+  code: N60.29
+  description: Fibroadenosis of unspecified breast
+- id: t_N60_31
+  type: terminal
+  code: N60.31
+  description: Fibrosclerosis of right breast
+- id: t_N60_32
+  type: terminal
+  code: N60.32
+  description: Fibrosclerosis of left breast
+- id: t_N60_39
+  type: terminal
+  code: N60.39
+  description: Fibrosclerosis of unspecified breast
+- id: t_N60_41
+  type: terminal
+  code: N60.41
+  description: Mammary duct ectasia of right breast
+- id: t_N60_42
+  type: terminal
+  code: N60.42
+  description: Mammary duct ectasia of left breast
+- id: t_N60_49
+  type: terminal
+  code: N60.49
+  description: Mammary duct ectasia of unspecified breast
+- id: t_N60_81
+  type: terminal
+  code: N60.81
+  description: Other benign mammary dysplasias of right breast
+- id: t_N60_82
+  type: terminal
+  code: N60.82
+  description: Other benign mammary dysplasias of left breast
+- id: t_N60_89
+  type: terminal
+  code: N60.89
+  description: Other benign mammary dysplasias of unspecified breast
+- id: t_N60_91
+  type: terminal
+  code: N60.91
+  description: Unspecified benign mammary dysplasia of right breast
+- id: t_N60_92
+  type: terminal
+  code: N60.92
+  description: Unspecified benign mammary dysplasia of left breast
+- id: t_N60_99
+  type: terminal
+  code: N60.99
+  description: Unspecified benign mammary dysplasia of unspecified breast

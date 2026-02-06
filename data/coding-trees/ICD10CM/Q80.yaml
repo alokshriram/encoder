@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q80
+  title: Congenital ichthyosis
+  description: Guided coding for congenital ichthyosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q80
+nodes:
+- id: q_Q80
+  type: question
+  question: 'Select the specific type of congenital ichthyosis:'
+  answers:
+  - text: Ichthyosis vulgaris
+    code: ichthyosis_vulgaris
+    next: t_Q80_0
+  - text: X-linked ichthyosis
+    code: x_linked_ichthyosis
+    next: t_Q80_1
+  - text: Lamellar ichthyosis
+    code: lamellar_ichthyosis
+    next: t_Q80_2
+  - text: bullous ichthyosiform erythroderma
+    code: bullous_ichthyosiform_erythrod
+    next: t_Q80_3
+  - text: Harlequin fetus
+    code: harlequin_fetus
+    next: t_Q80_4
+  - text: Other congenital ichthyosis
+    code: other_congenital_ichthyosis
+    next: t_Q80_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q80_9
+- id: t_Q80_0
+  type: terminal
+  code: Q80.0
+  description: Ichthyosis vulgaris
+- id: t_Q80_1
+  type: terminal
+  code: Q80.1
+  description: X-linked ichthyosis
+- id: t_Q80_2
+  type: terminal
+  code: Q80.2
+  description: Lamellar ichthyosis
+- id: t_Q80_3
+  type: terminal
+  code: Q80.3
+  description: Congenital bullous ichthyosiform erythroderma
+- id: t_Q80_4
+  type: terminal
+  code: Q80.4
+  description: Harlequin fetus
+- id: t_Q80_8
+  type: terminal
+  code: Q80.8
+  description: Other congenital ichthyosis
+- id: t_Q80_9
+  type: terminal
+  code: Q80.9
+  description: Congenital ichthyosis, unspecified

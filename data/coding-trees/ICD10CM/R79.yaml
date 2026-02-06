@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R79
+  title: Other abnormal findings of blood chemistry
+  description: Guided coding for other abnormal findings of blood chemistry
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R79
+nodes:
+- id: q_R79
+  type: question
+  question: 'Select the specific type of other abnormal findings of blood chemistry:'
+  answers:
+  - text: Abnormal level of blood mineral
+    code: abnormal_level_of_blood_minera
+    next: t_R79_0
+  - text: Abnormal coagulation profile
+    code: abnormal_coagulation_profile
+    next: t_R79_1
+  - text: specified abnormal findings of blood chemistry
+    code: specified_abnormal_findings_of
+    next: q_R79_8
+  - text: Abnormal finding of blood chemistry, unspecified
+    code: abnormal_finding_of_blood_chem
+    next: t_R79_9
+- id: q_R79_8
+  type: question
+  question: 'Select the specific type of other specified abnormal findings of blood chemistry:'
+  answers:
+  - text: Abnormal blood-gas level
+    code: abnormal_blood_gas_level
+    next: t_R79_81
+  - text: Elevated C-reactive protein (CRP)
+    code: elevated_c_reactive_protein_cr
+    next: t_R79_82
+  - text: Abnormal findings of blood amino-acid level
+    code: abnormal_findings_of_blood_ami
+    next: t_R79_83
+  - text: Other specified abnormal findings of blood chemistry
+    code: other_specified_abnormal_findi
+    next: t_R79_89
+- id: t_R79_0
+  type: terminal
+  code: R79.0
+  description: Abnormal level of blood mineral
+- id: t_R79_1
+  type: terminal
+  code: R79.1
+  description: Abnormal coagulation profile
+- id: t_R79_81
+  type: terminal
+  code: R79.81
+  description: Abnormal blood-gas level
+- id: t_R79_82
+  type: terminal
+  code: R79.82
+  description: Elevated C-reactive protein (CRP)
+- id: t_R79_83
+  type: terminal
+  code: R79.83
+  description: Abnormal findings of blood amino-acid level
+- id: t_R79_89
+  type: terminal
+  code: R79.89
+  description: Other specified abnormal findings of blood chemistry
+- id: t_R79_9
+  type: terminal
+  code: R79.9
+  description: Abnormal finding of blood chemistry, unspecified

@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z51
+  title: Encounter for other aftercare and medical care
+  description: Guided coding for encounter for other aftercare and medical care
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z51
+nodes:
+- id: q_Z51
+  type: question
+  question: 'Select the specific type of encounter for other aftercare and medical care:'
+  answers:
+  - text: antineoplastic radiation therapy
+    code: antineoplastic_radiation_thera
+    next: t_Z51_0
+  - text: antineoplastic chemotherapy and immunotherapy
+    code: antineoplastic_chemotherapy_an
+    next: q_Z51_1
+  - text: palliative care
+    code: palliative_care
+    next: t_Z51_5
+  - text: desensitization to allergens
+    code: desensitization_to_allergens
+    next: t_Z51_6
+  - text: specified aftercare
+    code: specified_aftercare
+    next: q_Z51_8
+  - text: sepsis aftercare
+    code: sepsis_aftercare
+    next: t_Z51_A
+- id: q_Z51_1
+  type: question
+  question: 'Select the specific type of encounter for antineoplastic chemotherapy and immunotherapy:'
+  answers:
+  - text: Encounter for antineoplastic chemotherapy
+    code: encounter_for_antineoplastic_c
+    next: t_Z51_11
+  - text: immunotherapy
+    code: immunotherapy
+    next: t_Z51_12
+- id: q_Z51_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: therapeutic drug level monitoring
+    code: therapeutic_drug_level_monitor
+    next: t_Z51_81
+  - text: Encounter for other specified aftercare
+    code: encounter_for_other_specified_
+    next: t_Z51_89
+- id: t_Z51_0
+  type: terminal
+  code: Z51.0
+  description: Encounter for antineoplastic radiation therapy
+- id: t_Z51_11
+  type: terminal
+  code: Z51.11
+  description: Encounter for antineoplastic chemotherapy
+- id: t_Z51_12
+  type: terminal
+  code: Z51.12
+  description: Encounter for antineoplastic immunotherapy
+- id: t_Z51_5
+  type: terminal
+  code: Z51.5
+  description: Encounter for palliative care
+- id: t_Z51_6
+  type: terminal
+  code: Z51.6
+  description: Encounter for desensitization to allergens
+- id: t_Z51_81
+  type: terminal
+  code: Z51.81
+  description: Encounter for therapeutic drug level monitoring
+- id: t_Z51_89
+  type: terminal
+  code: Z51.89
+  description: Encounter for other specified aftercare
+- id: t_Z51_A
+  type: terminal
+  code: Z51.A
+  description: Encounter for sepsis aftercare

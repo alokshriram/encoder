@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K22
+  title: Other diseases of esophagus
+  description: Guided coding for other diseases of esophagus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K22
+nodes:
+- id: q_K22
+  type: question
+  question: 'Select the specific type of other diseases of esophagus:'
+  answers:
+  - text: Achalasia of cardia
+    code: achalasia_of_cardia
+    next: t_K22_0
+  - text: Ulcer of esophagus
+    code: ulcer_of_esophagus
+    next: q_K22_1
+  - text: Esophageal obstruction
+    code: esophageal_obstruction
+    next: t_K22_2
+  - text: Perforation of esophagus
+    code: perforation_of_esophagus
+    next: t_K22_3
+  - text: Dyskinesia of esophagus
+    code: dyskinesia_of_esophagus
+    next: t_K22_4
+  - text: Diverticulum of esophagus, acquired
+    code: diverticulum_of_esophagus_acqu
+    next: t_K22_5
+  - text: Gastro-esophageal laceration-hemorrhage syndrome
+    code: gastro_esophageal_laceration_h
+    next: t_K22_6
+  - text: Barrett's esophagus
+    code: barrett_s_esophagus
+    next: q_K22_7
+  - text: specified diseases of esophagus
+    code: specified_diseases_of_esophagu
+    next: q_K22_8
+  - text: Disease of esophagus, unspecified
+    code: disease_of_esophagus_unspecifi
+    next: t_K22_9
+- id: q_K22_1
+  type: question
+  question: 'Select the specific type of ulcer of esophagus:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K22_10
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K22_11
+- id: q_K22_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: low grade dysplasia
+    code: low_grade_dysplasia
+    next: t_K22_710
+  - text: high grade dysplasia
+    code: high_grade_dysplasia
+    next: t_K22_711
+  - text: unspecified
+    code: unspecified
+    next: t_K22_719
+- id: q_K22_7
+  type: question
+  question: 'Select the specific type of barrett''s esophagus:'
+  answers:
+  - text: without dysplasia
+    code: without_dysplasia
+    next: t_K22_70
+  - text: with dysplasia
+    code: with_dysplasia
+    next: q_K22_71
+- id: q_K22_8
+  type: question
+  question: 'Select the specific type of other specified diseases of esophagus:'
+  answers:
+  - text: Esophageal polyp
+    code: esophageal_polyp
+    next: t_K22_81
+  - text: Esophagogastric junction polyp
+    code: esophagogastric_junction_polyp
+    next: t_K22_82
+  - text: disease of esophagus
+    code: disease_of_esophagus
+    next: t_K22_89
+- id: t_K22_0
+  type: terminal
+  code: K22.0
+  description: Achalasia of cardia
+- id: t_K22_10
+  type: terminal
+  code: K22.10
+  description: Ulcer of esophagus without bleeding
+- id: t_K22_11
+  type: terminal
+  code: K22.11
+  description: Ulcer of esophagus with bleeding
+- id: t_K22_2
+  type: terminal
+  code: K22.2
+  description: Esophageal obstruction
+- id: t_K22_3
+  type: terminal
+  code: K22.3
+  description: Perforation of esophagus
+- id: t_K22_4
+  type: terminal
+  code: K22.4
+  description: Dyskinesia of esophagus
+- id: t_K22_5
+  type: terminal
+  code: K22.5
+  description: Diverticulum of esophagus, acquired
+- id: t_K22_6
+  type: terminal
+  code: K22.6
+  description: Gastro-esophageal laceration-hemorrhage syndrome
+- id: t_K22_70
+  type: terminal
+  code: K22.70
+  description: Barrett's esophagus without dysplasia
+- id: t_K22_710
+  type: terminal
+  code: K22.710
+  description: Barrett's esophagus with low grade dysplasia
+- id: t_K22_711
+  type: terminal
+  code: K22.711
+  description: Barrett's esophagus with high grade dysplasia
+- id: t_K22_719
+  type: terminal
+  code: K22.719
+  description: Barrett's esophagus with dysplasia, unspecified
+- id: t_K22_81
+  type: terminal
+  code: K22.81
+  description: Esophageal polyp
+- id: t_K22_82
+  type: terminal
+  code: K22.82
+  description: Esophagogastric junction polyp
+- id: t_K22_89
+  type: terminal
+  code: K22.89
+  description: Other specified disease of esophagus
+- id: t_K22_9
+  type: terminal
+  code: K22.9
+  description: Disease of esophagus, unspecified

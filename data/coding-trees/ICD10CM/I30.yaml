@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I30
+  title: Acute pericarditis
+  description: Guided coding for acute pericarditis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I30
+nodes:
+- id: q_I30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nonspecific idiopathic pericarditis
+    code: nonspecific_idiopathic_pericar
+    next: t_I30_0
+  - text: Infective pericarditis
+    code: infective_pericarditis
+    next: t_I30_1
+  - text: Other forms of acute pericarditis
+    code: other_forms_of_acute_pericardi
+    next: t_I30_8
+  - text: unspecified
+    code: unspecified
+    next: t_I30_9
+- id: t_I30_0
+  type: terminal
+  code: I30.0
+  description: Acute nonspecific idiopathic pericarditis
+- id: t_I30_1
+  type: terminal
+  code: I30.1
+  description: Infective pericarditis
+- id: t_I30_8
+  type: terminal
+  code: I30.8
+  description: Other forms of acute pericarditis
+- id: t_I30_9
+  type: terminal
+  code: I30.9
+  description: Acute pericarditis, unspecified

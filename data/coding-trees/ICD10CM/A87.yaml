@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A87
+  title: Viral meningitis
+  description: Guided coding for viral meningitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A87
+nodes:
+- id: q_A87
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Enteroviral meningitis
+    code: enteroviral_meningitis
+    next: t_A87_0
+  - text: Adenoviral meningitis
+    code: adenoviral_meningitis
+    next: t_A87_1
+  - text: Lymphocytic choriomeningitis
+    code: lymphocytic_choriomeningitis
+    next: t_A87_2
+  - text: Other viral meningitis
+    code: other_viral_meningitis
+    next: t_A87_8
+  - text: unspecified
+    code: unspecified
+    next: t_A87_9
+- id: t_A87_0
+  type: terminal
+  code: A87.0
+  description: Enteroviral meningitis
+- id: t_A87_1
+  type: terminal
+  code: A87.1
+  description: Adenoviral meningitis
+- id: t_A87_2
+  type: terminal
+  code: A87.2
+  description: Lymphocytic choriomeningitis
+- id: t_A87_8
+  type: terminal
+  code: A87.8
+  description: Other viral meningitis
+- id: t_A87_9
+  type: terminal
+  code: A87.9
+  description: Viral meningitis, unspecified

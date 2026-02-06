@@ -1,0 +1,512 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z89
+  title: Acquired absence of limb
+  description: Guided coding for acquired absence of limb
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z89
+nodes:
+- id: q_Z89
+  type: question
+  question: 'Select the specific type of acquired absence of limb:'
+  answers:
+  - text: thumb and other finger(s)
+    code: thumb_and_other_finger_s
+    next: q_Z89_0
+  - text: hand and wrist
+    code: hand_and_wrist
+    next: q_Z89_1
+  - text: upper limb above wrist
+    code: upper_limb_above_wrist
+    next: q_Z89_2
+  - text: toe(s), foot, and ankle
+    code: toe_s_foot_and_ankle
+    next: q_Z89_4
+  - text: leg below knee
+    code: leg_below_knee
+    next: q_Z89_5
+  - text: leg above knee
+    code: leg_above_knee
+    next: q_Z89_6
+  - text: unspecified
+    code: unspecified
+    next: t_Z89_9
+- id: q_Z89_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thumb
+    code: right_thumb
+    next: t_Z89_011
+  - text: left thumb
+    code: left_thumb
+    next: t_Z89_012
+  - text: unspecified thumb
+    code: unspecified_thumb
+    next: t_Z89_019
+- id: q_Z89_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_Z89_021
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_Z89_022
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_Z89_029
+- id: q_Z89_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acquired absence of thumb
+    code: acquired_absence_of_thumb
+    next: q_Z89_01
+  - text: other finger(s)
+    code: other_finger_s
+    next: q_Z89_02
+- id: q_Z89_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_Z89_111
+  - text: left hand
+    code: left_hand
+    next: t_Z89_112
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_Z89_119
+- id: q_Z89_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_Z89_121
+  - text: left wrist
+    code: left_wrist
+    next: t_Z89_122
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_Z89_129
+- id: q_Z89_1
+  type: question
+  question: 'Select the specific type of acquired absence of hand and wrist:'
+  answers:
+  - text: Acquired absence of hand
+    code: acquired_absence_of_hand
+    next: q_Z89_11
+  - text: wrist
+    code: wrist
+    next: q_Z89_12
+- id: q_Z89_20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right upper limb, unspecified level
+    code: right_upper_limb_unspecified_l
+    next: t_Z89_201
+  - text: left upper limb, unspecified level
+    code: left_upper_limb_unspecified_le
+    next: t_Z89_202
+  - text: unspecified upper limb, unspecified level
+    code: unspecified_upper_limb_unspeci
+    next: t_Z89_209
+- id: q_Z89_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper limb below elbow
+    code: right_upper_limb_below_elbow
+    next: t_Z89_211
+  - text: left upper limb below elbow
+    code: left_upper_limb_below_elbow
+    next: t_Z89_212
+  - text: unspecified upper limb below elbow
+    code: unspecified_upper_limb_below_e
+    next: t_Z89_219
+- id: q_Z89_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper limb above elbow
+    code: right_upper_limb_above_elbow
+    next: t_Z89_221
+  - text: left upper limb above elbow
+    code: left_upper_limb_above_elbow
+    next: t_Z89_222
+  - text: unspecified upper limb above elbow
+    code: unspecified_upper_limb_above_e
+    next: t_Z89_229
+- id: q_Z89_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_Z89_231
+  - text: left shoulder
+    code: left_shoulder
+    next: t_Z89_232
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_Z89_239
+- id: q_Z89_2
+  type: question
+  question: 'Select the specific type of acquired absence of upper limb above wrist:'
+  answers:
+  - text: limb, unspecified level
+    code: limb_unspecified_level
+    next: q_Z89_20
+  - text: below elbow
+    code: below_elbow
+    next: q_Z89_21
+  - text: elbow
+    code: elbow
+    next: q_Z89_22
+  - text: shoulder
+    code: shoulder
+    next: q_Z89_23
+- id: q_Z89_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right great toe
+    code: right_great_toe
+    next: t_Z89_411
+  - text: left great toe
+    code: left_great_toe
+    next: t_Z89_412
+  - text: unspecified great toe
+    code: unspecified_great_toe
+    next: t_Z89_419
+- id: q_Z89_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_Z89_421
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_Z89_422
+  - text: unspecified side
+    code: unspecified_side
+    next: t_Z89_429
+- id: q_Z89_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_Z89_431
+  - text: left foot
+    code: left_foot
+    next: t_Z89_432
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Z89_439
+- id: q_Z89_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_Z89_441
+  - text: left ankle
+    code: left_ankle
+    next: t_Z89_442
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_Z89_449
+- id: q_Z89_4
+  type: question
+  question: 'Select the specific type of acquired absence of toe(s), foot, and ankle:'
+  answers:
+  - text: great toe
+    code: great_toe
+    next: q_Z89_41
+  - text: other toe(s)
+    code: other_toe_s
+    next: q_Z89_42
+  - text: foot
+    code: foot
+    next: q_Z89_43
+  - text: ankle
+    code: ankle
+    next: q_Z89_44
+- id: q_Z89_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg below knee
+    code: right_leg_below_knee
+    next: t_Z89_511
+  - text: left leg below knee
+    code: left_leg_below_knee
+    next: t_Z89_512
+  - text: unspecified leg below knee
+    code: unspecified_leg_below_knee
+    next: t_Z89_519
+- id: q_Z89_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_Z89_521
+  - text: left knee
+    code: left_knee
+    next: t_Z89_522
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_Z89_529
+- id: q_Z89_5
+  type: question
+  question: 'Select the specific type of acquired absence of leg below knee:'
+  answers:
+  - text: Acquired absence of leg below knee
+    code: acquired_absence_of_leg_below_
+    next: q_Z89_51
+  - text: knee
+    code: knee
+    next: q_Z89_52
+- id: q_Z89_61
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg above knee
+    code: right_leg_above_knee
+    next: t_Z89_611
+  - text: left leg above knee
+    code: left_leg_above_knee
+    next: t_Z89_612
+  - text: unspecified leg above knee
+    code: unspecified_leg_above_knee
+    next: t_Z89_619
+- id: q_Z89_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip joint
+    code: right_hip_joint
+    next: t_Z89_621
+  - text: left hip joint
+    code: left_hip_joint
+    next: t_Z89_622
+  - text: unspecified hip joint
+    code: unspecified_hip_joint
+    next: t_Z89_629
+- id: q_Z89_6
+  type: question
+  question: 'Select the specific type of acquired absence of leg above knee:'
+  answers:
+  - text: Acquired absence of leg above knee
+    code: acquired_absence_of_leg_above_
+    next: q_Z89_61
+  - text: hip
+    code: hip
+    next: q_Z89_62
+- id: t_Z89_011
+  type: terminal
+  code: Z89.011
+  description: Acquired absence of right thumb
+- id: t_Z89_012
+  type: terminal
+  code: Z89.012
+  description: Acquired absence of left thumb
+- id: t_Z89_019
+  type: terminal
+  code: Z89.019
+  description: Acquired absence of unspecified thumb
+- id: t_Z89_021
+  type: terminal
+  code: Z89.021
+  description: Acquired absence of right finger(s)
+- id: t_Z89_022
+  type: terminal
+  code: Z89.022
+  description: Acquired absence of left finger(s)
+- id: t_Z89_029
+  type: terminal
+  code: Z89.029
+  description: Acquired absence of unspecified finger(s)
+- id: t_Z89_111
+  type: terminal
+  code: Z89.111
+  description: Acquired absence of right hand
+- id: t_Z89_112
+  type: terminal
+  code: Z89.112
+  description: Acquired absence of left hand
+- id: t_Z89_119
+  type: terminal
+  code: Z89.119
+  description: Acquired absence of unspecified hand
+- id: t_Z89_121
+  type: terminal
+  code: Z89.121
+  description: Acquired absence of right wrist
+- id: t_Z89_122
+  type: terminal
+  code: Z89.122
+  description: Acquired absence of left wrist
+- id: t_Z89_129
+  type: terminal
+  code: Z89.129
+  description: Acquired absence of unspecified wrist
+- id: t_Z89_201
+  type: terminal
+  code: Z89.201
+  description: Acquired absence of right upper limb, unspecified level
+- id: t_Z89_202
+  type: terminal
+  code: Z89.202
+  description: Acquired absence of left upper limb, unspecified level
+- id: t_Z89_209
+  type: terminal
+  code: Z89.209
+  description: Acquired absence of unspecified upper limb, unspecified level
+- id: t_Z89_211
+  type: terminal
+  code: Z89.211
+  description: Acquired absence of right upper limb below elbow
+- id: t_Z89_212
+  type: terminal
+  code: Z89.212
+  description: Acquired absence of left upper limb below elbow
+- id: t_Z89_219
+  type: terminal
+  code: Z89.219
+  description: Acquired absence of unspecified upper limb below elbow
+- id: t_Z89_221
+  type: terminal
+  code: Z89.221
+  description: Acquired absence of right upper limb above elbow
+- id: t_Z89_222
+  type: terminal
+  code: Z89.222
+  description: Acquired absence of left upper limb above elbow
+- id: t_Z89_229
+  type: terminal
+  code: Z89.229
+  description: Acquired absence of unspecified upper limb above elbow
+- id: t_Z89_231
+  type: terminal
+  code: Z89.231
+  description: Acquired absence of right shoulder
+- id: t_Z89_232
+  type: terminal
+  code: Z89.232
+  description: Acquired absence of left shoulder
+- id: t_Z89_239
+  type: terminal
+  code: Z89.239
+  description: Acquired absence of unspecified shoulder
+- id: t_Z89_411
+  type: terminal
+  code: Z89.411
+  description: Acquired absence of right great toe
+- id: t_Z89_412
+  type: terminal
+  code: Z89.412
+  description: Acquired absence of left great toe
+- id: t_Z89_419
+  type: terminal
+  code: Z89.419
+  description: Acquired absence of unspecified great toe
+- id: t_Z89_421
+  type: terminal
+  code: Z89.421
+  description: Acquired absence of other right toe(s)
+- id: t_Z89_422
+  type: terminal
+  code: Z89.422
+  description: Acquired absence of other left toe(s)
+- id: t_Z89_429
+  type: terminal
+  code: Z89.429
+  description: Acquired absence of other toe(s), unspecified side
+- id: t_Z89_431
+  type: terminal
+  code: Z89.431
+  description: Acquired absence of right foot
+- id: t_Z89_432
+  type: terminal
+  code: Z89.432
+  description: Acquired absence of left foot
+- id: t_Z89_439
+  type: terminal
+  code: Z89.439
+  description: Acquired absence of unspecified foot
+- id: t_Z89_441
+  type: terminal
+  code: Z89.441
+  description: Acquired absence of right ankle
+- id: t_Z89_442
+  type: terminal
+  code: Z89.442
+  description: Acquired absence of left ankle
+- id: t_Z89_449
+  type: terminal
+  code: Z89.449
+  description: Acquired absence of unspecified ankle
+- id: t_Z89_511
+  type: terminal
+  code: Z89.511
+  description: Acquired absence of right leg below knee
+- id: t_Z89_512
+  type: terminal
+  code: Z89.512
+  description: Acquired absence of left leg below knee
+- id: t_Z89_519
+  type: terminal
+  code: Z89.519
+  description: Acquired absence of unspecified leg below knee
+- id: t_Z89_521
+  type: terminal
+  code: Z89.521
+  description: Acquired absence of right knee
+- id: t_Z89_522
+  type: terminal
+  code: Z89.522
+  description: Acquired absence of left knee
+- id: t_Z89_529
+  type: terminal
+  code: Z89.529
+  description: Acquired absence of unspecified knee
+- id: t_Z89_611
+  type: terminal
+  code: Z89.611
+  description: Acquired absence of right leg above knee
+- id: t_Z89_612
+  type: terminal
+  code: Z89.612
+  description: Acquired absence of left leg above knee
+- id: t_Z89_619
+  type: terminal
+  code: Z89.619
+  description: Acquired absence of unspecified leg above knee
+- id: t_Z89_621
+  type: terminal
+  code: Z89.621
+  description: Acquired absence of right hip joint
+- id: t_Z89_622
+  type: terminal
+  code: Z89.622
+  description: Acquired absence of left hip joint
+- id: t_Z89_629
+  type: terminal
+  code: Z89.629
+  description: Acquired absence of unspecified hip joint
+- id: t_Z89_9
+  type: terminal
+  code: Z89.9
+  description: Acquired absence of limb, unspecified

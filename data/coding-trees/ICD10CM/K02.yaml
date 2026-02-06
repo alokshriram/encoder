@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K02
+  title: Dental caries
+  description: Guided coding for dental caries
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K02
+nodes:
+- id: q_K02
+  type: question
+  question: 'Select the specific type of dental caries:'
+  answers:
+  - text: Arrested dental caries
+    code: arrested_dental_caries
+    next: t_K02_3
+  - text: on pit and fissure surface
+    code: on_pit_and_fissure_surface
+    next: q_K02_5
+  - text: on smooth surface
+    code: on_smooth_surface
+    next: q_K02_6
+  - text: root caries
+    code: root_caries
+    next: t_K02_7
+  - text: unspecified
+    code: unspecified
+    next: t_K02_9
+- id: q_K02_5
+  type: question
+  question: 'Select the specific type of dental caries on pit and fissure surface:'
+  answers:
+  - text: limited to enamel
+    code: limited_to_enamel
+    next: t_K02_51
+  - text: penetrating into dentin
+    code: penetrating_into_dentin
+    next: t_K02_52
+  - text: penetrating into pulp
+    code: penetrating_into_pulp
+    next: t_K02_53
+- id: q_K02_6
+  type: question
+  question: 'Select the specific type of dental caries on smooth surface:'
+  answers:
+  - text: limited to enamel
+    code: limited_to_enamel
+    next: t_K02_61
+  - text: penetrating into dentin
+    code: penetrating_into_dentin
+    next: t_K02_62
+  - text: penetrating into pulp
+    code: penetrating_into_pulp
+    next: t_K02_63
+- id: t_K02_3
+  type: terminal
+  code: K02.3
+  description: Arrested dental caries
+- id: t_K02_51
+  type: terminal
+  code: K02.51
+  description: Dental caries on pit and fissure surface limited to enamel
+- id: t_K02_52
+  type: terminal
+  code: K02.52
+  description: Dental caries on pit and fissure surface penetrating into dentin
+- id: t_K02_53
+  type: terminal
+  code: K02.53
+  description: Dental caries on pit and fissure surface penetrating into pulp
+- id: t_K02_61
+  type: terminal
+  code: K02.61
+  description: Dental caries on smooth surface limited to enamel
+- id: t_K02_62
+  type: terminal
+  code: K02.62
+  description: Dental caries on smooth surface penetrating into dentin
+- id: t_K02_63
+  type: terminal
+  code: K02.63
+  description: Dental caries on smooth surface penetrating into pulp
+- id: t_K02_7
+  type: terminal
+  code: K02.7
+  description: Dental root caries
+- id: t_K02_9
+  type: terminal
+  code: K02.9
+  description: Dental caries, unspecified

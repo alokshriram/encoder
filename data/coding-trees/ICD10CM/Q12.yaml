@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q12
+  title: Congenital lens malformations
+  description: Guided coding for congenital lens malformations
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q12
+nodes:
+- id: q_Q12
+  type: question
+  question: 'Select the specific type of congenital lens malformations:'
+  answers:
+  - text: cataract
+    code: cataract
+    next: t_Q12_0
+  - text: displaced lens
+    code: displaced_lens
+    next: t_Q12_1
+  - text: Coloboma of lens
+    code: coloboma_of_lens
+    next: t_Q12_2
+  - text: aphakia
+    code: aphakia
+    next: t_Q12_3
+  - text: Spherophakia
+    code: spherophakia
+    next: t_Q12_4
+  - text: Other congenital lens malformations
+    code: other_congenital_lens_malforma
+    next: t_Q12_8
+  - text: malformation, unspecified
+    code: malformation_unspecified
+    next: t_Q12_9
+- id: t_Q12_0
+  type: terminal
+  code: Q12.0
+  description: Congenital cataract
+- id: t_Q12_1
+  type: terminal
+  code: Q12.1
+  description: Congenital displaced lens
+- id: t_Q12_2
+  type: terminal
+  code: Q12.2
+  description: Coloboma of lens
+- id: t_Q12_3
+  type: terminal
+  code: Q12.3
+  description: Congenital aphakia
+- id: t_Q12_4
+  type: terminal
+  code: Q12.4
+  description: Spherophakia
+- id: t_Q12_8
+  type: terminal
+  code: Q12.8
+  description: Other congenital lens malformations
+- id: t_Q12_9
+  type: terminal
+  code: Q12.9
+  description: Congenital lens malformation, unspecified

@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D47
+  title: Other neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+  description: Guided coding for other neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D47
+nodes:
+- id: q_D47
+  type: question
+  question: 'Select the specific type of other neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue:'
+  answers:
+  - text: Mast cell neoplasms of uncertain behavior
+    code: mast_cell_neoplasms_of_uncerta
+    next: q_D47_0
+  - text: Chronic myeloproliferative disease
+    code: chronic_myeloproliferative_dis
+    next: t_D47_1
+  - text: Monoclonal gammopathy
+    code: monoclonal_gammopathy
+    next: t_D47_2
+  - text: Essential (hemorrhagic) thrombocythemia
+    code: essential_hemorrhagic_thromboc
+    next: t_D47_3
+  - text: Osteomyelofibrosis
+    code: osteomyelofibrosis
+    next: t_D47_4
+  - text: Neoplasm of uncertain behavior of lymphoid, hematopoietic and related tissue, unspecified
+    code: neoplasm_of_uncertain_behavior
+    next: t_D47_9
+  - text: specified neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+    code: specified_neoplasms_of_uncerta
+    next: q_D47_Z
+- id: q_D47_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cutaneous mastocytosis
+    code: cutaneous_mastocytosis
+    next: t_D47_01
+  - text: Systemic mastocytosis
+    code: systemic_mastocytosis
+    next: t_D47_02
+  - text: Other mast cell neoplasms of uncertain behavior
+    code: other_mast_cell_neoplasms_of_u
+    next: t_D47_09
+- id: q_D47_Z
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Post-transplant lymphoproliferative disorder (PTLD)
+    code: post_transplant_lymphoprolifer
+    next: t_D47_Z1
+  - text: Castleman disease
+    code: castleman_disease
+    next: t_D47_Z2
+  - text: Other specified neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+    code: other_specified_neoplasms_of_u
+    next: t_D47_Z9
+- id: t_D47_01
+  type: terminal
+  code: D47.01
+  description: Cutaneous mastocytosis
+- id: t_D47_02
+  type: terminal
+  code: D47.02
+  description: Systemic mastocytosis
+- id: t_D47_09
+  type: terminal
+  code: D47.09
+  description: Other mast cell neoplasms of uncertain behavior
+- id: t_D47_1
+  type: terminal
+  code: D47.1
+  description: Chronic myeloproliferative disease
+- id: t_D47_2
+  type: terminal
+  code: D47.2
+  description: Monoclonal gammopathy
+- id: t_D47_3
+  type: terminal
+  code: D47.3
+  description: Essential (hemorrhagic) thrombocythemia
+- id: t_D47_4
+  type: terminal
+  code: D47.4
+  description: Osteomyelofibrosis
+- id: t_D47_9
+  type: terminal
+  code: D47.9
+  description: Neoplasm of uncertain behavior of lymphoid, hematopoietic and related tissue, unspecified
+- id: t_D47_Z1
+  type: terminal
+  code: D47.Z1
+  description: Post-transplant lymphoproliferative disorder (PTLD)
+- id: t_D47_Z2
+  type: terminal
+  code: D47.Z2
+  description: Castleman disease
+- id: t_D47_Z9
+  type: terminal
+  code: D47.Z9
+  description: Other specified neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue

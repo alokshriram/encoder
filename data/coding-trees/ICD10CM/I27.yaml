@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I27
+  title: Other pulmonary heart diseases
+  description: Guided coding for other pulmonary heart diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I27
+nodes:
+- id: q_I27
+  type: question
+  question: 'Select the specific type of other pulmonary heart diseases:'
+  answers:
+  - text: Primary pulmonary hypertension
+    code: primary_pulmonary_hypertension
+    next: t_I27_0
+  - text: Kyphoscoliotic heart disease
+    code: kyphoscoliotic_heart_disease
+    next: t_I27_1
+  - text: secondary pulmonary hypertension
+    code: secondary_pulmonary_hypertensi
+    next: q_I27_2
+  - text: specified pulmonary heart diseases
+    code: specified_pulmonary_heart_dise
+    next: q_I27_8
+  - text: Pulmonary heart disease, unspecified
+    code: pulmonary_heart_disease_unspec
+    next: t_I27_9
+- id: q_I27_2
+  type: question
+  question: 'Select the specific type of other secondary pulmonary hypertension:'
+  answers:
+  - text: Pulmonary hypertension, unspecified
+    code: pulmonary_hypertension_unspeci
+    next: t_I27_20
+  - text: Secondary pulmonary arterial hypertension
+    code: secondary_pulmonary_arterial_h
+    next: t_I27_21
+  - text: Pulmonary hypertension due to left heart disease
+    code: pulmonary_hypertension_due_to_
+    next: t_I27_22
+  - text: Pulmonary hypertension due to lung diseases and hypoxia
+    code: pulmonary_hypertension_due_to__2
+    next: t_I27_23
+  - text: Chronic thromboembolic pulmonary hypertension
+    code: chronic_thromboembolic_pulmona
+    next: t_I27_24
+  - text: Other secondary pulmonary hypertension
+    code: other_secondary_pulmonary_hype
+    next: t_I27_29
+- id: q_I27_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fontan-associated liver disease [FALD]
+    code: fontan_associated_liver_diseas
+    next: t_I27_840
+  - text: Fontan-associated lymphatic dysfunction
+    code: fontan_associated_lymphatic_dy
+    next: t_I27_841
+  - text: Other Fontan-associated condition
+    code: other_fontan_associated_condit
+    next: t_I27_848
+  - text: unspecified
+    code: unspecified
+    next: t_I27_849
+- id: q_I27_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Cor pulmonale (chronic)
+    code: cor_pulmonale_chronic
+    next: t_I27_81
+  - text: Chronic pulmonary embolism
+    code: chronic_pulmonary_embolism
+    next: t_I27_82
+  - text: Eisenmenger's syndrome
+    code: eisenmenger_s_syndrome
+    next: t_I27_83
+  - text: Fontan related circulation
+    code: fontan_related_circulation
+    next: q_I27_84
+  - text: Other specified pulmonary heart diseases
+    code: other_specified_pulmonary_hear
+    next: t_I27_89
+- id: t_I27_0
+  type: terminal
+  code: I27.0
+  description: Primary pulmonary hypertension
+- id: t_I27_1
+  type: terminal
+  code: I27.1
+  description: Kyphoscoliotic heart disease
+- id: t_I27_20
+  type: terminal
+  code: I27.20
+  description: Pulmonary hypertension, unspecified
+- id: t_I27_21
+  type: terminal
+  code: I27.21
+  description: Secondary pulmonary arterial hypertension
+- id: t_I27_22
+  type: terminal
+  code: I27.22
+  description: Pulmonary hypertension due to left heart disease
+- id: t_I27_23
+  type: terminal
+  code: I27.23
+  description: Pulmonary hypertension due to lung diseases and hypoxia
+- id: t_I27_24
+  type: terminal
+  code: I27.24
+  description: Chronic thromboembolic pulmonary hypertension
+- id: t_I27_29
+  type: terminal
+  code: I27.29
+  description: Other secondary pulmonary hypertension
+- id: t_I27_81
+  type: terminal
+  code: I27.81
+  description: Cor pulmonale (chronic)
+- id: t_I27_82
+  type: terminal
+  code: I27.82
+  description: Chronic pulmonary embolism
+- id: t_I27_83
+  type: terminal
+  code: I27.83
+  description: Eisenmenger's syndrome
+- id: t_I27_840
+  type: terminal
+  code: I27.840
+  description: Fontan-associated liver disease [FALD]
+- id: t_I27_841
+  type: terminal
+  code: I27.841
+  description: Fontan-associated lymphatic dysfunction
+- id: t_I27_848
+  type: terminal
+  code: I27.848
+  description: Other Fontan-associated condition
+- id: t_I27_849
+  type: terminal
+  code: I27.849
+  description: Fontan related circulation, unspecified
+- id: t_I27_89
+  type: terminal
+  code: I27.89
+  description: Other specified pulmonary heart diseases
+- id: t_I27_9
+  type: terminal
+  code: I27.9
+  description: Pulmonary heart disease, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T07
+  title: Unspecified multiple injuries
+  description: Guided coding for unspecified multiple injuries
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T07
+nodes:
+- id: q_T07
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T07_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T07_XXXD
+  - text: sequela
+    code: sequela
+    next: t_T07_XXXS
+- id: t_T07_XXXA
+  type: terminal
+  code: T07.XXXA
+  description: Unspecified multiple injuries, initial encounter
+- id: t_T07_XXXD
+  type: terminal
+  code: T07.XXXD
+  description: Unspecified multiple injuries, subsequent encounter
+- id: t_T07_XXXS
+  type: terminal
+  code: T07.XXXS
+  description: Unspecified multiple injuries, sequela

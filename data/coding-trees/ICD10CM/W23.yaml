@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W23
+  title: Caught, crushed, jammed or pinched in or between objects
+  description: Guided coding for caught, crushed, jammed or pinched in or between objects
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W23
+nodes:
+- id: q_W23
+  type: question
+  question: 'Select the specific type of caught, crushed, jammed or pinched in or between objects:'
+  answers:
+  - text: jammed, or pinched between moving objects
+    code: jammed_or_pinched_between_movi
+    next: q_W23_0
+  - text: jammed, or pinched between stationary objects
+    code: jammed_or_pinched_between_stat
+    next: q_W23_1
+  - text: between a moving and stationary object
+    code: between_a_moving_and_stationar
+    next: q_W23_2
+- id: q_W23_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W23_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W23_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W23_0XXS
+- id: q_W23_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W23_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W23_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W23_1XXS
+- id: q_W23_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W23_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W23_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W23_2XXS
+- id: t_W23_0XXA
+  type: terminal
+  code: W23.0XXA
+  description: Caught, crushed, jammed, or pinched between moving objects, initial encounter
+- id: t_W23_0XXD
+  type: terminal
+  code: W23.0XXD
+  description: Caught, crushed, jammed, or pinched between moving objects, subsequent encounter
+- id: t_W23_0XXS
+  type: terminal
+  code: W23.0XXS
+  description: Caught, crushed, jammed, or pinched between moving objects, sequela
+- id: t_W23_1XXA
+  type: terminal
+  code: W23.1XXA
+  description: Caught, crushed, jammed, or pinched between stationary objects, initial encounter
+- id: t_W23_1XXD
+  type: terminal
+  code: W23.1XXD
+  description: Caught, crushed, jammed, or pinched between stationary objects, subsequent encounter
+- id: t_W23_1XXS
+  type: terminal
+  code: W23.1XXS
+  description: Caught, crushed, jammed, or pinched between stationary objects, sequela
+- id: t_W23_2XXA
+  type: terminal
+  code: W23.2XXA
+  description: Caught, crushed, jammed or pinched between a moving and stationary object, initial encounter
+- id: t_W23_2XXD
+  type: terminal
+  code: W23.2XXD
+  description: Caught, crushed, jammed or pinched between a moving and stationary object, subsequent encounter
+- id: t_W23_2XXS
+  type: terminal
+  code: W23.2XXS
+  description: Caught, crushed, jammed or pinched between a moving and stationary object, sequela

@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C78
+  title: Secondary malignant neoplasm of respiratory and digestive organs
+  description: Guided coding for secondary malignant neoplasm of respiratory and digestive organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C78
+nodes:
+- id: q_C78
+  type: question
+  question: 'Select the specific type of secondary malignant neoplasm of respiratory and digestive organs:'
+  answers:
+  - text: lung
+    code: lung
+    next: q_C78_0
+  - text: mediastinum
+    code: mediastinum
+    next: t_C78_1
+  - text: pleura
+    code: pleura
+    next: t_C78_2
+  - text: other and unspecified respiratory organs
+    code: other_and_unspecified_respirat
+    next: q_C78_3
+  - text: small intestine
+    code: small_intestine
+    next: t_C78_4
+  - text: large intestine and rectum
+    code: large_intestine_and_rectum
+    next: t_C78_5
+  - text: retroperitoneum and peritoneum
+    code: retroperitoneum_and_peritoneum
+    next: t_C78_6
+  - text: liver and intrahepatic bile duct
+    code: liver_and_intrahepatic_bile_du
+    next: t_C78_7
+  - text: other and unspecified digestive organs
+    code: other_and_unspecified_digestiv
+    next: q_C78_8
+- id: q_C78_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lung
+    code: unspecified_lung
+    next: t_C78_00
+  - text: right lung
+    code: right_lung
+    next: t_C78_01
+  - text: left lung
+    code: left_lung
+    next: t_C78_02
+- id: q_C78_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified respiratory organ
+    code: unspecified_respiratory_organ
+    next: t_C78_30
+  - text: respiratory organs
+    code: respiratory_organs
+    next: t_C78_39
+- id: q_C78_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified digestive organ
+    code: unspecified_digestive_organ
+    next: t_C78_80
+  - text: digestive organs
+    code: digestive_organs
+    next: t_C78_89
+- id: t_C78_00
+  type: terminal
+  code: C78.00
+  description: Secondary malignant neoplasm of unspecified lung
+- id: t_C78_01
+  type: terminal
+  code: C78.01
+  description: Secondary malignant neoplasm of right lung
+- id: t_C78_02
+  type: terminal
+  code: C78.02
+  description: Secondary malignant neoplasm of left lung
+- id: t_C78_1
+  type: terminal
+  code: C78.1
+  description: Secondary malignant neoplasm of mediastinum
+- id: t_C78_2
+  type: terminal
+  code: C78.2
+  description: Secondary malignant neoplasm of pleura
+- id: t_C78_30
+  type: terminal
+  code: C78.30
+  description: Secondary malignant neoplasm of unspecified respiratory organ
+- id: t_C78_39
+  type: terminal
+  code: C78.39
+  description: Secondary malignant neoplasm of other respiratory organs
+- id: t_C78_4
+  type: terminal
+  code: C78.4
+  description: Secondary malignant neoplasm of small intestine
+- id: t_C78_5
+  type: terminal
+  code: C78.5
+  description: Secondary malignant neoplasm of large intestine and rectum
+- id: t_C78_6
+  type: terminal
+  code: C78.6
+  description: Secondary malignant neoplasm of retroperitoneum and peritoneum
+- id: t_C78_7
+  type: terminal
+  code: C78.7
+  description: Secondary malignant neoplasm of liver and intrahepatic bile duct
+- id: t_C78_80
+  type: terminal
+  code: C78.80
+  description: Secondary malignant neoplasm of unspecified digestive organ
+- id: t_C78_89
+  type: terminal
+  code: C78.89
+  description: Secondary malignant neoplasm of other digestive organs

@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C71
+  title: Malignant neoplasm of brain
+  description: Guided coding for malignant neoplasm of brain
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C71
+nodes:
+- id: q_C71
+  type: question
+  question: 'Select the specific type of malignant neoplasm of brain:'
+  answers:
+  - text: cerebrum, except lobes and ventricles
+    code: cerebrum_except_lobes_and_vent
+    next: t_C71_0
+  - text: frontal lobe
+    code: frontal_lobe
+    next: t_C71_1
+  - text: temporal lobe
+    code: temporal_lobe
+    next: t_C71_2
+  - text: parietal lobe
+    code: parietal_lobe
+    next: t_C71_3
+  - text: occipital lobe
+    code: occipital_lobe
+    next: t_C71_4
+  - text: cerebral ventricle
+    code: cerebral_ventricle
+    next: t_C71_5
+  - text: cerebellum
+    code: cerebellum
+    next: t_C71_6
+  - text: stem
+    code: stem
+    next: t_C71_7
+  - text: overlapping sites of brain
+    code: overlapping_sites_of_brain
+    next: t_C71_8
+  - text: unspecified
+    code: unspecified
+    next: t_C71_9
+- id: t_C71_0
+  type: terminal
+  code: C71.0
+  description: Malignant neoplasm of cerebrum, except lobes and ventricles
+- id: t_C71_1
+  type: terminal
+  code: C71.1
+  description: Malignant neoplasm of frontal lobe
+- id: t_C71_2
+  type: terminal
+  code: C71.2
+  description: Malignant neoplasm of temporal lobe
+- id: t_C71_3
+  type: terminal
+  code: C71.3
+  description: Malignant neoplasm of parietal lobe
+- id: t_C71_4
+  type: terminal
+  code: C71.4
+  description: Malignant neoplasm of occipital lobe
+- id: t_C71_5
+  type: terminal
+  code: C71.5
+  description: Malignant neoplasm of cerebral ventricle
+- id: t_C71_6
+  type: terminal
+  code: C71.6
+  description: Malignant neoplasm of cerebellum
+- id: t_C71_7
+  type: terminal
+  code: C71.7
+  description: Malignant neoplasm of brain stem
+- id: t_C71_8
+  type: terminal
+  code: C71.8
+  description: Malignant neoplasm of overlapping sites of brain
+- id: t_C71_9
+  type: terminal
+  code: C71.9
+  description: Malignant neoplasm of brain, unspecified

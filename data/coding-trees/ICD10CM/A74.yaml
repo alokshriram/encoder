@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A74
+  title: Other diseases caused by chlamydiae
+  description: Guided coding for other diseases caused by chlamydiae
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A74
+nodes:
+- id: q_A74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chlamydial conjunctivitis
+    code: chlamydial_conjunctivitis
+    next: t_A74_0
+  - text: chlamydial diseases
+    code: chlamydial_diseases
+    next: q_A74_8
+  - text: Chlamydial infection, unspecified
+    code: chlamydial_infection_unspecifi
+    next: t_A74_9
+- id: q_A74_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chlamydial peritonitis
+    code: chlamydial_peritonitis
+    next: t_A74_81
+  - text: Other chlamydial diseases
+    code: other_chlamydial_diseases
+    next: t_A74_89
+- id: t_A74_0
+  type: terminal
+  code: A74.0
+  description: Chlamydial conjunctivitis
+- id: t_A74_81
+  type: terminal
+  code: A74.81
+  description: Chlamydial peritonitis
+- id: t_A74_89
+  type: terminal
+  code: A74.89
+  description: Other chlamydial diseases
+- id: t_A74_9
+  type: terminal
+  code: A74.9
+  description: Chlamydial infection, unspecified

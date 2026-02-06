@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C91
+  title: Lymphoid leukemia
+  description: Guided coding for lymphoid leukemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C91
+nodes:
+- id: q_C91
+  type: question
+  question: 'Select the specific type of lymphoid leukemia:'
+  answers:
+  - text: Acute lymphoblastic leukemia [ALL]
+    code: acute_lymphoblastic_leukemia_a
+    next: q_C91_0
+  - text: Chronic lymphocytic leukemia of B-cell type
+    code: chronic_lymphocytic_leukemia_o
+    next: q_C91_1
+  - text: Prolymphocytic leukemia of B-cell type
+    code: prolymphocytic_leukemia_of_b_c
+    next: q_C91_3
+  - text: Hairy cell leukemia
+    code: hairy_cell_leukemia
+    next: q_C91_4
+  - text: Adult T-cell lymphoma/leukemia (HTLV-1-associated)
+    code: adult_t_cell_lymphoma_leukemia
+    next: q_C91_5
+  - text: Prolymphocytic leukemia of T-cell type
+    code: prolymphocytic_leukemia_of_t_c
+    next: q_C91_6
+  - text: unspecified
+    code: unspecified
+    next: q_C91_9
+  - text: Mature B-cell leukemia Burkitt-type
+    code: mature_b_cell_leukemia_burkitt
+    next: q_C91_A
+  - text: Other lymphoid leukemia
+    code: other_lymphoid_leukemia
+    next: q_C91_Z
+- id: q_C91_0
+  type: question
+  question: 'Select the specific type of acute lymphoblastic leukemia [all]:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_00
+  - text: leukemia, in remission
+    code: leukemia_in_remission
+    next: t_C91_01
+  - text: leukemia, in relapse
+    code: leukemia_in_relapse
+    next: t_C91_02
+- id: q_C91_1
+  type: question
+  question: 'Select the specific type of chronic lymphocytic leukemia of b-cell type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_10
+  - text: in remission
+    code: in_remission
+    next: t_C91_11
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_12
+- id: q_C91_3
+  type: question
+  question: 'Select the specific type of prolymphocytic leukemia of b-cell type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_30
+  - text: in remission
+    code: in_remission
+    next: t_C91_31
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_32
+- id: q_C91_4
+  type: question
+  question: 'Select the specific type of hairy cell leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_40
+  - text: in remission
+    code: in_remission
+    next: t_C91_41
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_42
+- id: q_C91_5
+  type: question
+  question: 'Select the specific type of adult t-cell lymphoma/leukemia (htlv-1-associated):'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_50
+  - text: in remission
+    code: in_remission
+    next: t_C91_51
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_52
+- id: q_C91_6
+  type: question
+  question: 'Select the specific type of prolymphocytic leukemia of t-cell type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_60
+  - text: in remission
+    code: in_remission
+    next: t_C91_61
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_62
+- id: q_C91_9
+  type: question
+  question: 'Select the specific type of lymphoid leukemia, unspecified:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_90
+  - text: in remission
+    code: in_remission
+    next: t_C91_91
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_92
+- id: q_C91_A
+  type: question
+  question: 'Select the specific type of mature b-cell leukemia burkitt-type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_A0
+  - text: in remission
+    code: in_remission
+    next: t_C91_A1
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_A2
+- id: q_C91_Z
+  type: question
+  question: 'Select the specific type of other lymphoid leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C91_Z0
+  - text: in remission
+    code: in_remission
+    next: t_C91_Z1
+  - text: in relapse
+    code: in_relapse
+    next: t_C91_Z2
+- id: t_C91_00
+  type: terminal
+  code: C91.00
+  description: Acute lymphoblastic leukemia not having achieved remission
+- id: t_C91_01
+  type: terminal
+  code: C91.01
+  description: Acute lymphoblastic leukemia, in remission
+- id: t_C91_02
+  type: terminal
+  code: C91.02
+  description: Acute lymphoblastic leukemia, in relapse
+- id: t_C91_10
+  type: terminal
+  code: C91.10
+  description: Chronic lymphocytic leukemia of B-cell type not having achieved remission
+- id: t_C91_11
+  type: terminal
+  code: C91.11
+  description: Chronic lymphocytic leukemia of B-cell type in remission
+- id: t_C91_12
+  type: terminal
+  code: C91.12
+  description: Chronic lymphocytic leukemia of B-cell type in relapse
+- id: t_C91_30
+  type: terminal
+  code: C91.30
+  description: Prolymphocytic leukemia of B-cell type not having achieved remission
+- id: t_C91_31
+  type: terminal
+  code: C91.31
+  description: Prolymphocytic leukemia of B-cell type, in remission
+- id: t_C91_32
+  type: terminal
+  code: C91.32
+  description: Prolymphocytic leukemia of B-cell type, in relapse
+- id: t_C91_40
+  type: terminal
+  code: C91.40
+  description: Hairy cell leukemia not having achieved remission
+- id: t_C91_41
+  type: terminal
+  code: C91.41
+  description: Hairy cell leukemia, in remission
+- id: t_C91_42
+  type: terminal
+  code: C91.42
+  description: Hairy cell leukemia, in relapse
+- id: t_C91_50
+  type: terminal
+  code: C91.50
+  description: Adult T-cell lymphoma/leukemia (HTLV-1-associated) not having achieved remission
+- id: t_C91_51
+  type: terminal
+  code: C91.51
+  description: Adult T-cell lymphoma/leukemia (HTLV-1-associated), in remission
+- id: t_C91_52
+  type: terminal
+  code: C91.52
+  description: Adult T-cell lymphoma/leukemia (HTLV-1-associated), in relapse
+- id: t_C91_60
+  type: terminal
+  code: C91.60
+  description: Prolymphocytic leukemia of T-cell type not having achieved remission
+- id: t_C91_61
+  type: terminal
+  code: C91.61
+  description: Prolymphocytic leukemia of T-cell type, in remission
+- id: t_C91_62
+  type: terminal
+  code: C91.62
+  description: Prolymphocytic leukemia of T-cell type, in relapse
+- id: t_C91_90
+  type: terminal
+  code: C91.90
+  description: Lymphoid leukemia, unspecified not having achieved remission
+- id: t_C91_91
+  type: terminal
+  code: C91.91
+  description: Lymphoid leukemia, unspecified, in remission
+- id: t_C91_92
+  type: terminal
+  code: C91.92
+  description: Lymphoid leukemia, unspecified, in relapse
+- id: t_C91_A0
+  type: terminal
+  code: C91.A0
+  description: Mature B-cell leukemia Burkitt-type not having achieved remission
+- id: t_C91_A1
+  type: terminal
+  code: C91.A1
+  description: Mature B-cell leukemia Burkitt-type, in remission
+- id: t_C91_A2
+  type: terminal
+  code: C91.A2
+  description: Mature B-cell leukemia Burkitt-type, in relapse
+- id: t_C91_Z0
+  type: terminal
+  code: C91.Z0
+  description: Other lymphoid leukemia not having achieved remission
+- id: t_C91_Z1
+  type: terminal
+  code: C91.Z1
+  description: Other lymphoid leukemia, in remission
+- id: t_C91_Z2
+  type: terminal
+  code: C91.Z2
+  description: Other lymphoid leukemia, in relapse

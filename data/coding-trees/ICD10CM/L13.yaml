@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L13
+  title: Other bullous disorders
+  description: Guided coding for other bullous disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L13
+nodes:
+- id: q_L13
+  type: question
+  question: 'Select the specific type of other bullous disorders:'
+  answers:
+  - text: Dermatitis herpetiformis
+    code: dermatitis_herpetiformis
+    next: t_L13_0
+  - text: Subcorneal pustular dermatitis
+    code: subcorneal_pustular_dermatitis
+    next: t_L13_1
+  - text: specified bullous disorders
+    code: specified_bullous_disorders
+    next: t_L13_8
+  - text: Bullous disorder, unspecified
+    code: bullous_disorder_unspecified
+    next: t_L13_9
+- id: t_L13_0
+  type: terminal
+  code: L13.0
+  description: Dermatitis herpetiformis
+- id: t_L13_1
+  type: terminal
+  code: L13.1
+  description: Subcorneal pustular dermatitis
+- id: t_L13_8
+  type: terminal
+  code: L13.8
+  description: Other specified bullous disorders
+- id: t_L13_9
+  type: terminal
+  code: L13.9
+  description: Bullous disorder, unspecified

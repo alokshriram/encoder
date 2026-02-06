@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L71
+  title: Rosacea
+  description: Guided coding for rosacea
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L71
+nodes:
+- id: q_L71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Perioral dermatitis
+    code: perioral_dermatitis
+    next: t_L71_0
+  - text: Rhinophyma
+    code: rhinophyma
+    next: t_L71_1
+  - text: Other rosacea
+    code: other_rosacea
+    next: t_L71_8
+  - text: unspecified
+    code: unspecified
+    next: t_L71_9
+- id: t_L71_0
+  type: terminal
+  code: L71.0
+  description: Perioral dermatitis
+- id: t_L71_1
+  type: terminal
+  code: L71.1
+  description: Rhinophyma
+- id: t_L71_8
+  type: terminal
+  code: L71.8
+  description: Other rosacea
+- id: t_L71_9
+  type: terminal
+  code: L71.9
+  description: Rosacea, unspecified

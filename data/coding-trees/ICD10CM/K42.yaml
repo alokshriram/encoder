@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K42
+  title: Umbilical hernia
+  description: Guided coding for umbilical hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K42
+nodes:
+- id: q_K42
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with obstruction, without gangrene
+    code: with_obstruction_without_gangr
+    next: t_K42_0
+  - text: with gangrene
+    code: with_gangrene
+    next: t_K42_1
+  - text: without obstruction or gangrene
+    code: without_obstruction_or_gangren
+    next: t_K42_9
+- id: t_K42_0
+  type: terminal
+  code: K42.0
+  description: Umbilical hernia with obstruction, without gangrene
+- id: t_K42_1
+  type: terminal
+  code: K42.1
+  description: Umbilical hernia with gangrene
+- id: t_K42_9
+  type: terminal
+  code: K42.9
+  description: Umbilical hernia without obstruction or gangrene

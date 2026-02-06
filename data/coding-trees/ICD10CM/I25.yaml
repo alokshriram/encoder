@@ -1,0 +1,501 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I25
+  title: Chronic ischemic heart disease
+  description: Guided coding for chronic ischemic heart disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I25
+nodes:
+- id: q_I25
+  type: question
+  question: 'Select the specific type of chronic ischemic heart disease:'
+  answers:
+  - text: Atherosclerotic heart disease of native coronary artery
+    code: atherosclerotic_heart_disease_
+    next: q_I25_1
+  - text: Old myocardial infarction
+    code: old_myocardial_infarction
+    next: t_I25_2
+  - text: Aneurysm of heart
+    code: aneurysm_of_heart
+    next: t_I25_3
+  - text: Coronary artery aneurysm and dissection
+    code: coronary_artery_aneurysm_and_d
+    next: q_I25_4
+  - text: Ischemic cardiomyopathy
+    code: ischemic_cardiomyopathy
+    next: t_I25_5
+  - text: Silent myocardial ischemia
+    code: silent_myocardial_ischemia
+    next: t_I25_6
+  - text: Atherosclerosis of coronary artery bypass graft(s) and coronary artery of transplanted heart with angina pectoris
+    code: atherosclerosis_of_coronary_ar
+    next: q_I25_7
+  - text: Other forms of chronic ischemic heart disease
+    code: other_forms_of_chronic_ischemi
+    next: q_I25_8
+  - text: unspecified
+    code: unspecified
+    next: t_I25_9
+- id: q_I25_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_110
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_111
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_112
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_118
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_119
+- id: q_I25_1
+  type: question
+  question: 'Select the specific type of atherosclerotic heart disease of native coronary artery:'
+  answers:
+  - text: without angina pectoris
+    code: without_angina_pectoris
+    next: t_I25_10
+  - text: with angina pectoris
+    code: with_angina_pectoris
+    next: q_I25_11
+- id: q_I25_4
+  type: question
+  question: 'Select the specific type of coronary artery aneurysm and dissection:'
+  answers:
+  - text: Coronary artery aneurysm
+    code: coronary_artery_aneurysm
+    next: t_I25_41
+  - text: dissection
+    code: dissection
+    next: t_I25_42
+- id: q_I25_70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_700
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_701
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_702
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_708
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_709
+- id: q_I25_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_710
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_711
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_712
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_718
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_719
+- id: q_I25_72
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_720
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_721
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_722
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_728
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_729
+- id: q_I25_73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_730
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_731
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_732
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_738
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_739
+- id: q_I25_75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina
+    code: unstable_angina
+    next: t_I25_750
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_751
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_752
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_758
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_759
+- id: q_I25_76
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina
+    code: unstable_angina
+    next: t_I25_760
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_761
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_762
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_768
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_769
+- id: q_I25_79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unstable angina pectoris
+    code: unstable_angina_pectoris
+    next: t_I25_790
+  - text: with documented spasm
+    code: with_documented_spasm
+    next: t_I25_791
+  - text: refractory angina pectoris
+    code: refractory_angina_pectoris
+    next: t_I25_792
+  - text: other forms of angina pectoris
+    code: other_forms_of_angina_pectoris
+    next: t_I25_798
+  - text: unspecified angina pectoris
+    code: unspecified_angina_pectoris
+    next: t_I25_799
+- id: q_I25_7
+  type: question
+  question: 'Select the specific type of atherosclerosis of coronary artery bypass graft(s) and coronary artery of transplanted
+    heart with angina pectoris:'
+  answers:
+  - text: graft(s), unspecified, with angina pectoris
+    code: graft_s_unspecified_with_angin
+    next: q_I25_70
+  - text: autologous vein coronary artery bypass graft(s) with angina pectoris
+    code: autologous_vein_coronary_arter
+    next: q_I25_71
+  - text: autologous artery coronary artery bypass graft(s) with angina pectoris
+    code: autologous_artery_coronary_art
+    next: q_I25_72
+  - text: nonautologous biological coronary artery bypass graft(s) with angina pectoris
+    code: nonautologous_biological_coron
+    next: q_I25_73
+  - text: native coronary artery of transplanted heart with angina pectoris
+    code: native_coronary_artery_of_tran
+    next: q_I25_75
+  - text: bypass graft of coronary artery of transplanted heart with angina pectoris
+    code: bypass_graft_of_coronary_arter
+    next: q_I25_76
+  - text: other coronary artery bypass graft(s) with angina pectoris
+    code: other_coronary_artery_bypass_g
+    next: q_I25_79
+- id: q_I25_81
+  type: question
+  question: 'Select the specific type of atherosclerosis of other coronary vessels without angina pectoris:'
+  answers:
+  - text: coronary artery bypass graft(s) without angina pectoris
+    code: coronary_artery_bypass_graft_s
+    next: t_I25_810
+  - text: native coronary artery of transplanted heart without angina pectoris
+    code: native_coronary_artery_of_tran
+    next: t_I25_811
+  - text: bypass graft of coronary artery of transplanted heart without angina pectoris
+    code: bypass_graft_of_coronary_arter
+    next: t_I25_812
+- id: q_I25_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Atherosclerosis of other coronary vessels without angina pectoris
+    code: atherosclerosis_of_other_coron
+    next: q_I25_81
+  - text: Chronic total occlusion of coronary artery
+    code: chronic_total_occlusion_of_cor
+    next: t_I25_82
+  - text: Coronary atherosclerosis due to lipid rich plaque
+    code: coronary_atherosclerosis_due_t
+    next: t_I25_83
+  - text: Coronary atherosclerosis due to calcified coronary lesion
+    code: coronary_atherosclerosis_due_t_2
+    next: t_I25_84
+  - text: Chronic coronary microvascular dysfunction
+    code: chronic_coronary_microvascular
+    next: t_I25_85
+  - text: Other forms of chronic ischemic heart disease
+    code: other_forms_of_chronic_ischemi
+    next: t_I25_89
+- id: t_I25_10
+  type: terminal
+  code: I25.10
+  description: Atherosclerotic heart disease of native coronary artery without angina pectoris
+- id: t_I25_110
+  type: terminal
+  code: I25.110
+  description: Atherosclerotic heart disease of native coronary artery with unstable angina pectoris
+- id: t_I25_111
+  type: terminal
+  code: I25.111
+  description: Atherosclerotic heart disease of native coronary artery with angina pectoris with documented spasm
+- id: t_I25_112
+  type: terminal
+  code: I25.112
+  description: Atherosclerotic heart disease of native coronary artery with refractory angina pectoris
+- id: t_I25_118
+  type: terminal
+  code: I25.118
+  description: Atherosclerotic heart disease of native coronary artery with other forms of angina pectoris
+- id: t_I25_119
+  type: terminal
+  code: I25.119
+  description: Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris
+- id: t_I25_2
+  type: terminal
+  code: I25.2
+  description: Old myocardial infarction
+- id: t_I25_3
+  type: terminal
+  code: I25.3
+  description: Aneurysm of heart
+- id: t_I25_41
+  type: terminal
+  code: I25.41
+  description: Coronary artery aneurysm
+- id: t_I25_42
+  type: terminal
+  code: I25.42
+  description: Coronary artery dissection
+- id: t_I25_5
+  type: terminal
+  code: I25.5
+  description: Ischemic cardiomyopathy
+- id: t_I25_6
+  type: terminal
+  code: I25.6
+  description: Silent myocardial ischemia
+- id: t_I25_700
+  type: terminal
+  code: I25.700
+  description: Atherosclerosis of coronary artery bypass graft(s), unspecified, with unstable angina pectoris
+- id: t_I25_701
+  type: terminal
+  code: I25.701
+  description: Atherosclerosis of coronary artery bypass graft(s), unspecified, with angina pectoris with documented spasm
+- id: t_I25_702
+  type: terminal
+  code: I25.702
+  description: Atherosclerosis of coronary artery bypass graft(s), unspecified, with refractory angina pectoris
+- id: t_I25_708
+  type: terminal
+  code: I25.708
+  description: Atherosclerosis of coronary artery bypass graft(s), unspecified, with other forms of angina pectoris
+- id: t_I25_709
+  type: terminal
+  code: I25.709
+  description: Atherosclerosis of coronary artery bypass graft(s), unspecified, with unspecified angina pectoris
+- id: t_I25_710
+  type: terminal
+  code: I25.710
+  description: Atherosclerosis of autologous vein coronary artery bypass graft(s) with unstable angina pectoris
+- id: t_I25_711
+  type: terminal
+  code: I25.711
+  description: Atherosclerosis of autologous vein coronary artery bypass graft(s) with angina pectoris with documented spasm
+- id: t_I25_712
+  type: terminal
+  code: I25.712
+  description: Atherosclerosis of autologous vein coronary artery bypass graft(s) with refractory angina pectoris
+- id: t_I25_718
+  type: terminal
+  code: I25.718
+  description: Atherosclerosis of autologous vein coronary artery bypass graft(s) with other forms of angina pectoris
+- id: t_I25_719
+  type: terminal
+  code: I25.719
+  description: Atherosclerosis of autologous vein coronary artery bypass graft(s) with unspecified angina pectoris
+- id: t_I25_720
+  type: terminal
+  code: I25.720
+  description: Atherosclerosis of autologous artery coronary artery bypass graft(s) with unstable angina pectoris
+- id: t_I25_721
+  type: terminal
+  code: I25.721
+  description: Atherosclerosis of autologous artery coronary artery bypass graft(s) with angina pectoris with documented spasm
+- id: t_I25_722
+  type: terminal
+  code: I25.722
+  description: Atherosclerosis of autologous artery coronary artery bypass graft(s) with refractory angina pectoris
+- id: t_I25_728
+  type: terminal
+  code: I25.728
+  description: Atherosclerosis of autologous artery coronary artery bypass graft(s) with other forms of angina pectoris
+- id: t_I25_729
+  type: terminal
+  code: I25.729
+  description: Atherosclerosis of autologous artery coronary artery bypass graft(s) with unspecified angina pectoris
+- id: t_I25_730
+  type: terminal
+  code: I25.730
+  description: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unstable angina pectoris
+- id: t_I25_731
+  type: terminal
+  code: I25.731
+  description: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with angina pectoris with documented
+    spasm
+- id: t_I25_732
+  type: terminal
+  code: I25.732
+  description: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with refractory angina pectoris
+- id: t_I25_738
+  type: terminal
+  code: I25.738
+  description: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with other forms of angina pectoris
+- id: t_I25_739
+  type: terminal
+  code: I25.739
+  description: Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unspecified angina pectoris
+- id: t_I25_750
+  type: terminal
+  code: I25.750
+  description: Atherosclerosis of native coronary artery of transplanted heart with unstable angina
+- id: t_I25_751
+  type: terminal
+  code: I25.751
+  description: Atherosclerosis of native coronary artery of transplanted heart with angina pectoris with documented spasm
+- id: t_I25_752
+  type: terminal
+  code: I25.752
+  description: Atherosclerosis of native coronary artery of transplanted heart with refractory angina pectoris
+- id: t_I25_758
+  type: terminal
+  code: I25.758
+  description: Atherosclerosis of native coronary artery of transplanted heart with other forms of angina pectoris
+- id: t_I25_759
+  type: terminal
+  code: I25.759
+  description: Atherosclerosis of native coronary artery of transplanted heart with unspecified angina pectoris
+- id: t_I25_760
+  type: terminal
+  code: I25.760
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart with unstable angina
+- id: t_I25_761
+  type: terminal
+  code: I25.761
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart with angina pectoris with documented
+    spasm
+- id: t_I25_762
+  type: terminal
+  code: I25.762
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart with refractory angina pectoris
+- id: t_I25_768
+  type: terminal
+  code: I25.768
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart with other forms of angina pectoris
+- id: t_I25_769
+  type: terminal
+  code: I25.769
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart with unspecified angina pectoris
+- id: t_I25_790
+  type: terminal
+  code: I25.790
+  description: Atherosclerosis of other coronary artery bypass graft(s) with unstable angina pectoris
+- id: t_I25_791
+  type: terminal
+  code: I25.791
+  description: Atherosclerosis of other coronary artery bypass graft(s) with angina pectoris with documented spasm
+- id: t_I25_792
+  type: terminal
+  code: I25.792
+  description: Atherosclerosis of other coronary artery bypass graft(s) with refractory angina pectoris
+- id: t_I25_798
+  type: terminal
+  code: I25.798
+  description: Atherosclerosis of other coronary artery bypass graft(s) with other forms of angina pectoris
+- id: t_I25_799
+  type: terminal
+  code: I25.799
+  description: Atherosclerosis of other coronary artery bypass graft(s) with unspecified angina pectoris
+- id: t_I25_810
+  type: terminal
+  code: I25.810
+  description: Atherosclerosis of coronary artery bypass graft(s) without angina pectoris
+- id: t_I25_811
+  type: terminal
+  code: I25.811
+  description: Atherosclerosis of native coronary artery of transplanted heart without angina pectoris
+- id: t_I25_812
+  type: terminal
+  code: I25.812
+  description: Atherosclerosis of bypass graft of coronary artery of transplanted heart without angina pectoris
+- id: t_I25_82
+  type: terminal
+  code: I25.82
+  description: Chronic total occlusion of coronary artery
+- id: t_I25_83
+  type: terminal
+  code: I25.83
+  description: Coronary atherosclerosis due to lipid rich plaque
+- id: t_I25_84
+  type: terminal
+  code: I25.84
+  description: Coronary atherosclerosis due to calcified coronary lesion
+- id: t_I25_85
+  type: terminal
+  code: I25.85
+  description: Chronic coronary microvascular dysfunction
+- id: t_I25_89
+  type: terminal
+  code: I25.89
+  description: Other forms of chronic ischemic heart disease
+- id: t_I25_9
+  type: terminal
+  code: I25.9
+  description: Chronic ischemic heart disease, unspecified

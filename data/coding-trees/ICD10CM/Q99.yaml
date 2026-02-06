@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q99
+  title: Other chromosome abnormalities, not elsewhere classified
+  description: Guided coding for other chromosome abnormalities, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q99
+nodes:
+- id: q_Q99
+  type: question
+  question: 'Select the specific type of other chromosome abnormalities, not elsewhere classified:'
+  answers:
+  - text: Chimera 46, XX/46, XY
+    code: chimera_46_xx_46_xy
+    next: t_Q99_0
+  - text: 46, XX true hermaphrodite
+    code: 46_xx_true_hermaphrodite
+    next: t_Q99_1
+  - text: Fragile X chromosome
+    code: fragile_x_chromosome
+    next: t_Q99_2
+  - text: specified chromosome abnormalities
+    code: specified_chromosome_abnormali
+    next: q_Q99_8
+  - text: Chromosomal abnormality, unspecified
+    code: chromosomal_abnormality_unspec
+    next: t_Q99_9
+- id: q_Q99_81
+  type: question
+  question: What type?
+  answers:
+  - text: type 1
+    code: type_1
+    next: t_Q99_811
+  - text: type 2
+    code: type_2
+    next: t_Q99_812
+  - text: type 3
+    code: type_3
+    next: t_Q99_813
+  - text: Other Usher syndrome
+    code: other_usher_syndrome
+    next: t_Q99_818
+  - text: unspecified
+    code: unspecified
+    next: t_Q99_819
+- id: q_Q99_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Usher syndrome
+    code: usher_syndrome
+    next: q_Q99_81
+  - text: Other specified chromosome abnormalities
+    code: other_specified_chromosome_abn
+    next: t_Q99_89
+- id: t_Q99_0
+  type: terminal
+  code: Q99.0
+  description: Chimera 46, XX/46, XY
+- id: t_Q99_1
+  type: terminal
+  code: Q99.1
+  description: 46, XX true hermaphrodite
+- id: t_Q99_2
+  type: terminal
+  code: Q99.2
+  description: Fragile X chromosome
+- id: t_Q99_811
+  type: terminal
+  code: Q99.811
+  description: Usher syndrome, type 1
+- id: t_Q99_812
+  type: terminal
+  code: Q99.812
+  description: Usher syndrome, type 2
+- id: t_Q99_813
+  type: terminal
+  code: Q99.813
+  description: Usher syndrome, type 3
+- id: t_Q99_818
+  type: terminal
+  code: Q99.818
+  description: Other Usher syndrome
+- id: t_Q99_819
+  type: terminal
+  code: Q99.819
+  description: Usher syndrome, unspecified
+- id: t_Q99_89
+  type: terminal
+  code: Q99.89
+  description: Other specified chromosome abnormalities
+- id: t_Q99_9
+  type: terminal
+  code: Q99.9
+  description: Chromosomal abnormality, unspecified

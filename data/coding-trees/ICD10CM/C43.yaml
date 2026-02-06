@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C43
+  title: Malignant melanoma of skin
+  description: Guided coding for malignant melanoma of skin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C43
+nodes:
+- id: q_C43
+  type: question
+  question: 'Select the specific type of malignant melanoma of skin:'
+  answers:
+  - text: lip
+    code: lip
+    next: t_C43_0
+  - text: eyelid, including canthus
+    code: eyelid_including_canthus
+    next: q_C43_1
+  - text: ear and external auricular canal
+    code: ear_and_external_auricular_can
+    next: q_C43_2
+  - text: other and unspecified parts of face
+    code: other_and_unspecified_parts_of
+    next: q_C43_3
+  - text: scalp and neck
+    code: scalp_and_neck
+    next: t_C43_4
+  - text: trunk
+    code: trunk
+    next: q_C43_5
+  - text: upper limb, including shoulder
+    code: upper_limb_including_shoulder
+    next: q_C43_6
+  - text: lower limb, including hip
+    code: lower_limb_including_hip
+    next: q_C43_7
+  - text: overlapping sites of skin
+    code: overlapping_sites_of_skin
+    next: t_C43_8
+  - text: unspecified
+    code: unspecified
+    next: t_C43_9
+- id: q_C43_11
+  type: question
+  question: 'Select the specific type of malignant melanoma of right eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_C43_111
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_C43_112
+- id: q_C43_12
+  type: question
+  question: 'Select the specific type of malignant melanoma of left eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_C43_121
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_C43_122
+- id: q_C43_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eyelid, including canthus
+    code: unspecified_eyelid_including_c
+    next: t_C43_10
+  - text: right eyelid, including canthus
+    code: right_eyelid_including_canthus
+    next: q_C43_11
+  - text: left eyelid, including canthus
+    code: left_eyelid_including_canthus
+    next: q_C43_12
+- id: q_C43_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear and external auricular canal
+    code: unspecified_ear_and_external_a
+    next: t_C43_20
+  - text: right ear and external auricular canal
+    code: right_ear_and_external_auricul
+    next: t_C43_21
+  - text: left ear and external auricular canal
+    code: left_ear_and_external_auricula
+    next: t_C43_22
+- id: q_C43_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of face
+    code: unspecified_part_of_face
+    next: t_C43_30
+  - text: nose
+    code: nose
+    next: t_C43_31
+  - text: parts of face
+    code: parts_of_face
+    next: t_C43_39
+- id: q_C43_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: anal skin
+    code: anal_skin
+    next: t_C43_51
+  - text: skin of breast
+    code: skin_of_breast
+    next: t_C43_52
+  - text: other part of trunk
+    code: other_part_of_trunk
+    next: t_C43_59
+- id: q_C43_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_C43_60
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_C43_61
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_C43_62
+- id: q_C43_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_C43_70
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_C43_71
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_C43_72
+- id: t_C43_0
+  type: terminal
+  code: C43.0
+  description: Malignant melanoma of lip
+- id: t_C43_10
+  type: terminal
+  code: C43.10
+  description: Malignant melanoma of unspecified eyelid, including canthus
+- id: t_C43_111
+  type: terminal
+  code: C43.111
+  description: Malignant melanoma of right upper eyelid, including canthus
+- id: t_C43_112
+  type: terminal
+  code: C43.112
+  description: Malignant melanoma of right lower eyelid, including canthus
+- id: t_C43_121
+  type: terminal
+  code: C43.121
+  description: Malignant melanoma of left upper eyelid, including canthus
+- id: t_C43_122
+  type: terminal
+  code: C43.122
+  description: Malignant melanoma of left lower eyelid, including canthus
+- id: t_C43_20
+  type: terminal
+  code: C43.20
+  description: Malignant melanoma of unspecified ear and external auricular canal
+- id: t_C43_21
+  type: terminal
+  code: C43.21
+  description: Malignant melanoma of right ear and external auricular canal
+- id: t_C43_22
+  type: terminal
+  code: C43.22
+  description: Malignant melanoma of left ear and external auricular canal
+- id: t_C43_30
+  type: terminal
+  code: C43.30
+  description: Malignant melanoma of unspecified part of face
+- id: t_C43_31
+  type: terminal
+  code: C43.31
+  description: Malignant melanoma of nose
+- id: t_C43_39
+  type: terminal
+  code: C43.39
+  description: Malignant melanoma of other parts of face
+- id: t_C43_4
+  type: terminal
+  code: C43.4
+  description: Malignant melanoma of scalp and neck
+- id: t_C43_51
+  type: terminal
+  code: C43.51
+  description: Malignant melanoma of anal skin
+- id: t_C43_52
+  type: terminal
+  code: C43.52
+  description: Malignant melanoma of skin of breast
+- id: t_C43_59
+  type: terminal
+  code: C43.59
+  description: Malignant melanoma of other part of trunk
+- id: t_C43_60
+  type: terminal
+  code: C43.60
+  description: Malignant melanoma of unspecified upper limb, including shoulder
+- id: t_C43_61
+  type: terminal
+  code: C43.61
+  description: Malignant melanoma of right upper limb, including shoulder
+- id: t_C43_62
+  type: terminal
+  code: C43.62
+  description: Malignant melanoma of left upper limb, including shoulder
+- id: t_C43_70
+  type: terminal
+  code: C43.70
+  description: Malignant melanoma of unspecified lower limb, including hip
+- id: t_C43_71
+  type: terminal
+  code: C43.71
+  description: Malignant melanoma of right lower limb, including hip
+- id: t_C43_72
+  type: terminal
+  code: C43.72
+  description: Malignant melanoma of left lower limb, including hip
+- id: t_C43_8
+  type: terminal
+  code: C43.8
+  description: Malignant melanoma of overlapping sites of skin
+- id: t_C43_9
+  type: terminal
+  code: C43.9
+  description: Malignant melanoma of skin, unspecified

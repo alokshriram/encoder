@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: U07
+  title: Emergency use of U07
+  description: Guided coding for emergency use of u07
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_U07
+nodes:
+- id: q_U07
+  type: question
+  question: 'Select the specific type of emergency use of u07:'
+  answers:
+  - text: Vaping-related disorder
+    code: vaping_related_disorder
+    next: t_U07_0
+  - text: COVID-19
+    code: covid_19
+    next: t_U07_1
+- id: t_U07_0
+  type: terminal
+  code: U07.0
+  description: Vaping-related disorder
+- id: t_U07_1
+  type: terminal
+  code: U07.1
+  description: COVID-19

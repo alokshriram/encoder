@@ -1,0 +1,429 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G44
+  title: Other headache syndromes
+  description: Guided coding for other headache syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G44
+nodes:
+- id: q_G44
+  type: question
+  question: 'Select the specific type of other headache syndromes:'
+  answers:
+  - text: Cluster headaches and other trigeminal autonomic cephalgias (TAC)
+    code: cluster_headaches_and_other_tr
+    next: q_G44_0
+  - text: Vascular headache, not elsewhere classified
+    code: vascular_headache_not_elsewher
+    next: t_G44_1
+  - text: Tension-type headache
+    code: tension_type_headache
+    next: q_G44_2
+  - text: Post-traumatic headache
+    code: post_traumatic_headache
+    next: q_G44_3
+  - text: Drug-induced headache, not elsewhere classified
+    code: drug_induced_headache_not_else
+    next: q_G44_4
+  - text: Complicated headache syndromes
+    code: complicated_headache_syndromes
+    next: q_G44_5
+  - text: specified headache syndromes
+    code: specified_headache_syndromes
+    next: q_G44_8
+- id: q_G44_00
+  type: question
+  question: 'Select the specific type of cluster headache syndrome, unspecified:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_001
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_009
+- id: q_G44_01
+  type: question
+  question: 'Select the specific type of episodic cluster headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_011
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_019
+- id: q_G44_02
+  type: question
+  question: 'Select the specific type of chronic cluster headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_021
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_029
+- id: q_G44_03
+  type: question
+  question: 'Select the specific type of episodic paroxysmal hemicrania:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_031
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_039
+- id: q_G44_04
+  type: question
+  question: 'Select the specific type of chronic paroxysmal hemicrania:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_041
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_049
+- id: q_G44_05
+  type: question
+  question: 'Select the specific type of short lasting unilateral neuralgiform headache with conjunctival injection and tearing
+    (sunct):'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_051
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_059
+- id: q_G44_09
+  type: question
+  question: 'Select the specific type of other trigeminal autonomic cephalgias (tac):'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_091
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_099
+- id: q_G44_0
+  type: question
+  question: 'Select the specific type of cluster headaches and other trigeminal autonomic cephalgias (tac):'
+  answers:
+  - text: headache syndrome, unspecified
+    code: headache_syndrome_unspecified
+    next: q_G44_00
+  - text: Episodic cluster headache
+    code: episodic_cluster_headache
+    next: q_G44_01
+  - text: Chronic cluster headache
+    code: chronic_cluster_headache
+    next: q_G44_02
+  - text: Episodic paroxysmal hemicrania
+    code: episodic_paroxysmal_hemicrania
+    next: q_G44_03
+  - text: Chronic paroxysmal hemicrania
+    code: chronic_paroxysmal_hemicrania
+    next: q_G44_04
+  - text: Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT)
+    code: short_lasting_unilateral_neura
+    next: q_G44_05
+  - text: Other trigeminal autonomic cephalgias (TAC)
+    code: other_trigeminal_autonomic_cep
+    next: q_G44_09
+- id: q_G44_20
+  type: question
+  question: 'Select the specific type of tension-type headache, unspecified:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_201
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_209
+- id: q_G44_21
+  type: question
+  question: 'Select the specific type of episodic tension-type headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_211
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_219
+- id: q_G44_22
+  type: question
+  question: 'Select the specific type of chronic tension-type headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_221
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_229
+- id: q_G44_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_G44_20
+  - text: Episodic tension-type headache
+    code: episodic_tension_type_headache
+    next: q_G44_21
+  - text: Chronic tension-type headache
+    code: chronic_tension_type_headache
+    next: q_G44_22
+- id: q_G44_30
+  type: question
+  question: 'Select the specific type of post-traumatic headache, unspecified:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_301
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_309
+- id: q_G44_31
+  type: question
+  question: 'Select the specific type of acute post-traumatic headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_311
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_319
+- id: q_G44_32
+  type: question
+  question: 'Select the specific type of chronic post-traumatic headache:'
+  answers:
+  - text: intractable
+    code: intractable
+    next: t_G44_321
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_329
+- id: q_G44_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_G44_30
+  - text: Acute post-traumatic headache
+    code: acute_post_traumatic_headache
+    next: q_G44_31
+  - text: Chronic post-traumatic headache
+    code: chronic_post_traumatic_headach
+    next: q_G44_32
+- id: q_G44_4
+  type: question
+  question: 'Select the specific type of drug-induced headache, not elsewhere classified:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: t_G44_40
+  - text: intractable
+    code: intractable
+    next: t_G44_41
+- id: q_G44_5
+  type: question
+  question: 'Select the specific type of complicated headache syndromes:'
+  answers:
+  - text: Hemicrania continua
+    code: hemicrania_continua
+    next: t_G44_51
+  - text: New daily persistent headache (NDPH)
+    code: new_daily_persistent_headache_
+    next: t_G44_52
+  - text: Primary thunderclap headache
+    code: primary_thunderclap_headache
+    next: t_G44_53
+  - text: Other complicated headache syndrome
+    code: other_complicated_headache_syn
+    next: t_G44_59
+- id: q_G44_8
+  type: question
+  question: 'Select the specific type of other specified headache syndromes:'
+  answers:
+  - text: Hypnic headache
+    code: hypnic_headache
+    next: t_G44_81
+  - text: Headache associated with sexual activity
+    code: headache_associated_with_sexua
+    next: t_G44_82
+  - text: Primary cough headache
+    code: primary_cough_headache
+    next: t_G44_83
+  - text: Primary exertional headache
+    code: primary_exertional_headache
+    next: t_G44_84
+  - text: Primary stabbing headache
+    code: primary_stabbing_headache
+    next: t_G44_85
+  - text: Cervicogenic headache
+    code: cervicogenic_headache
+    next: t_G44_86
+  - text: headache syndrome
+    code: headache_syndrome
+    next: t_G44_89
+- id: t_G44_001
+  type: terminal
+  code: G44.001
+  description: Cluster headache syndrome, unspecified, intractable
+- id: t_G44_009
+  type: terminal
+  code: G44.009
+  description: Cluster headache syndrome, unspecified, not intractable
+- id: t_G44_011
+  type: terminal
+  code: G44.011
+  description: Episodic cluster headache, intractable
+- id: t_G44_019
+  type: terminal
+  code: G44.019
+  description: Episodic cluster headache, not intractable
+- id: t_G44_021
+  type: terminal
+  code: G44.021
+  description: Chronic cluster headache, intractable
+- id: t_G44_029
+  type: terminal
+  code: G44.029
+  description: Chronic cluster headache, not intractable
+- id: t_G44_031
+  type: terminal
+  code: G44.031
+  description: Episodic paroxysmal hemicrania, intractable
+- id: t_G44_039
+  type: terminal
+  code: G44.039
+  description: Episodic paroxysmal hemicrania, not intractable
+- id: t_G44_041
+  type: terminal
+  code: G44.041
+  description: Chronic paroxysmal hemicrania, intractable
+- id: t_G44_049
+  type: terminal
+  code: G44.049
+  description: Chronic paroxysmal hemicrania, not intractable
+- id: t_G44_051
+  type: terminal
+  code: G44.051
+  description: Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT), intractable
+- id: t_G44_059
+  type: terminal
+  code: G44.059
+  description: Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT), not intractable
+- id: t_G44_091
+  type: terminal
+  code: G44.091
+  description: Other trigeminal autonomic cephalgias (TAC), intractable
+- id: t_G44_099
+  type: terminal
+  code: G44.099
+  description: Other trigeminal autonomic cephalgias (TAC), not intractable
+- id: t_G44_1
+  type: terminal
+  code: G44.1
+  description: Vascular headache, not elsewhere classified
+- id: t_G44_201
+  type: terminal
+  code: G44.201
+  description: Tension-type headache, unspecified, intractable
+- id: t_G44_209
+  type: terminal
+  code: G44.209
+  description: Tension-type headache, unspecified, not intractable
+- id: t_G44_211
+  type: terminal
+  code: G44.211
+  description: Episodic tension-type headache, intractable
+- id: t_G44_219
+  type: terminal
+  code: G44.219
+  description: Episodic tension-type headache, not intractable
+- id: t_G44_221
+  type: terminal
+  code: G44.221
+  description: Chronic tension-type headache, intractable
+- id: t_G44_229
+  type: terminal
+  code: G44.229
+  description: Chronic tension-type headache, not intractable
+- id: t_G44_301
+  type: terminal
+  code: G44.301
+  description: Post-traumatic headache, unspecified, intractable
+- id: t_G44_309
+  type: terminal
+  code: G44.309
+  description: Post-traumatic headache, unspecified, not intractable
+- id: t_G44_311
+  type: terminal
+  code: G44.311
+  description: Acute post-traumatic headache, intractable
+- id: t_G44_319
+  type: terminal
+  code: G44.319
+  description: Acute post-traumatic headache, not intractable
+- id: t_G44_321
+  type: terminal
+  code: G44.321
+  description: Chronic post-traumatic headache, intractable
+- id: t_G44_329
+  type: terminal
+  code: G44.329
+  description: Chronic post-traumatic headache, not intractable
+- id: t_G44_40
+  type: terminal
+  code: G44.40
+  description: Drug-induced headache, not elsewhere classified, not intractable
+- id: t_G44_41
+  type: terminal
+  code: G44.41
+  description: Drug-induced headache, not elsewhere classified, intractable
+- id: t_G44_51
+  type: terminal
+  code: G44.51
+  description: Hemicrania continua
+- id: t_G44_52
+  type: terminal
+  code: G44.52
+  description: New daily persistent headache (NDPH)
+- id: t_G44_53
+  type: terminal
+  code: G44.53
+  description: Primary thunderclap headache
+- id: t_G44_59
+  type: terminal
+  code: G44.59
+  description: Other complicated headache syndrome
+- id: t_G44_81
+  type: terminal
+  code: G44.81
+  description: Hypnic headache
+- id: t_G44_82
+  type: terminal
+  code: G44.82
+  description: Headache associated with sexual activity
+- id: t_G44_83
+  type: terminal
+  code: G44.83
+  description: Primary cough headache
+- id: t_G44_84
+  type: terminal
+  code: G44.84
+  description: Primary exertional headache
+- id: t_G44_85
+  type: terminal
+  code: G44.85
+  description: Primary stabbing headache
+- id: t_G44_86
+  type: terminal
+  code: G44.86
+  description: Cervicogenic headache
+- id: t_G44_89
+  type: terminal
+  code: G44.89
+  description: Other headache syndrome

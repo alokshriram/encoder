@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A98
+  title: Other viral hemorrhagic fevers, not elsewhere classified
+  description: Guided coding for other viral hemorrhagic fevers, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A98
+nodes:
+- id: q_A98
+  type: question
+  question: 'Select the specific type of other viral hemorrhagic fevers, not elsewhere classified:'
+  answers:
+  - text: Crimean-Congo hemorrhagic fever
+    code: crimean_congo_hemorrhagic_feve
+    next: t_A98_0
+  - text: Omsk hemorrhagic fever
+    code: omsk_hemorrhagic_fever
+    next: t_A98_1
+  - text: Kyasanur Forest disease
+    code: kyasanur_forest_disease
+    next: t_A98_2
+  - text: Marburg virus disease
+    code: marburg_virus_disease
+    next: t_A98_3
+  - text: Ebola virus disease
+    code: ebola_virus_disease
+    next: t_A98_4
+  - text: Hemorrhagic fever with renal syndrome
+    code: hemorrhagic_fever_with_renal_s
+    next: t_A98_5
+  - text: specified viral hemorrhagic fevers
+    code: specified_viral_hemorrhagic_fe
+    next: t_A98_8
+- id: t_A98_0
+  type: terminal
+  code: A98.0
+  description: Crimean-Congo hemorrhagic fever
+- id: t_A98_1
+  type: terminal
+  code: A98.1
+  description: Omsk hemorrhagic fever
+- id: t_A98_2
+  type: terminal
+  code: A98.2
+  description: Kyasanur Forest disease
+- id: t_A98_3
+  type: terminal
+  code: A98.3
+  description: Marburg virus disease
+- id: t_A98_4
+  type: terminal
+  code: A98.4
+  description: Ebola virus disease
+- id: t_A98_5
+  type: terminal
+  code: A98.5
+  description: Hemorrhagic fever with renal syndrome
+- id: t_A98_8
+  type: terminal
+  code: A98.8
+  description: Other specified viral hemorrhagic fevers

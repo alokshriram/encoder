@@ -1,0 +1,1261 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M65
+  title: Synovitis and tenosynovitis
+  description: Guided coding for synovitis and tenosynovitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M65
+nodes:
+- id: q_M65
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abscess of tendon sheath
+    code: abscess_of_tendon_sheath
+    next: q_M65_0
+  - text: Other infective (teno)synovitis
+    code: other_infective_teno_synovitis
+    next: q_M65_1
+  - text: Calcific tendinitis
+    code: calcific_tendinitis
+    next: q_M65_2
+  - text: Trigger finger
+    code: trigger_finger
+    next: q_M65_3
+  - text: Radial styloid tenosynovitis [de Quervain]
+    code: radial_styloid_tenosynovitis_d
+    next: t_M65_4
+  - text: Other synovitis and tenosynovitis
+    code: other_synovitis_and_tenosynovi
+    next: q_M65_8
+  - text: unspecified
+    code: unspecified
+    next: q_M65_9
+- id: q_M65_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M65_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M65_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M65_019
+- id: q_M65_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M65_021
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M65_022
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M65_029
+- id: q_M65_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M65_031
+  - text: left forearm
+    code: left_forearm
+    next: t_M65_032
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M65_039
+- id: q_M65_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M65_041
+  - text: left hand
+    code: left_hand
+    next: t_M65_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M65_049
+- id: q_M65_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M65_051
+  - text: left thigh
+    code: left_thigh
+    next: t_M65_052
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M65_059
+- id: q_M65_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M65_061
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M65_062
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M65_069
+- id: q_M65_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M65_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M65_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M65_079
+- id: q_M65_0
+  type: question
+  question: 'Select the specific type of abscess of tendon sheath:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M65_00
+  - text: shoulder
+    code: shoulder
+    next: q_M65_01
+  - text: upper arm
+    code: upper_arm
+    next: q_M65_02
+  - text: forearm
+    code: forearm
+    next: q_M65_03
+  - text: hand
+    code: hand
+    next: q_M65_04
+  - text: thigh
+    code: thigh
+    next: q_M65_05
+  - text: lower leg
+    code: lower_leg
+    next: q_M65_06
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M65_07
+  - text: other site
+    code: other_site
+    next: t_M65_08
+- id: q_M65_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M65_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M65_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M65_119
+- id: q_M65_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M65_121
+  - text: left elbow
+    code: left_elbow
+    next: t_M65_122
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M65_129
+- id: q_M65_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M65_131
+  - text: left wrist
+    code: left_wrist
+    next: t_M65_132
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M65_139
+- id: q_M65_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M65_141
+  - text: left hand
+    code: left_hand
+    next: t_M65_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M65_149
+- id: q_M65_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M65_151
+  - text: left hip
+    code: left_hip
+    next: t_M65_152
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M65_159
+- id: q_M65_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M65_161
+  - text: left knee
+    code: left_knee
+    next: t_M65_162
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M65_169
+- id: q_M65_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M65_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M65_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M65_179
+- id: q_M65_1
+  type: question
+  question: 'Select the specific type of other infective (teno)synovitis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M65_10
+  - text: shoulder
+    code: shoulder
+    next: q_M65_11
+  - text: elbow
+    code: elbow
+    next: q_M65_12
+  - text: wrist
+    code: wrist
+    next: q_M65_13
+  - text: hand
+    code: hand
+    next: q_M65_14
+  - text: hip
+    code: hip
+    next: q_M65_15
+  - text: knee
+    code: knee
+    next: q_M65_16
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M65_17
+  - text: other site
+    code: other_site
+    next: t_M65_18
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M65_19
+- id: q_M65_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M65_221
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M65_222
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M65_229
+- id: q_M65_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M65_231
+  - text: left forearm
+    code: left_forearm
+    next: t_M65_232
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M65_239
+- id: q_M65_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M65_241
+  - text: left hand
+    code: left_hand
+    next: t_M65_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M65_249
+- id: q_M65_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M65_251
+  - text: left thigh
+    code: left_thigh
+    next: t_M65_252
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M65_259
+- id: q_M65_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M65_261
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M65_262
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M65_269
+- id: q_M65_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M65_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M65_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M65_279
+- id: q_M65_2
+  type: question
+  question: 'Select the specific type of calcific tendinitis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M65_20
+  - text: upper arm
+    code: upper_arm
+    next: q_M65_22
+  - text: forearm
+    code: forearm
+    next: q_M65_23
+  - text: hand
+    code: hand
+    next: q_M65_24
+  - text: thigh
+    code: thigh
+    next: q_M65_25
+  - text: lower leg
+    code: lower_leg
+    next: q_M65_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M65_27
+  - text: other site
+    code: other_site
+    next: t_M65_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M65_29
+- id: q_M65_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thumb
+    code: right_thumb
+    next: t_M65_311
+  - text: left thumb
+    code: left_thumb
+    next: t_M65_312
+  - text: unspecified thumb
+    code: unspecified_thumb
+    next: t_M65_319
+- id: q_M65_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right index finger
+    code: right_index_finger
+    next: t_M65_321
+  - text: left index finger
+    code: left_index_finger
+    next: t_M65_322
+  - text: unspecified index finger
+    code: unspecified_index_finger
+    next: t_M65_329
+- id: q_M65_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle finger
+    code: right_middle_finger
+    next: t_M65_331
+  - text: left middle finger
+    code: left_middle_finger
+    next: t_M65_332
+  - text: unspecified middle finger
+    code: unspecified_middle_finger
+    next: t_M65_339
+- id: q_M65_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ring finger
+    code: right_ring_finger
+    next: t_M65_341
+  - text: left ring finger
+    code: left_ring_finger
+    next: t_M65_342
+  - text: unspecified ring finger
+    code: unspecified_ring_finger
+    next: t_M65_349
+- id: q_M65_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right little finger
+    code: right_little_finger
+    next: t_M65_351
+  - text: left little finger
+    code: left_little_finger
+    next: t_M65_352
+  - text: unspecified little finger
+    code: unspecified_little_finger
+    next: t_M65_359
+- id: q_M65_3
+  type: question
+  question: 'Select the specific type of trigger finger:'
+  answers:
+  - text: unspecified finger
+    code: unspecified_finger
+    next: t_M65_30
+  - text: thumb
+    code: thumb
+    next: q_M65_31
+  - text: index finger
+    code: index_finger
+    next: q_M65_32
+  - text: middle finger
+    code: middle_finger
+    next: q_M65_33
+  - text: ring finger
+    code: ring_finger
+    next: q_M65_34
+  - text: little finger
+    code: little_finger
+    next: q_M65_35
+- id: q_M65_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M65_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M65_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M65_819
+- id: q_M65_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M65_821
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M65_822
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M65_829
+- id: q_M65_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M65_831
+  - text: left forearm
+    code: left_forearm
+    next: t_M65_832
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M65_839
+- id: q_M65_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M65_841
+  - text: left hand
+    code: left_hand
+    next: t_M65_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M65_849
+- id: q_M65_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M65_851
+  - text: left thigh
+    code: left_thigh
+    next: t_M65_852
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M65_859
+- id: q_M65_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M65_861
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M65_862
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M65_869
+- id: q_M65_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M65_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M65_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M65_879
+- id: q_M65_8
+  type: question
+  question: 'Select the specific type of other synovitis and tenosynovitis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M65_80
+  - text: shoulder
+    code: shoulder
+    next: q_M65_81
+  - text: upper arm
+    code: upper_arm
+    next: q_M65_82
+  - text: forearm
+    code: forearm
+    next: q_M65_83
+  - text: hand
+    code: hand
+    next: q_M65_84
+  - text: thigh
+    code: thigh
+    next: q_M65_85
+  - text: lower leg
+    code: lower_leg
+    next: q_M65_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M65_87
+  - text: other site
+    code: other_site
+    next: t_M65_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M65_89
+- id: q_M65_91
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M65_911
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M65_912
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M65_919
+- id: q_M65_92
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M65_921
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M65_922
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M65_929
+- id: q_M65_93
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M65_931
+  - text: left forearm
+    code: left_forearm
+    next: t_M65_932
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M65_939
+- id: q_M65_94
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M65_941
+  - text: left hand
+    code: left_hand
+    next: t_M65_942
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M65_949
+- id: q_M65_95
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M65_951
+  - text: left thigh
+    code: left_thigh
+    next: t_M65_952
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M65_959
+- id: q_M65_96
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M65_961
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M65_962
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M65_969
+- id: q_M65_97
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M65_971
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M65_972
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M65_979
+- id: q_M65_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified synovitis and tenosynovitis, unspecified site
+    code: unspecified_synovitis_and_teno
+    next: t_M65_90
+  - text: Unspecified synovitis and tenosynovitis, shoulder
+    code: unspecified_synovitis_and_teno_2
+    next: q_M65_91
+  - text: Unspecified synovitis and tenosynovitis, upper arm
+    code: unspecified_synovitis_and_teno_3
+    next: q_M65_92
+  - text: Unspecified synovitis and tenosynovitis, forearm
+    code: unspecified_synovitis_and_teno_4
+    next: q_M65_93
+  - text: Unspecified synovitis and tenosynovitis, hand
+    code: unspecified_synovitis_and_teno_5
+    next: q_M65_94
+  - text: Unspecified synovitis and tenosynovitis, thigh
+    code: unspecified_synovitis_and_teno_6
+    next: q_M65_95
+  - text: Unspecified synovitis and tenosynovitis, lower leg
+    code: unspecified_synovitis_and_teno_7
+    next: q_M65_96
+  - text: Unspecified synovitis and tenosynovitis, ankle and foot
+    code: unspecified_synovitis_and_teno_8
+    next: q_M65_97
+  - text: Unspecified synovitis and tenosynovitis, other site
+    code: unspecified_synovitis_and_teno_9
+    next: t_M65_98
+  - text: Unspecified synovitis and tenosynovitis, multiple sites
+    code: unspecified_synovitis_and_teno_10
+    next: t_M65_99
+- id: t_M65_00
+  type: terminal
+  code: M65.00
+  description: Abscess of tendon sheath, unspecified site
+- id: t_M65_011
+  type: terminal
+  code: M65.011
+  description: Abscess of tendon sheath, right shoulder
+- id: t_M65_012
+  type: terminal
+  code: M65.012
+  description: Abscess of tendon sheath, left shoulder
+- id: t_M65_019
+  type: terminal
+  code: M65.019
+  description: Abscess of tendon sheath, unspecified shoulder
+- id: t_M65_021
+  type: terminal
+  code: M65.021
+  description: Abscess of tendon sheath, right upper arm
+- id: t_M65_022
+  type: terminal
+  code: M65.022
+  description: Abscess of tendon sheath, left upper arm
+- id: t_M65_029
+  type: terminal
+  code: M65.029
+  description: Abscess of tendon sheath, unspecified upper arm
+- id: t_M65_031
+  type: terminal
+  code: M65.031
+  description: Abscess of tendon sheath, right forearm
+- id: t_M65_032
+  type: terminal
+  code: M65.032
+  description: Abscess of tendon sheath, left forearm
+- id: t_M65_039
+  type: terminal
+  code: M65.039
+  description: Abscess of tendon sheath, unspecified forearm
+- id: t_M65_041
+  type: terminal
+  code: M65.041
+  description: Abscess of tendon sheath, right hand
+- id: t_M65_042
+  type: terminal
+  code: M65.042
+  description: Abscess of tendon sheath, left hand
+- id: t_M65_049
+  type: terminal
+  code: M65.049
+  description: Abscess of tendon sheath, unspecified hand
+- id: t_M65_051
+  type: terminal
+  code: M65.051
+  description: Abscess of tendon sheath, right thigh
+- id: t_M65_052
+  type: terminal
+  code: M65.052
+  description: Abscess of tendon sheath, left thigh
+- id: t_M65_059
+  type: terminal
+  code: M65.059
+  description: Abscess of tendon sheath, unspecified thigh
+- id: t_M65_061
+  type: terminal
+  code: M65.061
+  description: Abscess of tendon sheath, right lower leg
+- id: t_M65_062
+  type: terminal
+  code: M65.062
+  description: Abscess of tendon sheath, left lower leg
+- id: t_M65_069
+  type: terminal
+  code: M65.069
+  description: Abscess of tendon sheath, unspecified lower leg
+- id: t_M65_071
+  type: terminal
+  code: M65.071
+  description: Abscess of tendon sheath, right ankle and foot
+- id: t_M65_072
+  type: terminal
+  code: M65.072
+  description: Abscess of tendon sheath, left ankle and foot
+- id: t_M65_079
+  type: terminal
+  code: M65.079
+  description: Abscess of tendon sheath, unspecified ankle and foot
+- id: t_M65_08
+  type: terminal
+  code: M65.08
+  description: Abscess of tendon sheath, other site
+- id: t_M65_10
+  type: terminal
+  code: M65.10
+  description: Other infective (teno)synovitis, unspecified site
+- id: t_M65_111
+  type: terminal
+  code: M65.111
+  description: Other infective (teno)synovitis, right shoulder
+- id: t_M65_112
+  type: terminal
+  code: M65.112
+  description: Other infective (teno)synovitis, left shoulder
+- id: t_M65_119
+  type: terminal
+  code: M65.119
+  description: Other infective (teno)synovitis, unspecified shoulder
+- id: t_M65_121
+  type: terminal
+  code: M65.121
+  description: Other infective (teno)synovitis, right elbow
+- id: t_M65_122
+  type: terminal
+  code: M65.122
+  description: Other infective (teno)synovitis, left elbow
+- id: t_M65_129
+  type: terminal
+  code: M65.129
+  description: Other infective (teno)synovitis, unspecified elbow
+- id: t_M65_131
+  type: terminal
+  code: M65.131
+  description: Other infective (teno)synovitis, right wrist
+- id: t_M65_132
+  type: terminal
+  code: M65.132
+  description: Other infective (teno)synovitis, left wrist
+- id: t_M65_139
+  type: terminal
+  code: M65.139
+  description: Other infective (teno)synovitis, unspecified wrist
+- id: t_M65_141
+  type: terminal
+  code: M65.141
+  description: Other infective (teno)synovitis, right hand
+- id: t_M65_142
+  type: terminal
+  code: M65.142
+  description: Other infective (teno)synovitis, left hand
+- id: t_M65_149
+  type: terminal
+  code: M65.149
+  description: Other infective (teno)synovitis, unspecified hand
+- id: t_M65_151
+  type: terminal
+  code: M65.151
+  description: Other infective (teno)synovitis, right hip
+- id: t_M65_152
+  type: terminal
+  code: M65.152
+  description: Other infective (teno)synovitis, left hip
+- id: t_M65_159
+  type: terminal
+  code: M65.159
+  description: Other infective (teno)synovitis, unspecified hip
+- id: t_M65_161
+  type: terminal
+  code: M65.161
+  description: Other infective (teno)synovitis, right knee
+- id: t_M65_162
+  type: terminal
+  code: M65.162
+  description: Other infective (teno)synovitis, left knee
+- id: t_M65_169
+  type: terminal
+  code: M65.169
+  description: Other infective (teno)synovitis, unspecified knee
+- id: t_M65_171
+  type: terminal
+  code: M65.171
+  description: Other infective (teno)synovitis, right ankle and foot
+- id: t_M65_172
+  type: terminal
+  code: M65.172
+  description: Other infective (teno)synovitis, left ankle and foot
+- id: t_M65_179
+  type: terminal
+  code: M65.179
+  description: Other infective (teno)synovitis, unspecified ankle and foot
+- id: t_M65_18
+  type: terminal
+  code: M65.18
+  description: Other infective (teno)synovitis, other site
+- id: t_M65_19
+  type: terminal
+  code: M65.19
+  description: Other infective (teno)synovitis, multiple sites
+- id: t_M65_20
+  type: terminal
+  code: M65.20
+  description: Calcific tendinitis, unspecified site
+- id: t_M65_221
+  type: terminal
+  code: M65.221
+  description: Calcific tendinitis, right upper arm
+- id: t_M65_222
+  type: terminal
+  code: M65.222
+  description: Calcific tendinitis, left upper arm
+- id: t_M65_229
+  type: terminal
+  code: M65.229
+  description: Calcific tendinitis, unspecified upper arm
+- id: t_M65_231
+  type: terminal
+  code: M65.231
+  description: Calcific tendinitis, right forearm
+- id: t_M65_232
+  type: terminal
+  code: M65.232
+  description: Calcific tendinitis, left forearm
+- id: t_M65_239
+  type: terminal
+  code: M65.239
+  description: Calcific tendinitis, unspecified forearm
+- id: t_M65_241
+  type: terminal
+  code: M65.241
+  description: Calcific tendinitis, right hand
+- id: t_M65_242
+  type: terminal
+  code: M65.242
+  description: Calcific tendinitis, left hand
+- id: t_M65_249
+  type: terminal
+  code: M65.249
+  description: Calcific tendinitis, unspecified hand
+- id: t_M65_251
+  type: terminal
+  code: M65.251
+  description: Calcific tendinitis, right thigh
+- id: t_M65_252
+  type: terminal
+  code: M65.252
+  description: Calcific tendinitis, left thigh
+- id: t_M65_259
+  type: terminal
+  code: M65.259
+  description: Calcific tendinitis, unspecified thigh
+- id: t_M65_261
+  type: terminal
+  code: M65.261
+  description: Calcific tendinitis, right lower leg
+- id: t_M65_262
+  type: terminal
+  code: M65.262
+  description: Calcific tendinitis, left lower leg
+- id: t_M65_269
+  type: terminal
+  code: M65.269
+  description: Calcific tendinitis, unspecified lower leg
+- id: t_M65_271
+  type: terminal
+  code: M65.271
+  description: Calcific tendinitis, right ankle and foot
+- id: t_M65_272
+  type: terminal
+  code: M65.272
+  description: Calcific tendinitis, left ankle and foot
+- id: t_M65_279
+  type: terminal
+  code: M65.279
+  description: Calcific tendinitis, unspecified ankle and foot
+- id: t_M65_28
+  type: terminal
+  code: M65.28
+  description: Calcific tendinitis, other site
+- id: t_M65_29
+  type: terminal
+  code: M65.29
+  description: Calcific tendinitis, multiple sites
+- id: t_M65_30
+  type: terminal
+  code: M65.30
+  description: Trigger finger, unspecified finger
+- id: t_M65_311
+  type: terminal
+  code: M65.311
+  description: Trigger thumb, right thumb
+- id: t_M65_312
+  type: terminal
+  code: M65.312
+  description: Trigger thumb, left thumb
+- id: t_M65_319
+  type: terminal
+  code: M65.319
+  description: Trigger thumb, unspecified thumb
+- id: t_M65_321
+  type: terminal
+  code: M65.321
+  description: Trigger finger, right index finger
+- id: t_M65_322
+  type: terminal
+  code: M65.322
+  description: Trigger finger, left index finger
+- id: t_M65_329
+  type: terminal
+  code: M65.329
+  description: Trigger finger, unspecified index finger
+- id: t_M65_331
+  type: terminal
+  code: M65.331
+  description: Trigger finger, right middle finger
+- id: t_M65_332
+  type: terminal
+  code: M65.332
+  description: Trigger finger, left middle finger
+- id: t_M65_339
+  type: terminal
+  code: M65.339
+  description: Trigger finger, unspecified middle finger
+- id: t_M65_341
+  type: terminal
+  code: M65.341
+  description: Trigger finger, right ring finger
+- id: t_M65_342
+  type: terminal
+  code: M65.342
+  description: Trigger finger, left ring finger
+- id: t_M65_349
+  type: terminal
+  code: M65.349
+  description: Trigger finger, unspecified ring finger
+- id: t_M65_351
+  type: terminal
+  code: M65.351
+  description: Trigger finger, right little finger
+- id: t_M65_352
+  type: terminal
+  code: M65.352
+  description: Trigger finger, left little finger
+- id: t_M65_359
+  type: terminal
+  code: M65.359
+  description: Trigger finger, unspecified little finger
+- id: t_M65_4
+  type: terminal
+  code: M65.4
+  description: Radial styloid tenosynovitis [de Quervain]
+- id: t_M65_80
+  type: terminal
+  code: M65.80
+  description: Other synovitis and tenosynovitis, unspecified site
+- id: t_M65_811
+  type: terminal
+  code: M65.811
+  description: Other synovitis and tenosynovitis, right shoulder
+- id: t_M65_812
+  type: terminal
+  code: M65.812
+  description: Other synovitis and tenosynovitis, left shoulder
+- id: t_M65_819
+  type: terminal
+  code: M65.819
+  description: Other synovitis and tenosynovitis, unspecified shoulder
+- id: t_M65_821
+  type: terminal
+  code: M65.821
+  description: Other synovitis and tenosynovitis, right upper arm
+- id: t_M65_822
+  type: terminal
+  code: M65.822
+  description: Other synovitis and tenosynovitis, left upper arm
+- id: t_M65_829
+  type: terminal
+  code: M65.829
+  description: Other synovitis and tenosynovitis, unspecified upper arm
+- id: t_M65_831
+  type: terminal
+  code: M65.831
+  description: Other synovitis and tenosynovitis, right forearm
+- id: t_M65_832
+  type: terminal
+  code: M65.832
+  description: Other synovitis and tenosynovitis, left forearm
+- id: t_M65_839
+  type: terminal
+  code: M65.839
+  description: Other synovitis and tenosynovitis, unspecified forearm
+- id: t_M65_841
+  type: terminal
+  code: M65.841
+  description: Other synovitis and tenosynovitis, right hand
+- id: t_M65_842
+  type: terminal
+  code: M65.842
+  description: Other synovitis and tenosynovitis, left hand
+- id: t_M65_849
+  type: terminal
+  code: M65.849
+  description: Other synovitis and tenosynovitis, unspecified hand
+- id: t_M65_851
+  type: terminal
+  code: M65.851
+  description: Other synovitis and tenosynovitis, right thigh
+- id: t_M65_852
+  type: terminal
+  code: M65.852
+  description: Other synovitis and tenosynovitis, left thigh
+- id: t_M65_859
+  type: terminal
+  code: M65.859
+  description: Other synovitis and tenosynovitis, unspecified thigh
+- id: t_M65_861
+  type: terminal
+  code: M65.861
+  description: Other synovitis and tenosynovitis, right lower leg
+- id: t_M65_862
+  type: terminal
+  code: M65.862
+  description: Other synovitis and tenosynovitis, left lower leg
+- id: t_M65_869
+  type: terminal
+  code: M65.869
+  description: Other synovitis and tenosynovitis, unspecified lower leg
+- id: t_M65_871
+  type: terminal
+  code: M65.871
+  description: Other synovitis and tenosynovitis, right ankle and foot
+- id: t_M65_872
+  type: terminal
+  code: M65.872
+  description: Other synovitis and tenosynovitis, left ankle and foot
+- id: t_M65_879
+  type: terminal
+  code: M65.879
+  description: Other synovitis and tenosynovitis, unspecified ankle and foot
+- id: t_M65_88
+  type: terminal
+  code: M65.88
+  description: Other synovitis and tenosynovitis, other site
+- id: t_M65_89
+  type: terminal
+  code: M65.89
+  description: Other synovitis and tenosynovitis, multiple sites
+- id: t_M65_90
+  type: terminal
+  code: M65.90
+  description: Unspecified synovitis and tenosynovitis, unspecified site
+- id: t_M65_911
+  type: terminal
+  code: M65.911
+  description: Unspecified synovitis and tenosynovitis, right shoulder
+- id: t_M65_912
+  type: terminal
+  code: M65.912
+  description: Unspecified synovitis and tenosynovitis, left shoulder
+- id: t_M65_919
+  type: terminal
+  code: M65.919
+  description: Unspecified synovitis and tenosynovitis, unspecified shoulder
+- id: t_M65_921
+  type: terminal
+  code: M65.921
+  description: Unspecified synovitis and tenosynovitis, right upper arm
+- id: t_M65_922
+  type: terminal
+  code: M65.922
+  description: Unspecified synovitis and tenosynovitis, left upper arm
+- id: t_M65_929
+  type: terminal
+  code: M65.929
+  description: Unspecified synovitis and tenosynovitis, unspecified upper arm
+- id: t_M65_931
+  type: terminal
+  code: M65.931
+  description: Unspecified synovitis and tenosynovitis, right forearm
+- id: t_M65_932
+  type: terminal
+  code: M65.932
+  description: Unspecified synovitis and tenosynovitis, left forearm
+- id: t_M65_939
+  type: terminal
+  code: M65.939
+  description: Unspecified synovitis and tenosynovitis, unspecified forearm
+- id: t_M65_941
+  type: terminal
+  code: M65.941
+  description: Unspecified synovitis and tenosynovitis, right hand
+- id: t_M65_942
+  type: terminal
+  code: M65.942
+  description: Unspecified synovitis and tenosynovitis, left hand
+- id: t_M65_949
+  type: terminal
+  code: M65.949
+  description: Unspecified synovitis and tenosynovitis, unspecified hand
+- id: t_M65_951
+  type: terminal
+  code: M65.951
+  description: Unspecified synovitis and tenosynovitis, right thigh
+- id: t_M65_952
+  type: terminal
+  code: M65.952
+  description: Unspecified synovitis and tenosynovitis, left thigh
+- id: t_M65_959
+  type: terminal
+  code: M65.959
+  description: Unspecified synovitis and tenosynovitis, unspecified thigh
+- id: t_M65_961
+  type: terminal
+  code: M65.961
+  description: Unspecified synovitis and tenosynovitis, right lower leg
+- id: t_M65_962
+  type: terminal
+  code: M65.962
+  description: Unspecified synovitis and tenosynovitis, left lower leg
+- id: t_M65_969
+  type: terminal
+  code: M65.969
+  description: Unspecified synovitis and tenosynovitis, unspecified lower leg
+- id: t_M65_971
+  type: terminal
+  code: M65.971
+  description: Unspecified synovitis and tenosynovitis, right ankle and foot
+- id: t_M65_972
+  type: terminal
+  code: M65.972
+  description: Unspecified synovitis and tenosynovitis, left ankle and foot
+- id: t_M65_979
+  type: terminal
+  code: M65.979
+  description: Unspecified synovitis and tenosynovitis, unspecified ankle and foot
+- id: t_M65_98
+  type: terminal
+  code: M65.98
+  description: Unspecified synovitis and tenosynovitis, other site
+- id: t_M65_99
+  type: terminal
+  code: M65.99
+  description: Unspecified synovitis and tenosynovitis, multiple sites

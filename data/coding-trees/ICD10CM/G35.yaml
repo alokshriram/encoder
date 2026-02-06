@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G35
+  title: Multiple sclerosis
+  description: Guided coding for multiple sclerosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G35
+nodes:
+- id: q_G35
+  type: question
+  question: 'Select the specific type of multiple sclerosis:'
+  answers:
+  - text: Relapsing-remitting multiple sclerosis
+    code: relapsing_remitting_multiple_s
+    next: t_G35_A
+  - text: Primary progressive multiple sclerosis
+    code: primary_progressive_multiple_s
+    next: q_G35_B
+  - text: Secondary progressive multiple sclerosis
+    code: secondary_progressive_multiple
+    next: q_G35_C
+  - text: unspecified
+    code: unspecified
+    next: t_G35_D
+- id: q_G35_B
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G35_B0
+  - text: Active primary progressive multiple sclerosis
+    code: active_primary_progressive_mul
+    next: t_G35_B1
+  - text: Non-active primary progressive multiple sclerosis
+    code: non_active_primary_progressive
+    next: t_G35_B2
+- id: q_G35_C
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G35_C0
+  - text: Active secondary progressive multiple sclerosis
+    code: active_secondary_progressive_m
+    next: t_G35_C1
+  - text: Non-active secondary progressive multiple sclerosis
+    code: non_active_secondary_progressi
+    next: t_G35_C2
+- id: t_G35_A
+  type: terminal
+  code: G35.A
+  description: Relapsing-remitting multiple sclerosis
+- id: t_G35_B0
+  type: terminal
+  code: G35.B0
+  description: Primary progressive multiple sclerosis, unspecified
+- id: t_G35_B1
+  type: terminal
+  code: G35.B1
+  description: Active primary progressive multiple sclerosis
+- id: t_G35_B2
+  type: terminal
+  code: G35.B2
+  description: Non-active primary progressive multiple sclerosis
+- id: t_G35_C0
+  type: terminal
+  code: G35.C0
+  description: Secondary progressive multiple sclerosis, unspecified
+- id: t_G35_C1
+  type: terminal
+  code: G35.C1
+  description: Active secondary progressive multiple sclerosis
+- id: t_G35_C2
+  type: terminal
+  code: G35.C2
+  description: Non-active secondary progressive multiple sclerosis
+- id: t_G35_D
+  type: terminal
+  code: G35.D
+  description: Multiple sclerosis, unspecified

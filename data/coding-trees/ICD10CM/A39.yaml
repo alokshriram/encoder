@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A39
+  title: Meningococcal infection
+  description: Guided coding for meningococcal infection
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A39
+nodes:
+- id: q_A39
+  type: question
+  question: 'Select the specific type of meningococcal infection:'
+  answers:
+  - text: meningitis
+    code: meningitis
+    next: t_A39_0
+  - text: Waterhouse-Friderichsen syndrome
+    code: waterhouse_friderichsen_syndro
+    next: t_A39_1
+  - text: Acute meningococcemia
+    code: acute_meningococcemia
+    next: t_A39_2
+  - text: Chronic meningococcemia
+    code: chronic_meningococcemia
+    next: t_A39_3
+  - text: Meningococcemia, unspecified
+    code: meningococcemia_unspecified
+    next: t_A39_4
+  - text: heart disease
+    code: heart_disease
+    next: q_A39_5
+  - text: Other meningococcal infections
+    code: other_meningococcal_infections
+    next: q_A39_8
+  - text: unspecified
+    code: unspecified
+    next: t_A39_9
+- id: q_A39_5
+  type: question
+  question: 'Select the specific type of meningococcal heart disease:'
+  answers:
+  - text: carditis, unspecified
+    code: carditis_unspecified
+    next: t_A39_50
+  - text: endocarditis
+    code: endocarditis
+    next: t_A39_51
+  - text: myocarditis
+    code: myocarditis
+    next: t_A39_52
+  - text: pericarditis
+    code: pericarditis
+    next: t_A39_53
+- id: q_A39_8
+  type: question
+  question: 'Select the specific type of other meningococcal infections:'
+  answers:
+  - text: Meningococcal encephalitis
+    code: meningococcal_encephalitis
+    next: t_A39_81
+  - text: Meningococcal retrobulbar neuritis
+    code: meningococcal_retrobulbar_neur
+    next: t_A39_82
+  - text: Meningococcal arthritis
+    code: meningococcal_arthritis
+    next: t_A39_83
+  - text: Postmeningococcal arthritis
+    code: postmeningococcal_arthritis
+    next: t_A39_84
+  - text: Other meningococcal infections
+    code: other_meningococcal_infections
+    next: t_A39_89
+- id: t_A39_0
+  type: terminal
+  code: A39.0
+  description: Meningococcal meningitis
+- id: t_A39_1
+  type: terminal
+  code: A39.1
+  description: Waterhouse-Friderichsen syndrome
+- id: t_A39_2
+  type: terminal
+  code: A39.2
+  description: Acute meningococcemia
+- id: t_A39_3
+  type: terminal
+  code: A39.3
+  description: Chronic meningococcemia
+- id: t_A39_4
+  type: terminal
+  code: A39.4
+  description: Meningococcemia, unspecified
+- id: t_A39_50
+  type: terminal
+  code: A39.50
+  description: Meningococcal carditis, unspecified
+- id: t_A39_51
+  type: terminal
+  code: A39.51
+  description: Meningococcal endocarditis
+- id: t_A39_52
+  type: terminal
+  code: A39.52
+  description: Meningococcal myocarditis
+- id: t_A39_53
+  type: terminal
+  code: A39.53
+  description: Meningococcal pericarditis
+- id: t_A39_81
+  type: terminal
+  code: A39.81
+  description: Meningococcal encephalitis
+- id: t_A39_82
+  type: terminal
+  code: A39.82
+  description: Meningococcal retrobulbar neuritis
+- id: t_A39_83
+  type: terminal
+  code: A39.83
+  description: Meningococcal arthritis
+- id: t_A39_84
+  type: terminal
+  code: A39.84
+  description: Postmeningococcal arthritis
+- id: t_A39_89
+  type: terminal
+  code: A39.89
+  description: Other meningococcal infections
+- id: t_A39_9
+  type: terminal
+  code: A39.9
+  description: Meningococcal infection, unspecified

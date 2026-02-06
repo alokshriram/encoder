@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W06
+  title: Fall from bed
+  description: Guided coding for fall from bed
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W06
+nodes:
+- id: q_W06
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W06_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W06_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W06_XXXS
+- id: t_W06_XXXA
+  type: terminal
+  code: W06.XXXA
+  description: Fall from bed, initial encounter
+- id: t_W06_XXXD
+  type: terminal
+  code: W06.XXXD
+  description: Fall from bed, subsequent encounter
+- id: t_W06_XXXS
+  type: terminal
+  code: W06.XXXS
+  description: Fall from bed, sequela

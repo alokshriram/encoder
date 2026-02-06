@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N61
+  title: Inflammatory disorders of breast
+  description: Guided coding for inflammatory disorders of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N61
+nodes:
+- id: q_N61
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Mastitis without abscess
+    code: mastitis_without_abscess
+    next: t_N61_0
+  - text: Abscess of the breast and nipple
+    code: abscess_of_the_breast_and_nipp
+    next: t_N61_1
+  - text: Granulomatous mastitis
+    code: granulomatous_mastitis
+    next: q_N61_2
+- id: q_N61_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_N61_20
+  - text: right breast
+    code: right_breast
+    next: t_N61_21
+  - text: left breast
+    code: left_breast
+    next: t_N61_22
+  - text: bilateral breast
+    code: bilateral_breast
+    next: t_N61_23
+- id: t_N61_0
+  type: terminal
+  code: N61.0
+  description: Mastitis without abscess
+- id: t_N61_1
+  type: terminal
+  code: N61.1
+  description: Abscess of the breast and nipple
+- id: t_N61_20
+  type: terminal
+  code: N61.20
+  description: Granulomatous mastitis, unspecified breast
+- id: t_N61_21
+  type: terminal
+  code: N61.21
+  description: Granulomatous mastitis, right breast
+- id: t_N61_22
+  type: terminal
+  code: N61.22
+  description: Granulomatous mastitis, left breast
+- id: t_N61_23
+  type: terminal
+  code: N61.23
+  description: Granulomatous mastitis, bilateral breast

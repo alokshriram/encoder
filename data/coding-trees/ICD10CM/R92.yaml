@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R92
+  title: Abnormal and inconclusive findings on diagnostic imaging of breast
+  description: Guided coding for abnormal and inconclusive findings on diagnostic imaging of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R92
+nodes:
+- id: q_R92
+  type: question
+  question: 'Select the specific type of abnormal and inconclusive findings on diagnostic imaging of breast:'
+  answers:
+  - text: Mammographic microcalcification found on diagnostic imaging of breast
+    code: mammographic_microcalcificatio
+    next: t_R92_0
+  - text: Mammographic calcification found on diagnostic imaging of breast
+    code: mammographic_calcification_fou
+    next: t_R92_1
+  - text: Inconclusive mammogram
+    code: inconclusive_mammogram
+    next: t_R92_2
+  - text: Mammographic density found on imaging of breast
+    code: mammographic_density_found_on_
+    next: q_R92_3
+  - text: Other abnormal and inconclusive findings on diagnostic imaging of breast
+    code: other_abnormal_and_inconclusiv
+    next: t_R92_8
+- id: q_R92_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: density, right breast
+    code: density_right_breast
+    next: t_R92_311
+  - text: density, left breast
+    code: density_left_breast
+    next: t_R92_312
+  - text: density, bilateral breasts
+    code: density_bilateral_breasts
+    next: t_R92_313
+- id: q_R92_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: density, right breast
+    code: density_right_breast
+    next: t_R92_321
+  - text: density, left breast
+    code: density_left_breast
+    next: t_R92_322
+  - text: density, bilateral breasts
+    code: density_bilateral_breasts
+    next: t_R92_323
+- id: q_R92_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: density, right breast
+    code: density_right_breast
+    next: t_R92_331
+  - text: density, left breast
+    code: density_left_breast
+    next: t_R92_332
+  - text: density, bilateral breasts
+    code: density_bilateral_breasts
+    next: t_R92_333
+- id: q_R92_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: density, right breast
+    code: density_right_breast
+    next: t_R92_341
+  - text: density, left breast
+    code: density_left_breast
+    next: t_R92_342
+  - text: density, bilateral breasts
+    code: density_bilateral_breasts
+    next: t_R92_343
+- id: q_R92_3
+  type: question
+  question: 'Select the specific type of mammographic density found on imaging of breast:'
+  answers:
+  - text: Dense breasts, unspecified
+    code: dense_breasts_unspecified
+    next: t_R92_30
+  - text: fatty tissue density of breast
+    code: fatty_tissue_density_of_breast
+    next: q_R92_31
+  - text: fibroglandular density of breast
+    code: fibroglandular_density_of_brea
+    next: q_R92_32
+  - text: heterogeneous density of breast
+    code: heterogeneous_density_of_breas
+    next: q_R92_33
+  - text: extreme density of breast
+    code: extreme_density_of_breast
+    next: q_R92_34
+- id: t_R92_0
+  type: terminal
+  code: R92.0
+  description: Mammographic microcalcification found on diagnostic imaging of breast
+- id: t_R92_1
+  type: terminal
+  code: R92.1
+  description: Mammographic calcification found on diagnostic imaging of breast
+- id: t_R92_2
+  type: terminal
+  code: R92.2
+  description: Inconclusive mammogram
+- id: t_R92_30
+  type: terminal
+  code: R92.30
+  description: Dense breasts, unspecified
+- id: t_R92_311
+  type: terminal
+  code: R92.311
+  description: Mammographic fatty tissue density, right breast
+- id: t_R92_312
+  type: terminal
+  code: R92.312
+  description: Mammographic fatty tissue density, left breast
+- id: t_R92_313
+  type: terminal
+  code: R92.313
+  description: Mammographic fatty tissue density, bilateral breasts
+- id: t_R92_321
+  type: terminal
+  code: R92.321
+  description: Mammographic fibroglandular density, right breast
+- id: t_R92_322
+  type: terminal
+  code: R92.322
+  description: Mammographic fibroglandular density, left breast
+- id: t_R92_323
+  type: terminal
+  code: R92.323
+  description: Mammographic fibroglandular density, bilateral breasts
+- id: t_R92_331
+  type: terminal
+  code: R92.331
+  description: Mammographic heterogeneous density, right breast
+- id: t_R92_332
+  type: terminal
+  code: R92.332
+  description: Mammographic heterogeneous density, left breast
+- id: t_R92_333
+  type: terminal
+  code: R92.333
+  description: Mammographic heterogeneous density, bilateral breasts
+- id: t_R92_341
+  type: terminal
+  code: R92.341
+  description: Mammographic extreme density, right breast
+- id: t_R92_342
+  type: terminal
+  code: R92.342
+  description: Mammographic extreme density, left breast
+- id: t_R92_343
+  type: terminal
+  code: R92.343
+  description: Mammographic extreme density, bilateral breasts
+- id: t_R92_8
+  type: terminal
+  code: R92.8
+  description: Other abnormal and inconclusive findings on diagnostic imaging of breast

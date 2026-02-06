@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R83
+  title: Abnormal findings in cerebrospinal fluid
+  description: Guided coding for abnormal findings in cerebrospinal fluid
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R83
+nodes:
+- id: q_R83
+  type: question
+  question: 'Select the specific type of abnormal findings in cerebrospinal fluid:'
+  answers:
+  - text: level of enzymes in cerebrospinal fluid
+    code: level_of_enzymes_in_cerebrospi
+    next: t_R83_0
+  - text: level of hormones in cerebrospinal fluid
+    code: level_of_hormones_in_cerebrosp
+    next: t_R83_1
+  - text: level of other drugs, medicaments and biological substances in cerebrospinal fluid
+    code: level_of_other_drugs_medicamen
+    next: t_R83_2
+  - text: level of substances chiefly nonmedicinal as to source in cerebrospinal fluid
+    code: level_of_substances_chiefly_no
+    next: t_R83_3
+  - text: immunological findings in cerebrospinal fluid
+    code: immunological_findings_in_cere
+    next: t_R83_4
+  - text: microbiological findings in cerebrospinal fluid
+    code: microbiological_findings_in_ce
+    next: t_R83_5
+  - text: cytological findings in cerebrospinal fluid
+    code: cytological_findings_in_cerebr
+    next: t_R83_6
+  - text: Other abnormal findings in cerebrospinal fluid
+    code: other_abnormal_findings_in_cer
+    next: t_R83_8
+  - text: Unspecified abnormal finding in cerebrospinal fluid
+    code: unspecified_abnormal_finding_i
+    next: t_R83_9
+- id: t_R83_0
+  type: terminal
+  code: R83.0
+  description: Abnormal level of enzymes in cerebrospinal fluid
+- id: t_R83_1
+  type: terminal
+  code: R83.1
+  description: Abnormal level of hormones in cerebrospinal fluid
+- id: t_R83_2
+  type: terminal
+  code: R83.2
+  description: Abnormal level of other drugs, medicaments and biological substances in cerebrospinal fluid
+- id: t_R83_3
+  type: terminal
+  code: R83.3
+  description: Abnormal level of substances chiefly nonmedicinal as to source in cerebrospinal fluid
+- id: t_R83_4
+  type: terminal
+  code: R83.4
+  description: Abnormal immunological findings in cerebrospinal fluid
+- id: t_R83_5
+  type: terminal
+  code: R83.5
+  description: Abnormal microbiological findings in cerebrospinal fluid
+- id: t_R83_6
+  type: terminal
+  code: R83.6
+  description: Abnormal cytological findings in cerebrospinal fluid
+- id: t_R83_8
+  type: terminal
+  code: R83.8
+  description: Other abnormal findings in cerebrospinal fluid
+- id: t_R83_9
+  type: terminal
+  code: R83.9
+  description: Unspecified abnormal finding in cerebrospinal fluid

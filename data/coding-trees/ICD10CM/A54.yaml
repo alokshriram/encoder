@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A54
+  title: Gonococcal infection
+  description: Guided coding for gonococcal infection
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A54
+nodes:
+- id: q_A54
+  type: question
+  question: 'Select the specific type of gonococcal infection:'
+  answers:
+  - text: of lower genitourinary tract without periurethral or accessory gland abscess
+    code: of_lower_genitourinary_tract_w
+    next: q_A54_0
+  - text: of lower genitourinary tract with periurethral and accessory gland abscess
+    code: of_lower_genitourinary_tract_w_2
+    next: t_A54_1
+  - text: pelviperitonitis and other gonococcal genitourinary infection
+    code: pelviperitonitis_and_other_gon
+    next: q_A54_2
+  - text: of eye
+    code: of_eye
+    next: q_A54_3
+  - text: of musculoskeletal system
+    code: of_musculoskeletal_system
+    next: q_A54_4
+  - text: pharyngitis
+    code: pharyngitis
+    next: t_A54_5
+  - text: of anus and rectum
+    code: of_anus_and_rectum
+    next: t_A54_6
+  - text: Other gonococcal infections
+    code: other_gonococcal_infections
+    next: q_A54_8
+  - text: unspecified
+    code: unspecified
+    next: t_A54_9
+- id: q_A54_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: tract, unspecified
+    code: tract_unspecified
+    next: t_A54_00
+  - text: cystitis and urethritis, unspecified
+    code: cystitis_and_urethritis_unspec
+    next: t_A54_01
+  - text: vulvovaginitis, unspecified
+    code: vulvovaginitis_unspecified
+    next: t_A54_02
+  - text: cervicitis, unspecified
+    code: cervicitis_unspecified
+    next: t_A54_03
+  - text: Other gonococcal infection of lower genitourinary tract
+    code: other_gonococcal_infection_of_
+    next: t_A54_09
+- id: q_A54_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infection of kidney and ureter
+    code: infection_of_kidney_and_ureter
+    next: t_A54_21
+  - text: prostatitis
+    code: prostatitis
+    next: t_A54_22
+  - text: infection of other male genital organs
+    code: infection_of_other_male_genita
+    next: t_A54_23
+  - text: female pelvic inflammatory disease
+    code: female_pelvic_inflammatory_dis
+    next: t_A54_24
+  - text: Other gonococcal genitourinary infections
+    code: other_gonococcal_genitourinary
+    next: t_A54_29
+- id: q_A54_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A54_30
+  - text: conjunctivitis
+    code: conjunctivitis
+    next: t_A54_31
+  - text: iridocyclitis
+    code: iridocyclitis
+    next: t_A54_32
+  - text: keratitis
+    code: keratitis
+    next: t_A54_33
+  - text: Other gonococcal eye infection
+    code: other_gonococcal_eye_infection
+    next: t_A54_39
+- id: q_A54_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A54_40
+  - text: spondylopathy
+    code: spondylopathy
+    next: t_A54_41
+  - text: arthritis
+    code: arthritis
+    next: t_A54_42
+  - text: osteomyelitis
+    code: osteomyelitis
+    next: t_A54_43
+  - text: other musculoskeletal tissue
+    code: other_musculoskeletal_tissue
+    next: t_A54_49
+- id: q_A54_8
+  type: question
+  question: 'Select the specific type of other gonococcal infections:'
+  answers:
+  - text: Gonococcal meningitis
+    code: gonococcal_meningitis
+    next: t_A54_81
+  - text: Gonococcal brain abscess
+    code: gonococcal_brain_abscess
+    next: t_A54_82
+  - text: Gonococcal heart infection
+    code: gonococcal_heart_infection
+    next: t_A54_83
+  - text: Gonococcal pneumonia
+    code: gonococcal_pneumonia
+    next: t_A54_84
+  - text: Gonococcal peritonitis
+    code: gonococcal_peritonitis
+    next: t_A54_85
+  - text: Gonococcal sepsis
+    code: gonococcal_sepsis
+    next: t_A54_86
+  - text: Other gonococcal infections
+    code: other_gonococcal_infections
+    next: t_A54_89
+- id: t_A54_00
+  type: terminal
+  code: A54.00
+  description: Gonococcal infection of lower genitourinary tract, unspecified
+- id: t_A54_01
+  type: terminal
+  code: A54.01
+  description: Gonococcal cystitis and urethritis, unspecified
+- id: t_A54_02
+  type: terminal
+  code: A54.02
+  description: Gonococcal vulvovaginitis, unspecified
+- id: t_A54_03
+  type: terminal
+  code: A54.03
+  description: Gonococcal cervicitis, unspecified
+- id: t_A54_09
+  type: terminal
+  code: A54.09
+  description: Other gonococcal infection of lower genitourinary tract
+- id: t_A54_1
+  type: terminal
+  code: A54.1
+  description: Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess
+- id: t_A54_21
+  type: terminal
+  code: A54.21
+  description: Gonococcal infection of kidney and ureter
+- id: t_A54_22
+  type: terminal
+  code: A54.22
+  description: Gonococcal prostatitis
+- id: t_A54_23
+  type: terminal
+  code: A54.23
+  description: Gonococcal infection of other male genital organs
+- id: t_A54_24
+  type: terminal
+  code: A54.24
+  description: Gonococcal female pelvic inflammatory disease
+- id: t_A54_29
+  type: terminal
+  code: A54.29
+  description: Other gonococcal genitourinary infections
+- id: t_A54_30
+  type: terminal
+  code: A54.30
+  description: Gonococcal infection of eye, unspecified
+- id: t_A54_31
+  type: terminal
+  code: A54.31
+  description: Gonococcal conjunctivitis
+- id: t_A54_32
+  type: terminal
+  code: A54.32
+  description: Gonococcal iridocyclitis
+- id: t_A54_33
+  type: terminal
+  code: A54.33
+  description: Gonococcal keratitis
+- id: t_A54_39
+  type: terminal
+  code: A54.39
+  description: Other gonococcal eye infection
+- id: t_A54_40
+  type: terminal
+  code: A54.40
+  description: Gonococcal infection of musculoskeletal system, unspecified
+- id: t_A54_41
+  type: terminal
+  code: A54.41
+  description: Gonococcal spondylopathy
+- id: t_A54_42
+  type: terminal
+  code: A54.42
+  description: Gonococcal arthritis
+- id: t_A54_43
+  type: terminal
+  code: A54.43
+  description: Gonococcal osteomyelitis
+- id: t_A54_49
+  type: terminal
+  code: A54.49
+  description: Gonococcal infection of other musculoskeletal tissue
+- id: t_A54_5
+  type: terminal
+  code: A54.5
+  description: Gonococcal pharyngitis
+- id: t_A54_6
+  type: terminal
+  code: A54.6
+  description: Gonococcal infection of anus and rectum
+- id: t_A54_81
+  type: terminal
+  code: A54.81
+  description: Gonococcal meningitis
+- id: t_A54_82
+  type: terminal
+  code: A54.82
+  description: Gonococcal brain abscess
+- id: t_A54_83
+  type: terminal
+  code: A54.83
+  description: Gonococcal heart infection
+- id: t_A54_84
+  type: terminal
+  code: A54.84
+  description: Gonococcal pneumonia
+- id: t_A54_85
+  type: terminal
+  code: A54.85
+  description: Gonococcal peritonitis
+- id: t_A54_86
+  type: terminal
+  code: A54.86
+  description: Gonococcal sepsis
+- id: t_A54_89
+  type: terminal
+  code: A54.89
+  description: Other gonococcal infections
+- id: t_A54_9
+  type: terminal
+  code: A54.9
+  description: Gonococcal infection, unspecified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q28
+  title: Other congenital malformations of circulatory system
+  description: Guided coding for other congenital malformations of circulatory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q28
+nodes:
+- id: q_Q28
+  type: question
+  question: 'Select the specific type of other congenital malformations of circulatory system:'
+  answers:
+  - text: Arteriovenous malformation of precerebral vessels
+    code: arteriovenous_malformation_of_
+    next: t_Q28_0
+  - text: malformations of precerebral vessels
+    code: malformations_of_precerebral_v
+    next: t_Q28_1
+  - text: Arteriovenous malformation of cerebral vessels
+    code: arteriovenous_malformation_of__2
+    next: t_Q28_2
+  - text: malformations of cerebral vessels
+    code: malformations_of_cerebral_vess
+    next: t_Q28_3
+  - text: specified congenital malformations of circulatory system
+    code: specified_congenital_malformat
+    next: t_Q28_8
+  - text: Congenital malformation of circulatory system, unspecified
+    code: congenital_malformation_of_cir
+    next: t_Q28_9
+- id: t_Q28_0
+  type: terminal
+  code: Q28.0
+  description: Arteriovenous malformation of precerebral vessels
+- id: t_Q28_1
+  type: terminal
+  code: Q28.1
+  description: Other malformations of precerebral vessels
+- id: t_Q28_2
+  type: terminal
+  code: Q28.2
+  description: Arteriovenous malformation of cerebral vessels
+- id: t_Q28_3
+  type: terminal
+  code: Q28.3
+  description: Other malformations of cerebral vessels
+- id: t_Q28_8
+  type: terminal
+  code: Q28.8
+  description: Other specified congenital malformations of circulatory system
+- id: t_Q28_9
+  type: terminal
+  code: Q28.9
+  description: Congenital malformation of circulatory system, unspecified

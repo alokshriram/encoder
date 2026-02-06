@@ -1,0 +1,386 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H70
+  title: Mastoiditis and related conditions
+  description: Guided coding for mastoiditis and related conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H70
+nodes:
+- id: q_H70
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute mastoiditis
+    code: acute_mastoiditis
+    next: q_H70_0
+  - text: Chronic mastoiditis
+    code: chronic_mastoiditis
+    next: q_H70_1
+  - text: Petrositis
+    code: petrositis
+    next: q_H70_2
+  - text: Other mastoiditis and related conditions
+    code: other_mastoiditis_and_related_
+    next: q_H70_8
+  - text: Unspecified mastoiditis
+    code: unspecified_mastoiditis
+    next: q_H70_9
+- id: q_H70_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_001
+  - text: left ear
+    code: left_ear
+    next: t_H70_002
+  - text: bilateral
+    code: bilateral
+    next: t_H70_003
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_009
+- id: q_H70_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_011
+  - text: left ear
+    code: left_ear
+    next: t_H70_012
+  - text: bilateral
+    code: bilateral
+    next: t_H70_013
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_019
+- id: q_H70_09
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_091
+  - text: left ear
+    code: left_ear
+    next: t_H70_092
+  - text: bilateral
+    code: bilateral
+    next: t_H70_093
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_099
+- id: q_H70_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without complications
+    code: without_complications
+    next: q_H70_00
+  - text: Subperiosteal abscess of mastoid
+    code: subperiosteal_abscess_of_masto
+    next: q_H70_01
+  - text: with other complications
+    code: with_other_complications
+    next: q_H70_09
+- id: q_H70_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_10
+  - text: right ear
+    code: right_ear
+    next: t_H70_11
+  - text: left ear
+    code: left_ear
+    next: t_H70_12
+  - text: bilateral
+    code: bilateral
+    next: t_H70_13
+- id: q_H70_20
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_201
+  - text: left ear
+    code: left_ear
+    next: t_H70_202
+  - text: bilateral
+    code: bilateral
+    next: t_H70_203
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_209
+- id: q_H70_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_211
+  - text: left ear
+    code: left_ear
+    next: t_H70_212
+  - text: bilateral
+    code: bilateral
+    next: t_H70_213
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_219
+- id: q_H70_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_221
+  - text: left ear
+    code: left_ear
+    next: t_H70_222
+  - text: bilateral
+    code: bilateral
+    next: t_H70_223
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_229
+- id: q_H70_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified petrositis
+    code: unspecified_petrositis
+    next: q_H70_20
+  - text: Acute petrositis
+    code: acute_petrositis
+    next: q_H70_21
+  - text: Chronic petrositis
+    code: chronic_petrositis
+    next: q_H70_22
+- id: q_H70_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_811
+  - text: left ear
+    code: left_ear
+    next: t_H70_812
+  - text: bilateral
+    code: bilateral
+    next: t_H70_813
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_819
+- id: q_H70_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H70_891
+  - text: left ear
+    code: left_ear
+    next: t_H70_892
+  - text: bilateral
+    code: bilateral
+    next: t_H70_893
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_899
+- id: q_H70_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postauricular fistula
+    code: postauricular_fistula
+    next: q_H70_81
+  - text: Other mastoiditis and related conditions
+    code: other_mastoiditis_and_related_
+    next: q_H70_89
+- id: q_H70_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H70_90
+  - text: right ear
+    code: right_ear
+    next: t_H70_91
+  - text: left ear
+    code: left_ear
+    next: t_H70_92
+  - text: bilateral
+    code: bilateral
+    next: t_H70_93
+- id: t_H70_001
+  type: terminal
+  code: H70.001
+  description: Acute mastoiditis without complications, right ear
+- id: t_H70_002
+  type: terminal
+  code: H70.002
+  description: Acute mastoiditis without complications, left ear
+- id: t_H70_003
+  type: terminal
+  code: H70.003
+  description: Acute mastoiditis without complications, bilateral
+- id: t_H70_009
+  type: terminal
+  code: H70.009
+  description: Acute mastoiditis without complications, unspecified ear
+- id: t_H70_011
+  type: terminal
+  code: H70.011
+  description: Subperiosteal abscess of mastoid, right ear
+- id: t_H70_012
+  type: terminal
+  code: H70.012
+  description: Subperiosteal abscess of mastoid, left ear
+- id: t_H70_013
+  type: terminal
+  code: H70.013
+  description: Subperiosteal abscess of mastoid, bilateral
+- id: t_H70_019
+  type: terminal
+  code: H70.019
+  description: Subperiosteal abscess of mastoid, unspecified ear
+- id: t_H70_091
+  type: terminal
+  code: H70.091
+  description: Acute mastoiditis with other complications, right ear
+- id: t_H70_092
+  type: terminal
+  code: H70.092
+  description: Acute mastoiditis with other complications, left ear
+- id: t_H70_093
+  type: terminal
+  code: H70.093
+  description: Acute mastoiditis with other complications, bilateral
+- id: t_H70_099
+  type: terminal
+  code: H70.099
+  description: Acute mastoiditis with other complications, unspecified ear
+- id: t_H70_10
+  type: terminal
+  code: H70.10
+  description: Chronic mastoiditis, unspecified ear
+- id: t_H70_11
+  type: terminal
+  code: H70.11
+  description: Chronic mastoiditis, right ear
+- id: t_H70_12
+  type: terminal
+  code: H70.12
+  description: Chronic mastoiditis, left ear
+- id: t_H70_13
+  type: terminal
+  code: H70.13
+  description: Chronic mastoiditis, bilateral
+- id: t_H70_201
+  type: terminal
+  code: H70.201
+  description: Unspecified petrositis, right ear
+- id: t_H70_202
+  type: terminal
+  code: H70.202
+  description: Unspecified petrositis, left ear
+- id: t_H70_203
+  type: terminal
+  code: H70.203
+  description: Unspecified petrositis, bilateral
+- id: t_H70_209
+  type: terminal
+  code: H70.209
+  description: Unspecified petrositis, unspecified ear
+- id: t_H70_211
+  type: terminal
+  code: H70.211
+  description: Acute petrositis, right ear
+- id: t_H70_212
+  type: terminal
+  code: H70.212
+  description: Acute petrositis, left ear
+- id: t_H70_213
+  type: terminal
+  code: H70.213
+  description: Acute petrositis, bilateral
+- id: t_H70_219
+  type: terminal
+  code: H70.219
+  description: Acute petrositis, unspecified ear
+- id: t_H70_221
+  type: terminal
+  code: H70.221
+  description: Chronic petrositis, right ear
+- id: t_H70_222
+  type: terminal
+  code: H70.222
+  description: Chronic petrositis, left ear
+- id: t_H70_223
+  type: terminal
+  code: H70.223
+  description: Chronic petrositis, bilateral
+- id: t_H70_229
+  type: terminal
+  code: H70.229
+  description: Chronic petrositis, unspecified ear
+- id: t_H70_811
+  type: terminal
+  code: H70.811
+  description: Postauricular fistula, right ear
+- id: t_H70_812
+  type: terminal
+  code: H70.812
+  description: Postauricular fistula, left ear
+- id: t_H70_813
+  type: terminal
+  code: H70.813
+  description: Postauricular fistula, bilateral
+- id: t_H70_819
+  type: terminal
+  code: H70.819
+  description: Postauricular fistula, unspecified ear
+- id: t_H70_891
+  type: terminal
+  code: H70.891
+  description: Other mastoiditis and related conditions, right ear
+- id: t_H70_892
+  type: terminal
+  code: H70.892
+  description: Other mastoiditis and related conditions, left ear
+- id: t_H70_893
+  type: terminal
+  code: H70.893
+  description: Other mastoiditis and related conditions, bilateral
+- id: t_H70_899
+  type: terminal
+  code: H70.899
+  description: Other mastoiditis and related conditions, unspecified ear
+- id: t_H70_90
+  type: terminal
+  code: H70.90
+  description: Unspecified mastoiditis, unspecified ear
+- id: t_H70_91
+  type: terminal
+  code: H70.91
+  description: Unspecified mastoiditis, right ear
+- id: t_H70_92
+  type: terminal
+  code: H70.92
+  description: Unspecified mastoiditis, left ear
+- id: t_H70_93
+  type: terminal
+  code: H70.93
+  description: Unspecified mastoiditis, bilateral

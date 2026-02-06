@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K06
+  title: Other disorders of gingiva and edentulous alveolar ridge
+  description: Guided coding for other disorders of gingiva and edentulous alveolar ridge
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K06
+nodes:
+- id: q_K06
+  type: question
+  question: 'Select the specific type of other disorders of gingiva and edentulous alveolar ridge:'
+  answers:
+  - text: Gingival recession
+    code: gingival_recession
+    next: q_K06_0
+  - text: Gingival enlargement
+    code: gingival_enlargement
+    next: t_K06_1
+  - text: Gingival and edentulous alveolar ridge lesions associated with trauma
+    code: gingival_and_edentulous_alveol
+    next: t_K06_2
+  - text: Horizontal alveolar bone loss
+    code: horizontal_alveolar_bone_loss
+    next: t_K06_3
+  - text: specified disorders of gingiva and edentulous alveolar ridge
+    code: specified_disorders_of_gingiva
+    next: t_K06_8
+  - text: Disorder of gingiva and edentulous alveolar ridge, unspecified
+    code: disorder_of_gingiva_and_edentu
+    next: t_K06_9
+- id: q_K06_01
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Localized gingival recession, unspecified
+    code: localized_gingival_recession_u
+    next: t_K06_010
+  - text: Localized gingival recession, minimal
+    code: localized_gingival_recession_m
+    next: t_K06_011
+  - text: Localized gingival recession, moderate
+    code: localized_gingival_recession_m_2
+    next: t_K06_012
+  - text: Localized gingival recession, severe
+    code: localized_gingival_recession_s
+    next: t_K06_013
+- id: q_K06_02
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Generalized gingival recession, unspecified
+    code: generalized_gingival_recession
+    next: t_K06_020
+  - text: Generalized gingival recession, minimal
+    code: generalized_gingival_recession_2
+    next: t_K06_021
+  - text: Generalized gingival recession, moderate
+    code: generalized_gingival_recession_3
+    next: t_K06_022
+  - text: Generalized gingival recession, severe
+    code: generalized_gingival_recession_4
+    next: t_K06_023
+- id: q_K06_0
+  type: question
+  question: 'Select the specific type of gingival recession:'
+  answers:
+  - text: localized
+    code: localized
+    next: q_K06_01
+  - text: generalized
+    code: generalized
+    next: q_K06_02
+- id: t_K06_010
+  type: terminal
+  code: K06.010
+  description: Localized gingival recession, unspecified
+- id: t_K06_011
+  type: terminal
+  code: K06.011
+  description: Localized gingival recession, minimal
+- id: t_K06_012
+  type: terminal
+  code: K06.012
+  description: Localized gingival recession, moderate
+- id: t_K06_013
+  type: terminal
+  code: K06.013
+  description: Localized gingival recession, severe
+- id: t_K06_020
+  type: terminal
+  code: K06.020
+  description: Generalized gingival recession, unspecified
+- id: t_K06_021
+  type: terminal
+  code: K06.021
+  description: Generalized gingival recession, minimal
+- id: t_K06_022
+  type: terminal
+  code: K06.022
+  description: Generalized gingival recession, moderate
+- id: t_K06_023
+  type: terminal
+  code: K06.023
+  description: Generalized gingival recession, severe
+- id: t_K06_1
+  type: terminal
+  code: K06.1
+  description: Gingival enlargement
+- id: t_K06_2
+  type: terminal
+  code: K06.2
+  description: Gingival and edentulous alveolar ridge lesions associated with trauma
+- id: t_K06_3
+  type: terminal
+  code: K06.3
+  description: Horizontal alveolar bone loss
+- id: t_K06_8
+  type: terminal
+  code: K06.8
+  description: Other specified disorders of gingiva and edentulous alveolar ridge
+- id: t_K06_9
+  type: terminal
+  code: K06.9
+  description: Disorder of gingiva and edentulous alveolar ridge, unspecified

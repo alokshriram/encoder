@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P26
+  title: Pulmonary hemorrhage originating in the perinatal period
+  description: Guided coding for pulmonary hemorrhage originating in the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P26
+nodes:
+- id: q_P26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Tracheobronchial hemorrhage originating in the perinatal period
+    code: tracheobronchial_hemorrhage_or
+    next: t_P26_0
+  - text: Massive pulmonary hemorrhage originating in the perinatal period
+    code: massive_pulmonary_hemorrhage_o
+    next: t_P26_1
+  - text: Other pulmonary hemorrhages originating in the perinatal period
+    code: other_pulmonary_hemorrhages_or
+    next: t_P26_8
+  - text: Unspecified pulmonary hemorrhage originating in the perinatal period
+    code: unspecified_pulmonary_hemorrha
+    next: t_P26_9
+- id: t_P26_0
+  type: terminal
+  code: P26.0
+  description: Tracheobronchial hemorrhage originating in the perinatal period
+- id: t_P26_1
+  type: terminal
+  code: P26.1
+  description: Massive pulmonary hemorrhage originating in the perinatal period
+- id: t_P26_8
+  type: terminal
+  code: P26.8
+  description: Other pulmonary hemorrhages originating in the perinatal period
+- id: t_P26_9
+  type: terminal
+  code: P26.9
+  description: Unspecified pulmonary hemorrhage originating in the perinatal period

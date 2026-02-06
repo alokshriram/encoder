@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A83
+  title: Mosquito-borne viral encephalitis
+  description: Guided coding for mosquito-borne viral encephalitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A83
+nodes:
+- id: q_A83
+  type: question
+  question: 'Select the specific type of mosquito-borne viral encephalitis:'
+  answers:
+  - text: Japanese encephalitis
+    code: japanese_encephalitis
+    next: t_A83_0
+  - text: Western equine encephalitis
+    code: western_equine_encephalitis
+    next: t_A83_1
+  - text: Eastern equine encephalitis
+    code: eastern_equine_encephalitis
+    next: t_A83_2
+  - text: St Louis encephalitis
+    code: st_louis_encephalitis
+    next: t_A83_3
+  - text: Australian encephalitis
+    code: australian_encephalitis
+    next: t_A83_4
+  - text: California encephalitis
+    code: california_encephalitis
+    next: t_A83_5
+  - text: Rocio virus disease
+    code: rocio_virus_disease
+    next: t_A83_6
+  - text: Other mosquito-borne viral encephalitis
+    code: other_mosquito_borne_viral_enc
+    next: t_A83_8
+  - text: unspecified
+    code: unspecified
+    next: t_A83_9
+- id: t_A83_0
+  type: terminal
+  code: A83.0
+  description: Japanese encephalitis
+- id: t_A83_1
+  type: terminal
+  code: A83.1
+  description: Western equine encephalitis
+- id: t_A83_2
+  type: terminal
+  code: A83.2
+  description: Eastern equine encephalitis
+- id: t_A83_3
+  type: terminal
+  code: A83.3
+  description: St Louis encephalitis
+- id: t_A83_4
+  type: terminal
+  code: A83.4
+  description: Australian encephalitis
+- id: t_A83_5
+  type: terminal
+  code: A83.5
+  description: California encephalitis
+- id: t_A83_6
+  type: terminal
+  code: A83.6
+  description: Rocio virus disease
+- id: t_A83_8
+  type: terminal
+  code: A83.8
+  description: Other mosquito-borne viral encephalitis
+- id: t_A83_9
+  type: terminal
+  code: A83.9
+  description: Mosquito-borne viral encephalitis, unspecified

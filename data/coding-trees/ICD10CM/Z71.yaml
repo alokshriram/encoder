@@ -1,0 +1,171 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z71
+  title: Persons encountering health services for other counseling and medical advice, not elsewhere classified
+  description: Guided coding for persons encountering health services for other counseling and medical advice, not elsewhere
+    classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z71
+nodes:
+- id: q_Z71
+  type: question
+  question: 'Select the specific type of persons encountering health services for other counseling and medical advice, not
+    elsewhere classified:'
+  answers:
+  - text: Person encountering health services to consult on behalf of another person
+    code: person_encountering_health_ser
+    next: t_Z71_0
+  - text: Person with feared health complaint in whom no diagnosis is made
+    code: person_with_feared_health_comp
+    next: t_Z71_1
+  - text: Person consulting for explanation of examination or test findings
+    code: person_consulting_for_explanat
+    next: t_Z71_2
+  - text: Dietary counseling and surveillance
+    code: dietary_counseling_and_surveil
+    next: t_Z71_3
+  - text: Alcohol abuse counseling and surveillance
+    code: alcohol_abuse_counseling_and_s
+    next: q_Z71_4
+  - text: Drug abuse counseling and surveillance
+    code: drug_abuse_counseling_and_surv
+    next: q_Z71_5
+  - text: Tobacco abuse counseling
+    code: tobacco_abuse_counseling
+    next: t_Z71_6
+  - text: Human immunodeficiency virus [HIV] counseling
+    code: human_immunodeficiency_virus_h
+    next: t_Z71_7
+  - text: Other specified counseling
+    code: other_specified_counseling
+    next: q_Z71_8
+  - text: Counseling, unspecified
+    code: counseling_unspecified
+    next: t_Z71_9
+- id: q_Z71_4
+  type: question
+  question: 'Select the specific type of alcohol abuse counseling and surveillance:'
+  answers:
+  - text: of alcoholic
+    code: of_alcoholic
+    next: t_Z71_41
+  - text: Counseling for family member of alcoholic
+    code: counseling_for_family_member_o
+    next: t_Z71_42
+- id: q_Z71_5
+  type: question
+  question: 'Select the specific type of drug abuse counseling and surveillance:'
+  answers:
+  - text: of drug abuser
+    code: of_drug_abuser
+    next: t_Z71_51
+  - text: Counseling for family member of drug abuser
+    code: counseling_for_family_member_o
+    next: t_Z71_52
+- id: q_Z71_8
+  type: question
+  question: 'Select the specific type of other specified counseling:'
+  answers:
+  - text: Spiritual or religious counseling
+    code: spiritual_or_religious_counsel
+    next: t_Z71_81
+  - text: Exercise counseling
+    code: exercise_counseling
+    next: t_Z71_82
+  - text: Encounter for nonprocreative genetic counseling
+    code: encounter_for_nonprocreative_g
+    next: t_Z71_83
+  - text: Encounter for health counseling related to travel
+    code: encounter_for_health_counselin
+    next: t_Z71_84
+  - text: Encounter for immunization safety counseling
+    code: encounter_for_immunization_saf
+    next: t_Z71_85
+  - text: Encounter for pediatric-to-adult transition counseling
+    code: encounter_for_pediatric_to_adu
+    next: t_Z71_87
+  - text: Encounter for counseling for socioeconomic factors
+    code: encounter_for_counseling_for_s
+    next: t_Z71_88
+  - text: Other specified counseling
+    code: other_specified_counseling
+    next: t_Z71_89
+- id: t_Z71_0
+  type: terminal
+  code: Z71.0
+  description: Person encountering health services to consult on behalf of another person
+- id: t_Z71_1
+  type: terminal
+  code: Z71.1
+  description: Person with feared health complaint in whom no diagnosis is made
+- id: t_Z71_2
+  type: terminal
+  code: Z71.2
+  description: Person consulting for explanation of examination or test findings
+- id: t_Z71_3
+  type: terminal
+  code: Z71.3
+  description: Dietary counseling and surveillance
+- id: t_Z71_41
+  type: terminal
+  code: Z71.41
+  description: Alcohol abuse counseling and surveillance of alcoholic
+- id: t_Z71_42
+  type: terminal
+  code: Z71.42
+  description: Counseling for family member of alcoholic
+- id: t_Z71_51
+  type: terminal
+  code: Z71.51
+  description: Drug abuse counseling and surveillance of drug abuser
+- id: t_Z71_52
+  type: terminal
+  code: Z71.52
+  description: Counseling for family member of drug abuser
+- id: t_Z71_6
+  type: terminal
+  code: Z71.6
+  description: Tobacco abuse counseling
+- id: t_Z71_7
+  type: terminal
+  code: Z71.7
+  description: Human immunodeficiency virus [HIV] counseling
+- id: t_Z71_81
+  type: terminal
+  code: Z71.81
+  description: Spiritual or religious counseling
+- id: t_Z71_82
+  type: terminal
+  code: Z71.82
+  description: Exercise counseling
+- id: t_Z71_83
+  type: terminal
+  code: Z71.83
+  description: Encounter for nonprocreative genetic counseling
+- id: t_Z71_84
+  type: terminal
+  code: Z71.84
+  description: Encounter for health counseling related to travel
+- id: t_Z71_85
+  type: terminal
+  code: Z71.85
+  description: Encounter for immunization safety counseling
+- id: t_Z71_87
+  type: terminal
+  code: Z71.87
+  description: Encounter for pediatric-to-adult transition counseling
+- id: t_Z71_88
+  type: terminal
+  code: Z71.88
+  description: Encounter for counseling for socioeconomic factors
+- id: t_Z71_89
+  type: terminal
+  code: Z71.89
+  description: Other specified counseling
+- id: t_Z71_9
+  type: terminal
+  code: Z71.9
+  description: Counseling, unspecified

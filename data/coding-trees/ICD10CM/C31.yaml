@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C31
+  title: Malignant neoplasm of accessory sinuses
+  description: Guided coding for malignant neoplasm of accessory sinuses
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C31
+nodes:
+- id: q_C31
+  type: question
+  question: 'Select the specific type of malignant neoplasm of accessory sinuses:'
+  answers:
+  - text: maxillary sinus
+    code: maxillary_sinus
+    next: t_C31_0
+  - text: ethmoidal sinus
+    code: ethmoidal_sinus
+    next: t_C31_1
+  - text: frontal sinus
+    code: frontal_sinus
+    next: t_C31_2
+  - text: sphenoid sinus
+    code: sphenoid_sinus
+    next: t_C31_3
+  - text: overlapping sites of accessory sinuses
+    code: overlapping_sites_of_accessory
+    next: t_C31_8
+  - text: sinus, unspecified
+    code: sinus_unspecified
+    next: t_C31_9
+- id: t_C31_0
+  type: terminal
+  code: C31.0
+  description: Malignant neoplasm of maxillary sinus
+- id: t_C31_1
+  type: terminal
+  code: C31.1
+  description: Malignant neoplasm of ethmoidal sinus
+- id: t_C31_2
+  type: terminal
+  code: C31.2
+  description: Malignant neoplasm of frontal sinus
+- id: t_C31_3
+  type: terminal
+  code: C31.3
+  description: Malignant neoplasm of sphenoid sinus
+- id: t_C31_8
+  type: terminal
+  code: C31.8
+  description: Malignant neoplasm of overlapping sites of accessory sinuses
+- id: t_C31_9
+  type: terminal
+  code: C31.9
+  description: Malignant neoplasm of accessory sinus, unspecified

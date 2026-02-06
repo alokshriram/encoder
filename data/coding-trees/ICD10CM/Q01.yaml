@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q01
+  title: Encephalocele
+  description: Guided coding for encephalocele
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q01
+nodes:
+- id: q_Q01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Frontal encephalocele
+    code: frontal_encephalocele
+    next: t_Q01_0
+  - text: Nasofrontal encephalocele
+    code: nasofrontal_encephalocele
+    next: t_Q01_1
+  - text: Occipital encephalocele
+    code: occipital_encephalocele
+    next: t_Q01_2
+  - text: of other sites
+    code: of_other_sites
+    next: t_Q01_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q01_9
+- id: t_Q01_0
+  type: terminal
+  code: Q01.0
+  description: Frontal encephalocele
+- id: t_Q01_1
+  type: terminal
+  code: Q01.1
+  description: Nasofrontal encephalocele
+- id: t_Q01_2
+  type: terminal
+  code: Q01.2
+  description: Occipital encephalocele
+- id: t_Q01_8
+  type: terminal
+  code: Q01.8
+  description: Encephalocele of other sites
+- id: t_Q01_9
+  type: terminal
+  code: Q01.9
+  description: Encephalocele, unspecified

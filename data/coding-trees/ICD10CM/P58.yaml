@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P58
+  title: Neonatal jaundice due to other excessive hemolysis
+  description: Guided coding for neonatal jaundice due to other excessive hemolysis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P58
+nodes:
+- id: q_P58
+  type: question
+  question: 'Select the specific type of neonatal jaundice due to other excessive hemolysis:'
+  answers:
+  - text: bruising
+    code: bruising
+    next: t_P58_0
+  - text: bleeding
+    code: bleeding
+    next: t_P58_1
+  - text: infection
+    code: infection
+    next: t_P58_2
+  - text: polycythemia
+    code: polycythemia
+    next: t_P58_3
+  - text: drugs or toxins transmitted from mother or given to newborn
+    code: drugs_or_toxins_transmitted_fr
+    next: q_P58_4
+  - text: swallowed maternal blood
+    code: swallowed_maternal_blood
+    next: t_P58_5
+  - text: specified excessive hemolysis
+    code: specified_excessive_hemolysis
+    next: t_P58_8
+  - text: excessive hemolysis, unspecified
+    code: excessive_hemolysis_unspecifie
+    next: t_P58_9
+- id: q_P58_4
+  type: question
+  question: 'Select the specific type of neonatal jaundice due to drugs or toxins transmitted from mother or given to newborn:'
+  answers:
+  - text: Neonatal jaundice due to drugs or toxins transmitted from mother
+    code: neonatal_jaundice_due_to_drugs
+    next: t_P58_41
+  - text: given to newborn
+    code: given_to_newborn
+    next: t_P58_42
+- id: t_P58_0
+  type: terminal
+  code: P58.0
+  description: Neonatal jaundice due to bruising
+- id: t_P58_1
+  type: terminal
+  code: P58.1
+  description: Neonatal jaundice due to bleeding
+- id: t_P58_2
+  type: terminal
+  code: P58.2
+  description: Neonatal jaundice due to infection
+- id: t_P58_3
+  type: terminal
+  code: P58.3
+  description: Neonatal jaundice due to polycythemia
+- id: t_P58_41
+  type: terminal
+  code: P58.41
+  description: Neonatal jaundice due to drugs or toxins transmitted from mother
+- id: t_P58_42
+  type: terminal
+  code: P58.42
+  description: Neonatal jaundice due to drugs or toxins given to newborn
+- id: t_P58_5
+  type: terminal
+  code: P58.5
+  description: Neonatal jaundice due to swallowed maternal blood
+- id: t_P58_8
+  type: terminal
+  code: P58.8
+  description: Neonatal jaundice due to other specified excessive hemolysis
+- id: t_P58_9
+  type: terminal
+  code: P58.9
+  description: Neonatal jaundice due to excessive hemolysis, unspecified

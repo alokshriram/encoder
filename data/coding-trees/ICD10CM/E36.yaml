@@ -1,0 +1,65 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E36
+  title: Intraoperative complications of endocrine system
+  description: Guided coding for intraoperative complications of endocrine system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E36
+nodes:
+- id: q_E36
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hemorrhage and hematoma of an endocrine system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_an_
+    next: q_E36_0
+  - text: Accidental puncture and laceration of an endocrine system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_E36_1
+  - text: Other intraoperative complications of endocrine system
+    code: other_intraoperative_complicat
+    next: t_E36_8
+- id: q_E36_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an endocrine system procedure
+    code: an_endocrine_system_procedure
+    next: t_E36_01
+  - text: other procedure
+    code: other_procedure
+    next: t_E36_02
+- id: q_E36_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an endocrine system procedure
+    code: an_endocrine_system_procedure
+    next: t_E36_11
+  - text: other procedure
+    code: other_procedure
+    next: t_E36_12
+- id: t_E36_01
+  type: terminal
+  code: E36.01
+  description: Intraoperative hemorrhage and hematoma of an endocrine system organ or structure complicating an endocrine
+    system procedure
+- id: t_E36_02
+  type: terminal
+  code: E36.02
+  description: Intraoperative hemorrhage and hematoma of an endocrine system organ or structure complicating other procedure
+- id: t_E36_11
+  type: terminal
+  code: E36.11
+  description: Accidental puncture and laceration of an endocrine system organ or structure during an endocrine system procedure
+- id: t_E36_12
+  type: terminal
+  code: E36.12
+  description: Accidental puncture and laceration of an endocrine system organ or structure during other procedure
+- id: t_E36_8
+  type: terminal
+  code: E36.8
+  description: Other intraoperative complications of endocrine system

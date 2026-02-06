@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R78
+  title: Findings of drugs and other substances, not normally found in blood
+  description: Guided coding for findings of drugs and other substances, not normally found in blood
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R78
+nodes:
+- id: q_R78
+  type: question
+  question: 'Select the specific type of findings of drugs and other substances, not normally found in blood:'
+  answers:
+  - text: Finding of alcohol in blood
+    code: finding_of_alcohol_in_blood
+    next: t_R78_0
+  - text: Finding of opiate drug in blood
+    code: finding_of_opiate_drug_in_bloo
+    next: t_R78_1
+  - text: Finding of cocaine in blood
+    code: finding_of_cocaine_in_blood
+    next: t_R78_2
+  - text: Finding of hallucinogen in blood
+    code: finding_of_hallucinogen_in_blo
+    next: t_R78_3
+  - text: Finding of other drugs of addictive potential in blood
+    code: finding_of_other_drugs_of_addi
+    next: t_R78_4
+  - text: Finding of other psychotropic drug in blood
+    code: finding_of_other_psychotropic_
+    next: t_R78_5
+  - text: Finding of steroid agent in blood
+    code: finding_of_steroid_agent_in_bl
+    next: t_R78_6
+  - text: Finding of abnormal level of heavy metals in blood
+    code: finding_of_abnormal_level_of_h
+    next: q_R78_7
+  - text: Finding of other specified substances, not normally found in blood
+    code: finding_of_other_specified_sub
+    next: q_R78_8
+  - text: Finding of unspecified substance, not normally found in blood
+    code: finding_of_unspecified_substan
+    next: t_R78_9
+- id: q_R78_7
+  type: question
+  question: 'Select the specific type of finding of abnormal level of heavy metals in blood:'
+  answers:
+  - text: Abnormal lead level in blood
+    code: abnormal_lead_level_in_blood
+    next: t_R78_71
+  - text: Finding of abnormal level of heavy metals in blood
+    code: finding_of_abnormal_level_of_h
+    next: t_R78_79
+- id: q_R78_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bacteremia
+    code: bacteremia
+    next: t_R78_81
+  - text: Finding of other specified substances, not normally found in blood
+    code: finding_of_other_specified_sub
+    next: t_R78_89
+- id: t_R78_0
+  type: terminal
+  code: R78.0
+  description: Finding of alcohol in blood
+- id: t_R78_1
+  type: terminal
+  code: R78.1
+  description: Finding of opiate drug in blood
+- id: t_R78_2
+  type: terminal
+  code: R78.2
+  description: Finding of cocaine in blood
+- id: t_R78_3
+  type: terminal
+  code: R78.3
+  description: Finding of hallucinogen in blood
+- id: t_R78_4
+  type: terminal
+  code: R78.4
+  description: Finding of other drugs of addictive potential in blood
+- id: t_R78_5
+  type: terminal
+  code: R78.5
+  description: Finding of other psychotropic drug in blood
+- id: t_R78_6
+  type: terminal
+  code: R78.6
+  description: Finding of steroid agent in blood
+- id: t_R78_71
+  type: terminal
+  code: R78.71
+  description: Abnormal lead level in blood
+- id: t_R78_79
+  type: terminal
+  code: R78.79
+  description: Finding of abnormal level of heavy metals in blood
+- id: t_R78_81
+  type: terminal
+  code: R78.81
+  description: Bacteremia
+- id: t_R78_89
+  type: terminal
+  code: R78.89
+  description: Finding of other specified substances, not normally found in blood
+- id: t_R78_9
+  type: terminal
+  code: R78.9
+  description: Finding of unspecified substance, not normally found in blood

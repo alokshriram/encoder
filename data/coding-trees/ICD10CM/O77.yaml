@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O77
+  title: Other fetal stress complicating labor and delivery
+  description: Guided coding for other fetal stress complicating labor and delivery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O77
+nodes:
+- id: q_O77
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Labor and delivery complicated by meconium in amniotic fluid
+    code: labor_and_delivery_complicated
+    next: t_O77_0
+  - text: Fetal stress in labor or delivery due to drug administration
+    code: fetal_stress_in_labor_or_deliv
+    next: t_O77_1
+  - text: Labor and delivery complicated by other evidence of fetal stress
+    code: labor_and_delivery_complicated_2
+    next: t_O77_8
+  - text: Labor and delivery complicated by fetal stress, unspecified
+    code: labor_and_delivery_complicated_3
+    next: t_O77_9
+- id: t_O77_0
+  type: terminal
+  code: O77.0
+  description: Labor and delivery complicated by meconium in amniotic fluid
+- id: t_O77_1
+  type: terminal
+  code: O77.1
+  description: Fetal stress in labor or delivery due to drug administration
+- id: t_O77_8
+  type: terminal
+  code: O77.8
+  description: Labor and delivery complicated by other evidence of fetal stress
+- id: t_O77_9
+  type: terminal
+  code: O77.9
+  description: Labor and delivery complicated by fetal stress, unspecified

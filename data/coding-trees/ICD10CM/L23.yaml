@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L23
+  title: Allergic contact dermatitis
+  description: Guided coding for allergic contact dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L23
+nodes:
+- id: q_L23
+  type: question
+  question: 'Select the specific type of allergic contact dermatitis:'
+  answers:
+  - text: due to metals
+    code: due_to_metals
+    next: t_L23_0
+  - text: due to adhesives
+    code: due_to_adhesives
+    next: t_L23_1
+  - text: due to cosmetics
+    code: due_to_cosmetics
+    next: t_L23_2
+  - text: due to drugs in contact with skin
+    code: due_to_drugs_in_contact_with_s
+    next: t_L23_3
+  - text: due to dyes
+    code: due_to_dyes
+    next: t_L23_4
+  - text: due to other chemical products
+    code: due_to_other_chemical_products
+    next: t_L23_5
+  - text: due to food in contact with the skin
+    code: due_to_food_in_contact_with_th
+    next: t_L23_6
+  - text: due to plants, except food
+    code: due_to_plants_except_food
+    next: t_L23_7
+  - text: due to other agents
+    code: due_to_other_agents
+    next: q_L23_8
+  - text: unspecified cause
+    code: unspecified_cause
+    next: t_L23_9
+- id: q_L23_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: animal (cat) (dog) dander
+    code: animal_cat_dog_dander
+    next: t_L23_81
+  - text: Allergic contact dermatitis due to other agents
+    code: allergic_contact_dermatitis_du
+    next: t_L23_89
+- id: t_L23_0
+  type: terminal
+  code: L23.0
+  description: Allergic contact dermatitis due to metals
+- id: t_L23_1
+  type: terminal
+  code: L23.1
+  description: Allergic contact dermatitis due to adhesives
+- id: t_L23_2
+  type: terminal
+  code: L23.2
+  description: Allergic contact dermatitis due to cosmetics
+- id: t_L23_3
+  type: terminal
+  code: L23.3
+  description: Allergic contact dermatitis due to drugs in contact with skin
+- id: t_L23_4
+  type: terminal
+  code: L23.4
+  description: Allergic contact dermatitis due to dyes
+- id: t_L23_5
+  type: terminal
+  code: L23.5
+  description: Allergic contact dermatitis due to other chemical products
+- id: t_L23_6
+  type: terminal
+  code: L23.6
+  description: Allergic contact dermatitis due to food in contact with the skin
+- id: t_L23_7
+  type: terminal
+  code: L23.7
+  description: Allergic contact dermatitis due to plants, except food
+- id: t_L23_81
+  type: terminal
+  code: L23.81
+  description: Allergic contact dermatitis due to animal (cat) (dog) dander
+- id: t_L23_89
+  type: terminal
+  code: L23.89
+  description: Allergic contact dermatitis due to other agents
+- id: t_L23_9
+  type: terminal
+  code: L23.9
+  description: Allergic contact dermatitis, unspecified cause

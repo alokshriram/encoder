@@ -1,0 +1,620 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V04
+  title: Pedestrian injured in collision with heavy transport vehicle or bus
+  description: Guided coding for pedestrian injured in collision with heavy transport vehicle or bus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V04
+nodes:
+- id: q_V04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in nontraffic accident
+    code: in_nontraffic_accident
+    next: q_V04_0
+  - text: in traffic accident
+    code: in_traffic_accident
+    next: q_V04_1
+  - text: unspecified whether traffic or nontraffic accident
+    code: unspecified_whether_traffic_or
+    next: q_V04_9
+- id: q_V04_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_00XD
+  - text: sequela
+    code: sequela
+    next: t_V04_00XS
+- id: q_V04_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_01XD
+  - text: sequela
+    code: sequela
+    next: t_V04_01XS
+- id: q_V04_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_02XD
+  - text: sequela
+    code: sequela
+    next: t_V04_02XS
+- id: q_V04_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_031D
+  - text: sequela
+    code: sequela
+    next: t_V04_031S
+- id: q_V04_038
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_038A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_038D
+  - text: sequela
+    code: sequela
+    next: t_V04_038S
+- id: q_V04_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V04_031
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus in
+      nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V04_038
+- id: q_V04_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_09XD
+  - text: sequela
+    code: sequela
+    next: t_V04_09XS
+- id: q_V04_0
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with heavy transport vehicle or bus in nontraffic
+    accident:'
+  answers:
+  - text: on foot injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V04_00
+  - text: on roller-skates injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V04_01
+  - text: on skateboard injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V04_02
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus in nontraffic
+      accident
+    code: on_standing_micro_mobility_ped
+    next: q_V04_03
+  - text: with other conveyance injured in collision with heavy transport vehicle or bus in nontraffic accident
+    code: with_other_conveyance_injured_
+    next: q_V04_09
+- id: q_V04_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_10XD
+  - text: sequela
+    code: sequela
+    next: t_V04_10XS
+- id: q_V04_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_11XD
+  - text: sequela
+    code: sequela
+    next: t_V04_11XS
+- id: q_V04_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_12XD
+  - text: sequela
+    code: sequela
+    next: t_V04_12XS
+- id: q_V04_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_131D
+  - text: sequela
+    code: sequela
+    next: t_V04_131S
+- id: q_V04_138
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_138A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_138D
+  - text: sequela
+    code: sequela
+    next: t_V04_138S
+- id: q_V04_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with heavy transport vehicle or bus in traffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V04_131
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus in
+      traffic accident
+    code: other_standing_micro_mobility_
+    next: q_V04_138
+- id: q_V04_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_19XD
+  - text: sequela
+    code: sequela
+    next: t_V04_19XS
+- id: q_V04_1
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with heavy transport vehicle or bus in traffic accident:'
+  answers:
+  - text: on foot injured in collision with heavy transport vehicle or bus in traffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V04_10
+  - text: on roller-skates injured in collision with heavy transport vehicle or bus in traffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V04_11
+  - text: on skateboard injured in collision with heavy transport vehicle or bus in traffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V04_12
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus in traffic
+      accident
+    code: on_standing_micro_mobility_ped
+    next: q_V04_13
+  - text: with other conveyance injured in collision with heavy transport vehicle or bus in traffic accident
+    code: with_other_conveyance_injured_
+    next: q_V04_19
+- id: q_V04_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_90XD
+  - text: sequela
+    code: sequela
+    next: t_V04_90XS
+- id: q_V04_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_91XD
+  - text: sequela
+    code: sequela
+    next: t_V04_91XS
+- id: q_V04_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_92XD
+  - text: sequela
+    code: sequela
+    next: t_V04_92XS
+- id: q_V04_931
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_931A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_931D
+  - text: sequela
+    code: sequela
+    next: t_V04_931S
+- id: q_V04_938
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_938A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_938D
+  - text: sequela
+    code: sequela
+    next: t_V04_938S
+- id: q_V04_93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with heavy transport vehicle or bus, unspecified whether traffic or nontraffic
+      accident
+    code: electric_scooter_injured_in_co
+    next: q_V04_931
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus, unspecified
+      whether traffic or nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V04_938
+- id: q_V04_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V04_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V04_99XD
+  - text: sequela
+    code: sequela
+    next: t_V04_99XS
+- id: q_V04_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with heavy transport vehicle or bus, unspecified whether traffic or nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V04_90
+  - text: on roller-skates injured in collision with heavy transport vehicle or bus, unspecified whether traffic or nontraffic
+      accident
+    code: on_roller_skates_injured_in_co
+    next: q_V04_91
+  - text: on skateboard injured in collision with heavy transport vehicle or bus, unspecified whether traffic or nontraffic
+      accident
+    code: on_skateboard_injured_in_colli
+    next: q_V04_92
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with heavy transport vehicle or bus, unspecified
+      whether traffic or nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V04_93
+  - text: with other conveyance injured in collision with heavy transport vehicle or bus, unspecified whether traffic or nontraffic
+      accident
+    code: with_other_conveyance_injured_
+    next: q_V04_99
+- id: t_V04_00XA
+  type: terminal
+  code: V04.00XA
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in nontraffic accident, initial
+    encounter
+- id: t_V04_00XD
+  type: terminal
+  code: V04.00XD
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in nontraffic accident, subsequent
+    encounter
+- id: t_V04_00XS
+  type: terminal
+  code: V04.00XS
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in nontraffic accident, sequela
+- id: t_V04_01XA
+  type: terminal
+  code: V04.01XA
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    initial encounter
+- id: t_V04_01XD
+  type: terminal
+  code: V04.01XD
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    subsequent encounter
+- id: t_V04_01XS
+  type: terminal
+  code: V04.01XS
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    sequela
+- id: t_V04_02XA
+  type: terminal
+  code: V04.02XA
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in nontraffic accident, initial
+    encounter
+- id: t_V04_02XD
+  type: terminal
+  code: V04.02XD
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in nontraffic accident, subsequent
+    encounter
+- id: t_V04_02XS
+  type: terminal
+  code: V04.02XS
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in nontraffic accident, sequela
+- id: t_V04_031A
+  type: terminal
+  code: V04.031A
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in nontraffic
+    accident, initial encounter
+- id: t_V04_031D
+  type: terminal
+  code: V04.031D
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in nontraffic
+    accident, subsequent encounter
+- id: t_V04_031S
+  type: terminal
+  code: V04.031S
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in nontraffic
+    accident, sequela
+- id: t_V04_038A
+  type: terminal
+  code: V04.038A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in nontraffic accident, initial encounter
+- id: t_V04_038D
+  type: terminal
+  code: V04.038D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in nontraffic accident, subsequent encounter
+- id: t_V04_038S
+  type: terminal
+  code: V04.038S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in nontraffic accident, sequela
+- id: t_V04_09XA
+  type: terminal
+  code: V04.09XA
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    initial encounter
+- id: t_V04_09XD
+  type: terminal
+  code: V04.09XD
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    subsequent encounter
+- id: t_V04_09XS
+  type: terminal
+  code: V04.09XS
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in nontraffic accident,
+    sequela
+- id: t_V04_10XA
+  type: terminal
+  code: V04.10XA
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in traffic accident, initial encounter
+- id: t_V04_10XD
+  type: terminal
+  code: V04.10XD
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V04_10XS
+  type: terminal
+  code: V04.10XS
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus in traffic accident, sequela
+- id: t_V04_11XA
+  type: terminal
+  code: V04.11XA
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in traffic accident, initial
+    encounter
+- id: t_V04_11XD
+  type: terminal
+  code: V04.11XD
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V04_11XS
+  type: terminal
+  code: V04.11XS
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus in traffic accident, sequela
+- id: t_V04_12XA
+  type: terminal
+  code: V04.12XA
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in traffic accident, initial
+    encounter
+- id: t_V04_12XD
+  type: terminal
+  code: V04.12XD
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in traffic accident, subsequent
+    encounter
+- id: t_V04_12XS
+  type: terminal
+  code: V04.12XS
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus in traffic accident, sequela
+- id: t_V04_131A
+  type: terminal
+  code: V04.131A
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in traffic
+    accident, initial encounter
+- id: t_V04_131D
+  type: terminal
+  code: V04.131D
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in traffic
+    accident, subsequent encounter
+- id: t_V04_131S
+  type: terminal
+  code: V04.131S
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus in traffic
+    accident, sequela
+- id: t_V04_138A
+  type: terminal
+  code: V04.138A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in traffic accident, initial encounter
+- id: t_V04_138D
+  type: terminal
+  code: V04.138D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in traffic accident, subsequent encounter
+- id: t_V04_138S
+  type: terminal
+  code: V04.138S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus in traffic accident, sequela
+- id: t_V04_19XA
+  type: terminal
+  code: V04.19XA
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in traffic accident,
+    initial encounter
+- id: t_V04_19XD
+  type: terminal
+  code: V04.19XD
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in traffic accident,
+    subsequent encounter
+- id: t_V04_19XS
+  type: terminal
+  code: V04.19XS
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus in traffic accident,
+    sequela
+- id: t_V04_90XA
+  type: terminal
+  code: V04.90XA
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus, unspecified whether traffic or
+    nontraffic accident, initial encounter
+- id: t_V04_90XD
+  type: terminal
+  code: V04.90XD
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus, unspecified whether traffic or
+    nontraffic accident, subsequent encounter
+- id: t_V04_90XS
+  type: terminal
+  code: V04.90XS
+  description: Pedestrian on foot injured in collision with heavy transport vehicle or bus, unspecified whether traffic or
+    nontraffic accident, sequela
+- id: t_V04_91XA
+  type: terminal
+  code: V04.91XA
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V04_91XD
+  type: terminal
+  code: V04.91XD
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V04_91XS
+  type: terminal
+  code: V04.91XS
+  description: Pedestrian on roller-skates injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, sequela
+- id: t_V04_92XA
+  type: terminal
+  code: V04.92XA
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V04_92XD
+  type: terminal
+  code: V04.92XD
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V04_92XS
+  type: terminal
+  code: V04.92XS
+  description: Pedestrian on skateboard injured in collision with heavy transport vehicle or bus, unspecified whether traffic
+    or nontraffic accident, sequela
+- id: t_V04_931A
+  type: terminal
+  code: V04.931A
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus, unspecified
+    whether traffic or nontraffic accident, initial encounter
+- id: t_V04_931D
+  type: terminal
+  code: V04.931D
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus, unspecified
+    whether traffic or nontraffic accident, subsequent encounter
+- id: t_V04_931S
+  type: terminal
+  code: V04.931S
+  description: Pedestrian on standing electric scooter injured in collision with heavy transport vehicle or bus, unspecified
+    whether traffic or nontraffic accident, sequela
+- id: t_V04_938A
+  type: terminal
+  code: V04.938A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus, unspecified whether traffic or nontraffic accident, initial encounter
+- id: t_V04_938D
+  type: terminal
+  code: V04.938D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus, unspecified whether traffic or nontraffic accident, subsequent encounter
+- id: t_V04_938S
+  type: terminal
+  code: V04.938S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with heavy transport
+    vehicle or bus, unspecified whether traffic or nontraffic accident, sequela
+- id: t_V04_99XA
+  type: terminal
+  code: V04.99XA
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus, unspecified whether
+    traffic or nontraffic accident, initial encounter
+- id: t_V04_99XD
+  type: terminal
+  code: V04.99XD
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus, unspecified whether
+    traffic or nontraffic accident, subsequent encounter
+- id: t_V04_99XS
+  type: terminal
+  code: V04.99XS
+  description: Pedestrian with other conveyance injured in collision with heavy transport vehicle or bus, unspecified whether
+    traffic or nontraffic accident, sequela

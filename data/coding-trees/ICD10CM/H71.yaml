@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H71
+  title: Cholesteatoma of middle ear
+  description: Guided coding for cholesteatoma of middle ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H71
+nodes:
+- id: q_H71
+  type: question
+  question: 'Select the specific type of cholesteatoma of middle ear:'
+  answers:
+  - text: attic
+    code: attic
+    next: q_H71_0
+  - text: tympanum
+    code: tympanum
+    next: q_H71_1
+  - text: mastoid
+    code: mastoid
+    next: q_H71_2
+  - text: Diffuse cholesteatosis
+    code: diffuse_cholesteatosis
+    next: q_H71_3
+  - text: Unspecified cholesteatoma
+    code: unspecified_cholesteatoma
+    next: q_H71_9
+- id: q_H71_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H71_00
+  - text: right ear
+    code: right_ear
+    next: t_H71_01
+  - text: left ear
+    code: left_ear
+    next: t_H71_02
+  - text: bilateral
+    code: bilateral
+    next: t_H71_03
+- id: q_H71_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H71_10
+  - text: right ear
+    code: right_ear
+    next: t_H71_11
+  - text: left ear
+    code: left_ear
+    next: t_H71_12
+  - text: bilateral
+    code: bilateral
+    next: t_H71_13
+- id: q_H71_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H71_20
+  - text: right ear
+    code: right_ear
+    next: t_H71_21
+  - text: left ear
+    code: left_ear
+    next: t_H71_22
+  - text: bilateral
+    code: bilateral
+    next: t_H71_23
+- id: q_H71_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H71_30
+  - text: right ear
+    code: right_ear
+    next: t_H71_31
+  - text: left ear
+    code: left_ear
+    next: t_H71_32
+  - text: bilateral
+    code: bilateral
+    next: t_H71_33
+- id: q_H71_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H71_90
+  - text: right ear
+    code: right_ear
+    next: t_H71_91
+  - text: left ear
+    code: left_ear
+    next: t_H71_92
+  - text: bilateral
+    code: bilateral
+    next: t_H71_93
+- id: t_H71_00
+  type: terminal
+  code: H71.00
+  description: Cholesteatoma of attic, unspecified ear
+- id: t_H71_01
+  type: terminal
+  code: H71.01
+  description: Cholesteatoma of attic, right ear
+- id: t_H71_02
+  type: terminal
+  code: H71.02
+  description: Cholesteatoma of attic, left ear
+- id: t_H71_03
+  type: terminal
+  code: H71.03
+  description: Cholesteatoma of attic, bilateral
+- id: t_H71_10
+  type: terminal
+  code: H71.10
+  description: Cholesteatoma of tympanum, unspecified ear
+- id: t_H71_11
+  type: terminal
+  code: H71.11
+  description: Cholesteatoma of tympanum, right ear
+- id: t_H71_12
+  type: terminal
+  code: H71.12
+  description: Cholesteatoma of tympanum, left ear
+- id: t_H71_13
+  type: terminal
+  code: H71.13
+  description: Cholesteatoma of tympanum, bilateral
+- id: t_H71_20
+  type: terminal
+  code: H71.20
+  description: Cholesteatoma of mastoid, unspecified ear
+- id: t_H71_21
+  type: terminal
+  code: H71.21
+  description: Cholesteatoma of mastoid, right ear
+- id: t_H71_22
+  type: terminal
+  code: H71.22
+  description: Cholesteatoma of mastoid, left ear
+- id: t_H71_23
+  type: terminal
+  code: H71.23
+  description: Cholesteatoma of mastoid, bilateral
+- id: t_H71_30
+  type: terminal
+  code: H71.30
+  description: Diffuse cholesteatosis, unspecified ear
+- id: t_H71_31
+  type: terminal
+  code: H71.31
+  description: Diffuse cholesteatosis, right ear
+- id: t_H71_32
+  type: terminal
+  code: H71.32
+  description: Diffuse cholesteatosis, left ear
+- id: t_H71_33
+  type: terminal
+  code: H71.33
+  description: Diffuse cholesteatosis, bilateral
+- id: t_H71_90
+  type: terminal
+  code: H71.90
+  description: Unspecified cholesteatoma, unspecified ear
+- id: t_H71_91
+  type: terminal
+  code: H71.91
+  description: Unspecified cholesteatoma, right ear
+- id: t_H71_92
+  type: terminal
+  code: H71.92
+  description: Unspecified cholesteatoma, left ear
+- id: t_H71_93
+  type: terminal
+  code: H71.93
+  description: Unspecified cholesteatoma, bilateral

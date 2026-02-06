@@ -1,0 +1,309 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W33
+  title: Accidental rifle, shotgun and larger firearm discharge and malfunction
+  description: Guided coding for accidental rifle, shotgun and larger firearm discharge and malfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W33
+nodes:
+- id: q_W33
+  type: question
+  question: 'Select the specific type of accidental rifle, shotgun and larger firearm discharge and malfunction:'
+  answers:
+  - text: Accidental rifle, shotgun and larger firearm discharge
+    code: accidental_rifle_shotgun_and_l
+    next: q_W33_0
+  - text: malfunction
+    code: malfunction
+    next: q_W33_1
+- id: q_W33_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_00XD
+  - text: sequela
+    code: sequela
+    next: t_W33_00XS
+- id: q_W33_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_01XD
+  - text: sequela
+    code: sequela
+    next: t_W33_01XS
+- id: q_W33_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_02XD
+  - text: sequela
+    code: sequela
+    next: t_W33_02XS
+- id: q_W33_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_03XD
+  - text: sequela
+    code: sequela
+    next: t_W33_03XS
+- id: q_W33_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_09XD
+  - text: sequela
+    code: sequela
+    next: t_W33_09XS
+- id: q_W33_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: discharge of unspecified larger firearm
+    code: discharge_of_unspecified_large
+    next: q_W33_00
+  - text: discharge of shotgun
+    code: discharge_of_shotgun
+    next: q_W33_01
+  - text: discharge of hunting rifle
+    code: discharge_of_hunting_rifle
+    next: q_W33_02
+  - text: discharge of machine gun
+    code: discharge_of_machine_gun
+    next: q_W33_03
+  - text: discharge of other larger firearm
+    code: discharge_of_other_larger_fire
+    next: q_W33_09
+- id: q_W33_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_10XD
+  - text: sequela
+    code: sequela
+    next: t_W33_10XS
+- id: q_W33_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_11XD
+  - text: sequela
+    code: sequela
+    next: t_W33_11XS
+- id: q_W33_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_12XD
+  - text: sequela
+    code: sequela
+    next: t_W33_12XS
+- id: q_W33_13
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_13XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_13XD
+  - text: sequela
+    code: sequela
+    next: t_W33_13XS
+- id: q_W33_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W33_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W33_19XD
+  - text: sequela
+    code: sequela
+    next: t_W33_19XS
+- id: q_W33_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: malfunction of unspecified larger firearm
+    code: malfunction_of_unspecified_lar
+    next: q_W33_10
+  - text: malfunction of shotgun
+    code: malfunction_of_shotgun
+    next: q_W33_11
+  - text: malfunction of hunting rifle
+    code: malfunction_of_hunting_rifle
+    next: q_W33_12
+  - text: malfunction of machine gun
+    code: malfunction_of_machine_gun
+    next: q_W33_13
+  - text: malfunction of other larger firearm
+    code: malfunction_of_other_larger_fi
+    next: q_W33_19
+- id: t_W33_00XA
+  type: terminal
+  code: W33.00XA
+  description: Accidental discharge of unspecified larger firearm, initial encounter
+- id: t_W33_00XD
+  type: terminal
+  code: W33.00XD
+  description: Accidental discharge of unspecified larger firearm, subsequent encounter
+- id: t_W33_00XS
+  type: terminal
+  code: W33.00XS
+  description: Accidental discharge of unspecified larger firearm, sequela
+- id: t_W33_01XA
+  type: terminal
+  code: W33.01XA
+  description: Accidental discharge of shotgun, initial encounter
+- id: t_W33_01XD
+  type: terminal
+  code: W33.01XD
+  description: Accidental discharge of shotgun, subsequent encounter
+- id: t_W33_01XS
+  type: terminal
+  code: W33.01XS
+  description: Accidental discharge of shotgun, sequela
+- id: t_W33_02XA
+  type: terminal
+  code: W33.02XA
+  description: Accidental discharge of hunting rifle, initial encounter
+- id: t_W33_02XD
+  type: terminal
+  code: W33.02XD
+  description: Accidental discharge of hunting rifle, subsequent encounter
+- id: t_W33_02XS
+  type: terminal
+  code: W33.02XS
+  description: Accidental discharge of hunting rifle, sequela
+- id: t_W33_03XA
+  type: terminal
+  code: W33.03XA
+  description: Accidental discharge of machine gun, initial encounter
+- id: t_W33_03XD
+  type: terminal
+  code: W33.03XD
+  description: Accidental discharge of machine gun, subsequent encounter
+- id: t_W33_03XS
+  type: terminal
+  code: W33.03XS
+  description: Accidental discharge of machine gun, sequela
+- id: t_W33_09XA
+  type: terminal
+  code: W33.09XA
+  description: Accidental discharge of other larger firearm, initial encounter
+- id: t_W33_09XD
+  type: terminal
+  code: W33.09XD
+  description: Accidental discharge of other larger firearm, subsequent encounter
+- id: t_W33_09XS
+  type: terminal
+  code: W33.09XS
+  description: Accidental discharge of other larger firearm, sequela
+- id: t_W33_10XA
+  type: terminal
+  code: W33.10XA
+  description: Accidental malfunction of unspecified larger firearm, initial encounter
+- id: t_W33_10XD
+  type: terminal
+  code: W33.10XD
+  description: Accidental malfunction of unspecified larger firearm, subsequent encounter
+- id: t_W33_10XS
+  type: terminal
+  code: W33.10XS
+  description: Accidental malfunction of unspecified larger firearm, sequela
+- id: t_W33_11XA
+  type: terminal
+  code: W33.11XA
+  description: Accidental malfunction of shotgun, initial encounter
+- id: t_W33_11XD
+  type: terminal
+  code: W33.11XD
+  description: Accidental malfunction of shotgun, subsequent encounter
+- id: t_W33_11XS
+  type: terminal
+  code: W33.11XS
+  description: Accidental malfunction of shotgun, sequela
+- id: t_W33_12XA
+  type: terminal
+  code: W33.12XA
+  description: Accidental malfunction of hunting rifle, initial encounter
+- id: t_W33_12XD
+  type: terminal
+  code: W33.12XD
+  description: Accidental malfunction of hunting rifle, subsequent encounter
+- id: t_W33_12XS
+  type: terminal
+  code: W33.12XS
+  description: Accidental malfunction of hunting rifle, sequela
+- id: t_W33_13XA
+  type: terminal
+  code: W33.13XA
+  description: Accidental malfunction of machine gun, initial encounter
+- id: t_W33_13XD
+  type: terminal
+  code: W33.13XD
+  description: Accidental malfunction of machine gun, subsequent encounter
+- id: t_W33_13XS
+  type: terminal
+  code: W33.13XS
+  description: Accidental malfunction of machine gun, sequela
+- id: t_W33_19XA
+  type: terminal
+  code: W33.19XA
+  description: Accidental malfunction of other larger firearm, initial encounter
+- id: t_W33_19XD
+  type: terminal
+  code: W33.19XD
+  description: Accidental malfunction of other larger firearm, subsequent encounter
+- id: t_W33_19XS
+  type: terminal
+  code: W33.19XS
+  description: Accidental malfunction of other larger firearm, sequela

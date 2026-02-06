@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G45
+  title: Transient cerebral ischemic attacks and related syndromes
+  description: Guided coding for transient cerebral ischemic attacks and related syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G45
+nodes:
+- id: q_G45
+  type: question
+  question: 'Select the specific type of transient cerebral ischemic attacks and related syndromes:'
+  answers:
+  - text: Vertebro-basilar artery syndrome
+    code: vertebro_basilar_artery_syndro
+    next: t_G45_0
+  - text: Carotid artery syndrome (hemispheric)
+    code: carotid_artery_syndrome_hemisp
+    next: t_G45_1
+  - text: Multiple and bilateral precerebral artery syndromes
+    code: multiple_and_bilateral_precere
+    next: t_G45_2
+  - text: Amaurosis fugax
+    code: amaurosis_fugax
+    next: t_G45_3
+  - text: global amnesia
+    code: global_amnesia
+    next: t_G45_4
+  - text: Other transient cerebral ischemic attacks and related syndromes
+    code: other_transient_cerebral_ische
+    next: t_G45_8
+  - text: attack, unspecified
+    code: attack_unspecified
+    next: t_G45_9
+- id: t_G45_0
+  type: terminal
+  code: G45.0
+  description: Vertebro-basilar artery syndrome
+- id: t_G45_1
+  type: terminal
+  code: G45.1
+  description: Carotid artery syndrome (hemispheric)
+- id: t_G45_2
+  type: terminal
+  code: G45.2
+  description: Multiple and bilateral precerebral artery syndromes
+- id: t_G45_3
+  type: terminal
+  code: G45.3
+  description: Amaurosis fugax
+- id: t_G45_4
+  type: terminal
+  code: G45.4
+  description: Transient global amnesia
+- id: t_G45_8
+  type: terminal
+  code: G45.8
+  description: Other transient cerebral ischemic attacks and related syndromes
+- id: t_G45_9
+  type: terminal
+  code: G45.9
+  description: Transient cerebral ischemic attack, unspecified

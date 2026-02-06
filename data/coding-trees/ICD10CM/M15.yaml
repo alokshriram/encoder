@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M15
+  title: Polyosteoarthritis
+  description: Guided coding for polyosteoarthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M15
+nodes:
+- id: q_M15
+  type: question
+  question: 'Select the specific type of polyosteoarthritis:'
+  answers:
+  - text: Primary generalized (osteo)arthritis
+    code: primary_generalized_osteo_arth
+    next: t_M15_0
+  - text: Heberden's nodes (with arthropathy)
+    code: heberden_s_nodes_with_arthropa
+    next: t_M15_1
+  - text: Bouchard's nodes (with arthropathy)
+    code: bouchard_s_nodes_with_arthropa
+    next: t_M15_2
+  - text: Secondary multiple arthritis
+    code: secondary_multiple_arthritis
+    next: t_M15_3
+  - text: Erosive (osteo)arthritis
+    code: erosive_osteo_arthritis
+    next: t_M15_4
+  - text: Other polyosteoarthritis
+    code: other_polyosteoarthritis
+    next: t_M15_8
+  - text: unspecified
+    code: unspecified
+    next: t_M15_9
+- id: t_M15_0
+  type: terminal
+  code: M15.0
+  description: Primary generalized (osteo)arthritis
+- id: t_M15_1
+  type: terminal
+  code: M15.1
+  description: Heberden's nodes (with arthropathy)
+- id: t_M15_2
+  type: terminal
+  code: M15.2
+  description: Bouchard's nodes (with arthropathy)
+- id: t_M15_3
+  type: terminal
+  code: M15.3
+  description: Secondary multiple arthritis
+- id: t_M15_4
+  type: terminal
+  code: M15.4
+  description: Erosive (osteo)arthritis
+- id: t_M15_8
+  type: terminal
+  code: M15.8
+  description: Other polyosteoarthritis
+- id: t_M15_9
+  type: terminal
+  code: M15.9
+  description: Polyosteoarthritis, unspecified

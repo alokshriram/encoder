@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M40
+  title: Kyphosis and lordosis
+  description: Guided coding for kyphosis and lordosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M40
+nodes:
+- id: q_M40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postural kyphosis
+    code: postural_kyphosis
+    next: q_M40_0
+  - text: Other secondary kyphosis
+    code: other_secondary_kyphosis
+    next: q_M40_1
+  - text: Other and unspecified kyphosis
+    code: other_and_unspecified_kyphosis
+    next: q_M40_2
+  - text: Flatback syndrome
+    code: flatback_syndrome
+    next: q_M40_3
+  - text: Postural lordosis
+    code: postural_lordosis
+    next: q_M40_4
+  - text: Lordosis, unspecified
+    code: lordosis_unspecified
+    next: q_M40_5
+- id: q_M40_0
+  type: question
+  question: 'Select the specific type of postural kyphosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_00
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M40_03
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M40_04
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_05
+- id: q_M40_1
+  type: question
+  question: 'Select the specific type of other secondary kyphosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_10
+  - text: cervical region
+    code: cervical_region
+    next: t_M40_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M40_13
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M40_14
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_15
+- id: q_M40_20
+  type: question
+  question: 'Select the specific type of unspecified kyphosis:'
+  answers:
+  - text: cervical region
+    code: cervical_region
+    next: t_M40_202
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M40_203
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M40_204
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_205
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_209
+- id: q_M40_29
+  type: question
+  question: 'Select the specific type of other kyphosis:'
+  answers:
+  - text: cervical region
+    code: cervical_region
+    next: t_M40_292
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M40_293
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M40_294
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_295
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_299
+- id: q_M40_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified kyphosis
+    code: unspecified_kyphosis
+    next: q_M40_20
+  - text: kyphosis
+    code: kyphosis
+    next: q_M40_29
+- id: q_M40_3
+  type: question
+  question: 'Select the specific type of flatback syndrome:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_30
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_35
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M40_36
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M40_37
+- id: q_M40_4
+  type: question
+  question: 'Select the specific type of postural lordosis:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_40
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_45
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M40_46
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M40_47
+- id: q_M40_5
+  type: question
+  question: 'Select the specific type of lordosis, unspecified:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M40_50
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M40_55
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M40_56
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M40_57
+- id: t_M40_00
+  type: terminal
+  code: M40.00
+  description: Postural kyphosis, site unspecified
+- id: t_M40_03
+  type: terminal
+  code: M40.03
+  description: Postural kyphosis, cervicothoracic region
+- id: t_M40_04
+  type: terminal
+  code: M40.04
+  description: Postural kyphosis, thoracic region
+- id: t_M40_05
+  type: terminal
+  code: M40.05
+  description: Postural kyphosis, thoracolumbar region
+- id: t_M40_10
+  type: terminal
+  code: M40.10
+  description: Other secondary kyphosis, site unspecified
+- id: t_M40_12
+  type: terminal
+  code: M40.12
+  description: Other secondary kyphosis, cervical region
+- id: t_M40_13
+  type: terminal
+  code: M40.13
+  description: Other secondary kyphosis, cervicothoracic region
+- id: t_M40_14
+  type: terminal
+  code: M40.14
+  description: Other secondary kyphosis, thoracic region
+- id: t_M40_15
+  type: terminal
+  code: M40.15
+  description: Other secondary kyphosis, thoracolumbar region
+- id: t_M40_202
+  type: terminal
+  code: M40.202
+  description: Unspecified kyphosis, cervical region
+- id: t_M40_203
+  type: terminal
+  code: M40.203
+  description: Unspecified kyphosis, cervicothoracic region
+- id: t_M40_204
+  type: terminal
+  code: M40.204
+  description: Unspecified kyphosis, thoracic region
+- id: t_M40_205
+  type: terminal
+  code: M40.205
+  description: Unspecified kyphosis, thoracolumbar region
+- id: t_M40_209
+  type: terminal
+  code: M40.209
+  description: Unspecified kyphosis, site unspecified
+- id: t_M40_292
+  type: terminal
+  code: M40.292
+  description: Other kyphosis, cervical region
+- id: t_M40_293
+  type: terminal
+  code: M40.293
+  description: Other kyphosis, cervicothoracic region
+- id: t_M40_294
+  type: terminal
+  code: M40.294
+  description: Other kyphosis, thoracic region
+- id: t_M40_295
+  type: terminal
+  code: M40.295
+  description: Other kyphosis, thoracolumbar region
+- id: t_M40_299
+  type: terminal
+  code: M40.299
+  description: Other kyphosis, site unspecified
+- id: t_M40_30
+  type: terminal
+  code: M40.30
+  description: Flatback syndrome, site unspecified
+- id: t_M40_35
+  type: terminal
+  code: M40.35
+  description: Flatback syndrome, thoracolumbar region
+- id: t_M40_36
+  type: terminal
+  code: M40.36
+  description: Flatback syndrome, lumbar region
+- id: t_M40_37
+  type: terminal
+  code: M40.37
+  description: Flatback syndrome, lumbosacral region
+- id: t_M40_40
+  type: terminal
+  code: M40.40
+  description: Postural lordosis, site unspecified
+- id: t_M40_45
+  type: terminal
+  code: M40.45
+  description: Postural lordosis, thoracolumbar region
+- id: t_M40_46
+  type: terminal
+  code: M40.46
+  description: Postural lordosis, lumbar region
+- id: t_M40_47
+  type: terminal
+  code: M40.47
+  description: Postural lordosis, lumbosacral region
+- id: t_M40_50
+  type: terminal
+  code: M40.50
+  description: Lordosis, unspecified, site unspecified
+- id: t_M40_55
+  type: terminal
+  code: M40.55
+  description: Lordosis, unspecified, thoracolumbar region
+- id: t_M40_56
+  type: terminal
+  code: M40.56
+  description: Lordosis, unspecified, lumbar region
+- id: t_M40_57
+  type: terminal
+  code: M40.57
+  description: Lordosis, unspecified, lumbosacral region

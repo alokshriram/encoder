@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R07
+  title: Pain in throat and chest
+  description: Guided coding for pain in throat and chest
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R07
+nodes:
+- id: q_R07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pain in throat
+    code: pain_in_throat
+    next: t_R07_0
+  - text: Chest pain on breathing
+    code: chest_pain_on_breathing
+    next: t_R07_1
+  - text: Precordial pain
+    code: precordial_pain
+    next: t_R07_2
+  - text: Other chest pain
+    code: other_chest_pain
+    next: q_R07_8
+  - text: Chest pain, unspecified
+    code: chest_pain_unspecified
+    next: t_R07_9
+- id: q_R07_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pleurodynia
+    code: pleurodynia
+    next: t_R07_81
+  - text: Intercostal pain
+    code: intercostal_pain
+    next: t_R07_82
+  - text: Other chest pain
+    code: other_chest_pain
+    next: t_R07_89
+- id: t_R07_0
+  type: terminal
+  code: R07.0
+  description: Pain in throat
+- id: t_R07_1
+  type: terminal
+  code: R07.1
+  description: Chest pain on breathing
+- id: t_R07_2
+  type: terminal
+  code: R07.2
+  description: Precordial pain
+- id: t_R07_81
+  type: terminal
+  code: R07.81
+  description: Pleurodynia
+- id: t_R07_82
+  type: terminal
+  code: R07.82
+  description: Intercostal pain
+- id: t_R07_89
+  type: terminal
+  code: R07.89
+  description: Other chest pain
+- id: t_R07_9
+  type: terminal
+  code: R07.9
+  description: Chest pain, unspecified

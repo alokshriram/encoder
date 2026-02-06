@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y29
+  title: Contact with blunt object, undetermined intent
+  description: Guided coding for contact with blunt object, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y29
+nodes:
+- id: q_Y29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y29_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y29_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y29_XXXS
+- id: t_Y29_XXXA
+  type: terminal
+  code: Y29.XXXA
+  description: Contact with blunt object, undetermined intent, initial encounter
+- id: t_Y29_XXXD
+  type: terminal
+  code: Y29.XXXD
+  description: Contact with blunt object, undetermined intent, subsequent encounter
+- id: t_Y29_XXXS
+  type: terminal
+  code: Y29.XXXS
+  description: Contact with blunt object, undetermined intent, sequela

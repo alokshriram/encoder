@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E27
+  title: Other disorders of adrenal gland
+  description: Guided coding for other disorders of adrenal gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E27
+nodes:
+- id: q_E27
+  type: question
+  question: 'Select the specific type of other disorders of adrenal gland:'
+  answers:
+  - text: adrenocortical overactivity
+    code: adrenocortical_overactivity
+    next: t_E27_0
+  - text: Primary adrenocortical insufficiency
+    code: primary_adrenocortical_insuffi
+    next: t_E27_1
+  - text: Addisonian crisis
+    code: addisonian_crisis
+    next: t_E27_2
+  - text: Drug-induced adrenocortical insufficiency
+    code: drug_induced_adrenocortical_in
+    next: t_E27_3
+  - text: and unspecified adrenocortical insufficiency
+    code: and_unspecified_adrenocortical
+    next: q_E27_4
+  - text: Adrenomedullary hyperfunction
+    code: adrenomedullary_hyperfunction
+    next: t_E27_5
+  - text: specified disorders of adrenal gland
+    code: specified_disorders_of_adrenal
+    next: t_E27_8
+  - text: Disorder of adrenal gland, unspecified
+    code: disorder_of_adrenal_gland_unsp
+    next: t_E27_9
+- id: q_E27_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified adrenocortical insufficiency
+    code: unspecified_adrenocortical_ins
+    next: t_E27_40
+  - text: adrenocortical insufficiency
+    code: adrenocortical_insufficiency
+    next: t_E27_49
+- id: t_E27_0
+  type: terminal
+  code: E27.0
+  description: Other adrenocortical overactivity
+- id: t_E27_1
+  type: terminal
+  code: E27.1
+  description: Primary adrenocortical insufficiency
+- id: t_E27_2
+  type: terminal
+  code: E27.2
+  description: Addisonian crisis
+- id: t_E27_3
+  type: terminal
+  code: E27.3
+  description: Drug-induced adrenocortical insufficiency
+- id: t_E27_40
+  type: terminal
+  code: E27.40
+  description: Unspecified adrenocortical insufficiency
+- id: t_E27_49
+  type: terminal
+  code: E27.49
+  description: Other adrenocortical insufficiency
+- id: t_E27_5
+  type: terminal
+  code: E27.5
+  description: Adrenomedullary hyperfunction
+- id: t_E27_8
+  type: terminal
+  code: E27.8
+  description: Other specified disorders of adrenal gland
+- id: t_E27_9
+  type: terminal
+  code: E27.9
+  description: Disorder of adrenal gland, unspecified

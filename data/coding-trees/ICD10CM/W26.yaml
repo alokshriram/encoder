@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W26
+  title: Contact with other sharp objects
+  description: Guided coding for contact with other sharp objects
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W26
+nodes:
+- id: q_W26
+  type: question
+  question: 'Select the specific type of contact with other sharp objects:'
+  answers:
+  - text: knife
+    code: knife
+    next: q_W26_0
+  - text: sword or dagger
+    code: sword_or_dagger
+    next: q_W26_1
+  - text: edge of stiff paper
+    code: edge_of_stiff_paper
+    next: q_W26_2
+  - text: object(s), not elsewhere classified
+    code: object_s_not_elsewhere_classif
+    next: q_W26_8
+  - text: unspecified sharp object(s)
+    code: unspecified_sharp_object_s
+    next: q_W26_9
+- id: q_W26_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W26_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W26_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W26_0XXS
+- id: q_W26_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W26_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W26_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W26_1XXS
+- id: q_W26_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W26_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W26_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W26_2XXS
+- id: q_W26_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W26_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W26_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W26_8XXS
+- id: q_W26_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W26_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W26_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W26_9XXS
+- id: t_W26_0XXA
+  type: terminal
+  code: W26.0XXA
+  description: Contact with knife, initial encounter
+- id: t_W26_0XXD
+  type: terminal
+  code: W26.0XXD
+  description: Contact with knife, subsequent encounter
+- id: t_W26_0XXS
+  type: terminal
+  code: W26.0XXS
+  description: Contact with knife, sequela
+- id: t_W26_1XXA
+  type: terminal
+  code: W26.1XXA
+  description: Contact with sword or dagger, initial encounter
+- id: t_W26_1XXD
+  type: terminal
+  code: W26.1XXD
+  description: Contact with sword or dagger, subsequent encounter
+- id: t_W26_1XXS
+  type: terminal
+  code: W26.1XXS
+  description: Contact with sword or dagger, sequela
+- id: t_W26_2XXA
+  type: terminal
+  code: W26.2XXA
+  description: Contact with edge of stiff paper, initial encounter
+- id: t_W26_2XXD
+  type: terminal
+  code: W26.2XXD
+  description: Contact with edge of stiff paper, subsequent encounter
+- id: t_W26_2XXS
+  type: terminal
+  code: W26.2XXS
+  description: Contact with edge of stiff paper, sequela
+- id: t_W26_8XXA
+  type: terminal
+  code: W26.8XXA
+  description: Contact with other sharp object(s), not elsewhere classified, initial encounter
+- id: t_W26_8XXD
+  type: terminal
+  code: W26.8XXD
+  description: Contact with other sharp object(s), not elsewhere classified, subsequent encounter
+- id: t_W26_8XXS
+  type: terminal
+  code: W26.8XXS
+  description: Contact with other sharp object(s), not elsewhere classified, sequela
+- id: t_W26_9XXA
+  type: terminal
+  code: W26.9XXA
+  description: Contact with unspecified sharp object(s), initial encounter
+- id: t_W26_9XXD
+  type: terminal
+  code: W26.9XXD
+  description: Contact with unspecified sharp object(s), subsequent encounter
+- id: t_W26_9XXS
+  type: terminal
+  code: W26.9XXS
+  description: Contact with unspecified sharp object(s), sequela

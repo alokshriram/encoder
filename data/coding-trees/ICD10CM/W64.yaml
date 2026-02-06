@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W64
+  title: Exposure to other animate mechanical forces
+  description: Guided coding for exposure to other animate mechanical forces
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W64
+nodes:
+- id: q_W64
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W64_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W64_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W64_XXXS
+- id: t_W64_XXXA
+  type: terminal
+  code: W64.XXXA
+  description: Exposure to other animate mechanical forces, initial encounter
+- id: t_W64_XXXD
+  type: terminal
+  code: W64.XXXD
+  description: Exposure to other animate mechanical forces, subsequent encounter
+- id: t_W64_XXXS
+  type: terminal
+  code: W64.XXXS
+  description: Exposure to other animate mechanical forces, sequela

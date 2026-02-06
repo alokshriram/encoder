@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y25
+  title: Contact with explosive material, undetermined intent
+  description: Guided coding for contact with explosive material, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y25
+nodes:
+- id: q_Y25
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y25_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y25_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y25_XXXS
+- id: t_Y25_XXXA
+  type: terminal
+  code: Y25.XXXA
+  description: Contact with explosive material, undetermined intent, initial encounter
+- id: t_Y25_XXXD
+  type: terminal
+  code: Y25.XXXD
+  description: Contact with explosive material, undetermined intent, subsequent encounter
+- id: t_Y25_XXXS
+  type: terminal
+  code: Y25.XXXS
+  description: Contact with explosive material, undetermined intent, sequela

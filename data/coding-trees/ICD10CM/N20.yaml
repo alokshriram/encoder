@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N20
+  title: Calculus of kidney and ureter
+  description: Guided coding for calculus of kidney and ureter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N20
+nodes:
+- id: q_N20
+  type: question
+  question: 'Select the specific type of calculus of kidney and ureter:'
+  answers:
+  - text: Calculus of kidney
+    code: calculus_of_kidney
+    next: t_N20_0
+  - text: ureter
+    code: ureter
+    next: t_N20_1
+  - text: with calculus of ureter
+    code: with_calculus_of_ureter
+    next: t_N20_2
+  - text: Urinary calculus, unspecified
+    code: urinary_calculus_unspecified
+    next: t_N20_9
+- id: t_N20_0
+  type: terminal
+  code: N20.0
+  description: Calculus of kidney
+- id: t_N20_1
+  type: terminal
+  code: N20.1
+  description: Calculus of ureter
+- id: t_N20_2
+  type: terminal
+  code: N20.2
+  description: Calculus of kidney with calculus of ureter
+- id: t_N20_9
+  type: terminal
+  code: N20.9
+  description: Urinary calculus, unspecified

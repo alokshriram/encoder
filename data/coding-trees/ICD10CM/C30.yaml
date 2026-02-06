@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C30
+  title: Malignant neoplasm of nasal cavity and middle ear
+  description: Guided coding for malignant neoplasm of nasal cavity and middle ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C30
+nodes:
+- id: q_C30
+  type: question
+  question: 'Select the specific type of malignant neoplasm of nasal cavity and middle ear:'
+  answers:
+  - text: Malignant neoplasm of nasal cavity
+    code: malignant_neoplasm_of_nasal_ca
+    next: t_C30_0
+  - text: middle ear
+    code: middle_ear
+    next: t_C30_1
+- id: t_C30_0
+  type: terminal
+  code: C30.0
+  description: Malignant neoplasm of nasal cavity
+- id: t_C30_1
+  type: terminal
+  code: C30.1
+  description: Malignant neoplasm of middle ear

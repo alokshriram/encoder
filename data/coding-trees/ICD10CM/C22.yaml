@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C22
+  title: Malignant neoplasm of liver and intrahepatic bile ducts
+  description: Guided coding for malignant neoplasm of liver and intrahepatic bile ducts
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C22
+nodes:
+- id: q_C22
+  type: question
+  question: 'Select the specific type of malignant neoplasm of liver and intrahepatic bile ducts:'
+  answers:
+  - text: Liver cell carcinoma
+    code: liver_cell_carcinoma
+    next: t_C22_0
+  - text: Intrahepatic bile duct carcinoma
+    code: intrahepatic_bile_duct_carcino
+    next: t_C22_1
+  - text: Hepatoblastoma
+    code: hepatoblastoma
+    next: t_C22_2
+  - text: Angiosarcoma of liver
+    code: angiosarcoma_of_liver
+    next: t_C22_3
+  - text: Other sarcomas of liver
+    code: other_sarcomas_of_liver
+    next: t_C22_4
+  - text: Other specified carcinomas of liver
+    code: other_specified_carcinomas_of_
+    next: t_C22_7
+  - text: liver, primary, unspecified as to type
+    code: liver_primary_unspecified_as_t
+    next: t_C22_8
+  - text: liver, not specified as primary or secondary
+    code: liver_not_specified_as_primary
+    next: t_C22_9
+- id: t_C22_0
+  type: terminal
+  code: C22.0
+  description: Liver cell carcinoma
+- id: t_C22_1
+  type: terminal
+  code: C22.1
+  description: Intrahepatic bile duct carcinoma
+- id: t_C22_2
+  type: terminal
+  code: C22.2
+  description: Hepatoblastoma
+- id: t_C22_3
+  type: terminal
+  code: C22.3
+  description: Angiosarcoma of liver
+- id: t_C22_4
+  type: terminal
+  code: C22.4
+  description: Other sarcomas of liver
+- id: t_C22_7
+  type: terminal
+  code: C22.7
+  description: Other specified carcinomas of liver
+- id: t_C22_8
+  type: terminal
+  code: C22.8
+  description: Malignant neoplasm of liver, primary, unspecified as to type
+- id: t_C22_9
+  type: terminal
+  code: C22.9
+  description: Malignant neoplasm of liver, not specified as primary or secondary

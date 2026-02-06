@@ -1,0 +1,505 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I83
+  title: Varicose veins of lower extremities
+  description: Guided coding for varicose veins of lower extremities
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I83
+nodes:
+- id: q_I83
+  type: question
+  question: 'Select the specific type of varicose veins of lower extremities:'
+  answers:
+  - text: with ulcer
+    code: with_ulcer
+    next: q_I83_0
+  - text: with inflammation
+    code: with_inflammation
+    next: q_I83_1
+  - text: with both ulcer and inflammation
+    code: with_both_ulcer_and_inflammati
+    next: q_I83_2
+  - text: with other complications
+    code: with_other_complications
+    next: q_I83_8
+  - text: Asymptomatic varicose veins of lower extremities
+    code: asymptomatic_varicose_veins_of
+    next: q_I83_9
+- id: q_I83_00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh
+    code: of_thigh
+    next: t_I83_001
+  - text: of calf
+    code: of_calf
+    next: t_I83_002
+  - text: of ankle
+    code: of_ankle
+    next: t_I83_003
+  - text: of heel and midfoot
+    code: of_heel_and_midfoot
+    next: t_I83_004
+  - text: other part of foot
+    code: other_part_of_foot
+    next: t_I83_005
+  - text: other part of lower leg
+    code: other_part_of_lower_leg
+    next: t_I83_008
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_I83_009
+- id: q_I83_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh
+    code: of_thigh
+    next: t_I83_011
+  - text: of calf
+    code: of_calf
+    next: t_I83_012
+  - text: of ankle
+    code: of_ankle
+    next: t_I83_013
+  - text: of heel and midfoot
+    code: of_heel_and_midfoot
+    next: t_I83_014
+  - text: other part of foot
+    code: other_part_of_foot
+    next: t_I83_015
+  - text: other part of lower leg
+    code: other_part_of_lower_leg
+    next: t_I83_018
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_I83_019
+- id: q_I83_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh
+    code: of_thigh
+    next: t_I83_021
+  - text: of calf
+    code: of_calf
+    next: t_I83_022
+  - text: of ankle
+    code: of_ankle
+    next: t_I83_023
+  - text: of heel and midfoot
+    code: of_heel_and_midfoot
+    next: t_I83_024
+  - text: other part of foot
+    code: other_part_of_foot
+    next: t_I83_025
+  - text: other part of lower leg
+    code: other_part_of_lower_leg
+    next: t_I83_028
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_I83_029
+- id: q_I83_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: unspecified lower extremity with ulcer
+    code: unspecified_lower_extremity_wi
+    next: q_I83_00
+  - text: right lower extremity with ulcer
+    code: right_lower_extremity_with_ulc
+    next: q_I83_01
+  - text: left lower extremity with ulcer
+    code: left_lower_extremity_with_ulce
+    next: q_I83_02
+- id: q_I83_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower extremity with inflammation
+    code: unspecified_lower_extremity_wi
+    next: t_I83_10
+  - text: right lower extremity with inflammation
+    code: right_lower_extremity_with_inf
+    next: t_I83_11
+  - text: left lower extremity with inflammation
+    code: left_lower_extremity_with_infl
+    next: t_I83_12
+- id: q_I83_20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh and inflammation
+    code: of_thigh_and_inflammation
+    next: t_I83_201
+  - text: of calf and inflammation
+    code: of_calf_and_inflammation
+    next: t_I83_202
+  - text: of ankle and inflammation
+    code: of_ankle_and_inflammation
+    next: t_I83_203
+  - text: of heel and midfoot and inflammation
+    code: of_heel_and_midfoot_and_inflam
+    next: t_I83_204
+  - text: other part of foot and inflammation
+    code: other_part_of_foot_and_inflamm
+    next: t_I83_205
+  - text: of other part of lower extremity and inflammation
+    code: of_other_part_of_lower_extremi
+    next: t_I83_208
+  - text: of unspecified site and inflammation
+    code: of_unspecified_site_and_inflam
+    next: t_I83_209
+- id: q_I83_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh and inflammation
+    code: of_thigh_and_inflammation
+    next: t_I83_211
+  - text: of calf and inflammation
+    code: of_calf_and_inflammation
+    next: t_I83_212
+  - text: of ankle and inflammation
+    code: of_ankle_and_inflammation
+    next: t_I83_213
+  - text: of heel and midfoot and inflammation
+    code: of_heel_and_midfoot_and_inflam
+    next: t_I83_214
+  - text: other part of foot and inflammation
+    code: other_part_of_foot_and_inflamm
+    next: t_I83_215
+  - text: of other part of lower extremity and inflammation
+    code: of_other_part_of_lower_extremi
+    next: t_I83_218
+  - text: of unspecified site and inflammation
+    code: of_unspecified_site_and_inflam
+    next: t_I83_219
+- id: q_I83_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of thigh and inflammation
+    code: of_thigh_and_inflammation
+    next: t_I83_221
+  - text: of calf and inflammation
+    code: of_calf_and_inflammation
+    next: t_I83_222
+  - text: of ankle and inflammation
+    code: of_ankle_and_inflammation
+    next: t_I83_223
+  - text: of heel and midfoot and inflammation
+    code: of_heel_and_midfoot_and_inflam
+    next: t_I83_224
+  - text: other part of foot and inflammation
+    code: other_part_of_foot_and_inflamm
+    next: t_I83_225
+  - text: of other part of lower extremity and inflammation
+    code: of_other_part_of_lower_extremi
+    next: t_I83_228
+  - text: of unspecified site and inflammation
+    code: of_unspecified_site_and_inflam
+    next: t_I83_229
+- id: q_I83_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower extremity with both ulcer and inflammation
+    code: unspecified_lower_extremity_wi
+    next: q_I83_20
+  - text: right lower extremity with both ulcer and inflammation
+    code: right_lower_extremity_with_bot
+    next: q_I83_21
+  - text: left lower extremity with both ulcer and inflammation
+    code: left_lower_extremity_with_both
+    next: q_I83_22
+- id: q_I83_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity with pain
+    code: right_lower_extremity_with_pai
+    next: t_I83_811
+  - text: left lower extremity with pain
+    code: left_lower_extremity_with_pain
+    next: t_I83_812
+  - text: bilateral lower extremities with pain
+    code: bilateral_lower_extremities_wi
+    next: t_I83_813
+  - text: unspecified lower extremity with pain
+    code: unspecified_lower_extremity_wi
+    next: t_I83_819
+- id: q_I83_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right lower extremity with other complications
+    code: right_lower_extremity_with_oth
+    next: t_I83_891
+  - text: left lower extremity with other complications
+    code: left_lower_extremity_with_othe
+    next: t_I83_892
+  - text: bilateral lower extremities with other complications
+    code: bilateral_lower_extremities_wi
+    next: t_I83_893
+  - text: unspecified lower extremity with other complications
+    code: unspecified_lower_extremity_wi
+    next: t_I83_899
+- id: q_I83_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pain
+    code: pain
+    next: q_I83_81
+  - text: Varicose veins of lower extremities with other complications
+    code: varicose_veins_of_lower_extrem
+    next: q_I83_89
+- id: q_I83_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I83_90
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I83_91
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I83_92
+  - text: bilateral lower extremities
+    code: bilateral_lower_extremities
+    next: t_I83_93
+- id: t_I83_001
+  type: terminal
+  code: I83.001
+  description: Varicose veins of unspecified lower extremity with ulcer of thigh
+- id: t_I83_002
+  type: terminal
+  code: I83.002
+  description: Varicose veins of unspecified lower extremity with ulcer of calf
+- id: t_I83_003
+  type: terminal
+  code: I83.003
+  description: Varicose veins of unspecified lower extremity with ulcer of ankle
+- id: t_I83_004
+  type: terminal
+  code: I83.004
+  description: Varicose veins of unspecified lower extremity with ulcer of heel and midfoot
+- id: t_I83_005
+  type: terminal
+  code: I83.005
+  description: Varicose veins of unspecified lower extremity with ulcer other part of foot
+- id: t_I83_008
+  type: terminal
+  code: I83.008
+  description: Varicose veins of unspecified lower extremity with ulcer other part of lower leg
+- id: t_I83_009
+  type: terminal
+  code: I83.009
+  description: Varicose veins of unspecified lower extremity with ulcer of unspecified site
+- id: t_I83_011
+  type: terminal
+  code: I83.011
+  description: Varicose veins of right lower extremity with ulcer of thigh
+- id: t_I83_012
+  type: terminal
+  code: I83.012
+  description: Varicose veins of right lower extremity with ulcer of calf
+- id: t_I83_013
+  type: terminal
+  code: I83.013
+  description: Varicose veins of right lower extremity with ulcer of ankle
+- id: t_I83_014
+  type: terminal
+  code: I83.014
+  description: Varicose veins of right lower extremity with ulcer of heel and midfoot
+- id: t_I83_015
+  type: terminal
+  code: I83.015
+  description: Varicose veins of right lower extremity with ulcer other part of foot
+- id: t_I83_018
+  type: terminal
+  code: I83.018
+  description: Varicose veins of right lower extremity with ulcer other part of lower leg
+- id: t_I83_019
+  type: terminal
+  code: I83.019
+  description: Varicose veins of right lower extremity with ulcer of unspecified site
+- id: t_I83_021
+  type: terminal
+  code: I83.021
+  description: Varicose veins of left lower extremity with ulcer of thigh
+- id: t_I83_022
+  type: terminal
+  code: I83.022
+  description: Varicose veins of left lower extremity with ulcer of calf
+- id: t_I83_023
+  type: terminal
+  code: I83.023
+  description: Varicose veins of left lower extremity with ulcer of ankle
+- id: t_I83_024
+  type: terminal
+  code: I83.024
+  description: Varicose veins of left lower extremity with ulcer of heel and midfoot
+- id: t_I83_025
+  type: terminal
+  code: I83.025
+  description: Varicose veins of left lower extremity with ulcer other part of foot
+- id: t_I83_028
+  type: terminal
+  code: I83.028
+  description: Varicose veins of left lower extremity with ulcer other part of lower leg
+- id: t_I83_029
+  type: terminal
+  code: I83.029
+  description: Varicose veins of left lower extremity with ulcer of unspecified site
+- id: t_I83_10
+  type: terminal
+  code: I83.10
+  description: Varicose veins of unspecified lower extremity with inflammation
+- id: t_I83_11
+  type: terminal
+  code: I83.11
+  description: Varicose veins of right lower extremity with inflammation
+- id: t_I83_12
+  type: terminal
+  code: I83.12
+  description: Varicose veins of left lower extremity with inflammation
+- id: t_I83_201
+  type: terminal
+  code: I83.201
+  description: Varicose veins of unspecified lower extremity with both ulcer of thigh and inflammation
+- id: t_I83_202
+  type: terminal
+  code: I83.202
+  description: Varicose veins of unspecified lower extremity with both ulcer of calf and inflammation
+- id: t_I83_203
+  type: terminal
+  code: I83.203
+  description: Varicose veins of unspecified lower extremity with both ulcer of ankle and inflammation
+- id: t_I83_204
+  type: terminal
+  code: I83.204
+  description: Varicose veins of unspecified lower extremity with both ulcer of heel and midfoot and inflammation
+- id: t_I83_205
+  type: terminal
+  code: I83.205
+  description: Varicose veins of unspecified lower extremity with both ulcer other part of foot and inflammation
+- id: t_I83_208
+  type: terminal
+  code: I83.208
+  description: Varicose veins of unspecified lower extremity with both ulcer of other part of lower extremity and inflammation
+- id: t_I83_209
+  type: terminal
+  code: I83.209
+  description: Varicose veins of unspecified lower extremity with both ulcer of unspecified site and inflammation
+- id: t_I83_211
+  type: terminal
+  code: I83.211
+  description: Varicose veins of right lower extremity with both ulcer of thigh and inflammation
+- id: t_I83_212
+  type: terminal
+  code: I83.212
+  description: Varicose veins of right lower extremity with both ulcer of calf and inflammation
+- id: t_I83_213
+  type: terminal
+  code: I83.213
+  description: Varicose veins of right lower extremity with both ulcer of ankle and inflammation
+- id: t_I83_214
+  type: terminal
+  code: I83.214
+  description: Varicose veins of right lower extremity with both ulcer of heel and midfoot and inflammation
+- id: t_I83_215
+  type: terminal
+  code: I83.215
+  description: Varicose veins of right lower extremity with both ulcer other part of foot and inflammation
+- id: t_I83_218
+  type: terminal
+  code: I83.218
+  description: Varicose veins of right lower extremity with both ulcer of other part of lower extremity and inflammation
+- id: t_I83_219
+  type: terminal
+  code: I83.219
+  description: Varicose veins of right lower extremity with both ulcer of unspecified site and inflammation
+- id: t_I83_221
+  type: terminal
+  code: I83.221
+  description: Varicose veins of left lower extremity with both ulcer of thigh and inflammation
+- id: t_I83_222
+  type: terminal
+  code: I83.222
+  description: Varicose veins of left lower extremity with both ulcer of calf and inflammation
+- id: t_I83_223
+  type: terminal
+  code: I83.223
+  description: Varicose veins of left lower extremity with both ulcer of ankle and inflammation
+- id: t_I83_224
+  type: terminal
+  code: I83.224
+  description: Varicose veins of left lower extremity with both ulcer of heel and midfoot and inflammation
+- id: t_I83_225
+  type: terminal
+  code: I83.225
+  description: Varicose veins of left lower extremity with both ulcer other part of foot and inflammation
+- id: t_I83_228
+  type: terminal
+  code: I83.228
+  description: Varicose veins of left lower extremity with both ulcer of other part of lower extremity and inflammation
+- id: t_I83_229
+  type: terminal
+  code: I83.229
+  description: Varicose veins of left lower extremity with both ulcer of unspecified site and inflammation
+- id: t_I83_811
+  type: terminal
+  code: I83.811
+  description: Varicose veins of right lower extremity with pain
+- id: t_I83_812
+  type: terminal
+  code: I83.812
+  description: Varicose veins of left lower extremity with pain
+- id: t_I83_813
+  type: terminal
+  code: I83.813
+  description: Varicose veins of bilateral lower extremities with pain
+- id: t_I83_819
+  type: terminal
+  code: I83.819
+  description: Varicose veins of unspecified lower extremity with pain
+- id: t_I83_891
+  type: terminal
+  code: I83.891
+  description: Varicose veins of right lower extremity with other complications
+- id: t_I83_892
+  type: terminal
+  code: I83.892
+  description: Varicose veins of left lower extremity with other complications
+- id: t_I83_893
+  type: terminal
+  code: I83.893
+  description: Varicose veins of bilateral lower extremities with other complications
+- id: t_I83_899
+  type: terminal
+  code: I83.899
+  description: Varicose veins of unspecified lower extremity with other complications
+- id: t_I83_90
+  type: terminal
+  code: I83.90
+  description: Asymptomatic varicose veins of unspecified lower extremity
+- id: t_I83_91
+  type: terminal
+  code: I83.91
+  description: Asymptomatic varicose veins of right lower extremity
+- id: t_I83_92
+  type: terminal
+  code: I83.92
+  description: Asymptomatic varicose veins of left lower extremity
+- id: t_I83_93
+  type: terminal
+  code: I83.93
+  description: Asymptomatic varicose veins of bilateral lower extremities

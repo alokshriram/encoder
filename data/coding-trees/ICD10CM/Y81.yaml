@@ -1,0 +1,54 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y81
+  title: General- and plastic-surgery devices associated with adverse incidents
+  description: Guided coding for general- and plastic-surgery devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y81
+nodes:
+- id: q_Y81
+  type: question
+  question: 'Select the specific type of general- and plastic-surgery devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring general- and plastic-surgery devices associated with adverse incidents
+    code: diagnostic_and_monitoring_gene
+    next: t_Y81_0
+  - text: Therapeutic (nonsurgical) and rehabilitative general- and plastic-surgery devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y81_1
+  - text: Prosthetic and other implants, materials and accessory general- and plastic-surgery devices associated with adverse
+      incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y81_2
+  - text: Surgical instruments, materials and general- and plastic-surgery devices (including sutures) associated with adverse
+      incidents
+    code: surgical_instruments_materials
+    next: t_Y81_3
+  - text: Miscellaneous general- and plastic-surgery devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_general_and_plas
+    next: t_Y81_8
+- id: t_Y81_0
+  type: terminal
+  code: Y81.0
+  description: Diagnostic and monitoring general- and plastic-surgery devices associated with adverse incidents
+- id: t_Y81_1
+  type: terminal
+  code: Y81.1
+  description: Therapeutic (nonsurgical) and rehabilitative general- and plastic-surgery devices associated with adverse incidents
+- id: t_Y81_2
+  type: terminal
+  code: Y81.2
+  description: Prosthetic and other implants, materials and accessory general- and plastic-surgery devices associated with
+    adverse incidents
+- id: t_Y81_3
+  type: terminal
+  code: Y81.3
+  description: Surgical instruments, materials and general- and plastic-surgery devices (including sutures) associated with
+    adverse incidents
+- id: t_Y81_8
+  type: terminal
+  code: Y81.8
+  description: Miscellaneous general- and plastic-surgery devices associated with adverse incidents, not elsewhere classified

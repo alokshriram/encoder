@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z29
+  title: Encounter for other prophylactic measures
+  description: Guided coding for encounter for other prophylactic measures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z29
+nodes:
+- id: q_Z29
+  type: question
+  question: 'Select the specific type of encounter for other prophylactic measures:'
+  answers:
+  - text: prophylactic immunotherapy
+    code: prophylactic_immunotherapy
+    next: q_Z29_1
+  - text: prophylactic fluoride administration
+    code: prophylactic_fluoride_administ
+    next: t_Z29_3
+  - text: specified prophylactic measures
+    code: specified_prophylactic_measure
+    next: q_Z29_8
+  - text: prophylactic measures, unspecified
+    code: prophylactic_measures_unspecif
+    next: t_Z29_9
+- id: q_Z29_1
+  type: question
+  question: 'Select the specific type of encounter for prophylactic immunotherapy:'
+  answers:
+  - text: for respiratory syncytial virus (RSV)
+    code: for_respiratory_syncytial_viru
+    next: t_Z29_11
+  - text: antivenin
+    code: antivenin
+    next: t_Z29_12
+  - text: Rho(D) immune globulin
+    code: rho_d_immune_globulin
+    next: t_Z29_13
+  - text: rabies immune globin
+    code: rabies_immune_globin
+    next: t_Z29_14
+- id: q_Z29_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: HIV pre-exposure prophylaxis
+    code: hiv_pre_exposure_prophylaxis
+    next: t_Z29_81
+  - text: Encounter for other specified prophylactic measures
+    code: encounter_for_other_specified_
+    next: t_Z29_89
+- id: t_Z29_11
+  type: terminal
+  code: Z29.11
+  description: Encounter for prophylactic immunotherapy for respiratory syncytial virus (RSV)
+- id: t_Z29_12
+  type: terminal
+  code: Z29.12
+  description: Encounter for prophylactic antivenin
+- id: t_Z29_13
+  type: terminal
+  code: Z29.13
+  description: Encounter for prophylactic Rho(D) immune globulin
+- id: t_Z29_14
+  type: terminal
+  code: Z29.14
+  description: Encounter for prophylactic rabies immune globin
+- id: t_Z29_3
+  type: terminal
+  code: Z29.3
+  description: Encounter for prophylactic fluoride administration
+- id: t_Z29_81
+  type: terminal
+  code: Z29.81
+  description: Encounter for HIV pre-exposure prophylaxis
+- id: t_Z29_89
+  type: terminal
+  code: Z29.89
+  description: Encounter for other specified prophylactic measures
+- id: t_Z29_9
+  type: terminal
+  code: Z29.9
+  description: Encounter for prophylactic measures, unspecified

@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J15
+  title: Bacterial pneumonia, not elsewhere classified
+  description: Guided coding for bacterial pneumonia, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J15
+nodes:
+- id: q_J15
+  type: question
+  question: 'Select the specific type of bacterial pneumonia, not elsewhere classified:'
+  answers:
+  - text: Pneumonia due to Klebsiella pneumoniae
+    code: pneumonia_due_to_klebsiella_pn
+    next: t_J15_0
+  - text: Pneumonia due to Pseudomonas
+    code: pneumonia_due_to_pseudomonas
+    next: t_J15_1
+  - text: Pneumonia due to staphylococcus
+    code: pneumonia_due_to_staphylococcu
+    next: q_J15_2
+  - text: Pneumonia due to streptococcus, group B
+    code: pneumonia_due_to_streptococcus
+    next: t_J15_3
+  - text: Pneumonia due to other streptococci
+    code: pneumonia_due_to_other_strepto
+    next: t_J15_4
+  - text: Pneumonia due to Escherichia coli
+    code: pneumonia_due_to_escherichia_c
+    next: t_J15_5
+  - text: Pneumonia due to other Gram-negative bacteria
+    code: pneumonia_due_to_other_gram_ne
+    next: q_J15_6
+  - text: Pneumonia due to Mycoplasma pneumoniae
+    code: pneumonia_due_to_mycoplasma_pn
+    next: t_J15_7
+  - text: Pneumonia due to other specified bacteria
+    code: pneumonia_due_to_other_specifi
+    next: t_J15_8
+  - text: Unspecified bacterial pneumonia
+    code: unspecified_bacterial_pneumoni
+    next: t_J15_9
+- id: q_J15_21
+  type: question
+  question: 'Select the specific type of pneumonia due to staphylococcus aureus:'
+  answers:
+  - text: Methicillin susceptible Staphylococcus aureus
+    code: methicillin_susceptible_staphy
+    next: t_J15_211
+  - text: Methicillin resistant Staphylococcus aureus
+    code: methicillin_resistant_staphylo
+    next: t_J15_212
+- id: q_J15_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_J15_20
+  - text: aureus
+    code: aureus
+    next: q_J15_21
+  - text: other staphylococcus
+    code: other_staphylococcus
+    next: t_J15_29
+- id: q_J15_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acinetobacter baumannii
+    code: acinetobacter_baumannii
+    next: t_J15_61
+  - text: Pneumonia due to other Gram-negative bacteria
+    code: pneumonia_due_to_other_gram_ne
+    next: t_J15_69
+- id: t_J15_0
+  type: terminal
+  code: J15.0
+  description: Pneumonia due to Klebsiella pneumoniae
+- id: t_J15_1
+  type: terminal
+  code: J15.1
+  description: Pneumonia due to Pseudomonas
+- id: t_J15_20
+  type: terminal
+  code: J15.20
+  description: Pneumonia due to staphylococcus, unspecified
+- id: t_J15_211
+  type: terminal
+  code: J15.211
+  description: Pneumonia due to Methicillin susceptible Staphylococcus aureus
+- id: t_J15_212
+  type: terminal
+  code: J15.212
+  description: Pneumonia due to Methicillin resistant Staphylococcus aureus
+- id: t_J15_29
+  type: terminal
+  code: J15.29
+  description: Pneumonia due to other staphylococcus
+- id: t_J15_3
+  type: terminal
+  code: J15.3
+  description: Pneumonia due to streptococcus, group B
+- id: t_J15_4
+  type: terminal
+  code: J15.4
+  description: Pneumonia due to other streptococci
+- id: t_J15_5
+  type: terminal
+  code: J15.5
+  description: Pneumonia due to Escherichia coli
+- id: t_J15_61
+  type: terminal
+  code: J15.61
+  description: Pneumonia due to Acinetobacter baumannii
+- id: t_J15_69
+  type: terminal
+  code: J15.69
+  description: Pneumonia due to other Gram-negative bacteria
+- id: t_J15_7
+  type: terminal
+  code: J15.7
+  description: Pneumonia due to Mycoplasma pneumoniae
+- id: t_J15_8
+  type: terminal
+  code: J15.8
+  description: Pneumonia due to other specified bacteria
+- id: t_J15_9
+  type: terminal
+  code: J15.9
+  description: Unspecified bacterial pneumonia

@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X37
+  title: Cataclysmic storm
+  description: Guided coding for cataclysmic storm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X37
+nodes:
+- id: q_X37
+  type: question
+  question: 'Select the specific type of cataclysmic storm:'
+  answers:
+  - text: Hurricane
+    code: hurricane
+    next: q_X37_0
+  - text: Tornado
+    code: tornado
+    next: q_X37_1
+  - text: Blizzard (snow)(ice)
+    code: blizzard_snow_ice
+    next: q_X37_2
+  - text: Dust storm
+    code: dust_storm
+    next: q_X37_3
+  - text: Tidalwave
+    code: tidalwave
+    next: q_X37_4
+  - text: Other cataclysmic storms
+    code: other_cataclysmic_storms
+    next: q_X37_8
+  - text: Unspecified cataclysmic storm
+    code: unspecified_cataclysmic_storm
+    next: q_X37_9
+- id: q_X37_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_0XXS
+- id: q_X37_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_1XXS
+- id: q_X37_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_2XXS
+- id: q_X37_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_3XXS
+- id: q_X37_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_41XD
+  - text: sequela
+    code: sequela
+    next: t_X37_41XS
+- id: q_X37_42
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_42XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_42XD
+  - text: sequela
+    code: sequela
+    next: t_X37_42XS
+- id: q_X37_43
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_43XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_43XD
+  - text: sequela
+    code: sequela
+    next: t_X37_43XS
+- id: q_X37_4
+  type: question
+  question: 'Select the specific type of tidalwave:'
+  answers:
+  - text: Tidal wave due to earthquake or volcanic eruption
+    code: tidal_wave_due_to_earthquake_o
+    next: q_X37_41
+  - text: Tidal wave due to storm
+    code: tidal_wave_due_to_storm
+    next: q_X37_42
+  - text: Tidal wave due to landslide
+    code: tidal_wave_due_to_landslide
+    next: q_X37_43
+- id: q_X37_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_8XXS
+- id: q_X37_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X37_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X37_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X37_9XXS
+- id: t_X37_0XXA
+  type: terminal
+  code: X37.0XXA
+  description: Hurricane, initial encounter
+- id: t_X37_0XXD
+  type: terminal
+  code: X37.0XXD
+  description: Hurricane, subsequent encounter
+- id: t_X37_0XXS
+  type: terminal
+  code: X37.0XXS
+  description: Hurricane, sequela
+- id: t_X37_1XXA
+  type: terminal
+  code: X37.1XXA
+  description: Tornado, initial encounter
+- id: t_X37_1XXD
+  type: terminal
+  code: X37.1XXD
+  description: Tornado, subsequent encounter
+- id: t_X37_1XXS
+  type: terminal
+  code: X37.1XXS
+  description: Tornado, sequela
+- id: t_X37_2XXA
+  type: terminal
+  code: X37.2XXA
+  description: Blizzard (snow)(ice), initial encounter
+- id: t_X37_2XXD
+  type: terminal
+  code: X37.2XXD
+  description: Blizzard (snow)(ice), subsequent encounter
+- id: t_X37_2XXS
+  type: terminal
+  code: X37.2XXS
+  description: Blizzard (snow)(ice), sequela
+- id: t_X37_3XXA
+  type: terminal
+  code: X37.3XXA
+  description: Dust storm, initial encounter
+- id: t_X37_3XXD
+  type: terminal
+  code: X37.3XXD
+  description: Dust storm, subsequent encounter
+- id: t_X37_3XXS
+  type: terminal
+  code: X37.3XXS
+  description: Dust storm, sequela
+- id: t_X37_41XA
+  type: terminal
+  code: X37.41XA
+  description: Tidal wave due to earthquake or volcanic eruption, initial encounter
+- id: t_X37_41XD
+  type: terminal
+  code: X37.41XD
+  description: Tidal wave due to earthquake or volcanic eruption, subsequent encounter
+- id: t_X37_41XS
+  type: terminal
+  code: X37.41XS
+  description: Tidal wave due to earthquake or volcanic eruption, sequela
+- id: t_X37_42XA
+  type: terminal
+  code: X37.42XA
+  description: Tidal wave due to storm, initial encounter
+- id: t_X37_42XD
+  type: terminal
+  code: X37.42XD
+  description: Tidal wave due to storm, subsequent encounter
+- id: t_X37_42XS
+  type: terminal
+  code: X37.42XS
+  description: Tidal wave due to storm, sequela
+- id: t_X37_43XA
+  type: terminal
+  code: X37.43XA
+  description: Tidal wave due to landslide, initial encounter
+- id: t_X37_43XD
+  type: terminal
+  code: X37.43XD
+  description: Tidal wave due to landslide, subsequent encounter
+- id: t_X37_43XS
+  type: terminal
+  code: X37.43XS
+  description: Tidal wave due to landslide, sequela
+- id: t_X37_8XXA
+  type: terminal
+  code: X37.8XXA
+  description: Other cataclysmic storms, initial encounter
+- id: t_X37_8XXD
+  type: terminal
+  code: X37.8XXD
+  description: Other cataclysmic storms, subsequent encounter
+- id: t_X37_8XXS
+  type: terminal
+  code: X37.8XXS
+  description: Other cataclysmic storms, sequela
+- id: t_X37_9XXA
+  type: terminal
+  code: X37.9XXA
+  description: Unspecified cataclysmic storm, initial encounter
+- id: t_X37_9XXD
+  type: terminal
+  code: X37.9XXD
+  description: Unspecified cataclysmic storm, subsequent encounter
+- id: t_X37_9XXS
+  type: terminal
+  code: X37.9XXS
+  description: Unspecified cataclysmic storm, sequela

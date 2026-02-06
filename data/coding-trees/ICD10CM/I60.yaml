@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I60
+  title: Nontraumatic subarachnoid hemorrhage
+  description: Guided coding for nontraumatic subarachnoid hemorrhage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I60
+nodes:
+- id: q_I60
+  type: question
+  question: 'Select the specific type of nontraumatic subarachnoid hemorrhage:'
+  answers:
+  - text: from carotid siphon and bifurcation
+    code: from_carotid_siphon_and_bifurc
+    next: q_I60_0
+  - text: from middle cerebral artery
+    code: from_middle_cerebral_artery
+    next: q_I60_1
+  - text: from anterior communicating artery
+    code: from_anterior_communicating_ar
+    next: t_I60_2
+  - text: from posterior communicating artery
+    code: from_posterior_communicating_a
+    next: q_I60_3
+  - text: from basilar artery
+    code: from_basilar_artery
+    next: t_I60_4
+  - text: from vertebral artery
+    code: from_vertebral_artery
+    next: q_I60_5
+  - text: from other intracranial arteries
+    code: from_other_intracranial_arteri
+    next: t_I60_6
+  - text: from unspecified intracranial artery
+    code: from_unspecified_intracranial_
+    next: t_I60_7
+  - text: Other nontraumatic subarachnoid hemorrhage
+    code: other_nontraumatic_subarachnoi
+    next: t_I60_8
+  - text: unspecified
+    code: unspecified
+    next: t_I60_9
+- id: q_I60_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified carotid siphon and bifurcation
+    code: unspecified_carotid_siphon_and
+    next: t_I60_00
+  - text: right carotid siphon and bifurcation
+    code: right_carotid_siphon_and_bifur
+    next: t_I60_01
+  - text: left carotid siphon and bifurcation
+    code: left_carotid_siphon_and_bifurc
+    next: t_I60_02
+- id: q_I60_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified middle cerebral artery
+    code: unspecified_middle_cerebral_ar
+    next: t_I60_10
+  - text: right middle cerebral artery
+    code: right_middle_cerebral_artery
+    next: t_I60_11
+  - text: left middle cerebral artery
+    code: left_middle_cerebral_artery
+    next: t_I60_12
+- id: q_I60_3
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: unspecified posterior communicating artery
+    code: unspecified_posterior_communic
+    next: t_I60_30
+  - text: right posterior communicating artery
+    code: right_posterior_communicating_
+    next: t_I60_31
+  - text: left posterior communicating artery
+    code: left_posterior_communicating_a
+    next: t_I60_32
+- id: q_I60_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified vertebral artery
+    code: unspecified_vertebral_artery
+    next: t_I60_50
+  - text: right vertebral artery
+    code: right_vertebral_artery
+    next: t_I60_51
+  - text: left vertebral artery
+    code: left_vertebral_artery
+    next: t_I60_52
+- id: t_I60_00
+  type: terminal
+  code: I60.00
+  description: Nontraumatic subarachnoid hemorrhage from unspecified carotid siphon and bifurcation
+- id: t_I60_01
+  type: terminal
+  code: I60.01
+  description: Nontraumatic subarachnoid hemorrhage from right carotid siphon and bifurcation
+- id: t_I60_02
+  type: terminal
+  code: I60.02
+  description: Nontraumatic subarachnoid hemorrhage from left carotid siphon and bifurcation
+- id: t_I60_10
+  type: terminal
+  code: I60.10
+  description: Nontraumatic subarachnoid hemorrhage from unspecified middle cerebral artery
+- id: t_I60_11
+  type: terminal
+  code: I60.11
+  description: Nontraumatic subarachnoid hemorrhage from right middle cerebral artery
+- id: t_I60_12
+  type: terminal
+  code: I60.12
+  description: Nontraumatic subarachnoid hemorrhage from left middle cerebral artery
+- id: t_I60_2
+  type: terminal
+  code: I60.2
+  description: Nontraumatic subarachnoid hemorrhage from anterior communicating artery
+- id: t_I60_30
+  type: terminal
+  code: I60.30
+  description: Nontraumatic subarachnoid hemorrhage from unspecified posterior communicating artery
+- id: t_I60_31
+  type: terminal
+  code: I60.31
+  description: Nontraumatic subarachnoid hemorrhage from right posterior communicating artery
+- id: t_I60_32
+  type: terminal
+  code: I60.32
+  description: Nontraumatic subarachnoid hemorrhage from left posterior communicating artery
+- id: t_I60_4
+  type: terminal
+  code: I60.4
+  description: Nontraumatic subarachnoid hemorrhage from basilar artery
+- id: t_I60_50
+  type: terminal
+  code: I60.50
+  description: Nontraumatic subarachnoid hemorrhage from unspecified vertebral artery
+- id: t_I60_51
+  type: terminal
+  code: I60.51
+  description: Nontraumatic subarachnoid hemorrhage from right vertebral artery
+- id: t_I60_52
+  type: terminal
+  code: I60.52
+  description: Nontraumatic subarachnoid hemorrhage from left vertebral artery
+- id: t_I60_6
+  type: terminal
+  code: I60.6
+  description: Nontraumatic subarachnoid hemorrhage from other intracranial arteries
+- id: t_I60_7
+  type: terminal
+  code: I60.7
+  description: Nontraumatic subarachnoid hemorrhage from unspecified intracranial artery
+- id: t_I60_8
+  type: terminal
+  code: I60.8
+  description: Other nontraumatic subarachnoid hemorrhage
+- id: t_I60_9
+  type: terminal
+  code: I60.9
+  description: Nontraumatic subarachnoid hemorrhage, unspecified

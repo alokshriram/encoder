@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z74
+  title: Problems related to care provider dependency
+  description: Guided coding for problems related to care provider dependency
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z74
+nodes:
+- id: q_Z74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Reduced mobility
+    code: reduced_mobility
+    next: q_Z74_0
+  - text: Need for assistance with personal care
+    code: need_for_assistance_with_perso
+    next: t_Z74_1
+  - text: Need for assistance at home and no other household member able to render care
+    code: need_for_assistance_at_home_an
+    next: t_Z74_2
+  - text: Need for continuous supervision
+    code: need_for_continuous_supervisio
+    next: t_Z74_3
+  - text: Other problems related to care provider dependency
+    code: other_problems_related_to_care
+    next: t_Z74_8
+  - text: Problem related to care provider dependency, unspecified
+    code: problem_related_to_care_provid
+    next: t_Z74_9
+- id: q_Z74_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bed confinement status
+    code: bed_confinement_status
+    next: t_Z74_01
+  - text: Other reduced mobility
+    code: other_reduced_mobility
+    next: t_Z74_09
+- id: t_Z74_01
+  type: terminal
+  code: Z74.01
+  description: Bed confinement status
+- id: t_Z74_09
+  type: terminal
+  code: Z74.09
+  description: Other reduced mobility
+- id: t_Z74_1
+  type: terminal
+  code: Z74.1
+  description: Need for assistance with personal care
+- id: t_Z74_2
+  type: terminal
+  code: Z74.2
+  description: Need for assistance at home and no other household member able to render care
+- id: t_Z74_3
+  type: terminal
+  code: Z74.3
+  description: Need for continuous supervision
+- id: t_Z74_8
+  type: terminal
+  code: Z74.8
+  description: Other problems related to care provider dependency
+- id: t_Z74_9
+  type: terminal
+  code: Z74.9
+  description: Problem related to care provider dependency, unspecified

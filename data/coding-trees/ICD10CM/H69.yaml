@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H69
+  title: Other and unspecified disorders of Eustachian tube
+  description: Guided coding for other and unspecified disorders of eustachian tube
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H69
+nodes:
+- id: q_H69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Patulous Eustachian tube
+    code: patulous_eustachian_tube
+    next: q_H69_0
+  - text: specified disorders of Eustachian tube
+    code: specified_disorders_of_eustach
+    next: q_H69_8
+  - text: Unspecified Eustachian tube disorder
+    code: unspecified_eustachian_tube_di
+    next: q_H69_9
+- id: q_H69_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H69_00
+  - text: right ear
+    code: right_ear
+    next: t_H69_01
+  - text: left ear
+    code: left_ear
+    next: t_H69_02
+  - text: bilateral
+    code: bilateral
+    next: t_H69_03
+- id: q_H69_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H69_80
+  - text: right ear
+    code: right_ear
+    next: t_H69_81
+  - text: left ear
+    code: left_ear
+    next: t_H69_82
+  - text: bilateral
+    code: bilateral
+    next: t_H69_83
+- id: q_H69_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H69_90
+  - text: right ear
+    code: right_ear
+    next: t_H69_91
+  - text: left ear
+    code: left_ear
+    next: t_H69_92
+  - text: bilateral
+    code: bilateral
+    next: t_H69_93
+- id: t_H69_00
+  type: terminal
+  code: H69.00
+  description: Patulous Eustachian tube, unspecified ear
+- id: t_H69_01
+  type: terminal
+  code: H69.01
+  description: Patulous Eustachian tube, right ear
+- id: t_H69_02
+  type: terminal
+  code: H69.02
+  description: Patulous Eustachian tube, left ear
+- id: t_H69_03
+  type: terminal
+  code: H69.03
+  description: Patulous Eustachian tube, bilateral
+- id: t_H69_80
+  type: terminal
+  code: H69.80
+  description: Other specified disorders of Eustachian tube, unspecified ear
+- id: t_H69_81
+  type: terminal
+  code: H69.81
+  description: Other specified disorders of Eustachian tube, right ear
+- id: t_H69_82
+  type: terminal
+  code: H69.82
+  description: Other specified disorders of Eustachian tube, left ear
+- id: t_H69_83
+  type: terminal
+  code: H69.83
+  description: Other specified disorders of Eustachian tube, bilateral
+- id: t_H69_90
+  type: terminal
+  code: H69.90
+  description: Unspecified Eustachian tube disorder, unspecified ear
+- id: t_H69_91
+  type: terminal
+  code: H69.91
+  description: Unspecified Eustachian tube disorder, right ear
+- id: t_H69_92
+  type: terminal
+  code: H69.92
+  description: Unspecified Eustachian tube disorder, left ear
+- id: t_H69_93
+  type: terminal
+  code: H69.93
+  description: Unspecified Eustachian tube disorder, bilateral

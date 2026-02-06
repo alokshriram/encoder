@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D68
+  title: Other coagulation defects
+  description: Guided coding for other coagulation defects
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D68
+nodes:
+- id: q_D68
+  type: question
+  question: 'Select the specific type of other coagulation defects:'
+  answers:
+  - text: Von Willebrand disease
+    code: von_willebrand_disease
+    next: q_D68_0
+  - text: Hereditary factor XI deficiency
+    code: hereditary_factor_xi_deficienc
+    next: t_D68_1
+  - text: Hereditary deficiency of other clotting factors
+    code: hereditary_deficiency_of_other
+    next: t_D68_2
+  - text: Hemorrhagic disorder due to circulating anticoagulants
+    code: hemorrhagic_disorder_due_to_ci
+    next: q_D68_3
+  - text: Acquired coagulation factor deficiency
+    code: acquired_coagulation_factor_de
+    next: t_D68_4
+  - text: Primary thrombophilia
+    code: primary_thrombophilia
+    next: q_D68_5
+  - text: thrombophilia
+    code: thrombophilia
+    next: q_D68_6
+  - text: specified coagulation defects
+    code: specified_coagulation_defects
+    next: t_D68_8
+  - text: Coagulation defect, unspecified
+    code: coagulation_defect_unspecified
+    next: t_D68_9
+- id: q_D68_02
+  type: question
+  question: 'Select the specific type of von willebrand disease, type 2:'
+  answers:
+  - text: A
+    code: a
+    next: t_D68_020
+  - text: B
+    code: b
+    next: t_D68_021
+  - text: M
+    code: m
+    next: t_D68_022
+  - text: N
+    code: n
+    next: t_D68_023
+  - text: unspecified
+    code: unspecified
+    next: t_D68_029
+- id: q_D68_0
+  type: question
+  question: What type?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_D68_00
+  - text: type 1
+    code: type_1
+    next: t_D68_01
+  - text: type 2
+    code: type_2
+    next: q_D68_02
+  - text: type 3
+    code: type_3
+    next: t_D68_03
+  - text: Acquired von Willebrand disease
+    code: acquired_von_willebrand_diseas
+    next: t_D68_04
+  - text: Other von Willebrand disease
+    code: other_von_willebrand_disease
+    next: t_D68_09
+- id: q_D68_31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acquired hemophilia
+    code: acquired_hemophilia
+    next: t_D68_311
+  - text: Antiphospholipid antibody with hemorrhagic disorder
+    code: antiphospholipid_antibody_with
+    next: t_D68_312
+  - text: Other hemorrhagic disorder due to intrinsic circulating anticoagulants, antibodies, or inhibitors
+    code: other_hemorrhagic_disorder_due
+    next: t_D68_318
+- id: q_D68_3
+  type: question
+  question: 'Select the specific type of hemorrhagic disorder due to circulating anticoagulants:'
+  answers:
+  - text: intrinsic circulating anticoagulants, antibodies, or inhibitors
+    code: intrinsic_circulating_anticoag
+    next: q_D68_31
+  - text: extrinsic circulating anticoagulants
+    code: extrinsic_circulating_anticoag
+    next: t_D68_32
+- id: q_D68_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Activated protein C resistance
+    code: activated_protein_c_resistance
+    next: t_D68_51
+  - text: Prothrombin gene mutation
+    code: prothrombin_gene_mutation
+    next: t_D68_52
+  - text: Other primary thrombophilia
+    code: other_primary_thrombophilia
+    next: t_D68_59
+- id: q_D68_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Antiphospholipid syndrome
+    code: antiphospholipid_syndrome
+    next: t_D68_61
+  - text: Lupus anticoagulant syndrome
+    code: lupus_anticoagulant_syndrome
+    next: t_D68_62
+  - text: Other thrombophilia
+    code: other_thrombophilia
+    next: t_D68_69
+- id: t_D68_00
+  type: terminal
+  code: D68.00
+  description: Von Willebrand disease, unspecified
+- id: t_D68_01
+  type: terminal
+  code: D68.01
+  description: Von Willebrand disease, type 1
+- id: t_D68_020
+  type: terminal
+  code: D68.020
+  description: Von Willebrand disease, type 2A
+- id: t_D68_021
+  type: terminal
+  code: D68.021
+  description: Von Willebrand disease, type 2B
+- id: t_D68_022
+  type: terminal
+  code: D68.022
+  description: Von Willebrand disease, type 2M
+- id: t_D68_023
+  type: terminal
+  code: D68.023
+  description: Von Willebrand disease, type 2N
+- id: t_D68_029
+  type: terminal
+  code: D68.029
+  description: Von Willebrand disease, type 2, unspecified
+- id: t_D68_03
+  type: terminal
+  code: D68.03
+  description: Von Willebrand disease, type 3
+- id: t_D68_04
+  type: terminal
+  code: D68.04
+  description: Acquired von Willebrand disease
+- id: t_D68_09
+  type: terminal
+  code: D68.09
+  description: Other von Willebrand disease
+- id: t_D68_1
+  type: terminal
+  code: D68.1
+  description: Hereditary factor XI deficiency
+- id: t_D68_2
+  type: terminal
+  code: D68.2
+  description: Hereditary deficiency of other clotting factors
+- id: t_D68_311
+  type: terminal
+  code: D68.311
+  description: Acquired hemophilia
+- id: t_D68_312
+  type: terminal
+  code: D68.312
+  description: Antiphospholipid antibody with hemorrhagic disorder
+- id: t_D68_318
+  type: terminal
+  code: D68.318
+  description: Other hemorrhagic disorder due to intrinsic circulating anticoagulants, antibodies, or inhibitors
+- id: t_D68_32
+  type: terminal
+  code: D68.32
+  description: Hemorrhagic disorder due to extrinsic circulating anticoagulants
+- id: t_D68_4
+  type: terminal
+  code: D68.4
+  description: Acquired coagulation factor deficiency
+- id: t_D68_51
+  type: terminal
+  code: D68.51
+  description: Activated protein C resistance
+- id: t_D68_52
+  type: terminal
+  code: D68.52
+  description: Prothrombin gene mutation
+- id: t_D68_59
+  type: terminal
+  code: D68.59
+  description: Other primary thrombophilia
+- id: t_D68_61
+  type: terminal
+  code: D68.61
+  description: Antiphospholipid syndrome
+- id: t_D68_62
+  type: terminal
+  code: D68.62
+  description: Lupus anticoagulant syndrome
+- id: t_D68_69
+  type: terminal
+  code: D68.69
+  description: Other thrombophilia
+- id: t_D68_8
+  type: terminal
+  code: D68.8
+  description: Other specified coagulation defects
+- id: t_D68_9
+  type: terminal
+  code: D68.9
+  description: Coagulation defect, unspecified

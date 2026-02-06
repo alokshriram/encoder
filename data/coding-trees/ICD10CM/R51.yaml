@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R51
+  title: Headache
+  description: Guided coding for headache
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R51
+nodes:
+- id: q_R51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with orthostatic component, not elsewhere classified
+    code: with_orthostatic_component_not
+    next: t_R51_0
+  - text: unspecified
+    code: unspecified
+    next: t_R51_9
+- id: t_R51_0
+  type: terminal
+  code: R51.0
+  description: Headache with orthostatic component, not elsewhere classified
+- id: t_R51_9
+  type: terminal
+  code: R51.9
+  description: Headache, unspecified

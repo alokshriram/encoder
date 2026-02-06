@@ -1,0 +1,610 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T62
+  title: Toxic effect of other noxious substances eaten as food
+  description: Guided coding for toxic effect of other noxious substances eaten as food
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T62
+nodes:
+- id: q_T62
+  type: question
+  question: 'Select the specific type of toxic effect of other noxious substances eaten as food:'
+  answers:
+  - text: ingested mushrooms
+    code: ingested_mushrooms
+    next: q_T62_0X
+  - text: ingested berries
+    code: ingested_berries
+    next: q_T62_1X
+  - text: ingested (parts of) plant(s)
+    code: ingested_parts_of_plant_s
+    next: q_T62_2X
+  - text: specified noxious substances eaten as food
+    code: specified_noxious_substances_e
+    next: q_T62_8X
+  - text: unspecified noxious substance eaten as food
+    code: unspecified_noxious_substance_
+    next: q_T62_9
+- id: q_T62_0X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_0X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_0X1D
+  - text: sequela
+    code: sequela
+    next: t_T62_0X1S
+- id: q_T62_0X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_0X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_0X2D
+  - text: sequela
+    code: sequela
+    next: t_T62_0X2S
+- id: q_T62_0X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_0X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_0X3D
+  - text: sequela
+    code: sequela
+    next: t_T62_0X3S
+- id: q_T62_0X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_0X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_0X4D
+  - text: sequela
+    code: sequela
+    next: t_T62_0X4S
+- id: q_T62_0X
+  type: question
+  question: 'Select the specific type of toxic effect of ingested mushrooms:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T62_0X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T62_0X2
+  - text: assault
+    code: assault
+    next: q_T62_0X3
+  - text: undetermined
+    code: undetermined
+    next: q_T62_0X4
+- id: q_T62_1X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_1X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_1X1D
+  - text: sequela
+    code: sequela
+    next: t_T62_1X1S
+- id: q_T62_1X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_1X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_1X2D
+  - text: sequela
+    code: sequela
+    next: t_T62_1X2S
+- id: q_T62_1X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_1X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_1X3D
+  - text: sequela
+    code: sequela
+    next: t_T62_1X3S
+- id: q_T62_1X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_1X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_1X4D
+  - text: sequela
+    code: sequela
+    next: t_T62_1X4S
+- id: q_T62_1X
+  type: question
+  question: 'Select the specific type of toxic effect of ingested berries:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T62_1X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T62_1X2
+  - text: assault
+    code: assault
+    next: q_T62_1X3
+  - text: undetermined
+    code: undetermined
+    next: q_T62_1X4
+- id: q_T62_2X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_2X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_2X1D
+  - text: sequela
+    code: sequela
+    next: t_T62_2X1S
+- id: q_T62_2X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_2X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_2X2D
+  - text: sequela
+    code: sequela
+    next: t_T62_2X2S
+- id: q_T62_2X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_2X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_2X3D
+  - text: sequela
+    code: sequela
+    next: t_T62_2X3S
+- id: q_T62_2X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_2X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_2X4D
+  - text: sequela
+    code: sequela
+    next: t_T62_2X4S
+- id: q_T62_2X
+  type: question
+  question: 'Select the specific type of toxic effect of other ingested (parts of) plant(s):'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T62_2X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T62_2X2
+  - text: assault
+    code: assault
+    next: q_T62_2X3
+  - text: undetermined
+    code: undetermined
+    next: q_T62_2X4
+- id: q_T62_8X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_8X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_8X1D
+  - text: sequela
+    code: sequela
+    next: t_T62_8X1S
+- id: q_T62_8X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_8X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_8X2D
+  - text: sequela
+    code: sequela
+    next: t_T62_8X2S
+- id: q_T62_8X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_8X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_8X3D
+  - text: sequela
+    code: sequela
+    next: t_T62_8X3S
+- id: q_T62_8X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_8X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_8X4D
+  - text: sequela
+    code: sequela
+    next: t_T62_8X4S
+- id: q_T62_8X
+  type: question
+  question: 'Select the specific type of toxic effect of other specified noxious substances eaten as food:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T62_8X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T62_8X2
+  - text: assault
+    code: assault
+    next: q_T62_8X3
+  - text: undetermined
+    code: undetermined
+    next: q_T62_8X4
+- id: q_T62_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_91XD
+  - text: sequela
+    code: sequela
+    next: t_T62_91XS
+- id: q_T62_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_92XD
+  - text: sequela
+    code: sequela
+    next: t_T62_92XS
+- id: q_T62_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_93XD
+  - text: sequela
+    code: sequela
+    next: t_T62_93XS
+- id: q_T62_94
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T62_94XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T62_94XD
+  - text: sequela
+    code: sequela
+    next: t_T62_94XS
+- id: q_T62_9
+  type: question
+  question: 'Select the specific type of toxic effect of unspecified noxious substance eaten as food:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T62_91
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T62_92
+  - text: assault
+    code: assault
+    next: q_T62_93
+  - text: undetermined
+    code: undetermined
+    next: q_T62_94
+- id: t_T62_0X1A
+  type: terminal
+  code: T62.0X1A
+  description: Toxic effect of ingested mushrooms, accidental (unintentional), initial encounter
+- id: t_T62_0X1D
+  type: terminal
+  code: T62.0X1D
+  description: Toxic effect of ingested mushrooms, accidental (unintentional), subsequent encounter
+- id: t_T62_0X1S
+  type: terminal
+  code: T62.0X1S
+  description: Toxic effect of ingested mushrooms, accidental (unintentional), sequela
+- id: t_T62_0X2A
+  type: terminal
+  code: T62.0X2A
+  description: Toxic effect of ingested mushrooms, intentional self-harm, initial encounter
+- id: t_T62_0X2D
+  type: terminal
+  code: T62.0X2D
+  description: Toxic effect of ingested mushrooms, intentional self-harm, subsequent encounter
+- id: t_T62_0X2S
+  type: terminal
+  code: T62.0X2S
+  description: Toxic effect of ingested mushrooms, intentional self-harm, sequela
+- id: t_T62_0X3A
+  type: terminal
+  code: T62.0X3A
+  description: Toxic effect of ingested mushrooms, assault, initial encounter
+- id: t_T62_0X3D
+  type: terminal
+  code: T62.0X3D
+  description: Toxic effect of ingested mushrooms, assault, subsequent encounter
+- id: t_T62_0X3S
+  type: terminal
+  code: T62.0X3S
+  description: Toxic effect of ingested mushrooms, assault, sequela
+- id: t_T62_0X4A
+  type: terminal
+  code: T62.0X4A
+  description: Toxic effect of ingested mushrooms, undetermined, initial encounter
+- id: t_T62_0X4D
+  type: terminal
+  code: T62.0X4D
+  description: Toxic effect of ingested mushrooms, undetermined, subsequent encounter
+- id: t_T62_0X4S
+  type: terminal
+  code: T62.0X4S
+  description: Toxic effect of ingested mushrooms, undetermined, sequela
+- id: t_T62_1X1A
+  type: terminal
+  code: T62.1X1A
+  description: Toxic effect of ingested berries, accidental (unintentional), initial encounter
+- id: t_T62_1X1D
+  type: terminal
+  code: T62.1X1D
+  description: Toxic effect of ingested berries, accidental (unintentional), subsequent encounter
+- id: t_T62_1X1S
+  type: terminal
+  code: T62.1X1S
+  description: Toxic effect of ingested berries, accidental (unintentional), sequela
+- id: t_T62_1X2A
+  type: terminal
+  code: T62.1X2A
+  description: Toxic effect of ingested berries, intentional self-harm, initial encounter
+- id: t_T62_1X2D
+  type: terminal
+  code: T62.1X2D
+  description: Toxic effect of ingested berries, intentional self-harm, subsequent encounter
+- id: t_T62_1X2S
+  type: terminal
+  code: T62.1X2S
+  description: Toxic effect of ingested berries, intentional self-harm, sequela
+- id: t_T62_1X3A
+  type: terminal
+  code: T62.1X3A
+  description: Toxic effect of ingested berries, assault, initial encounter
+- id: t_T62_1X3D
+  type: terminal
+  code: T62.1X3D
+  description: Toxic effect of ingested berries, assault, subsequent encounter
+- id: t_T62_1X3S
+  type: terminal
+  code: T62.1X3S
+  description: Toxic effect of ingested berries, assault, sequela
+- id: t_T62_1X4A
+  type: terminal
+  code: T62.1X4A
+  description: Toxic effect of ingested berries, undetermined, initial encounter
+- id: t_T62_1X4D
+  type: terminal
+  code: T62.1X4D
+  description: Toxic effect of ingested berries, undetermined, subsequent encounter
+- id: t_T62_1X4S
+  type: terminal
+  code: T62.1X4S
+  description: Toxic effect of ingested berries, undetermined, sequela
+- id: t_T62_2X1A
+  type: terminal
+  code: T62.2X1A
+  description: Toxic effect of other ingested (parts of) plant(s), accidental (unintentional), initial encounter
+- id: t_T62_2X1D
+  type: terminal
+  code: T62.2X1D
+  description: Toxic effect of other ingested (parts of) plant(s), accidental (unintentional), subsequent encounter
+- id: t_T62_2X1S
+  type: terminal
+  code: T62.2X1S
+  description: Toxic effect of other ingested (parts of) plant(s), accidental (unintentional), sequela
+- id: t_T62_2X2A
+  type: terminal
+  code: T62.2X2A
+  description: Toxic effect of other ingested (parts of) plant(s), intentional self-harm, initial encounter
+- id: t_T62_2X2D
+  type: terminal
+  code: T62.2X2D
+  description: Toxic effect of other ingested (parts of) plant(s), intentional self-harm, subsequent encounter
+- id: t_T62_2X2S
+  type: terminal
+  code: T62.2X2S
+  description: Toxic effect of other ingested (parts of) plant(s), intentional self-harm, sequela
+- id: t_T62_2X3A
+  type: terminal
+  code: T62.2X3A
+  description: Toxic effect of other ingested (parts of) plant(s), assault, initial encounter
+- id: t_T62_2X3D
+  type: terminal
+  code: T62.2X3D
+  description: Toxic effect of other ingested (parts of) plant(s), assault, subsequent encounter
+- id: t_T62_2X3S
+  type: terminal
+  code: T62.2X3S
+  description: Toxic effect of other ingested (parts of) plant(s), assault, sequela
+- id: t_T62_2X4A
+  type: terminal
+  code: T62.2X4A
+  description: Toxic effect of other ingested (parts of) plant(s), undetermined, initial encounter
+- id: t_T62_2X4D
+  type: terminal
+  code: T62.2X4D
+  description: Toxic effect of other ingested (parts of) plant(s), undetermined, subsequent encounter
+- id: t_T62_2X4S
+  type: terminal
+  code: T62.2X4S
+  description: Toxic effect of other ingested (parts of) plant(s), undetermined, sequela
+- id: t_T62_8X1A
+  type: terminal
+  code: T62.8X1A
+  description: Toxic effect of other specified noxious substances eaten as food, accidental (unintentional), initial encounter
+- id: t_T62_8X1D
+  type: terminal
+  code: T62.8X1D
+  description: Toxic effect of other specified noxious substances eaten as food, accidental (unintentional), subsequent encounter
+- id: t_T62_8X1S
+  type: terminal
+  code: T62.8X1S
+  description: Toxic effect of other specified noxious substances eaten as food, accidental (unintentional), sequela
+- id: t_T62_8X2A
+  type: terminal
+  code: T62.8X2A
+  description: Toxic effect of other specified noxious substances eaten as food, intentional self-harm, initial encounter
+- id: t_T62_8X2D
+  type: terminal
+  code: T62.8X2D
+  description: Toxic effect of other specified noxious substances eaten as food, intentional self-harm, subsequent encounter
+- id: t_T62_8X2S
+  type: terminal
+  code: T62.8X2S
+  description: Toxic effect of other specified noxious substances eaten as food, intentional self-harm, sequela
+- id: t_T62_8X3A
+  type: terminal
+  code: T62.8X3A
+  description: Toxic effect of other specified noxious substances eaten as food, assault, initial encounter
+- id: t_T62_8X3D
+  type: terminal
+  code: T62.8X3D
+  description: Toxic effect of other specified noxious substances eaten as food, assault, subsequent encounter
+- id: t_T62_8X3S
+  type: terminal
+  code: T62.8X3S
+  description: Toxic effect of other specified noxious substances eaten as food, assault, sequela
+- id: t_T62_8X4A
+  type: terminal
+  code: T62.8X4A
+  description: Toxic effect of other specified noxious substances eaten as food, undetermined, initial encounter
+- id: t_T62_8X4D
+  type: terminal
+  code: T62.8X4D
+  description: Toxic effect of other specified noxious substances eaten as food, undetermined, subsequent encounter
+- id: t_T62_8X4S
+  type: terminal
+  code: T62.8X4S
+  description: Toxic effect of other specified noxious substances eaten as food, undetermined, sequela
+- id: t_T62_91XA
+  type: terminal
+  code: T62.91XA
+  description: Toxic effect of unspecified noxious substance eaten as food, accidental (unintentional), initial encounter
+- id: t_T62_91XD
+  type: terminal
+  code: T62.91XD
+  description: Toxic effect of unspecified noxious substance eaten as food, accidental (unintentional), subsequent encounter
+- id: t_T62_91XS
+  type: terminal
+  code: T62.91XS
+  description: Toxic effect of unspecified noxious substance eaten as food, accidental (unintentional), sequela
+- id: t_T62_92XA
+  type: terminal
+  code: T62.92XA
+  description: Toxic effect of unspecified noxious substance eaten as food, intentional self-harm, initial encounter
+- id: t_T62_92XD
+  type: terminal
+  code: T62.92XD
+  description: Toxic effect of unspecified noxious substance eaten as food, intentional self-harm, subsequent encounter
+- id: t_T62_92XS
+  type: terminal
+  code: T62.92XS
+  description: Toxic effect of unspecified noxious substance eaten as food, intentional self-harm, sequela
+- id: t_T62_93XA
+  type: terminal
+  code: T62.93XA
+  description: Toxic effect of unspecified noxious substance eaten as food, assault, initial encounter
+- id: t_T62_93XD
+  type: terminal
+  code: T62.93XD
+  description: Toxic effect of unspecified noxious substance eaten as food, assault, subsequent encounter
+- id: t_T62_93XS
+  type: terminal
+  code: T62.93XS
+  description: Toxic effect of unspecified noxious substance eaten as food, assault, sequela
+- id: t_T62_94XA
+  type: terminal
+  code: T62.94XA
+  description: Toxic effect of unspecified noxious substance eaten as food, undetermined, initial encounter
+- id: t_T62_94XD
+  type: terminal
+  code: T62.94XD
+  description: Toxic effect of unspecified noxious substance eaten as food, undetermined, subsequent encounter
+- id: t_T62_94XS
+  type: terminal
+  code: T62.94XS
+  description: Toxic effect of unspecified noxious substance eaten as food, undetermined, sequela

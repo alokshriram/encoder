@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G73
+  title: Disorders of myoneural junction and muscle in diseases classified elsewhere
+  description: Guided coding for disorders of myoneural junction and muscle in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G73
+nodes:
+- id: q_G73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lambert-Eaton syndrome in neoplastic disease
+    code: lambert_eaton_syndrome_in_neop
+    next: t_G73_1
+  - text: Myasthenic syndromes in other diseases classified elsewhere
+    code: myasthenic_syndromes_in_other_
+    next: t_G73_3
+  - text: Myopathy in diseases classified elsewhere
+    code: myopathy_in_diseases_classifie
+    next: t_G73_7
+- id: t_G73_1
+  type: terminal
+  code: G73.1
+  description: Lambert-Eaton syndrome in neoplastic disease
+- id: t_G73_3
+  type: terminal
+  code: G73.3
+  description: Myasthenic syndromes in other diseases classified elsewhere
+- id: t_G73_7
+  type: terminal
+  code: G73.7
+  description: Myopathy in diseases classified elsewhere

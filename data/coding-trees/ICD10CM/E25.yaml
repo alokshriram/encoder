@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E25
+  title: Adrenogenital disorders
+  description: Guided coding for adrenogenital disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E25
+nodes:
+- id: q_E25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital adrenogenital disorders associated with enzyme deficiency
+    code: congenital_adrenogenital_disor
+    next: t_E25_0
+  - text: Other adrenogenital disorders
+    code: other_adrenogenital_disorders
+    next: t_E25_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_E25_9
+- id: t_E25_0
+  type: terminal
+  code: E25.0
+  description: Congenital adrenogenital disorders associated with enzyme deficiency
+- id: t_E25_8
+  type: terminal
+  code: E25.8
+  description: Other adrenogenital disorders
+- id: t_E25_9
+  type: terminal
+  code: E25.9
+  description: Adrenogenital disorder, unspecified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G00
+  title: Bacterial meningitis, not elsewhere classified
+  description: Guided coding for bacterial meningitis, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G00
+nodes:
+- id: q_G00
+  type: question
+  question: 'Select the specific type of bacterial meningitis, not elsewhere classified:'
+  answers:
+  - text: Hemophilus meningitis
+    code: hemophilus_meningitis
+    next: t_G00_0
+  - text: Pneumococcal meningitis
+    code: pneumococcal_meningitis
+    next: t_G00_1
+  - text: Streptococcal meningitis
+    code: streptococcal_meningitis
+    next: t_G00_2
+  - text: Staphylococcal meningitis
+    code: staphylococcal_meningitis
+    next: t_G00_3
+  - text: Other bacterial meningitis
+    code: other_bacterial_meningitis
+    next: t_G00_8
+  - text: unspecified
+    code: unspecified
+    next: t_G00_9
+- id: t_G00_0
+  type: terminal
+  code: G00.0
+  description: Hemophilus meningitis
+- id: t_G00_1
+  type: terminal
+  code: G00.1
+  description: Pneumococcal meningitis
+- id: t_G00_2
+  type: terminal
+  code: G00.2
+  description: Streptococcal meningitis
+- id: t_G00_3
+  type: terminal
+  code: G00.3
+  description: Staphylococcal meningitis
+- id: t_G00_8
+  type: terminal
+  code: G00.8
+  description: Other bacterial meningitis
+- id: t_G00_9
+  type: terminal
+  code: G00.9
+  description: Bacterial meningitis, unspecified

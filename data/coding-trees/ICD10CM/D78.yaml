@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D78
+  title: Intraoperative and postprocedural complications of the spleen
+  description: Guided coding for intraoperative and postprocedural complications of the spleen
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D78
+nodes:
+- id: q_D78
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications of the spleen:'
+  answers:
+  - text: hemorrhage and hematoma of the spleen complicating a procedure
+    code: hemorrhage_and_hematoma_of_the
+    next: q_D78_0
+  - text: Accidental puncture and laceration of the spleen during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_D78_1
+  - text: Postprocedural hemorrhage of the spleen following a procedure
+    code: postprocedural_hemorrhage_of_t
+    next: q_D78_2
+  - text: Postprocedural hematoma and seroma of the spleen following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_D78_3
+  - text: Other intraoperative and postprocedural complications of the spleen
+    code: other_intraoperative_and_postp
+    next: q_D78_8
+- id: q_D78_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on the spleen
+    code: on_the_spleen
+    next: t_D78_01
+  - text: other procedure
+    code: other_procedure
+    next: t_D78_02
+- id: q_D78_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on the spleen
+    code: on_the_spleen
+    next: t_D78_11
+  - text: other procedure
+    code: other_procedure
+    next: t_D78_12
+- id: q_D78_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on the spleen
+    code: on_the_spleen
+    next: t_D78_21
+  - text: other procedure
+    code: other_procedure
+    next: t_D78_22
+- id: q_D78_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of the spleen following a procedure on the spleen
+    code: of_the_spleen_following_a_proc
+    next: t_D78_31
+  - text: of the spleen following other procedure
+    code: of_the_spleen_following_other_
+    next: t_D78_32
+  - text: seroma of the spleen following a procedure on the spleen
+    code: seroma_of_the_spleen_following
+    next: t_D78_33
+  - text: seroma of the spleen following other procedure
+    code: seroma_of_the_spleen_following_2
+    next: t_D78_34
+- id: q_D78_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications of the spleen:'
+  answers:
+  - text: complications of the spleen
+    code: complications_of_the_spleen
+    next: t_D78_81
+  - text: postprocedural complications of the spleen
+    code: postprocedural_complications_o
+    next: t_D78_89
+- id: t_D78_01
+  type: terminal
+  code: D78.01
+  description: Intraoperative hemorrhage and hematoma of the spleen complicating a procedure on the spleen
+- id: t_D78_02
+  type: terminal
+  code: D78.02
+  description: Intraoperative hemorrhage and hematoma of the spleen complicating other procedure
+- id: t_D78_11
+  type: terminal
+  code: D78.11
+  description: Accidental puncture and laceration of the spleen during a procedure on the spleen
+- id: t_D78_12
+  type: terminal
+  code: D78.12
+  description: Accidental puncture and laceration of the spleen during other procedure
+- id: t_D78_21
+  type: terminal
+  code: D78.21
+  description: Postprocedural hemorrhage of the spleen following a procedure on the spleen
+- id: t_D78_22
+  type: terminal
+  code: D78.22
+  description: Postprocedural hemorrhage of the spleen following other procedure
+- id: t_D78_31
+  type: terminal
+  code: D78.31
+  description: Postprocedural hematoma of the spleen following a procedure on the spleen
+- id: t_D78_32
+  type: terminal
+  code: D78.32
+  description: Postprocedural hematoma of the spleen following other procedure
+- id: t_D78_33
+  type: terminal
+  code: D78.33
+  description: Postprocedural seroma of the spleen following a procedure on the spleen
+- id: t_D78_34
+  type: terminal
+  code: D78.34
+  description: Postprocedural seroma of the spleen following other procedure
+- id: t_D78_81
+  type: terminal
+  code: D78.81
+  description: Other intraoperative complications of the spleen
+- id: t_D78_89
+  type: terminal
+  code: D78.89
+  description: Other postprocedural complications of the spleen

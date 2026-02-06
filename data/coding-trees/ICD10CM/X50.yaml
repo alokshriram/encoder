@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X50
+  title: Overexertion and strenuous or repetitive movements
+  description: Guided coding for overexertion and strenuous or repetitive movements
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X50
+nodes:
+- id: q_X50
+  type: question
+  question: 'Select the specific type of overexertion and strenuous or repetitive movements:'
+  answers:
+  - text: from strenuous movement or load
+    code: from_strenuous_movement_or_loa
+    next: q_X50_0
+  - text: from prolonged static or awkward postures
+    code: from_prolonged_static_or_awkwa
+    next: q_X50_1
+  - text: from repetitive movements
+    code: from_repetitive_movements
+    next: q_X50_3
+  - text: Other and unspecified overexertion or strenuous movements or postures
+    code: other_and_unspecified_overexer
+    next: q_X50_9
+- id: q_X50_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X50_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X50_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X50_0XXS
+- id: q_X50_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X50_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X50_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X50_1XXS
+- id: q_X50_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X50_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X50_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X50_3XXS
+- id: q_X50_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X50_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X50_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X50_9XXS
+- id: t_X50_0XXA
+  type: terminal
+  code: X50.0XXA
+  description: Overexertion from strenuous movement or load, initial encounter
+- id: t_X50_0XXD
+  type: terminal
+  code: X50.0XXD
+  description: Overexertion from strenuous movement or load, subsequent encounter
+- id: t_X50_0XXS
+  type: terminal
+  code: X50.0XXS
+  description: Overexertion from strenuous movement or load, sequela
+- id: t_X50_1XXA
+  type: terminal
+  code: X50.1XXA
+  description: Overexertion from prolonged static or awkward postures, initial encounter
+- id: t_X50_1XXD
+  type: terminal
+  code: X50.1XXD
+  description: Overexertion from prolonged static or awkward postures, subsequent encounter
+- id: t_X50_1XXS
+  type: terminal
+  code: X50.1XXS
+  description: Overexertion from prolonged static or awkward postures, sequela
+- id: t_X50_3XXA
+  type: terminal
+  code: X50.3XXA
+  description: Overexertion from repetitive movements, initial encounter
+- id: t_X50_3XXD
+  type: terminal
+  code: X50.3XXD
+  description: Overexertion from repetitive movements, subsequent encounter
+- id: t_X50_3XXS
+  type: terminal
+  code: X50.3XXS
+  description: Overexertion from repetitive movements, sequela
+- id: t_X50_9XXA
+  type: terminal
+  code: X50.9XXA
+  description: Other and unspecified overexertion or strenuous movements or postures, initial encounter
+- id: t_X50_9XXD
+  type: terminal
+  code: X50.9XXD
+  description: Other and unspecified overexertion or strenuous movements or postures, subsequent encounter
+- id: t_X50_9XXS
+  type: terminal
+  code: X50.9XXS
+  description: Other and unspecified overexertion or strenuous movements or postures, sequela

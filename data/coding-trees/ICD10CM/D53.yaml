@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D53
+  title: Other nutritional anemias
+  description: Guided coding for other nutritional anemias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D53
+nodes:
+- id: q_D53
+  type: question
+  question: 'Select the specific type of other nutritional anemias:'
+  answers:
+  - text: Protein deficiency anemia
+    code: protein_deficiency_anemia
+    next: t_D53_0
+  - text: megaloblastic anemias, not elsewhere classified
+    code: megaloblastic_anemias_not_else
+    next: t_D53_1
+  - text: Scorbutic anemia
+    code: scorbutic_anemia
+    next: t_D53_2
+  - text: specified nutritional anemias
+    code: specified_nutritional_anemias
+    next: t_D53_8
+  - text: Nutritional anemia, unspecified
+    code: nutritional_anemia_unspecified
+    next: t_D53_9
+- id: t_D53_0
+  type: terminal
+  code: D53.0
+  description: Protein deficiency anemia
+- id: t_D53_1
+  type: terminal
+  code: D53.1
+  description: Other megaloblastic anemias, not elsewhere classified
+- id: t_D53_2
+  type: terminal
+  code: D53.2
+  description: Scorbutic anemia
+- id: t_D53_8
+  type: terminal
+  code: D53.8
+  description: Other specified nutritional anemias
+- id: t_D53_9
+  type: terminal
+  code: D53.9
+  description: Nutritional anemia, unspecified

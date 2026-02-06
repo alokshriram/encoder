@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R30
+  title: Pain associated with micturition
+  description: Guided coding for pain associated with micturition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R30
+nodes:
+- id: q_R30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dysuria
+    code: dysuria
+    next: t_R30_0
+  - text: Vesical tenesmus
+    code: vesical_tenesmus
+    next: t_R30_1
+  - text: Painful micturition, unspecified
+    code: painful_micturition_unspecifie
+    next: t_R30_9
+- id: t_R30_0
+  type: terminal
+  code: R30.0
+  description: Dysuria
+- id: t_R30_1
+  type: terminal
+  code: R30.1
+  description: Vesical tenesmus
+- id: t_R30_9
+  type: terminal
+  code: R30.9
+  description: Painful micturition, unspecified

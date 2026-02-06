@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N84
+  title: Polyp of female genital tract
+  description: Guided coding for polyp of female genital tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N84
+nodes:
+- id: q_N84
+  type: question
+  question: 'Select the specific type of polyp of female genital tract:'
+  answers:
+  - text: corpus uteri
+    code: corpus_uteri
+    next: t_N84_0
+  - text: cervix uteri
+    code: cervix_uteri
+    next: t_N84_1
+  - text: vagina
+    code: vagina
+    next: t_N84_2
+  - text: vulva
+    code: vulva
+    next: t_N84_3
+  - text: other parts of female genital tract
+    code: other_parts_of_female_genital_
+    next: t_N84_8
+  - text: unspecified
+    code: unspecified
+    next: t_N84_9
+- id: t_N84_0
+  type: terminal
+  code: N84.0
+  description: Polyp of corpus uteri
+- id: t_N84_1
+  type: terminal
+  code: N84.1
+  description: Polyp of cervix uteri
+- id: t_N84_2
+  type: terminal
+  code: N84.2
+  description: Polyp of vagina
+- id: t_N84_3
+  type: terminal
+  code: N84.3
+  description: Polyp of vulva
+- id: t_N84_8
+  type: terminal
+  code: N84.8
+  description: Polyp of other parts of female genital tract
+- id: t_N84_9
+  type: terminal
+  code: N84.9
+  description: Polyp of female genital tract, unspecified

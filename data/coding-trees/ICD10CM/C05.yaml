@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C05
+  title: Malignant neoplasm of palate
+  description: Guided coding for malignant neoplasm of palate
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C05
+nodes:
+- id: q_C05
+  type: question
+  question: 'Select the specific type of malignant neoplasm of palate:'
+  answers:
+  - text: hard palate
+    code: hard_palate
+    next: t_C05_0
+  - text: soft palate
+    code: soft_palate
+    next: t_C05_1
+  - text: uvula
+    code: uvula
+    next: t_C05_2
+  - text: overlapping sites of palate
+    code: overlapping_sites_of_palate
+    next: t_C05_8
+  - text: unspecified
+    code: unspecified
+    next: t_C05_9
+- id: t_C05_0
+  type: terminal
+  code: C05.0
+  description: Malignant neoplasm of hard palate
+- id: t_C05_1
+  type: terminal
+  code: C05.1
+  description: Malignant neoplasm of soft palate
+- id: t_C05_2
+  type: terminal
+  code: C05.2
+  description: Malignant neoplasm of uvula
+- id: t_C05_8
+  type: terminal
+  code: C05.8
+  description: Malignant neoplasm of overlapping sites of palate
+- id: t_C05_9
+  type: terminal
+  code: C05.9
+  description: Malignant neoplasm of palate, unspecified

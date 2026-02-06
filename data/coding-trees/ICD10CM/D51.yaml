@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D51
+  title: Vitamin B12 deficiency anemia
+  description: Guided coding for vitamin b12 deficiency anemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D51
+nodes:
+- id: q_D51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to intrinsic factor deficiency
+    code: due_to_intrinsic_factor_defici
+    next: t_D51_0
+  - text: due to selective vitamin B12 malabsorption with proteinuria
+    code: due_to_selective_vitamin_b12_m
+    next: t_D51_1
+  - text: Transcobalamin II deficiency
+    code: transcobalamin_ii_deficiency
+    next: t_D51_2
+  - text: Other dietary vitamin B12 deficiency anemia
+    code: other_dietary_vitamin_b12_defi
+    next: t_D51_3
+  - text: Other vitamin B12 deficiency anemias
+    code: other_vitamin_b12_deficiency_a
+    next: t_D51_8
+  - text: unspecified
+    code: unspecified
+    next: t_D51_9
+- id: t_D51_0
+  type: terminal
+  code: D51.0
+  description: Vitamin B12 deficiency anemia due to intrinsic factor deficiency
+- id: t_D51_1
+  type: terminal
+  code: D51.1
+  description: Vitamin B12 deficiency anemia due to selective vitamin B12 malabsorption with proteinuria
+- id: t_D51_2
+  type: terminal
+  code: D51.2
+  description: Transcobalamin II deficiency
+- id: t_D51_3
+  type: terminal
+  code: D51.3
+  description: Other dietary vitamin B12 deficiency anemia
+- id: t_D51_8
+  type: terminal
+  code: D51.8
+  description: Other vitamin B12 deficiency anemias
+- id: t_D51_9
+  type: terminal
+  code: D51.9
+  description: Vitamin B12 deficiency anemia, unspecified

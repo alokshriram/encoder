@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z76
+  title: Persons encountering health services in other circumstances
+  description: Guided coding for persons encountering health services in other circumstances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z76
+nodes:
+- id: q_Z76
+  type: question
+  question: 'Select the specific type of persons encountering health services in other circumstances:'
+  answers:
+  - text: Encounter for issue of repeat prescription
+    code: encounter_for_issue_of_repeat_
+    next: t_Z76_0
+  - text: Encounter for health supervision and care of foundling
+    code: encounter_for_health_supervisi
+    next: t_Z76_1
+  - text: Encounter for health supervision and care of other healthy infant and child
+    code: encounter_for_health_supervisi_2
+    next: t_Z76_2
+  - text: Healthy person accompanying sick person
+    code: healthy_person_accompanying_si
+    next: t_Z76_3
+  - text: Other boarder to healthcare facility
+    code: other_boarder_to_healthcare_fa
+    next: t_Z76_4
+  - text: Malingerer [conscious simulation]
+    code: malingerer_conscious_simulatio
+    next: t_Z76_5
+  - text: specified circumstances
+    code: specified_circumstances
+    next: q_Z76_8
+- id: q_Z76_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Expectant parent(s) prebirth pediatrician visit
+    code: expectant_parent_s_prebirth_pe
+    next: t_Z76_81
+  - text: Awaiting organ transplant status
+    code: awaiting_organ_transplant_stat
+    next: t_Z76_82
+  - text: Persons encountering health services in other specified circumstances
+    code: persons_encountering_health_se
+    next: t_Z76_89
+- id: t_Z76_0
+  type: terminal
+  code: Z76.0
+  description: Encounter for issue of repeat prescription
+- id: t_Z76_1
+  type: terminal
+  code: Z76.1
+  description: Encounter for health supervision and care of foundling
+- id: t_Z76_2
+  type: terminal
+  code: Z76.2
+  description: Encounter for health supervision and care of other healthy infant and child
+- id: t_Z76_3
+  type: terminal
+  code: Z76.3
+  description: Healthy person accompanying sick person
+- id: t_Z76_4
+  type: terminal
+  code: Z76.4
+  description: Other boarder to healthcare facility
+- id: t_Z76_5
+  type: terminal
+  code: Z76.5
+  description: Malingerer [conscious simulation]
+- id: t_Z76_81
+  type: terminal
+  code: Z76.81
+  description: Expectant parent(s) prebirth pediatrician visit
+- id: t_Z76_82
+  type: terminal
+  code: Z76.82
+  description: Awaiting organ transplant status
+- id: t_Z76_89
+  type: terminal
+  code: Z76.89
+  description: Persons encountering health services in other specified circumstances

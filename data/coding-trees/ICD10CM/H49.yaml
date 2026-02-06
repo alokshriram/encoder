@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H49
+  title: Paralytic strabismus
+  description: Guided coding for paralytic strabismus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H49
+nodes:
+- id: q_H49
+  type: question
+  question: 'Select the specific type of paralytic strabismus:'
+  answers:
+  - text: Third [oculomotor] nerve palsy
+    code: third_oculomotor_nerve_palsy
+    next: q_H49_0
+  - text: Fourth [trochlear] nerve palsy
+    code: fourth_trochlear_nerve_palsy
+    next: q_H49_1
+  - text: Sixth [abducent] nerve palsy
+    code: sixth_abducent_nerve_palsy
+    next: q_H49_2
+  - text: Total (external) ophthalmoplegia
+    code: total_external_ophthalmoplegia
+    next: q_H49_3
+  - text: Progressive external ophthalmoplegia
+    code: progressive_external_ophthalmo
+    next: q_H49_4
+  - text: Other paralytic strabismus
+    code: other_paralytic_strabismus
+    next: q_H49_8
+  - text: Unspecified paralytic strabismus
+    code: unspecified_paralytic_strabism
+    next: t_H49_9
+- id: q_H49_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_00
+  - text: right eye
+    code: right_eye
+    next: t_H49_01
+  - text: left eye
+    code: left_eye
+    next: t_H49_02
+  - text: bilateral
+    code: bilateral
+    next: t_H49_03
+- id: q_H49_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_10
+  - text: right eye
+    code: right_eye
+    next: t_H49_11
+  - text: left eye
+    code: left_eye
+    next: t_H49_12
+  - text: bilateral
+    code: bilateral
+    next: t_H49_13
+- id: q_H49_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_20
+  - text: right eye
+    code: right_eye
+    next: t_H49_21
+  - text: left eye
+    code: left_eye
+    next: t_H49_22
+  - text: bilateral
+    code: bilateral
+    next: t_H49_23
+- id: q_H49_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_30
+  - text: right eye
+    code: right_eye
+    next: t_H49_31
+  - text: left eye
+    code: left_eye
+    next: t_H49_32
+  - text: bilateral
+    code: bilateral
+    next: t_H49_33
+- id: q_H49_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_40
+  - text: right eye
+    code: right_eye
+    next: t_H49_41
+  - text: left eye
+    code: left_eye
+    next: t_H49_42
+  - text: bilateral
+    code: bilateral
+    next: t_H49_43
+- id: q_H49_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H49_811
+  - text: left eye
+    code: left_eye
+    next: t_H49_812
+  - text: bilateral
+    code: bilateral
+    next: t_H49_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_819
+- id: q_H49_88
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H49_881
+  - text: left eye
+    code: left_eye
+    next: t_H49_882
+  - text: bilateral
+    code: bilateral
+    next: t_H49_883
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H49_889
+- id: q_H49_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Kearns-Sayre syndrome
+    code: kearns_sayre_syndrome
+    next: q_H49_81
+  - text: Other paralytic strabismus
+    code: other_paralytic_strabismus
+    next: q_H49_88
+- id: t_H49_00
+  type: terminal
+  code: H49.00
+  description: Third [oculomotor] nerve palsy, unspecified eye
+- id: t_H49_01
+  type: terminal
+  code: H49.01
+  description: Third [oculomotor] nerve palsy, right eye
+- id: t_H49_02
+  type: terminal
+  code: H49.02
+  description: Third [oculomotor] nerve palsy, left eye
+- id: t_H49_03
+  type: terminal
+  code: H49.03
+  description: Third [oculomotor] nerve palsy, bilateral
+- id: t_H49_10
+  type: terminal
+  code: H49.10
+  description: Fourth [trochlear] nerve palsy, unspecified eye
+- id: t_H49_11
+  type: terminal
+  code: H49.11
+  description: Fourth [trochlear] nerve palsy, right eye
+- id: t_H49_12
+  type: terminal
+  code: H49.12
+  description: Fourth [trochlear] nerve palsy, left eye
+- id: t_H49_13
+  type: terminal
+  code: H49.13
+  description: Fourth [trochlear] nerve palsy, bilateral
+- id: t_H49_20
+  type: terminal
+  code: H49.20
+  description: Sixth [abducent] nerve palsy, unspecified eye
+- id: t_H49_21
+  type: terminal
+  code: H49.21
+  description: Sixth [abducent] nerve palsy, right eye
+- id: t_H49_22
+  type: terminal
+  code: H49.22
+  description: Sixth [abducent] nerve palsy, left eye
+- id: t_H49_23
+  type: terminal
+  code: H49.23
+  description: Sixth [abducent] nerve palsy, bilateral
+- id: t_H49_30
+  type: terminal
+  code: H49.30
+  description: Total (external) ophthalmoplegia, unspecified eye
+- id: t_H49_31
+  type: terminal
+  code: H49.31
+  description: Total (external) ophthalmoplegia, right eye
+- id: t_H49_32
+  type: terminal
+  code: H49.32
+  description: Total (external) ophthalmoplegia, left eye
+- id: t_H49_33
+  type: terminal
+  code: H49.33
+  description: Total (external) ophthalmoplegia, bilateral
+- id: t_H49_40
+  type: terminal
+  code: H49.40
+  description: Progressive external ophthalmoplegia, unspecified eye
+- id: t_H49_41
+  type: terminal
+  code: H49.41
+  description: Progressive external ophthalmoplegia, right eye
+- id: t_H49_42
+  type: terminal
+  code: H49.42
+  description: Progressive external ophthalmoplegia, left eye
+- id: t_H49_43
+  type: terminal
+  code: H49.43
+  description: Progressive external ophthalmoplegia, bilateral
+- id: t_H49_811
+  type: terminal
+  code: H49.811
+  description: Kearns-Sayre syndrome, right eye
+- id: t_H49_812
+  type: terminal
+  code: H49.812
+  description: Kearns-Sayre syndrome, left eye
+- id: t_H49_813
+  type: terminal
+  code: H49.813
+  description: Kearns-Sayre syndrome, bilateral
+- id: t_H49_819
+  type: terminal
+  code: H49.819
+  description: Kearns-Sayre syndrome, unspecified eye
+- id: t_H49_881
+  type: terminal
+  code: H49.881
+  description: Other paralytic strabismus, right eye
+- id: t_H49_882
+  type: terminal
+  code: H49.882
+  description: Other paralytic strabismus, left eye
+- id: t_H49_883
+  type: terminal
+  code: H49.883
+  description: Other paralytic strabismus, bilateral
+- id: t_H49_889
+  type: terminal
+  code: H49.889
+  description: Other paralytic strabismus, unspecified eye
+- id: t_H49_9
+  type: terminal
+  code: H49.9
+  description: Unspecified paralytic strabismus

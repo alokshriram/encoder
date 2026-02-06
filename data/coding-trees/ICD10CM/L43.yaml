@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L43
+  title: Lichen planus
+  description: Guided coding for lichen planus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L43
+nodes:
+- id: q_L43
+  type: question
+  question: 'Select the specific type of lichen planus:'
+  answers:
+  - text: Hypertrophic lichen planus
+    code: hypertrophic_lichen_planus
+    next: t_L43_0
+  - text: Bullous lichen planus
+    code: bullous_lichen_planus
+    next: t_L43_1
+  - text: Lichenoid drug reaction
+    code: lichenoid_drug_reaction
+    next: t_L43_2
+  - text: Subacute (active) lichen planus
+    code: subacute_active_lichen_planus
+    next: t_L43_3
+  - text: Other lichen planus
+    code: other_lichen_planus
+    next: t_L43_8
+  - text: unspecified
+    code: unspecified
+    next: t_L43_9
+- id: t_L43_0
+  type: terminal
+  code: L43.0
+  description: Hypertrophic lichen planus
+- id: t_L43_1
+  type: terminal
+  code: L43.1
+  description: Bullous lichen planus
+- id: t_L43_2
+  type: terminal
+  code: L43.2
+  description: Lichenoid drug reaction
+- id: t_L43_3
+  type: terminal
+  code: L43.3
+  description: Subacute (active) lichen planus
+- id: t_L43_8
+  type: terminal
+  code: L43.8
+  description: Other lichen planus
+- id: t_L43_9
+  type: terminal
+  code: L43.9
+  description: Lichen planus, unspecified

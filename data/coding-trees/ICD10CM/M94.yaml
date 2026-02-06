@@ -1,0 +1,365 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M94
+  title: Other disorders of cartilage
+  description: Guided coding for other disorders of cartilage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M94
+nodes:
+- id: q_M94
+  type: question
+  question: 'Select the specific type of other disorders of cartilage:'
+  answers:
+  - text: Chondrocostal junction syndrome [Tietze]
+    code: chondrocostal_junction_syndrom
+    next: t_M94_0
+  - text: Relapsing polychondritis
+    code: relapsing_polychondritis
+    next: t_M94_1
+  - text: Chondromalacia
+    code: chondromalacia
+    next: q_M94_2
+  - text: Chondrolysis, hip
+    code: chondrolysis_hip
+    next: q_M94_35
+  - text: specified disorders of cartilage
+    code: specified_disorders_of_cartila
+    next: q_M94_8X
+  - text: Disorder of cartilage, unspecified
+    code: disorder_of_cartilage_unspecif
+    next: t_M94_9
+- id: q_M94_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M94_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M94_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M94_219
+- id: q_M94_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M94_221
+  - text: left elbow
+    code: left_elbow
+    next: t_M94_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M94_229
+- id: q_M94_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M94_231
+  - text: left wrist
+    code: left_wrist
+    next: t_M94_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M94_239
+- id: q_M94_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M94_241
+  - text: left hand
+    code: left_hand
+    next: t_M94_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M94_249
+- id: q_M94_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M94_251
+  - text: left hip
+    code: left_hip
+    next: t_M94_252
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M94_259
+- id: q_M94_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M94_261
+  - text: left knee
+    code: left_knee
+    next: t_M94_262
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M94_269
+- id: q_M94_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and joints of right foot
+    code: right_ankle_and_joints_of_righ
+    next: t_M94_271
+  - text: left ankle and joints of left foot
+    code: left_ankle_and_joints_of_left_
+    next: t_M94_272
+  - text: unspecified ankle and joints of foot
+    code: unspecified_ankle_and_joints_o
+    next: t_M94_279
+- id: q_M94_2
+  type: question
+  question: 'Select the specific type of chondromalacia:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M94_20
+  - text: shoulder
+    code: shoulder
+    next: q_M94_21
+  - text: elbow
+    code: elbow
+    next: q_M94_22
+  - text: wrist
+    code: wrist
+    next: q_M94_23
+  - text: joints of hand
+    code: joints_of_hand
+    next: q_M94_24
+  - text: hip
+    code: hip
+    next: q_M94_25
+  - text: knee
+    code: knee
+    next: q_M94_26
+  - text: ankle and joints of foot
+    code: ankle_and_joints_of_foot
+    next: q_M94_27
+  - text: other site
+    code: other_site
+    next: t_M94_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M94_29
+- id: q_M94_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M94_351
+  - text: left hip
+    code: left_hip
+    next: t_M94_352
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M94_359
+- id: q_M94_8X
+  type: question
+  question: 'Select the specific type of other specified disorders of cartilage:'
+  answers:
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M94_8X0
+  - text: shoulder
+    code: shoulder
+    next: t_M94_8X1
+  - text: upper arm
+    code: upper_arm
+    next: t_M94_8X2
+  - text: forearm
+    code: forearm
+    next: t_M94_8X3
+  - text: hand
+    code: hand
+    next: t_M94_8X4
+  - text: thigh
+    code: thigh
+    next: t_M94_8X5
+  - text: lower leg
+    code: lower_leg
+    next: t_M94_8X6
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: t_M94_8X7
+  - text: other site
+    code: other_site
+    next: t_M94_8X8
+  - text: unspecified sites
+    code: unspecified_sites
+    next: t_M94_8X9
+- id: t_M94_0
+  type: terminal
+  code: M94.0
+  description: Chondrocostal junction syndrome [Tietze]
+- id: t_M94_1
+  type: terminal
+  code: M94.1
+  description: Relapsing polychondritis
+- id: t_M94_20
+  type: terminal
+  code: M94.20
+  description: Chondromalacia, unspecified site
+- id: t_M94_211
+  type: terminal
+  code: M94.211
+  description: Chondromalacia, right shoulder
+- id: t_M94_212
+  type: terminal
+  code: M94.212
+  description: Chondromalacia, left shoulder
+- id: t_M94_219
+  type: terminal
+  code: M94.219
+  description: Chondromalacia, unspecified shoulder
+- id: t_M94_221
+  type: terminal
+  code: M94.221
+  description: Chondromalacia, right elbow
+- id: t_M94_222
+  type: terminal
+  code: M94.222
+  description: Chondromalacia, left elbow
+- id: t_M94_229
+  type: terminal
+  code: M94.229
+  description: Chondromalacia, unspecified elbow
+- id: t_M94_231
+  type: terminal
+  code: M94.231
+  description: Chondromalacia, right wrist
+- id: t_M94_232
+  type: terminal
+  code: M94.232
+  description: Chondromalacia, left wrist
+- id: t_M94_239
+  type: terminal
+  code: M94.239
+  description: Chondromalacia, unspecified wrist
+- id: t_M94_241
+  type: terminal
+  code: M94.241
+  description: Chondromalacia, joints of right hand
+- id: t_M94_242
+  type: terminal
+  code: M94.242
+  description: Chondromalacia, joints of left hand
+- id: t_M94_249
+  type: terminal
+  code: M94.249
+  description: Chondromalacia, joints of unspecified hand
+- id: t_M94_251
+  type: terminal
+  code: M94.251
+  description: Chondromalacia, right hip
+- id: t_M94_252
+  type: terminal
+  code: M94.252
+  description: Chondromalacia, left hip
+- id: t_M94_259
+  type: terminal
+  code: M94.259
+  description: Chondromalacia, unspecified hip
+- id: t_M94_261
+  type: terminal
+  code: M94.261
+  description: Chondromalacia, right knee
+- id: t_M94_262
+  type: terminal
+  code: M94.262
+  description: Chondromalacia, left knee
+- id: t_M94_269
+  type: terminal
+  code: M94.269
+  description: Chondromalacia, unspecified knee
+- id: t_M94_271
+  type: terminal
+  code: M94.271
+  description: Chondromalacia, right ankle and joints of right foot
+- id: t_M94_272
+  type: terminal
+  code: M94.272
+  description: Chondromalacia, left ankle and joints of left foot
+- id: t_M94_279
+  type: terminal
+  code: M94.279
+  description: Chondromalacia, unspecified ankle and joints of foot
+- id: t_M94_28
+  type: terminal
+  code: M94.28
+  description: Chondromalacia, other site
+- id: t_M94_29
+  type: terminal
+  code: M94.29
+  description: Chondromalacia, multiple sites
+- id: t_M94_351
+  type: terminal
+  code: M94.351
+  description: Chondrolysis, right hip
+- id: t_M94_352
+  type: terminal
+  code: M94.352
+  description: Chondrolysis, left hip
+- id: t_M94_359
+  type: terminal
+  code: M94.359
+  description: Chondrolysis, unspecified hip
+- id: t_M94_8X0
+  type: terminal
+  code: M94.8X0
+  description: Other specified disorders of cartilage, multiple sites
+- id: t_M94_8X1
+  type: terminal
+  code: M94.8X1
+  description: Other specified disorders of cartilage, shoulder
+- id: t_M94_8X2
+  type: terminal
+  code: M94.8X2
+  description: Other specified disorders of cartilage, upper arm
+- id: t_M94_8X3
+  type: terminal
+  code: M94.8X3
+  description: Other specified disorders of cartilage, forearm
+- id: t_M94_8X4
+  type: terminal
+  code: M94.8X4
+  description: Other specified disorders of cartilage, hand
+- id: t_M94_8X5
+  type: terminal
+  code: M94.8X5
+  description: Other specified disorders of cartilage, thigh
+- id: t_M94_8X6
+  type: terminal
+  code: M94.8X6
+  description: Other specified disorders of cartilage, lower leg
+- id: t_M94_8X7
+  type: terminal
+  code: M94.8X7
+  description: Other specified disorders of cartilage, ankle and foot
+- id: t_M94_8X8
+  type: terminal
+  code: M94.8X8
+  description: Other specified disorders of cartilage, other site
+- id: t_M94_8X9
+  type: terminal
+  code: M94.8X9
+  description: Other specified disorders of cartilage, unspecified sites
+- id: t_M94_9
+  type: terminal
+  code: M94.9
+  description: Disorder of cartilage, unspecified

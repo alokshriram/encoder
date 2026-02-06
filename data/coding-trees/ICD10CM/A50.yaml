@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A50
+  title: Congenital syphilis
+  description: Guided coding for congenital syphilis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A50
+nodes:
+- id: q_A50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Early congenital syphilis, symptomatic
+    code: early_congenital_syphilis_symp
+    next: q_A50_0
+  - text: Early congenital syphilis, latent
+    code: early_congenital_syphilis_late
+    next: t_A50_1
+  - text: Early congenital syphilis, unspecified
+    code: early_congenital_syphilis_unsp
+    next: t_A50_2
+  - text: Late congenital syphilitic oculopathy
+    code: late_congenital_syphilitic_ocu
+    next: q_A50_3
+  - text: Late congenital neurosyphilis [juvenile neurosyphilis]
+    code: late_congenital_neurosyphilis_
+    next: q_A50_4
+  - text: Other late congenital syphilis, symptomatic
+    code: other_late_congenital_syphilis
+    next: q_A50_5
+  - text: Late congenital syphilis, latent
+    code: late_congenital_syphilis_laten
+    next: t_A50_6
+  - text: Late congenital syphilis, unspecified
+    code: late_congenital_syphilis_unspe
+    next: t_A50_7
+  - text: unspecified
+    code: unspecified
+    next: t_A50_9
+- id: q_A50_0
+  type: question
+  question: 'Select the specific type of early congenital syphilis, symptomatic:'
+  answers:
+  - text: syphilitic oculopathy
+    code: syphilitic_oculopathy
+    next: t_A50_01
+  - text: syphilitic osteochondropathy
+    code: syphilitic_osteochondropathy
+    next: t_A50_02
+  - text: syphilitic pharyngitis
+    code: syphilitic_pharyngitis
+    next: t_A50_03
+  - text: syphilitic pneumonia
+    code: syphilitic_pneumonia
+    next: t_A50_04
+  - text: syphilitic rhinitis
+    code: syphilitic_rhinitis
+    next: t_A50_05
+  - text: cutaneous congenital syphilis
+    code: cutaneous_congenital_syphilis
+    next: t_A50_06
+  - text: mucocutaneous congenital syphilis
+    code: mucocutaneous_congenital_syphi
+    next: t_A50_07
+  - text: visceral congenital syphilis
+    code: visceral_congenital_syphilis
+    next: t_A50_08
+  - text: Other early congenital syphilis, symptomatic
+    code: other_early_congenital_syphili
+    next: t_A50_09
+- id: q_A50_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A50_30
+  - text: interstitial keratitis
+    code: interstitial_keratitis
+    next: t_A50_31
+  - text: chorioretinitis
+    code: chorioretinitis
+    next: t_A50_32
+  - text: Other late congenital syphilitic oculopathy
+    code: other_late_congenital_syphilit
+    next: t_A50_39
+- id: q_A50_4
+  type: question
+  question: 'Select the specific type of late congenital neurosyphilis [juvenile neurosyphilis]:'
+  answers:
+  - text: neurosyphilis, unspecified
+    code: neurosyphilis_unspecified
+    next: t_A50_40
+  - text: syphilitic meningitis
+    code: syphilitic_meningitis
+    next: t_A50_41
+  - text: syphilitic encephalitis
+    code: syphilitic_encephalitis
+    next: t_A50_42
+  - text: syphilitic polyneuropathy
+    code: syphilitic_polyneuropathy
+    next: t_A50_43
+  - text: syphilitic optic nerve atrophy
+    code: syphilitic_optic_nerve_atrophy
+    next: t_A50_44
+  - text: Juvenile general paresis
+    code: juvenile_general_paresis
+    next: t_A50_45
+  - text: Other late congenital neurosyphilis
+    code: other_late_congenital_neurosyp
+    next: t_A50_49
+- id: q_A50_5
+  type: question
+  question: 'Select the specific type of other late congenital syphilis, symptomatic:'
+  answers:
+  - text: Clutton's joints
+    code: clutton_s_joints
+    next: t_A50_51
+  - text: Hutchinson's teeth
+    code: hutchinson_s_teeth
+    next: t_A50_52
+  - text: Hutchinson's triad
+    code: hutchinson_s_triad
+    next: t_A50_53
+  - text: Late congenital cardiovascular syphilis
+    code: late_congenital_cardiovascular
+    next: t_A50_54
+  - text: Late congenital syphilitic arthropathy
+    code: late_congenital_syphilitic_art
+    next: t_A50_55
+  - text: Late congenital syphilitic osteochondropathy
+    code: late_congenital_syphilitic_ost
+    next: t_A50_56
+  - text: Syphilitic saddle nose
+    code: syphilitic_saddle_nose
+    next: t_A50_57
+  - text: Other late congenital syphilis, symptomatic
+    code: other_late_congenital_syphilis
+    next: t_A50_59
+- id: t_A50_01
+  type: terminal
+  code: A50.01
+  description: Early congenital syphilitic oculopathy
+- id: t_A50_02
+  type: terminal
+  code: A50.02
+  description: Early congenital syphilitic osteochondropathy
+- id: t_A50_03
+  type: terminal
+  code: A50.03
+  description: Early congenital syphilitic pharyngitis
+- id: t_A50_04
+  type: terminal
+  code: A50.04
+  description: Early congenital syphilitic pneumonia
+- id: t_A50_05
+  type: terminal
+  code: A50.05
+  description: Early congenital syphilitic rhinitis
+- id: t_A50_06
+  type: terminal
+  code: A50.06
+  description: Early cutaneous congenital syphilis
+- id: t_A50_07
+  type: terminal
+  code: A50.07
+  description: Early mucocutaneous congenital syphilis
+- id: t_A50_08
+  type: terminal
+  code: A50.08
+  description: Early visceral congenital syphilis
+- id: t_A50_09
+  type: terminal
+  code: A50.09
+  description: Other early congenital syphilis, symptomatic
+- id: t_A50_1
+  type: terminal
+  code: A50.1
+  description: Early congenital syphilis, latent
+- id: t_A50_2
+  type: terminal
+  code: A50.2
+  description: Early congenital syphilis, unspecified
+- id: t_A50_30
+  type: terminal
+  code: A50.30
+  description: Late congenital syphilitic oculopathy, unspecified
+- id: t_A50_31
+  type: terminal
+  code: A50.31
+  description: Late congenital syphilitic interstitial keratitis
+- id: t_A50_32
+  type: terminal
+  code: A50.32
+  description: Late congenital syphilitic chorioretinitis
+- id: t_A50_39
+  type: terminal
+  code: A50.39
+  description: Other late congenital syphilitic oculopathy
+- id: t_A50_40
+  type: terminal
+  code: A50.40
+  description: Late congenital neurosyphilis, unspecified
+- id: t_A50_41
+  type: terminal
+  code: A50.41
+  description: Late congenital syphilitic meningitis
+- id: t_A50_42
+  type: terminal
+  code: A50.42
+  description: Late congenital syphilitic encephalitis
+- id: t_A50_43
+  type: terminal
+  code: A50.43
+  description: Late congenital syphilitic polyneuropathy
+- id: t_A50_44
+  type: terminal
+  code: A50.44
+  description: Late congenital syphilitic optic nerve atrophy
+- id: t_A50_45
+  type: terminal
+  code: A50.45
+  description: Juvenile general paresis
+- id: t_A50_49
+  type: terminal
+  code: A50.49
+  description: Other late congenital neurosyphilis
+- id: t_A50_51
+  type: terminal
+  code: A50.51
+  description: Clutton's joints
+- id: t_A50_52
+  type: terminal
+  code: A50.52
+  description: Hutchinson's teeth
+- id: t_A50_53
+  type: terminal
+  code: A50.53
+  description: Hutchinson's triad
+- id: t_A50_54
+  type: terminal
+  code: A50.54
+  description: Late congenital cardiovascular syphilis
+- id: t_A50_55
+  type: terminal
+  code: A50.55
+  description: Late congenital syphilitic arthropathy
+- id: t_A50_56
+  type: terminal
+  code: A50.56
+  description: Late congenital syphilitic osteochondropathy
+- id: t_A50_57
+  type: terminal
+  code: A50.57
+  description: Syphilitic saddle nose
+- id: t_A50_59
+  type: terminal
+  code: A50.59
+  description: Other late congenital syphilis, symptomatic
+- id: t_A50_6
+  type: terminal
+  code: A50.6
+  description: Late congenital syphilis, latent
+- id: t_A50_7
+  type: terminal
+  code: A50.7
+  description: Late congenital syphilis, unspecified
+- id: t_A50_9
+  type: terminal
+  code: A50.9
+  description: Congenital syphilis, unspecified

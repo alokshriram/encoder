@@ -1,0 +1,330 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M20
+  title: Acquired deformities of fingers and toes
+  description: Guided coding for acquired deformities of fingers and toes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M20
+nodes:
+- id: q_M20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Deformity of finger(s)
+    code: deformity_of_finger_s
+    next: q_M20_0
+  - text: Hallux valgus (acquired)
+    code: hallux_valgus_acquired
+    next: q_M20_1
+  - text: Hallux rigidus
+    code: hallux_rigidus
+    next: q_M20_2
+  - text: Hallux varus (acquired)
+    code: hallux_varus_acquired
+    next: q_M20_3
+  - text: Other hammer toe(s) (acquired)
+    code: other_hammer_toe_s_acquired
+    next: q_M20_4
+  - text: Other deformities of toe(s) (acquired)
+    code: other_deformities_of_toe_s_acq
+    next: q_M20_5X
+  - text: toe(s), unspecified
+    code: toe_s_unspecified
+    next: q_M20_6
+- id: q_M20_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M20_001
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M20_002
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M20_009
+- id: q_M20_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right finger(s)
+    code: of_right_finger_s
+    next: t_M20_011
+  - text: of left finger(s)
+    code: of_left_finger_s
+    next: t_M20_012
+  - text: of unspecified finger(s)
+    code: of_unspecified_finger_s
+    next: t_M20_019
+- id: q_M20_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right finger(s)
+    code: of_right_finger_s
+    next: t_M20_021
+  - text: of left finger(s)
+    code: of_left_finger_s
+    next: t_M20_022
+  - text: of unspecified finger(s)
+    code: of_unspecified_finger_s
+    next: t_M20_029
+- id: q_M20_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: of right finger(s)
+    code: of_right_finger_s
+    next: t_M20_031
+  - text: of left finger(s)
+    code: of_left_finger_s
+    next: t_M20_032
+  - text: of unspecified finger(s)
+    code: of_unspecified_finger_s
+    next: t_M20_039
+- id: q_M20_09
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M20_091
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M20_092
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M20_099
+- id: q_M20_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified deformity of finger(s)
+    code: unspecified_deformity_of_finge
+    next: q_M20_00
+  - text: Mallet finger
+    code: mallet_finger
+    next: q_M20_01
+  - text: Boutonniere deformity
+    code: boutonniere_deformity
+    next: q_M20_02
+  - text: Swan-neck deformity
+    code: swan_neck_deformity
+    next: q_M20_03
+  - text: Other deformity of finger(s)
+    code: other_deformity_of_finger_s
+    next: q_M20_09
+- id: q_M20_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_10
+  - text: right foot
+    code: right_foot
+    next: t_M20_11
+  - text: left foot
+    code: left_foot
+    next: t_M20_12
+- id: q_M20_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_20
+  - text: right foot
+    code: right_foot
+    next: t_M20_21
+  - text: left foot
+    code: left_foot
+    next: t_M20_22
+- id: q_M20_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_30
+  - text: right foot
+    code: right_foot
+    next: t_M20_31
+  - text: left foot
+    code: left_foot
+    next: t_M20_32
+- id: q_M20_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_40
+  - text: right foot
+    code: right_foot
+    next: t_M20_41
+  - text: left foot
+    code: left_foot
+    next: t_M20_42
+- id: q_M20_5X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_M20_5X1
+  - text: left foot
+    code: left_foot
+    next: t_M20_5X2
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_5X9
+- id: q_M20_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M20_60
+  - text: right foot
+    code: right_foot
+    next: t_M20_61
+  - text: left foot
+    code: left_foot
+    next: t_M20_62
+- id: t_M20_001
+  type: terminal
+  code: M20.001
+  description: Unspecified deformity of right finger(s)
+- id: t_M20_002
+  type: terminal
+  code: M20.002
+  description: Unspecified deformity of left finger(s)
+- id: t_M20_009
+  type: terminal
+  code: M20.009
+  description: Unspecified deformity of unspecified finger(s)
+- id: t_M20_011
+  type: terminal
+  code: M20.011
+  description: Mallet finger of right finger(s)
+- id: t_M20_012
+  type: terminal
+  code: M20.012
+  description: Mallet finger of left finger(s)
+- id: t_M20_019
+  type: terminal
+  code: M20.019
+  description: Mallet finger of unspecified finger(s)
+- id: t_M20_021
+  type: terminal
+  code: M20.021
+  description: Boutonniere deformity of right finger(s)
+- id: t_M20_022
+  type: terminal
+  code: M20.022
+  description: Boutonniere deformity of left finger(s)
+- id: t_M20_029
+  type: terminal
+  code: M20.029
+  description: Boutonniere deformity of unspecified finger(s)
+- id: t_M20_031
+  type: terminal
+  code: M20.031
+  description: Swan-neck deformity of right finger(s)
+- id: t_M20_032
+  type: terminal
+  code: M20.032
+  description: Swan-neck deformity of left finger(s)
+- id: t_M20_039
+  type: terminal
+  code: M20.039
+  description: Swan-neck deformity of unspecified finger(s)
+- id: t_M20_091
+  type: terminal
+  code: M20.091
+  description: Other deformity of right finger(s)
+- id: t_M20_092
+  type: terminal
+  code: M20.092
+  description: Other deformity of left finger(s)
+- id: t_M20_099
+  type: terminal
+  code: M20.099
+  description: Other deformity of finger(s), unspecified finger(s)
+- id: t_M20_10
+  type: terminal
+  code: M20.10
+  description: Hallux valgus (acquired), unspecified foot
+- id: t_M20_11
+  type: terminal
+  code: M20.11
+  description: Hallux valgus (acquired), right foot
+- id: t_M20_12
+  type: terminal
+  code: M20.12
+  description: Hallux valgus (acquired), left foot
+- id: t_M20_20
+  type: terminal
+  code: M20.20
+  description: Hallux rigidus, unspecified foot
+- id: t_M20_21
+  type: terminal
+  code: M20.21
+  description: Hallux rigidus, right foot
+- id: t_M20_22
+  type: terminal
+  code: M20.22
+  description: Hallux rigidus, left foot
+- id: t_M20_30
+  type: terminal
+  code: M20.30
+  description: Hallux varus (acquired), unspecified foot
+- id: t_M20_31
+  type: terminal
+  code: M20.31
+  description: Hallux varus (acquired), right foot
+- id: t_M20_32
+  type: terminal
+  code: M20.32
+  description: Hallux varus (acquired), left foot
+- id: t_M20_40
+  type: terminal
+  code: M20.40
+  description: Other hammer toe(s) (acquired), unspecified foot
+- id: t_M20_41
+  type: terminal
+  code: M20.41
+  description: Other hammer toe(s) (acquired), right foot
+- id: t_M20_42
+  type: terminal
+  code: M20.42
+  description: Other hammer toe(s) (acquired), left foot
+- id: t_M20_5X1
+  type: terminal
+  code: M20.5X1
+  description: Other deformities of toe(s) (acquired), right foot
+- id: t_M20_5X2
+  type: terminal
+  code: M20.5X2
+  description: Other deformities of toe(s) (acquired), left foot
+- id: t_M20_5X9
+  type: terminal
+  code: M20.5X9
+  description: Other deformities of toe(s) (acquired), unspecified foot
+- id: t_M20_60
+  type: terminal
+  code: M20.60
+  description: Acquired deformities of toe(s), unspecified, unspecified foot
+- id: t_M20_61
+  type: terminal
+  code: M20.61
+  description: Acquired deformities of toe(s), unspecified, right foot
+- id: t_M20_62
+  type: terminal
+  code: M20.62
+  description: Acquired deformities of toe(s), unspecified, left foot

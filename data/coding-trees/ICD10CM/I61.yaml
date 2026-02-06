@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I61
+  title: Nontraumatic intracerebral hemorrhage
+  description: Guided coding for nontraumatic intracerebral hemorrhage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I61
+nodes:
+- id: q_I61
+  type: question
+  question: 'Select the specific type of nontraumatic intracerebral hemorrhage:'
+  answers:
+  - text: in hemisphere, subcortical
+    code: in_hemisphere_subcortical
+    next: t_I61_0
+  - text: in hemisphere, cortical
+    code: in_hemisphere_cortical
+    next: t_I61_1
+  - text: in hemisphere, unspecified
+    code: in_hemisphere_unspecified
+    next: t_I61_2
+  - text: in brain stem
+    code: in_brain_stem
+    next: t_I61_3
+  - text: in cerebellum
+    code: in_cerebellum
+    next: t_I61_4
+  - text: intraventricular
+    code: intraventricular
+    next: t_I61_5
+  - text: multiple localized
+    code: multiple_localized
+    next: t_I61_6
+  - text: Other nontraumatic intracerebral hemorrhage
+    code: other_nontraumatic_intracerebr
+    next: t_I61_8
+  - text: unspecified
+    code: unspecified
+    next: t_I61_9
+- id: t_I61_0
+  type: terminal
+  code: I61.0
+  description: Nontraumatic intracerebral hemorrhage in hemisphere, subcortical
+- id: t_I61_1
+  type: terminal
+  code: I61.1
+  description: Nontraumatic intracerebral hemorrhage in hemisphere, cortical
+- id: t_I61_2
+  type: terminal
+  code: I61.2
+  description: Nontraumatic intracerebral hemorrhage in hemisphere, unspecified
+- id: t_I61_3
+  type: terminal
+  code: I61.3
+  description: Nontraumatic intracerebral hemorrhage in brain stem
+- id: t_I61_4
+  type: terminal
+  code: I61.4
+  description: Nontraumatic intracerebral hemorrhage in cerebellum
+- id: t_I61_5
+  type: terminal
+  code: I61.5
+  description: Nontraumatic intracerebral hemorrhage, intraventricular
+- id: t_I61_6
+  type: terminal
+  code: I61.6
+  description: Nontraumatic intracerebral hemorrhage, multiple localized
+- id: t_I61_8
+  type: terminal
+  code: I61.8
+  description: Other nontraumatic intracerebral hemorrhage
+- id: t_I61_9
+  type: terminal
+  code: I61.9
+  description: Nontraumatic intracerebral hemorrhage, unspecified

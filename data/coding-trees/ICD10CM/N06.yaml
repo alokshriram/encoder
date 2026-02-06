@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N06
+  title: Isolated proteinuria with specified morphological lesion
+  description: Guided coding for isolated proteinuria with specified morphological lesion
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N06
+nodes:
+- id: q_N06
+  type: question
+  question: 'Select the specific type of isolated proteinuria with specified morphological lesion:'
+  answers:
+  - text: minor glomerular abnormality
+    code: minor_glomerular_abnormality
+    next: t_N06_0
+  - text: focal and segmental glomerular lesions
+    code: focal_and_segmental_glomerular
+    next: t_N06_1
+  - text: diffuse membranous glomerulonephritis
+    code: diffuse_membranous_glomerulone
+    next: q_N06_2
+  - text: diffuse mesangial proliferative glomerulonephritis
+    code: diffuse_mesangial_proliferativ
+    next: t_N06_3
+  - text: diffuse endocapillary proliferative glomerulonephritis
+    code: diffuse_endocapillary_prolifer
+    next: t_N06_4
+  - text: diffuse mesangiocapillary glomerulonephritis
+    code: diffuse_mesangiocapillary_glom
+    next: t_N06_5
+  - text: dense deposit disease
+    code: dense_deposit_disease
+    next: t_N06_6
+  - text: diffuse crescentic glomerulonephritis
+    code: diffuse_crescentic_glomerulone
+    next: t_N06_7
+  - text: other morphologic lesion
+    code: other_morphologic_lesion
+    next: t_N06_8
+  - text: unspecified morphologic lesion
+    code: unspecified_morphologic_lesion
+    next: t_N06_9
+  - text: C3 glomerulonephritis
+    code: c3_glomerulonephritis
+    next: t_N06_A
+- id: q_N06_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N06_20
+  - text: Primary membranous nephropathy with isolated proteinuria
+    code: primary_membranous_nephropathy
+    next: t_N06_21
+  - text: Secondary membranous nephropathy with isolated proteinuria
+    code: secondary_membranous_nephropat
+    next: t_N06_22
+  - text: Other isolated proteinuria with diffuse membranous glomerulonephritis
+    code: other_isolated_proteinuria_wit
+    next: t_N06_29
+- id: t_N06_0
+  type: terminal
+  code: N06.0
+  description: Isolated proteinuria with minor glomerular abnormality
+- id: t_N06_1
+  type: terminal
+  code: N06.1
+  description: Isolated proteinuria with focal and segmental glomerular lesions
+- id: t_N06_20
+  type: terminal
+  code: N06.20
+  description: Isolated proteinuria with diffuse membranous glomerulonephritis, unspecified
+- id: t_N06_21
+  type: terminal
+  code: N06.21
+  description: Primary membranous nephropathy with isolated proteinuria
+- id: t_N06_22
+  type: terminal
+  code: N06.22
+  description: Secondary membranous nephropathy with isolated proteinuria
+- id: t_N06_29
+  type: terminal
+  code: N06.29
+  description: Other isolated proteinuria with diffuse membranous glomerulonephritis
+- id: t_N06_3
+  type: terminal
+  code: N06.3
+  description: Isolated proteinuria with diffuse mesangial proliferative glomerulonephritis
+- id: t_N06_4
+  type: terminal
+  code: N06.4
+  description: Isolated proteinuria with diffuse endocapillary proliferative glomerulonephritis
+- id: t_N06_5
+  type: terminal
+  code: N06.5
+  description: Isolated proteinuria with diffuse mesangiocapillary glomerulonephritis
+- id: t_N06_6
+  type: terminal
+  code: N06.6
+  description: Isolated proteinuria with dense deposit disease
+- id: t_N06_7
+  type: terminal
+  code: N06.7
+  description: Isolated proteinuria with diffuse crescentic glomerulonephritis
+- id: t_N06_8
+  type: terminal
+  code: N06.8
+  description: Isolated proteinuria with other morphologic lesion
+- id: t_N06_9
+  type: terminal
+  code: N06.9
+  description: Isolated proteinuria with unspecified morphologic lesion
+- id: t_N06_A
+  type: terminal
+  code: N06.A
+  description: Isolated proteinuria with C3 glomerulonephritis

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N45
+  title: Orchitis and epididymitis
+  description: Guided coding for orchitis and epididymitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N45
+nodes:
+- id: q_N45
+  type: question
+  question: 'Select the specific type of orchitis and epididymitis:'
+  answers:
+  - text: Epididymitis
+    code: epididymitis
+    next: t_N45_1
+  - text: Orchitis
+    code: orchitis
+    next: t_N45_2
+  - text: Epididymo-orchitis
+    code: epididymo_orchitis
+    next: t_N45_3
+  - text: Abscess of epididymis or testis
+    code: abscess_of_epididymis_or_testi
+    next: t_N45_4
+- id: t_N45_1
+  type: terminal
+  code: N45.1
+  description: Epididymitis
+- id: t_N45_2
+  type: terminal
+  code: N45.2
+  description: Orchitis
+- id: t_N45_3
+  type: terminal
+  code: N45.3
+  description: Epididymo-orchitis
+- id: t_N45_4
+  type: terminal
+  code: N45.4
+  description: Abscess of epididymis or testis

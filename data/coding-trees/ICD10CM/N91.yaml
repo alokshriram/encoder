@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N91
+  title: Absent, scanty and rare menstruation
+  description: Guided coding for absent, scanty and rare menstruation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N91
+nodes:
+- id: q_N91
+  type: question
+  question: 'Select the specific type of absent, scanty and rare menstruation:'
+  answers:
+  - text: Primary amenorrhea
+    code: primary_amenorrhea
+    next: t_N91_0
+  - text: Secondary amenorrhea
+    code: secondary_amenorrhea
+    next: t_N91_1
+  - text: Amenorrhea, unspecified
+    code: amenorrhea_unspecified
+    next: t_N91_2
+  - text: Primary oligomenorrhea
+    code: primary_oligomenorrhea
+    next: t_N91_3
+  - text: Secondary oligomenorrhea
+    code: secondary_oligomenorrhea
+    next: t_N91_4
+  - text: Oligomenorrhea, unspecified
+    code: oligomenorrhea_unspecified
+    next: t_N91_5
+- id: t_N91_0
+  type: terminal
+  code: N91.0
+  description: Primary amenorrhea
+- id: t_N91_1
+  type: terminal
+  code: N91.1
+  description: Secondary amenorrhea
+- id: t_N91_2
+  type: terminal
+  code: N91.2
+  description: Amenorrhea, unspecified
+- id: t_N91_3
+  type: terminal
+  code: N91.3
+  description: Primary oligomenorrhea
+- id: t_N91_4
+  type: terminal
+  code: N91.4
+  description: Secondary oligomenorrhea
+- id: t_N91_5
+  type: terminal
+  code: N91.5
+  description: Oligomenorrhea, unspecified

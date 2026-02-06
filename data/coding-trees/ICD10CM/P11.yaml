@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P11
+  title: Other birth injuries to central nervous system
+  description: Guided coding for other birth injuries to central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P11
+nodes:
+- id: q_P11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebral edema due to birth injury
+    code: cerebral_edema_due_to_birth_in
+    next: t_P11_0
+  - text: specified brain damage due to birth injury
+    code: specified_brain_damage_due_to_
+    next: t_P11_1
+  - text: Unspecified brain damage due to birth injury
+    code: unspecified_brain_damage_due_t
+    next: t_P11_2
+  - text: Birth injury to facial nerve
+    code: birth_injury_to_facial_nerve
+    next: t_P11_3
+  - text: Birth injury to other cranial nerves
+    code: birth_injury_to_other_cranial_
+    next: t_P11_4
+  - text: Birth injury to spine and spinal cord
+    code: birth_injury_to_spine_and_spin
+    next: t_P11_5
+  - text: Birth injury to central nervous system, unspecified
+    code: birth_injury_to_central_nervou
+    next: t_P11_9
+- id: t_P11_0
+  type: terminal
+  code: P11.0
+  description: Cerebral edema due to birth injury
+- id: t_P11_1
+  type: terminal
+  code: P11.1
+  description: Other specified brain damage due to birth injury
+- id: t_P11_2
+  type: terminal
+  code: P11.2
+  description: Unspecified brain damage due to birth injury
+- id: t_P11_3
+  type: terminal
+  code: P11.3
+  description: Birth injury to facial nerve
+- id: t_P11_4
+  type: terminal
+  code: P11.4
+  description: Birth injury to other cranial nerves
+- id: t_P11_5
+  type: terminal
+  code: P11.5
+  description: Birth injury to spine and spinal cord
+- id: t_P11_9
+  type: terminal
+  code: P11.9
+  description: Birth injury to central nervous system, unspecified

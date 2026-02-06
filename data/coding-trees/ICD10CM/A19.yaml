@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A19
+  title: Miliary tuberculosis
+  description: Guided coding for miliary tuberculosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A19
+nodes:
+- id: q_A19
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute miliary tuberculosis of a single specified site
+    code: acute_miliary_tuberculosis_of_
+    next: t_A19_0
+  - text: Acute miliary tuberculosis of multiple sites
+    code: acute_miliary_tuberculosis_of__2
+    next: t_A19_1
+  - text: Acute miliary tuberculosis, unspecified
+    code: acute_miliary_tuberculosis_uns
+    next: t_A19_2
+  - text: Other miliary tuberculosis
+    code: other_miliary_tuberculosis
+    next: t_A19_8
+  - text: unspecified
+    code: unspecified
+    next: t_A19_9
+- id: t_A19_0
+  type: terminal
+  code: A19.0
+  description: Acute miliary tuberculosis of a single specified site
+- id: t_A19_1
+  type: terminal
+  code: A19.1
+  description: Acute miliary tuberculosis of multiple sites
+- id: t_A19_2
+  type: terminal
+  code: A19.2
+  description: Acute miliary tuberculosis, unspecified
+- id: t_A19_8
+  type: terminal
+  code: A19.8
+  description: Other miliary tuberculosis
+- id: t_A19_9
+  type: terminal
+  code: A19.9
+  description: Miliary tuberculosis, unspecified

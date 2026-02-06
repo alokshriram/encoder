@@ -1,0 +1,492 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z87
+  title: Personal history of other diseases and conditions
+  description: Guided coding for personal history of other diseases and conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z87
+nodes:
+- id: q_Z87
+  type: question
+  question: 'Select the specific type of personal history of other diseases and conditions:'
+  answers:
+  - text: diseases of the respiratory system
+    code: diseases_of_the_respiratory_sy
+    next: q_Z87_0
+  - text: diseases of the digestive system
+    code: diseases_of_the_digestive_syst
+    next: q_Z87_1
+  - text: diseases of the skin and subcutaneous tissue
+    code: diseases_of_the_skin_and_subcu
+    next: t_Z87_2
+  - text: diseases of the musculoskeletal system and connective tissue
+    code: diseases_of_the_musculoskeleta
+    next: q_Z87_3
+  - text: diseases of genitourinary system
+    code: diseases_of_genitourinary_syst
+    next: q_Z87_4
+  - text: complications of pregnancy, childbirth and the puerperium
+    code: complications_of_pregnancy_chi
+    next: q_Z87_5
+  - text: certain (corrected) conditions arising in the perinatal period
+    code: certain_corrected_conditions_a
+    next: q_Z87_6
+  - text: (corrected) congenital malformations
+    code: corrected_congenital_malformat
+    next: q_Z87_7
+  - text: specified conditions
+    code: specified_conditions
+    next: q_Z87_8
+- id: q_Z87_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: pneumonia (recurrent)
+    code: pneumonia_recurrent
+    next: t_Z87_01
+  - text: other diseases of the respiratory system
+    code: other_diseases_of_the_respirat
+    next: t_Z87_09
+- id: q_Z87_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: peptic ulcer disease
+    code: peptic_ulcer_disease
+    next: t_Z87_11
+  - text: other diseases of the digestive system
+    code: other_diseases_of_the_digestiv
+    next: t_Z87_19
+- id: q_Z87_31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: osteoporosis fracture
+    code: osteoporosis_fracture
+    next: t_Z87_310
+  - text: other pathological fracture
+    code: other_pathological_fracture
+    next: t_Z87_311
+  - text: stress fracture
+    code: stress_fracture
+    next: t_Z87_312
+- id: q_Z87_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (healed) nontraumatic fracture
+    code: healed_nontraumatic_fracture
+    next: q_Z87_31
+  - text: other diseases of the musculoskeletal system and connective tissue
+    code: other_diseases_of_the_musculos
+    next: t_Z87_39
+- id: q_Z87_41
+  type: question
+  question: 'Select the specific type of personal history of dysplasia of the female genital tract:'
+  answers:
+  - text: cervical dysplasia
+    code: cervical_dysplasia
+    next: t_Z87_410
+  - text: vaginal dysplasia
+    code: vaginal_dysplasia
+    next: t_Z87_411
+  - text: vulvar dysplasia
+    code: vulvar_dysplasia
+    next: t_Z87_412
+- id: q_Z87_43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: prostatic dysplasia
+    code: prostatic_dysplasia
+    next: t_Z87_430
+  - text: other diseases of male genital organs
+    code: other_diseases_of_male_genital
+    next: t_Z87_438
+- id: q_Z87_44
+  type: question
+  question: 'Select the specific type of personal history of diseases of urinary system:'
+  answers:
+  - text: urinary (tract) infections
+    code: urinary_tract_infections
+    next: t_Z87_440
+  - text: nephrotic syndrome
+    code: nephrotic_syndrome
+    next: t_Z87_441
+  - text: urinary calculi
+    code: urinary_calculi
+    next: t_Z87_442
+  - text: other diseases of urinary system
+    code: other_diseases_of_urinary_syst
+    next: t_Z87_448
+- id: q_Z87_4
+  type: question
+  question: 'Select the specific type of personal history of diseases of genitourinary system:'
+  answers:
+  - text: dysplasia of the female genital tract
+    code: dysplasia_of_the_female_genita
+    next: q_Z87_41
+  - text: other diseases of the female genital tract
+    code: other_diseases_of_the_female_g
+    next: t_Z87_42
+  - text: male genital organs
+    code: male_genital_organs
+    next: q_Z87_43
+  - text: urinary system
+    code: urinary_system
+    next: q_Z87_44
+- id: q_Z87_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pre-term labor
+    code: pre_term_labor
+    next: t_Z87_51
+  - text: other complications of pregnancy, childbirth and the puerperium
+    code: other_complications_of_pregnan
+    next: t_Z87_59
+- id: q_Z87_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (corrected) necrotizing enterocolitis of newborn
+    code: corrected_necrotizing_enteroco
+    next: t_Z87_61
+  - text: other (corrected) conditions arising in the perinatal period
+    code: other_corrected_conditions_ari
+    next: t_Z87_68
+- id: q_Z87_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hypospadias
+    code: hypospadias
+    next: t_Z87_710
+  - text: other specified (corrected) congenital malformations of genitourinary system
+    code: other_specified_corrected_cong
+    next: t_Z87_718
+- id: q_Z87_72
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: eye
+    code: eye
+    next: t_Z87_720
+  - text: ear
+    code: ear
+    next: t_Z87_721
+  - text: other specified (corrected) congenital malformations of nervous system and sense organs
+    code: other_specified_corrected_cong
+    next: t_Z87_728
+- id: q_Z87_73
+  type: question
+  question: 'Select the specific type of personal history of (corrected) congenital malformations of digestive system:'
+  answers:
+  - text: cleft lip and palate
+    code: cleft_lip_and_palate
+    next: t_Z87_730
+  - text: tracheoesophageal fistula or atresia
+    code: tracheoesophageal_fistula_or_a
+    next: t_Z87_731
+  - text: persistent cloaca or cloacal malformations
+    code: persistent_cloaca_or_cloacal_m
+    next: t_Z87_732
+  - text: other specified (corrected) congenital malformations of digestive system
+    code: other_specified_corrected_cong
+    next: t_Z87_738
+- id: q_Z87_76
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diaphragmatic hernia or other congenital diaphragm malformations
+    code: diaphragmatic_hernia_or_other_
+    next: t_Z87_760
+  - text: gastroschisis
+    code: gastroschisis
+    next: t_Z87_761
+  - text: prune belly malformation
+    code: prune_belly_malformation
+    next: t_Z87_762
+  - text: other (corrected) congenital abdominal wall malformations
+    code: other_corrected_congenital_abd
+    next: t_Z87_763
+  - text: other specified (corrected) congenital malformations of integument, limbs and musculoskeletal system
+    code: other_specified_corrected_cong
+    next: t_Z87_768
+- id: q_Z87_79
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (corrected) congenital malformations of face and neck
+    code: corrected_congenital_malformat
+    next: t_Z87_790
+  - text: Personal history of other (corrected) congenital malformations
+    code: personal_history_of_other_corr
+    next: t_Z87_798
+- id: q_Z87_7
+  type: question
+  question: 'Select the specific type of personal history of (corrected) congenital malformations:'
+  answers:
+  - text: of genitourinary system
+    code: of_genitourinary_system
+    next: q_Z87_71
+  - text: of nervous system and sense organs
+    code: of_nervous_system_and_sense_or
+    next: q_Z87_72
+  - text: of digestive system
+    code: of_digestive_system
+    next: q_Z87_73
+  - text: of heart and circulatory system
+    code: of_heart_and_circulatory_syste
+    next: t_Z87_74
+  - text: of respiratory system
+    code: of_respiratory_system
+    next: t_Z87_75
+  - text: of integument, limbs and musculoskeletal system
+    code: of_integument_limbs_and_muscul
+    next: q_Z87_76
+  - text: other (corrected) congenital malformations
+    code: other_corrected_congenital_mal
+    next: q_Z87_79
+- id: q_Z87_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: traumatic brain injury
+    code: traumatic_brain_injury
+    next: t_Z87_820
+  - text: retained foreign body fully removed
+    code: retained_foreign_body_fully_re
+    next: t_Z87_821
+  - text: Personal history of other (healed) physical injury and trauma
+    code: personal_history_of_other_heal
+    next: t_Z87_828
+- id: q_Z87_89
+  type: question
+  question: 'Select the specific type of personal history of other specified conditions:'
+  answers:
+  - text: sex reassignment
+    code: sex_reassignment
+    next: t_Z87_890
+  - text: nicotine dependence
+    code: nicotine_dependence
+    next: t_Z87_891
+  - text: anaphylaxis
+    code: anaphylaxis
+    next: t_Z87_892
+  - text: Personal history of other specified conditions
+    code: personal_history_of_other_spec
+    next: t_Z87_898
+- id: q_Z87_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (healed) traumatic fracture
+    code: healed_traumatic_fracture
+    next: t_Z87_81
+  - text: (healed) physical injury and trauma
+    code: healed_physical_injury_and_tra
+    next: q_Z87_82
+  - text: Personal history of other specified conditions
+    code: personal_history_of_other_spec
+    next: q_Z87_89
+- id: t_Z87_01
+  type: terminal
+  code: Z87.01
+  description: Personal history of pneumonia (recurrent)
+- id: t_Z87_09
+  type: terminal
+  code: Z87.09
+  description: Personal history of other diseases of the respiratory system
+- id: t_Z87_11
+  type: terminal
+  code: Z87.11
+  description: Personal history of peptic ulcer disease
+- id: t_Z87_19
+  type: terminal
+  code: Z87.19
+  description: Personal history of other diseases of the digestive system
+- id: t_Z87_2
+  type: terminal
+  code: Z87.2
+  description: Personal history of diseases of the skin and subcutaneous tissue
+- id: t_Z87_310
+  type: terminal
+  code: Z87.310
+  description: Personal history of (healed) osteoporosis fracture
+- id: t_Z87_311
+  type: terminal
+  code: Z87.311
+  description: Personal history of (healed) other pathological fracture
+- id: t_Z87_312
+  type: terminal
+  code: Z87.312
+  description: Personal history of (healed) stress fracture
+- id: t_Z87_39
+  type: terminal
+  code: Z87.39
+  description: Personal history of other diseases of the musculoskeletal system and connective tissue
+- id: t_Z87_410
+  type: terminal
+  code: Z87.410
+  description: Personal history of cervical dysplasia
+- id: t_Z87_411
+  type: terminal
+  code: Z87.411
+  description: Personal history of vaginal dysplasia
+- id: t_Z87_412
+  type: terminal
+  code: Z87.412
+  description: Personal history of vulvar dysplasia
+- id: t_Z87_42
+  type: terminal
+  code: Z87.42
+  description: Personal history of other diseases of the female genital tract
+- id: t_Z87_430
+  type: terminal
+  code: Z87.430
+  description: Personal history of prostatic dysplasia
+- id: t_Z87_438
+  type: terminal
+  code: Z87.438
+  description: Personal history of other diseases of male genital organs
+- id: t_Z87_440
+  type: terminal
+  code: Z87.440
+  description: Personal history of urinary (tract) infections
+- id: t_Z87_441
+  type: terminal
+  code: Z87.441
+  description: Personal history of nephrotic syndrome
+- id: t_Z87_442
+  type: terminal
+  code: Z87.442
+  description: Personal history of urinary calculi
+- id: t_Z87_448
+  type: terminal
+  code: Z87.448
+  description: Personal history of other diseases of urinary system
+- id: t_Z87_51
+  type: terminal
+  code: Z87.51
+  description: Personal history of pre-term labor
+- id: t_Z87_59
+  type: terminal
+  code: Z87.59
+  description: Personal history of other complications of pregnancy, childbirth and the puerperium
+- id: t_Z87_61
+  type: terminal
+  code: Z87.61
+  description: Personal history of (corrected) necrotizing enterocolitis of newborn
+- id: t_Z87_68
+  type: terminal
+  code: Z87.68
+  description: Personal history of other (corrected) conditions arising in the perinatal period
+- id: t_Z87_710
+  type: terminal
+  code: Z87.710
+  description: Personal history of (corrected) hypospadias
+- id: t_Z87_718
+  type: terminal
+  code: Z87.718
+  description: Personal history of other specified (corrected) congenital malformations of genitourinary system
+- id: t_Z87_720
+  type: terminal
+  code: Z87.720
+  description: Personal history of (corrected) congenital malformations of eye
+- id: t_Z87_721
+  type: terminal
+  code: Z87.721
+  description: Personal history of (corrected) congenital malformations of ear
+- id: t_Z87_728
+  type: terminal
+  code: Z87.728
+  description: Personal history of other specified (corrected) congenital malformations of nervous system and sense organs
+- id: t_Z87_730
+  type: terminal
+  code: Z87.730
+  description: Personal history of (corrected) cleft lip and palate
+- id: t_Z87_731
+  type: terminal
+  code: Z87.731
+  description: Personal history of (corrected) tracheoesophageal fistula or atresia
+- id: t_Z87_732
+  type: terminal
+  code: Z87.732
+  description: Personal history of (corrected) persistent cloaca or cloacal malformations
+- id: t_Z87_738
+  type: terminal
+  code: Z87.738
+  description: Personal history of other specified (corrected) congenital malformations of digestive system
+- id: t_Z87_74
+  type: terminal
+  code: Z87.74
+  description: Personal history of (corrected) congenital malformations of heart and circulatory system
+- id: t_Z87_75
+  type: terminal
+  code: Z87.75
+  description: Personal history of (corrected) congenital malformations of respiratory system
+- id: t_Z87_760
+  type: terminal
+  code: Z87.760
+  description: Personal history of (corrected) congenital diaphragmatic hernia or other congenital diaphragm malformations
+- id: t_Z87_761
+  type: terminal
+  code: Z87.761
+  description: Personal history of (corrected) gastroschisis
+- id: t_Z87_762
+  type: terminal
+  code: Z87.762
+  description: Personal history of (corrected) prune belly malformation
+- id: t_Z87_763
+  type: terminal
+  code: Z87.763
+  description: Personal history of other (corrected) congenital abdominal wall malformations
+- id: t_Z87_768
+  type: terminal
+  code: Z87.768
+  description: Personal history of other specified (corrected) congenital malformations of integument, limbs and musculoskeletal
+    system
+- id: t_Z87_790
+  type: terminal
+  code: Z87.790
+  description: Personal history of (corrected) congenital malformations of face and neck
+- id: t_Z87_798
+  type: terminal
+  code: Z87.798
+  description: Personal history of other (corrected) congenital malformations
+- id: t_Z87_81
+  type: terminal
+  code: Z87.81
+  description: Personal history of (healed) traumatic fracture
+- id: t_Z87_820
+  type: terminal
+  code: Z87.820
+  description: Personal history of traumatic brain injury
+- id: t_Z87_821
+  type: terminal
+  code: Z87.821
+  description: Personal history of retained foreign body fully removed
+- id: t_Z87_828
+  type: terminal
+  code: Z87.828
+  description: Personal history of other (healed) physical injury and trauma
+- id: t_Z87_890
+  type: terminal
+  code: Z87.890
+  description: Personal history of sex reassignment
+- id: t_Z87_891
+  type: terminal
+  code: Z87.891
+  description: Personal history of nicotine dependence
+- id: t_Z87_892
+  type: terminal
+  code: Z87.892
+  description: Personal history of anaphylaxis
+- id: t_Z87_898
+  type: terminal
+  code: Z87.898
+  description: Personal history of other specified conditions

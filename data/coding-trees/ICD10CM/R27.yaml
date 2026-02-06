@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R27
+  title: Other lack of coordination
+  description: Guided coding for other lack of coordination
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R27
+nodes:
+- id: q_R27
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ataxia, unspecified
+    code: ataxia_unspecified
+    next: t_R27_0
+  - text: Other lack of coordination
+    code: other_lack_of_coordination
+    next: t_R27_8
+  - text: Unspecified lack of coordination
+    code: unspecified_lack_of_coordinati
+    next: t_R27_9
+- id: t_R27_0
+  type: terminal
+  code: R27.0
+  description: Ataxia, unspecified
+- id: t_R27_8
+  type: terminal
+  code: R27.8
+  description: Other lack of coordination
+- id: t_R27_9
+  type: terminal
+  code: R27.9
+  description: Unspecified lack of coordination

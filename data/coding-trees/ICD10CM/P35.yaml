@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P35
+  title: Congenital viral diseases
+  description: Guided coding for congenital viral diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P35
+nodes:
+- id: q_P35
+  type: question
+  question: 'Select the specific type of congenital viral diseases:'
+  answers:
+  - text: rubella syndrome
+    code: rubella_syndrome
+    next: t_P35_0
+  - text: cytomegalovirus infection
+    code: cytomegalovirus_infection
+    next: t_P35_1
+  - text: herpesviral [herpes simplex] infection
+    code: herpesviral_herpes_simplex_inf
+    next: t_P35_2
+  - text: hepatitis
+    code: hepatitis
+    next: t_P35_3
+  - text: Zika virus disease
+    code: zika_virus_disease
+    next: t_P35_4
+  - text: Other congenital viral diseases
+    code: other_congenital_viral_disease
+    next: t_P35_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_P35_9
+- id: t_P35_0
+  type: terminal
+  code: P35.0
+  description: Congenital rubella syndrome
+- id: t_P35_1
+  type: terminal
+  code: P35.1
+  description: Congenital cytomegalovirus infection
+- id: t_P35_2
+  type: terminal
+  code: P35.2
+  description: Congenital herpesviral [herpes simplex] infection
+- id: t_P35_3
+  type: terminal
+  code: P35.3
+  description: Congenital viral hepatitis
+- id: t_P35_4
+  type: terminal
+  code: P35.4
+  description: Congenital Zika virus disease
+- id: t_P35_8
+  type: terminal
+  code: P35.8
+  description: Other congenital viral diseases
+- id: t_P35_9
+  type: terminal
+  code: P35.9
+  description: Congenital viral disease, unspecified

@@ -1,0 +1,269 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V46
+  title: Car occupant injured in collision with other nonmotor vehicle
+  description: Guided coding for car occupant injured in collision with other nonmotor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V46
+nodes:
+- id: q_V46
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: driver injured in collision with other nonmotor vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V46_0
+  - text: passenger injured in collision with other nonmotor vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V46_1
+  - text: Person on outside of car injured in collision with other nonmotor vehicle in nontraffic accident
+    code: person_on_outside_of_car_injur
+    next: q_V46_2
+  - text: Unspecified car occupant injured in collision with other nonmotor vehicle in nontraffic accident
+    code: unspecified_car_occupant_injur
+    next: q_V46_3
+  - text: Person boarding or alighting a car injured in collision with other nonmotor vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V46_4
+  - text: driver injured in collision with other nonmotor vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V46_5
+  - text: passenger injured in collision with other nonmotor vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V46_6
+  - text: Person on outside of car injured in collision with other nonmotor vehicle in traffic accident
+    code: person_on_outside_of_car_injur_2
+    next: q_V46_7
+  - text: Unspecified car occupant injured in collision with other nonmotor vehicle in traffic accident
+    code: unspecified_car_occupant_injur_2
+    next: q_V46_9
+- id: q_V46_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_0XXS
+- id: q_V46_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_1XXS
+- id: q_V46_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_2XXS
+- id: q_V46_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_3XXS
+- id: q_V46_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_4XXS
+- id: q_V46_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_5XXS
+- id: q_V46_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_6XXS
+- id: q_V46_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_7XXS
+- id: q_V46_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V46_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V46_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V46_9XXS
+- id: t_V46_0XXA
+  type: terminal
+  code: V46.0XXA
+  description: Car driver injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V46_0XXD
+  type: terminal
+  code: V46.0XXD
+  description: Car driver injured in collision with other nonmotor vehicle in nontraffic accident, subsequent encounter
+- id: t_V46_0XXS
+  type: terminal
+  code: V46.0XXS
+  description: Car driver injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V46_1XXA
+  type: terminal
+  code: V46.1XXA
+  description: Car passenger injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V46_1XXD
+  type: terminal
+  code: V46.1XXD
+  description: Car passenger injured in collision with other nonmotor vehicle in nontraffic accident, subsequent encounter
+- id: t_V46_1XXS
+  type: terminal
+  code: V46.1XXS
+  description: Car passenger injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V46_2XXA
+  type: terminal
+  code: V46.2XXA
+  description: Person on outside of car injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V46_2XXD
+  type: terminal
+  code: V46.2XXD
+  description: Person on outside of car injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V46_2XXS
+  type: terminal
+  code: V46.2XXS
+  description: Person on outside of car injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V46_3XXA
+  type: terminal
+  code: V46.3XXA
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V46_3XXD
+  type: terminal
+  code: V46.3XXD
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V46_3XXS
+  type: terminal
+  code: V46.3XXS
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V46_4XXA
+  type: terminal
+  code: V46.4XXA
+  description: Person boarding or alighting a car injured in collision with other nonmotor vehicle, initial encounter
+- id: t_V46_4XXD
+  type: terminal
+  code: V46.4XXD
+  description: Person boarding or alighting a car injured in collision with other nonmotor vehicle, subsequent encounter
+- id: t_V46_4XXS
+  type: terminal
+  code: V46.4XXS
+  description: Person boarding or alighting a car injured in collision with other nonmotor vehicle, sequela
+- id: t_V46_5XXA
+  type: terminal
+  code: V46.5XXA
+  description: Car driver injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V46_5XXD
+  type: terminal
+  code: V46.5XXD
+  description: Car driver injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V46_5XXS
+  type: terminal
+  code: V46.5XXS
+  description: Car driver injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V46_6XXA
+  type: terminal
+  code: V46.6XXA
+  description: Car passenger injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V46_6XXD
+  type: terminal
+  code: V46.6XXD
+  description: Car passenger injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V46_6XXS
+  type: terminal
+  code: V46.6XXS
+  description: Car passenger injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V46_7XXA
+  type: terminal
+  code: V46.7XXA
+  description: Person on outside of car injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V46_7XXD
+  type: terminal
+  code: V46.7XXD
+  description: Person on outside of car injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V46_7XXS
+  type: terminal
+  code: V46.7XXS
+  description: Person on outside of car injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V46_9XXA
+  type: terminal
+  code: V46.9XXA
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V46_9XXD
+  type: terminal
+  code: V46.9XXD
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V46_9XXS
+  type: terminal
+  code: V46.9XXS
+  description: Unspecified car occupant injured in collision with other nonmotor vehicle in traffic accident, sequela

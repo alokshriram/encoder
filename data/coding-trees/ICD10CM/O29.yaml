@@ -1,0 +1,526 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O29
+  title: Complications of anesthesia during pregnancy
+  description: Guided coding for complications of anesthesia during pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O29
+nodes:
+- id: q_O29
+  type: question
+  question: 'Select the specific type of complications of anesthesia during pregnancy:'
+  answers:
+  - text: Pulmonary complications of anesthesia during pregnancy
+    code: pulmonary_complications_of_ane
+    next: q_O29_0
+  - text: Cardiac complications of anesthesia during pregnancy
+    code: cardiac_complications_of_anest
+    next: q_O29_1
+  - text: Central nervous system complications of anesthesia during pregnancy
+    code: central_nervous_system_complic
+    next: q_O29_2
+  - text: Toxic reaction to local anesthesia during pregnancy
+    code: toxic_reaction_to_local_anesth
+    next: q_O29_3X
+  - text: Spinal and epidural anesthesia induced headache during pregnancy
+    code: spinal_and_epidural_anesthesia
+    next: q_O29_4
+  - text: Other complications of spinal and epidural anesthesia during pregnancy
+    code: other_complications_of_spinal_
+    next: q_O29_5X
+  - text: Failed or difficult intubation for anesthesia during pregnancy
+    code: failed_or_difficult_intubation
+    next: q_O29_6
+  - text: Other complications of anesthesia during pregnancy
+    code: other_complications_of_anesthe
+    next: q_O29_8X
+  - text: Unspecified complication of anesthesia during pregnancy
+    code: unspecified_complication_of_an
+    next: q_O29_9
+- id: q_O29_01
+  type: question
+  question: 'Select the specific type of aspiration pneumonitis due to anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_019
+- id: q_O29_02
+  type: question
+  question: 'Select the specific type of pressure collapse of lung due to anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_021
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_022
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_023
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_029
+- id: q_O29_09
+  type: question
+  question: 'Select the specific type of other pulmonary complications of anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_091
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_092
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_093
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_099
+- id: q_O29_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aspiration pneumonitis due to anesthesia during pregnancy
+    code: aspiration_pneumonitis_due_to_
+    next: q_O29_01
+  - text: Pressure collapse of lung due to anesthesia during pregnancy
+    code: pressure_collapse_of_lung_due_
+    next: q_O29_02
+  - text: Other pulmonary complications of anesthesia during pregnancy
+    code: other_pulmonary_complications_
+    next: q_O29_09
+- id: q_O29_11
+  type: question
+  question: 'Select the specific type of cardiac arrest due to anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_119
+- id: q_O29_12
+  type: question
+  question: 'Select the specific type of cardiac failure due to anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_121
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_122
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_123
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_129
+- id: q_O29_19
+  type: question
+  question: 'Select the specific type of other cardiac complications of anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_191
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_192
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_193
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_199
+- id: q_O29_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: arrest due to anesthesia during pregnancy
+    code: arrest_due_to_anesthesia_durin
+    next: q_O29_11
+  - text: failure due to anesthesia during pregnancy
+    code: failure_due_to_anesthesia_duri
+    next: q_O29_12
+  - text: Other cardiac complications of anesthesia during pregnancy
+    code: other_cardiac_complications_of
+    next: q_O29_19
+- id: q_O29_21
+  type: question
+  question: 'Select the specific type of cerebral anoxia due to anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_213
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_219
+- id: q_O29_29
+  type: question
+  question: 'Select the specific type of other central nervous system complications of anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_291
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_292
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_293
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_299
+- id: q_O29_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebral anoxia due to anesthesia during pregnancy
+    code: cerebral_anoxia_due_to_anesthe
+    next: q_O29_21
+  - text: Other central nervous system complications of anesthesia during pregnancy
+    code: other_central_nervous_system_c
+    next: q_O29_29
+- id: q_O29_3X
+  type: question
+  question: 'Select the specific type of toxic reaction to local anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_3X1
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_3X2
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_3X3
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_3X9
+- id: q_O29_4
+  type: question
+  question: 'Select the specific type of spinal and epidural anesthesia induced headache during pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_40
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_41
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_42
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_43
+- id: q_O29_5X
+  type: question
+  question: 'Select the specific type of other complications of spinal and epidural anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_5X1
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_5X2
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_5X3
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_5X9
+- id: q_O29_6
+  type: question
+  question: 'Select the specific type of failed or difficult intubation for anesthesia during pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_60
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_61
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_62
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_63
+- id: q_O29_8X
+  type: question
+  question: 'Select the specific type of other complications of anesthesia during pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_8X1
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_8X2
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_8X3
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_8X9
+- id: q_O29_9
+  type: question
+  question: 'Select the specific type of unspecified complication of anesthesia during pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O29_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O29_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O29_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O29_93
+- id: t_O29_011
+  type: terminal
+  code: O29.011
+  description: Aspiration pneumonitis due to anesthesia during pregnancy, first trimester
+- id: t_O29_012
+  type: terminal
+  code: O29.012
+  description: Aspiration pneumonitis due to anesthesia during pregnancy, second trimester
+- id: t_O29_013
+  type: terminal
+  code: O29.013
+  description: Aspiration pneumonitis due to anesthesia during pregnancy, third trimester
+- id: t_O29_019
+  type: terminal
+  code: O29.019
+  description: Aspiration pneumonitis due to anesthesia during pregnancy, unspecified trimester
+- id: t_O29_021
+  type: terminal
+  code: O29.021
+  description: Pressure collapse of lung due to anesthesia during pregnancy, first trimester
+- id: t_O29_022
+  type: terminal
+  code: O29.022
+  description: Pressure collapse of lung due to anesthesia during pregnancy, second trimester
+- id: t_O29_023
+  type: terminal
+  code: O29.023
+  description: Pressure collapse of lung due to anesthesia during pregnancy, third trimester
+- id: t_O29_029
+  type: terminal
+  code: O29.029
+  description: Pressure collapse of lung due to anesthesia during pregnancy, unspecified trimester
+- id: t_O29_091
+  type: terminal
+  code: O29.091
+  description: Other pulmonary complications of anesthesia during pregnancy, first trimester
+- id: t_O29_092
+  type: terminal
+  code: O29.092
+  description: Other pulmonary complications of anesthesia during pregnancy, second trimester
+- id: t_O29_093
+  type: terminal
+  code: O29.093
+  description: Other pulmonary complications of anesthesia during pregnancy, third trimester
+- id: t_O29_099
+  type: terminal
+  code: O29.099
+  description: Other pulmonary complications of anesthesia during pregnancy, unspecified trimester
+- id: t_O29_111
+  type: terminal
+  code: O29.111
+  description: Cardiac arrest due to anesthesia during pregnancy, first trimester
+- id: t_O29_112
+  type: terminal
+  code: O29.112
+  description: Cardiac arrest due to anesthesia during pregnancy, second trimester
+- id: t_O29_113
+  type: terminal
+  code: O29.113
+  description: Cardiac arrest due to anesthesia during pregnancy, third trimester
+- id: t_O29_119
+  type: terminal
+  code: O29.119
+  description: Cardiac arrest due to anesthesia during pregnancy, unspecified trimester
+- id: t_O29_121
+  type: terminal
+  code: O29.121
+  description: Cardiac failure due to anesthesia during pregnancy, first trimester
+- id: t_O29_122
+  type: terminal
+  code: O29.122
+  description: Cardiac failure due to anesthesia during pregnancy, second trimester
+- id: t_O29_123
+  type: terminal
+  code: O29.123
+  description: Cardiac failure due to anesthesia during pregnancy, third trimester
+- id: t_O29_129
+  type: terminal
+  code: O29.129
+  description: Cardiac failure due to anesthesia during pregnancy, unspecified trimester
+- id: t_O29_191
+  type: terminal
+  code: O29.191
+  description: Other cardiac complications of anesthesia during pregnancy, first trimester
+- id: t_O29_192
+  type: terminal
+  code: O29.192
+  description: Other cardiac complications of anesthesia during pregnancy, second trimester
+- id: t_O29_193
+  type: terminal
+  code: O29.193
+  description: Other cardiac complications of anesthesia during pregnancy, third trimester
+- id: t_O29_199
+  type: terminal
+  code: O29.199
+  description: Other cardiac complications of anesthesia during pregnancy, unspecified trimester
+- id: t_O29_211
+  type: terminal
+  code: O29.211
+  description: Cerebral anoxia due to anesthesia during pregnancy, first trimester
+- id: t_O29_212
+  type: terminal
+  code: O29.212
+  description: Cerebral anoxia due to anesthesia during pregnancy, second trimester
+- id: t_O29_213
+  type: terminal
+  code: O29.213
+  description: Cerebral anoxia due to anesthesia during pregnancy, third trimester
+- id: t_O29_219
+  type: terminal
+  code: O29.219
+  description: Cerebral anoxia due to anesthesia during pregnancy, unspecified trimester
+- id: t_O29_291
+  type: terminal
+  code: O29.291
+  description: Other central nervous system complications of anesthesia during pregnancy, first trimester
+- id: t_O29_292
+  type: terminal
+  code: O29.292
+  description: Other central nervous system complications of anesthesia during pregnancy, second trimester
+- id: t_O29_293
+  type: terminal
+  code: O29.293
+  description: Other central nervous system complications of anesthesia during pregnancy, third trimester
+- id: t_O29_299
+  type: terminal
+  code: O29.299
+  description: Other central nervous system complications of anesthesia during pregnancy, unspecified trimester
+- id: t_O29_3X1
+  type: terminal
+  code: O29.3X1
+  description: Toxic reaction to local anesthesia during pregnancy, first trimester
+- id: t_O29_3X2
+  type: terminal
+  code: O29.3X2
+  description: Toxic reaction to local anesthesia during pregnancy, second trimester
+- id: t_O29_3X3
+  type: terminal
+  code: O29.3X3
+  description: Toxic reaction to local anesthesia during pregnancy, third trimester
+- id: t_O29_3X9
+  type: terminal
+  code: O29.3X9
+  description: Toxic reaction to local anesthesia during pregnancy, unspecified trimester
+- id: t_O29_40
+  type: terminal
+  code: O29.40
+  description: Spinal and epidural anesthesia induced headache during pregnancy, unspecified trimester
+- id: t_O29_41
+  type: terminal
+  code: O29.41
+  description: Spinal and epidural anesthesia induced headache during pregnancy, first trimester
+- id: t_O29_42
+  type: terminal
+  code: O29.42
+  description: Spinal and epidural anesthesia induced headache during pregnancy, second trimester
+- id: t_O29_43
+  type: terminal
+  code: O29.43
+  description: Spinal and epidural anesthesia induced headache during pregnancy, third trimester
+- id: t_O29_5X1
+  type: terminal
+  code: O29.5X1
+  description: Other complications of spinal and epidural anesthesia during pregnancy, first trimester
+- id: t_O29_5X2
+  type: terminal
+  code: O29.5X2
+  description: Other complications of spinal and epidural anesthesia during pregnancy, second trimester
+- id: t_O29_5X3
+  type: terminal
+  code: O29.5X3
+  description: Other complications of spinal and epidural anesthesia during pregnancy, third trimester
+- id: t_O29_5X9
+  type: terminal
+  code: O29.5X9
+  description: Other complications of spinal and epidural anesthesia during pregnancy, unspecified trimester
+- id: t_O29_60
+  type: terminal
+  code: O29.60
+  description: Failed or difficult intubation for anesthesia during pregnancy, unspecified trimester
+- id: t_O29_61
+  type: terminal
+  code: O29.61
+  description: Failed or difficult intubation for anesthesia during pregnancy, first trimester
+- id: t_O29_62
+  type: terminal
+  code: O29.62
+  description: Failed or difficult intubation for anesthesia during pregnancy, second trimester
+- id: t_O29_63
+  type: terminal
+  code: O29.63
+  description: Failed or difficult intubation for anesthesia during pregnancy, third trimester
+- id: t_O29_8X1
+  type: terminal
+  code: O29.8X1
+  description: Other complications of anesthesia during pregnancy, first trimester
+- id: t_O29_8X2
+  type: terminal
+  code: O29.8X2
+  description: Other complications of anesthesia during pregnancy, second trimester
+- id: t_O29_8X3
+  type: terminal
+  code: O29.8X3
+  description: Other complications of anesthesia during pregnancy, third trimester
+- id: t_O29_8X9
+  type: terminal
+  code: O29.8X9
+  description: Other complications of anesthesia during pregnancy, unspecified trimester
+- id: t_O29_90
+  type: terminal
+  code: O29.90
+  description: Unspecified complication of anesthesia during pregnancy, unspecified trimester
+- id: t_O29_91
+  type: terminal
+  code: O29.91
+  description: Unspecified complication of anesthesia during pregnancy, first trimester
+- id: t_O29_92
+  type: terminal
+  code: O29.92
+  description: Unspecified complication of anesthesia during pregnancy, second trimester
+- id: t_O29_93
+  type: terminal
+  code: O29.93
+  description: Unspecified complication of anesthesia during pregnancy, third trimester

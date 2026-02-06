@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C57
+  title: Malignant neoplasm of other and unspecified female genital organs
+  description: Guided coding for malignant neoplasm of other and unspecified female genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C57
+nodes:
+- id: q_C57
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other and unspecified female genital organs:'
+  answers:
+  - text: fallopian tube
+    code: fallopian_tube
+    next: q_C57_0
+  - text: broad ligament
+    code: broad_ligament
+    next: q_C57_1
+  - text: round ligament
+    code: round_ligament
+    next: q_C57_2
+  - text: parametrium
+    code: parametrium
+    next: t_C57_3
+  - text: uterine adnexa, unspecified
+    code: uterine_adnexa_unspecified
+    next: t_C57_4
+  - text: specified female genital organs
+    code: specified_female_genital_organ
+    next: t_C57_7
+  - text: overlapping sites of female genital organs
+    code: overlapping_sites_of_female_ge
+    next: t_C57_8
+  - text: female genital organ, unspecified
+    code: female_genital_organ_unspecifi
+    next: t_C57_9
+- id: q_C57_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified fallopian tube
+    code: unspecified_fallopian_tube
+    next: t_C57_00
+  - text: right fallopian tube
+    code: right_fallopian_tube
+    next: t_C57_01
+  - text: left fallopian tube
+    code: left_fallopian_tube
+    next: t_C57_02
+- id: q_C57_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified broad ligament
+    code: unspecified_broad_ligament
+    next: t_C57_10
+  - text: right broad ligament
+    code: right_broad_ligament
+    next: t_C57_11
+  - text: left broad ligament
+    code: left_broad_ligament
+    next: t_C57_12
+- id: q_C57_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified round ligament
+    code: unspecified_round_ligament
+    next: t_C57_20
+  - text: right round ligament
+    code: right_round_ligament
+    next: t_C57_21
+  - text: left round ligament
+    code: left_round_ligament
+    next: t_C57_22
+- id: t_C57_00
+  type: terminal
+  code: C57.00
+  description: Malignant neoplasm of unspecified fallopian tube
+- id: t_C57_01
+  type: terminal
+  code: C57.01
+  description: Malignant neoplasm of right fallopian tube
+- id: t_C57_02
+  type: terminal
+  code: C57.02
+  description: Malignant neoplasm of left fallopian tube
+- id: t_C57_10
+  type: terminal
+  code: C57.10
+  description: Malignant neoplasm of unspecified broad ligament
+- id: t_C57_11
+  type: terminal
+  code: C57.11
+  description: Malignant neoplasm of right broad ligament
+- id: t_C57_12
+  type: terminal
+  code: C57.12
+  description: Malignant neoplasm of left broad ligament
+- id: t_C57_20
+  type: terminal
+  code: C57.20
+  description: Malignant neoplasm of unspecified round ligament
+- id: t_C57_21
+  type: terminal
+  code: C57.21
+  description: Malignant neoplasm of right round ligament
+- id: t_C57_22
+  type: terminal
+  code: C57.22
+  description: Malignant neoplasm of left round ligament
+- id: t_C57_3
+  type: terminal
+  code: C57.3
+  description: Malignant neoplasm of parametrium
+- id: t_C57_4
+  type: terminal
+  code: C57.4
+  description: Malignant neoplasm of uterine adnexa, unspecified
+- id: t_C57_7
+  type: terminal
+  code: C57.7
+  description: Malignant neoplasm of other specified female genital organs
+- id: t_C57_8
+  type: terminal
+  code: C57.8
+  description: Malignant neoplasm of overlapping sites of female genital organs
+- id: t_C57_9
+  type: terminal
+  code: C57.9
+  description: Malignant neoplasm of female genital organ, unspecified

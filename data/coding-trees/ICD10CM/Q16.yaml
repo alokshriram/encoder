@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q16
+  title: Congenital malformations of ear causing impairment of hearing
+  description: Guided coding for congenital malformations of ear causing impairment of hearing
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q16
+nodes:
+- id: q_Q16
+  type: question
+  question: 'Select the specific type of congenital malformations of ear causing impairment of hearing:'
+  answers:
+  - text: absence of (ear) auricle
+    code: absence_of_ear_auricle
+    next: t_Q16_0
+  - text: absence, atresia and stricture of auditory canal (external)
+    code: absence_atresia_and_stricture_
+    next: t_Q16_1
+  - text: Absence of eustachian tube
+    code: absence_of_eustachian_tube
+    next: t_Q16_2
+  - text: malformation of ear ossicles
+    code: malformation_of_ear_ossicles
+    next: t_Q16_3
+  - text: Other congenital malformations of middle ear
+    code: other_congenital_malformations
+    next: t_Q16_4
+  - text: malformation of inner ear
+    code: malformation_of_inner_ear
+    next: t_Q16_5
+  - text: malformation of ear causing impairment of hearing, unspecified
+    code: malformation_of_ear_causing_im
+    next: t_Q16_9
+- id: t_Q16_0
+  type: terminal
+  code: Q16.0
+  description: Congenital absence of (ear) auricle
+- id: t_Q16_1
+  type: terminal
+  code: Q16.1
+  description: Congenital absence, atresia and stricture of auditory canal (external)
+- id: t_Q16_2
+  type: terminal
+  code: Q16.2
+  description: Absence of eustachian tube
+- id: t_Q16_3
+  type: terminal
+  code: Q16.3
+  description: Congenital malformation of ear ossicles
+- id: t_Q16_4
+  type: terminal
+  code: Q16.4
+  description: Other congenital malformations of middle ear
+- id: t_Q16_5
+  type: terminal
+  code: Q16.5
+  description: Congenital malformation of inner ear
+- id: t_Q16_9
+  type: terminal
+  code: Q16.9
+  description: Congenital malformation of ear causing impairment of hearing, unspecified

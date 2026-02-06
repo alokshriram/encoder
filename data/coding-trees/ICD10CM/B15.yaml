@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B15
+  title: Acute hepatitis A
+  description: Guided coding for acute hepatitis a
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B15
+nodes:
+- id: q_B15
+  type: question
+  question: 'Select the specific type of acute hepatitis a:'
+  answers:
+  - text: Hepatitis A with hepatic coma
+    code: hepatitis_a_with_hepatic_coma
+    next: t_B15_0
+  - text: Hepatitis A without hepatic coma
+    code: hepatitis_a_without_hepatic_co
+    next: t_B15_9
+- id: t_B15_0
+  type: terminal
+  code: B15.0
+  description: Hepatitis A with hepatic coma
+- id: t_B15_9
+  type: terminal
+  code: B15.9
+  description: Hepatitis A without hepatic coma

@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I51
+  title: Complications and ill-defined descriptions of heart disease
+  description: Guided coding for complications and ill-defined descriptions of heart disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I51
+nodes:
+- id: q_I51
+  type: question
+  question: 'Select the specific type of complications and ill-defined descriptions of heart disease:'
+  answers:
+  - text: Cardiac septal defect, acquired
+    code: cardiac_septal_defect_acquired
+    next: t_I51_0
+  - text: Rupture of chordae tendineae, not elsewhere classified
+    code: rupture_of_chordae_tendineae_n
+    next: t_I51_1
+  - text: Rupture of papillary muscle, not elsewhere classified
+    code: rupture_of_papillary_muscle_no
+    next: t_I51_2
+  - text: Intracardiac thrombosis, not elsewhere classified
+    code: intracardiac_thrombosis_not_el
+    next: t_I51_3
+  - text: Myocarditis, unspecified
+    code: myocarditis_unspecified
+    next: t_I51_4
+  - text: Myocardial degeneration
+    code: myocardial_degeneration
+    next: t_I51_5
+  - text: Cardiomegaly
+    code: cardiomegaly
+    next: t_I51_7
+  - text: Other ill-defined heart diseases
+    code: other_ill_defined_heart_diseas
+    next: q_I51_8
+  - text: Heart disease, unspecified
+    code: heart_disease_unspecified
+    next: t_I51_9
+- id: q_I51_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Takotsubo syndrome
+    code: takotsubo_syndrome
+    next: t_I51_81
+  - text: Other ill-defined heart diseases
+    code: other_ill_defined_heart_diseas
+    next: t_I51_89
+- id: t_I51_0
+  type: terminal
+  code: I51.0
+  description: Cardiac septal defect, acquired
+- id: t_I51_1
+  type: terminal
+  code: I51.1
+  description: Rupture of chordae tendineae, not elsewhere classified
+- id: t_I51_2
+  type: terminal
+  code: I51.2
+  description: Rupture of papillary muscle, not elsewhere classified
+- id: t_I51_3
+  type: terminal
+  code: I51.3
+  description: Intracardiac thrombosis, not elsewhere classified
+- id: t_I51_4
+  type: terminal
+  code: I51.4
+  description: Myocarditis, unspecified
+- id: t_I51_5
+  type: terminal
+  code: I51.5
+  description: Myocardial degeneration
+- id: t_I51_7
+  type: terminal
+  code: I51.7
+  description: Cardiomegaly
+- id: t_I51_81
+  type: terminal
+  code: I51.81
+  description: Takotsubo syndrome
+- id: t_I51_89
+  type: terminal
+  code: I51.89
+  description: Other ill-defined heart diseases
+- id: t_I51_9
+  type: terminal
+  code: I51.9
+  description: Heart disease, unspecified

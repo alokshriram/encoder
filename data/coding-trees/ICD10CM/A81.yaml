@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A81
+  title: Atypical virus infections of central nervous system
+  description: Guided coding for atypical virus infections of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A81
+nodes:
+- id: q_A81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Creutzfeldt-Jakob disease
+    code: creutzfeldt_jakob_disease
+    next: q_A81_0
+  - text: Subacute sclerosing panencephalitis
+    code: subacute_sclerosing_panencepha
+    next: t_A81_1
+  - text: Progressive multifocal leukoencephalopathy
+    code: progressive_multifocal_leukoen
+    next: t_A81_2
+  - text: Other atypical virus infections of central nervous system
+    code: other_atypical_virus_infection
+    next: q_A81_8
+  - text: infection of central nervous system, unspecified
+    code: infection_of_central_nervous_s
+    next: t_A81_9
+- id: q_A81_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_A81_00
+  - text: Variant Creutzfeldt-Jakob disease
+    code: variant_creutzfeldt_jakob_dise
+    next: t_A81_01
+  - text: Other Creutzfeldt-Jakob disease
+    code: other_creutzfeldt_jakob_diseas
+    next: t_A81_09
+- id: q_A81_8
+  type: question
+  question: 'Select the specific type of other atypical virus infections of central nervous system:'
+  answers:
+  - text: Kuru
+    code: kuru
+    next: t_A81_81
+  - text: Gerstmann-Straussler-Scheinker syndrome
+    code: gerstmann_straussler_scheinker
+    next: t_A81_82
+  - text: Fatal familial insomnia
+    code: fatal_familial_insomnia
+    next: t_A81_83
+  - text: Other atypical virus infections of central nervous system
+    code: other_atypical_virus_infection
+    next: t_A81_89
+- id: t_A81_00
+  type: terminal
+  code: A81.00
+  description: Creutzfeldt-Jakob disease, unspecified
+- id: t_A81_01
+  type: terminal
+  code: A81.01
+  description: Variant Creutzfeldt-Jakob disease
+- id: t_A81_09
+  type: terminal
+  code: A81.09
+  description: Other Creutzfeldt-Jakob disease
+- id: t_A81_1
+  type: terminal
+  code: A81.1
+  description: Subacute sclerosing panencephalitis
+- id: t_A81_2
+  type: terminal
+  code: A81.2
+  description: Progressive multifocal leukoencephalopathy
+- id: t_A81_81
+  type: terminal
+  code: A81.81
+  description: Kuru
+- id: t_A81_82
+  type: terminal
+  code: A81.82
+  description: Gerstmann-Straussler-Scheinker syndrome
+- id: t_A81_83
+  type: terminal
+  code: A81.83
+  description: Fatal familial insomnia
+- id: t_A81_89
+  type: terminal
+  code: A81.89
+  description: Other atypical virus infections of central nervous system
+- id: t_A81_9
+  type: terminal
+  code: A81.9
+  description: Atypical virus infection of central nervous system, unspecified

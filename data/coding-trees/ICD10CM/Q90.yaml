@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q90
+  title: Down syndrome
+  description: Guided coding for down syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q90
+nodes:
+- id: q_Q90
+  type: question
+  question: 'Select the specific type of down syndrome:'
+  answers:
+  - text: Trisomy 21, nonmosaicism (meiotic nondisjunction)
+    code: trisomy_21_nonmosaicism_meioti
+    next: t_Q90_0
+  - text: Trisomy 21, mosaicism (mitotic nondisjunction)
+    code: trisomy_21_mosaicism_mitotic_n
+    next: t_Q90_1
+  - text: Trisomy 21, translocation
+    code: trisomy_21_translocation
+    next: t_Q90_2
+  - text: unspecified
+    code: unspecified
+    next: t_Q90_9
+- id: t_Q90_0
+  type: terminal
+  code: Q90.0
+  description: Trisomy 21, nonmosaicism (meiotic nondisjunction)
+- id: t_Q90_1
+  type: terminal
+  code: Q90.1
+  description: Trisomy 21, mosaicism (mitotic nondisjunction)
+- id: t_Q90_2
+  type: terminal
+  code: Q90.2
+  description: Trisomy 21, translocation
+- id: t_Q90_9
+  type: terminal
+  code: Q90.9
+  description: Down syndrome, unspecified

@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F06
+  title: Other mental disorders due to known physiological condition
+  description: Guided coding for other mental disorders due to known physiological condition
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F06
+nodes:
+- id: q_F06
+  type: question
+  question: 'Select the specific type of other mental disorders due to known physiological condition:'
+  answers:
+  - text: Psychotic disorder with hallucinations due to known physiological condition
+    code: psychotic_disorder_with_halluc
+    next: t_F06_0
+  - text: Catatonic disorder due to known physiological condition
+    code: catatonic_disorder_due_to_know
+    next: t_F06_1
+  - text: Psychotic disorder with delusions due to known physiological condition
+    code: psychotic_disorder_with_delusi
+    next: t_F06_2
+  - text: Mood disorder due to known physiological condition
+    code: mood_disorder_due_to_known_phy
+    next: q_F06_3
+  - text: Anxiety disorder due to known physiological condition
+    code: anxiety_disorder_due_to_known_
+    next: t_F06_4
+  - text: Mild neurocognitive disorder due to known physiological condition
+    code: mild_neurocognitive_disorder_d
+    next: q_F06_7
+  - text: specified mental disorders due to known physiological condition
+    code: specified_mental_disorders_due
+    next: t_F06_8
+- id: q_F06_3
+  type: question
+  question: 'Select the specific type of mood disorder due to known physiological condition:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F06_30
+  - text: with depressive features
+    code: with_depressive_features
+    next: t_F06_31
+  - text: with major depressive-like episode
+    code: with_major_depressive_like_epi
+    next: t_F06_32
+  - text: with manic features
+    code: with_manic_features
+    next: t_F06_33
+  - text: with mixed features
+    code: with_mixed_features
+    next: t_F06_34
+- id: q_F06_7
+  type: question
+  question: 'Select the specific type of mild neurocognitive disorder due to known physiological condition:'
+  answers:
+  - text: without behavioral disturbance
+    code: without_behavioral_disturbance
+    next: t_F06_70
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: t_F06_71
+- id: t_F06_0
+  type: terminal
+  code: F06.0
+  description: Psychotic disorder with hallucinations due to known physiological condition
+- id: t_F06_1
+  type: terminal
+  code: F06.1
+  description: Catatonic disorder due to known physiological condition
+- id: t_F06_2
+  type: terminal
+  code: F06.2
+  description: Psychotic disorder with delusions due to known physiological condition
+- id: t_F06_30
+  type: terminal
+  code: F06.30
+  description: Mood disorder due to known physiological condition, unspecified
+- id: t_F06_31
+  type: terminal
+  code: F06.31
+  description: Mood disorder due to known physiological condition with depressive features
+- id: t_F06_32
+  type: terminal
+  code: F06.32
+  description: Mood disorder due to known physiological condition with major depressive-like episode
+- id: t_F06_33
+  type: terminal
+  code: F06.33
+  description: Mood disorder due to known physiological condition with manic features
+- id: t_F06_34
+  type: terminal
+  code: F06.34
+  description: Mood disorder due to known physiological condition with mixed features
+- id: t_F06_4
+  type: terminal
+  code: F06.4
+  description: Anxiety disorder due to known physiological condition
+- id: t_F06_70
+  type: terminal
+  code: F06.70
+  description: Mild neurocognitive disorder due to known physiological condition without behavioral disturbance
+- id: t_F06_71
+  type: terminal
+  code: F06.71
+  description: Mild neurocognitive disorder due to known physiological condition with behavioral disturbance
+- id: t_F06_8
+  type: terminal
+  code: F06.8
+  description: Other specified mental disorders due to known physiological condition

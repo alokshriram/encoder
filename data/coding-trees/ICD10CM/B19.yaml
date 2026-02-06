@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B19
+  title: Unspecified viral hepatitis
+  description: Guided coding for unspecified viral hepatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B19
+nodes:
+- id: q_B19
+  type: question
+  question: 'Select the specific type of unspecified viral hepatitis:'
+  answers:
+  - text: with hepatic coma
+    code: with_hepatic_coma
+    next: t_B19_0
+  - text: B
+    code: b
+    next: q_B19_1
+  - text: C
+    code: c
+    next: q_B19_2
+  - text: without hepatic coma
+    code: without_hepatic_coma
+    next: t_B19_9
+- id: q_B19_1
+  type: question
+  question: 'Select the specific type of unspecified viral hepatitis b:'
+  answers:
+  - text: without hepatic coma
+    code: without_hepatic_coma
+    next: t_B19_10
+  - text: with hepatic coma
+    code: with_hepatic_coma
+    next: t_B19_11
+- id: q_B19_2
+  type: question
+  question: 'Select the specific type of unspecified viral hepatitis c:'
+  answers:
+  - text: without hepatic coma
+    code: without_hepatic_coma
+    next: t_B19_20
+  - text: with hepatic coma
+    code: with_hepatic_coma
+    next: t_B19_21
+- id: t_B19_0
+  type: terminal
+  code: B19.0
+  description: Unspecified viral hepatitis with hepatic coma
+- id: t_B19_10
+  type: terminal
+  code: B19.10
+  description: Unspecified viral hepatitis B without hepatic coma
+- id: t_B19_11
+  type: terminal
+  code: B19.11
+  description: Unspecified viral hepatitis B with hepatic coma
+- id: t_B19_20
+  type: terminal
+  code: B19.20
+  description: Unspecified viral hepatitis C without hepatic coma
+- id: t_B19_21
+  type: terminal
+  code: B19.21
+  description: Unspecified viral hepatitis C with hepatic coma
+- id: t_B19_9
+  type: terminal
+  code: B19.9
+  description: Unspecified viral hepatitis without hepatic coma

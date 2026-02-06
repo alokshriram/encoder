@@ -1,0 +1,680 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G40
+  title: Epilepsy and recurrent seizures
+  description: Guided coding for epilepsy and recurrent seizures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G40
+nodes:
+- id: q_G40
+  type: question
+  question: 'Select the specific type of epilepsy and recurrent seizures:'
+  answers:
+  - text: Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset
+    code: localization_related_focal_par
+    next: q_G40_0
+  - text: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures
+    code: localization_related_focal_par_2
+    next: q_G40_1
+  - text: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures
+    code: localization_related_focal_par_3
+    next: q_G40_2
+  - text: Generalized idiopathic epilepsy and epileptic syndromes
+    code: generalized_idiopathic_epileps
+    next: q_G40_3
+  - text: Other generalized epilepsy and epileptic syndromes
+    code: other_generalized_epilepsy_and
+    next: q_G40_4
+  - text: Epileptic seizures related to external causes, not intractable
+    code: epileptic_seizures_related_to_
+    next: q_G40_50
+  - text: Other epilepsy and recurrent seizures
+    code: other_epilepsy_and_recurrent_s
+    next: q_G40_8
+  - text: Epilepsy, unspecified
+    code: epilepsy_unspecified
+    next: q_G40_9
+  - text: Absence epileptic syndrome
+    code: absence_epileptic_syndrome
+    next: q_G40_A
+  - text: Juvenile myoclonic epilepsy [impulsive petit mal]
+    code: juvenile_myoclonic_epilepsy_im
+    next: q_G40_B
+  - text: Lafora progressive myoclonus epilepsy
+    code: lafora_progressive_myoclonus_e
+    next: q_G40_C
+- id: q_G40_00
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes
+    with seizures of localized onset, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_001
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_009
+- id: q_G40_01
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes
+    with seizures of localized onset, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_011
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_019
+- id: q_G40_0
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes
+    with seizures of localized onset:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_00
+  - text: intractable
+    code: intractable
+    next: q_G40_01
+- id: q_G40_10
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with simple partial seizures, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_101
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_109
+- id: q_G40_11
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with simple partial seizures, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_111
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_119
+- id: q_G40_1
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with simple partial seizures:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_10
+  - text: intractable
+    code: intractable
+    next: q_G40_11
+- id: q_G40_20
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with complex partial seizures, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_201
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_209
+- id: q_G40_21
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with complex partial seizures, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_211
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_219
+- id: q_G40_2
+  type: question
+  question: 'Select the specific type of localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes
+    with complex partial seizures:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_20
+  - text: intractable
+    code: intractable
+    next: q_G40_21
+- id: q_G40_30
+  type: question
+  question: 'Select the specific type of generalized idiopathic epilepsy and epileptic syndromes, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_301
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_309
+- id: q_G40_31
+  type: question
+  question: 'Select the specific type of generalized idiopathic epilepsy and epileptic syndromes, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_311
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_319
+- id: q_G40_3
+  type: question
+  question: 'Select the specific type of generalized idiopathic epilepsy and epileptic syndromes:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_30
+  - text: intractable
+    code: intractable
+    next: q_G40_31
+- id: q_G40_40
+  type: question
+  question: 'Select the specific type of other generalized epilepsy and epileptic syndromes, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_401
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_409
+- id: q_G40_41
+  type: question
+  question: 'Select the specific type of other generalized epilepsy and epileptic syndromes, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_411
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_419
+- id: q_G40_4
+  type: question
+  question: 'Select the specific type of other generalized epilepsy and epileptic syndromes:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_40
+  - text: intractable
+    code: intractable
+    next: q_G40_41
+  - text: Cyclin-Dependent Kinase-Like 5 Deficiency Disorder
+    code: cyclin_dependent_kinase_like_5
+    next: t_G40_42
+- id: q_G40_50
+  type: question
+  question: 'Select the specific type of epileptic seizures related to external causes, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_501
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_509
+- id: q_G40_80
+  type: question
+  question: 'Select the specific type of other epilepsy:'
+  answers:
+  - text: not intractable, with status epilepticus
+    code: not_intractable_with_status_ep
+    next: t_G40_801
+  - text: not intractable, without status epilepticus
+    code: not_intractable_without_status
+    next: t_G40_802
+  - text: intractable, with status epilepticus
+    code: intractable_with_status_epilep
+    next: t_G40_803
+  - text: intractable, without status epilepticus
+    code: intractable_without_status_epi
+    next: t_G40_804
+- id: q_G40_81
+  type: question
+  question: 'Select the specific type of lennox-gastaut syndrome:'
+  answers:
+  - text: not intractable, with status epilepticus
+    code: not_intractable_with_status_ep
+    next: t_G40_811
+  - text: not intractable, without status epilepticus
+    code: not_intractable_without_status
+    next: t_G40_812
+  - text: intractable, with status epilepticus
+    code: intractable_with_status_epilep
+    next: t_G40_813
+  - text: intractable, without status epilepticus
+    code: intractable_without_status_epi
+    next: t_G40_814
+- id: q_G40_82
+  type: question
+  question: 'Select the specific type of epileptic spasms:'
+  answers:
+  - text: not intractable, with status epilepticus
+    code: not_intractable_with_status_ep
+    next: t_G40_821
+  - text: not intractable, without status epilepticus
+    code: not_intractable_without_status
+    next: t_G40_822
+  - text: intractable, with status epilepticus
+    code: intractable_with_status_epilep
+    next: t_G40_823
+  - text: intractable, without status epilepticus
+    code: intractable_without_status_epi
+    next: t_G40_824
+- id: q_G40_83
+  type: question
+  question: 'Select the specific type of dravet syndrome:'
+  answers:
+  - text: intractable, with status epilepticus
+    code: intractable_with_status_epilep
+    next: t_G40_833
+  - text: intractable, without status epilepticus
+    code: intractable_without_status_epi
+    next: t_G40_834
+- id: q_G40_84
+  type: question
+  question: 'Select the specific type of kcnq2-related epilepsy:'
+  answers:
+  - text: not intractable, with status epilepticus
+    code: not_intractable_with_status_ep
+    next: t_G40_841
+  - text: not intractable, without status epilepticus
+    code: not_intractable_without_status
+    next: t_G40_842
+  - text: intractable, with status epilepticus
+    code: intractable_with_status_epilep
+    next: t_G40_843
+  - text: intractable, without status epilepticus
+    code: intractable_without_status_epi
+    next: t_G40_844
+- id: q_G40_8
+  type: question
+  question: 'Select the specific type of other epilepsy and recurrent seizures:'
+  answers:
+  - text: Other epilepsy
+    code: other_epilepsy
+    next: q_G40_80
+  - text: Lennox-Gastaut syndrome
+    code: lennox_gastaut_syndrome
+    next: q_G40_81
+  - text: Epileptic spasms
+    code: epileptic_spasms
+    next: q_G40_82
+  - text: Dravet syndrome
+    code: dravet_syndrome
+    next: q_G40_83
+  - text: KCNQ2-related epilepsy
+    code: kcnq2_related_epilepsy
+    next: q_G40_84
+  - text: seizures
+    code: seizures
+    next: t_G40_89
+- id: q_G40_90
+  type: question
+  question: 'Select the specific type of epilepsy, unspecified, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_901
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_909
+- id: q_G40_91
+  type: question
+  question: 'Select the specific type of epilepsy, unspecified, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_911
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_919
+- id: q_G40_9
+  type: question
+  question: 'Select the specific type of epilepsy, unspecified:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_90
+  - text: intractable
+    code: intractable
+    next: q_G40_91
+- id: q_G40_A0
+  type: question
+  question: 'Select the specific type of absence epileptic syndrome, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_A01
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_A09
+- id: q_G40_A1
+  type: question
+  question: 'Select the specific type of absence epileptic syndrome, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_A11
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_A19
+- id: q_G40_A
+  type: question
+  question: 'Select the specific type of absence epileptic syndrome:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_A0
+  - text: intractable
+    code: intractable
+    next: q_G40_A1
+- id: q_G40_B0
+  type: question
+  question: 'Select the specific type of juvenile myoclonic epilepsy, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_B01
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_B09
+- id: q_G40_B1
+  type: question
+  question: 'Select the specific type of juvenile myoclonic epilepsy, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_B11
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_B19
+- id: q_G40_B
+  type: question
+  question: 'Select the specific type of juvenile myoclonic epilepsy [impulsive petit mal]:'
+  answers:
+  - text: epilepsy, not intractable
+    code: epilepsy_not_intractable
+    next: q_G40_B0
+  - text: epilepsy, intractable
+    code: epilepsy_intractable
+    next: q_G40_B1
+- id: q_G40_C0
+  type: question
+  question: 'Select the specific type of lafora progressive myoclonus epilepsy, not intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_C01
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_C09
+- id: q_G40_C1
+  type: question
+  question: 'Select the specific type of lafora progressive myoclonus epilepsy, intractable:'
+  answers:
+  - text: with status epilepticus
+    code: with_status_epilepticus
+    next: t_G40_C11
+  - text: without status epilepticus
+    code: without_status_epilepticus
+    next: t_G40_C19
+- id: q_G40_C
+  type: question
+  question: 'Select the specific type of lafora progressive myoclonus epilepsy:'
+  answers:
+  - text: not intractable
+    code: not_intractable
+    next: q_G40_C0
+  - text: intractable
+    code: intractable
+    next: q_G40_C1
+- id: t_G40_001
+  type: terminal
+  code: G40.001
+  description: Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized
+    onset, not intractable, with status epilepticus
+- id: t_G40_009
+  type: terminal
+  code: G40.009
+  description: Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized
+    onset, not intractable, without status epilepticus
+- id: t_G40_011
+  type: terminal
+  code: G40.011
+  description: Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized
+    onset, intractable, with status epilepticus
+- id: t_G40_019
+  type: terminal
+  code: G40.019
+  description: Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized
+    onset, intractable, without status epilepticus
+- id: t_G40_101
+  type: terminal
+  code: G40.101
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,
+    not intractable, with status epilepticus
+- id: t_G40_109
+  type: terminal
+  code: G40.109
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,
+    not intractable, without status epilepticus
+- id: t_G40_111
+  type: terminal
+  code: G40.111
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,
+    intractable, with status epilepticus
+- id: t_G40_119
+  type: terminal
+  code: G40.119
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures,
+    intractable, without status epilepticus
+- id: t_G40_201
+  type: terminal
+  code: G40.201
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,
+    not intractable, with status epilepticus
+- id: t_G40_209
+  type: terminal
+  code: G40.209
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,
+    not intractable, without status epilepticus
+- id: t_G40_211
+  type: terminal
+  code: G40.211
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,
+    intractable, with status epilepticus
+- id: t_G40_219
+  type: terminal
+  code: G40.219
+  description: Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures,
+    intractable, without status epilepticus
+- id: t_G40_301
+  type: terminal
+  code: G40.301
+  description: Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus
+- id: t_G40_309
+  type: terminal
+  code: G40.309
+  description: Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus
+- id: t_G40_311
+  type: terminal
+  code: G40.311
+  description: Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus
+- id: t_G40_319
+  type: terminal
+  code: G40.319
+  description: Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus
+- id: t_G40_401
+  type: terminal
+  code: G40.401
+  description: Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus
+- id: t_G40_409
+  type: terminal
+  code: G40.409
+  description: Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus
+- id: t_G40_411
+  type: terminal
+  code: G40.411
+  description: Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus
+- id: t_G40_419
+  type: terminal
+  code: G40.419
+  description: Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus
+- id: t_G40_42
+  type: terminal
+  code: G40.42
+  description: Cyclin-Dependent Kinase-Like 5 Deficiency Disorder
+- id: t_G40_501
+  type: terminal
+  code: G40.501
+  description: Epileptic seizures related to external causes, not intractable, with status epilepticus
+- id: t_G40_509
+  type: terminal
+  code: G40.509
+  description: Epileptic seizures related to external causes, not intractable, without status epilepticus
+- id: t_G40_801
+  type: terminal
+  code: G40.801
+  description: Other epilepsy, not intractable, with status epilepticus
+- id: t_G40_802
+  type: terminal
+  code: G40.802
+  description: Other epilepsy, not intractable, without status epilepticus
+- id: t_G40_803
+  type: terminal
+  code: G40.803
+  description: Other epilepsy, intractable, with status epilepticus
+- id: t_G40_804
+  type: terminal
+  code: G40.804
+  description: Other epilepsy, intractable, without status epilepticus
+- id: t_G40_811
+  type: terminal
+  code: G40.811
+  description: Lennox-Gastaut syndrome, not intractable, with status epilepticus
+- id: t_G40_812
+  type: terminal
+  code: G40.812
+  description: Lennox-Gastaut syndrome, not intractable, without status epilepticus
+- id: t_G40_813
+  type: terminal
+  code: G40.813
+  description: Lennox-Gastaut syndrome, intractable, with status epilepticus
+- id: t_G40_814
+  type: terminal
+  code: G40.814
+  description: Lennox-Gastaut syndrome, intractable, without status epilepticus
+- id: t_G40_821
+  type: terminal
+  code: G40.821
+  description: Epileptic spasms, not intractable, with status epilepticus
+- id: t_G40_822
+  type: terminal
+  code: G40.822
+  description: Epileptic spasms, not intractable, without status epilepticus
+- id: t_G40_823
+  type: terminal
+  code: G40.823
+  description: Epileptic spasms, intractable, with status epilepticus
+- id: t_G40_824
+  type: terminal
+  code: G40.824
+  description: Epileptic spasms, intractable, without status epilepticus
+- id: t_G40_833
+  type: terminal
+  code: G40.833
+  description: Dravet syndrome, intractable, with status epilepticus
+- id: t_G40_834
+  type: terminal
+  code: G40.834
+  description: Dravet syndrome, intractable, without status epilepticus
+- id: t_G40_841
+  type: terminal
+  code: G40.841
+  description: KCNQ2-related epilepsy, not intractable, with status epilepticus
+- id: t_G40_842
+  type: terminal
+  code: G40.842
+  description: KCNQ2-related epilepsy, not intractable, without status epilepticus
+- id: t_G40_843
+  type: terminal
+  code: G40.843
+  description: KCNQ2-related epilepsy, intractable, with status epilepticus
+- id: t_G40_844
+  type: terminal
+  code: G40.844
+  description: KCNQ2-related epilepsy, intractable, without status epilepticus
+- id: t_G40_89
+  type: terminal
+  code: G40.89
+  description: Other seizures
+- id: t_G40_901
+  type: terminal
+  code: G40.901
+  description: Epilepsy, unspecified, not intractable, with status epilepticus
+- id: t_G40_909
+  type: terminal
+  code: G40.909
+  description: Epilepsy, unspecified, not intractable, without status epilepticus
+- id: t_G40_911
+  type: terminal
+  code: G40.911
+  description: Epilepsy, unspecified, intractable, with status epilepticus
+- id: t_G40_919
+  type: terminal
+  code: G40.919
+  description: Epilepsy, unspecified, intractable, without status epilepticus
+- id: t_G40_A01
+  type: terminal
+  code: G40.A01
+  description: Absence epileptic syndrome, not intractable, with status epilepticus
+- id: t_G40_A09
+  type: terminal
+  code: G40.A09
+  description: Absence epileptic syndrome, not intractable, without status epilepticus
+- id: t_G40_A11
+  type: terminal
+  code: G40.A11
+  description: Absence epileptic syndrome, intractable, with status epilepticus
+- id: t_G40_A19
+  type: terminal
+  code: G40.A19
+  description: Absence epileptic syndrome, intractable, without status epilepticus
+- id: t_G40_B01
+  type: terminal
+  code: G40.B01
+  description: Juvenile myoclonic epilepsy, not intractable, with status epilepticus
+- id: t_G40_B09
+  type: terminal
+  code: G40.B09
+  description: Juvenile myoclonic epilepsy, not intractable, without status epilepticus
+- id: t_G40_B11
+  type: terminal
+  code: G40.B11
+  description: Juvenile myoclonic epilepsy, intractable, with status epilepticus
+- id: t_G40_B19
+  type: terminal
+  code: G40.B19
+  description: Juvenile myoclonic epilepsy, intractable, without status epilepticus
+- id: t_G40_C01
+  type: terminal
+  code: G40.C01
+  description: Lafora progressive myoclonus epilepsy, not intractable, with status epilepticus
+- id: t_G40_C09
+  type: terminal
+  code: G40.C09
+  description: Lafora progressive myoclonus epilepsy, not intractable, without status epilepticus
+- id: t_G40_C11
+  type: terminal
+  code: G40.C11
+  description: Lafora progressive myoclonus epilepsy, intractable, with status epilepticus
+- id: t_G40_C19
+  type: terminal
+  code: G40.C19
+  description: Lafora progressive myoclonus epilepsy, intractable, without status epilepticus

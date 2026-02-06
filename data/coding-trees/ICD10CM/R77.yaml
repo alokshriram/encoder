@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R77
+  title: Other abnormalities of plasma proteins
+  description: Guided coding for other abnormalities of plasma proteins
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R77
+nodes:
+- id: q_R77
+  type: question
+  question: 'Select the specific type of other abnormalities of plasma proteins:'
+  answers:
+  - text: Abnormality of albumin
+    code: abnormality_of_albumin
+    next: t_R77_0
+  - text: Abnormality of globulin
+    code: abnormality_of_globulin
+    next: t_R77_1
+  - text: Abnormality of alphafetoprotein
+    code: abnormality_of_alphafetoprotei
+    next: t_R77_2
+  - text: specified abnormalities of plasma proteins
+    code: specified_abnormalities_of_pla
+    next: t_R77_8
+  - text: Abnormality of plasma protein, unspecified
+    code: abnormality_of_plasma_protein_
+    next: t_R77_9
+- id: t_R77_0
+  type: terminal
+  code: R77.0
+  description: Abnormality of albumin
+- id: t_R77_1
+  type: terminal
+  code: R77.1
+  description: Abnormality of globulin
+- id: t_R77_2
+  type: terminal
+  code: R77.2
+  description: Abnormality of alphafetoprotein
+- id: t_R77_8
+  type: terminal
+  code: R77.8
+  description: Other specified abnormalities of plasma proteins
+- id: t_R77_9
+  type: terminal
+  code: R77.9
+  description: Abnormality of plasma protein, unspecified

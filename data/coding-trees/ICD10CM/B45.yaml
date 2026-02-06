@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B45
+  title: Cryptococcosis
+  description: Guided coding for cryptococcosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B45
+nodes:
+- id: q_B45
+  type: question
+  question: 'Select the specific type of cryptococcosis:'
+  answers:
+  - text: Pulmonary cryptococcosis
+    code: pulmonary_cryptococcosis
+    next: t_B45_0
+  - text: Cerebral cryptococcosis
+    code: cerebral_cryptococcosis
+    next: t_B45_1
+  - text: Cutaneous cryptococcosis
+    code: cutaneous_cryptococcosis
+    next: t_B45_2
+  - text: Osseous cryptococcosis
+    code: osseous_cryptococcosis
+    next: t_B45_3
+  - text: Disseminated cryptococcosis
+    code: disseminated_cryptococcosis
+    next: t_B45_7
+  - text: Other forms of cryptococcosis
+    code: other_forms_of_cryptococcosis
+    next: t_B45_8
+  - text: unspecified
+    code: unspecified
+    next: t_B45_9
+- id: t_B45_0
+  type: terminal
+  code: B45.0
+  description: Pulmonary cryptococcosis
+- id: t_B45_1
+  type: terminal
+  code: B45.1
+  description: Cerebral cryptococcosis
+- id: t_B45_2
+  type: terminal
+  code: B45.2
+  description: Cutaneous cryptococcosis
+- id: t_B45_3
+  type: terminal
+  code: B45.3
+  description: Osseous cryptococcosis
+- id: t_B45_7
+  type: terminal
+  code: B45.7
+  description: Disseminated cryptococcosis
+- id: t_B45_8
+  type: terminal
+  code: B45.8
+  description: Other forms of cryptococcosis
+- id: t_B45_9
+  type: terminal
+  code: B45.9
+  description: Cryptococcosis, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L75
+  title: Apocrine sweat disorders
+  description: Guided coding for apocrine sweat disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L75
+nodes:
+- id: q_L75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bromhidrosis
+    code: bromhidrosis
+    next: t_L75_0
+  - text: Chromhidrosis
+    code: chromhidrosis
+    next: t_L75_1
+  - text: miliaria
+    code: miliaria
+    next: t_L75_2
+  - text: Other apocrine sweat disorders
+    code: other_apocrine_sweat_disorders
+    next: t_L75_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_L75_9
+- id: t_L75_0
+  type: terminal
+  code: L75.0
+  description: Bromhidrosis
+- id: t_L75_1
+  type: terminal
+  code: L75.1
+  description: Chromhidrosis
+- id: t_L75_2
+  type: terminal
+  code: L75.2
+  description: Apocrine miliaria
+- id: t_L75_8
+  type: terminal
+  code: L75.8
+  description: Other apocrine sweat disorders
+- id: t_L75_9
+  type: terminal
+  code: L75.9
+  description: Apocrine sweat disorder, unspecified

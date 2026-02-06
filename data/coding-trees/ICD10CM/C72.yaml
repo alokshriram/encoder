@@ -1,0 +1,142 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C72
+  title: Malignant neoplasm of spinal cord, cranial nerves and other parts of central nervous system
+  description: Guided coding for malignant neoplasm of spinal cord, cranial nerves and other parts of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C72
+nodes:
+- id: q_C72
+  type: question
+  question: 'Select the specific type of malignant neoplasm of spinal cord, cranial nerves and other parts of central nervous
+    system:'
+  answers:
+  - text: cord
+    code: cord
+    next: t_C72_0
+  - text: cauda equina
+    code: cauda_equina
+    next: t_C72_1
+  - text: olfactory nerve
+    code: olfactory_nerve
+    next: q_C72_2
+  - text: optic nerve
+    code: optic_nerve
+    next: q_C72_3
+  - text: acoustic nerve
+    code: acoustic_nerve
+    next: q_C72_4
+  - text: other and unspecified cranial nerves
+    code: other_and_unspecified_cranial_
+    next: q_C72_5
+  - text: central nervous system, unspecified
+    code: central_nervous_system_unspeci
+    next: t_C72_9
+- id: q_C72_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified olfactory nerve
+    code: unspecified_olfactory_nerve
+    next: t_C72_20
+  - text: right olfactory nerve
+    code: right_olfactory_nerve
+    next: t_C72_21
+  - text: left olfactory nerve
+    code: left_olfactory_nerve
+    next: t_C72_22
+- id: q_C72_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified optic nerve
+    code: unspecified_optic_nerve
+    next: t_C72_30
+  - text: right optic nerve
+    code: right_optic_nerve
+    next: t_C72_31
+  - text: left optic nerve
+    code: left_optic_nerve
+    next: t_C72_32
+- id: q_C72_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified acoustic nerve
+    code: unspecified_acoustic_nerve
+    next: t_C72_40
+  - text: right acoustic nerve
+    code: right_acoustic_nerve
+    next: t_C72_41
+  - text: left acoustic nerve
+    code: left_acoustic_nerve
+    next: t_C72_42
+- id: q_C72_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified cranial nerve
+    code: unspecified_cranial_nerve
+    next: t_C72_50
+  - text: cranial nerves
+    code: cranial_nerves
+    next: t_C72_59
+- id: t_C72_0
+  type: terminal
+  code: C72.0
+  description: Malignant neoplasm of spinal cord
+- id: t_C72_1
+  type: terminal
+  code: C72.1
+  description: Malignant neoplasm of cauda equina
+- id: t_C72_20
+  type: terminal
+  code: C72.20
+  description: Malignant neoplasm of unspecified olfactory nerve
+- id: t_C72_21
+  type: terminal
+  code: C72.21
+  description: Malignant neoplasm of right olfactory nerve
+- id: t_C72_22
+  type: terminal
+  code: C72.22
+  description: Malignant neoplasm of left olfactory nerve
+- id: t_C72_30
+  type: terminal
+  code: C72.30
+  description: Malignant neoplasm of unspecified optic nerve
+- id: t_C72_31
+  type: terminal
+  code: C72.31
+  description: Malignant neoplasm of right optic nerve
+- id: t_C72_32
+  type: terminal
+  code: C72.32
+  description: Malignant neoplasm of left optic nerve
+- id: t_C72_40
+  type: terminal
+  code: C72.40
+  description: Malignant neoplasm of unspecified acoustic nerve
+- id: t_C72_41
+  type: terminal
+  code: C72.41
+  description: Malignant neoplasm of right acoustic nerve
+- id: t_C72_42
+  type: terminal
+  code: C72.42
+  description: Malignant neoplasm of left acoustic nerve
+- id: t_C72_50
+  type: terminal
+  code: C72.50
+  description: Malignant neoplasm of unspecified cranial nerve
+- id: t_C72_59
+  type: terminal
+  code: C72.59
+  description: Malignant neoplasm of other cranial nerves
+- id: t_C72_9
+  type: terminal
+  code: C72.9
+  description: Malignant neoplasm of central nervous system, unspecified

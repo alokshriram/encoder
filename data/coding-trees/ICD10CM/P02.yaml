@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P02
+  title: Newborn affected by complications of placenta, cord and membranes
+  description: Guided coding for newborn affected by complications of placenta, cord and membranes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P02
+nodes:
+- id: q_P02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: placenta previa
+    code: placenta_previa
+    next: t_P02_0
+  - text: other forms of placental separation and hemorrhage
+    code: other_forms_of_placental_separ
+    next: t_P02_1
+  - text: other and unspecified morphological and functional abnormalities of placenta
+    code: other_and_unspecified_morpholo
+    next: q_P02_2
+  - text: placental transfusion syndromes
+    code: placental_transfusion_syndrome
+    next: t_P02_3
+  - text: prolapsed cord
+    code: prolapsed_cord
+    next: t_P02_4
+  - text: other compression of umbilical cord
+    code: other_compression_of_umbilical
+    next: t_P02_5
+  - text: other and unspecified conditions of umbilical cord
+    code: other_and_unspecified_conditio
+    next: q_P02_6
+  - text: chorioamnionitis
+    code: chorioamnionitis
+    next: q_P02_7
+  - text: other abnormalities of membranes
+    code: other_abnormalities_of_membran
+    next: t_P02_8
+  - text: abnormality of membranes, unspecified
+    code: abnormality_of_membranes_unspe
+    next: t_P02_9
+- id: q_P02_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified morphological and functional abnormalities of placenta
+    code: unspecified_morphological_and_
+    next: t_P02_20
+  - text: morphological and functional abnormalities of placenta
+    code: morphological_and_functional_a
+    next: t_P02_29
+- id: q_P02_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified conditions of umbilical cord
+    code: unspecified_conditions_of_umbi
+    next: t_P02_60
+  - text: conditions of umbilical cord
+    code: conditions_of_umbilical_cord
+    next: t_P02_69
+- id: q_P02_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: fetal inflammatory response syndrome
+    code: fetal_inflammatory_response_sy
+    next: t_P02_70
+  - text: other conditions from chorioamnionitis
+    code: other_conditions_from_chorioam
+    next: t_P02_78
+- id: t_P02_0
+  type: terminal
+  code: P02.0
+  description: Newborn affected by placenta previa
+- id: t_P02_1
+  type: terminal
+  code: P02.1
+  description: Newborn affected by other forms of placental separation and hemorrhage
+- id: t_P02_20
+  type: terminal
+  code: P02.20
+  description: Newborn affected by unspecified morphological and functional abnormalities of placenta
+- id: t_P02_29
+  type: terminal
+  code: P02.29
+  description: Newborn affected by other morphological and functional abnormalities of placenta
+- id: t_P02_3
+  type: terminal
+  code: P02.3
+  description: Newborn affected by placental transfusion syndromes
+- id: t_P02_4
+  type: terminal
+  code: P02.4
+  description: Newborn affected by prolapsed cord
+- id: t_P02_5
+  type: terminal
+  code: P02.5
+  description: Newborn affected by other compression of umbilical cord
+- id: t_P02_60
+  type: terminal
+  code: P02.60
+  description: Newborn affected by unspecified conditions of umbilical cord
+- id: t_P02_69
+  type: terminal
+  code: P02.69
+  description: Newborn affected by other conditions of umbilical cord
+- id: t_P02_70
+  type: terminal
+  code: P02.70
+  description: Newborn affected by fetal inflammatory response syndrome
+- id: t_P02_78
+  type: terminal
+  code: P02.78
+  description: Newborn affected by other conditions from chorioamnionitis
+- id: t_P02_8
+  type: terminal
+  code: P02.8
+  description: Newborn affected by other abnormalities of membranes
+- id: t_P02_9
+  type: terminal
+  code: P02.9
+  description: Newborn affected by abnormality of membranes, unspecified

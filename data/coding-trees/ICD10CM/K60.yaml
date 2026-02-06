@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K60
+  title: Fissure and fistula of anal and rectal regions
+  description: Guided coding for fissure and fistula of anal and rectal regions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K60
+nodes:
+- id: q_K60
+  type: question
+  question: 'Select the specific type of fissure and fistula of anal and rectal regions:'
+  answers:
+  - text: Acute anal fissure
+    code: acute_anal_fissure
+    next: t_K60_0
+  - text: Chronic anal fissure
+    code: chronic_anal_fissure
+    next: t_K60_1
+  - text: Anal fissure, unspecified
+    code: anal_fissure_unspecified
+    next: t_K60_2
+  - text: Anal fistula
+    code: anal_fistula
+    next: q_K60_3
+  - text: Rectal fistula
+    code: rectal_fistula
+    next: q_K60_4
+  - text: Anorectal fistula
+    code: anorectal_fistula
+    next: q_K60_5
+- id: q_K60_31
+  type: question
+  question: 'Select the specific type of anal fistula, simple:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_311
+  - text: persistent
+    code: persistent
+    next: t_K60_312
+  - text: recurrent
+    code: recurrent
+    next: t_K60_313
+  - text: unspecified
+    code: unspecified
+    next: t_K60_319
+- id: q_K60_32
+  type: question
+  question: 'Select the specific type of anal fistula, complex:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_321
+  - text: persistent
+    code: persistent
+    next: t_K60_322
+  - text: recurrent
+    code: recurrent
+    next: t_K60_323
+  - text: unspecified
+    code: unspecified
+    next: t_K60_329
+- id: q_K60_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K60_30
+  - text: simple
+    code: simple
+    next: q_K60_31
+  - text: complex
+    code: complex
+    next: q_K60_32
+- id: q_K60_41
+  type: question
+  question: 'Select the specific type of rectal fistula, simple:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_411
+  - text: persistent
+    code: persistent
+    next: t_K60_412
+  - text: recurrent
+    code: recurrent
+    next: t_K60_413
+  - text: unspecified
+    code: unspecified
+    next: t_K60_419
+- id: q_K60_42
+  type: question
+  question: 'Select the specific type of rectal fistula, complex:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_421
+  - text: persistent
+    code: persistent
+    next: t_K60_422
+  - text: recurrent
+    code: recurrent
+    next: t_K60_423
+  - text: unspecified
+    code: unspecified
+    next: t_K60_429
+- id: q_K60_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K60_40
+  - text: simple
+    code: simple
+    next: q_K60_41
+  - text: complex
+    code: complex
+    next: q_K60_42
+- id: q_K60_51
+  type: question
+  question: 'Select the specific type of anorectal fistula, simple:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_511
+  - text: persistent
+    code: persistent
+    next: t_K60_512
+  - text: recurrent
+    code: recurrent
+    next: t_K60_513
+  - text: unspecified
+    code: unspecified
+    next: t_K60_519
+- id: q_K60_52
+  type: question
+  question: 'Select the specific type of anorectal fistula, complex:'
+  answers:
+  - text: initial
+    code: initial
+    next: t_K60_521
+  - text: persistent
+    code: persistent
+    next: t_K60_522
+  - text: recurrent
+    code: recurrent
+    next: t_K60_523
+  - text: unspecified
+    code: unspecified
+    next: t_K60_529
+- id: q_K60_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K60_50
+  - text: simple
+    code: simple
+    next: q_K60_51
+  - text: complex
+    code: complex
+    next: q_K60_52
+- id: t_K60_0
+  type: terminal
+  code: K60.0
+  description: Acute anal fissure
+- id: t_K60_1
+  type: terminal
+  code: K60.1
+  description: Chronic anal fissure
+- id: t_K60_2
+  type: terminal
+  code: K60.2
+  description: Anal fissure, unspecified
+- id: t_K60_30
+  type: terminal
+  code: K60.30
+  description: Anal fistula, unspecified
+- id: t_K60_311
+  type: terminal
+  code: K60.311
+  description: Anal fistula, simple, initial
+- id: t_K60_312
+  type: terminal
+  code: K60.312
+  description: Anal fistula, simple, persistent
+- id: t_K60_313
+  type: terminal
+  code: K60.313
+  description: Anal fistula, simple, recurrent
+- id: t_K60_319
+  type: terminal
+  code: K60.319
+  description: Anal fistula, simple, unspecified
+- id: t_K60_321
+  type: terminal
+  code: K60.321
+  description: Anal fistula, complex, initial
+- id: t_K60_322
+  type: terminal
+  code: K60.322
+  description: Anal fistula, complex, persistent
+- id: t_K60_323
+  type: terminal
+  code: K60.323
+  description: Anal fistula, complex, recurrent
+- id: t_K60_329
+  type: terminal
+  code: K60.329
+  description: Anal fistula, complex, unspecified
+- id: t_K60_40
+  type: terminal
+  code: K60.40
+  description: Rectal fistula, unspecified
+- id: t_K60_411
+  type: terminal
+  code: K60.411
+  description: Rectal fistula, simple, initial
+- id: t_K60_412
+  type: terminal
+  code: K60.412
+  description: Rectal fistula, simple, persistent
+- id: t_K60_413
+  type: terminal
+  code: K60.413
+  description: Rectal fistula, simple, recurrent
+- id: t_K60_419
+  type: terminal
+  code: K60.419
+  description: Rectal fistula, simple, unspecified
+- id: t_K60_421
+  type: terminal
+  code: K60.421
+  description: Rectal fistula, complex, initial
+- id: t_K60_422
+  type: terminal
+  code: K60.422
+  description: Rectal fistula, complex, persistent
+- id: t_K60_423
+  type: terminal
+  code: K60.423
+  description: Rectal fistula, complex, recurrent
+- id: t_K60_429
+  type: terminal
+  code: K60.429
+  description: Rectal fistula, complex, unspecified
+- id: t_K60_50
+  type: terminal
+  code: K60.50
+  description: Anorectal fistula, unspecified
+- id: t_K60_511
+  type: terminal
+  code: K60.511
+  description: Anorectal fistula, simple, initial
+- id: t_K60_512
+  type: terminal
+  code: K60.512
+  description: Anorectal fistula, simple, persistent
+- id: t_K60_513
+  type: terminal
+  code: K60.513
+  description: Anorectal fistula, simple, recurrent
+- id: t_K60_519
+  type: terminal
+  code: K60.519
+  description: Anorectal fistula, simple, unspecified
+- id: t_K60_521
+  type: terminal
+  code: K60.521
+  description: Anorectal fistula, complex, initial
+- id: t_K60_522
+  type: terminal
+  code: K60.522
+  description: Anorectal fistula, complex, persistent
+- id: t_K60_523
+  type: terminal
+  code: K60.523
+  description: Anorectal fistula, complex, recurrent
+- id: t_K60_529
+  type: terminal
+  code: K60.529
+  description: Anorectal fistula, complex, unspecified

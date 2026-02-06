@@ -1,0 +1,673 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M26
+  title: Dentofacial anomalies [including malocclusion]
+  description: Guided coding for dentofacial anomalies [including malocclusion]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M26
+nodes:
+- id: q_M26
+  type: question
+  question: 'Select the specific type of dentofacial anomalies [including malocclusion]:'
+  answers:
+  - text: Major anomalies of jaw size
+    code: major_anomalies_of_jaw_size
+    next: q_M26_0
+  - text: Anomalies of jaw-cranial base relationship
+    code: anomalies_of_jaw_cranial_base_
+    next: q_M26_1
+  - text: Anomalies of dental arch relationship
+    code: anomalies_of_dental_arch_relat
+    next: q_M26_2
+  - text: Anomalies of tooth position of fully erupted tooth or teeth
+    code: anomalies_of_tooth_position_of
+    next: q_M26_3
+  - text: Malocclusion, unspecified
+    code: malocclusion_unspecified
+    next: t_M26_4
+  - text: functional abnormalities
+    code: functional_abnormalities
+    next: q_M26_5
+  - text: Temporomandibular joint disorders
+    code: temporomandibular_joint_disord
+    next: q_M26_6
+  - text: Dental alveolar anomalies
+    code: dental_alveolar_anomalies
+    next: q_M26_7
+  - text: Other dentofacial anomalies
+    code: other_dentofacial_anomalies
+    next: q_M26_8
+  - text: anomaly, unspecified
+    code: anomaly_unspecified
+    next: t_M26_9
+- id: q_M26_0
+  type: question
+  question: 'Select the specific type of major anomalies of jaw size:'
+  answers:
+  - text: Unspecified anomaly of jaw size
+    code: unspecified_anomaly_of_jaw_siz
+    next: t_M26_00
+  - text: Maxillary hyperplasia
+    code: maxillary_hyperplasia
+    next: t_M26_01
+  - text: Maxillary hypoplasia
+    code: maxillary_hypoplasia
+    next: t_M26_02
+  - text: Mandibular hyperplasia
+    code: mandibular_hyperplasia
+    next: t_M26_03
+  - text: Mandibular hypoplasia
+    code: mandibular_hypoplasia
+    next: t_M26_04
+  - text: Macrogenia
+    code: macrogenia
+    next: t_M26_05
+  - text: Microgenia
+    code: microgenia
+    next: t_M26_06
+  - text: Excessive tuberosity of jaw
+    code: excessive_tuberosity_of_jaw
+    next: t_M26_07
+  - text: Other specified anomalies of jaw size
+    code: other_specified_anomalies_of_j
+    next: t_M26_09
+- id: q_M26_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified anomaly of jaw-cranial base relationship
+    code: unspecified_anomaly_of_jaw_cra
+    next: t_M26_10
+  - text: Maxillary asymmetry
+    code: maxillary_asymmetry
+    next: t_M26_11
+  - text: Other jaw asymmetry
+    code: other_jaw_asymmetry
+    next: t_M26_12
+  - text: Other specified anomalies of jaw-cranial base relationship
+    code: other_specified_anomalies_of_j
+    next: t_M26_19
+- id: q_M26_21
+  type: question
+  question: 'Select the specific type of malocclusion, angle''s class:'
+  answers:
+  - text: I
+    code: i
+    next: t_M26_211
+  - text: II
+    code: ii
+    next: t_M26_212
+  - text: III
+    code: iii
+    next: t_M26_213
+  - text: unspecified
+    code: unspecified
+    next: t_M26_219
+- id: q_M26_22
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: anterior occlusal relationship
+    code: anterior_occlusal_relationship
+    next: t_M26_220
+  - text: posterior occlusal relationship
+    code: posterior_occlusal_relationshi
+    next: t_M26_221
+- id: q_M26_2
+  type: question
+  question: 'Select the specific type of anomalies of dental arch relationship:'
+  answers:
+  - text: Unspecified anomaly of dental arch relationship
+    code: unspecified_anomaly_of_dental_
+    next: t_M26_20
+  - text: Malocclusion, Angle's class
+    code: malocclusion_angle_s_class
+    next: q_M26_21
+  - text: Open occlusal relationship
+    code: open_occlusal_relationship
+    next: q_M26_22
+  - text: Excessive horizontal overlap
+    code: excessive_horizontal_overlap
+    next: t_M26_23
+  - text: Reverse articulation
+    code: reverse_articulation
+    next: t_M26_24
+  - text: interarch distance
+    code: interarch_distance
+    next: t_M26_25
+  - text: Other anomalies of dental arch relationship
+    code: other_anomalies_of_dental_arch
+    next: t_M26_29
+- id: q_M26_3
+  type: question
+  question: 'Select the specific type of anomalies of tooth position of fully erupted tooth or teeth:'
+  answers:
+  - text: Unspecified anomaly of tooth position of fully erupted tooth or teeth
+    code: unspecified_anomaly_of_tooth_p
+    next: t_M26_30
+  - text: Crowding of fully erupted teeth
+    code: crowding_of_fully_erupted_teet
+    next: t_M26_31
+  - text: Excessive spacing of fully erupted teeth
+    code: excessive_spacing_of_fully_eru
+    next: t_M26_32
+  - text: Horizontal displacement of fully erupted tooth or teeth
+    code: horizontal_displacement_of_ful
+    next: t_M26_33
+  - text: Vertical displacement of fully erupted tooth or teeth
+    code: vertical_displacement_of_fully
+    next: t_M26_34
+  - text: Rotation of fully erupted tooth or teeth
+    code: rotation_of_fully_erupted_toot
+    next: t_M26_35
+  - text: Insufficient interocclusal distance of fully erupted teeth (ridge)
+    code: insufficient_interocclusal_dis
+    next: t_M26_36
+  - text: Excessive interocclusal distance of fully erupted teeth
+    code: excessive_interocclusal_distan
+    next: t_M26_37
+  - text: Other anomalies of tooth position of fully erupted tooth or teeth
+    code: other_anomalies_of_tooth_posit
+    next: t_M26_39
+- id: q_M26_5
+  type: question
+  question: 'Select the specific type of dentofacial functional abnormalities:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_M26_50
+  - text: Abnormal jaw closure
+    code: abnormal_jaw_closure
+    next: t_M26_51
+  - text: Limited mandibular range of motion
+    code: limited_mandibular_range_of_mo
+    next: t_M26_52
+  - text: Deviation in opening and closing of the mandible
+    code: deviation_in_opening_and_closi
+    next: t_M26_53
+  - text: Insufficient anterior guidance
+    code: insufficient_anterior_guidance
+    next: t_M26_54
+  - text: Centric occlusion maximum intercuspation discrepancy
+    code: centric_occlusion_maximum_inte
+    next: t_M26_55
+  - text: Non-working side interference
+    code: non_working_side_interference
+    next: t_M26_56
+  - text: Lack of posterior occlusal support
+    code: lack_of_posterior_occlusal_sup
+    next: t_M26_57
+  - text: Other dentofacial functional abnormalities
+    code: other_dentofacial_functional_a
+    next: t_M26_59
+- id: q_M26_60
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right temporomandibular joint disorder, unspecified
+    code: right_temporomandibular_joint_
+    next: t_M26_601
+  - text: Left temporomandibular joint disorder, unspecified
+    code: left_temporomandibular_joint_d
+    next: t_M26_602
+  - text: Bilateral temporomandibular joint disorder, unspecified
+    code: bilateral_temporomandibular_jo
+    next: t_M26_603
+  - text: Unspecified temporomandibular joint disorder, unspecified side
+    code: unspecified_temporomandibular_
+    next: t_M26_609
+- id: q_M26_61
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right temporomandibular joint
+    code: right_temporomandibular_joint
+    next: t_M26_611
+  - text: left temporomandibular joint
+    code: left_temporomandibular_joint
+    next: t_M26_612
+  - text: bilateral temporomandibular joint
+    code: bilateral_temporomandibular_jo
+    next: t_M26_613
+  - text: unspecified side
+    code: unspecified_side
+    next: t_M26_619
+- id: q_M26_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right temporomandibular joint
+    code: right_temporomandibular_joint
+    next: t_M26_621
+  - text: left temporomandibular joint
+    code: left_temporomandibular_joint
+    next: t_M26_622
+  - text: bilateral temporomandibular joint
+    code: bilateral_temporomandibular_jo
+    next: t_M26_623
+  - text: unspecified side
+    code: unspecified_side
+    next: t_M26_629
+- id: q_M26_63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right temporomandibular joint
+    code: right_temporomandibular_joint
+    next: t_M26_631
+  - text: left temporomandibular joint
+    code: left_temporomandibular_joint
+    next: t_M26_632
+  - text: bilateral temporomandibular joint
+    code: bilateral_temporomandibular_jo
+    next: t_M26_633
+  - text: unspecified side
+    code: unspecified_side
+    next: t_M26_639
+- id: q_M26_64
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right temporomandibular joint
+    code: right_temporomandibular_joint
+    next: t_M26_641
+  - text: left temporomandibular joint
+    code: left_temporomandibular_joint
+    next: t_M26_642
+  - text: bilateral temporomandibular joint
+    code: bilateral_temporomandibular_jo
+    next: t_M26_643
+  - text: unspecified temporomandibular joint
+    code: unspecified_temporomandibular_
+    next: t_M26_649
+- id: q_M26_65
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right temporomandibular joint
+    code: right_temporomandibular_joint
+    next: t_M26_651
+  - text: left temporomandibular joint
+    code: left_temporomandibular_joint
+    next: t_M26_652
+  - text: bilateral temporomandibular joint
+    code: bilateral_temporomandibular_jo
+    next: t_M26_653
+  - text: unspecified temporomandibular joint
+    code: unspecified_temporomandibular_
+    next: t_M26_659
+- id: q_M26_6
+  type: question
+  question: 'Select the specific type of temporomandibular joint disorders:'
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: q_M26_60
+  - text: Adhesions and ankylosis of temporomandibular joint
+    code: adhesions_and_ankylosis_of_tem
+    next: q_M26_61
+  - text: Arthralgia of temporomandibular joint
+    code: arthralgia_of_temporomandibula
+    next: q_M26_62
+  - text: Articular disc disorder of temporomandibular joint
+    code: articular_disc_disorder_of_tem
+    next: q_M26_63
+  - text: Arthritis of temporomandibular joint
+    code: arthritis_of_temporomandibular
+    next: q_M26_64
+  - text: Arthropathy of temporomandibular joint
+    code: arthropathy_of_temporomandibul
+    next: q_M26_65
+  - text: Other specified disorders of temporomandibular joint
+    code: other_specified_disorders_of_t
+    next: t_M26_69
+- id: q_M26_7
+  type: question
+  question: 'Select the specific type of dental alveolar anomalies:'
+  answers:
+  - text: Unspecified alveolar anomaly
+    code: unspecified_alveolar_anomaly
+    next: t_M26_70
+  - text: Alveolar maxillary hyperplasia
+    code: alveolar_maxillary_hyperplasia
+    next: t_M26_71
+  - text: Alveolar mandibular hyperplasia
+    code: alveolar_mandibular_hyperplasi
+    next: t_M26_72
+  - text: Alveolar maxillary hypoplasia
+    code: alveolar_maxillary_hypoplasia
+    next: t_M26_73
+  - text: Alveolar mandibular hypoplasia
+    code: alveolar_mandibular_hypoplasia
+    next: t_M26_74
+  - text: Other specified alveolar anomalies
+    code: other_specified_alveolar_anoma
+    next: t_M26_79
+- id: q_M26_8
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Anterior soft tissue impingement
+    code: anterior_soft_tissue_impingeme
+    next: t_M26_81
+  - text: Posterior soft tissue impingement
+    code: posterior_soft_tissue_impingem
+    next: t_M26_82
+  - text: Other dentofacial anomalies
+    code: other_dentofacial_anomalies
+    next: t_M26_89
+- id: t_M26_00
+  type: terminal
+  code: M26.00
+  description: Unspecified anomaly of jaw size
+- id: t_M26_01
+  type: terminal
+  code: M26.01
+  description: Maxillary hyperplasia
+- id: t_M26_02
+  type: terminal
+  code: M26.02
+  description: Maxillary hypoplasia
+- id: t_M26_03
+  type: terminal
+  code: M26.03
+  description: Mandibular hyperplasia
+- id: t_M26_04
+  type: terminal
+  code: M26.04
+  description: Mandibular hypoplasia
+- id: t_M26_05
+  type: terminal
+  code: M26.05
+  description: Macrogenia
+- id: t_M26_06
+  type: terminal
+  code: M26.06
+  description: Microgenia
+- id: t_M26_07
+  type: terminal
+  code: M26.07
+  description: Excessive tuberosity of jaw
+- id: t_M26_09
+  type: terminal
+  code: M26.09
+  description: Other specified anomalies of jaw size
+- id: t_M26_10
+  type: terminal
+  code: M26.10
+  description: Unspecified anomaly of jaw-cranial base relationship
+- id: t_M26_11
+  type: terminal
+  code: M26.11
+  description: Maxillary asymmetry
+- id: t_M26_12
+  type: terminal
+  code: M26.12
+  description: Other jaw asymmetry
+- id: t_M26_19
+  type: terminal
+  code: M26.19
+  description: Other specified anomalies of jaw-cranial base relationship
+- id: t_M26_20
+  type: terminal
+  code: M26.20
+  description: Unspecified anomaly of dental arch relationship
+- id: t_M26_211
+  type: terminal
+  code: M26.211
+  description: Malocclusion, Angle's class I
+- id: t_M26_212
+  type: terminal
+  code: M26.212
+  description: Malocclusion, Angle's class II
+- id: t_M26_213
+  type: terminal
+  code: M26.213
+  description: Malocclusion, Angle's class III
+- id: t_M26_219
+  type: terminal
+  code: M26.219
+  description: Malocclusion, Angle's class, unspecified
+- id: t_M26_220
+  type: terminal
+  code: M26.220
+  description: Open anterior occlusal relationship
+- id: t_M26_221
+  type: terminal
+  code: M26.221
+  description: Open posterior occlusal relationship
+- id: t_M26_23
+  type: terminal
+  code: M26.23
+  description: Excessive horizontal overlap
+- id: t_M26_24
+  type: terminal
+  code: M26.24
+  description: Reverse articulation
+- id: t_M26_25
+  type: terminal
+  code: M26.25
+  description: Anomalies of interarch distance
+- id: t_M26_29
+  type: terminal
+  code: M26.29
+  description: Other anomalies of dental arch relationship
+- id: t_M26_30
+  type: terminal
+  code: M26.30
+  description: Unspecified anomaly of tooth position of fully erupted tooth or teeth
+- id: t_M26_31
+  type: terminal
+  code: M26.31
+  description: Crowding of fully erupted teeth
+- id: t_M26_32
+  type: terminal
+  code: M26.32
+  description: Excessive spacing of fully erupted teeth
+- id: t_M26_33
+  type: terminal
+  code: M26.33
+  description: Horizontal displacement of fully erupted tooth or teeth
+- id: t_M26_34
+  type: terminal
+  code: M26.34
+  description: Vertical displacement of fully erupted tooth or teeth
+- id: t_M26_35
+  type: terminal
+  code: M26.35
+  description: Rotation of fully erupted tooth or teeth
+- id: t_M26_36
+  type: terminal
+  code: M26.36
+  description: Insufficient interocclusal distance of fully erupted teeth (ridge)
+- id: t_M26_37
+  type: terminal
+  code: M26.37
+  description: Excessive interocclusal distance of fully erupted teeth
+- id: t_M26_39
+  type: terminal
+  code: M26.39
+  description: Other anomalies of tooth position of fully erupted tooth or teeth
+- id: t_M26_4
+  type: terminal
+  code: M26.4
+  description: Malocclusion, unspecified
+- id: t_M26_50
+  type: terminal
+  code: M26.50
+  description: Dentofacial functional abnormalities, unspecified
+- id: t_M26_51
+  type: terminal
+  code: M26.51
+  description: Abnormal jaw closure
+- id: t_M26_52
+  type: terminal
+  code: M26.52
+  description: Limited mandibular range of motion
+- id: t_M26_53
+  type: terminal
+  code: M26.53
+  description: Deviation in opening and closing of the mandible
+- id: t_M26_54
+  type: terminal
+  code: M26.54
+  description: Insufficient anterior guidance
+- id: t_M26_55
+  type: terminal
+  code: M26.55
+  description: Centric occlusion maximum intercuspation discrepancy
+- id: t_M26_56
+  type: terminal
+  code: M26.56
+  description: Non-working side interference
+- id: t_M26_57
+  type: terminal
+  code: M26.57
+  description: Lack of posterior occlusal support
+- id: t_M26_59
+  type: terminal
+  code: M26.59
+  description: Other dentofacial functional abnormalities
+- id: t_M26_601
+  type: terminal
+  code: M26.601
+  description: Right temporomandibular joint disorder, unspecified
+- id: t_M26_602
+  type: terminal
+  code: M26.602
+  description: Left temporomandibular joint disorder, unspecified
+- id: t_M26_603
+  type: terminal
+  code: M26.603
+  description: Bilateral temporomandibular joint disorder, unspecified
+- id: t_M26_609
+  type: terminal
+  code: M26.609
+  description: Unspecified temporomandibular joint disorder, unspecified side
+- id: t_M26_611
+  type: terminal
+  code: M26.611
+  description: Adhesions and ankylosis of right temporomandibular joint
+- id: t_M26_612
+  type: terminal
+  code: M26.612
+  description: Adhesions and ankylosis of left temporomandibular joint
+- id: t_M26_613
+  type: terminal
+  code: M26.613
+  description: Adhesions and ankylosis of bilateral temporomandibular joint
+- id: t_M26_619
+  type: terminal
+  code: M26.619
+  description: Adhesions and ankylosis of temporomandibular joint, unspecified side
+- id: t_M26_621
+  type: terminal
+  code: M26.621
+  description: Arthralgia of right temporomandibular joint
+- id: t_M26_622
+  type: terminal
+  code: M26.622
+  description: Arthralgia of left temporomandibular joint
+- id: t_M26_623
+  type: terminal
+  code: M26.623
+  description: Arthralgia of bilateral temporomandibular joint
+- id: t_M26_629
+  type: terminal
+  code: M26.629
+  description: Arthralgia of temporomandibular joint, unspecified side
+- id: t_M26_631
+  type: terminal
+  code: M26.631
+  description: Articular disc disorder of right temporomandibular joint
+- id: t_M26_632
+  type: terminal
+  code: M26.632
+  description: Articular disc disorder of left temporomandibular joint
+- id: t_M26_633
+  type: terminal
+  code: M26.633
+  description: Articular disc disorder of bilateral temporomandibular joint
+- id: t_M26_639
+  type: terminal
+  code: M26.639
+  description: Articular disc disorder of temporomandibular joint, unspecified side
+- id: t_M26_641
+  type: terminal
+  code: M26.641
+  description: Arthritis of right temporomandibular joint
+- id: t_M26_642
+  type: terminal
+  code: M26.642
+  description: Arthritis of left temporomandibular joint
+- id: t_M26_643
+  type: terminal
+  code: M26.643
+  description: Arthritis of bilateral temporomandibular joint
+- id: t_M26_649
+  type: terminal
+  code: M26.649
+  description: Arthritis of unspecified temporomandibular joint
+- id: t_M26_651
+  type: terminal
+  code: M26.651
+  description: Arthropathy of right temporomandibular joint
+- id: t_M26_652
+  type: terminal
+  code: M26.652
+  description: Arthropathy of left temporomandibular joint
+- id: t_M26_653
+  type: terminal
+  code: M26.653
+  description: Arthropathy of bilateral temporomandibular joint
+- id: t_M26_659
+  type: terminal
+  code: M26.659
+  description: Arthropathy of unspecified temporomandibular joint
+- id: t_M26_69
+  type: terminal
+  code: M26.69
+  description: Other specified disorders of temporomandibular joint
+- id: t_M26_70
+  type: terminal
+  code: M26.70
+  description: Unspecified alveolar anomaly
+- id: t_M26_71
+  type: terminal
+  code: M26.71
+  description: Alveolar maxillary hyperplasia
+- id: t_M26_72
+  type: terminal
+  code: M26.72
+  description: Alveolar mandibular hyperplasia
+- id: t_M26_73
+  type: terminal
+  code: M26.73
+  description: Alveolar maxillary hypoplasia
+- id: t_M26_74
+  type: terminal
+  code: M26.74
+  description: Alveolar mandibular hypoplasia
+- id: t_M26_79
+  type: terminal
+  code: M26.79
+  description: Other specified alveolar anomalies
+- id: t_M26_81
+  type: terminal
+  code: M26.81
+  description: Anterior soft tissue impingement
+- id: t_M26_82
+  type: terminal
+  code: M26.82
+  description: Posterior soft tissue impingement
+- id: t_M26_89
+  type: terminal
+  code: M26.89
+  description: Other dentofacial anomalies
+- id: t_M26_9
+  type: terminal
+  code: M26.9
+  description: Dentofacial anomaly, unspecified

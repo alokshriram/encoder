@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A08
+  title: Viral and other specified intestinal infections
+  description: Guided coding for viral and other specified intestinal infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A08
+nodes:
+- id: q_A08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rotaviral enteritis
+    code: rotaviral_enteritis
+    next: t_A08_0
+  - text: Acute gastroenteropathy due to Norwalk agent and other small round viruses
+    code: acute_gastroenteropathy_due_to
+    next: q_A08_1
+  - text: Adenoviral enteritis
+    code: adenoviral_enteritis
+    next: t_A08_2
+  - text: Other viral enteritis
+    code: other_viral_enteritis
+    next: q_A08_3
+  - text: intestinal infection, unspecified
+    code: intestinal_infection_unspecifi
+    next: t_A08_4
+  - text: Other specified intestinal infections
+    code: other_specified_intestinal_inf
+    next: t_A08_8
+- id: q_A08_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute gastroenteropathy due to Norwalk agent
+    code: acute_gastroenteropathy_due_to
+    next: t_A08_11
+  - text: other small round viruses
+    code: other_small_round_viruses
+    next: t_A08_19
+- id: q_A08_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Calicivirus enteritis
+    code: calicivirus_enteritis
+    next: t_A08_31
+  - text: Astrovirus enteritis
+    code: astrovirus_enteritis
+    next: t_A08_32
+  - text: Other viral enteritis
+    code: other_viral_enteritis
+    next: t_A08_39
+- id: t_A08_0
+  type: terminal
+  code: A08.0
+  description: Rotaviral enteritis
+- id: t_A08_11
+  type: terminal
+  code: A08.11
+  description: Acute gastroenteropathy due to Norwalk agent
+- id: t_A08_19
+  type: terminal
+  code: A08.19
+  description: Acute gastroenteropathy due to other small round viruses
+- id: t_A08_2
+  type: terminal
+  code: A08.2
+  description: Adenoviral enteritis
+- id: t_A08_31
+  type: terminal
+  code: A08.31
+  description: Calicivirus enteritis
+- id: t_A08_32
+  type: terminal
+  code: A08.32
+  description: Astrovirus enteritis
+- id: t_A08_39
+  type: terminal
+  code: A08.39
+  description: Other viral enteritis
+- id: t_A08_4
+  type: terminal
+  code: A08.4
+  description: Viral intestinal infection, unspecified
+- id: t_A08_8
+  type: terminal
+  code: A08.8
+  description: Other specified intestinal infections

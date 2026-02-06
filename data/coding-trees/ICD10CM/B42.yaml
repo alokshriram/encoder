@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B42
+  title: Sporotrichosis
+  description: Guided coding for sporotrichosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B42
+nodes:
+- id: q_B42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pulmonary sporotrichosis
+    code: pulmonary_sporotrichosis
+    next: t_B42_0
+  - text: Lymphocutaneous sporotrichosis
+    code: lymphocutaneous_sporotrichosis
+    next: t_B42_1
+  - text: Disseminated sporotrichosis
+    code: disseminated_sporotrichosis
+    next: t_B42_7
+  - text: Other forms of sporotrichosis
+    code: other_forms_of_sporotrichosis
+    next: q_B42_8
+  - text: unspecified
+    code: unspecified
+    next: t_B42_9
+- id: q_B42_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebral sporotrichosis
+    code: cerebral_sporotrichosis
+    next: t_B42_81
+  - text: Sporotrichosis arthritis
+    code: sporotrichosis_arthritis
+    next: t_B42_82
+  - text: Other forms of sporotrichosis
+    code: other_forms_of_sporotrichosis
+    next: t_B42_89
+- id: t_B42_0
+  type: terminal
+  code: B42.0
+  description: Pulmonary sporotrichosis
+- id: t_B42_1
+  type: terminal
+  code: B42.1
+  description: Lymphocutaneous sporotrichosis
+- id: t_B42_7
+  type: terminal
+  code: B42.7
+  description: Disseminated sporotrichosis
+- id: t_B42_81
+  type: terminal
+  code: B42.81
+  description: Cerebral sporotrichosis
+- id: t_B42_82
+  type: terminal
+  code: B42.82
+  description: Sporotrichosis arthritis
+- id: t_B42_89
+  type: terminal
+  code: B42.89
+  description: Other forms of sporotrichosis
+- id: t_B42_9
+  type: terminal
+  code: B42.9
+  description: Sporotrichosis, unspecified

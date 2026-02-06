@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C48
+  title: Malignant neoplasm of retroperitoneum and peritoneum
+  description: Guided coding for malignant neoplasm of retroperitoneum and peritoneum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C48
+nodes:
+- id: q_C48
+  type: question
+  question: 'Select the specific type of malignant neoplasm of retroperitoneum and peritoneum:'
+  answers:
+  - text: Malignant neoplasm of retroperitoneum
+    code: malignant_neoplasm_of_retroper
+    next: t_C48_0
+  - text: specified parts of peritoneum
+    code: specified_parts_of_peritoneum
+    next: t_C48_1
+  - text: peritoneum, unspecified
+    code: peritoneum_unspecified
+    next: t_C48_2
+  - text: overlapping sites of retroperitoneum and peritoneum
+    code: overlapping_sites_of_retroperi
+    next: t_C48_8
+- id: t_C48_0
+  type: terminal
+  code: C48.0
+  description: Malignant neoplasm of retroperitoneum
+- id: t_C48_1
+  type: terminal
+  code: C48.1
+  description: Malignant neoplasm of specified parts of peritoneum
+- id: t_C48_2
+  type: terminal
+  code: C48.2
+  description: Malignant neoplasm of peritoneum, unspecified
+- id: t_C48_8
+  type: terminal
+  code: C48.8
+  description: Malignant neoplasm of overlapping sites of retroperitoneum and peritoneum

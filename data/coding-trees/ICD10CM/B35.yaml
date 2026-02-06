@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B35
+  title: Dermatophytosis
+  description: Guided coding for dermatophytosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B35
+nodes:
+- id: q_B35
+  type: question
+  question: 'Select the specific type of dermatophytosis:'
+  answers:
+  - text: Tinea barbae and tinea capitis
+    code: tinea_barbae_and_tinea_capitis
+    next: t_B35_0
+  - text: Tinea unguium
+    code: tinea_unguium
+    next: t_B35_1
+  - text: Tinea manuum
+    code: tinea_manuum
+    next: t_B35_2
+  - text: Tinea pedis
+    code: tinea_pedis
+    next: t_B35_3
+  - text: Tinea corporis
+    code: tinea_corporis
+    next: t_B35_4
+  - text: Tinea imbricata
+    code: tinea_imbricata
+    next: t_B35_5
+  - text: Tinea cruris
+    code: tinea_cruris
+    next: t_B35_6
+  - text: Other dermatophytoses
+    code: other_dermatophytoses
+    next: t_B35_8
+  - text: unspecified
+    code: unspecified
+    next: t_B35_9
+- id: t_B35_0
+  type: terminal
+  code: B35.0
+  description: Tinea barbae and tinea capitis
+- id: t_B35_1
+  type: terminal
+  code: B35.1
+  description: Tinea unguium
+- id: t_B35_2
+  type: terminal
+  code: B35.2
+  description: Tinea manuum
+- id: t_B35_3
+  type: terminal
+  code: B35.3
+  description: Tinea pedis
+- id: t_B35_4
+  type: terminal
+  code: B35.4
+  description: Tinea corporis
+- id: t_B35_5
+  type: terminal
+  code: B35.5
+  description: Tinea imbricata
+- id: t_B35_6
+  type: terminal
+  code: B35.6
+  description: Tinea cruris
+- id: t_B35_8
+  type: terminal
+  code: B35.8
+  description: Other dermatophytoses
+- id: t_B35_9
+  type: terminal
+  code: B35.9
+  description: Dermatophytosis, unspecified

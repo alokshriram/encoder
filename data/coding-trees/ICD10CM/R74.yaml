@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R74
+  title: Abnormal serum enzyme levels
+  description: Guided coding for abnormal serum enzyme levels
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R74
+nodes:
+- id: q_R74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [LDH]
+    code: nonspecific_elevation_of_level
+    next: q_R74_0
+  - text: levels of other serum enzymes
+    code: levels_of_other_serum_enzymes
+    next: t_R74_8
+  - text: level, unspecified
+    code: level_unspecified
+    next: t_R74_9
+- id: q_R74_0
+  type: question
+  question: 'Select the specific type of nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [ldh]:'
+  answers:
+  - text: Elevation of levels of liver transaminase levels
+    code: elevation_of_levels_of_liver_t
+    next: t_R74_01
+  - text: Elevation of levels of lactic acid dehydrogenase [LDH]
+    code: elevation_of_levels_of_lactic_
+    next: t_R74_02
+- id: t_R74_01
+  type: terminal
+  code: R74.01
+  description: Elevation of levels of liver transaminase levels
+- id: t_R74_02
+  type: terminal
+  code: R74.02
+  description: Elevation of levels of lactic acid dehydrogenase [LDH]
+- id: t_R74_8
+  type: terminal
+  code: R74.8
+  description: Abnormal levels of other serum enzymes
+- id: t_R74_9
+  type: terminal
+  code: R74.9
+  description: Abnormal serum enzyme level, unspecified

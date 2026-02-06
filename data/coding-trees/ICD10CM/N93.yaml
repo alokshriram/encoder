@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N93
+  title: Other abnormal uterine and vaginal bleeding
+  description: Guided coding for other abnormal uterine and vaginal bleeding
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N93
+nodes:
+- id: q_N93
+  type: question
+  question: 'Select the specific type of other abnormal uterine and vaginal bleeding:'
+  answers:
+  - text: Postcoital and contact bleeding
+    code: postcoital_and_contact_bleedin
+    next: t_N93_0
+  - text: Pre-pubertal vaginal bleeding
+    code: pre_pubertal_vaginal_bleeding
+    next: t_N93_1
+  - text: specified abnormal uterine and vaginal bleeding
+    code: specified_abnormal_uterine_and
+    next: t_N93_8
+  - text: Abnormal uterine and vaginal bleeding, unspecified
+    code: abnormal_uterine_and_vaginal_b
+    next: t_N93_9
+- id: t_N93_0
+  type: terminal
+  code: N93.0
+  description: Postcoital and contact bleeding
+- id: t_N93_1
+  type: terminal
+  code: N93.1
+  description: Pre-pubertal vaginal bleeding
+- id: t_N93_8
+  type: terminal
+  code: N93.8
+  description: Other specified abnormal uterine and vaginal bleeding
+- id: t_N93_9
+  type: terminal
+  code: N93.9
+  description: Abnormal uterine and vaginal bleeding, unspecified

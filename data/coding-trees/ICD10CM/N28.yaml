@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N28
+  title: Other disorders of kidney and ureter, not elsewhere classified
+  description: Guided coding for other disorders of kidney and ureter, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N28
+nodes:
+- id: q_N28
+  type: question
+  question: 'Select the specific type of other disorders of kidney and ureter, not elsewhere classified:'
+  answers:
+  - text: Ischemia and infarction of kidney
+    code: ischemia_and_infarction_of_kid
+    next: t_N28_0
+  - text: Cyst of kidney, acquired
+    code: cyst_of_kidney_acquired
+    next: t_N28_1
+  - text: specified disorders of kidney and ureter
+    code: specified_disorders_of_kidney_
+    next: q_N28_8
+  - text: Disorder of kidney and ureter, unspecified
+    code: disorder_of_kidney_and_ureter_
+    next: t_N28_9
+- id: q_N28_8
+  type: question
+  question: 'Select the specific type of other specified disorders of kidney and ureter:'
+  answers:
+  - text: Hypertrophy of kidney
+    code: hypertrophy_of_kidney
+    next: t_N28_81
+  - text: Megaloureter
+    code: megaloureter
+    next: t_N28_82
+  - text: Nephroptosis
+    code: nephroptosis
+    next: t_N28_83
+  - text: Pyelitis cystica
+    code: pyelitis_cystica
+    next: t_N28_84
+  - text: Pyeloureteritis cystica
+    code: pyeloureteritis_cystica
+    next: t_N28_85
+  - text: Ureteritis cystica
+    code: ureteritis_cystica
+    next: t_N28_86
+  - text: Other specified disorders of kidney and ureter
+    code: other_specified_disorders_of_k
+    next: t_N28_89
+- id: t_N28_0
+  type: terminal
+  code: N28.0
+  description: Ischemia and infarction of kidney
+- id: t_N28_1
+  type: terminal
+  code: N28.1
+  description: Cyst of kidney, acquired
+- id: t_N28_81
+  type: terminal
+  code: N28.81
+  description: Hypertrophy of kidney
+- id: t_N28_82
+  type: terminal
+  code: N28.82
+  description: Megaloureter
+- id: t_N28_83
+  type: terminal
+  code: N28.83
+  description: Nephroptosis
+- id: t_N28_84
+  type: terminal
+  code: N28.84
+  description: Pyelitis cystica
+- id: t_N28_85
+  type: terminal
+  code: N28.85
+  description: Pyeloureteritis cystica
+- id: t_N28_86
+  type: terminal
+  code: N28.86
+  description: Ureteritis cystica
+- id: t_N28_89
+  type: terminal
+  code: N28.89
+  description: Other specified disorders of kidney and ureter
+- id: t_N28_9
+  type: terminal
+  code: N28.9
+  description: Disorder of kidney and ureter, unspecified

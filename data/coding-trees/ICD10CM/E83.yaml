@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E83
+  title: Disorders of mineral metabolism
+  description: Guided coding for disorders of mineral metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E83
+nodes:
+- id: q_E83
+  type: question
+  question: 'Select the specific type of disorders of mineral metabolism:'
+  answers:
+  - text: copper metabolism
+    code: copper_metabolism
+    next: q_E83_0
+  - text: iron metabolism
+    code: iron_metabolism
+    next: q_E83_1
+  - text: zinc metabolism
+    code: zinc_metabolism
+    next: t_E83_2
+  - text: phosphorus metabolism and phosphatases
+    code: phosphorus_metabolism_and_phos
+    next: q_E83_3
+  - text: magnesium metabolism
+    code: magnesium_metabolism
+    next: q_E83_4
+  - text: calcium metabolism
+    code: calcium_metabolism
+    next: q_E83_5
+  - text: Other disorders of mineral metabolism
+    code: other_disorders_of_mineral_met
+    next: q_E83_8
+  - text: Disorder of mineral metabolism, unspecified
+    code: disorder_of_mineral_metabolism
+    next: t_E83_9
+- id: q_E83_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of copper metabolism, unspecified
+    code: disorder_of_copper_metabolism_
+    next: t_E83_00
+  - text: Wilson's disease
+    code: wilson_s_disease
+    next: t_E83_01
+  - text: Other disorders of copper metabolism
+    code: other_disorders_of_copper_meta
+    next: t_E83_09
+- id: q_E83_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hereditary hemochromatosis
+    code: hereditary_hemochromatosis
+    next: t_E83_110
+  - text: due to repeated red blood cell transfusions
+    code: due_to_repeated_red_blood_cell
+    next: t_E83_111
+  - text: Other hemochromatosis
+    code: other_hemochromatosis
+    next: t_E83_118
+  - text: unspecified
+    code: unspecified
+    next: t_E83_119
+- id: q_E83_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of iron metabolism, unspecified
+    code: disorder_of_iron_metabolism_un
+    next: t_E83_10
+  - text: Hemochromatosis
+    code: hemochromatosis
+    next: q_E83_11
+  - text: Other disorders of iron metabolism
+    code: other_disorders_of_iron_metabo
+    next: t_E83_19
+- id: q_E83_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of phosphorus metabolism, unspecified
+    code: disorder_of_phosphorus_metabol
+    next: t_E83_30
+  - text: Familial hypophosphatemia
+    code: familial_hypophosphatemia
+    next: t_E83_31
+  - text: Hereditary vitamin D-dependent rickets (type 1) (type 2)
+    code: hereditary_vitamin_d_dependent
+    next: t_E83_32
+  - text: Other disorders of phosphorus metabolism
+    code: other_disorders_of_phosphorus_
+    next: t_E83_39
+- id: q_E83_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E83_40
+  - text: Hypermagnesemia
+    code: hypermagnesemia
+    next: t_E83_41
+  - text: Hypomagnesemia
+    code: hypomagnesemia
+    next: t_E83_42
+  - text: Other disorders of magnesium metabolism
+    code: other_disorders_of_magnesium_m
+    next: t_E83_49
+- id: q_E83_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified disorder of calcium metabolism
+    code: unspecified_disorder_of_calciu
+    next: t_E83_50
+  - text: Hypocalcemia
+    code: hypocalcemia
+    next: t_E83_51
+  - text: Hypercalcemia
+    code: hypercalcemia
+    next: t_E83_52
+  - text: Other disorders of calcium metabolism
+    code: other_disorders_of_calcium_met
+    next: t_E83_59
+- id: q_E83_82
+  type: question
+  question: 'Select the specific type of disorders of pyrophosphate metabolism:'
+  answers:
+  - text: Generalized arterial calcification of infancy with unspecified genetic causality
+    code: generalized_arterial_calcifica
+    next: t_E83_820
+  - text: ENPP1 deficiency causing generalized arterial calcification of infancy
+    code: enpp1_deficiency_causing_gener
+    next: t_E83_821
+  - text: ENPP1 deficiency causing autosomal recessive hypophosphatemic rickets type 2
+    code: enpp1_deficiency_causing_autos
+    next: t_E83_822
+  - text: ABCC6 deficiency causing generalized arterial calcification of infancy
+    code: abcc6_deficiency_causing_gener
+    next: t_E83_823
+  - text: ABCC6 deficiency causing pseudoxanthoma elasticum
+    code: abcc6_deficiency_causing_pseud
+    next: t_E83_824
+  - text: CD73 deficiency causing arterial calcification
+    code: cd73_deficiency_causing_arteri
+    next: t_E83_825
+- id: q_E83_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hungry bone syndrome
+    code: hungry_bone_syndrome
+    next: t_E83_81
+  - text: Disorders of pyrophosphate metabolism
+    code: disorders_of_pyrophosphate_met
+    next: q_E83_82
+  - text: Other disorders of mineral metabolism
+    code: other_disorders_of_mineral_met
+    next: t_E83_89
+- id: t_E83_00
+  type: terminal
+  code: E83.00
+  description: Disorder of copper metabolism, unspecified
+- id: t_E83_01
+  type: terminal
+  code: E83.01
+  description: Wilson's disease
+- id: t_E83_09
+  type: terminal
+  code: E83.09
+  description: Other disorders of copper metabolism
+- id: t_E83_10
+  type: terminal
+  code: E83.10
+  description: Disorder of iron metabolism, unspecified
+- id: t_E83_110
+  type: terminal
+  code: E83.110
+  description: Hereditary hemochromatosis
+- id: t_E83_111
+  type: terminal
+  code: E83.111
+  description: Hemochromatosis due to repeated red blood cell transfusions
+- id: t_E83_118
+  type: terminal
+  code: E83.118
+  description: Other hemochromatosis
+- id: t_E83_119
+  type: terminal
+  code: E83.119
+  description: Hemochromatosis, unspecified
+- id: t_E83_19
+  type: terminal
+  code: E83.19
+  description: Other disorders of iron metabolism
+- id: t_E83_2
+  type: terminal
+  code: E83.2
+  description: Disorders of zinc metabolism
+- id: t_E83_30
+  type: terminal
+  code: E83.30
+  description: Disorder of phosphorus metabolism, unspecified
+- id: t_E83_31
+  type: terminal
+  code: E83.31
+  description: Familial hypophosphatemia
+- id: t_E83_32
+  type: terminal
+  code: E83.32
+  description: Hereditary vitamin D-dependent rickets (type 1) (type 2)
+- id: t_E83_39
+  type: terminal
+  code: E83.39
+  description: Other disorders of phosphorus metabolism
+- id: t_E83_40
+  type: terminal
+  code: E83.40
+  description: Disorders of magnesium metabolism, unspecified
+- id: t_E83_41
+  type: terminal
+  code: E83.41
+  description: Hypermagnesemia
+- id: t_E83_42
+  type: terminal
+  code: E83.42
+  description: Hypomagnesemia
+- id: t_E83_49
+  type: terminal
+  code: E83.49
+  description: Other disorders of magnesium metabolism
+- id: t_E83_50
+  type: terminal
+  code: E83.50
+  description: Unspecified disorder of calcium metabolism
+- id: t_E83_51
+  type: terminal
+  code: E83.51
+  description: Hypocalcemia
+- id: t_E83_52
+  type: terminal
+  code: E83.52
+  description: Hypercalcemia
+- id: t_E83_59
+  type: terminal
+  code: E83.59
+  description: Other disorders of calcium metabolism
+- id: t_E83_81
+  type: terminal
+  code: E83.81
+  description: Hungry bone syndrome
+- id: t_E83_820
+  type: terminal
+  code: E83.820
+  description: Generalized arterial calcification of infancy with unspecified genetic causality
+- id: t_E83_821
+  type: terminal
+  code: E83.821
+  description: ENPP1 deficiency causing generalized arterial calcification of infancy
+- id: t_E83_822
+  type: terminal
+  code: E83.822
+  description: ENPP1 deficiency causing autosomal recessive hypophosphatemic rickets type 2
+- id: t_E83_823
+  type: terminal
+  code: E83.823
+  description: ABCC6 deficiency causing generalized arterial calcification of infancy
+- id: t_E83_824
+  type: terminal
+  code: E83.824
+  description: ABCC6 deficiency causing pseudoxanthoma elasticum
+- id: t_E83_825
+  type: terminal
+  code: E83.825
+  description: CD73 deficiency causing arterial calcification
+- id: t_E83_89
+  type: terminal
+  code: E83.89
+  description: Other disorders of mineral metabolism
+- id: t_E83_9
+  type: terminal
+  code: E83.9
+  description: Disorder of mineral metabolism, unspecified

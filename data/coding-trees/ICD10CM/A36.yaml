@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A36
+  title: Diphtheria
+  description: Guided coding for diphtheria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A36
+nodes:
+- id: q_A36
+  type: question
+  question: 'Select the specific type of diphtheria:'
+  answers:
+  - text: Pharyngeal diphtheria
+    code: pharyngeal_diphtheria
+    next: t_A36_0
+  - text: Nasopharyngeal diphtheria
+    code: nasopharyngeal_diphtheria
+    next: t_A36_1
+  - text: Laryngeal diphtheria
+    code: laryngeal_diphtheria
+    next: t_A36_2
+  - text: Cutaneous diphtheria
+    code: cutaneous_diphtheria
+    next: t_A36_3
+  - text: Other diphtheria
+    code: other_diphtheria
+    next: q_A36_8
+  - text: unspecified
+    code: unspecified
+    next: t_A36_9
+- id: q_A36_8
+  type: question
+  question: 'Select the specific type of other diphtheria:'
+  answers:
+  - text: Diphtheritic cardiomyopathy
+    code: diphtheritic_cardiomyopathy
+    next: t_A36_81
+  - text: Diphtheritic radiculomyelitis
+    code: diphtheritic_radiculomyelitis
+    next: t_A36_82
+  - text: Diphtheritic polyneuritis
+    code: diphtheritic_polyneuritis
+    next: t_A36_83
+  - text: Diphtheritic tubulo-interstitial nephropathy
+    code: diphtheritic_tubulo_interstiti
+    next: t_A36_84
+  - text: Diphtheritic cystitis
+    code: diphtheritic_cystitis
+    next: t_A36_85
+  - text: Diphtheritic conjunctivitis
+    code: diphtheritic_conjunctivitis
+    next: t_A36_86
+  - text: diphtheritic complications
+    code: diphtheritic_complications
+    next: t_A36_89
+- id: t_A36_0
+  type: terminal
+  code: A36.0
+  description: Pharyngeal diphtheria
+- id: t_A36_1
+  type: terminal
+  code: A36.1
+  description: Nasopharyngeal diphtheria
+- id: t_A36_2
+  type: terminal
+  code: A36.2
+  description: Laryngeal diphtheria
+- id: t_A36_3
+  type: terminal
+  code: A36.3
+  description: Cutaneous diphtheria
+- id: t_A36_81
+  type: terminal
+  code: A36.81
+  description: Diphtheritic cardiomyopathy
+- id: t_A36_82
+  type: terminal
+  code: A36.82
+  description: Diphtheritic radiculomyelitis
+- id: t_A36_83
+  type: terminal
+  code: A36.83
+  description: Diphtheritic polyneuritis
+- id: t_A36_84
+  type: terminal
+  code: A36.84
+  description: Diphtheritic tubulo-interstitial nephropathy
+- id: t_A36_85
+  type: terminal
+  code: A36.85
+  description: Diphtheritic cystitis
+- id: t_A36_86
+  type: terminal
+  code: A36.86
+  description: Diphtheritic conjunctivitis
+- id: t_A36_89
+  type: terminal
+  code: A36.89
+  description: Other diphtheritic complications
+- id: t_A36_9
+  type: terminal
+  code: A36.9
+  description: Diphtheria, unspecified

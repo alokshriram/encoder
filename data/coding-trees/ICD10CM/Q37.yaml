@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q37
+  title: Cleft palate with cleft lip
+  description: Guided coding for cleft palate with cleft lip
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q37
+nodes:
+- id: q_Q37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: hard palate with bilateral cleft lip
+    code: hard_palate_with_bilateral_cle
+    next: t_Q37_0
+  - text: hard palate with unilateral cleft lip
+    code: hard_palate_with_unilateral_cl
+    next: t_Q37_1
+  - text: soft palate with bilateral cleft lip
+    code: soft_palate_with_bilateral_cle
+    next: t_Q37_2
+  - text: soft palate with unilateral cleft lip
+    code: soft_palate_with_unilateral_cl
+    next: t_Q37_3
+  - text: hard and soft palate with bilateral cleft lip
+    code: hard_and_soft_palate_with_bila
+    next: t_Q37_4
+  - text: hard and soft palate with unilateral cleft lip
+    code: hard_and_soft_palate_with_unil
+    next: t_Q37_5
+  - text: Unspecified cleft palate with bilateral cleft lip
+    code: unspecified_cleft_palate_with_
+    next: t_Q37_8
+  - text: Unspecified cleft palate with unilateral cleft lip
+    code: unspecified_cleft_palate_with__2
+    next: t_Q37_9
+- id: t_Q37_0
+  type: terminal
+  code: Q37.0
+  description: Cleft hard palate with bilateral cleft lip
+- id: t_Q37_1
+  type: terminal
+  code: Q37.1
+  description: Cleft hard palate with unilateral cleft lip
+- id: t_Q37_2
+  type: terminal
+  code: Q37.2
+  description: Cleft soft palate with bilateral cleft lip
+- id: t_Q37_3
+  type: terminal
+  code: Q37.3
+  description: Cleft soft palate with unilateral cleft lip
+- id: t_Q37_4
+  type: terminal
+  code: Q37.4
+  description: Cleft hard and soft palate with bilateral cleft lip
+- id: t_Q37_5
+  type: terminal
+  code: Q37.5
+  description: Cleft hard and soft palate with unilateral cleft lip
+- id: t_Q37_8
+  type: terminal
+  code: Q37.8
+  description: Unspecified cleft palate with bilateral cleft lip
+- id: t_Q37_9
+  type: terminal
+  code: Q37.9
+  description: Unspecified cleft palate with unilateral cleft lip

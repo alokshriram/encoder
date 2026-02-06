@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X82
+  title: Intentional self-harm by crashing of motor vehicle
+  description: Guided coding for intentional self-harm by crashing of motor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X82
+nodes:
+- id: q_X82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: collision of motor vehicle with other motor vehicle
+    code: collision_of_motor_vehicle_wit
+    next: q_X82_0
+  - text: collision of motor vehicle with train
+    code: collision_of_motor_vehicle_wit_2
+    next: q_X82_1
+  - text: collision of motor vehicle with tree
+    code: collision_of_motor_vehicle_wit_3
+    next: q_X82_2
+  - text: Other intentional self-harm by crashing of motor vehicle
+    code: other_intentional_self_harm_by
+    next: q_X82_8
+- id: q_X82_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X82_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X82_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X82_0XXS
+- id: q_X82_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X82_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X82_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X82_1XXS
+- id: q_X82_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X82_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X82_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X82_2XXS
+- id: q_X82_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X82_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X82_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X82_8XXS
+- id: t_X82_0XXA
+  type: terminal
+  code: X82.0XXA
+  description: Intentional collision of motor vehicle with other motor vehicle, initial encounter
+- id: t_X82_0XXD
+  type: terminal
+  code: X82.0XXD
+  description: Intentional collision of motor vehicle with other motor vehicle, subsequent encounter
+- id: t_X82_0XXS
+  type: terminal
+  code: X82.0XXS
+  description: Intentional collision of motor vehicle with other motor vehicle, sequela
+- id: t_X82_1XXA
+  type: terminal
+  code: X82.1XXA
+  description: Intentional collision of motor vehicle with train, initial encounter
+- id: t_X82_1XXD
+  type: terminal
+  code: X82.1XXD
+  description: Intentional collision of motor vehicle with train, subsequent encounter
+- id: t_X82_1XXS
+  type: terminal
+  code: X82.1XXS
+  description: Intentional collision of motor vehicle with train, sequela
+- id: t_X82_2XXA
+  type: terminal
+  code: X82.2XXA
+  description: Intentional collision of motor vehicle with tree, initial encounter
+- id: t_X82_2XXD
+  type: terminal
+  code: X82.2XXD
+  description: Intentional collision of motor vehicle with tree, subsequent encounter
+- id: t_X82_2XXS
+  type: terminal
+  code: X82.2XXS
+  description: Intentional collision of motor vehicle with tree, sequela
+- id: t_X82_8XXA
+  type: terminal
+  code: X82.8XXA
+  description: Other intentional self-harm by crashing of motor vehicle, initial encounter
+- id: t_X82_8XXD
+  type: terminal
+  code: X82.8XXD
+  description: Other intentional self-harm by crashing of motor vehicle, subsequent encounter
+- id: t_X82_8XXS
+  type: terminal
+  code: X82.8XXS
+  description: Other intentional self-harm by crashing of motor vehicle, sequela

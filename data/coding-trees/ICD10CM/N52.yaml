@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N52
+  title: Male erectile dysfunction
+  description: Guided coding for male erectile dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N52
+nodes:
+- id: q_N52
+  type: question
+  question: 'Select the specific type of male erectile dysfunction:'
+  answers:
+  - text: Vasculogenic erectile dysfunction
+    code: vasculogenic_erectile_dysfunct
+    next: q_N52_0
+  - text: Erectile dysfunction due to diseases classified elsewhere
+    code: erectile_dysfunction_due_to_di
+    next: t_N52_1
+  - text: Drug-induced erectile dysfunction
+    code: drug_induced_erectile_dysfunct
+    next: t_N52_2
+  - text: Postprocedural erectile dysfunction
+    code: postprocedural_erectile_dysfun
+    next: q_N52_3
+  - text: Other male erectile dysfunction
+    code: other_male_erectile_dysfunctio
+    next: t_N52_8
+  - text: unspecified
+    code: unspecified
+    next: t_N52_9
+- id: q_N52_0
+  type: question
+  question: 'Select the specific type of vasculogenic erectile dysfunction:'
+  answers:
+  - text: Erectile dysfunction due to arterial insufficiency
+    code: erectile_dysfunction_due_to_ar
+    next: t_N52_01
+  - text: Corporo-venous occlusive erectile dysfunction
+    code: corporo_venous_occlusive_erect
+    next: t_N52_02
+  - text: Combined arterial insufficiency and corporo-venous occlusive erectile dysfunction
+    code: combined_arterial_insufficienc
+    next: t_N52_03
+- id: q_N52_3
+  type: question
+  question: 'Select the specific type of postprocedural erectile dysfunction:'
+  answers:
+  - text: Erectile dysfunction following radical prostatectomy
+    code: erectile_dysfunction_following
+    next: t_N52_31
+  - text: Erectile dysfunction following radical cystectomy
+    code: erectile_dysfunction_following_2
+    next: t_N52_32
+  - text: Erectile dysfunction following urethral surgery
+    code: erectile_dysfunction_following_3
+    next: t_N52_33
+  - text: Erectile dysfunction following simple prostatectomy
+    code: erectile_dysfunction_following_4
+    next: t_N52_34
+  - text: Erectile dysfunction following radiation therapy
+    code: erectile_dysfunction_following_5
+    next: t_N52_35
+  - text: Erectile dysfunction following interstitial seed therapy
+    code: erectile_dysfunction_following_6
+    next: t_N52_36
+  - text: Erectile dysfunction following prostate ablative therapy
+    code: erectile_dysfunction_following_7
+    next: t_N52_37
+  - text: Other and unspecified postprocedural erectile dysfunction
+    code: other_and_unspecified_postproc
+    next: t_N52_39
+- id: t_N52_01
+  type: terminal
+  code: N52.01
+  description: Erectile dysfunction due to arterial insufficiency
+- id: t_N52_02
+  type: terminal
+  code: N52.02
+  description: Corporo-venous occlusive erectile dysfunction
+- id: t_N52_03
+  type: terminal
+  code: N52.03
+  description: Combined arterial insufficiency and corporo-venous occlusive erectile dysfunction
+- id: t_N52_1
+  type: terminal
+  code: N52.1
+  description: Erectile dysfunction due to diseases classified elsewhere
+- id: t_N52_2
+  type: terminal
+  code: N52.2
+  description: Drug-induced erectile dysfunction
+- id: t_N52_31
+  type: terminal
+  code: N52.31
+  description: Erectile dysfunction following radical prostatectomy
+- id: t_N52_32
+  type: terminal
+  code: N52.32
+  description: Erectile dysfunction following radical cystectomy
+- id: t_N52_33
+  type: terminal
+  code: N52.33
+  description: Erectile dysfunction following urethral surgery
+- id: t_N52_34
+  type: terminal
+  code: N52.34
+  description: Erectile dysfunction following simple prostatectomy
+- id: t_N52_35
+  type: terminal
+  code: N52.35
+  description: Erectile dysfunction following radiation therapy
+- id: t_N52_36
+  type: terminal
+  code: N52.36
+  description: Erectile dysfunction following interstitial seed therapy
+- id: t_N52_37
+  type: terminal
+  code: N52.37
+  description: Erectile dysfunction following prostate ablative therapy
+- id: t_N52_39
+  type: terminal
+  code: N52.39
+  description: Other and unspecified postprocedural erectile dysfunction
+- id: t_N52_8
+  type: terminal
+  code: N52.8
+  description: Other male erectile dysfunction
+- id: t_N52_9
+  type: terminal
+  code: N52.9
+  description: Male erectile dysfunction, unspecified

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W86
+  title: Exposure to other specified electric current
+  description: Guided coding for exposure to other specified electric current
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W86
+nodes:
+- id: q_W86
+  type: question
+  question: 'Select the specific type of exposure to other specified electric current:'
+  answers:
+  - text: domestic wiring and appliances
+    code: domestic_wiring_and_appliances
+    next: q_W86_0
+  - text: industrial wiring, appliances and electrical machinery
+    code: industrial_wiring_appliances_a
+    next: q_W86_1
+  - text: electric current
+    code: electric_current
+    next: q_W86_8
+- id: q_W86_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W86_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W86_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W86_0XXS
+- id: q_W86_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W86_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W86_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W86_1XXS
+- id: q_W86_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W86_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W86_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W86_8XXS
+- id: t_W86_0XXA
+  type: terminal
+  code: W86.0XXA
+  description: Exposure to domestic wiring and appliances, initial encounter
+- id: t_W86_0XXD
+  type: terminal
+  code: W86.0XXD
+  description: Exposure to domestic wiring and appliances, subsequent encounter
+- id: t_W86_0XXS
+  type: terminal
+  code: W86.0XXS
+  description: Exposure to domestic wiring and appliances, sequela
+- id: t_W86_1XXA
+  type: terminal
+  code: W86.1XXA
+  description: Exposure to industrial wiring, appliances and electrical machinery, initial encounter
+- id: t_W86_1XXD
+  type: terminal
+  code: W86.1XXD
+  description: Exposure to industrial wiring, appliances and electrical machinery, subsequent encounter
+- id: t_W86_1XXS
+  type: terminal
+  code: W86.1XXS
+  description: Exposure to industrial wiring, appliances and electrical machinery, sequela
+- id: t_W86_8XXA
+  type: terminal
+  code: W86.8XXA
+  description: Exposure to other electric current, initial encounter
+- id: t_W86_8XXD
+  type: terminal
+  code: W86.8XXD
+  description: Exposure to other electric current, subsequent encounter
+- id: t_W86_8XXS
+  type: terminal
+  code: W86.8XXS
+  description: Exposure to other electric current, sequela

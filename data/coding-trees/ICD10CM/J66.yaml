@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J66
+  title: Airway disease due to specific organic dust
+  description: Guided coding for airway disease due to specific organic dust
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J66
+nodes:
+- id: q_J66
+  type: question
+  question: 'Select the specific type of airway disease due to specific organic dust:'
+  answers:
+  - text: Byssinosis
+    code: byssinosis
+    next: t_J66_0
+  - text: Flax-dressers' disease
+    code: flax_dressers_disease
+    next: t_J66_1
+  - text: Cannabinosis
+    code: cannabinosis
+    next: t_J66_2
+  - text: other specific organic dusts
+    code: other_specific_organic_dusts
+    next: t_J66_8
+- id: t_J66_0
+  type: terminal
+  code: J66.0
+  description: Byssinosis
+- id: t_J66_1
+  type: terminal
+  code: J66.1
+  description: Flax-dressers' disease
+- id: t_J66_2
+  type: terminal
+  code: J66.2
+  description: Cannabinosis
+- id: t_J66_8
+  type: terminal
+  code: J66.8
+  description: Airway disease due to other specific organic dusts

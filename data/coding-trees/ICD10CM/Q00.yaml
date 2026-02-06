@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q00
+  title: Anencephaly and similar malformations
+  description: Guided coding for anencephaly and similar malformations
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q00
+nodes:
+- id: q_Q00
+  type: question
+  question: 'Select the specific type of anencephaly and similar malformations:'
+  answers:
+  - text: Anencephaly
+    code: anencephaly
+    next: t_Q00_0
+  - text: Craniorachischisis
+    code: craniorachischisis
+    next: t_Q00_1
+  - text: Iniencephaly
+    code: iniencephaly
+    next: t_Q00_2
+- id: t_Q00_0
+  type: terminal
+  code: Q00.0
+  description: Anencephaly
+- id: t_Q00_1
+  type: terminal
+  code: Q00.1
+  description: Craniorachischisis
+- id: t_Q00_2
+  type: terminal
+  code: Q00.2
+  description: Iniencephaly

@@ -1,0 +1,659 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H60
+  title: Otitis externa
+  description: Guided coding for otitis externa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H60
+nodes:
+- id: q_H60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abscess of external ear
+    code: abscess_of_external_ear
+    next: q_H60_0
+  - text: Cellulitis of external ear
+    code: cellulitis_of_external_ear
+    next: q_H60_1
+  - text: Malignant otitis externa
+    code: malignant_otitis_externa
+    next: q_H60_2
+  - text: Other infective otitis externa
+    code: other_infective_otitis_externa
+    next: q_H60_3
+  - text: Cholesteatoma of external ear
+    code: cholesteatoma_of_external_ear
+    next: q_H60_4
+  - text: Acute noninfective otitis externa
+    code: acute_noninfective_otitis_exte
+    next: q_H60_5
+  - text: Unspecified chronic otitis externa
+    code: unspecified_chronic_otitis_ext
+    next: q_H60_6
+  - text: Other otitis externa
+    code: other_otitis_externa
+    next: q_H60_8X
+  - text: Unspecified otitis externa
+    code: unspecified_otitis_externa
+    next: q_H60_9
+- id: q_H60_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_00
+  - text: right external ear
+    code: right_external_ear
+    next: t_H60_01
+  - text: left external ear
+    code: left_external_ear
+    next: t_H60_02
+  - text: bilateral
+    code: bilateral
+    next: t_H60_03
+- id: q_H60_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_10
+  - text: right external ear
+    code: right_external_ear
+    next: t_H60_11
+  - text: left external ear
+    code: left_external_ear
+    next: t_H60_12
+  - text: bilateral
+    code: bilateral
+    next: t_H60_13
+- id: q_H60_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_20
+  - text: right ear
+    code: right_ear
+    next: t_H60_21
+  - text: left ear
+    code: left_ear
+    next: t_H60_22
+  - text: bilateral
+    code: bilateral
+    next: t_H60_23
+- id: q_H60_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_311
+  - text: left ear
+    code: left_ear
+    next: t_H60_312
+  - text: bilateral
+    code: bilateral
+    next: t_H60_313
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_319
+- id: q_H60_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_321
+  - text: left ear
+    code: left_ear
+    next: t_H60_322
+  - text: bilateral
+    code: bilateral
+    next: t_H60_323
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_329
+- id: q_H60_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_331
+  - text: left ear
+    code: left_ear
+    next: t_H60_332
+  - text: bilateral
+    code: bilateral
+    next: t_H60_333
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_339
+- id: q_H60_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_391
+  - text: left ear
+    code: left_ear
+    next: t_H60_392
+  - text: bilateral
+    code: bilateral
+    next: t_H60_393
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_399
+- id: q_H60_3
+  type: question
+  question: 'Select the specific type of other infective otitis externa:'
+  answers:
+  - text: Diffuse otitis externa
+    code: diffuse_otitis_externa
+    next: q_H60_31
+  - text: Hemorrhagic otitis externa
+    code: hemorrhagic_otitis_externa
+    next: q_H60_32
+  - text: Swimmer's ear
+    code: swimmer_s_ear
+    next: q_H60_33
+  - text: Other infective otitis externa
+    code: other_infective_otitis_externa
+    next: q_H60_39
+- id: q_H60_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_40
+  - text: right external ear
+    code: right_external_ear
+    next: t_H60_41
+  - text: left external ear
+    code: left_external_ear
+    next: t_H60_42
+  - text: bilateral
+    code: bilateral
+    next: t_H60_43
+- id: q_H60_50
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_501
+  - text: left ear
+    code: left_ear
+    next: t_H60_502
+  - text: bilateral
+    code: bilateral
+    next: t_H60_503
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_509
+- id: q_H60_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_511
+  - text: left ear
+    code: left_ear
+    next: t_H60_512
+  - text: bilateral
+    code: bilateral
+    next: t_H60_513
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_519
+- id: q_H60_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_521
+  - text: left ear
+    code: left_ear
+    next: t_H60_522
+  - text: bilateral
+    code: bilateral
+    next: t_H60_523
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_529
+- id: q_H60_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_531
+  - text: left ear
+    code: left_ear
+    next: t_H60_532
+  - text: bilateral
+    code: bilateral
+    next: t_H60_533
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_539
+- id: q_H60_54
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_541
+  - text: left ear
+    code: left_ear
+    next: t_H60_542
+  - text: bilateral
+    code: bilateral
+    next: t_H60_543
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_549
+- id: q_H60_55
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_551
+  - text: left ear
+    code: left_ear
+    next: t_H60_552
+  - text: bilateral
+    code: bilateral
+    next: t_H60_553
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_559
+- id: q_H60_59
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_591
+  - text: left ear
+    code: left_ear
+    next: t_H60_592
+  - text: bilateral
+    code: bilateral
+    next: t_H60_593
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_599
+- id: q_H60_5
+  type: question
+  question: 'Select the specific type of acute noninfective otitis externa:'
+  answers:
+  - text: Unspecified acute noninfective otitis externa
+    code: unspecified_acute_noninfective
+    next: q_H60_50
+  - text: actinic otitis externa
+    code: actinic_otitis_externa
+    next: q_H60_51
+  - text: chemical otitis externa
+    code: chemical_otitis_externa
+    next: q_H60_52
+  - text: contact otitis externa
+    code: contact_otitis_externa
+    next: q_H60_53
+  - text: eczematoid otitis externa
+    code: eczematoid_otitis_externa
+    next: q_H60_54
+  - text: reactive otitis externa
+    code: reactive_otitis_externa
+    next: q_H60_55
+  - text: Other noninfective acute otitis externa
+    code: other_noninfective_acute_otiti
+    next: q_H60_59
+- id: q_H60_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_60
+  - text: right ear
+    code: right_ear
+    next: t_H60_61
+  - text: left ear
+    code: left_ear
+    next: t_H60_62
+  - text: bilateral
+    code: bilateral
+    next: t_H60_63
+- id: q_H60_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H60_8X1
+  - text: left ear
+    code: left_ear
+    next: t_H60_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H60_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_8X9
+- id: q_H60_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H60_90
+  - text: right ear
+    code: right_ear
+    next: t_H60_91
+  - text: left ear
+    code: left_ear
+    next: t_H60_92
+  - text: bilateral
+    code: bilateral
+    next: t_H60_93
+- id: t_H60_00
+  type: terminal
+  code: H60.00
+  description: Abscess of external ear, unspecified ear
+- id: t_H60_01
+  type: terminal
+  code: H60.01
+  description: Abscess of right external ear
+- id: t_H60_02
+  type: terminal
+  code: H60.02
+  description: Abscess of left external ear
+- id: t_H60_03
+  type: terminal
+  code: H60.03
+  description: Abscess of external ear, bilateral
+- id: t_H60_10
+  type: terminal
+  code: H60.10
+  description: Cellulitis of external ear, unspecified ear
+- id: t_H60_11
+  type: terminal
+  code: H60.11
+  description: Cellulitis of right external ear
+- id: t_H60_12
+  type: terminal
+  code: H60.12
+  description: Cellulitis of left external ear
+- id: t_H60_13
+  type: terminal
+  code: H60.13
+  description: Cellulitis of external ear, bilateral
+- id: t_H60_20
+  type: terminal
+  code: H60.20
+  description: Malignant otitis externa, unspecified ear
+- id: t_H60_21
+  type: terminal
+  code: H60.21
+  description: Malignant otitis externa, right ear
+- id: t_H60_22
+  type: terminal
+  code: H60.22
+  description: Malignant otitis externa, left ear
+- id: t_H60_23
+  type: terminal
+  code: H60.23
+  description: Malignant otitis externa, bilateral
+- id: t_H60_311
+  type: terminal
+  code: H60.311
+  description: Diffuse otitis externa, right ear
+- id: t_H60_312
+  type: terminal
+  code: H60.312
+  description: Diffuse otitis externa, left ear
+- id: t_H60_313
+  type: terminal
+  code: H60.313
+  description: Diffuse otitis externa, bilateral
+- id: t_H60_319
+  type: terminal
+  code: H60.319
+  description: Diffuse otitis externa, unspecified ear
+- id: t_H60_321
+  type: terminal
+  code: H60.321
+  description: Hemorrhagic otitis externa, right ear
+- id: t_H60_322
+  type: terminal
+  code: H60.322
+  description: Hemorrhagic otitis externa, left ear
+- id: t_H60_323
+  type: terminal
+  code: H60.323
+  description: Hemorrhagic otitis externa, bilateral
+- id: t_H60_329
+  type: terminal
+  code: H60.329
+  description: Hemorrhagic otitis externa, unspecified ear
+- id: t_H60_331
+  type: terminal
+  code: H60.331
+  description: Swimmer's ear, right ear
+- id: t_H60_332
+  type: terminal
+  code: H60.332
+  description: Swimmer's ear, left ear
+- id: t_H60_333
+  type: terminal
+  code: H60.333
+  description: Swimmer's ear, bilateral
+- id: t_H60_339
+  type: terminal
+  code: H60.339
+  description: Swimmer's ear, unspecified ear
+- id: t_H60_391
+  type: terminal
+  code: H60.391
+  description: Other infective otitis externa, right ear
+- id: t_H60_392
+  type: terminal
+  code: H60.392
+  description: Other infective otitis externa, left ear
+- id: t_H60_393
+  type: terminal
+  code: H60.393
+  description: Other infective otitis externa, bilateral
+- id: t_H60_399
+  type: terminal
+  code: H60.399
+  description: Other infective otitis externa, unspecified ear
+- id: t_H60_40
+  type: terminal
+  code: H60.40
+  description: Cholesteatoma of external ear, unspecified ear
+- id: t_H60_41
+  type: terminal
+  code: H60.41
+  description: Cholesteatoma of right external ear
+- id: t_H60_42
+  type: terminal
+  code: H60.42
+  description: Cholesteatoma of left external ear
+- id: t_H60_43
+  type: terminal
+  code: H60.43
+  description: Cholesteatoma of external ear, bilateral
+- id: t_H60_501
+  type: terminal
+  code: H60.501
+  description: Unspecified acute noninfective otitis externa, right ear
+- id: t_H60_502
+  type: terminal
+  code: H60.502
+  description: Unspecified acute noninfective otitis externa, left ear
+- id: t_H60_503
+  type: terminal
+  code: H60.503
+  description: Unspecified acute noninfective otitis externa, bilateral
+- id: t_H60_509
+  type: terminal
+  code: H60.509
+  description: Unspecified acute noninfective otitis externa, unspecified ear
+- id: t_H60_511
+  type: terminal
+  code: H60.511
+  description: Acute actinic otitis externa, right ear
+- id: t_H60_512
+  type: terminal
+  code: H60.512
+  description: Acute actinic otitis externa, left ear
+- id: t_H60_513
+  type: terminal
+  code: H60.513
+  description: Acute actinic otitis externa, bilateral
+- id: t_H60_519
+  type: terminal
+  code: H60.519
+  description: Acute actinic otitis externa, unspecified ear
+- id: t_H60_521
+  type: terminal
+  code: H60.521
+  description: Acute chemical otitis externa, right ear
+- id: t_H60_522
+  type: terminal
+  code: H60.522
+  description: Acute chemical otitis externa, left ear
+- id: t_H60_523
+  type: terminal
+  code: H60.523
+  description: Acute chemical otitis externa, bilateral
+- id: t_H60_529
+  type: terminal
+  code: H60.529
+  description: Acute chemical otitis externa, unspecified ear
+- id: t_H60_531
+  type: terminal
+  code: H60.531
+  description: Acute contact otitis externa, right ear
+- id: t_H60_532
+  type: terminal
+  code: H60.532
+  description: Acute contact otitis externa, left ear
+- id: t_H60_533
+  type: terminal
+  code: H60.533
+  description: Acute contact otitis externa, bilateral
+- id: t_H60_539
+  type: terminal
+  code: H60.539
+  description: Acute contact otitis externa, unspecified ear
+- id: t_H60_541
+  type: terminal
+  code: H60.541
+  description: Acute eczematoid otitis externa, right ear
+- id: t_H60_542
+  type: terminal
+  code: H60.542
+  description: Acute eczematoid otitis externa, left ear
+- id: t_H60_543
+  type: terminal
+  code: H60.543
+  description: Acute eczematoid otitis externa, bilateral
+- id: t_H60_549
+  type: terminal
+  code: H60.549
+  description: Acute eczematoid otitis externa, unspecified ear
+- id: t_H60_551
+  type: terminal
+  code: H60.551
+  description: Acute reactive otitis externa, right ear
+- id: t_H60_552
+  type: terminal
+  code: H60.552
+  description: Acute reactive otitis externa, left ear
+- id: t_H60_553
+  type: terminal
+  code: H60.553
+  description: Acute reactive otitis externa, bilateral
+- id: t_H60_559
+  type: terminal
+  code: H60.559
+  description: Acute reactive otitis externa, unspecified ear
+- id: t_H60_591
+  type: terminal
+  code: H60.591
+  description: Other noninfective acute otitis externa, right ear
+- id: t_H60_592
+  type: terminal
+  code: H60.592
+  description: Other noninfective acute otitis externa, left ear
+- id: t_H60_593
+  type: terminal
+  code: H60.593
+  description: Other noninfective acute otitis externa, bilateral
+- id: t_H60_599
+  type: terminal
+  code: H60.599
+  description: Other noninfective acute otitis externa, unspecified ear
+- id: t_H60_60
+  type: terminal
+  code: H60.60
+  description: Unspecified chronic otitis externa, unspecified ear
+- id: t_H60_61
+  type: terminal
+  code: H60.61
+  description: Unspecified chronic otitis externa, right ear
+- id: t_H60_62
+  type: terminal
+  code: H60.62
+  description: Unspecified chronic otitis externa, left ear
+- id: t_H60_63
+  type: terminal
+  code: H60.63
+  description: Unspecified chronic otitis externa, bilateral
+- id: t_H60_8X1
+  type: terminal
+  code: H60.8X1
+  description: Other otitis externa, right ear
+- id: t_H60_8X2
+  type: terminal
+  code: H60.8X2
+  description: Other otitis externa, left ear
+- id: t_H60_8X3
+  type: terminal
+  code: H60.8X3
+  description: Other otitis externa, bilateral
+- id: t_H60_8X9
+  type: terminal
+  code: H60.8X9
+  description: Other otitis externa, unspecified ear
+- id: t_H60_90
+  type: terminal
+  code: H60.90
+  description: Unspecified otitis externa, unspecified ear
+- id: t_H60_91
+  type: terminal
+  code: H60.91
+  description: Unspecified otitis externa, right ear
+- id: t_H60_92
+  type: terminal
+  code: H60.92
+  description: Unspecified otitis externa, left ear
+- id: t_H60_93
+  type: terminal
+  code: H60.93
+  description: Unspecified otitis externa, bilateral

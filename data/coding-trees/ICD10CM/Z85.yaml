@@ -1,0 +1,568 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z85
+  title: Personal history of malignant neoplasm
+  description: Guided coding for personal history of malignant neoplasm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z85
+nodes:
+- id: q_Z85
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasm:'
+  answers:
+  - text: of digestive organs
+    code: of_digestive_organs
+    next: q_Z85_0
+  - text: of trachea, bronchus and lung
+    code: of_trachea_bronchus_and_lung
+    next: q_Z85_1
+  - text: of other respiratory and intrathoracic organs
+    code: of_other_respiratory_and_intra
+    next: q_Z85_2
+  - text: of breast
+    code: of_breast
+    next: t_Z85_3
+  - text: of genital organs
+    code: of_genital_organs
+    next: q_Z85_4
+  - text: of urinary tract
+    code: of_urinary_tract
+    next: q_Z85_5
+  - text: leukemia
+    code: leukemia
+    next: t_Z85_6
+  - text: other malignant neoplasms of lymphoid, hematopoietic and related tissues
+    code: other_malignant_neoplasms_of_l
+    next: q_Z85_7
+  - text: s of other organs and systems
+    code: s_of_other_organs_and_systems
+    next: q_Z85_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z85_9
+- id: q_Z85_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of stomach
+    code: carcinoid_tumor_of_stomach
+    next: t_Z85_020
+  - text: other malignant neoplasm of stomach
+    code: other_malignant_neoplasm_of_st
+    next: t_Z85_028
+- id: q_Z85_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of large intestine
+    code: carcinoid_tumor_of_large_intes
+    next: t_Z85_030
+  - text: other malignant neoplasm of large intestine
+    code: other_malignant_neoplasm_of_la
+    next: t_Z85_038
+- id: q_Z85_04
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of rectum
+    code: carcinoid_tumor_of_rectum
+    next: t_Z85_040
+  - text: other malignant neoplasm of rectum, rectosigmoid junction, and anus
+    code: other_malignant_neoplasm_of_re
+    next: t_Z85_048
+- id: q_Z85_06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of small intestine
+    code: carcinoid_tumor_of_small_intes
+    next: t_Z85_060
+  - text: other malignant neoplasm of small intestine
+    code: other_malignant_neoplasm_of_sm
+    next: t_Z85_068
+- id: q_Z85_0
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasm of digestive organs:'
+  answers:
+  - text: unspecified digestive organ
+    code: unspecified_digestive_organ
+    next: t_Z85_00
+  - text: esophagus
+    code: esophagus
+    next: t_Z85_01
+  - text: stomach
+    code: stomach
+    next: q_Z85_02
+  - text: large intestine
+    code: large_intestine
+    next: q_Z85_03
+  - text: rectum, rectosigmoid junction, and anus
+    code: rectum_rectosigmoid_junction_a
+    next: q_Z85_04
+  - text: liver
+    code: liver
+    next: t_Z85_05
+  - text: small intestine
+    code: small_intestine
+    next: q_Z85_06
+  - text: pancreas
+    code: pancreas
+    next: t_Z85_07
+  - text: other digestive organs
+    code: other_digestive_organs
+    next: t_Z85_09
+- id: q_Z85_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of bronchus and lung
+    code: carcinoid_tumor_of_bronchus_an
+    next: t_Z85_110
+  - text: other malignant neoplasm of bronchus and lung
+    code: other_malignant_neoplasm_of_br
+    next: t_Z85_118
+- id: q_Z85_1
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasm of trachea, bronchus and lung:'
+  answers:
+  - text: bronchus and lung
+    code: bronchus_and_lung
+    next: q_Z85_11
+  - text: trachea
+    code: trachea
+    next: t_Z85_12
+- id: q_Z85_23
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of thymus
+    code: carcinoid_tumor_of_thymus
+    next: t_Z85_230
+  - text: other malignant neoplasm of thymus
+    code: other_malignant_neoplasm_of_th
+    next: t_Z85_238
+- id: q_Z85_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified respiratory organ
+    code: unspecified_respiratory_organ
+    next: t_Z85_20
+  - text: larynx
+    code: larynx
+    next: t_Z85_21
+  - text: nasal cavities, middle ear, and accessory sinuses
+    code: nasal_cavities_middle_ear_and_
+    next: t_Z85_22
+  - text: thymus
+    code: thymus
+    next: q_Z85_23
+  - text: Personal history of malignant neoplasm of other respiratory and intrathoracic organs
+    code: personal_history_of_malignant_
+    next: t_Z85_29
+- id: q_Z85_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified female genital organ
+    code: unspecified_female_genital_org
+    next: t_Z85_40
+  - text: cervix uteri
+    code: cervix_uteri
+    next: t_Z85_41
+  - text: other parts of uterus
+    code: other_parts_of_uterus
+    next: t_Z85_42
+  - text: ovary
+    code: ovary
+    next: t_Z85_43
+  - text: other female genital organs
+    code: other_female_genital_organs
+    next: t_Z85_44
+  - text: unspecified male genital organ
+    code: unspecified_male_genital_organ
+    next: t_Z85_45
+  - text: prostate
+    code: prostate
+    next: t_Z85_46
+  - text: testis
+    code: testis
+    next: t_Z85_47
+  - text: epididymis
+    code: epididymis
+    next: t_Z85_48
+  - text: other male genital organs
+    code: other_male_genital_organs
+    next: t_Z85_49
+  - text: fallopian tube(s)
+    code: fallopian_tube_s
+    next: t_Z85_4A
+- id: q_Z85_52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumor of kidney
+    code: carcinoid_tumor_of_kidney
+    next: t_Z85_520
+  - text: other malignant neoplasm of kidney
+    code: other_malignant_neoplasm_of_ki
+    next: t_Z85_528
+- id: q_Z85_5
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasm of urinary tract:'
+  answers:
+  - text: unspecified urinary tract organ
+    code: unspecified_urinary_tract_orga
+    next: t_Z85_50
+  - text: bladder
+    code: bladder
+    next: t_Z85_51
+  - text: kidney
+    code: kidney
+    next: q_Z85_52
+  - text: renal pelvis
+    code: renal_pelvis
+    next: t_Z85_53
+  - text: ureter
+    code: ureter
+    next: t_Z85_54
+  - text: other urinary tract organ
+    code: other_urinary_tract_organ
+    next: t_Z85_59
+- id: q_Z85_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hodgkin lymphoma
+    code: hodgkin_lymphoma
+    next: t_Z85_71
+  - text: non-Hodgkin lymphomas
+    code: non_hodgkin_lymphomas
+    next: t_Z85_72
+  - text: Personal history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+    code: personal_history_of_other_mali
+    next: t_Z85_79
+- id: q_Z85_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: tongue
+    code: tongue
+    next: t_Z85_810
+  - text: other sites of lip, oral cavity, and pharynx
+    code: other_sites_of_lip_oral_cavity
+    next: t_Z85_818
+  - text: unspecified site of lip, oral cavity, and pharynx
+    code: unspecified_site_of_lip_oral_c
+    next: t_Z85_819
+- id: q_Z85_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: melanoma of skin
+    code: melanoma_of_skin
+    next: t_Z85_820
+  - text: Merkel cell carcinoma
+    code: merkel_cell_carcinoma
+    next: t_Z85_821
+  - text: other malignant neoplasm of skin
+    code: other_malignant_neoplasm_of_sk
+    next: t_Z85_828
+- id: q_Z85_83
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasm of bone and soft tissue:'
+  answers:
+  - text: Personal history of malignant neoplasm of bone
+    code: personal_history_of_malignant_
+    next: t_Z85_830
+  - text: soft tissue
+    code: soft_tissue
+    next: t_Z85_831
+- id: q_Z85_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Personal history of malignant neoplasm of eye
+    code: personal_history_of_malignant_
+    next: t_Z85_840
+  - text: brain
+    code: brain
+    next: t_Z85_841
+  - text: other parts of nervous tissue
+    code: other_parts_of_nervous_tissue
+    next: t_Z85_848
+- id: q_Z85_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: thyroid
+    code: thyroid
+    next: t_Z85_850
+  - text: other endocrine glands
+    code: other_endocrine_glands
+    next: t_Z85_858
+- id: q_Z85_8
+  type: question
+  question: 'Select the specific type of personal history of malignant neoplasms of other organs and systems:'
+  answers:
+  - text: neoplasm of lip, oral cavity, and pharynx
+    code: neoplasm_of_lip_oral_cavity_an
+    next: q_Z85_81
+  - text: neoplasm of skin
+    code: neoplasm_of_skin
+    next: q_Z85_82
+  - text: neoplasm of bone and soft tissue
+    code: neoplasm_of_bone_and_soft_tiss
+    next: q_Z85_83
+  - text: neoplasm of eye and nervous tissue
+    code: neoplasm_of_eye_and_nervous_ti
+    next: q_Z85_84
+  - text: neoplasm of endocrine glands
+    code: neoplasm_of_endocrine_glands
+    next: q_Z85_85
+  - text: neoplasm of other organs and systems
+    code: neoplasm_of_other_organs_and_s
+    next: t_Z85_89
+- id: t_Z85_00
+  type: terminal
+  code: Z85.00
+  description: Personal history of malignant neoplasm of unspecified digestive organ
+- id: t_Z85_01
+  type: terminal
+  code: Z85.01
+  description: Personal history of malignant neoplasm of esophagus
+- id: t_Z85_020
+  type: terminal
+  code: Z85.020
+  description: Personal history of malignant carcinoid tumor of stomach
+- id: t_Z85_028
+  type: terminal
+  code: Z85.028
+  description: Personal history of other malignant neoplasm of stomach
+- id: t_Z85_030
+  type: terminal
+  code: Z85.030
+  description: Personal history of malignant carcinoid tumor of large intestine
+- id: t_Z85_038
+  type: terminal
+  code: Z85.038
+  description: Personal history of other malignant neoplasm of large intestine
+- id: t_Z85_040
+  type: terminal
+  code: Z85.040
+  description: Personal history of malignant carcinoid tumor of rectum
+- id: t_Z85_048
+  type: terminal
+  code: Z85.048
+  description: Personal history of other malignant neoplasm of rectum, rectosigmoid junction, and anus
+- id: t_Z85_05
+  type: terminal
+  code: Z85.05
+  description: Personal history of malignant neoplasm of liver
+- id: t_Z85_060
+  type: terminal
+  code: Z85.060
+  description: Personal history of malignant carcinoid tumor of small intestine
+- id: t_Z85_068
+  type: terminal
+  code: Z85.068
+  description: Personal history of other malignant neoplasm of small intestine
+- id: t_Z85_07
+  type: terminal
+  code: Z85.07
+  description: Personal history of malignant neoplasm of pancreas
+- id: t_Z85_09
+  type: terminal
+  code: Z85.09
+  description: Personal history of malignant neoplasm of other digestive organs
+- id: t_Z85_110
+  type: terminal
+  code: Z85.110
+  description: Personal history of malignant carcinoid tumor of bronchus and lung
+- id: t_Z85_118
+  type: terminal
+  code: Z85.118
+  description: Personal history of other malignant neoplasm of bronchus and lung
+- id: t_Z85_12
+  type: terminal
+  code: Z85.12
+  description: Personal history of malignant neoplasm of trachea
+- id: t_Z85_20
+  type: terminal
+  code: Z85.20
+  description: Personal history of malignant neoplasm of unspecified respiratory organ
+- id: t_Z85_21
+  type: terminal
+  code: Z85.21
+  description: Personal history of malignant neoplasm of larynx
+- id: t_Z85_22
+  type: terminal
+  code: Z85.22
+  description: Personal history of malignant neoplasm of nasal cavities, middle ear, and accessory sinuses
+- id: t_Z85_230
+  type: terminal
+  code: Z85.230
+  description: Personal history of malignant carcinoid tumor of thymus
+- id: t_Z85_238
+  type: terminal
+  code: Z85.238
+  description: Personal history of other malignant neoplasm of thymus
+- id: t_Z85_29
+  type: terminal
+  code: Z85.29
+  description: Personal history of malignant neoplasm of other respiratory and intrathoracic organs
+- id: t_Z85_3
+  type: terminal
+  code: Z85.3
+  description: Personal history of malignant neoplasm of breast
+- id: t_Z85_40
+  type: terminal
+  code: Z85.40
+  description: Personal history of malignant neoplasm of unspecified female genital organ
+- id: t_Z85_41
+  type: terminal
+  code: Z85.41
+  description: Personal history of malignant neoplasm of cervix uteri
+- id: t_Z85_42
+  type: terminal
+  code: Z85.42
+  description: Personal history of malignant neoplasm of other parts of uterus
+- id: t_Z85_43
+  type: terminal
+  code: Z85.43
+  description: Personal history of malignant neoplasm of ovary
+- id: t_Z85_44
+  type: terminal
+  code: Z85.44
+  description: Personal history of malignant neoplasm of other female genital organs
+- id: t_Z85_45
+  type: terminal
+  code: Z85.45
+  description: Personal history of malignant neoplasm of unspecified male genital organ
+- id: t_Z85_46
+  type: terminal
+  code: Z85.46
+  description: Personal history of malignant neoplasm of prostate
+- id: t_Z85_47
+  type: terminal
+  code: Z85.47
+  description: Personal history of malignant neoplasm of testis
+- id: t_Z85_48
+  type: terminal
+  code: Z85.48
+  description: Personal history of malignant neoplasm of epididymis
+- id: t_Z85_49
+  type: terminal
+  code: Z85.49
+  description: Personal history of malignant neoplasm of other male genital organs
+- id: t_Z85_4A
+  type: terminal
+  code: Z85.4A
+  description: Personal history of malignant neoplasm of fallopian tube(s)
+- id: t_Z85_50
+  type: terminal
+  code: Z85.50
+  description: Personal history of malignant neoplasm of unspecified urinary tract organ
+- id: t_Z85_51
+  type: terminal
+  code: Z85.51
+  description: Personal history of malignant neoplasm of bladder
+- id: t_Z85_520
+  type: terminal
+  code: Z85.520
+  description: Personal history of malignant carcinoid tumor of kidney
+- id: t_Z85_528
+  type: terminal
+  code: Z85.528
+  description: Personal history of other malignant neoplasm of kidney
+- id: t_Z85_53
+  type: terminal
+  code: Z85.53
+  description: Personal history of malignant neoplasm of renal pelvis
+- id: t_Z85_54
+  type: terminal
+  code: Z85.54
+  description: Personal history of malignant neoplasm of ureter
+- id: t_Z85_59
+  type: terminal
+  code: Z85.59
+  description: Personal history of malignant neoplasm of other urinary tract organ
+- id: t_Z85_6
+  type: terminal
+  code: Z85.6
+  description: Personal history of leukemia
+- id: t_Z85_71
+  type: terminal
+  code: Z85.71
+  description: Personal history of Hodgkin lymphoma
+- id: t_Z85_72
+  type: terminal
+  code: Z85.72
+  description: Personal history of non-Hodgkin lymphomas
+- id: t_Z85_79
+  type: terminal
+  code: Z85.79
+  description: Personal history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+- id: t_Z85_810
+  type: terminal
+  code: Z85.810
+  description: Personal history of malignant neoplasm of tongue
+- id: t_Z85_818
+  type: terminal
+  code: Z85.818
+  description: Personal history of malignant neoplasm of other sites of lip, oral cavity, and pharynx
+- id: t_Z85_819
+  type: terminal
+  code: Z85.819
+  description: Personal history of malignant neoplasm of unspecified site of lip, oral cavity, and pharynx
+- id: t_Z85_820
+  type: terminal
+  code: Z85.820
+  description: Personal history of malignant melanoma of skin
+- id: t_Z85_821
+  type: terminal
+  code: Z85.821
+  description: Personal history of Merkel cell carcinoma
+- id: t_Z85_828
+  type: terminal
+  code: Z85.828
+  description: Personal history of other malignant neoplasm of skin
+- id: t_Z85_830
+  type: terminal
+  code: Z85.830
+  description: Personal history of malignant neoplasm of bone
+- id: t_Z85_831
+  type: terminal
+  code: Z85.831
+  description: Personal history of malignant neoplasm of soft tissue
+- id: t_Z85_840
+  type: terminal
+  code: Z85.840
+  description: Personal history of malignant neoplasm of eye
+- id: t_Z85_841
+  type: terminal
+  code: Z85.841
+  description: Personal history of malignant neoplasm of brain
+- id: t_Z85_848
+  type: terminal
+  code: Z85.848
+  description: Personal history of malignant neoplasm of other parts of nervous tissue
+- id: t_Z85_850
+  type: terminal
+  code: Z85.850
+  description: Personal history of malignant neoplasm of thyroid
+- id: t_Z85_858
+  type: terminal
+  code: Z85.858
+  description: Personal history of malignant neoplasm of other endocrine glands
+- id: t_Z85_89
+  type: terminal
+  code: Z85.89
+  description: Personal history of malignant neoplasm of other organs and systems
+- id: t_Z85_9
+  type: terminal
+  code: Z85.9
+  description: Personal history of malignant neoplasm, unspecified

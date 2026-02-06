@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S77
+  title: Crushing injury of hip and thigh
+  description: Guided coding for crushing injury of hip and thigh
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S77
+nodes:
+- id: q_S77
+  type: question
+  question: 'Select the specific type of crushing injury of hip and thigh:'
+  answers:
+  - text: Crushing injury of hip
+    code: crushing_injury_of_hip
+    next: q_S77_0
+  - text: thigh
+    code: thigh
+    next: q_S77_1
+  - text: with thigh
+    code: with_thigh
+    next: q_S77_2
+- id: q_S77_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_00XD
+  - text: sequela
+    code: sequela
+    next: t_S77_00XS
+- id: q_S77_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_01XD
+  - text: sequela
+    code: sequela
+    next: t_S77_01XS
+- id: q_S77_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_02XD
+  - text: sequela
+    code: sequela
+    next: t_S77_02XS
+- id: q_S77_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_S77_00
+  - text: right hip
+    code: right_hip
+    next: q_S77_01
+  - text: left hip
+    code: left_hip
+    next: q_S77_02
+- id: q_S77_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_10XD
+  - text: sequela
+    code: sequela
+    next: t_S77_10XS
+- id: q_S77_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_11XD
+  - text: sequela
+    code: sequela
+    next: t_S77_11XS
+- id: q_S77_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_12XD
+  - text: sequela
+    code: sequela
+    next: t_S77_12XS
+- id: q_S77_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: q_S77_10
+  - text: right thigh
+    code: right_thigh
+    next: q_S77_11
+  - text: left thigh
+    code: left_thigh
+    next: q_S77_12
+- id: q_S77_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_20XD
+  - text: sequela
+    code: sequela
+    next: t_S77_20XS
+- id: q_S77_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_21XD
+  - text: sequela
+    code: sequela
+    next: t_S77_21XS
+- id: q_S77_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S77_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S77_22XD
+  - text: sequela
+    code: sequela
+    next: t_S77_22XS
+- id: q_S77_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip with thigh
+    code: unspecified_hip_with_thigh
+    next: q_S77_20
+  - text: right hip with thigh
+    code: right_hip_with_thigh
+    next: q_S77_21
+  - text: left hip with thigh
+    code: left_hip_with_thigh
+    next: q_S77_22
+- id: t_S77_00XA
+  type: terminal
+  code: S77.00XA
+  description: Crushing injury of unspecified hip, initial encounter
+- id: t_S77_00XD
+  type: terminal
+  code: S77.00XD
+  description: Crushing injury of unspecified hip, subsequent encounter
+- id: t_S77_00XS
+  type: terminal
+  code: S77.00XS
+  description: Crushing injury of unspecified hip, sequela
+- id: t_S77_01XA
+  type: terminal
+  code: S77.01XA
+  description: Crushing injury of right hip, initial encounter
+- id: t_S77_01XD
+  type: terminal
+  code: S77.01XD
+  description: Crushing injury of right hip, subsequent encounter
+- id: t_S77_01XS
+  type: terminal
+  code: S77.01XS
+  description: Crushing injury of right hip, sequela
+- id: t_S77_02XA
+  type: terminal
+  code: S77.02XA
+  description: Crushing injury of left hip, initial encounter
+- id: t_S77_02XD
+  type: terminal
+  code: S77.02XD
+  description: Crushing injury of left hip, subsequent encounter
+- id: t_S77_02XS
+  type: terminal
+  code: S77.02XS
+  description: Crushing injury of left hip, sequela
+- id: t_S77_10XA
+  type: terminal
+  code: S77.10XA
+  description: Crushing injury of unspecified thigh, initial encounter
+- id: t_S77_10XD
+  type: terminal
+  code: S77.10XD
+  description: Crushing injury of unspecified thigh, subsequent encounter
+- id: t_S77_10XS
+  type: terminal
+  code: S77.10XS
+  description: Crushing injury of unspecified thigh, sequela
+- id: t_S77_11XA
+  type: terminal
+  code: S77.11XA
+  description: Crushing injury of right thigh, initial encounter
+- id: t_S77_11XD
+  type: terminal
+  code: S77.11XD
+  description: Crushing injury of right thigh, subsequent encounter
+- id: t_S77_11XS
+  type: terminal
+  code: S77.11XS
+  description: Crushing injury of right thigh, sequela
+- id: t_S77_12XA
+  type: terminal
+  code: S77.12XA
+  description: Crushing injury of left thigh, initial encounter
+- id: t_S77_12XD
+  type: terminal
+  code: S77.12XD
+  description: Crushing injury of left thigh, subsequent encounter
+- id: t_S77_12XS
+  type: terminal
+  code: S77.12XS
+  description: Crushing injury of left thigh, sequela
+- id: t_S77_20XA
+  type: terminal
+  code: S77.20XA
+  description: Crushing injury of unspecified hip with thigh, initial encounter
+- id: t_S77_20XD
+  type: terminal
+  code: S77.20XD
+  description: Crushing injury of unspecified hip with thigh, subsequent encounter
+- id: t_S77_20XS
+  type: terminal
+  code: S77.20XS
+  description: Crushing injury of unspecified hip with thigh, sequela
+- id: t_S77_21XA
+  type: terminal
+  code: S77.21XA
+  description: Crushing injury of right hip with thigh, initial encounter
+- id: t_S77_21XD
+  type: terminal
+  code: S77.21XD
+  description: Crushing injury of right hip with thigh, subsequent encounter
+- id: t_S77_21XS
+  type: terminal
+  code: S77.21XS
+  description: Crushing injury of right hip with thigh, sequela
+- id: t_S77_22XA
+  type: terminal
+  code: S77.22XA
+  description: Crushing injury of left hip with thigh, initial encounter
+- id: t_S77_22XD
+  type: terminal
+  code: S77.22XD
+  description: Crushing injury of left hip with thigh, subsequent encounter
+- id: t_S77_22XS
+  type: terminal
+  code: S77.22XS
+  description: Crushing injury of left hip with thigh, sequela

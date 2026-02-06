@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E30
+  title: Disorders of puberty, not elsewhere classified
+  description: Guided coding for disorders of puberty, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E30
+nodes:
+- id: q_E30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Delayed puberty
+    code: delayed_puberty
+    next: t_E30_0
+  - text: Precocious puberty
+    code: precocious_puberty
+    next: t_E30_1
+  - text: Other disorders of puberty
+    code: other_disorders_of_puberty
+    next: t_E30_8
+  - text: Disorder of puberty, unspecified
+    code: disorder_of_puberty_unspecifie
+    next: t_E30_9
+- id: t_E30_0
+  type: terminal
+  code: E30.0
+  description: Delayed puberty
+- id: t_E30_1
+  type: terminal
+  code: E30.1
+  description: Precocious puberty
+- id: t_E30_8
+  type: terminal
+  code: E30.8
+  description: Other disorders of puberty
+- id: t_E30_9
+  type: terminal
+  code: E30.9
+  description: Disorder of puberty, unspecified

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W36
+  title: Explosion and rupture of gas cylinder
+  description: Guided coding for explosion and rupture of gas cylinder
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W36
+nodes:
+- id: q_W36
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: aerosol can
+    code: aerosol_can
+    next: q_W36_1
+  - text: air tank
+    code: air_tank
+    next: q_W36_2
+  - text: pressurized-gas tank
+    code: pressurized_gas_tank
+    next: q_W36_3
+  - text: other gas cylinder
+    code: other_gas_cylinder
+    next: q_W36_8
+  - text: unspecified gas cylinder
+    code: unspecified_gas_cylinder
+    next: q_W36_9
+- id: q_W36_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W36_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W36_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W36_1XXS
+- id: q_W36_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W36_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W36_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W36_2XXS
+- id: q_W36_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W36_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W36_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W36_3XXS
+- id: q_W36_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W36_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W36_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W36_8XXS
+- id: q_W36_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W36_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W36_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W36_9XXS
+- id: t_W36_1XXA
+  type: terminal
+  code: W36.1XXA
+  description: Explosion and rupture of aerosol can, initial encounter
+- id: t_W36_1XXD
+  type: terminal
+  code: W36.1XXD
+  description: Explosion and rupture of aerosol can, subsequent encounter
+- id: t_W36_1XXS
+  type: terminal
+  code: W36.1XXS
+  description: Explosion and rupture of aerosol can, sequela
+- id: t_W36_2XXA
+  type: terminal
+  code: W36.2XXA
+  description: Explosion and rupture of air tank, initial encounter
+- id: t_W36_2XXD
+  type: terminal
+  code: W36.2XXD
+  description: Explosion and rupture of air tank, subsequent encounter
+- id: t_W36_2XXS
+  type: terminal
+  code: W36.2XXS
+  description: Explosion and rupture of air tank, sequela
+- id: t_W36_3XXA
+  type: terminal
+  code: W36.3XXA
+  description: Explosion and rupture of pressurized-gas tank, initial encounter
+- id: t_W36_3XXD
+  type: terminal
+  code: W36.3XXD
+  description: Explosion and rupture of pressurized-gas tank, subsequent encounter
+- id: t_W36_3XXS
+  type: terminal
+  code: W36.3XXS
+  description: Explosion and rupture of pressurized-gas tank, sequela
+- id: t_W36_8XXA
+  type: terminal
+  code: W36.8XXA
+  description: Explosion and rupture of other gas cylinder, initial encounter
+- id: t_W36_8XXD
+  type: terminal
+  code: W36.8XXD
+  description: Explosion and rupture of other gas cylinder, subsequent encounter
+- id: t_W36_8XXS
+  type: terminal
+  code: W36.8XXS
+  description: Explosion and rupture of other gas cylinder, sequela
+- id: t_W36_9XXA
+  type: terminal
+  code: W36.9XXA
+  description: Explosion and rupture of unspecified gas cylinder, initial encounter
+- id: t_W36_9XXD
+  type: terminal
+  code: W36.9XXD
+  description: Explosion and rupture of unspecified gas cylinder, subsequent encounter
+- id: t_W36_9XXS
+  type: terminal
+  code: W36.9XXS
+  description: Explosion and rupture of unspecified gas cylinder, sequela

@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F31
+  title: Bipolar disorder
+  description: Guided coding for bipolar disorder
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F31
+nodes:
+- id: q_F31
+  type: question
+  question: 'Select the specific type of bipolar disorder:'
+  answers:
+  - text: current episode hypomanic
+    code: current_episode_hypomanic
+    next: t_F31_0
+  - text: current episode manic without psychotic features
+    code: current_episode_manic_without_
+    next: q_F31_1
+  - text: current episode manic severe with psychotic features
+    code: current_episode_manic_severe_w
+    next: t_F31_2
+  - text: current episode depressed, mild or moderate severity
+    code: current_episode_depressed_mild
+    next: q_F31_3
+  - text: current episode depressed, severe, without psychotic features
+    code: current_episode_depressed_seve
+    next: t_F31_4
+  - text: current episode depressed, severe, with psychotic features
+    code: current_episode_depressed_seve_2
+    next: t_F31_5
+  - text: current episode mixed
+    code: current_episode_mixed
+    next: q_F31_6
+  - text: currently in remission
+    code: currently_in_remission
+    next: q_F31_7
+  - text: Other bipolar disorders
+    code: other_bipolar_disorders
+    next: q_F31_8
+  - text: unspecified
+    code: unspecified
+    next: t_F31_9
+- id: q_F31_1
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F31_10
+  - text: mild
+    code: mild
+    next: t_F31_11
+  - text: moderate
+    code: moderate
+    next: t_F31_12
+  - text: severe
+    code: severe
+    next: t_F31_13
+- id: q_F31_3
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F31_30
+  - text: Bipolar disorder, current episode depressed, mild
+    code: bipolar_disorder_current_episo
+    next: t_F31_31
+  - text: moderate
+    code: moderate
+    next: t_F31_32
+- id: q_F31_6
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F31_60
+  - text: mild
+    code: mild
+    next: t_F31_61
+  - text: moderate
+    code: moderate
+    next: t_F31_62
+  - text: severe, without psychotic features
+    code: severe_without_psychotic_featu
+    next: t_F31_63
+  - text: severe, with psychotic features
+    code: severe_with_psychotic_features
+    next: t_F31_64
+- id: q_F31_7
+  type: question
+  question: 'Select the specific type of bipolar disorder, currently in remission:'
+  answers:
+  - text: most recent episode unspecified
+    code: most_recent_episode_unspecifie
+    next: t_F31_70
+  - text: in partial remission, most recent episode hypomanic
+    code: in_partial_remission_most_rece
+    next: t_F31_71
+  - text: in full remission, most recent episode hypomanic
+    code: in_full_remission_most_recent_
+    next: t_F31_72
+  - text: in partial remission, most recent episode manic
+    code: in_partial_remission_most_rece_2
+    next: t_F31_73
+  - text: in full remission, most recent episode manic
+    code: in_full_remission_most_recent__2
+    next: t_F31_74
+  - text: in partial remission, most recent episode depressed
+    code: in_partial_remission_most_rece_3
+    next: t_F31_75
+  - text: in full remission, most recent episode depressed
+    code: in_full_remission_most_recent__3
+    next: t_F31_76
+  - text: in partial remission, most recent episode mixed
+    code: in_partial_remission_most_rece_4
+    next: t_F31_77
+  - text: in full remission, most recent episode mixed
+    code: in_full_remission_most_recent__4
+    next: t_F31_78
+- id: q_F31_8
+  type: question
+  question: 'Select the specific type of other bipolar disorders:'
+  answers:
+  - text: Bipolar II disorder
+    code: bipolar_ii_disorder
+    next: t_F31_81
+  - text: disorder
+    code: disorder
+    next: t_F31_89
+- id: t_F31_0
+  type: terminal
+  code: F31.0
+  description: Bipolar disorder, current episode hypomanic
+- id: t_F31_10
+  type: terminal
+  code: F31.10
+  description: Bipolar disorder, current episode manic without psychotic features, unspecified
+- id: t_F31_11
+  type: terminal
+  code: F31.11
+  description: Bipolar disorder, current episode manic without psychotic features, mild
+- id: t_F31_12
+  type: terminal
+  code: F31.12
+  description: Bipolar disorder, current episode manic without psychotic features, moderate
+- id: t_F31_13
+  type: terminal
+  code: F31.13
+  description: Bipolar disorder, current episode manic without psychotic features, severe
+- id: t_F31_2
+  type: terminal
+  code: F31.2
+  description: Bipolar disorder, current episode manic severe with psychotic features
+- id: t_F31_30
+  type: terminal
+  code: F31.30
+  description: Bipolar disorder, current episode depressed, mild or moderate severity, unspecified
+- id: t_F31_31
+  type: terminal
+  code: F31.31
+  description: Bipolar disorder, current episode depressed, mild
+- id: t_F31_32
+  type: terminal
+  code: F31.32
+  description: Bipolar disorder, current episode depressed, moderate
+- id: t_F31_4
+  type: terminal
+  code: F31.4
+  description: Bipolar disorder, current episode depressed, severe, without psychotic features
+- id: t_F31_5
+  type: terminal
+  code: F31.5
+  description: Bipolar disorder, current episode depressed, severe, with psychotic features
+- id: t_F31_60
+  type: terminal
+  code: F31.60
+  description: Bipolar disorder, current episode mixed, unspecified
+- id: t_F31_61
+  type: terminal
+  code: F31.61
+  description: Bipolar disorder, current episode mixed, mild
+- id: t_F31_62
+  type: terminal
+  code: F31.62
+  description: Bipolar disorder, current episode mixed, moderate
+- id: t_F31_63
+  type: terminal
+  code: F31.63
+  description: Bipolar disorder, current episode mixed, severe, without psychotic features
+- id: t_F31_64
+  type: terminal
+  code: F31.64
+  description: Bipolar disorder, current episode mixed, severe, with psychotic features
+- id: t_F31_70
+  type: terminal
+  code: F31.70
+  description: Bipolar disorder, currently in remission, most recent episode unspecified
+- id: t_F31_71
+  type: terminal
+  code: F31.71
+  description: Bipolar disorder, in partial remission, most recent episode hypomanic
+- id: t_F31_72
+  type: terminal
+  code: F31.72
+  description: Bipolar disorder, in full remission, most recent episode hypomanic
+- id: t_F31_73
+  type: terminal
+  code: F31.73
+  description: Bipolar disorder, in partial remission, most recent episode manic
+- id: t_F31_74
+  type: terminal
+  code: F31.74
+  description: Bipolar disorder, in full remission, most recent episode manic
+- id: t_F31_75
+  type: terminal
+  code: F31.75
+  description: Bipolar disorder, in partial remission, most recent episode depressed
+- id: t_F31_76
+  type: terminal
+  code: F31.76
+  description: Bipolar disorder, in full remission, most recent episode depressed
+- id: t_F31_77
+  type: terminal
+  code: F31.77
+  description: Bipolar disorder, in partial remission, most recent episode mixed
+- id: t_F31_78
+  type: terminal
+  code: F31.78
+  description: Bipolar disorder, in full remission, most recent episode mixed
+- id: t_F31_81
+  type: terminal
+  code: F31.81
+  description: Bipolar II disorder
+- id: t_F31_89
+  type: terminal
+  code: F31.89
+  description: Other bipolar disorder
+- id: t_F31_9
+  type: terminal
+  code: F31.9
+  description: Bipolar disorder, unspecified

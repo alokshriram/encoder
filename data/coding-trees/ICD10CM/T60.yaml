@@ -1,0 +1,848 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T60
+  title: Toxic effect of pesticides
+  description: Guided coding for toxic effect of pesticides
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T60
+nodes:
+- id: q_T60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: organophosphate and carbamate insecticides
+    code: organophosphate_and_carbamate_
+    next: q_T60_0X
+  - text: halogenated insecticides
+    code: halogenated_insecticides
+    next: q_T60_1X
+  - text: other insecticides
+    code: other_insecticides
+    next: q_T60_2X
+  - text: herbicides and fungicides
+    code: herbicides_and_fungicides
+    next: q_T60_3X
+  - text: rodenticides
+    code: rodenticides
+    next: q_T60_4X
+  - text: other pesticides
+    code: other_pesticides
+    next: q_T60_8X
+  - text: unspecified pesticide
+    code: unspecified_pesticide
+    next: q_T60_9
+- id: q_T60_0X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_0X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_0X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_0X1S
+- id: q_T60_0X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_0X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_0X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_0X2S
+- id: q_T60_0X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_0X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_0X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_0X3S
+- id: q_T60_0X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_0X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_0X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_0X4S
+- id: q_T60_0X
+  type: question
+  question: 'Select the specific type of toxic effect of organophosphate and carbamate insecticides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_0X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_0X2
+  - text: assault
+    code: assault
+    next: q_T60_0X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_0X4
+- id: q_T60_1X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_1X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_1X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_1X1S
+- id: q_T60_1X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_1X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_1X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_1X2S
+- id: q_T60_1X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_1X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_1X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_1X3S
+- id: q_T60_1X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_1X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_1X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_1X4S
+- id: q_T60_1X
+  type: question
+  question: 'Select the specific type of toxic effect of halogenated insecticides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_1X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_1X2
+  - text: assault
+    code: assault
+    next: q_T60_1X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_1X4
+- id: q_T60_2X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_2X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_2X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_2X1S
+- id: q_T60_2X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_2X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_2X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_2X2S
+- id: q_T60_2X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_2X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_2X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_2X3S
+- id: q_T60_2X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_2X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_2X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_2X4S
+- id: q_T60_2X
+  type: question
+  question: 'Select the specific type of toxic effect of other insecticides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_2X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_2X2
+  - text: assault
+    code: assault
+    next: q_T60_2X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_2X4
+- id: q_T60_3X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_3X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_3X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_3X1S
+- id: q_T60_3X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_3X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_3X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_3X2S
+- id: q_T60_3X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_3X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_3X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_3X3S
+- id: q_T60_3X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_3X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_3X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_3X4S
+- id: q_T60_3X
+  type: question
+  question: 'Select the specific type of toxic effect of herbicides and fungicides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_3X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_3X2
+  - text: assault
+    code: assault
+    next: q_T60_3X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_3X4
+- id: q_T60_4X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_4X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_4X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_4X1S
+- id: q_T60_4X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_4X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_4X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_4X2S
+- id: q_T60_4X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_4X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_4X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_4X3S
+- id: q_T60_4X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_4X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_4X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_4X4S
+- id: q_T60_4X
+  type: question
+  question: 'Select the specific type of toxic effect of rodenticides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_4X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_4X2
+  - text: assault
+    code: assault
+    next: q_T60_4X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_4X4
+- id: q_T60_8X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_8X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_8X1D
+  - text: sequela
+    code: sequela
+    next: t_T60_8X1S
+- id: q_T60_8X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_8X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_8X2D
+  - text: sequela
+    code: sequela
+    next: t_T60_8X2S
+- id: q_T60_8X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_8X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_8X3D
+  - text: sequela
+    code: sequela
+    next: t_T60_8X3S
+- id: q_T60_8X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_8X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_8X4D
+  - text: sequela
+    code: sequela
+    next: t_T60_8X4S
+- id: q_T60_8X
+  type: question
+  question: 'Select the specific type of toxic effect of other pesticides:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_8X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_8X2
+  - text: assault
+    code: assault
+    next: q_T60_8X3
+  - text: undetermined
+    code: undetermined
+    next: q_T60_8X4
+- id: q_T60_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_91XD
+  - text: sequela
+    code: sequela
+    next: t_T60_91XS
+- id: q_T60_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_92XD
+  - text: sequela
+    code: sequela
+    next: t_T60_92XS
+- id: q_T60_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_93XD
+  - text: sequela
+    code: sequela
+    next: t_T60_93XS
+- id: q_T60_94
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T60_94XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T60_94XD
+  - text: sequela
+    code: sequela
+    next: t_T60_94XS
+- id: q_T60_9
+  type: question
+  question: 'Select the specific type of toxic effect of unspecified pesticide:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T60_91
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T60_92
+  - text: assault
+    code: assault
+    next: q_T60_93
+  - text: undetermined
+    code: undetermined
+    next: q_T60_94
+- id: t_T60_0X1A
+  type: terminal
+  code: T60.0X1A
+  description: Toxic effect of organophosphate and carbamate insecticides, accidental (unintentional), initial encounter
+- id: t_T60_0X1D
+  type: terminal
+  code: T60.0X1D
+  description: Toxic effect of organophosphate and carbamate insecticides, accidental (unintentional), subsequent encounter
+- id: t_T60_0X1S
+  type: terminal
+  code: T60.0X1S
+  description: Toxic effect of organophosphate and carbamate insecticides, accidental (unintentional), sequela
+- id: t_T60_0X2A
+  type: terminal
+  code: T60.0X2A
+  description: Toxic effect of organophosphate and carbamate insecticides, intentional self-harm, initial encounter
+- id: t_T60_0X2D
+  type: terminal
+  code: T60.0X2D
+  description: Toxic effect of organophosphate and carbamate insecticides, intentional self-harm, subsequent encounter
+- id: t_T60_0X2S
+  type: terminal
+  code: T60.0X2S
+  description: Toxic effect of organophosphate and carbamate insecticides, intentional self-harm, sequela
+- id: t_T60_0X3A
+  type: terminal
+  code: T60.0X3A
+  description: Toxic effect of organophosphate and carbamate insecticides, assault, initial encounter
+- id: t_T60_0X3D
+  type: terminal
+  code: T60.0X3D
+  description: Toxic effect of organophosphate and carbamate insecticides, assault, subsequent encounter
+- id: t_T60_0X3S
+  type: terminal
+  code: T60.0X3S
+  description: Toxic effect of organophosphate and carbamate insecticides, assault, sequela
+- id: t_T60_0X4A
+  type: terminal
+  code: T60.0X4A
+  description: Toxic effect of organophosphate and carbamate insecticides, undetermined, initial encounter
+- id: t_T60_0X4D
+  type: terminal
+  code: T60.0X4D
+  description: Toxic effect of organophosphate and carbamate insecticides, undetermined, subsequent encounter
+- id: t_T60_0X4S
+  type: terminal
+  code: T60.0X4S
+  description: Toxic effect of organophosphate and carbamate insecticides, undetermined, sequela
+- id: t_T60_1X1A
+  type: terminal
+  code: T60.1X1A
+  description: Toxic effect of halogenated insecticides, accidental (unintentional), initial encounter
+- id: t_T60_1X1D
+  type: terminal
+  code: T60.1X1D
+  description: Toxic effect of halogenated insecticides, accidental (unintentional), subsequent encounter
+- id: t_T60_1X1S
+  type: terminal
+  code: T60.1X1S
+  description: Toxic effect of halogenated insecticides, accidental (unintentional), sequela
+- id: t_T60_1X2A
+  type: terminal
+  code: T60.1X2A
+  description: Toxic effect of halogenated insecticides, intentional self-harm, initial encounter
+- id: t_T60_1X2D
+  type: terminal
+  code: T60.1X2D
+  description: Toxic effect of halogenated insecticides, intentional self-harm, subsequent encounter
+- id: t_T60_1X2S
+  type: terminal
+  code: T60.1X2S
+  description: Toxic effect of halogenated insecticides, intentional self-harm, sequela
+- id: t_T60_1X3A
+  type: terminal
+  code: T60.1X3A
+  description: Toxic effect of halogenated insecticides, assault, initial encounter
+- id: t_T60_1X3D
+  type: terminal
+  code: T60.1X3D
+  description: Toxic effect of halogenated insecticides, assault, subsequent encounter
+- id: t_T60_1X3S
+  type: terminal
+  code: T60.1X3S
+  description: Toxic effect of halogenated insecticides, assault, sequela
+- id: t_T60_1X4A
+  type: terminal
+  code: T60.1X4A
+  description: Toxic effect of halogenated insecticides, undetermined, initial encounter
+- id: t_T60_1X4D
+  type: terminal
+  code: T60.1X4D
+  description: Toxic effect of halogenated insecticides, undetermined, subsequent encounter
+- id: t_T60_1X4S
+  type: terminal
+  code: T60.1X4S
+  description: Toxic effect of halogenated insecticides, undetermined, sequela
+- id: t_T60_2X1A
+  type: terminal
+  code: T60.2X1A
+  description: Toxic effect of other insecticides, accidental (unintentional), initial encounter
+- id: t_T60_2X1D
+  type: terminal
+  code: T60.2X1D
+  description: Toxic effect of other insecticides, accidental (unintentional), subsequent encounter
+- id: t_T60_2X1S
+  type: terminal
+  code: T60.2X1S
+  description: Toxic effect of other insecticides, accidental (unintentional), sequela
+- id: t_T60_2X2A
+  type: terminal
+  code: T60.2X2A
+  description: Toxic effect of other insecticides, intentional self-harm, initial encounter
+- id: t_T60_2X2D
+  type: terminal
+  code: T60.2X2D
+  description: Toxic effect of other insecticides, intentional self-harm, subsequent encounter
+- id: t_T60_2X2S
+  type: terminal
+  code: T60.2X2S
+  description: Toxic effect of other insecticides, intentional self-harm, sequela
+- id: t_T60_2X3A
+  type: terminal
+  code: T60.2X3A
+  description: Toxic effect of other insecticides, assault, initial encounter
+- id: t_T60_2X3D
+  type: terminal
+  code: T60.2X3D
+  description: Toxic effect of other insecticides, assault, subsequent encounter
+- id: t_T60_2X3S
+  type: terminal
+  code: T60.2X3S
+  description: Toxic effect of other insecticides, assault, sequela
+- id: t_T60_2X4A
+  type: terminal
+  code: T60.2X4A
+  description: Toxic effect of other insecticides, undetermined, initial encounter
+- id: t_T60_2X4D
+  type: terminal
+  code: T60.2X4D
+  description: Toxic effect of other insecticides, undetermined, subsequent encounter
+- id: t_T60_2X4S
+  type: terminal
+  code: T60.2X4S
+  description: Toxic effect of other insecticides, undetermined, sequela
+- id: t_T60_3X1A
+  type: terminal
+  code: T60.3X1A
+  description: Toxic effect of herbicides and fungicides, accidental (unintentional), initial encounter
+- id: t_T60_3X1D
+  type: terminal
+  code: T60.3X1D
+  description: Toxic effect of herbicides and fungicides, accidental (unintentional), subsequent encounter
+- id: t_T60_3X1S
+  type: terminal
+  code: T60.3X1S
+  description: Toxic effect of herbicides and fungicides, accidental (unintentional), sequela
+- id: t_T60_3X2A
+  type: terminal
+  code: T60.3X2A
+  description: Toxic effect of herbicides and fungicides, intentional self-harm, initial encounter
+- id: t_T60_3X2D
+  type: terminal
+  code: T60.3X2D
+  description: Toxic effect of herbicides and fungicides, intentional self-harm, subsequent encounter
+- id: t_T60_3X2S
+  type: terminal
+  code: T60.3X2S
+  description: Toxic effect of herbicides and fungicides, intentional self-harm, sequela
+- id: t_T60_3X3A
+  type: terminal
+  code: T60.3X3A
+  description: Toxic effect of herbicides and fungicides, assault, initial encounter
+- id: t_T60_3X3D
+  type: terminal
+  code: T60.3X3D
+  description: Toxic effect of herbicides and fungicides, assault, subsequent encounter
+- id: t_T60_3X3S
+  type: terminal
+  code: T60.3X3S
+  description: Toxic effect of herbicides and fungicides, assault, sequela
+- id: t_T60_3X4A
+  type: terminal
+  code: T60.3X4A
+  description: Toxic effect of herbicides and fungicides, undetermined, initial encounter
+- id: t_T60_3X4D
+  type: terminal
+  code: T60.3X4D
+  description: Toxic effect of herbicides and fungicides, undetermined, subsequent encounter
+- id: t_T60_3X4S
+  type: terminal
+  code: T60.3X4S
+  description: Toxic effect of herbicides and fungicides, undetermined, sequela
+- id: t_T60_4X1A
+  type: terminal
+  code: T60.4X1A
+  description: Toxic effect of rodenticides, accidental (unintentional), initial encounter
+- id: t_T60_4X1D
+  type: terminal
+  code: T60.4X1D
+  description: Toxic effect of rodenticides, accidental (unintentional), subsequent encounter
+- id: t_T60_4X1S
+  type: terminal
+  code: T60.4X1S
+  description: Toxic effect of rodenticides, accidental (unintentional), sequela
+- id: t_T60_4X2A
+  type: terminal
+  code: T60.4X2A
+  description: Toxic effect of rodenticides, intentional self-harm, initial encounter
+- id: t_T60_4X2D
+  type: terminal
+  code: T60.4X2D
+  description: Toxic effect of rodenticides, intentional self-harm, subsequent encounter
+- id: t_T60_4X2S
+  type: terminal
+  code: T60.4X2S
+  description: Toxic effect of rodenticides, intentional self-harm, sequela
+- id: t_T60_4X3A
+  type: terminal
+  code: T60.4X3A
+  description: Toxic effect of rodenticides, assault, initial encounter
+- id: t_T60_4X3D
+  type: terminal
+  code: T60.4X3D
+  description: Toxic effect of rodenticides, assault, subsequent encounter
+- id: t_T60_4X3S
+  type: terminal
+  code: T60.4X3S
+  description: Toxic effect of rodenticides, assault, sequela
+- id: t_T60_4X4A
+  type: terminal
+  code: T60.4X4A
+  description: Toxic effect of rodenticides, undetermined, initial encounter
+- id: t_T60_4X4D
+  type: terminal
+  code: T60.4X4D
+  description: Toxic effect of rodenticides, undetermined, subsequent encounter
+- id: t_T60_4X4S
+  type: terminal
+  code: T60.4X4S
+  description: Toxic effect of rodenticides, undetermined, sequela
+- id: t_T60_8X1A
+  type: terminal
+  code: T60.8X1A
+  description: Toxic effect of other pesticides, accidental (unintentional), initial encounter
+- id: t_T60_8X1D
+  type: terminal
+  code: T60.8X1D
+  description: Toxic effect of other pesticides, accidental (unintentional), subsequent encounter
+- id: t_T60_8X1S
+  type: terminal
+  code: T60.8X1S
+  description: Toxic effect of other pesticides, accidental (unintentional), sequela
+- id: t_T60_8X2A
+  type: terminal
+  code: T60.8X2A
+  description: Toxic effect of other pesticides, intentional self-harm, initial encounter
+- id: t_T60_8X2D
+  type: terminal
+  code: T60.8X2D
+  description: Toxic effect of other pesticides, intentional self-harm, subsequent encounter
+- id: t_T60_8X2S
+  type: terminal
+  code: T60.8X2S
+  description: Toxic effect of other pesticides, intentional self-harm, sequela
+- id: t_T60_8X3A
+  type: terminal
+  code: T60.8X3A
+  description: Toxic effect of other pesticides, assault, initial encounter
+- id: t_T60_8X3D
+  type: terminal
+  code: T60.8X3D
+  description: Toxic effect of other pesticides, assault, subsequent encounter
+- id: t_T60_8X3S
+  type: terminal
+  code: T60.8X3S
+  description: Toxic effect of other pesticides, assault, sequela
+- id: t_T60_8X4A
+  type: terminal
+  code: T60.8X4A
+  description: Toxic effect of other pesticides, undetermined, initial encounter
+- id: t_T60_8X4D
+  type: terminal
+  code: T60.8X4D
+  description: Toxic effect of other pesticides, undetermined, subsequent encounter
+- id: t_T60_8X4S
+  type: terminal
+  code: T60.8X4S
+  description: Toxic effect of other pesticides, undetermined, sequela
+- id: t_T60_91XA
+  type: terminal
+  code: T60.91XA
+  description: Toxic effect of unspecified pesticide, accidental (unintentional), initial encounter
+- id: t_T60_91XD
+  type: terminal
+  code: T60.91XD
+  description: Toxic effect of unspecified pesticide, accidental (unintentional), subsequent encounter
+- id: t_T60_91XS
+  type: terminal
+  code: T60.91XS
+  description: Toxic effect of unspecified pesticide, accidental (unintentional), sequela
+- id: t_T60_92XA
+  type: terminal
+  code: T60.92XA
+  description: Toxic effect of unspecified pesticide, intentional self-harm, initial encounter
+- id: t_T60_92XD
+  type: terminal
+  code: T60.92XD
+  description: Toxic effect of unspecified pesticide, intentional self-harm, subsequent encounter
+- id: t_T60_92XS
+  type: terminal
+  code: T60.92XS
+  description: Toxic effect of unspecified pesticide, intentional self-harm, sequela
+- id: t_T60_93XA
+  type: terminal
+  code: T60.93XA
+  description: Toxic effect of unspecified pesticide, assault, initial encounter
+- id: t_T60_93XD
+  type: terminal
+  code: T60.93XD
+  description: Toxic effect of unspecified pesticide, assault, subsequent encounter
+- id: t_T60_93XS
+  type: terminal
+  code: T60.93XS
+  description: Toxic effect of unspecified pesticide, assault, sequela
+- id: t_T60_94XA
+  type: terminal
+  code: T60.94XA
+  description: Toxic effect of unspecified pesticide, undetermined, initial encounter
+- id: t_T60_94XD
+  type: terminal
+  code: T60.94XD
+  description: Toxic effect of unspecified pesticide, undetermined, subsequent encounter
+- id: t_T60_94XS
+  type: terminal
+  code: T60.94XS
+  description: Toxic effect of unspecified pesticide, undetermined, sequela

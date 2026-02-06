@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D48
+  title: Neoplasm of uncertain behavior of other and unspecified sites
+  description: Guided coding for neoplasm of uncertain behavior of other and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D48
+nodes:
+- id: q_D48
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of other and unspecified sites:'
+  answers:
+  - text: bone and articular cartilage
+    code: bone_and_articular_cartilage
+    next: t_D48_0
+  - text: connective and other soft tissue
+    code: connective_and_other_soft_tiss
+    next: q_D48_1
+  - text: peripheral nerves and autonomic nervous system
+    code: peripheral_nerves_and_autonomi
+    next: t_D48_2
+  - text: retroperitoneum
+    code: retroperitoneum
+    next: t_D48_3
+  - text: peritoneum
+    code: peritoneum
+    next: t_D48_4
+  - text: skin
+    code: skin
+    next: t_D48_5
+  - text: breast
+    code: breast
+    next: q_D48_6
+  - text: specified sites
+    code: specified_sites
+    next: t_D48_7
+  - text: behavior, unspecified
+    code: behavior_unspecified
+    next: t_D48_9
+- id: q_D48_11
+  type: question
+  question: 'Select the specific type of desmoid tumor:'
+  answers:
+  - text: of head and neck
+    code: of_head_and_neck
+    next: t_D48_110
+  - text: of chest wall
+    code: of_chest_wall
+    next: t_D48_111
+  - text: intrathoracic
+    code: intrathoracic
+    next: t_D48_112
+  - text: of abdominal wall
+    code: of_abdominal_wall
+    next: t_D48_113
+  - text: intraabdominal
+    code: intraabdominal
+    next: t_D48_114
+  - text: of upper extremity and shoulder girdle
+    code: of_upper_extremity_and_shoulde
+    next: t_D48_115
+  - text: of lower extremity and pelvic girdle
+    code: of_lower_extremity_and_pelvic_
+    next: t_D48_116
+  - text: of back
+    code: of_back
+    next: t_D48_117
+  - text: of other site
+    code: of_other_site
+    next: t_D48_118
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_D48_119
+- id: q_D48_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Desmoid tumor
+    code: desmoid_tumor
+    next: q_D48_11
+  - text: Other specified neoplasm of uncertain behavior of connective and other soft tissue
+    code: other_specified_neoplasm_of_un
+    next: t_D48_19
+- id: q_D48_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D48_60
+  - text: right breast
+    code: right_breast
+    next: t_D48_61
+  - text: left breast
+    code: left_breast
+    next: t_D48_62
+- id: t_D48_0
+  type: terminal
+  code: D48.0
+  description: Neoplasm of uncertain behavior of bone and articular cartilage
+- id: t_D48_110
+  type: terminal
+  code: D48.110
+  description: Desmoid tumor of head and neck
+- id: t_D48_111
+  type: terminal
+  code: D48.111
+  description: Desmoid tumor of chest wall
+- id: t_D48_112
+  type: terminal
+  code: D48.112
+  description: Desmoid tumor, intrathoracic
+- id: t_D48_113
+  type: terminal
+  code: D48.113
+  description: Desmoid tumor of abdominal wall
+- id: t_D48_114
+  type: terminal
+  code: D48.114
+  description: Desmoid tumor, intraabdominal
+- id: t_D48_115
+  type: terminal
+  code: D48.115
+  description: Desmoid tumor of upper extremity and shoulder girdle
+- id: t_D48_116
+  type: terminal
+  code: D48.116
+  description: Desmoid tumor of lower extremity and pelvic girdle
+- id: t_D48_117
+  type: terminal
+  code: D48.117
+  description: Desmoid tumor of back
+- id: t_D48_118
+  type: terminal
+  code: D48.118
+  description: Desmoid tumor of other site
+- id: t_D48_119
+  type: terminal
+  code: D48.119
+  description: Desmoid tumor of unspecified site
+- id: t_D48_19
+  type: terminal
+  code: D48.19
+  description: Other specified neoplasm of uncertain behavior of connective and other soft tissue
+- id: t_D48_2
+  type: terminal
+  code: D48.2
+  description: Neoplasm of uncertain behavior of peripheral nerves and autonomic nervous system
+- id: t_D48_3
+  type: terminal
+  code: D48.3
+  description: Neoplasm of uncertain behavior of retroperitoneum
+- id: t_D48_4
+  type: terminal
+  code: D48.4
+  description: Neoplasm of uncertain behavior of peritoneum
+- id: t_D48_5
+  type: terminal
+  code: D48.5
+  description: Neoplasm of uncertain behavior of skin
+- id: t_D48_60
+  type: terminal
+  code: D48.60
+  description: Neoplasm of uncertain behavior of unspecified breast
+- id: t_D48_61
+  type: terminal
+  code: D48.61
+  description: Neoplasm of uncertain behavior of right breast
+- id: t_D48_62
+  type: terminal
+  code: D48.62
+  description: Neoplasm of uncertain behavior of left breast
+- id: t_D48_7
+  type: terminal
+  code: D48.7
+  description: Neoplasm of uncertain behavior of other specified sites
+- id: t_D48_9
+  type: terminal
+  code: D48.9
+  description: Neoplasm of uncertain behavior, unspecified

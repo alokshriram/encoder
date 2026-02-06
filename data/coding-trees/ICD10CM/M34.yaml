@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M34
+  title: Systemic sclerosis [scleroderma]
+  description: Guided coding for systemic sclerosis [scleroderma]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M34
+nodes:
+- id: q_M34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Progressive systemic sclerosis
+    code: progressive_systemic_sclerosis
+    next: t_M34_0
+  - text: CR(E)ST syndrome
+    code: cr_e_st_syndrome
+    next: t_M34_1
+  - text: induced by drug and chemical
+    code: induced_by_drug_and_chemical
+    next: t_M34_2
+  - text: Other forms of systemic sclerosis
+    code: other_forms_of_systemic_sclero
+    next: q_M34_8
+  - text: sclerosis, unspecified
+    code: sclerosis_unspecified
+    next: t_M34_9
+- id: q_M34_8
+  type: question
+  question: 'Select the specific type of other forms of systemic sclerosis:'
+  answers:
+  - text: Systemic sclerosis with lung involvement
+    code: systemic_sclerosis_with_lung_i
+    next: t_M34_81
+  - text: Systemic sclerosis with myopathy
+    code: systemic_sclerosis_with_myopat
+    next: t_M34_82
+  - text: Systemic sclerosis with polyneuropathy
+    code: systemic_sclerosis_with_polyne
+    next: t_M34_83
+  - text: systemic sclerosis
+    code: systemic_sclerosis
+    next: t_M34_89
+- id: t_M34_0
+  type: terminal
+  code: M34.0
+  description: Progressive systemic sclerosis
+- id: t_M34_1
+  type: terminal
+  code: M34.1
+  description: CR(E)ST syndrome
+- id: t_M34_2
+  type: terminal
+  code: M34.2
+  description: Systemic sclerosis induced by drug and chemical
+- id: t_M34_81
+  type: terminal
+  code: M34.81
+  description: Systemic sclerosis with lung involvement
+- id: t_M34_82
+  type: terminal
+  code: M34.82
+  description: Systemic sclerosis with myopathy
+- id: t_M34_83
+  type: terminal
+  code: M34.83
+  description: Systemic sclerosis with polyneuropathy
+- id: t_M34_89
+  type: terminal
+  code: M34.89
+  description: Other systemic sclerosis
+- id: t_M34_9
+  type: terminal
+  code: M34.9
+  description: Systemic sclerosis, unspecified

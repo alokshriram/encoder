@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W54
+  title: Contact with dog
+  description: Guided coding for contact with dog
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W54
+nodes:
+- id: q_W54
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bitten by dog
+    code: bitten_by_dog
+    next: q_W54_0
+  - text: Struck by dog
+    code: struck_by_dog
+    next: q_W54_1
+  - text: Other contact with dog
+    code: other_contact_with_dog
+    next: q_W54_8
+- id: q_W54_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W54_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W54_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W54_0XXS
+- id: q_W54_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W54_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W54_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W54_1XXS
+- id: q_W54_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W54_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W54_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W54_8XXS
+- id: t_W54_0XXA
+  type: terminal
+  code: W54.0XXA
+  description: Bitten by dog, initial encounter
+- id: t_W54_0XXD
+  type: terminal
+  code: W54.0XXD
+  description: Bitten by dog, subsequent encounter
+- id: t_W54_0XXS
+  type: terminal
+  code: W54.0XXS
+  description: Bitten by dog, sequela
+- id: t_W54_1XXA
+  type: terminal
+  code: W54.1XXA
+  description: Struck by dog, initial encounter
+- id: t_W54_1XXD
+  type: terminal
+  code: W54.1XXD
+  description: Struck by dog, subsequent encounter
+- id: t_W54_1XXS
+  type: terminal
+  code: W54.1XXS
+  description: Struck by dog, sequela
+- id: t_W54_8XXA
+  type: terminal
+  code: W54.8XXA
+  description: Other contact with dog, initial encounter
+- id: t_W54_8XXD
+  type: terminal
+  code: W54.8XXD
+  description: Other contact with dog, subsequent encounter
+- id: t_W54_8XXS
+  type: terminal
+  code: W54.8XXS
+  description: Other contact with dog, sequela

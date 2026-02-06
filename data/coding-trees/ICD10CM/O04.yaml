@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O04
+  title: Complications following (induced) termination of pregnancy
+  description: Guided coding for complications following (induced) termination of pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O04
+nodes:
+- id: q_O04
+  type: question
+  question: 'Select the specific type of complications following (induced) termination of pregnancy:'
+  answers:
+  - text: Genital tract and pelvic infection following (induced) termination of pregnancy
+    code: genital_tract_and_pelvic_infec
+    next: t_O04_5
+  - text: Delayed or excessive hemorrhage following (induced) termination of pregnancy
+    code: delayed_or_excessive_hemorrhag
+    next: t_O04_6
+  - text: Embolism following (induced) termination of pregnancy
+    code: embolism_following_induced_ter
+    next: t_O04_7
+  - text: (Induced) termination of pregnancy with other and unspecified complications
+    code: induced_termination_of_pregnan
+    next: q_O04_8
+- id: q_O04_8
+  type: question
+  question: 'Select the specific type of (induced) termination of pregnancy with other and unspecified complications:'
+  answers:
+  - text: unspecified complications
+    code: unspecified_complications
+    next: t_O04_80
+  - text: Shock following (induced) termination of pregnancy
+    code: shock_following_induced_termin
+    next: t_O04_81
+  - text: Renal failure following (induced) termination of pregnancy
+    code: renal_failure_following_induce
+    next: t_O04_82
+  - text: Metabolic disorder following (induced) termination of pregnancy
+    code: metabolic_disorder_following_i
+    next: t_O04_83
+  - text: Damage to pelvic organs following (induced) termination of pregnancy
+    code: damage_to_pelvic_organs_follow
+    next: t_O04_84
+  - text: Other venous complications following (induced) termination of pregnancy
+    code: other_venous_complications_fol
+    next: t_O04_85
+  - text: Cardiac arrest following (induced) termination of pregnancy
+    code: cardiac_arrest_following_induc
+    next: t_O04_86
+  - text: Sepsis following (induced) termination of pregnancy
+    code: sepsis_following_induced_termi
+    next: t_O04_87
+  - text: Urinary tract infection following (induced) termination of pregnancy
+    code: urinary_tract_infection_follow
+    next: t_O04_88
+  - text: complications
+    code: complications
+    next: t_O04_89
+- id: t_O04_5
+  type: terminal
+  code: O04.5
+  description: Genital tract and pelvic infection following (induced) termination of pregnancy
+- id: t_O04_6
+  type: terminal
+  code: O04.6
+  description: Delayed or excessive hemorrhage following (induced) termination of pregnancy
+- id: t_O04_7
+  type: terminal
+  code: O04.7
+  description: Embolism following (induced) termination of pregnancy
+- id: t_O04_80
+  type: terminal
+  code: O04.80
+  description: (Induced) termination of pregnancy with unspecified complications
+- id: t_O04_81
+  type: terminal
+  code: O04.81
+  description: Shock following (induced) termination of pregnancy
+- id: t_O04_82
+  type: terminal
+  code: O04.82
+  description: Renal failure following (induced) termination of pregnancy
+- id: t_O04_83
+  type: terminal
+  code: O04.83
+  description: Metabolic disorder following (induced) termination of pregnancy
+- id: t_O04_84
+  type: terminal
+  code: O04.84
+  description: Damage to pelvic organs following (induced) termination of pregnancy
+- id: t_O04_85
+  type: terminal
+  code: O04.85
+  description: Other venous complications following (induced) termination of pregnancy
+- id: t_O04_86
+  type: terminal
+  code: O04.86
+  description: Cardiac arrest following (induced) termination of pregnancy
+- id: t_O04_87
+  type: terminal
+  code: O04.87
+  description: Sepsis following (induced) termination of pregnancy
+- id: t_O04_88
+  type: terminal
+  code: O04.88
+  description: Urinary tract infection following (induced) termination of pregnancy
+- id: t_O04_89
+  type: terminal
+  code: O04.89
+  description: (Induced) termination of pregnancy with other complications

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P77
+  title: Necrotizing enterocolitis of newborn
+  description: Guided coding for necrotizing enterocolitis of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P77
+nodes:
+- id: q_P77
+  type: question
+  question: 'Select the specific type of necrotizing enterocolitis of newborn:'
+  answers:
+  - text: Stage 1 necrotizing enterocolitis in newborn
+    code: stage_1_necrotizing_enterocoli
+    next: t_P77_1
+  - text: Stage 2 necrotizing enterocolitis in newborn
+    code: stage_2_necrotizing_enterocoli
+    next: t_P77_2
+  - text: Stage 3 necrotizing enterocolitis in newborn
+    code: stage_3_necrotizing_enterocoli
+    next: t_P77_3
+  - text: in newborn, unspecified
+    code: in_newborn_unspecified
+    next: t_P77_9
+- id: t_P77_1
+  type: terminal
+  code: P77.1
+  description: Stage 1 necrotizing enterocolitis in newborn
+- id: t_P77_2
+  type: terminal
+  code: P77.2
+  description: Stage 2 necrotizing enterocolitis in newborn
+- id: t_P77_3
+  type: terminal
+  code: P77.3
+  description: Stage 3 necrotizing enterocolitis in newborn
+- id: t_P77_9
+  type: terminal
+  code: P77.9
+  description: Necrotizing enterocolitis in newborn, unspecified

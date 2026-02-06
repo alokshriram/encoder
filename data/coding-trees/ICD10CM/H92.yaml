@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H92
+  title: Otalgia and effusion of ear
+  description: Guided coding for otalgia and effusion of ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H92
+nodes:
+- id: q_H92
+  type: question
+  question: 'Select the specific type of otalgia and effusion of ear:'
+  answers:
+  - text: Otalgia
+    code: otalgia
+    next: q_H92_0
+  - text: Otorrhea
+    code: otorrhea
+    next: q_H92_1
+  - text: Otorrhagia
+    code: otorrhagia
+    next: q_H92_2
+- id: q_H92_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H92_01
+  - text: left ear
+    code: left_ear
+    next: t_H92_02
+  - text: bilateral
+    code: bilateral
+    next: t_H92_03
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H92_09
+- id: q_H92_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H92_10
+  - text: right ear
+    code: right_ear
+    next: t_H92_11
+  - text: left ear
+    code: left_ear
+    next: t_H92_12
+  - text: bilateral
+    code: bilateral
+    next: t_H92_13
+- id: q_H92_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H92_20
+  - text: right ear
+    code: right_ear
+    next: t_H92_21
+  - text: left ear
+    code: left_ear
+    next: t_H92_22
+  - text: bilateral
+    code: bilateral
+    next: t_H92_23
+- id: t_H92_01
+  type: terminal
+  code: H92.01
+  description: Otalgia, right ear
+- id: t_H92_02
+  type: terminal
+  code: H92.02
+  description: Otalgia, left ear
+- id: t_H92_03
+  type: terminal
+  code: H92.03
+  description: Otalgia, bilateral
+- id: t_H92_09
+  type: terminal
+  code: H92.09
+  description: Otalgia, unspecified ear
+- id: t_H92_10
+  type: terminal
+  code: H92.10
+  description: Otorrhea, unspecified ear
+- id: t_H92_11
+  type: terminal
+  code: H92.11
+  description: Otorrhea, right ear
+- id: t_H92_12
+  type: terminal
+  code: H92.12
+  description: Otorrhea, left ear
+- id: t_H92_13
+  type: terminal
+  code: H92.13
+  description: Otorrhea, bilateral
+- id: t_H92_20
+  type: terminal
+  code: H92.20
+  description: Otorrhagia, unspecified ear
+- id: t_H92_21
+  type: terminal
+  code: H92.21
+  description: Otorrhagia, right ear
+- id: t_H92_22
+  type: terminal
+  code: H92.22
+  description: Otorrhagia, left ear
+- id: t_H92_23
+  type: terminal
+  code: H92.23
+  description: Otorrhagia, bilateral

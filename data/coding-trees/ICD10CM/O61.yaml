@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O61
+  title: Failed induction of labor
+  description: Guided coding for failed induction of labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O61
+nodes:
+- id: q_O61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: medical induction of labor
+    code: medical_induction_of_labor
+    next: t_O61_0
+  - text: instrumental induction of labor
+    code: instrumental_induction_of_labo
+    next: t_O61_1
+  - text: Other failed induction of labor
+    code: other_failed_induction_of_labo
+    next: t_O61_8
+  - text: unspecified
+    code: unspecified
+    next: t_O61_9
+- id: t_O61_0
+  type: terminal
+  code: O61.0
+  description: Failed medical induction of labor
+- id: t_O61_1
+  type: terminal
+  code: O61.1
+  description: Failed instrumental induction of labor
+- id: t_O61_8
+  type: terminal
+  code: O61.8
+  description: Other failed induction of labor
+- id: t_O61_9
+  type: terminal
+  code: O61.9
+  description: Failed induction of labor, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P57
+  title: Kernicterus
+  description: Guided coding for kernicterus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P57
+nodes:
+- id: q_P57
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to isoimmunization
+    code: due_to_isoimmunization
+    next: t_P57_0
+  - text: Other specified kernicterus
+    code: other_specified_kernicterus
+    next: t_P57_8
+  - text: unspecified
+    code: unspecified
+    next: t_P57_9
+- id: t_P57_0
+  type: terminal
+  code: P57.0
+  description: Kernicterus due to isoimmunization
+- id: t_P57_8
+  type: terminal
+  code: P57.8
+  description: Other specified kernicterus
+- id: t_P57_9
+  type: terminal
+  code: P57.9
+  description: Kernicterus, unspecified

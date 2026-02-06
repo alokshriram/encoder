@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y77
+  title: Ophthalmic devices associated with adverse incidents
+  description: Guided coding for ophthalmic devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y77
+nodes:
+- id: q_Y77
+  type: question
+  question: 'Select the specific type of ophthalmic devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring ophthalmic devices associated with adverse incidents
+    code: diagnostic_and_monitoring_opht
+    next: t_Y77_0
+  - text: Therapeutic (nonsurgical) and rehabilitative ophthalmic devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: q_Y77_1
+  - text: Prosthetic and other implants, materials and accessory ophthalmic devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y77_2
+  - text: Surgical instruments, materials and ophthalmic devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y77_3
+  - text: Miscellaneous ophthalmic devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_ophthalmic_devic
+    next: t_Y77_8
+- id: q_Y77_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contact lens associated with adverse incidents
+    code: contact_lens_associated_with_a
+    next: t_Y77_11
+  - text: Other therapeutic (nonsurgical) and rehabilitative ophthalmic devices associated with adverse incidents
+    code: other_therapeutic_nonsurgical_
+    next: t_Y77_19
+- id: t_Y77_0
+  type: terminal
+  code: Y77.0
+  description: Diagnostic and monitoring ophthalmic devices associated with adverse incidents
+- id: t_Y77_11
+  type: terminal
+  code: Y77.11
+  description: Contact lens associated with adverse incidents
+- id: t_Y77_19
+  type: terminal
+  code: Y77.19
+  description: Other therapeutic (nonsurgical) and rehabilitative ophthalmic devices associated with adverse incidents
+- id: t_Y77_2
+  type: terminal
+  code: Y77.2
+  description: Prosthetic and other implants, materials and accessory ophthalmic devices associated with adverse incidents
+- id: t_Y77_3
+  type: terminal
+  code: Y77.3
+  description: Surgical instruments, materials and ophthalmic devices (including sutures) associated with adverse incidents
+- id: t_Y77_8
+  type: terminal
+  code: Y77.8
+  description: Miscellaneous ophthalmic devices associated with adverse incidents, not elsewhere classified

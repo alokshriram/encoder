@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L50
+  title: Urticaria
+  description: Guided coding for urticaria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L50
+nodes:
+- id: q_L50
+  type: question
+  question: 'Select the specific type of urticaria:'
+  answers:
+  - text: Allergic urticaria
+    code: allergic_urticaria
+    next: t_L50_0
+  - text: Idiopathic urticaria
+    code: idiopathic_urticaria
+    next: t_L50_1
+  - text: due to cold and heat
+    code: due_to_cold_and_heat
+    next: t_L50_2
+  - text: Dermatographic urticaria
+    code: dermatographic_urticaria
+    next: t_L50_3
+  - text: Vibratory urticaria
+    code: vibratory_urticaria
+    next: t_L50_4
+  - text: Cholinergic urticaria
+    code: cholinergic_urticaria
+    next: t_L50_5
+  - text: Contact urticaria
+    code: contact_urticaria
+    next: t_L50_6
+  - text: Other urticaria
+    code: other_urticaria
+    next: t_L50_8
+  - text: unspecified
+    code: unspecified
+    next: t_L50_9
+- id: t_L50_0
+  type: terminal
+  code: L50.0
+  description: Allergic urticaria
+- id: t_L50_1
+  type: terminal
+  code: L50.1
+  description: Idiopathic urticaria
+- id: t_L50_2
+  type: terminal
+  code: L50.2
+  description: Urticaria due to cold and heat
+- id: t_L50_3
+  type: terminal
+  code: L50.3
+  description: Dermatographic urticaria
+- id: t_L50_4
+  type: terminal
+  code: L50.4
+  description: Vibratory urticaria
+- id: t_L50_5
+  type: terminal
+  code: L50.5
+  description: Cholinergic urticaria
+- id: t_L50_6
+  type: terminal
+  code: L50.6
+  description: Contact urticaria
+- id: t_L50_8
+  type: terminal
+  code: L50.8
+  description: Other urticaria
+- id: t_L50_9
+  type: terminal
+  code: L50.9
+  description: Urticaria, unspecified

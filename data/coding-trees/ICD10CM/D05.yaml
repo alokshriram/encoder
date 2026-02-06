@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D05
+  title: Carcinoma in situ of breast
+  description: Guided coding for carcinoma in situ of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D05
+nodes:
+- id: q_D05
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lobular carcinoma in situ of breast
+    code: lobular_carcinoma_in_situ_of_b
+    next: q_D05_0
+  - text: Intraductal carcinoma in situ of breast
+    code: intraductal_carcinoma_in_situ_
+    next: q_D05_1
+  - text: Other specified type of carcinoma in situ of breast
+    code: other_specified_type_of_carcin
+    next: q_D05_8
+  - text: Unspecified type of carcinoma in situ of breast
+    code: unspecified_type_of_carcinoma_
+    next: q_D05_9
+- id: q_D05_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D05_00
+  - text: right breast
+    code: right_breast
+    next: t_D05_01
+  - text: left breast
+    code: left_breast
+    next: t_D05_02
+- id: q_D05_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D05_10
+  - text: right breast
+    code: right_breast
+    next: t_D05_11
+  - text: left breast
+    code: left_breast
+    next: t_D05_12
+- id: q_D05_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D05_80
+  - text: right breast
+    code: right_breast
+    next: t_D05_81
+  - text: left breast
+    code: left_breast
+    next: t_D05_82
+- id: q_D05_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D05_90
+  - text: right breast
+    code: right_breast
+    next: t_D05_91
+  - text: left breast
+    code: left_breast
+    next: t_D05_92
+- id: t_D05_00
+  type: terminal
+  code: D05.00
+  description: Lobular carcinoma in situ of unspecified breast
+- id: t_D05_01
+  type: terminal
+  code: D05.01
+  description: Lobular carcinoma in situ of right breast
+- id: t_D05_02
+  type: terminal
+  code: D05.02
+  description: Lobular carcinoma in situ of left breast
+- id: t_D05_10
+  type: terminal
+  code: D05.10
+  description: Intraductal carcinoma in situ of unspecified breast
+- id: t_D05_11
+  type: terminal
+  code: D05.11
+  description: Intraductal carcinoma in situ of right breast
+- id: t_D05_12
+  type: terminal
+  code: D05.12
+  description: Intraductal carcinoma in situ of left breast
+- id: t_D05_80
+  type: terminal
+  code: D05.80
+  description: Other specified type of carcinoma in situ of unspecified breast
+- id: t_D05_81
+  type: terminal
+  code: D05.81
+  description: Other specified type of carcinoma in situ of right breast
+- id: t_D05_82
+  type: terminal
+  code: D05.82
+  description: Other specified type of carcinoma in situ of left breast
+- id: t_D05_90
+  type: terminal
+  code: D05.90
+  description: Unspecified type of carcinoma in situ of unspecified breast
+- id: t_D05_91
+  type: terminal
+  code: D05.91
+  description: Unspecified type of carcinoma in situ of right breast
+- id: t_D05_92
+  type: terminal
+  code: D05.92
+  description: Unspecified type of carcinoma in situ of left breast

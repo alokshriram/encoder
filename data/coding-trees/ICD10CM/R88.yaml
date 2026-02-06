@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R88
+  title: Abnormal findings in other body fluids and substances
+  description: Guided coding for abnormal findings in other body fluids and substances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R88
+nodes:
+- id: q_R88
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cloudy (hemodialysis) (peritoneal) dialysis effluent
+    code: cloudy_hemodialysis_peritoneal
+    next: t_R88_0
+  - text: Abnormal findings in other body fluids and substances
+    code: abnormal_findings_in_other_bod
+    next: t_R88_8
+- id: t_R88_0
+  type: terminal
+  code: R88.0
+  description: Cloudy (hemodialysis) (peritoneal) dialysis effluent
+- id: t_R88_8
+  type: terminal
+  code: R88.8
+  description: Abnormal findings in other body fluids and substances

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B78
+  title: Strongyloidiasis
+  description: Guided coding for strongyloidiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B78
+nodes:
+- id: q_B78
+  type: question
+  question: 'Select the specific type of strongyloidiasis:'
+  answers:
+  - text: Intestinal strongyloidiasis
+    code: intestinal_strongyloidiasis
+    next: t_B78_0
+  - text: Cutaneous strongyloidiasis
+    code: cutaneous_strongyloidiasis
+    next: t_B78_1
+  - text: Disseminated strongyloidiasis
+    code: disseminated_strongyloidiasis
+    next: t_B78_7
+  - text: unspecified
+    code: unspecified
+    next: t_B78_9
+- id: t_B78_0
+  type: terminal
+  code: B78.0
+  description: Intestinal strongyloidiasis
+- id: t_B78_1
+  type: terminal
+  code: B78.1
+  description: Cutaneous strongyloidiasis
+- id: t_B78_7
+  type: terminal
+  code: B78.7
+  description: Disseminated strongyloidiasis
+- id: t_B78_9
+  type: terminal
+  code: B78.9
+  description: Strongyloidiasis, unspecified

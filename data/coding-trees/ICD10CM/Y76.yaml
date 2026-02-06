@@ -1,0 +1,54 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y76
+  title: Obstetric and gynecological devices associated with adverse incidents
+  description: Guided coding for obstetric and gynecological devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y76
+nodes:
+- id: q_Y76
+  type: question
+  question: 'Select the specific type of obstetric and gynecological devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring obstetric and gynecological devices associated with adverse incidents
+    code: diagnostic_and_monitoring_obst
+    next: t_Y76_0
+  - text: Therapeutic (nonsurgical) and rehabilitative obstetric and gynecological devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y76_1
+  - text: Prosthetic and other implants, materials and accessory obstetric and gynecological devices associated with adverse
+      incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y76_2
+  - text: Surgical instruments, materials and obstetric and gynecological devices (including sutures) associated with adverse
+      incidents
+    code: surgical_instruments_materials
+    next: t_Y76_3
+  - text: Miscellaneous obstetric and gynecological devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_obstetric_and_gy
+    next: t_Y76_8
+- id: t_Y76_0
+  type: terminal
+  code: Y76.0
+  description: Diagnostic and monitoring obstetric and gynecological devices associated with adverse incidents
+- id: t_Y76_1
+  type: terminal
+  code: Y76.1
+  description: Therapeutic (nonsurgical) and rehabilitative obstetric and gynecological devices associated with adverse incidents
+- id: t_Y76_2
+  type: terminal
+  code: Y76.2
+  description: Prosthetic and other implants, materials and accessory obstetric and gynecological devices associated with
+    adverse incidents
+- id: t_Y76_3
+  type: terminal
+  code: Y76.3
+  description: Surgical instruments, materials and obstetric and gynecological devices (including sutures) associated with
+    adverse incidents
+- id: t_Y76_8
+  type: terminal
+  code: Y76.8
+  description: Miscellaneous obstetric and gynecological devices associated with adverse incidents, not elsewhere classified

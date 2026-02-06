@@ -1,0 +1,242 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F03
+  title: Unspecified dementia
+  description: Guided coding for unspecified dementia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F03
+nodes:
+- id: q_F03
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified severity
+    code: unspecified_severity
+    next: q_F03_9
+  - text: mild
+    code: mild
+    next: q_F03_A
+  - text: moderate
+    code: moderate
+    next: q_F03_B
+  - text: severe
+    code: severe
+    next: q_F03_C
+- id: q_F03_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F03_911
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F03_918
+- id: q_F03_9
+  type: question
+  question: 'Select the specific type of unspecified dementia, unspecified severity:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F03_90
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F03_91
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F03_92
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F03_93
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F03_94
+- id: q_F03_A1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F03_A11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F03_A18
+- id: q_F03_A
+  type: question
+  question: 'Select the specific type of unspecified dementia, mild:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F03_A0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F03_A1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F03_A2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F03_A3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F03_A4
+- id: q_F03_B1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F03_B11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F03_B18
+- id: q_F03_B
+  type: question
+  question: 'Select the specific type of unspecified dementia, moderate:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F03_B0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F03_B1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F03_B2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F03_B3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F03_B4
+- id: q_F03_C1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agitation
+    code: agitation
+    next: t_F03_C11
+  - text: other behavioral disturbance
+    code: other_behavioral_disturbance
+    next: t_F03_C18
+- id: q_F03_C
+  type: question
+  question: 'Select the specific type of unspecified dementia, severe:'
+  answers:
+  - text: without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+    code: without_behavioral_disturbance
+    next: t_F03_C0
+  - text: with behavioral disturbance
+    code: with_behavioral_disturbance
+    next: q_F03_C1
+  - text: with psychotic disturbance
+    code: with_psychotic_disturbance
+    next: t_F03_C2
+  - text: with mood disturbance
+    code: with_mood_disturbance
+    next: t_F03_C3
+  - text: with anxiety
+    code: with_anxiety
+    next: t_F03_C4
+- id: t_F03_90
+  type: terminal
+  code: F03.90
+  description: Unspecified dementia, unspecified severity, without behavioral disturbance, psychotic disturbance, mood disturbance,
+    and anxiety
+- id: t_F03_911
+  type: terminal
+  code: F03.911
+  description: Unspecified dementia, unspecified severity, with agitation
+- id: t_F03_918
+  type: terminal
+  code: F03.918
+  description: Unspecified dementia, unspecified severity, with other behavioral disturbance
+- id: t_F03_92
+  type: terminal
+  code: F03.92
+  description: Unspecified dementia, unspecified severity, with psychotic disturbance
+- id: t_F03_93
+  type: terminal
+  code: F03.93
+  description: Unspecified dementia, unspecified severity, with mood disturbance
+- id: t_F03_94
+  type: terminal
+  code: F03.94
+  description: Unspecified dementia, unspecified severity, with anxiety
+- id: t_F03_A0
+  type: terminal
+  code: F03.A0
+  description: Unspecified dementia, mild, without behavioral disturbance, psychotic disturbance, mood disturbance, and anxiety
+- id: t_F03_A11
+  type: terminal
+  code: F03.A11
+  description: Unspecified dementia, mild, with agitation
+- id: t_F03_A18
+  type: terminal
+  code: F03.A18
+  description: Unspecified dementia, mild, with other behavioral disturbance
+- id: t_F03_A2
+  type: terminal
+  code: F03.A2
+  description: Unspecified dementia, mild, with psychotic disturbance
+- id: t_F03_A3
+  type: terminal
+  code: F03.A3
+  description: Unspecified dementia, mild, with mood disturbance
+- id: t_F03_A4
+  type: terminal
+  code: F03.A4
+  description: Unspecified dementia, mild, with anxiety
+- id: t_F03_B0
+  type: terminal
+  code: F03.B0
+  description: Unspecified dementia, moderate, without behavioral disturbance, psychotic disturbance, mood disturbance, and
+    anxiety
+- id: t_F03_B11
+  type: terminal
+  code: F03.B11
+  description: Unspecified dementia, moderate, with agitation
+- id: t_F03_B18
+  type: terminal
+  code: F03.B18
+  description: Unspecified dementia, moderate, with other behavioral disturbance
+- id: t_F03_B2
+  type: terminal
+  code: F03.B2
+  description: Unspecified dementia, moderate, with psychotic disturbance
+- id: t_F03_B3
+  type: terminal
+  code: F03.B3
+  description: Unspecified dementia, moderate, with mood disturbance
+- id: t_F03_B4
+  type: terminal
+  code: F03.B4
+  description: Unspecified dementia, moderate, with anxiety
+- id: t_F03_C0
+  type: terminal
+  code: F03.C0
+  description: Unspecified dementia, severe, without behavioral disturbance, psychotic disturbance, mood disturbance, and
+    anxiety
+- id: t_F03_C11
+  type: terminal
+  code: F03.C11
+  description: Unspecified dementia, severe, with agitation
+- id: t_F03_C18
+  type: terminal
+  code: F03.C18
+  description: Unspecified dementia, severe, with other behavioral disturbance
+- id: t_F03_C2
+  type: terminal
+  code: F03.C2
+  description: Unspecified dementia, severe, with psychotic disturbance
+- id: t_F03_C3
+  type: terminal
+  code: F03.C3
+  description: Unspecified dementia, severe, with mood disturbance
+- id: t_F03_C4
+  type: terminal
+  code: F03.C4
+  description: Unspecified dementia, severe, with anxiety

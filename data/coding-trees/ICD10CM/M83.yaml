@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M83
+  title: Adult osteomalacia
+  description: Guided coding for adult osteomalacia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M83
+nodes:
+- id: q_M83
+  type: question
+  question: 'Select the specific type of adult osteomalacia:'
+  answers:
+  - text: Puerperal osteomalacia
+    code: puerperal_osteomalacia
+    next: t_M83_0
+  - text: Senile osteomalacia
+    code: senile_osteomalacia
+    next: t_M83_1
+  - text: due to malabsorption
+    code: due_to_malabsorption
+    next: t_M83_2
+  - text: due to malnutrition
+    code: due_to_malnutrition
+    next: t_M83_3
+  - text: Aluminum bone disease
+    code: aluminum_bone_disease
+    next: t_M83_4
+  - text: Other drug-induced osteomalacia in adults
+    code: other_drug_induced_osteomalaci
+    next: t_M83_5
+  - text: Other adult osteomalacia
+    code: other_adult_osteomalacia
+    next: t_M83_8
+  - text: unspecified
+    code: unspecified
+    next: t_M83_9
+- id: t_M83_0
+  type: terminal
+  code: M83.0
+  description: Puerperal osteomalacia
+- id: t_M83_1
+  type: terminal
+  code: M83.1
+  description: Senile osteomalacia
+- id: t_M83_2
+  type: terminal
+  code: M83.2
+  description: Adult osteomalacia due to malabsorption
+- id: t_M83_3
+  type: terminal
+  code: M83.3
+  description: Adult osteomalacia due to malnutrition
+- id: t_M83_4
+  type: terminal
+  code: M83.4
+  description: Aluminum bone disease
+- id: t_M83_5
+  type: terminal
+  code: M83.5
+  description: Other drug-induced osteomalacia in adults
+- id: t_M83_8
+  type: terminal
+  code: M83.8
+  description: Other adult osteomalacia
+- id: t_M83_9
+  type: terminal
+  code: M83.9
+  description: Adult osteomalacia, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X93
+  title: Assault by handgun discharge
+  description: Guided coding for assault by handgun discharge
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X93
+nodes:
+- id: q_X93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X93_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X93_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X93_XXXS
+- id: t_X93_XXXA
+  type: terminal
+  code: X93.XXXA
+  description: Assault by handgun discharge, initial encounter
+- id: t_X93_XXXD
+  type: terminal
+  code: X93.XXXD
+  description: Assault by handgun discharge, subsequent encounter
+- id: t_X93_XXXS
+  type: terminal
+  code: X93.XXXS
+  description: Assault by handgun discharge, sequela

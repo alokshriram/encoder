@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O15
+  title: Eclampsia
+  description: Guided coding for eclampsia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O15
+nodes:
+- id: q_O15
+  type: question
+  question: 'Select the specific type of eclampsia:'
+  answers:
+  - text: complicating pregnancy
+    code: complicating_pregnancy
+    next: q_O15_0
+  - text: complicating labor
+    code: complicating_labor
+    next: t_O15_1
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O15_2
+  - text: unspecified as to time period
+    code: unspecified_as_to_time_period
+    next: t_O15_9
+- id: q_O15_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O15_00
+  - text: second trimester
+    code: second_trimester
+    next: t_O15_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O15_03
+- id: t_O15_00
+  type: terminal
+  code: O15.00
+  description: Eclampsia complicating pregnancy, unspecified trimester
+- id: t_O15_02
+  type: terminal
+  code: O15.02
+  description: Eclampsia complicating pregnancy, second trimester
+- id: t_O15_03
+  type: terminal
+  code: O15.03
+  description: Eclampsia complicating pregnancy, third trimester
+- id: t_O15_1
+  type: terminal
+  code: O15.1
+  description: Eclampsia complicating labor
+- id: t_O15_2
+  type: terminal
+  code: O15.2
+  description: Eclampsia complicating the puerperium
+- id: t_O15_9
+  type: terminal
+  code: O15.9
+  description: Eclampsia, unspecified as to time period

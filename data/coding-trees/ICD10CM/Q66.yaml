@@ -1,0 +1,316 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q66
+  title: Congenital deformities of feet
+  description: Guided coding for congenital deformities of feet
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q66
+nodes:
+- id: q_Q66
+  type: question
+  question: 'Select the specific type of congenital deformities of feet:'
+  answers:
+  - text: talipes equinovarus
+    code: talipes_equinovarus
+    next: q_Q66_0
+  - text: talipes calcaneovarus
+    code: talipes_calcaneovarus
+    next: q_Q66_1
+  - text: metatarsus (primus) varus
+    code: metatarsus_primus_varus
+    next: q_Q66_2
+  - text: Other congenital varus deformities of feet
+    code: other_congenital_varus_deformi
+    next: q_Q66_3
+  - text: talipes calcaneovalgus
+    code: talipes_calcaneovalgus
+    next: q_Q66_4
+  - text: pes planus
+    code: pes_planus
+    next: q_Q66_5
+  - text: Other congenital valgus deformities of feet
+    code: other_congenital_valgus_deform
+    next: t_Q66_6
+  - text: pes cavus
+    code: pes_cavus
+    next: q_Q66_7
+  - text: Other congenital deformities of feet
+    code: other_congenital_deformities_o
+    next: q_Q66_8
+  - text: deformity of feet, unspecified
+    code: deformity_of_feet_unspecified
+    next: q_Q66_9
+- id: q_Q66_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_00
+  - text: right foot
+    code: right_foot
+    next: t_Q66_01
+  - text: left foot
+    code: left_foot
+    next: t_Q66_02
+- id: q_Q66_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_10
+  - text: right foot
+    code: right_foot
+    next: t_Q66_11
+  - text: left foot
+    code: left_foot
+    next: t_Q66_12
+- id: q_Q66_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_Q66_211
+  - text: left foot
+    code: left_foot
+    next: t_Q66_212
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_219
+- id: q_Q66_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right foot
+    code: right_foot
+    next: t_Q66_221
+  - text: left foot
+    code: left_foot
+    next: t_Q66_222
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_229
+- id: q_Q66_2
+  type: question
+  question: 'Select the specific type of congenital metatarsus (primus) varus:'
+  answers:
+  - text: primus varus
+    code: primus_varus
+    next: q_Q66_21
+  - text: adductus
+    code: adductus
+    next: q_Q66_22
+- id: q_Q66_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_30
+  - text: right foot
+    code: right_foot
+    next: t_Q66_31
+  - text: left foot
+    code: left_foot
+    next: t_Q66_32
+- id: q_Q66_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_40
+  - text: right foot
+    code: right_foot
+    next: t_Q66_41
+  - text: left foot
+    code: left_foot
+    next: t_Q66_42
+- id: q_Q66_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_50
+  - text: right foot
+    code: right_foot
+    next: t_Q66_51
+  - text: left foot
+    code: left_foot
+    next: t_Q66_52
+- id: q_Q66_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_70
+  - text: right foot
+    code: right_foot
+    next: t_Q66_71
+  - text: left foot
+    code: left_foot
+    next: t_Q66_72
+- id: q_Q66_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Congenital vertical talus deformity, unspecified foot
+    code: congenital_vertical_talus_defo
+    next: t_Q66_80
+  - text: Congenital vertical talus deformity, right foot
+    code: congenital_vertical_talus_defo_2
+    next: t_Q66_81
+  - text: Congenital vertical talus deformity, left foot
+    code: congenital_vertical_talus_defo_3
+    next: t_Q66_82
+  - text: specified congenital deformities of feet
+    code: specified_congenital_deformiti
+    next: t_Q66_89
+- id: q_Q66_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q66_90
+  - text: right foot
+    code: right_foot
+    next: t_Q66_91
+  - text: left foot
+    code: left_foot
+    next: t_Q66_92
+- id: t_Q66_00
+  type: terminal
+  code: Q66.00
+  description: Congenital talipes equinovarus, unspecified foot
+- id: t_Q66_01
+  type: terminal
+  code: Q66.01
+  description: Congenital talipes equinovarus, right foot
+- id: t_Q66_02
+  type: terminal
+  code: Q66.02
+  description: Congenital talipes equinovarus, left foot
+- id: t_Q66_10
+  type: terminal
+  code: Q66.10
+  description: Congenital talipes calcaneovarus, unspecified foot
+- id: t_Q66_11
+  type: terminal
+  code: Q66.11
+  description: Congenital talipes calcaneovarus, right foot
+- id: t_Q66_12
+  type: terminal
+  code: Q66.12
+  description: Congenital talipes calcaneovarus, left foot
+- id: t_Q66_211
+  type: terminal
+  code: Q66.211
+  description: Congenital metatarsus primus varus, right foot
+- id: t_Q66_212
+  type: terminal
+  code: Q66.212
+  description: Congenital metatarsus primus varus, left foot
+- id: t_Q66_219
+  type: terminal
+  code: Q66.219
+  description: Congenital metatarsus primus varus, unspecified foot
+- id: t_Q66_221
+  type: terminal
+  code: Q66.221
+  description: Congenital metatarsus adductus, right foot
+- id: t_Q66_222
+  type: terminal
+  code: Q66.222
+  description: Congenital metatarsus adductus, left foot
+- id: t_Q66_229
+  type: terminal
+  code: Q66.229
+  description: Congenital metatarsus adductus, unspecified foot
+- id: t_Q66_30
+  type: terminal
+  code: Q66.30
+  description: Other congenital varus deformities of feet, unspecified foot
+- id: t_Q66_31
+  type: terminal
+  code: Q66.31
+  description: Other congenital varus deformities of feet, right foot
+- id: t_Q66_32
+  type: terminal
+  code: Q66.32
+  description: Other congenital varus deformities of feet, left foot
+- id: t_Q66_40
+  type: terminal
+  code: Q66.40
+  description: Congenital talipes calcaneovalgus, unspecified foot
+- id: t_Q66_41
+  type: terminal
+  code: Q66.41
+  description: Congenital talipes calcaneovalgus, right foot
+- id: t_Q66_42
+  type: terminal
+  code: Q66.42
+  description: Congenital talipes calcaneovalgus, left foot
+- id: t_Q66_50
+  type: terminal
+  code: Q66.50
+  description: Congenital pes planus, unspecified foot
+- id: t_Q66_51
+  type: terminal
+  code: Q66.51
+  description: Congenital pes planus, right foot
+- id: t_Q66_52
+  type: terminal
+  code: Q66.52
+  description: Congenital pes planus, left foot
+- id: t_Q66_6
+  type: terminal
+  code: Q66.6
+  description: Other congenital valgus deformities of feet
+- id: t_Q66_70
+  type: terminal
+  code: Q66.70
+  description: Congenital pes cavus, unspecified foot
+- id: t_Q66_71
+  type: terminal
+  code: Q66.71
+  description: Congenital pes cavus, right foot
+- id: t_Q66_72
+  type: terminal
+  code: Q66.72
+  description: Congenital pes cavus, left foot
+- id: t_Q66_80
+  type: terminal
+  code: Q66.80
+  description: Congenital vertical talus deformity, unspecified foot
+- id: t_Q66_81
+  type: terminal
+  code: Q66.81
+  description: Congenital vertical talus deformity, right foot
+- id: t_Q66_82
+  type: terminal
+  code: Q66.82
+  description: Congenital vertical talus deformity, left foot
+- id: t_Q66_89
+  type: terminal
+  code: Q66.89
+  description: Other specified congenital deformities of feet
+- id: t_Q66_90
+  type: terminal
+  code: Q66.90
+  description: Congenital deformity of feet, unspecified, unspecified foot
+- id: t_Q66_91
+  type: terminal
+  code: Q66.91
+  description: Congenital deformity of feet, unspecified, right foot
+- id: t_Q66_92
+  type: terminal
+  code: Q66.92
+  description: Congenital deformity of feet, unspecified, left foot

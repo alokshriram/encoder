@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L85
+  title: Other epidermal thickening
+  description: Guided coding for other epidermal thickening
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L85
+nodes:
+- id: q_L85
+  type: question
+  question: 'Select the specific type of other epidermal thickening:'
+  answers:
+  - text: Acquired ichthyosis
+    code: acquired_ichthyosis
+    next: t_L85_0
+  - text: Acquired keratosis [keratoderma] palmaris et plantaris
+    code: acquired_keratosis_keratoderma
+    next: t_L85_1
+  - text: Keratosis punctata (palmaris et plantaris)
+    code: keratosis_punctata_palmaris_et
+    next: t_L85_2
+  - text: Xerosis cutis
+    code: xerosis_cutis
+    next: t_L85_3
+  - text: specified epidermal thickening
+    code: specified_epidermal_thickening
+    next: t_L85_8
+  - text: Epidermal thickening, unspecified
+    code: epidermal_thickening_unspecifi
+    next: t_L85_9
+- id: t_L85_0
+  type: terminal
+  code: L85.0
+  description: Acquired ichthyosis
+- id: t_L85_1
+  type: terminal
+  code: L85.1
+  description: Acquired keratosis [keratoderma] palmaris et plantaris
+- id: t_L85_2
+  type: terminal
+  code: L85.2
+  description: Keratosis punctata (palmaris et plantaris)
+- id: t_L85_3
+  type: terminal
+  code: L85.3
+  description: Xerosis cutis
+- id: t_L85_8
+  type: terminal
+  code: L85.8
+  description: Other specified epidermal thickening
+- id: t_L85_9
+  type: terminal
+  code: L85.9
+  description: Epidermal thickening, unspecified

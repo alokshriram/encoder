@@ -1,0 +1,407 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V97
+  title: Other specified air transport accidents
+  description: Guided coding for other specified air transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V97
+nodes:
+- id: q_V97
+  type: question
+  question: 'Select the specific type of other specified air transport accidents:'
+  answers:
+  - text: Occupant of aircraft injured in other specified air transport accidents
+    code: occupant_of_aircraft_injured_i
+    next: q_V97_0
+  - text: Person injured while boarding or alighting from aircraft
+    code: person_injured_while_boarding_
+    next: q_V97_1
+  - text: Parachutist accident
+    code: parachutist_accident
+    next: q_V97_2
+  - text: Person on ground injured in air transport accident
+    code: person_on_ground_injured_in_ai
+    next: q_V97_3
+  - text: air transport accidents, not elsewhere classified
+    code: air_transport_accidents_not_el
+    next: q_V97_8
+- id: q_V97_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V97_0XXS
+- id: q_V97_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V97_1XXS
+- id: q_V97_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_21XD
+  - text: sequela
+    code: sequela
+    next: t_V97_21XS
+- id: q_V97_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_22XD
+  - text: sequela
+    code: sequela
+    next: t_V97_22XS
+- id: q_V97_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_29XD
+  - text: sequela
+    code: sequela
+    next: t_V97_29XS
+- id: q_V97_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: entangled in object
+    code: entangled_in_object
+    next: q_V97_21
+  - text: injured on landing
+    code: injured_on_landing
+    next: q_V97_22
+  - text: Other parachutist accident
+    code: other_parachutist_accident
+    next: q_V97_29
+- id: q_V97_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_31XD
+  - text: sequela
+    code: sequela
+    next: t_V97_31XS
+- id: q_V97_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_32XD
+  - text: sequela
+    code: sequela
+    next: t_V97_32XS
+- id: q_V97_33
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_33XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_33XD
+  - text: sequela
+    code: sequela
+    next: t_V97_33XS
+- id: q_V97_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_39XD
+  - text: sequela
+    code: sequela
+    next: t_V97_39XS
+- id: q_V97_3
+  type: question
+  question: 'Select the specific type of person on ground injured in air transport accident:'
+  answers:
+  - text: Hit by object falling from aircraft
+    code: hit_by_object_falling_from_air
+    next: q_V97_31
+  - text: Injured by rotating propeller
+    code: injured_by_rotating_propeller
+    next: q_V97_32
+  - text: Sucked into jet engine
+    code: sucked_into_jet_engine
+    next: q_V97_33
+  - text: Other injury to person on ground due to air transport accident
+    code: other_injury_to_person_on_grou
+    next: q_V97_39
+- id: q_V97_810
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_810A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_810D
+  - text: sequela
+    code: sequela
+    next: t_V97_810S
+- id: q_V97_811
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_811A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_811D
+  - text: sequela
+    code: sequela
+    next: t_V97_811S
+- id: q_V97_818
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_818A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_818D
+  - text: sequela
+    code: sequela
+    next: t_V97_818S
+- id: q_V97_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Civilian aircraft involved in air transport accident with military aircraft
+    code: civilian_aircraft_involved_in_
+    next: q_V97_810
+  - text: Civilian injured by military aircraft
+    code: civilian_injured_by_military_a
+    next: q_V97_811
+  - text: Other air transport accident involving military aircraft
+    code: other_air_transport_accident_i
+    next: q_V97_818
+- id: q_V97_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V97_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V97_89XD
+  - text: sequela
+    code: sequela
+    next: t_V97_89XS
+- id: q_V97_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Air transport accident involving military aircraft
+    code: air_transport_accident_involvi
+    next: q_V97_81
+  - text: Other air transport accidents, not elsewhere classified
+    code: other_air_transport_accidents_
+    next: q_V97_89
+- id: t_V97_0XXA
+  type: terminal
+  code: V97.0XXA
+  description: Occupant of aircraft injured in other specified air transport accidents, initial encounter
+- id: t_V97_0XXD
+  type: terminal
+  code: V97.0XXD
+  description: Occupant of aircraft injured in other specified air transport accidents, subsequent encounter
+- id: t_V97_0XXS
+  type: terminal
+  code: V97.0XXS
+  description: Occupant of aircraft injured in other specified air transport accidents, sequela
+- id: t_V97_1XXA
+  type: terminal
+  code: V97.1XXA
+  description: Person injured while boarding or alighting from aircraft, initial encounter
+- id: t_V97_1XXD
+  type: terminal
+  code: V97.1XXD
+  description: Person injured while boarding or alighting from aircraft, subsequent encounter
+- id: t_V97_1XXS
+  type: terminal
+  code: V97.1XXS
+  description: Person injured while boarding or alighting from aircraft, sequela
+- id: t_V97_21XA
+  type: terminal
+  code: V97.21XA
+  description: Parachutist entangled in object, initial encounter
+- id: t_V97_21XD
+  type: terminal
+  code: V97.21XD
+  description: Parachutist entangled in object, subsequent encounter
+- id: t_V97_21XS
+  type: terminal
+  code: V97.21XS
+  description: Parachutist entangled in object, sequela
+- id: t_V97_22XA
+  type: terminal
+  code: V97.22XA
+  description: Parachutist injured on landing, initial encounter
+- id: t_V97_22XD
+  type: terminal
+  code: V97.22XD
+  description: Parachutist injured on landing, subsequent encounter
+- id: t_V97_22XS
+  type: terminal
+  code: V97.22XS
+  description: Parachutist injured on landing, sequela
+- id: t_V97_29XA
+  type: terminal
+  code: V97.29XA
+  description: Other parachutist accident, initial encounter
+- id: t_V97_29XD
+  type: terminal
+  code: V97.29XD
+  description: Other parachutist accident, subsequent encounter
+- id: t_V97_29XS
+  type: terminal
+  code: V97.29XS
+  description: Other parachutist accident, sequela
+- id: t_V97_31XA
+  type: terminal
+  code: V97.31XA
+  description: Hit by object falling from aircraft, initial encounter
+- id: t_V97_31XD
+  type: terminal
+  code: V97.31XD
+  description: Hit by object falling from aircraft, subsequent encounter
+- id: t_V97_31XS
+  type: terminal
+  code: V97.31XS
+  description: Hit by object falling from aircraft, sequela
+- id: t_V97_32XA
+  type: terminal
+  code: V97.32XA
+  description: Injured by rotating propeller, initial encounter
+- id: t_V97_32XD
+  type: terminal
+  code: V97.32XD
+  description: Injured by rotating propeller, subsequent encounter
+- id: t_V97_32XS
+  type: terminal
+  code: V97.32XS
+  description: Injured by rotating propeller, sequela
+- id: t_V97_33XA
+  type: terminal
+  code: V97.33XA
+  description: Sucked into jet engine, initial encounter
+- id: t_V97_33XD
+  type: terminal
+  code: V97.33XD
+  description: Sucked into jet engine, subsequent encounter
+- id: t_V97_33XS
+  type: terminal
+  code: V97.33XS
+  description: Sucked into jet engine, sequela
+- id: t_V97_39XA
+  type: terminal
+  code: V97.39XA
+  description: Other injury to person on ground due to air transport accident, initial encounter
+- id: t_V97_39XD
+  type: terminal
+  code: V97.39XD
+  description: Other injury to person on ground due to air transport accident, subsequent encounter
+- id: t_V97_39XS
+  type: terminal
+  code: V97.39XS
+  description: Other injury to person on ground due to air transport accident, sequela
+- id: t_V97_810A
+  type: terminal
+  code: V97.810A
+  description: Civilian aircraft involved in air transport accident with military aircraft, initial encounter
+- id: t_V97_810D
+  type: terminal
+  code: V97.810D
+  description: Civilian aircraft involved in air transport accident with military aircraft, subsequent encounter
+- id: t_V97_810S
+  type: terminal
+  code: V97.810S
+  description: Civilian aircraft involved in air transport accident with military aircraft, sequela
+- id: t_V97_811A
+  type: terminal
+  code: V97.811A
+  description: Civilian injured by military aircraft, initial encounter
+- id: t_V97_811D
+  type: terminal
+  code: V97.811D
+  description: Civilian injured by military aircraft, subsequent encounter
+- id: t_V97_811S
+  type: terminal
+  code: V97.811S
+  description: Civilian injured by military aircraft, sequela
+- id: t_V97_818A
+  type: terminal
+  code: V97.818A
+  description: Other air transport accident involving military aircraft, initial encounter
+- id: t_V97_818D
+  type: terminal
+  code: V97.818D
+  description: Other air transport accident involving military aircraft, subsequent encounter
+- id: t_V97_818S
+  type: terminal
+  code: V97.818S
+  description: Other air transport accident involving military aircraft, sequela
+- id: t_V97_89XA
+  type: terminal
+  code: V97.89XA
+  description: Other air transport accidents, not elsewhere classified, initial encounter
+- id: t_V97_89XD
+  type: terminal
+  code: V97.89XD
+  description: Other air transport accidents, not elsewhere classified, subsequent encounter
+- id: t_V97_89XS
+  type: terminal
+  code: V97.89XS
+  description: Other air transport accidents, not elsewhere classified, sequela

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H67
+  title: Otitis media in diseases classified elsewhere
+  description: Guided coding for otitis media in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H67
+nodes:
+- id: q_H67
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H67_1
+  - text: left ear
+    code: left_ear
+    next: t_H67_2
+  - text: bilateral
+    code: bilateral
+    next: t_H67_3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H67_9
+- id: t_H67_1
+  type: terminal
+  code: H67.1
+  description: Otitis media in diseases classified elsewhere, right ear
+- id: t_H67_2
+  type: terminal
+  code: H67.2
+  description: Otitis media in diseases classified elsewhere, left ear
+- id: t_H67_3
+  type: terminal
+  code: H67.3
+  description: Otitis media in diseases classified elsewhere, bilateral
+- id: t_H67_9
+  type: terminal
+  code: H67.9
+  description: Otitis media in diseases classified elsewhere, unspecified ear

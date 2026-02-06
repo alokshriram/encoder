@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E23
+  title: Hypofunction and other disorders of the pituitary gland
+  description: Guided coding for hypofunction and other disorders of the pituitary gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E23
+nodes:
+- id: q_E23
+  type: question
+  question: 'Select the specific type of hypofunction and other disorders of the pituitary gland:'
+  answers:
+  - text: Hypopituitarism
+    code: hypopituitarism
+    next: t_E23_0
+  - text: Drug-induced hypopituitarism
+    code: drug_induced_hypopituitarism
+    next: t_E23_1
+  - text: Diabetes insipidus
+    code: diabetes_insipidus
+    next: t_E23_2
+  - text: Hypothalamic dysfunction, not elsewhere classified
+    code: hypothalamic_dysfunction_not_e
+    next: t_E23_3
+  - text: Other disorders of pituitary gland
+    code: other_disorders_of_pituitary_g
+    next: t_E23_6
+  - text: Disorder of pituitary gland, unspecified
+    code: disorder_of_pituitary_gland_un
+    next: t_E23_7
+- id: t_E23_0
+  type: terminal
+  code: E23.0
+  description: Hypopituitarism
+- id: t_E23_1
+  type: terminal
+  code: E23.1
+  description: Drug-induced hypopituitarism
+- id: t_E23_2
+  type: terminal
+  code: E23.2
+  description: Diabetes insipidus
+- id: t_E23_3
+  type: terminal
+  code: E23.3
+  description: Hypothalamic dysfunction, not elsewhere classified
+- id: t_E23_6
+  type: terminal
+  code: E23.6
+  description: Other disorders of pituitary gland
+- id: t_E23_7
+  type: terminal
+  code: E23.7
+  description: Disorder of pituitary gland, unspecified

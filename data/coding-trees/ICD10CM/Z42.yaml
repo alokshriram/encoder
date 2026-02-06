@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z42
+  title: Encounter for plastic and reconstructive surgery following medical procedure or healed injury
+  description: Guided coding for encounter for plastic and reconstructive surgery following medical procedure or healed injury
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z42
+nodes:
+- id: q_Z42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: breast reconstruction following mastectomy
+    code: breast_reconstruction_followin
+    next: t_Z42_1
+  - text: other plastic and reconstructive surgery following medical procedure or healed injury
+    code: other_plastic_and_reconstructi
+    next: t_Z42_8
+- id: t_Z42_1
+  type: terminal
+  code: Z42.1
+  description: Encounter for breast reconstruction following mastectomy
+- id: t_Z42_8
+  type: terminal
+  code: Z42.8
+  description: Encounter for other plastic and reconstructive surgery following medical procedure or healed injury

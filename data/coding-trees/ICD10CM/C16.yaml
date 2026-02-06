@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C16
+  title: Malignant neoplasm of stomach
+  description: Guided coding for malignant neoplasm of stomach
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C16
+nodes:
+- id: q_C16
+  type: question
+  question: 'Select the specific type of malignant neoplasm of stomach:'
+  answers:
+  - text: cardia
+    code: cardia
+    next: t_C16_0
+  - text: fundus of stomach
+    code: fundus_of_stomach
+    next: t_C16_1
+  - text: body of stomach
+    code: body_of_stomach
+    next: t_C16_2
+  - text: pyloric antrum
+    code: pyloric_antrum
+    next: t_C16_3
+  - text: pylorus
+    code: pylorus
+    next: t_C16_4
+  - text: lesser curvature of stomach, unspecified
+    code: lesser_curvature_of_stomach_un
+    next: t_C16_5
+  - text: greater curvature of stomach, unspecified
+    code: greater_curvature_of_stomach_u
+    next: t_C16_6
+  - text: overlapping sites of stomach
+    code: overlapping_sites_of_stomach
+    next: t_C16_8
+  - text: unspecified
+    code: unspecified
+    next: t_C16_9
+- id: t_C16_0
+  type: terminal
+  code: C16.0
+  description: Malignant neoplasm of cardia
+- id: t_C16_1
+  type: terminal
+  code: C16.1
+  description: Malignant neoplasm of fundus of stomach
+- id: t_C16_2
+  type: terminal
+  code: C16.2
+  description: Malignant neoplasm of body of stomach
+- id: t_C16_3
+  type: terminal
+  code: C16.3
+  description: Malignant neoplasm of pyloric antrum
+- id: t_C16_4
+  type: terminal
+  code: C16.4
+  description: Malignant neoplasm of pylorus
+- id: t_C16_5
+  type: terminal
+  code: C16.5
+  description: Malignant neoplasm of lesser curvature of stomach, unspecified
+- id: t_C16_6
+  type: terminal
+  code: C16.6
+  description: Malignant neoplasm of greater curvature of stomach, unspecified
+- id: t_C16_8
+  type: terminal
+  code: C16.8
+  description: Malignant neoplasm of overlapping sites of stomach
+- id: t_C16_9
+  type: terminal
+  code: C16.9
+  description: Malignant neoplasm of stomach, unspecified

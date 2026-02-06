@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L76
+  title: Intraoperative and postprocedural complications of skin and subcutaneous tissue
+  description: Guided coding for intraoperative and postprocedural complications of skin and subcutaneous tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L76
+nodes:
+- id: q_L76
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications of skin and subcutaneous tissue:'
+  answers:
+  - text: hemorrhage and hematoma of skin and subcutaneous tissue complicating a procedure
+    code: hemorrhage_and_hematoma_of_ski
+    next: q_L76_0
+  - text: Accidental puncture and laceration of skin and subcutaneous tissue during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_L76_1
+  - text: Postprocedural hemorrhage of skin and subcutaneous tissue following a procedure
+    code: postprocedural_hemorrhage_of_s
+    next: q_L76_2
+  - text: Postprocedural hematoma and seroma of skin and subcutaneous tissue following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_L76_3
+  - text: Other intraoperative and postprocedural complications of skin and subcutaneous tissue
+    code: other_intraoperative_and_postp
+    next: q_L76_8
+- id: q_L76_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: dermatologic procedure
+    code: dermatologic_procedure
+    next: t_L76_01
+  - text: other procedure
+    code: other_procedure
+    next: t_L76_02
+- id: q_L76_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: dermatologic procedure
+    code: dermatologic_procedure
+    next: t_L76_11
+  - text: other procedure
+    code: other_procedure
+    next: t_L76_12
+- id: q_L76_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: dermatologic procedure
+    code: dermatologic_procedure
+    next: t_L76_21
+  - text: other procedure
+    code: other_procedure
+    next: t_L76_22
+- id: q_L76_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of skin and subcutaneous tissue following a dermatologic procedure
+    code: of_skin_and_subcutaneous_tissu
+    next: t_L76_31
+  - text: of skin and subcutaneous tissue following other procedure
+    code: of_skin_and_subcutaneous_tissu_2
+    next: t_L76_32
+  - text: seroma of skin and subcutaneous tissue following a dermatologic procedure
+    code: seroma_of_skin_and_subcutaneou
+    next: t_L76_33
+  - text: seroma of skin and subcutaneous tissue following other procedure
+    code: seroma_of_skin_and_subcutaneou_2
+    next: t_L76_34
+- id: q_L76_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications of skin and subcutaneous tissue:'
+  answers:
+  - text: complications of skin and subcutaneous tissue
+    code: complications_of_skin_and_subc
+    next: t_L76_81
+  - text: postprocedural complications of skin and subcutaneous tissue
+    code: postprocedural_complications_o
+    next: t_L76_82
+- id: t_L76_01
+  type: terminal
+  code: L76.01
+  description: Intraoperative hemorrhage and hematoma of skin and subcutaneous tissue complicating a dermatologic procedure
+- id: t_L76_02
+  type: terminal
+  code: L76.02
+  description: Intraoperative hemorrhage and hematoma of skin and subcutaneous tissue complicating other procedure
+- id: t_L76_11
+  type: terminal
+  code: L76.11
+  description: Accidental puncture and laceration of skin and subcutaneous tissue during a dermatologic procedure
+- id: t_L76_12
+  type: terminal
+  code: L76.12
+  description: Accidental puncture and laceration of skin and subcutaneous tissue during other procedure
+- id: t_L76_21
+  type: terminal
+  code: L76.21
+  description: Postprocedural hemorrhage of skin and subcutaneous tissue following a dermatologic procedure
+- id: t_L76_22
+  type: terminal
+  code: L76.22
+  description: Postprocedural hemorrhage of skin and subcutaneous tissue following other procedure
+- id: t_L76_31
+  type: terminal
+  code: L76.31
+  description: Postprocedural hematoma of skin and subcutaneous tissue following a dermatologic procedure
+- id: t_L76_32
+  type: terminal
+  code: L76.32
+  description: Postprocedural hematoma of skin and subcutaneous tissue following other procedure
+- id: t_L76_33
+  type: terminal
+  code: L76.33
+  description: Postprocedural seroma of skin and subcutaneous tissue following a dermatologic procedure
+- id: t_L76_34
+  type: terminal
+  code: L76.34
+  description: Postprocedural seroma of skin and subcutaneous tissue following other procedure
+- id: t_L76_81
+  type: terminal
+  code: L76.81
+  description: Other intraoperative complications of skin and subcutaneous tissue
+- id: t_L76_82
+  type: terminal
+  code: L76.82
+  description: Other postprocedural complications of skin and subcutaneous tissue

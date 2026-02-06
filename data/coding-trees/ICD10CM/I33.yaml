@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I33
+  title: Acute and subacute endocarditis
+  description: Guided coding for acute and subacute endocarditis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I33
+nodes:
+- id: q_I33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infective endocarditis
+    code: infective_endocarditis
+    next: t_I33_0
+  - text: unspecified
+    code: unspecified
+    next: t_I33_9
+- id: t_I33_0
+  type: terminal
+  code: I33.0
+  description: Acute and subacute infective endocarditis
+- id: t_I33_9
+  type: terminal
+  code: I33.9
+  description: Acute and subacute endocarditis, unspecified

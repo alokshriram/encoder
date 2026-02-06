@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N76
+  title: Other inflammation of vagina and vulva
+  description: Guided coding for other inflammation of vagina and vulva
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N76
+nodes:
+- id: q_N76
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute vaginitis
+    code: acute_vaginitis
+    next: t_N76_0
+  - text: Subacute and chronic vaginitis
+    code: subacute_and_chronic_vaginitis
+    next: t_N76_1
+  - text: Acute vulvitis
+    code: acute_vulvitis
+    next: t_N76_2
+  - text: Subacute and chronic vulvitis
+    code: subacute_and_chronic_vulvitis
+    next: t_N76_3
+  - text: Abscess of vulva
+    code: abscess_of_vulva
+    next: t_N76_4
+  - text: Ulceration of vagina
+    code: ulceration_of_vagina
+    next: t_N76_5
+  - text: Ulceration of vulva
+    code: ulceration_of_vulva
+    next: t_N76_6
+  - text: specified inflammation of vagina and vulva
+    code: specified_inflammation_of_vagi
+    next: q_N76_8
+- id: q_N76_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mucositis (ulcerative) of vagina and vulva
+    code: mucositis_ulcerative_of_vagina
+    next: t_N76_81
+  - text: Fournier disease of vagina and vulva
+    code: fournier_disease_of_vagina_and
+    next: t_N76_82
+  - text: Other specified inflammation of vagina and vulva
+    code: other_specified_inflammation_o
+    next: t_N76_89
+- id: t_N76_0
+  type: terminal
+  code: N76.0
+  description: Acute vaginitis
+- id: t_N76_1
+  type: terminal
+  code: N76.1
+  description: Subacute and chronic vaginitis
+- id: t_N76_2
+  type: terminal
+  code: N76.2
+  description: Acute vulvitis
+- id: t_N76_3
+  type: terminal
+  code: N76.3
+  description: Subacute and chronic vulvitis
+- id: t_N76_4
+  type: terminal
+  code: N76.4
+  description: Abscess of vulva
+- id: t_N76_5
+  type: terminal
+  code: N76.5
+  description: Ulceration of vagina
+- id: t_N76_6
+  type: terminal
+  code: N76.6
+  description: Ulceration of vulva
+- id: t_N76_81
+  type: terminal
+  code: N76.81
+  description: Mucositis (ulcerative) of vagina and vulva
+- id: t_N76_82
+  type: terminal
+  code: N76.82
+  description: Fournier disease of vagina and vulva
+- id: t_N76_89
+  type: terminal
+  code: N76.89
+  description: Other specified inflammation of vagina and vulva

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q83
+  title: Congenital malformations of breast
+  description: Guided coding for congenital malformations of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q83
+nodes:
+- id: q_Q83
+  type: question
+  question: 'Select the specific type of congenital malformations of breast:'
+  answers:
+  - text: absence of breast with absent nipple
+    code: absence_of_breast_with_absent_
+    next: t_Q83_0
+  - text: Accessory breast
+    code: accessory_breast
+    next: t_Q83_1
+  - text: Absent nipple
+    code: absent_nipple
+    next: t_Q83_2
+  - text: Accessory nipple
+    code: accessory_nipple
+    next: t_Q83_3
+  - text: Other congenital malformations of breast
+    code: other_congenital_malformations
+    next: t_Q83_8
+  - text: malformation of breast, unspecified
+    code: malformation_of_breast_unspeci
+    next: t_Q83_9
+- id: t_Q83_0
+  type: terminal
+  code: Q83.0
+  description: Congenital absence of breast with absent nipple
+- id: t_Q83_1
+  type: terminal
+  code: Q83.1
+  description: Accessory breast
+- id: t_Q83_2
+  type: terminal
+  code: Q83.2
+  description: Absent nipple
+- id: t_Q83_3
+  type: terminal
+  code: Q83.3
+  description: Accessory nipple
+- id: t_Q83_8
+  type: terminal
+  code: Q83.8
+  description: Other congenital malformations of breast
+- id: t_Q83_9
+  type: terminal
+  code: Q83.9
+  description: Congenital malformation of breast, unspecified

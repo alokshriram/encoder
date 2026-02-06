@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E24
+  title: Cushing's syndrome
+  description: Guided coding for cushing's syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E24
+nodes:
+- id: q_E24
+  type: question
+  question: 'Select the specific type of cushing''s syndrome:'
+  answers:
+  - text: Pituitary-dependent Cushing's disease
+    code: pituitary_dependent_cushing_s_
+    next: t_E24_0
+  - text: Nelson's syndrome
+    code: nelson_s_syndrome
+    next: t_E24_1
+  - text: Drug-induced Cushing's syndrome
+    code: drug_induced_cushing_s_syndrom
+    next: t_E24_2
+  - text: Ectopic ACTH syndrome
+    code: ectopic_acth_syndrome
+    next: t_E24_3
+  - text: Alcohol-induced pseudo-Cushing's syndrome
+    code: alcohol_induced_pseudo_cushing
+    next: t_E24_4
+  - text: Other Cushing's syndrome
+    code: other_cushing_s_syndrome
+    next: t_E24_8
+  - text: unspecified
+    code: unspecified
+    next: t_E24_9
+- id: t_E24_0
+  type: terminal
+  code: E24.0
+  description: Pituitary-dependent Cushing's disease
+- id: t_E24_1
+  type: terminal
+  code: E24.1
+  description: Nelson's syndrome
+- id: t_E24_2
+  type: terminal
+  code: E24.2
+  description: Drug-induced Cushing's syndrome
+- id: t_E24_3
+  type: terminal
+  code: E24.3
+  description: Ectopic ACTH syndrome
+- id: t_E24_4
+  type: terminal
+  code: E24.4
+  description: Alcohol-induced pseudo-Cushing's syndrome
+- id: t_E24_8
+  type: terminal
+  code: E24.8
+  description: Other Cushing's syndrome
+- id: t_E24_9
+  type: terminal
+  code: E24.9
+  description: Cushing's syndrome, unspecified

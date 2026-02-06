@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I66
+  title: Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction
+  description: Guided coding for occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I66
+nodes:
+- id: q_I66
+  type: question
+  question: 'Select the specific type of occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction:'
+  answers:
+  - text: middle cerebral artery
+    code: middle_cerebral_artery
+    next: q_I66_0
+  - text: anterior cerebral artery
+    code: anterior_cerebral_artery
+    next: q_I66_1
+  - text: posterior cerebral artery
+    code: posterior_cerebral_artery
+    next: q_I66_2
+  - text: cerebellar arteries
+    code: cerebellar_arteries
+    next: t_I66_3
+  - text: other cerebral arteries
+    code: other_cerebral_arteries
+    next: t_I66_8
+  - text: unspecified cerebral artery
+    code: unspecified_cerebral_artery
+    next: t_I66_9
+- id: q_I66_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle cerebral artery
+    code: right_middle_cerebral_artery
+    next: t_I66_01
+  - text: left middle cerebral artery
+    code: left_middle_cerebral_artery
+    next: t_I66_02
+  - text: bilateral middle cerebral arteries
+    code: bilateral_middle_cerebral_arte
+    next: t_I66_03
+  - text: unspecified middle cerebral artery
+    code: unspecified_middle_cerebral_ar
+    next: t_I66_09
+- id: q_I66_1
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right anterior cerebral artery
+    code: right_anterior_cerebral_artery
+    next: t_I66_11
+  - text: left anterior cerebral artery
+    code: left_anterior_cerebral_artery
+    next: t_I66_12
+  - text: bilateral anterior cerebral arteries
+    code: bilateral_anterior_cerebral_ar
+    next: t_I66_13
+  - text: unspecified anterior cerebral artery
+    code: unspecified_anterior_cerebral_
+    next: t_I66_19
+- id: q_I66_2
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: right posterior cerebral artery
+    code: right_posterior_cerebral_arter
+    next: t_I66_21
+  - text: left posterior cerebral artery
+    code: left_posterior_cerebral_artery
+    next: t_I66_22
+  - text: bilateral posterior cerebral arteries
+    code: bilateral_posterior_cerebral_a
+    next: t_I66_23
+  - text: unspecified posterior cerebral artery
+    code: unspecified_posterior_cerebral
+    next: t_I66_29
+- id: t_I66_01
+  type: terminal
+  code: I66.01
+  description: Occlusion and stenosis of right middle cerebral artery
+- id: t_I66_02
+  type: terminal
+  code: I66.02
+  description: Occlusion and stenosis of left middle cerebral artery
+- id: t_I66_03
+  type: terminal
+  code: I66.03
+  description: Occlusion and stenosis of bilateral middle cerebral arteries
+- id: t_I66_09
+  type: terminal
+  code: I66.09
+  description: Occlusion and stenosis of unspecified middle cerebral artery
+- id: t_I66_11
+  type: terminal
+  code: I66.11
+  description: Occlusion and stenosis of right anterior cerebral artery
+- id: t_I66_12
+  type: terminal
+  code: I66.12
+  description: Occlusion and stenosis of left anterior cerebral artery
+- id: t_I66_13
+  type: terminal
+  code: I66.13
+  description: Occlusion and stenosis of bilateral anterior cerebral arteries
+- id: t_I66_19
+  type: terminal
+  code: I66.19
+  description: Occlusion and stenosis of unspecified anterior cerebral artery
+- id: t_I66_21
+  type: terminal
+  code: I66.21
+  description: Occlusion and stenosis of right posterior cerebral artery
+- id: t_I66_22
+  type: terminal
+  code: I66.22
+  description: Occlusion and stenosis of left posterior cerebral artery
+- id: t_I66_23
+  type: terminal
+  code: I66.23
+  description: Occlusion and stenosis of bilateral posterior cerebral arteries
+- id: t_I66_29
+  type: terminal
+  code: I66.29
+  description: Occlusion and stenosis of unspecified posterior cerebral artery
+- id: t_I66_3
+  type: terminal
+  code: I66.3
+  description: Occlusion and stenosis of cerebellar arteries
+- id: t_I66_8
+  type: terminal
+  code: I66.8
+  description: Occlusion and stenosis of other cerebral arteries
+- id: t_I66_9
+  type: terminal
+  code: I66.9
+  description: Occlusion and stenosis of unspecified cerebral artery

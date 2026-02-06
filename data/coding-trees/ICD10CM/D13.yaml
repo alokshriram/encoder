@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D13
+  title: Benign neoplasm of other and ill-defined parts of digestive system
+  description: Guided coding for benign neoplasm of other and ill-defined parts of digestive system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D13
+nodes:
+- id: q_D13
+  type: question
+  question: 'Select the specific type of benign neoplasm of other and ill-defined parts of digestive system:'
+  answers:
+  - text: esophagus
+    code: esophagus
+    next: t_D13_0
+  - text: stomach
+    code: stomach
+    next: t_D13_1
+  - text: duodenum
+    code: duodenum
+    next: t_D13_2
+  - text: unspecified parts of small intestine
+    code: unspecified_parts_of_small_int
+    next: q_D13_3
+  - text: liver
+    code: liver
+    next: t_D13_4
+  - text: extrahepatic bile ducts
+    code: extrahepatic_bile_ducts
+    next: t_D13_5
+  - text: pancreas
+    code: pancreas
+    next: t_D13_6
+  - text: endocrine pancreas
+    code: endocrine_pancreas
+    next: t_D13_7
+  - text: ill-defined sites within the digestive system
+    code: ill_defined_sites_within_the_d
+    next: q_D13_9
+- id: q_D13_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of small intestine
+    code: unspecified_part_of_small_inte
+    next: t_D13_30
+  - text: parts of small intestine
+    code: parts_of_small_intestine
+    next: t_D13_39
+- id: q_D13_9
+  type: question
+  question: 'Select the specific type of benign neoplasm of ill-defined sites within the digestive system:'
+  answers:
+  - text: Familial adenomatous polyposis
+    code: familial_adenomatous_polyposis
+    next: t_D13_91
+  - text: Benign neoplasm of ill-defined sites within the digestive system
+    code: benign_neoplasm_of_ill_defined
+    next: t_D13_99
+- id: t_D13_0
+  type: terminal
+  code: D13.0
+  description: Benign neoplasm of esophagus
+- id: t_D13_1
+  type: terminal
+  code: D13.1
+  description: Benign neoplasm of stomach
+- id: t_D13_2
+  type: terminal
+  code: D13.2
+  description: Benign neoplasm of duodenum
+- id: t_D13_30
+  type: terminal
+  code: D13.30
+  description: Benign neoplasm of unspecified part of small intestine
+- id: t_D13_39
+  type: terminal
+  code: D13.39
+  description: Benign neoplasm of other parts of small intestine
+- id: t_D13_4
+  type: terminal
+  code: D13.4
+  description: Benign neoplasm of liver
+- id: t_D13_5
+  type: terminal
+  code: D13.5
+  description: Benign neoplasm of extrahepatic bile ducts
+- id: t_D13_6
+  type: terminal
+  code: D13.6
+  description: Benign neoplasm of pancreas
+- id: t_D13_7
+  type: terminal
+  code: D13.7
+  description: Benign neoplasm of endocrine pancreas
+- id: t_D13_91
+  type: terminal
+  code: D13.91
+  description: Familial adenomatous polyposis
+- id: t_D13_99
+  type: terminal
+  code: D13.99
+  description: Benign neoplasm of ill-defined sites within the digestive system

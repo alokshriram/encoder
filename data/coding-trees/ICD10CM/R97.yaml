@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R97
+  title: Abnormal tumor markers
+  description: Guided coding for abnormal tumor markers
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R97
+nodes:
+- id: q_R97
+  type: question
+  question: 'Select the specific type of abnormal tumor markers:'
+  answers:
+  - text: Elevated carcinoembryonic antigen [CEA]
+    code: elevated_carcinoembryonic_anti
+    next: t_R97_0
+  - text: Elevated cancer antigen 125 [CA 125]
+    code: elevated_cancer_antigen_125_ca
+    next: t_R97_1
+  - text: Elevated prostate specific antigen [PSA]
+    code: elevated_prostate_specific_ant
+    next: q_R97_2
+  - text: Other abnormal tumor markers
+    code: other_abnormal_tumor_markers
+    next: t_R97_8
+- id: q_R97_2
+  type: question
+  question: 'Select the specific type of elevated prostate specific antigen [psa]:'
+  answers:
+  - text: Elevated prostate specific antigen [PSA]
+    code: elevated_prostate_specific_ant
+    next: t_R97_20
+  - text: Rising PSA following treatment for malignant neoplasm of prostate
+    code: rising_psa_following_treatment
+    next: t_R97_21
+- id: t_R97_0
+  type: terminal
+  code: R97.0
+  description: Elevated carcinoembryonic antigen [CEA]
+- id: t_R97_1
+  type: terminal
+  code: R97.1
+  description: Elevated cancer antigen 125 [CA 125]
+- id: t_R97_20
+  type: terminal
+  code: R97.20
+  description: Elevated prostate specific antigen [PSA]
+- id: t_R97_21
+  type: terminal
+  code: R97.21
+  description: Rising PSA following treatment for malignant neoplasm of prostate
+- id: t_R97_8
+  type: terminal
+  code: R97.8
+  description: Other abnormal tumor markers

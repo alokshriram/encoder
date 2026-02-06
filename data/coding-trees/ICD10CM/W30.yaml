@@ -1,0 +1,218 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W30
+  title: Contact with agricultural machinery
+  description: Guided coding for contact with agricultural machinery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W30
+nodes:
+- id: q_W30
+  type: question
+  question: 'Select the specific type of contact with agricultural machinery:'
+  answers:
+  - text: combine harvester
+    code: combine_harvester
+    next: q_W30_0
+  - text: power take-off devices (PTO)
+    code: power_take_off_devices_pto
+    next: q_W30_1
+  - text: hay derrick
+    code: hay_derrick
+    next: q_W30_2
+  - text: grain storage elevator
+    code: grain_storage_elevator
+    next: q_W30_3
+  - text: other specified agricultural machinery
+    code: other_specified_agricultural_m
+    next: q_W30_8
+  - text: unspecified agricultural machinery
+    code: unspecified_agricultural_machi
+    next: q_W30_9
+- id: q_W30_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W30_0XXS
+- id: q_W30_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W30_1XXS
+- id: q_W30_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W30_2XXS
+- id: q_W30_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W30_3XXS
+- id: q_W30_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_81XD
+  - text: sequela
+    code: sequela
+    next: t_W30_81XS
+- id: q_W30_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_89XD
+  - text: sequela
+    code: sequela
+    next: t_W30_89XS
+- id: q_W30_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: agricultural transport vehicle in stationary use
+    code: agricultural_transport_vehicle
+    next: q_W30_81
+  - text: Contact with other specified agricultural machinery
+    code: contact_with_other_specified_a
+    next: q_W30_89
+- id: q_W30_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W30_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W30_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W30_9XXS
+- id: t_W30_0XXA
+  type: terminal
+  code: W30.0XXA
+  description: Contact with combine harvester, initial encounter
+- id: t_W30_0XXD
+  type: terminal
+  code: W30.0XXD
+  description: Contact with combine harvester, subsequent encounter
+- id: t_W30_0XXS
+  type: terminal
+  code: W30.0XXS
+  description: Contact with combine harvester, sequela
+- id: t_W30_1XXA
+  type: terminal
+  code: W30.1XXA
+  description: Contact with power take-off devices (PTO), initial encounter
+- id: t_W30_1XXD
+  type: terminal
+  code: W30.1XXD
+  description: Contact with power take-off devices (PTO), subsequent encounter
+- id: t_W30_1XXS
+  type: terminal
+  code: W30.1XXS
+  description: Contact with power take-off devices (PTO), sequela
+- id: t_W30_2XXA
+  type: terminal
+  code: W30.2XXA
+  description: Contact with hay derrick, initial encounter
+- id: t_W30_2XXD
+  type: terminal
+  code: W30.2XXD
+  description: Contact with hay derrick, subsequent encounter
+- id: t_W30_2XXS
+  type: terminal
+  code: W30.2XXS
+  description: Contact with hay derrick, sequela
+- id: t_W30_3XXA
+  type: terminal
+  code: W30.3XXA
+  description: Contact with grain storage elevator, initial encounter
+- id: t_W30_3XXD
+  type: terminal
+  code: W30.3XXD
+  description: Contact with grain storage elevator, subsequent encounter
+- id: t_W30_3XXS
+  type: terminal
+  code: W30.3XXS
+  description: Contact with grain storage elevator, sequela
+- id: t_W30_81XA
+  type: terminal
+  code: W30.81XA
+  description: Contact with agricultural transport vehicle in stationary use, initial encounter
+- id: t_W30_81XD
+  type: terminal
+  code: W30.81XD
+  description: Contact with agricultural transport vehicle in stationary use, subsequent encounter
+- id: t_W30_81XS
+  type: terminal
+  code: W30.81XS
+  description: Contact with agricultural transport vehicle in stationary use, sequela
+- id: t_W30_89XA
+  type: terminal
+  code: W30.89XA
+  description: Contact with other specified agricultural machinery, initial encounter
+- id: t_W30_89XD
+  type: terminal
+  code: W30.89XD
+  description: Contact with other specified agricultural machinery, subsequent encounter
+- id: t_W30_89XS
+  type: terminal
+  code: W30.89XS
+  description: Contact with other specified agricultural machinery, sequela
+- id: t_W30_9XXA
+  type: terminal
+  code: W30.9XXA
+  description: Contact with unspecified agricultural machinery, initial encounter
+- id: t_W30_9XXD
+  type: terminal
+  code: W30.9XXD
+  description: Contact with unspecified agricultural machinery, subsequent encounter
+- id: t_W30_9XXS
+  type: terminal
+  code: W30.9XXS
+  description: Contact with unspecified agricultural machinery, sequela

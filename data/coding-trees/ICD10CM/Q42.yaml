@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q42
+  title: Congenital absence, atresia and stenosis of large intestine
+  description: Guided coding for congenital absence, atresia and stenosis of large intestine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q42
+nodes:
+- id: q_Q42
+  type: question
+  question: 'Select the specific type of congenital absence, atresia and stenosis of large intestine:'
+  answers:
+  - text: rectum with fistula
+    code: rectum_with_fistula
+    next: t_Q42_0
+  - text: rectum without fistula
+    code: rectum_without_fistula
+    next: t_Q42_1
+  - text: anus with fistula
+    code: anus_with_fistula
+    next: t_Q42_2
+  - text: anus without fistula
+    code: anus_without_fistula
+    next: t_Q42_3
+  - text: other parts of large intestine
+    code: other_parts_of_large_intestine
+    next: t_Q42_8
+  - text: part unspecified
+    code: part_unspecified
+    next: t_Q42_9
+- id: t_Q42_0
+  type: terminal
+  code: Q42.0
+  description: Congenital absence, atresia and stenosis of rectum with fistula
+- id: t_Q42_1
+  type: terminal
+  code: Q42.1
+  description: Congenital absence, atresia and stenosis of rectum without fistula
+- id: t_Q42_2
+  type: terminal
+  code: Q42.2
+  description: Congenital absence, atresia and stenosis of anus with fistula
+- id: t_Q42_3
+  type: terminal
+  code: Q42.3
+  description: Congenital absence, atresia and stenosis of anus without fistula
+- id: t_Q42_8
+  type: terminal
+  code: Q42.8
+  description: Congenital absence, atresia and stenosis of other parts of large intestine
+- id: t_Q42_9
+  type: terminal
+  code: Q42.9
+  description: Congenital absence, atresia and stenosis of large intestine, part unspecified

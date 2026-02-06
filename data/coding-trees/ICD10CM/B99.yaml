@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B99
+  title: Other and unspecified infectious diseases
+  description: Guided coding for other and unspecified infectious diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B99
+nodes:
+- id: q_B99
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infectious disease
+    code: infectious_disease
+    next: t_B99_8
+  - text: Unspecified infectious disease
+    code: unspecified_infectious_disease
+    next: t_B99_9
+- id: t_B99_8
+  type: terminal
+  code: B99.8
+  description: Other infectious disease
+- id: t_B99_9
+  type: terminal
+  code: B99.9
+  description: Unspecified infectious disease

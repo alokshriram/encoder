@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L72
+  title: Follicular cysts of skin and subcutaneous tissue
+  description: Guided coding for follicular cysts of skin and subcutaneous tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L72
+nodes:
+- id: q_L72
+  type: question
+  question: 'Select the specific type of follicular cysts of skin and subcutaneous tissue:'
+  answers:
+  - text: Epidermal cyst
+    code: epidermal_cyst
+    next: t_L72_0
+  - text: Pilar and trichodermal cyst
+    code: pilar_and_trichodermal_cyst
+    next: q_L72_1
+  - text: Steatocystoma multiplex
+    code: steatocystoma_multiplex
+    next: t_L72_2
+  - text: Sebaceous cyst
+    code: sebaceous_cyst
+    next: t_L72_3
+  - text: Other follicular cysts of the skin and subcutaneous tissue
+    code: other_follicular_cysts_of_the_
+    next: t_L72_8
+  - text: cyst of the skin and subcutaneous tissue, unspecified
+    code: cyst_of_the_skin_and_subcutane
+    next: t_L72_9
+- id: q_L72_1
+  type: question
+  question: 'Select the specific type of pilar and trichodermal cyst:'
+  answers:
+  - text: cyst
+    code: cyst
+    next: t_L72_11
+  - text: Trichodermal cyst
+    code: trichodermal_cyst
+    next: t_L72_12
+- id: t_L72_0
+  type: terminal
+  code: L72.0
+  description: Epidermal cyst
+- id: t_L72_11
+  type: terminal
+  code: L72.11
+  description: Pilar cyst
+- id: t_L72_12
+  type: terminal
+  code: L72.12
+  description: Trichodermal cyst
+- id: t_L72_2
+  type: terminal
+  code: L72.2
+  description: Steatocystoma multiplex
+- id: t_L72_3
+  type: terminal
+  code: L72.3
+  description: Sebaceous cyst
+- id: t_L72_8
+  type: terminal
+  code: L72.8
+  description: Other follicular cysts of the skin and subcutaneous tissue
+- id: t_L72_9
+  type: terminal
+  code: L72.9
+  description: Follicular cyst of the skin and subcutaneous tissue, unspecified

@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M88
+  title: Osteitis deformans [Paget's disease of bone]
+  description: Guided coding for osteitis deformans [paget's disease of bone]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M88
+nodes:
+- id: q_M88
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of skull
+    code: of_skull
+    next: t_M88_0
+  - text: of vertebrae
+    code: of_vertebrae
+    next: t_M88_1
+  - text: of other bones
+    code: of_other_bones
+    next: q_M88_8
+  - text: of unspecified bone
+    code: of_unspecified_bone
+    next: t_M88_9
+- id: q_M88_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M88_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M88_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M88_819
+- id: q_M88_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M88_821
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M88_822
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M88_829
+- id: q_M88_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M88_831
+  - text: left forearm
+    code: left_forearm
+    next: t_M88_832
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M88_839
+- id: q_M88_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M88_841
+  - text: left hand
+    code: left_hand
+    next: t_M88_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M88_849
+- id: q_M88_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M88_851
+  - text: left thigh
+    code: left_thigh
+    next: t_M88_852
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M88_859
+- id: q_M88_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M88_861
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M88_862
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M88_869
+- id: q_M88_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M88_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M88_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M88_879
+- id: q_M88_8
+  type: question
+  question: 'Select the specific type of osteitis deformans of other bones:'
+  answers:
+  - text: shoulder
+    code: shoulder
+    next: q_M88_81
+  - text: upper arm
+    code: upper_arm
+    next: q_M88_82
+  - text: forearm
+    code: forearm
+    next: q_M88_83
+  - text: hand
+    code: hand
+    next: q_M88_84
+  - text: thigh
+    code: thigh
+    next: q_M88_85
+  - text: lower leg
+    code: lower_leg
+    next: q_M88_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M88_87
+  - text: Osteitis deformans of other bones
+    code: osteitis_deformans_of_other_bo
+    next: t_M88_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M88_89
+- id: t_M88_0
+  type: terminal
+  code: M88.0
+  description: Osteitis deformans of skull
+- id: t_M88_1
+  type: terminal
+  code: M88.1
+  description: Osteitis deformans of vertebrae
+- id: t_M88_811
+  type: terminal
+  code: M88.811
+  description: Osteitis deformans of right shoulder
+- id: t_M88_812
+  type: terminal
+  code: M88.812
+  description: Osteitis deformans of left shoulder
+- id: t_M88_819
+  type: terminal
+  code: M88.819
+  description: Osteitis deformans of unspecified shoulder
+- id: t_M88_821
+  type: terminal
+  code: M88.821
+  description: Osteitis deformans of right upper arm
+- id: t_M88_822
+  type: terminal
+  code: M88.822
+  description: Osteitis deformans of left upper arm
+- id: t_M88_829
+  type: terminal
+  code: M88.829
+  description: Osteitis deformans of unspecified upper arm
+- id: t_M88_831
+  type: terminal
+  code: M88.831
+  description: Osteitis deformans of right forearm
+- id: t_M88_832
+  type: terminal
+  code: M88.832
+  description: Osteitis deformans of left forearm
+- id: t_M88_839
+  type: terminal
+  code: M88.839
+  description: Osteitis deformans of unspecified forearm
+- id: t_M88_841
+  type: terminal
+  code: M88.841
+  description: Osteitis deformans of right hand
+- id: t_M88_842
+  type: terminal
+  code: M88.842
+  description: Osteitis deformans of left hand
+- id: t_M88_849
+  type: terminal
+  code: M88.849
+  description: Osteitis deformans of unspecified hand
+- id: t_M88_851
+  type: terminal
+  code: M88.851
+  description: Osteitis deformans of right thigh
+- id: t_M88_852
+  type: terminal
+  code: M88.852
+  description: Osteitis deformans of left thigh
+- id: t_M88_859
+  type: terminal
+  code: M88.859
+  description: Osteitis deformans of unspecified thigh
+- id: t_M88_861
+  type: terminal
+  code: M88.861
+  description: Osteitis deformans of right lower leg
+- id: t_M88_862
+  type: terminal
+  code: M88.862
+  description: Osteitis deformans of left lower leg
+- id: t_M88_869
+  type: terminal
+  code: M88.869
+  description: Osteitis deformans of unspecified lower leg
+- id: t_M88_871
+  type: terminal
+  code: M88.871
+  description: Osteitis deformans of right ankle and foot
+- id: t_M88_872
+  type: terminal
+  code: M88.872
+  description: Osteitis deformans of left ankle and foot
+- id: t_M88_879
+  type: terminal
+  code: M88.879
+  description: Osteitis deformans of unspecified ankle and foot
+- id: t_M88_88
+  type: terminal
+  code: M88.88
+  description: Osteitis deformans of other bones
+- id: t_M88_89
+  type: terminal
+  code: M88.89
+  description: Osteitis deformans of multiple sites
+- id: t_M88_9
+  type: terminal
+  code: M88.9
+  description: Osteitis deformans of unspecified bone

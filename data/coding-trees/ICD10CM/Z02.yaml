@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z02
+  title: Encounter for administrative examination
+  description: Guided coding for encounter for administrative examination
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z02
+nodes:
+- id: q_Z02
+  type: question
+  question: 'Select the specific type of encounter for administrative examination:'
+  answers:
+  - text: examination for admission to educational institution
+    code: examination_for_admission_to_e
+    next: t_Z02_0
+  - text: pre-employment examination
+    code: pre_employment_examination
+    next: t_Z02_1
+  - text: examination for admission to residential institution
+    code: examination_for_admission_to_r
+    next: t_Z02_2
+  - text: examination for recruitment to armed forces
+    code: examination_for_recruitment_to
+    next: t_Z02_3
+  - text: examination for driving license
+    code: examination_for_driving_licens
+    next: t_Z02_4
+  - text: examination for participation in sport
+    code: examination_for_participation_
+    next: t_Z02_5
+  - text: examination for insurance purposes
+    code: examination_for_insurance_purp
+    next: t_Z02_6
+  - text: issue of medical certificate
+    code: issue_of_medical_certificate
+    next: q_Z02_7
+  - text: other administrative examinations
+    code: other_administrative_examinati
+    next: q_Z02_8
+  - text: s, unspecified
+    code: s_unspecified
+    next: t_Z02_9
+- id: q_Z02_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disability determination
+    code: disability_determination
+    next: t_Z02_71
+  - text: other medical certificate
+    code: other_medical_certificate
+    next: t_Z02_79
+- id: q_Z02_8
+  type: question
+  question: 'Select the specific type of encounter for other administrative examinations:'
+  answers:
+  - text: paternity testing
+    code: paternity_testing
+    next: t_Z02_81
+  - text: adoption services
+    code: adoption_services
+    next: t_Z02_82
+  - text: blood-alcohol and blood-drug test
+    code: blood_alcohol_and_blood_drug_t
+    next: t_Z02_83
+  - text: child welfare exam
+    code: child_welfare_exam
+    next: t_Z02_84
+  - text: Encounter for other administrative examinations
+    code: encounter_for_other_administra
+    next: t_Z02_89
+- id: t_Z02_0
+  type: terminal
+  code: Z02.0
+  description: Encounter for examination for admission to educational institution
+- id: t_Z02_1
+  type: terminal
+  code: Z02.1
+  description: Encounter for pre-employment examination
+- id: t_Z02_2
+  type: terminal
+  code: Z02.2
+  description: Encounter for examination for admission to residential institution
+- id: t_Z02_3
+  type: terminal
+  code: Z02.3
+  description: Encounter for examination for recruitment to armed forces
+- id: t_Z02_4
+  type: terminal
+  code: Z02.4
+  description: Encounter for examination for driving license
+- id: t_Z02_5
+  type: terminal
+  code: Z02.5
+  description: Encounter for examination for participation in sport
+- id: t_Z02_6
+  type: terminal
+  code: Z02.6
+  description: Encounter for examination for insurance purposes
+- id: t_Z02_71
+  type: terminal
+  code: Z02.71
+  description: Encounter for disability determination
+- id: t_Z02_79
+  type: terminal
+  code: Z02.79
+  description: Encounter for issue of other medical certificate
+- id: t_Z02_81
+  type: terminal
+  code: Z02.81
+  description: Encounter for paternity testing
+- id: t_Z02_82
+  type: terminal
+  code: Z02.82
+  description: Encounter for adoption services
+- id: t_Z02_83
+  type: terminal
+  code: Z02.83
+  description: Encounter for blood-alcohol and blood-drug test
+- id: t_Z02_84
+  type: terminal
+  code: Z02.84
+  description: Encounter for child welfare exam
+- id: t_Z02_89
+  type: terminal
+  code: Z02.89
+  description: Encounter for other administrative examinations
+- id: t_Z02_9
+  type: terminal
+  code: Z02.9
+  description: Encounter for administrative examinations, unspecified

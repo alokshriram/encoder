@@ -1,0 +1,323 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H66
+  title: Suppurative and unspecified otitis media
+  description: Guided coding for suppurative and unspecified otitis media
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H66
+nodes:
+- id: q_H66
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute suppurative otitis media
+    code: acute_suppurative_otitis_media
+    next: q_H66_0
+  - text: Chronic tubotympanic suppurative otitis media
+    code: chronic_tubotympanic_suppurati
+    next: q_H66_1
+  - text: Chronic atticoantral suppurative otitis media
+    code: chronic_atticoantral_suppurati
+    next: q_H66_2
+  - text: Other chronic suppurative otitis media
+    code: other_chronic_suppurative_otit
+    next: q_H66_3X
+  - text: otitis media, unspecified
+    code: otitis_media_unspecified
+    next: q_H66_4
+  - text: Otitis media, unspecified
+    code: otitis_media_unspecified_2
+    next: q_H66_9
+- id: q_H66_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H66_001
+  - text: left ear
+    code: left_ear
+    next: t_H66_002
+  - text: bilateral
+    code: bilateral
+    next: t_H66_003
+  - text: recurrent, right ear
+    code: recurrent_right_ear
+    next: t_H66_004
+  - text: recurrent, left ear
+    code: recurrent_left_ear
+    next: t_H66_005
+  - text: recurrent, bilateral
+    code: recurrent_bilateral
+    next: t_H66_006
+  - text: recurrent, unspecified ear
+    code: recurrent_unspecified_ear
+    next: t_H66_007
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_009
+- id: q_H66_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H66_011
+  - text: left ear
+    code: left_ear
+    next: t_H66_012
+  - text: bilateral
+    code: bilateral
+    next: t_H66_013
+  - text: recurrent, right ear
+    code: recurrent_right_ear
+    next: t_H66_014
+  - text: recurrent, left ear
+    code: recurrent_left_ear
+    next: t_H66_015
+  - text: recurrent, bilateral
+    code: recurrent_bilateral
+    next: t_H66_016
+  - text: recurrent, unspecified ear
+    code: recurrent_unspecified_ear
+    next: t_H66_017
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_019
+- id: q_H66_0
+  type: question
+  question: 'Select the specific type of acute suppurative otitis media:'
+  answers:
+  - text: without spontaneous rupture of ear drum
+    code: without_spontaneous_rupture_of
+    next: q_H66_00
+  - text: with spontaneous rupture of ear drum
+    code: with_spontaneous_rupture_of_ea
+    next: q_H66_01
+- id: q_H66_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_H66_10
+  - text: right ear
+    code: right_ear
+    next: t_H66_11
+  - text: left ear
+    code: left_ear
+    next: t_H66_12
+  - text: bilateral
+    code: bilateral
+    next: t_H66_13
+- id: q_H66_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_20
+  - text: right ear
+    code: right_ear
+    next: t_H66_21
+  - text: left ear
+    code: left_ear
+    next: t_H66_22
+  - text: bilateral
+    code: bilateral
+    next: t_H66_23
+- id: q_H66_3X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H66_3X1
+  - text: left ear
+    code: left_ear
+    next: t_H66_3X2
+  - text: bilateral
+    code: bilateral
+    next: t_H66_3X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_3X9
+- id: q_H66_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_40
+  - text: right ear
+    code: right_ear
+    next: t_H66_41
+  - text: left ear
+    code: left_ear
+    next: t_H66_42
+  - text: bilateral
+    code: bilateral
+    next: t_H66_43
+- id: q_H66_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H66_90
+  - text: right ear
+    code: right_ear
+    next: t_H66_91
+  - text: left ear
+    code: left_ear
+    next: t_H66_92
+  - text: bilateral
+    code: bilateral
+    next: t_H66_93
+- id: t_H66_001
+  type: terminal
+  code: H66.001
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, right ear
+- id: t_H66_002
+  type: terminal
+  code: H66.002
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, left ear
+- id: t_H66_003
+  type: terminal
+  code: H66.003
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, bilateral
+- id: t_H66_004
+  type: terminal
+  code: H66.004
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, recurrent, right ear
+- id: t_H66_005
+  type: terminal
+  code: H66.005
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, recurrent, left ear
+- id: t_H66_006
+  type: terminal
+  code: H66.006
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, recurrent, bilateral
+- id: t_H66_007
+  type: terminal
+  code: H66.007
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, recurrent, unspecified ear
+- id: t_H66_009
+  type: terminal
+  code: H66.009
+  description: Acute suppurative otitis media without spontaneous rupture of ear drum, unspecified ear
+- id: t_H66_011
+  type: terminal
+  code: H66.011
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, right ear
+- id: t_H66_012
+  type: terminal
+  code: H66.012
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, left ear
+- id: t_H66_013
+  type: terminal
+  code: H66.013
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, bilateral
+- id: t_H66_014
+  type: terminal
+  code: H66.014
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, recurrent, right ear
+- id: t_H66_015
+  type: terminal
+  code: H66.015
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, recurrent, left ear
+- id: t_H66_016
+  type: terminal
+  code: H66.016
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, recurrent, bilateral
+- id: t_H66_017
+  type: terminal
+  code: H66.017
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, recurrent, unspecified ear
+- id: t_H66_019
+  type: terminal
+  code: H66.019
+  description: Acute suppurative otitis media with spontaneous rupture of ear drum, unspecified ear
+- id: t_H66_10
+  type: terminal
+  code: H66.10
+  description: Chronic tubotympanic suppurative otitis media, unspecified
+- id: t_H66_11
+  type: terminal
+  code: H66.11
+  description: Chronic tubotympanic suppurative otitis media, right ear
+- id: t_H66_12
+  type: terminal
+  code: H66.12
+  description: Chronic tubotympanic suppurative otitis media, left ear
+- id: t_H66_13
+  type: terminal
+  code: H66.13
+  description: Chronic tubotympanic suppurative otitis media, bilateral
+- id: t_H66_20
+  type: terminal
+  code: H66.20
+  description: Chronic atticoantral suppurative otitis media, unspecified ear
+- id: t_H66_21
+  type: terminal
+  code: H66.21
+  description: Chronic atticoantral suppurative otitis media, right ear
+- id: t_H66_22
+  type: terminal
+  code: H66.22
+  description: Chronic atticoantral suppurative otitis media, left ear
+- id: t_H66_23
+  type: terminal
+  code: H66.23
+  description: Chronic atticoantral suppurative otitis media, bilateral
+- id: t_H66_3X1
+  type: terminal
+  code: H66.3X1
+  description: Other chronic suppurative otitis media, right ear
+- id: t_H66_3X2
+  type: terminal
+  code: H66.3X2
+  description: Other chronic suppurative otitis media, left ear
+- id: t_H66_3X3
+  type: terminal
+  code: H66.3X3
+  description: Other chronic suppurative otitis media, bilateral
+- id: t_H66_3X9
+  type: terminal
+  code: H66.3X9
+  description: Other chronic suppurative otitis media, unspecified ear
+- id: t_H66_40
+  type: terminal
+  code: H66.40
+  description: Suppurative otitis media, unspecified, unspecified ear
+- id: t_H66_41
+  type: terminal
+  code: H66.41
+  description: Suppurative otitis media, unspecified, right ear
+- id: t_H66_42
+  type: terminal
+  code: H66.42
+  description: Suppurative otitis media, unspecified, left ear
+- id: t_H66_43
+  type: terminal
+  code: H66.43
+  description: Suppurative otitis media, unspecified, bilateral
+- id: t_H66_90
+  type: terminal
+  code: H66.90
+  description: Otitis media, unspecified, unspecified ear
+- id: t_H66_91
+  type: terminal
+  code: H66.91
+  description: Otitis media, unspecified, right ear
+- id: t_H66_92
+  type: terminal
+  code: H66.92
+  description: Otitis media, unspecified, left ear
+- id: t_H66_93
+  type: terminal
+  code: H66.93
+  description: Otitis media, unspecified, bilateral

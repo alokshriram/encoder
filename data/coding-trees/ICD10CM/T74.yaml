@@ -1,0 +1,547 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T74
+  title: Adult and child abuse, neglect and other maltreatment, confirmed
+  description: Guided coding for adult and child abuse, neglect and other maltreatment, confirmed
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T74
+nodes:
+- id: q_T74
+  type: question
+  question: 'Select the specific type of adult and child abuse, neglect and other maltreatment, confirmed:'
+  answers:
+  - text: Neglect or abandonment, confirmed
+    code: neglect_or_abandonment_confirm
+    next: q_T74_0
+  - text: Physical abuse, confirmed
+    code: physical_abuse_confirmed
+    next: q_T74_1
+  - text: Sexual abuse, confirmed
+    code: sexual_abuse_confirmed
+    next: q_T74_2
+  - text: Psychological abuse, confirmed
+    code: psychological_abuse_confirmed
+    next: q_T74_3
+  - text: Shaken infant syndrome
+    code: shaken_infant_syndrome
+    next: q_T74_4
+  - text: Forced sexual exploitation, confirmed
+    code: forced_sexual_exploitation_con
+    next: q_T74_5
+  - text: Forced labor exploitation, confirmed
+    code: forced_labor_exploitation_conf
+    next: q_T74_6
+  - text: Unspecified maltreatment, confirmed
+    code: unspecified_maltreatment_confi
+    next: q_T74_9
+  - text: Financial abuse, confirmed
+    code: financial_abuse_confirmed
+    next: q_T74_A
+- id: q_T74_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_01XD
+  - text: sequela
+    code: sequela
+    next: t_T74_01XS
+- id: q_T74_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_02XD
+  - text: sequela
+    code: sequela
+    next: t_T74_02XS
+- id: q_T74_0
+  type: question
+  question: 'Select the specific type of neglect or abandonment, confirmed:'
+  answers:
+  - text: Adult neglect or abandonment, confirmed
+    code: adult_neglect_or_abandonment_c
+    next: q_T74_01
+  - text: Child neglect or abandonment, confirmed
+    code: child_neglect_or_abandonment_c
+    next: q_T74_02
+- id: q_T74_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_11XD
+  - text: sequela
+    code: sequela
+    next: t_T74_11XS
+- id: q_T74_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_12XD
+  - text: sequela
+    code: sequela
+    next: t_T74_12XS
+- id: q_T74_1
+  type: question
+  question: 'Select the specific type of physical abuse, confirmed:'
+  answers:
+  - text: Adult physical abuse, confirmed
+    code: adult_physical_abuse_confirmed
+    next: q_T74_11
+  - text: Child physical abuse, confirmed
+    code: child_physical_abuse_confirmed
+    next: q_T74_12
+- id: q_T74_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_21XD
+  - text: sequela
+    code: sequela
+    next: t_T74_21XS
+- id: q_T74_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_22XD
+  - text: sequela
+    code: sequela
+    next: t_T74_22XS
+- id: q_T74_2
+  type: question
+  question: 'Select the specific type of sexual abuse, confirmed:'
+  answers:
+  - text: Adult sexual abuse, confirmed
+    code: adult_sexual_abuse_confirmed
+    next: q_T74_21
+  - text: Child sexual abuse, confirmed
+    code: child_sexual_abuse_confirmed
+    next: q_T74_22
+- id: q_T74_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_31XD
+  - text: sequela
+    code: sequela
+    next: t_T74_31XS
+- id: q_T74_32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_32XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_32XD
+  - text: sequela
+    code: sequela
+    next: t_T74_32XS
+- id: q_T74_3
+  type: question
+  question: 'Select the specific type of psychological abuse, confirmed:'
+  answers:
+  - text: Adult psychological abuse, confirmed
+    code: adult_psychological_abuse_conf
+    next: q_T74_31
+  - text: Child psychological abuse, confirmed
+    code: child_psychological_abuse_conf
+    next: q_T74_32
+- id: q_T74_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_4XXD
+  - text: sequela
+    code: sequela
+    next: t_T74_4XXS
+- id: q_T74_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_51XD
+  - text: sequela
+    code: sequela
+    next: t_T74_51XS
+- id: q_T74_52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_52XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_52XD
+  - text: sequela
+    code: sequela
+    next: t_T74_52XS
+- id: q_T74_5
+  type: question
+  question: 'Select the specific type of forced sexual exploitation, confirmed:'
+  answers:
+  - text: Adult forced sexual exploitation, confirmed
+    code: adult_forced_sexual_exploitati
+    next: q_T74_51
+  - text: Child sexual exploitation, confirmed
+    code: child_sexual_exploitation_conf
+    next: q_T74_52
+- id: q_T74_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_61XD
+  - text: sequela
+    code: sequela
+    next: t_T74_61XS
+- id: q_T74_62
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_62XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_62XD
+  - text: sequela
+    code: sequela
+    next: t_T74_62XS
+- id: q_T74_6
+  type: question
+  question: 'Select the specific type of forced labor exploitation, confirmed:'
+  answers:
+  - text: Adult forced labor exploitation, confirmed
+    code: adult_forced_labor_exploitatio
+    next: q_T74_61
+  - text: Child forced labor exploitation, confirmed
+    code: child_forced_labor_exploitatio
+    next: q_T74_62
+- id: q_T74_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_91XD
+  - text: sequela
+    code: sequela
+    next: t_T74_91XS
+- id: q_T74_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_92XD
+  - text: sequela
+    code: sequela
+    next: t_T74_92XS
+- id: q_T74_9
+  type: question
+  question: 'Select the specific type of unspecified maltreatment, confirmed:'
+  answers:
+  - text: adult maltreatment, confirmed
+    code: adult_maltreatment_confirmed
+    next: q_T74_91
+  - text: child maltreatment, confirmed
+    code: child_maltreatment_confirmed
+    next: q_T74_92
+- id: q_T74_A1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_A1XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_A1XD
+  - text: sequela
+    code: sequela
+    next: t_T74_A1XS
+- id: q_T74_A2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T74_A2XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T74_A2XD
+  - text: sequela
+    code: sequela
+    next: t_T74_A2XS
+- id: q_T74_A
+  type: question
+  question: 'Select the specific type of financial abuse, confirmed:'
+  answers:
+  - text: Adult financial abuse, confirmed
+    code: adult_financial_abuse_confirme
+    next: q_T74_A1
+  - text: Child financial abuse, confirmed
+    code: child_financial_abuse_confirme
+    next: q_T74_A2
+- id: t_T74_01XA
+  type: terminal
+  code: T74.01XA
+  description: Adult neglect or abandonment, confirmed, initial encounter
+- id: t_T74_01XD
+  type: terminal
+  code: T74.01XD
+  description: Adult neglect or abandonment, confirmed, subsequent encounter
+- id: t_T74_01XS
+  type: terminal
+  code: T74.01XS
+  description: Adult neglect or abandonment, confirmed, sequela
+- id: t_T74_02XA
+  type: terminal
+  code: T74.02XA
+  description: Child neglect or abandonment, confirmed, initial encounter
+- id: t_T74_02XD
+  type: terminal
+  code: T74.02XD
+  description: Child neglect or abandonment, confirmed, subsequent encounter
+- id: t_T74_02XS
+  type: terminal
+  code: T74.02XS
+  description: Child neglect or abandonment, confirmed, sequela
+- id: t_T74_11XA
+  type: terminal
+  code: T74.11XA
+  description: Adult physical abuse, confirmed, initial encounter
+- id: t_T74_11XD
+  type: terminal
+  code: T74.11XD
+  description: Adult physical abuse, confirmed, subsequent encounter
+- id: t_T74_11XS
+  type: terminal
+  code: T74.11XS
+  description: Adult physical abuse, confirmed, sequela
+- id: t_T74_12XA
+  type: terminal
+  code: T74.12XA
+  description: Child physical abuse, confirmed, initial encounter
+- id: t_T74_12XD
+  type: terminal
+  code: T74.12XD
+  description: Child physical abuse, confirmed, subsequent encounter
+- id: t_T74_12XS
+  type: terminal
+  code: T74.12XS
+  description: Child physical abuse, confirmed, sequela
+- id: t_T74_21XA
+  type: terminal
+  code: T74.21XA
+  description: Adult sexual abuse, confirmed, initial encounter
+- id: t_T74_21XD
+  type: terminal
+  code: T74.21XD
+  description: Adult sexual abuse, confirmed, subsequent encounter
+- id: t_T74_21XS
+  type: terminal
+  code: T74.21XS
+  description: Adult sexual abuse, confirmed, sequela
+- id: t_T74_22XA
+  type: terminal
+  code: T74.22XA
+  description: Child sexual abuse, confirmed, initial encounter
+- id: t_T74_22XD
+  type: terminal
+  code: T74.22XD
+  description: Child sexual abuse, confirmed, subsequent encounter
+- id: t_T74_22XS
+  type: terminal
+  code: T74.22XS
+  description: Child sexual abuse, confirmed, sequela
+- id: t_T74_31XA
+  type: terminal
+  code: T74.31XA
+  description: Adult psychological abuse, confirmed, initial encounter
+- id: t_T74_31XD
+  type: terminal
+  code: T74.31XD
+  description: Adult psychological abuse, confirmed, subsequent encounter
+- id: t_T74_31XS
+  type: terminal
+  code: T74.31XS
+  description: Adult psychological abuse, confirmed, sequela
+- id: t_T74_32XA
+  type: terminal
+  code: T74.32XA
+  description: Child psychological abuse, confirmed, initial encounter
+- id: t_T74_32XD
+  type: terminal
+  code: T74.32XD
+  description: Child psychological abuse, confirmed, subsequent encounter
+- id: t_T74_32XS
+  type: terminal
+  code: T74.32XS
+  description: Child psychological abuse, confirmed, sequela
+- id: t_T74_4XXA
+  type: terminal
+  code: T74.4XXA
+  description: Shaken infant syndrome, initial encounter
+- id: t_T74_4XXD
+  type: terminal
+  code: T74.4XXD
+  description: Shaken infant syndrome, subsequent encounter
+- id: t_T74_4XXS
+  type: terminal
+  code: T74.4XXS
+  description: Shaken infant syndrome, sequela
+- id: t_T74_51XA
+  type: terminal
+  code: T74.51XA
+  description: Adult forced sexual exploitation, confirmed, initial encounter
+- id: t_T74_51XD
+  type: terminal
+  code: T74.51XD
+  description: Adult forced sexual exploitation, confirmed, subsequent encounter
+- id: t_T74_51XS
+  type: terminal
+  code: T74.51XS
+  description: Adult forced sexual exploitation, confirmed, sequela
+- id: t_T74_52XA
+  type: terminal
+  code: T74.52XA
+  description: Child sexual exploitation, confirmed, initial encounter
+- id: t_T74_52XD
+  type: terminal
+  code: T74.52XD
+  description: Child sexual exploitation, confirmed, subsequent encounter
+- id: t_T74_52XS
+  type: terminal
+  code: T74.52XS
+  description: Child sexual exploitation, confirmed, sequela
+- id: t_T74_61XA
+  type: terminal
+  code: T74.61XA
+  description: Adult forced labor exploitation, confirmed, initial encounter
+- id: t_T74_61XD
+  type: terminal
+  code: T74.61XD
+  description: Adult forced labor exploitation, confirmed, subsequent encounter
+- id: t_T74_61XS
+  type: terminal
+  code: T74.61XS
+  description: Adult forced labor exploitation, confirmed, sequela
+- id: t_T74_62XA
+  type: terminal
+  code: T74.62XA
+  description: Child forced labor exploitation, confirmed, initial encounter
+- id: t_T74_62XD
+  type: terminal
+  code: T74.62XD
+  description: Child forced labor exploitation, confirmed, subsequent encounter
+- id: t_T74_62XS
+  type: terminal
+  code: T74.62XS
+  description: Child forced labor exploitation, confirmed, sequela
+- id: t_T74_91XA
+  type: terminal
+  code: T74.91XA
+  description: Unspecified adult maltreatment, confirmed, initial encounter
+- id: t_T74_91XD
+  type: terminal
+  code: T74.91XD
+  description: Unspecified adult maltreatment, confirmed, subsequent encounter
+- id: t_T74_91XS
+  type: terminal
+  code: T74.91XS
+  description: Unspecified adult maltreatment, confirmed, sequela
+- id: t_T74_92XA
+  type: terminal
+  code: T74.92XA
+  description: Unspecified child maltreatment, confirmed, initial encounter
+- id: t_T74_92XD
+  type: terminal
+  code: T74.92XD
+  description: Unspecified child maltreatment, confirmed, subsequent encounter
+- id: t_T74_92XS
+  type: terminal
+  code: T74.92XS
+  description: Unspecified child maltreatment, confirmed, sequela
+- id: t_T74_A1XA
+  type: terminal
+  code: T74.A1XA
+  description: Adult financial abuse, confirmed, initial encounter
+- id: t_T74_A1XD
+  type: terminal
+  code: T74.A1XD
+  description: Adult financial abuse, confirmed, subsequent encounter
+- id: t_T74_A1XS
+  type: terminal
+  code: T74.A1XS
+  description: Adult financial abuse, confirmed, sequela
+- id: t_T74_A2XA
+  type: terminal
+  code: T74.A2XA
+  description: Child financial abuse, confirmed, initial encounter
+- id: t_T74_A2XD
+  type: terminal
+  code: T74.A2XD
+  description: Child financial abuse, confirmed, subsequent encounter
+- id: t_T74_A2XS
+  type: terminal
+  code: T74.A2XS
+  description: Child financial abuse, confirmed, sequela

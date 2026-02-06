@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C7B
+  title: Secondary neuroendocrine tumors
+  description: Guided coding for secondary neuroendocrine tumors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C7B
+nodes:
+- id: q_C7B
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumors
+    code: carcinoid_tumors
+    next: q_C7B_0
+  - text: Merkel cell carcinoma
+    code: merkel_cell_carcinoma
+    next: t_C7B_1
+  - text: Other secondary neuroendocrine tumors
+    code: other_secondary_neuroendocrine
+    next: t_C7B_8
+- id: q_C7B_0
+  type: question
+  question: 'Select the specific type of secondary carcinoid tumors:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_C7B_00
+  - text: of distant lymph nodes
+    code: of_distant_lymph_nodes
+    next: t_C7B_01
+  - text: of liver
+    code: of_liver
+    next: t_C7B_02
+  - text: of bone
+    code: of_bone
+    next: t_C7B_03
+  - text: of peritoneum
+    code: of_peritoneum
+    next: t_C7B_04
+  - text: of other sites
+    code: of_other_sites
+    next: t_C7B_09
+- id: t_C7B_00
+  type: terminal
+  code: C7B.00
+  description: Secondary carcinoid tumors, unspecified site
+- id: t_C7B_01
+  type: terminal
+  code: C7B.01
+  description: Secondary carcinoid tumors of distant lymph nodes
+- id: t_C7B_02
+  type: terminal
+  code: C7B.02
+  description: Secondary carcinoid tumors of liver
+- id: t_C7B_03
+  type: terminal
+  code: C7B.03
+  description: Secondary carcinoid tumors of bone
+- id: t_C7B_04
+  type: terminal
+  code: C7B.04
+  description: Secondary carcinoid tumors of peritoneum
+- id: t_C7B_09
+  type: terminal
+  code: C7B.09
+  description: Secondary carcinoid tumors of other sites
+- id: t_C7B_1
+  type: terminal
+  code: C7B.1
+  description: Secondary Merkel cell carcinoma
+- id: t_C7B_8
+  type: terminal
+  code: C7B.8
+  description: Other secondary neuroendocrine tumors

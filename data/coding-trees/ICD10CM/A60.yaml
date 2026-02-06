@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A60
+  title: Anogenital herpesviral [herpes simplex] infections
+  description: Guided coding for anogenital herpesviral [herpes simplex] infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A60
+nodes:
+- id: q_A60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Herpesviral infection of genitalia and urogenital tract
+    code: herpesviral_infection_of_genit
+    next: q_A60_0
+  - text: Herpesviral infection of perianal skin and rectum
+    code: herpesviral_infection_of_peria
+    next: t_A60_1
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_A60_9
+- id: q_A60_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: urogenital system, unspecified
+    code: urogenital_system_unspecified
+    next: t_A60_00
+  - text: penis
+    code: penis
+    next: t_A60_01
+  - text: other male genital organs
+    code: other_male_genital_organs
+    next: t_A60_02
+  - text: cervicitis
+    code: cervicitis
+    next: t_A60_03
+  - text: vulvovaginitis
+    code: vulvovaginitis
+    next: t_A60_04
+  - text: other urogenital tract
+    code: other_urogenital_tract
+    next: t_A60_09
+- id: t_A60_00
+  type: terminal
+  code: A60.00
+  description: Herpesviral infection of urogenital system, unspecified
+- id: t_A60_01
+  type: terminal
+  code: A60.01
+  description: Herpesviral infection of penis
+- id: t_A60_02
+  type: terminal
+  code: A60.02
+  description: Herpesviral infection of other male genital organs
+- id: t_A60_03
+  type: terminal
+  code: A60.03
+  description: Herpesviral cervicitis
+- id: t_A60_04
+  type: terminal
+  code: A60.04
+  description: Herpesviral vulvovaginitis
+- id: t_A60_09
+  type: terminal
+  code: A60.09
+  description: Herpesviral infection of other urogenital tract
+- id: t_A60_1
+  type: terminal
+  code: A60.1
+  description: Herpesviral infection of perianal skin and rectum
+- id: t_A60_9
+  type: terminal
+  code: A60.9
+  description: Anogenital herpesviral infection, unspecified

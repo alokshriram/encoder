@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D29
+  title: Benign neoplasm of male genital organs
+  description: Guided coding for benign neoplasm of male genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D29
+nodes:
+- id: q_D29
+  type: question
+  question: 'Select the specific type of benign neoplasm of male genital organs:'
+  answers:
+  - text: penis
+    code: penis
+    next: t_D29_0
+  - text: prostate
+    code: prostate
+    next: t_D29_1
+  - text: testis
+    code: testis
+    next: q_D29_2
+  - text: epididymis
+    code: epididymis
+    next: q_D29_3
+  - text: scrotum
+    code: scrotum
+    next: t_D29_4
+  - text: other specified male genital organs
+    code: other_specified_male_genital_o
+    next: t_D29_8
+  - text: organ, unspecified
+    code: organ_unspecified
+    next: t_D29_9
+- id: q_D29_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified testis
+    code: unspecified_testis
+    next: t_D29_20
+  - text: right testis
+    code: right_testis
+    next: t_D29_21
+  - text: left testis
+    code: left_testis
+    next: t_D29_22
+- id: q_D29_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified epididymis
+    code: unspecified_epididymis
+    next: t_D29_30
+  - text: right epididymis
+    code: right_epididymis
+    next: t_D29_31
+  - text: left epididymis
+    code: left_epididymis
+    next: t_D29_32
+- id: t_D29_0
+  type: terminal
+  code: D29.0
+  description: Benign neoplasm of penis
+- id: t_D29_1
+  type: terminal
+  code: D29.1
+  description: Benign neoplasm of prostate
+- id: t_D29_20
+  type: terminal
+  code: D29.20
+  description: Benign neoplasm of unspecified testis
+- id: t_D29_21
+  type: terminal
+  code: D29.21
+  description: Benign neoplasm of right testis
+- id: t_D29_22
+  type: terminal
+  code: D29.22
+  description: Benign neoplasm of left testis
+- id: t_D29_30
+  type: terminal
+  code: D29.30
+  description: Benign neoplasm of unspecified epididymis
+- id: t_D29_31
+  type: terminal
+  code: D29.31
+  description: Benign neoplasm of right epididymis
+- id: t_D29_32
+  type: terminal
+  code: D29.32
+  description: Benign neoplasm of left epididymis
+- id: t_D29_4
+  type: terminal
+  code: D29.4
+  description: Benign neoplasm of scrotum
+- id: t_D29_8
+  type: terminal
+  code: D29.8
+  description: Benign neoplasm of other specified male genital organs
+- id: t_D29_9
+  type: terminal
+  code: D29.9
+  description: Benign neoplasm of male genital organ, unspecified

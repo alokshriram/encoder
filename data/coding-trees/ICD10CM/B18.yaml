@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B18
+  title: Chronic viral hepatitis
+  description: Guided coding for chronic viral hepatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B18
+nodes:
+- id: q_B18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: B with delta-agent
+    code: b_with_delta_agent
+    next: t_B18_0
+  - text: B without delta-agent
+    code: b_without_delta_agent
+    next: t_B18_1
+  - text: C
+    code: c
+    next: t_B18_2
+  - text: Other chronic viral hepatitis
+    code: other_chronic_viral_hepatitis
+    next: t_B18_8
+  - text: unspecified
+    code: unspecified
+    next: t_B18_9
+- id: t_B18_0
+  type: terminal
+  code: B18.0
+  description: Chronic viral hepatitis B with delta-agent
+- id: t_B18_1
+  type: terminal
+  code: B18.1
+  description: Chronic viral hepatitis B without delta-agent
+- id: t_B18_2
+  type: terminal
+  code: B18.2
+  description: Chronic viral hepatitis C
+- id: t_B18_8
+  type: terminal
+  code: B18.8
+  description: Other chronic viral hepatitis
+- id: t_B18_9
+  type: terminal
+  code: B18.9
+  description: Chronic viral hepatitis, unspecified

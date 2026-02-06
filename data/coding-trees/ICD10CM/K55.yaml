@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K55
+  title: Vascular disorders of intestine
+  description: Guided coding for vascular disorders of intestine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K55
+nodes:
+- id: q_K55
+  type: question
+  question: 'Select the specific type of vascular disorders of intestine:'
+  answers:
+  - text: Acute vascular disorders of intestine
+    code: acute_vascular_disorders_of_in
+    next: q_K55_0
+  - text: Chronic vascular disorders of intestine
+    code: chronic_vascular_disorders_of_
+    next: t_K55_1
+  - text: Angiodysplasia of colon
+    code: angiodysplasia_of_colon
+    next: q_K55_2
+  - text: Necrotizing enterocolitis
+    code: necrotizing_enterocolitis
+    next: q_K55_3
+  - text: Other vascular disorders of intestine
+    code: other_vascular_disorders_of_in
+    next: t_K55_8
+  - text: disorder of intestine, unspecified
+    code: disorder_of_intestine_unspecif
+    next: t_K55_9
+- id: q_K55_01
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Focal (segmental) acute (reversible) ischemia of small intestine
+    code: focal_segmental_acute_reversib
+    next: t_K55_011
+  - text: Diffuse acute (reversible) ischemia of small intestine
+    code: diffuse_acute_reversible_ische
+    next: t_K55_012
+  - text: extent unspecified
+    code: extent_unspecified
+    next: t_K55_019
+- id: q_K55_02
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Focal (segmental) acute infarction of small intestine
+    code: focal_segmental_acute_infarcti
+    next: t_K55_021
+  - text: Diffuse acute infarction of small intestine
+    code: diffuse_acute_infarction_of_sm
+    next: t_K55_022
+  - text: extent unspecified
+    code: extent_unspecified
+    next: t_K55_029
+- id: q_K55_03
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Focal (segmental) acute (reversible) ischemia of large intestine
+    code: focal_segmental_acute_reversib
+    next: t_K55_031
+  - text: Diffuse acute (reversible) ischemia of large intestine
+    code: diffuse_acute_reversible_ische
+    next: t_K55_032
+  - text: extent unspecified
+    code: extent_unspecified
+    next: t_K55_039
+- id: q_K55_04
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Focal (segmental) acute infarction of large intestine
+    code: focal_segmental_acute_infarcti
+    next: t_K55_041
+  - text: Diffuse acute infarction of large intestine
+    code: diffuse_acute_infarction_of_la
+    next: t_K55_042
+  - text: extent unspecified
+    code: extent_unspecified
+    next: t_K55_049
+- id: q_K55_05
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Focal (segmental) acute (reversible) ischemia of intestine, part unspecified
+    code: focal_segmental_acute_reversib
+    next: t_K55_051
+  - text: Diffuse acute (reversible) ischemia of intestine, part unspecified
+    code: diffuse_acute_reversible_ische
+    next: t_K55_052
+  - text: and extent unspecified
+    code: and_extent_unspecified
+    next: t_K55_059
+- id: q_K55_06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Focal (segmental) acute infarction of intestine, part unspecified
+    code: focal_segmental_acute_infarcti
+    next: t_K55_061
+  - text: Diffuse acute infarction of intestine, part unspecified
+    code: diffuse_acute_infarction_of_in
+    next: t_K55_062
+  - text: and extent unspecified
+    code: and_extent_unspecified
+    next: t_K55_069
+- id: q_K55_0
+  type: question
+  question: 'Select the specific type of acute vascular disorders of intestine:'
+  answers:
+  - text: (reversible) ischemia of small intestine
+    code: reversible_ischemia_of_small_i
+    next: q_K55_01
+  - text: infarction of small intestine
+    code: infarction_of_small_intestine
+    next: q_K55_02
+  - text: (reversible) ischemia of large intestine
+    code: reversible_ischemia_of_large_i
+    next: q_K55_03
+  - text: infarction of large intestine
+    code: infarction_of_large_intestine
+    next: q_K55_04
+  - text: (reversible) ischemia of intestine, part unspecified
+    code: reversible_ischemia_of_intesti
+    next: q_K55_05
+  - text: infarction of intestine, part unspecified
+    code: infarction_of_intestine_part_u
+    next: q_K55_06
+- id: q_K55_2
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without hemorrhage
+    code: without_hemorrhage
+    next: t_K55_20
+  - text: with hemorrhage
+    code: with_hemorrhage
+    next: t_K55_21
+- id: q_K55_3
+  type: question
+  question: 'Select the specific type of necrotizing enterocolitis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K55_30
+  - text: Stage 1 necrotizing enterocolitis
+    code: stage_1_necrotizing_enterocoli
+    next: t_K55_31
+  - text: Stage 2 necrotizing enterocolitis
+    code: stage_2_necrotizing_enterocoli
+    next: t_K55_32
+  - text: Stage 3 necrotizing enterocolitis
+    code: stage_3_necrotizing_enterocoli
+    next: t_K55_33
+- id: t_K55_011
+  type: terminal
+  code: K55.011
+  description: Focal (segmental) acute (reversible) ischemia of small intestine
+- id: t_K55_012
+  type: terminal
+  code: K55.012
+  description: Diffuse acute (reversible) ischemia of small intestine
+- id: t_K55_019
+  type: terminal
+  code: K55.019
+  description: Acute (reversible) ischemia of small intestine, extent unspecified
+- id: t_K55_021
+  type: terminal
+  code: K55.021
+  description: Focal (segmental) acute infarction of small intestine
+- id: t_K55_022
+  type: terminal
+  code: K55.022
+  description: Diffuse acute infarction of small intestine
+- id: t_K55_029
+  type: terminal
+  code: K55.029
+  description: Acute infarction of small intestine, extent unspecified
+- id: t_K55_031
+  type: terminal
+  code: K55.031
+  description: Focal (segmental) acute (reversible) ischemia of large intestine
+- id: t_K55_032
+  type: terminal
+  code: K55.032
+  description: Diffuse acute (reversible) ischemia of large intestine
+- id: t_K55_039
+  type: terminal
+  code: K55.039
+  description: Acute (reversible) ischemia of large intestine, extent unspecified
+- id: t_K55_041
+  type: terminal
+  code: K55.041
+  description: Focal (segmental) acute infarction of large intestine
+- id: t_K55_042
+  type: terminal
+  code: K55.042
+  description: Diffuse acute infarction of large intestine
+- id: t_K55_049
+  type: terminal
+  code: K55.049
+  description: Acute infarction of large intestine, extent unspecified
+- id: t_K55_051
+  type: terminal
+  code: K55.051
+  description: Focal (segmental) acute (reversible) ischemia of intestine, part unspecified
+- id: t_K55_052
+  type: terminal
+  code: K55.052
+  description: Diffuse acute (reversible) ischemia of intestine, part unspecified
+- id: t_K55_059
+  type: terminal
+  code: K55.059
+  description: Acute (reversible) ischemia of intestine, part and extent unspecified
+- id: t_K55_061
+  type: terminal
+  code: K55.061
+  description: Focal (segmental) acute infarction of intestine, part unspecified
+- id: t_K55_062
+  type: terminal
+  code: K55.062
+  description: Diffuse acute infarction of intestine, part unspecified
+- id: t_K55_069
+  type: terminal
+  code: K55.069
+  description: Acute infarction of intestine, part and extent unspecified
+- id: t_K55_1
+  type: terminal
+  code: K55.1
+  description: Chronic vascular disorders of intestine
+- id: t_K55_20
+  type: terminal
+  code: K55.20
+  description: Angiodysplasia of colon without hemorrhage
+- id: t_K55_21
+  type: terminal
+  code: K55.21
+  description: Angiodysplasia of colon with hemorrhage
+- id: t_K55_30
+  type: terminal
+  code: K55.30
+  description: Necrotizing enterocolitis, unspecified
+- id: t_K55_31
+  type: terminal
+  code: K55.31
+  description: Stage 1 necrotizing enterocolitis
+- id: t_K55_32
+  type: terminal
+  code: K55.32
+  description: Stage 2 necrotizing enterocolitis
+- id: t_K55_33
+  type: terminal
+  code: K55.33
+  description: Stage 3 necrotizing enterocolitis
+- id: t_K55_8
+  type: terminal
+  code: K55.8
+  description: Other vascular disorders of intestine
+- id: t_K55_9
+  type: terminal
+  code: K55.9
+  description: Vascular disorder of intestine, unspecified

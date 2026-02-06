@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G96
+  title: Other disorders of central nervous system
+  description: Guided coding for other disorders of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G96
+nodes:
+- id: q_G96
+  type: question
+  question: 'Select the specific type of other disorders of central nervous system:'
+  answers:
+  - text: Cerebrospinal fluid leak
+    code: cerebrospinal_fluid_leak
+    next: q_G96_0
+  - text: Disorders of meninges, not elsewhere classified
+    code: disorders_of_meninges_not_else
+    next: q_G96_1
+  - text: specified disorders of central nervous system
+    code: specified_disorders_of_central
+    next: q_G96_8
+  - text: Disorder of central nervous system, unspecified
+    code: disorder_of_central_nervous_sy
+    next: t_G96_9
+- id: q_G96_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G96_00
+  - text: Cranial cerebrospinal fluid leak, spontaneous
+    code: cranial_cerebrospinal_fluid_le
+    next: t_G96_01
+  - text: Spinal cerebrospinal fluid leak, spontaneous
+    code: spinal_cerebrospinal_fluid_lea
+    next: t_G96_02
+  - text: Other cranial cerebrospinal fluid leak
+    code: other_cranial_cerebrospinal_fl
+    next: t_G96_08
+  - text: Other spinal cerebrospinal fluid leak
+    code: other_spinal_cerebrospinal_flu
+    next: t_G96_09
+- id: q_G96_19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Perineural cyst
+    code: perineural_cyst
+    next: t_G96_191
+  - text: Other disorders of meninges, not elsewhere classified
+    code: other_disorders_of_meninges_no
+    next: t_G96_198
+- id: q_G96_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dural tear
+    code: dural_tear
+    next: t_G96_11
+  - text: Meningeal adhesions (cerebral) (spinal)
+    code: meningeal_adhesions_cerebral_s
+    next: t_G96_12
+  - text: Other disorders of meninges, not elsewhere classified
+    code: other_disorders_of_meninges_no
+    next: q_G96_19
+- id: q_G96_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G96_810
+  - text: spontaneous
+    code: spontaneous
+    next: t_G96_811
+  - text: Other intracranial hypotension
+    code: other_intracranial_hypotension
+    next: t_G96_819
+- id: q_G96_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intracranial hypotension
+    code: intracranial_hypotension
+    next: q_G96_81
+  - text: Other specified disorders of central nervous system
+    code: other_specified_disorders_of_c
+    next: t_G96_89
+- id: t_G96_00
+  type: terminal
+  code: G96.00
+  description: Cerebrospinal fluid leak, unspecified
+- id: t_G96_01
+  type: terminal
+  code: G96.01
+  description: Cranial cerebrospinal fluid leak, spontaneous
+- id: t_G96_02
+  type: terminal
+  code: G96.02
+  description: Spinal cerebrospinal fluid leak, spontaneous
+- id: t_G96_08
+  type: terminal
+  code: G96.08
+  description: Other cranial cerebrospinal fluid leak
+- id: t_G96_09
+  type: terminal
+  code: G96.09
+  description: Other spinal cerebrospinal fluid leak
+- id: t_G96_11
+  type: terminal
+  code: G96.11
+  description: Dural tear
+- id: t_G96_12
+  type: terminal
+  code: G96.12
+  description: Meningeal adhesions (cerebral) (spinal)
+- id: t_G96_191
+  type: terminal
+  code: G96.191
+  description: Perineural cyst
+- id: t_G96_198
+  type: terminal
+  code: G96.198
+  description: Other disorders of meninges, not elsewhere classified
+- id: t_G96_810
+  type: terminal
+  code: G96.810
+  description: Intracranial hypotension, unspecified
+- id: t_G96_811
+  type: terminal
+  code: G96.811
+  description: Intracranial hypotension, spontaneous
+- id: t_G96_819
+  type: terminal
+  code: G96.819
+  description: Other intracranial hypotension
+- id: t_G96_89
+  type: terminal
+  code: G96.89
+  description: Other specified disorders of central nervous system
+- id: t_G96_9
+  type: terminal
+  code: G96.9
+  description: Disorder of central nervous system, unspecified

@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z34
+  title: Encounter for supervision of normal pregnancy
+  description: Guided coding for encounter for supervision of normal pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z34
+nodes:
+- id: q_Z34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: first pregnancy
+    code: first_pregnancy
+    next: q_Z34_0
+  - text: other normal pregnancy
+    code: other_normal_pregnancy
+    next: q_Z34_8
+  - text: unspecified
+    code: unspecified
+    next: q_Z34_9
+- id: q_Z34_0
+  type: question
+  question: 'Select the specific type of encounter for supervision of normal first pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_Z34_00
+  - text: first trimester
+    code: first_trimester
+    next: t_Z34_01
+  - text: second trimester
+    code: second_trimester
+    next: t_Z34_02
+  - text: third trimester
+    code: third_trimester
+    next: t_Z34_03
+- id: q_Z34_8
+  type: question
+  question: 'Select the specific type of encounter for supervision of other normal pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_Z34_80
+  - text: first trimester
+    code: first_trimester
+    next: t_Z34_81
+  - text: second trimester
+    code: second_trimester
+    next: t_Z34_82
+  - text: third trimester
+    code: third_trimester
+    next: t_Z34_83
+- id: q_Z34_9
+  type: question
+  question: 'Select the specific type of encounter for supervision of normal pregnancy, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_Z34_90
+  - text: first trimester
+    code: first_trimester
+    next: t_Z34_91
+  - text: second trimester
+    code: second_trimester
+    next: t_Z34_92
+  - text: third trimester
+    code: third_trimester
+    next: t_Z34_93
+- id: t_Z34_00
+  type: terminal
+  code: Z34.00
+  description: Encounter for supervision of normal first pregnancy, unspecified trimester
+- id: t_Z34_01
+  type: terminal
+  code: Z34.01
+  description: Encounter for supervision of normal first pregnancy, first trimester
+- id: t_Z34_02
+  type: terminal
+  code: Z34.02
+  description: Encounter for supervision of normal first pregnancy, second trimester
+- id: t_Z34_03
+  type: terminal
+  code: Z34.03
+  description: Encounter for supervision of normal first pregnancy, third trimester
+- id: t_Z34_80
+  type: terminal
+  code: Z34.80
+  description: Encounter for supervision of other normal pregnancy, unspecified trimester
+- id: t_Z34_81
+  type: terminal
+  code: Z34.81
+  description: Encounter for supervision of other normal pregnancy, first trimester
+- id: t_Z34_82
+  type: terminal
+  code: Z34.82
+  description: Encounter for supervision of other normal pregnancy, second trimester
+- id: t_Z34_83
+  type: terminal
+  code: Z34.83
+  description: Encounter for supervision of other normal pregnancy, third trimester
+- id: t_Z34_90
+  type: terminal
+  code: Z34.90
+  description: Encounter for supervision of normal pregnancy, unspecified, unspecified trimester
+- id: t_Z34_91
+  type: terminal
+  code: Z34.91
+  description: Encounter for supervision of normal pregnancy, unspecified, first trimester
+- id: t_Z34_92
+  type: terminal
+  code: Z34.92
+  description: Encounter for supervision of normal pregnancy, unspecified, second trimester
+- id: t_Z34_93
+  type: terminal
+  code: Z34.93
+  description: Encounter for supervision of normal pregnancy, unspecified, third trimester

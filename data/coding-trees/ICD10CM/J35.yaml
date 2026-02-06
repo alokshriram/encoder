@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J35
+  title: Chronic diseases of tonsils and adenoids
+  description: Guided coding for chronic diseases of tonsils and adenoids
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J35
+nodes:
+- id: q_J35
+  type: question
+  question: 'Select the specific type of chronic diseases of tonsils and adenoids:'
+  answers:
+  - text: tonsillitis and adenoiditis
+    code: tonsillitis_and_adenoiditis
+    next: q_J35_0
+  - text: Hypertrophy of tonsils
+    code: hypertrophy_of_tonsils
+    next: t_J35_1
+  - text: Hypertrophy of adenoids
+    code: hypertrophy_of_adenoids
+    next: t_J35_2
+  - text: Hypertrophy of tonsils with hypertrophy of adenoids
+    code: hypertrophy_of_tonsils_with_hy
+    next: t_J35_3
+  - text: Other chronic diseases of tonsils and adenoids
+    code: other_chronic_diseases_of_tons
+    next: t_J35_8
+  - text: disease of tonsils and adenoids, unspecified
+    code: disease_of_tonsils_and_adenoid
+    next: t_J35_9
+- id: q_J35_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic tonsillitis
+    code: chronic_tonsillitis
+    next: t_J35_01
+  - text: adenoiditis
+    code: adenoiditis
+    next: t_J35_02
+  - text: Chronic tonsillitis and adenoiditis
+    code: chronic_tonsillitis_and_adenoi
+    next: t_J35_03
+- id: t_J35_01
+  type: terminal
+  code: J35.01
+  description: Chronic tonsillitis
+- id: t_J35_02
+  type: terminal
+  code: J35.02
+  description: Chronic adenoiditis
+- id: t_J35_03
+  type: terminal
+  code: J35.03
+  description: Chronic tonsillitis and adenoiditis
+- id: t_J35_1
+  type: terminal
+  code: J35.1
+  description: Hypertrophy of tonsils
+- id: t_J35_2
+  type: terminal
+  code: J35.2
+  description: Hypertrophy of adenoids
+- id: t_J35_3
+  type: terminal
+  code: J35.3
+  description: Hypertrophy of tonsils with hypertrophy of adenoids
+- id: t_J35_8
+  type: terminal
+  code: J35.8
+  description: Other chronic diseases of tonsils and adenoids
+- id: t_J35_9
+  type: terminal
+  code: J35.9
+  description: Chronic disease of tonsils and adenoids, unspecified

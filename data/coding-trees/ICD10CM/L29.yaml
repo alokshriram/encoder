@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L29
+  title: Pruritus
+  description: Guided coding for pruritus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L29
+nodes:
+- id: q_L29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: ani
+    code: ani
+    next: t_L29_0
+  - text: scroti
+    code: scroti
+    next: t_L29_1
+  - text: vulvae
+    code: vulvae
+    next: t_L29_2
+  - text: Anogenital pruritus, unspecified
+    code: anogenital_pruritus_unspecifie
+    next: t_L29_3
+  - text: Other pruritus
+    code: other_pruritus
+    next: q_L29_8
+  - text: unspecified
+    code: unspecified
+    next: t_L29_9
+- id: q_L29_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cholestatic pruritus
+    code: cholestatic_pruritus
+    next: t_L29_81
+  - text: Other pruritus
+    code: other_pruritus
+    next: t_L29_89
+- id: t_L29_0
+  type: terminal
+  code: L29.0
+  description: Pruritus ani
+- id: t_L29_1
+  type: terminal
+  code: L29.1
+  description: Pruritus scroti
+- id: t_L29_2
+  type: terminal
+  code: L29.2
+  description: Pruritus vulvae
+- id: t_L29_3
+  type: terminal
+  code: L29.3
+  description: Anogenital pruritus, unspecified
+- id: t_L29_81
+  type: terminal
+  code: L29.81
+  description: Cholestatic pruritus
+- id: t_L29_89
+  type: terminal
+  code: L29.89
+  description: Other pruritus
+- id: t_L29_9
+  type: terminal
+  code: L29.9
+  description: Pruritus, unspecified

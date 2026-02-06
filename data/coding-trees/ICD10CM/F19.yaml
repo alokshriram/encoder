@@ -1,0 +1,563 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F19
+  title: Other psychoactive substance related disorders
+  description: Guided coding for other psychoactive substance related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F19
+nodes:
+- id: q_F19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F19_1
+  - text: dependence
+    code: dependence
+    next: q_F19_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F19_9
+- id: q_F19_12
+  type: question
+  question: 'Select the specific type of other psychoactive substance abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_120
+  - text: delirium
+    code: delirium
+    next: t_F19_121
+  - text: with perceptual disturbances
+    code: with_perceptual_disturbances
+    next: t_F19_122
+  - text: unspecified
+    code: unspecified
+    next: t_F19_129
+- id: q_F19_13
+  type: question
+  question: 'Select the specific type of other psychoactive substance abuse with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_130
+  - text: delirium
+    code: delirium
+    next: t_F19_131
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F19_132
+  - text: unspecified
+    code: unspecified
+    next: t_F19_139
+- id: q_F19_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F19_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F19_151
+  - text: unspecified
+    code: unspecified
+    next: t_F19_159
+- id: q_F19_18
+  type: question
+  question: 'Select the specific type of other psychoactive substance abuse with other psychoactive substance-induced disorders:'
+  answers:
+  - text: psychoactive substance-induced anxiety disorder
+    code: psychoactive_substance_induced
+    next: t_F19_180
+  - text: psychoactive substance-induced sexual dysfunction
+    code: psychoactive_substance_induced_2
+    next: t_F19_181
+  - text: psychoactive substance-induced sleep disorder
+    code: psychoactive_substance_induced_3
+    next: t_F19_182
+  - text: disorder
+    code: disorder
+    next: t_F19_188
+- id: q_F19_1
+  type: question
+  question: 'Select the specific type of other psychoactive substance abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_10
+  - text: in remission
+    code: in_remission
+    next: t_F19_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F19_12
+  - text: with withdrawal
+    code: with_withdrawal
+    next: q_F19_13
+  - text: with psychoactive substance-induced mood disorder
+    code: with_psychoactive_substance_in
+    next: t_F19_14
+  - text: with psychoactive substance-induced psychotic disorder
+    code: with_psychoactive_substance_in_2
+    next: q_F19_15
+  - text: with psychoactive substance-induced persisting amnestic disorder
+    code: with_psychoactive_substance_in_3
+    next: t_F19_16
+  - text: with psychoactive substance-induced persisting dementia
+    code: with_psychoactive_substance_in_4
+    next: t_F19_17
+  - text: with other psychoactive substance-induced disorders
+    code: with_other_psychoactive_substa
+    next: q_F19_18
+  - text: with unspecified psychoactive substance-induced disorder
+    code: with_unspecified_psychoactive_
+    next: t_F19_19
+- id: q_F19_22
+  type: question
+  question: 'Select the specific type of other psychoactive substance dependence with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_220
+  - text: delirium
+    code: delirium
+    next: t_F19_221
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F19_222
+  - text: unspecified
+    code: unspecified
+    next: t_F19_229
+- id: q_F19_23
+  type: question
+  question: 'Select the specific type of other psychoactive substance dependence with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_230
+  - text: delirium
+    code: delirium
+    next: t_F19_231
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F19_232
+  - text: unspecified
+    code: unspecified
+    next: t_F19_239
+- id: q_F19_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F19_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F19_251
+  - text: unspecified
+    code: unspecified
+    next: t_F19_259
+- id: q_F19_28
+  type: question
+  question: 'Select the specific type of other psychoactive substance dependence with other psychoactive substance-induced
+    disorders:'
+  answers:
+  - text: psychoactive substance-induced anxiety disorder
+    code: psychoactive_substance_induced
+    next: t_F19_280
+  - text: psychoactive substance-induced sexual dysfunction
+    code: psychoactive_substance_induced_2
+    next: t_F19_281
+  - text: psychoactive substance-induced sleep disorder
+    code: psychoactive_substance_induced_3
+    next: t_F19_282
+  - text: disorder
+    code: disorder
+    next: t_F19_288
+- id: q_F19_2
+  type: question
+  question: 'Select the specific type of other psychoactive substance dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_20
+  - text: in remission
+    code: in_remission
+    next: t_F19_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F19_22
+  - text: with withdrawal
+    code: with_withdrawal
+    next: q_F19_23
+  - text: with psychoactive substance-induced mood disorder
+    code: with_psychoactive_substance_in
+    next: t_F19_24
+  - text: with psychoactive substance-induced psychotic disorder
+    code: with_psychoactive_substance_in_2
+    next: q_F19_25
+  - text: with psychoactive substance-induced persisting amnestic disorder
+    code: with_psychoactive_substance_in_3
+    next: t_F19_26
+  - text: with psychoactive substance-induced persisting dementia
+    code: with_psychoactive_substance_in_4
+    next: t_F19_27
+  - text: with other psychoactive substance-induced disorders
+    code: with_other_psychoactive_substa
+    next: q_F19_28
+  - text: with unspecified psychoactive substance-induced disorder
+    code: with_unspecified_psychoactive_
+    next: t_F19_29
+- id: q_F19_92
+  type: question
+  question: 'Select the specific type of other psychoactive substance use, unspecified with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_920
+  - text: with delirium
+    code: with_delirium
+    next: t_F19_921
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F19_922
+  - text: unspecified
+    code: unspecified
+    next: t_F19_929
+- id: q_F19_93
+  type: question
+  question: 'Select the specific type of other psychoactive substance use, unspecified with withdrawal:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_930
+  - text: delirium
+    code: delirium
+    next: t_F19_931
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F19_932
+  - text: unspecified
+    code: unspecified
+    next: t_F19_939
+- id: q_F19_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F19_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F19_951
+  - text: unspecified
+    code: unspecified
+    next: t_F19_959
+- id: q_F19_98
+  type: question
+  question: 'Select the specific type of other psychoactive substance use, unspecified with other psychoactive substance-induced
+    disorders:'
+  answers:
+  - text: psychoactive substance-induced anxiety disorder
+    code: psychoactive_substance_induced
+    next: t_F19_980
+  - text: psychoactive substance-induced sexual dysfunction
+    code: psychoactive_substance_induced_2
+    next: t_F19_981
+  - text: psychoactive substance-induced sleep disorder
+    code: psychoactive_substance_induced_3
+    next: t_F19_982
+  - text: disorder
+    code: disorder
+    next: t_F19_988
+- id: q_F19_9
+  type: question
+  question: 'Select the specific type of other psychoactive substance use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F19_90
+  - text: in remission
+    code: in_remission
+    next: t_F19_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F19_92
+  - text: with withdrawal
+    code: with_withdrawal
+    next: q_F19_93
+  - text: with psychoactive substance-induced mood disorder
+    code: with_psychoactive_substance_in
+    next: t_F19_94
+  - text: with psychoactive substance-induced psychotic disorder
+    code: with_psychoactive_substance_in_2
+    next: q_F19_95
+  - text: with psychoactive substance-induced persisting amnestic disorder
+    code: with_psychoactive_substance_in_3
+    next: t_F19_96
+  - text: with psychoactive substance-induced persisting dementia
+    code: with_psychoactive_substance_in_4
+    next: t_F19_97
+  - text: with other psychoactive substance-induced disorders
+    code: with_other_psychoactive_substa
+    next: q_F19_98
+  - text: with unspecified psychoactive substance-induced disorder
+    code: with_unspecified_psychoactive_
+    next: t_F19_99
+- id: t_F19_10
+  type: terminal
+  code: F19.10
+  description: Other psychoactive substance abuse, uncomplicated
+- id: t_F19_11
+  type: terminal
+  code: F19.11
+  description: Other psychoactive substance abuse, in remission
+- id: t_F19_120
+  type: terminal
+  code: F19.120
+  description: Other psychoactive substance abuse with intoxication, uncomplicated
+- id: t_F19_121
+  type: terminal
+  code: F19.121
+  description: Other psychoactive substance abuse with intoxication delirium
+- id: t_F19_122
+  type: terminal
+  code: F19.122
+  description: Other psychoactive substance abuse with intoxication with perceptual disturbances
+- id: t_F19_129
+  type: terminal
+  code: F19.129
+  description: Other psychoactive substance abuse with intoxication, unspecified
+- id: t_F19_130
+  type: terminal
+  code: F19.130
+  description: Other psychoactive substance abuse with withdrawal, uncomplicated
+- id: t_F19_131
+  type: terminal
+  code: F19.131
+  description: Other psychoactive substance abuse with withdrawal delirium
+- id: t_F19_132
+  type: terminal
+  code: F19.132
+  description: Other psychoactive substance abuse with withdrawal with perceptual disturbance
+- id: t_F19_139
+  type: terminal
+  code: F19.139
+  description: Other psychoactive substance abuse with withdrawal, unspecified
+- id: t_F19_14
+  type: terminal
+  code: F19.14
+  description: Other psychoactive substance abuse with psychoactive substance-induced mood disorder
+- id: t_F19_150
+  type: terminal
+  code: F19.150
+  description: Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder with delusions
+- id: t_F19_151
+  type: terminal
+  code: F19.151
+  description: Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder with hallucinations
+- id: t_F19_159
+  type: terminal
+  code: F19.159
+  description: Other psychoactive substance abuse with psychoactive substance-induced psychotic disorder, unspecified
+- id: t_F19_16
+  type: terminal
+  code: F19.16
+  description: Other psychoactive substance abuse with psychoactive substance-induced persisting amnestic disorder
+- id: t_F19_17
+  type: terminal
+  code: F19.17
+  description: Other psychoactive substance abuse with psychoactive substance-induced persisting dementia
+- id: t_F19_180
+  type: terminal
+  code: F19.180
+  description: Other psychoactive substance abuse with psychoactive substance-induced anxiety disorder
+- id: t_F19_181
+  type: terminal
+  code: F19.181
+  description: Other psychoactive substance abuse with psychoactive substance-induced sexual dysfunction
+- id: t_F19_182
+  type: terminal
+  code: F19.182
+  description: Other psychoactive substance abuse with psychoactive substance-induced sleep disorder
+- id: t_F19_188
+  type: terminal
+  code: F19.188
+  description: Other psychoactive substance abuse with other psychoactive substance-induced disorder
+- id: t_F19_19
+  type: terminal
+  code: F19.19
+  description: Other psychoactive substance abuse with unspecified psychoactive substance-induced disorder
+- id: t_F19_20
+  type: terminal
+  code: F19.20
+  description: Other psychoactive substance dependence, uncomplicated
+- id: t_F19_21
+  type: terminal
+  code: F19.21
+  description: Other psychoactive substance dependence, in remission
+- id: t_F19_220
+  type: terminal
+  code: F19.220
+  description: Other psychoactive substance dependence with intoxication, uncomplicated
+- id: t_F19_221
+  type: terminal
+  code: F19.221
+  description: Other psychoactive substance dependence with intoxication delirium
+- id: t_F19_222
+  type: terminal
+  code: F19.222
+  description: Other psychoactive substance dependence with intoxication with perceptual disturbance
+- id: t_F19_229
+  type: terminal
+  code: F19.229
+  description: Other psychoactive substance dependence with intoxication, unspecified
+- id: t_F19_230
+  type: terminal
+  code: F19.230
+  description: Other psychoactive substance dependence with withdrawal, uncomplicated
+- id: t_F19_231
+  type: terminal
+  code: F19.231
+  description: Other psychoactive substance dependence with withdrawal delirium
+- id: t_F19_232
+  type: terminal
+  code: F19.232
+  description: Other psychoactive substance dependence with withdrawal with perceptual disturbance
+- id: t_F19_239
+  type: terminal
+  code: F19.239
+  description: Other psychoactive substance dependence with withdrawal, unspecified
+- id: t_F19_24
+  type: terminal
+  code: F19.24
+  description: Other psychoactive substance dependence with psychoactive substance-induced mood disorder
+- id: t_F19_250
+  type: terminal
+  code: F19.250
+  description: Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder with delusions
+- id: t_F19_251
+  type: terminal
+  code: F19.251
+  description: Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder with hallucinations
+- id: t_F19_259
+  type: terminal
+  code: F19.259
+  description: Other psychoactive substance dependence with psychoactive substance-induced psychotic disorder, unspecified
+- id: t_F19_26
+  type: terminal
+  code: F19.26
+  description: Other psychoactive substance dependence with psychoactive substance-induced persisting amnestic disorder
+- id: t_F19_27
+  type: terminal
+  code: F19.27
+  description: Other psychoactive substance dependence with psychoactive substance-induced persisting dementia
+- id: t_F19_280
+  type: terminal
+  code: F19.280
+  description: Other psychoactive substance dependence with psychoactive substance-induced anxiety disorder
+- id: t_F19_281
+  type: terminal
+  code: F19.281
+  description: Other psychoactive substance dependence with psychoactive substance-induced sexual dysfunction
+- id: t_F19_282
+  type: terminal
+  code: F19.282
+  description: Other psychoactive substance dependence with psychoactive substance-induced sleep disorder
+- id: t_F19_288
+  type: terminal
+  code: F19.288
+  description: Other psychoactive substance dependence with other psychoactive substance-induced disorder
+- id: t_F19_29
+  type: terminal
+  code: F19.29
+  description: Other psychoactive substance dependence with unspecified psychoactive substance-induced disorder
+- id: t_F19_90
+  type: terminal
+  code: F19.90
+  description: Other psychoactive substance use, unspecified, uncomplicated
+- id: t_F19_91
+  type: terminal
+  code: F19.91
+  description: Other psychoactive substance use, unspecified, in remission
+- id: t_F19_920
+  type: terminal
+  code: F19.920
+  description: Other psychoactive substance use, unspecified with intoxication, uncomplicated
+- id: t_F19_921
+  type: terminal
+  code: F19.921
+  description: Other psychoactive substance use, unspecified with intoxication with delirium
+- id: t_F19_922
+  type: terminal
+  code: F19.922
+  description: Other psychoactive substance use, unspecified with intoxication with perceptual disturbance
+- id: t_F19_929
+  type: terminal
+  code: F19.929
+  description: Other psychoactive substance use, unspecified with intoxication, unspecified
+- id: t_F19_930
+  type: terminal
+  code: F19.930
+  description: Other psychoactive substance use, unspecified with withdrawal, uncomplicated
+- id: t_F19_931
+  type: terminal
+  code: F19.931
+  description: Other psychoactive substance use, unspecified with withdrawal delirium
+- id: t_F19_932
+  type: terminal
+  code: F19.932
+  description: Other psychoactive substance use, unspecified with withdrawal with perceptual disturbance
+- id: t_F19_939
+  type: terminal
+  code: F19.939
+  description: Other psychoactive substance use, unspecified with withdrawal, unspecified
+- id: t_F19_94
+  type: terminal
+  code: F19.94
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced mood disorder
+- id: t_F19_950
+  type: terminal
+  code: F19.950
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder with delusions
+- id: t_F19_951
+  type: terminal
+  code: F19.951
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder with hallucinations
+- id: t_F19_959
+  type: terminal
+  code: F19.959
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced psychotic disorder, unspecified
+- id: t_F19_96
+  type: terminal
+  code: F19.96
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced persisting amnestic disorder
+- id: t_F19_97
+  type: terminal
+  code: F19.97
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced persisting dementia
+- id: t_F19_980
+  type: terminal
+  code: F19.980
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced anxiety disorder
+- id: t_F19_981
+  type: terminal
+  code: F19.981
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced sexual dysfunction
+- id: t_F19_982
+  type: terminal
+  code: F19.982
+  description: Other psychoactive substance use, unspecified with psychoactive substance-induced sleep disorder
+- id: t_F19_988
+  type: terminal
+  code: F19.988
+  description: Other psychoactive substance use, unspecified with other psychoactive substance-induced disorder
+- id: t_F19_99
+  type: terminal
+  code: F19.99
+  description: Other psychoactive substance use, unspecified with unspecified psychoactive substance-induced disorder

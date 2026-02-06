@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N04
+  title: Nephrotic syndrome
+  description: Guided coding for nephrotic syndrome
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N04
+nodes:
+- id: q_N04
+  type: question
+  question: 'Select the specific type of nephrotic syndrome:'
+  answers:
+  - text: with minor glomerular abnormality
+    code: with_minor_glomerular_abnormal
+    next: t_N04_0
+  - text: with focal and segmental glomerular lesions
+    code: with_focal_and_segmental_glome
+    next: t_N04_1
+  - text: with diffuse membranous glomerulonephritis
+    code: with_diffuse_membranous_glomer
+    next: q_N04_2
+  - text: with diffuse mesangial proliferative glomerulonephritis
+    code: with_diffuse_mesangial_prolife
+    next: t_N04_3
+  - text: with diffuse endocapillary proliferative glomerulonephritis
+    code: with_diffuse_endocapillary_pro
+    next: t_N04_4
+  - text: with diffuse mesangiocapillary glomerulonephritis
+    code: with_diffuse_mesangiocapillary
+    next: t_N04_5
+  - text: with dense deposit disease
+    code: with_dense_deposit_disease
+    next: t_N04_6
+  - text: with diffuse crescentic glomerulonephritis
+    code: with_diffuse_crescentic_glomer
+    next: t_N04_7
+  - text: with other morphologic changes
+    code: with_other_morphologic_changes
+    next: t_N04_8
+  - text: with unspecified morphologic changes
+    code: with_unspecified_morphologic_c
+    next: t_N04_9
+  - text: with C3 glomerulonephritis
+    code: with_c3_glomerulonephritis
+    next: t_N04_A
+  - text: with immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+    code: with_immune_complex_membranopr
+    next: q_N04_B
+- id: q_N04_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N04_20
+  - text: Primary membranous nephropathy with nephrotic syndrome
+    code: primary_membranous_nephropathy
+    next: t_N04_21
+  - text: Secondary membranous nephropathy with nephrotic syndrome
+    code: secondary_membranous_nephropat
+    next: t_N04_22
+  - text: Other nephrotic syndrome with diffuse membranous glomerulonephritis
+    code: other_nephrotic_syndrome_with_
+    next: t_N04_29
+- id: q_N04_B
+  type: question
+  question: 'Select the specific type of nephrotic syndrome with immune complex membranoproliferative glomerulonephritis (ic-mpgn):'
+  answers:
+  - text: idiopathic immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+    code: idiopathic_immune_complex_memb
+    next: t_N04_B1
+  - text: secondary immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+    code: secondary_immune_complex_membr
+    next: t_N04_B2
+- id: t_N04_0
+  type: terminal
+  code: N04.0
+  description: Nephrotic syndrome with minor glomerular abnormality
+- id: t_N04_1
+  type: terminal
+  code: N04.1
+  description: Nephrotic syndrome with focal and segmental glomerular lesions
+- id: t_N04_20
+  type: terminal
+  code: N04.20
+  description: Nephrotic syndrome with diffuse membranous glomerulonephritis, unspecified
+- id: t_N04_21
+  type: terminal
+  code: N04.21
+  description: Primary membranous nephropathy with nephrotic syndrome
+- id: t_N04_22
+  type: terminal
+  code: N04.22
+  description: Secondary membranous nephropathy with nephrotic syndrome
+- id: t_N04_29
+  type: terminal
+  code: N04.29
+  description: Other nephrotic syndrome with diffuse membranous glomerulonephritis
+- id: t_N04_3
+  type: terminal
+  code: N04.3
+  description: Nephrotic syndrome with diffuse mesangial proliferative glomerulonephritis
+- id: t_N04_4
+  type: terminal
+  code: N04.4
+  description: Nephrotic syndrome with diffuse endocapillary proliferative glomerulonephritis
+- id: t_N04_5
+  type: terminal
+  code: N04.5
+  description: Nephrotic syndrome with diffuse mesangiocapillary glomerulonephritis
+- id: t_N04_6
+  type: terminal
+  code: N04.6
+  description: Nephrotic syndrome with dense deposit disease
+- id: t_N04_7
+  type: terminal
+  code: N04.7
+  description: Nephrotic syndrome with diffuse crescentic glomerulonephritis
+- id: t_N04_8
+  type: terminal
+  code: N04.8
+  description: Nephrotic syndrome with other morphologic changes
+- id: t_N04_9
+  type: terminal
+  code: N04.9
+  description: Nephrotic syndrome with unspecified morphologic changes
+- id: t_N04_A
+  type: terminal
+  code: N04.A
+  description: Nephrotic syndrome with C3 glomerulonephritis
+- id: t_N04_B1
+  type: terminal
+  code: N04.B1
+  description: Nephrotic syndrome with idiopathic immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+- id: t_N04_B2
+  type: terminal
+  code: N04.B2
+  description: Nephrotic syndrome with secondary immune complex membranoproliferative glomerulonephritis (IC-MPGN)

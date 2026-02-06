@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K56
+  title: Paralytic ileus and intestinal obstruction without hernia
+  description: Guided coding for paralytic ileus and intestinal obstruction without hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K56
+nodes:
+- id: q_K56
+  type: question
+  question: 'Select the specific type of paralytic ileus and intestinal obstruction without hernia:'
+  answers:
+  - text: Paralytic ileus
+    code: paralytic_ileus
+    next: t_K56_0
+  - text: Intussusception
+    code: intussusception
+    next: t_K56_1
+  - text: Volvulus
+    code: volvulus
+    next: t_K56_2
+  - text: Gallstone ileus
+    code: gallstone_ileus
+    next: t_K56_3
+  - text: Other impaction of intestine
+    code: other_impaction_of_intestine
+    next: q_K56_4
+  - text: Intestinal adhesions [bands] with obstruction (postinfection)
+    code: intestinal_adhesions_bands_wit
+    next: q_K56_5
+  - text: Other and unspecified intestinal obstruction
+    code: other_and_unspecified_intestin
+    next: q_K56_6
+  - text: Ileus, unspecified
+    code: ileus_unspecified
+    next: t_K56_7
+- id: q_K56_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fecal impaction
+    code: fecal_impaction
+    next: t_K56_41
+  - text: Other impaction of intestine
+    code: other_impaction_of_intestine
+    next: t_K56_49
+- id: q_K56_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: '[bands], unspecified as to partial versus complete obstruction'
+    code: bands_unspecified_as_to_partia
+    next: t_K56_50
+  - text: '[bands], with partial obstruction'
+    code: bands_with_partial_obstruction
+    next: t_K56_51
+  - text: complete obstruction
+    code: complete_obstruction
+    next: t_K56_52
+- id: q_K56_60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Partial intestinal obstruction, unspecified as to cause
+    code: partial_intestinal_obstruction
+    next: t_K56_600
+  - text: Complete intestinal obstruction, unspecified as to cause
+    code: complete_intestinal_obstructio
+    next: t_K56_601
+  - text: unspecified as to partial versus complete obstruction
+    code: unspecified_as_to_partial_vers
+    next: t_K56_609
+- id: q_K56_69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: partial intestinal obstruction
+    code: partial_intestinal_obstruction
+    next: t_K56_690
+  - text: complete intestinal obstruction
+    code: complete_intestinal_obstructio
+    next: t_K56_691
+  - text: unspecified as to partial versus complete obstruction
+    code: unspecified_as_to_partial_vers
+    next: t_K56_699
+- id: q_K56_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified intestinal obstruction
+    code: unspecified_intestinal_obstruc
+    next: q_K56_60
+  - text: intestinal obstruction
+    code: intestinal_obstruction
+    next: q_K56_69
+- id: t_K56_0
+  type: terminal
+  code: K56.0
+  description: Paralytic ileus
+- id: t_K56_1
+  type: terminal
+  code: K56.1
+  description: Intussusception
+- id: t_K56_2
+  type: terminal
+  code: K56.2
+  description: Volvulus
+- id: t_K56_3
+  type: terminal
+  code: K56.3
+  description: Gallstone ileus
+- id: t_K56_41
+  type: terminal
+  code: K56.41
+  description: Fecal impaction
+- id: t_K56_49
+  type: terminal
+  code: K56.49
+  description: Other impaction of intestine
+- id: t_K56_50
+  type: terminal
+  code: K56.50
+  description: Intestinal adhesions [bands], unspecified as to partial versus complete obstruction
+- id: t_K56_51
+  type: terminal
+  code: K56.51
+  description: Intestinal adhesions [bands], with partial obstruction
+- id: t_K56_52
+  type: terminal
+  code: K56.52
+  description: Intestinal adhesions [bands] with complete obstruction
+- id: t_K56_600
+  type: terminal
+  code: K56.600
+  description: Partial intestinal obstruction, unspecified as to cause
+- id: t_K56_601
+  type: terminal
+  code: K56.601
+  description: Complete intestinal obstruction, unspecified as to cause
+- id: t_K56_609
+  type: terminal
+  code: K56.609
+  description: Unspecified intestinal obstruction, unspecified as to partial versus complete obstruction
+- id: t_K56_690
+  type: terminal
+  code: K56.690
+  description: Other partial intestinal obstruction
+- id: t_K56_691
+  type: terminal
+  code: K56.691
+  description: Other complete intestinal obstruction
+- id: t_K56_699
+  type: terminal
+  code: K56.699
+  description: Other intestinal obstruction unspecified as to partial versus complete obstruction
+- id: t_K56_7
+  type: terminal
+  code: K56.7
+  description: Ileus, unspecified

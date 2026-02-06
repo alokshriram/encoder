@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L05
+  title: Pilonidal cyst and sinus
+  description: Guided coding for pilonidal cyst and sinus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L05
+nodes:
+- id: q_L05
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with abscess
+    code: with_abscess
+    next: q_L05_0
+  - text: without abscess
+    code: without_abscess
+    next: q_L05_9
+- id: q_L05_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with abscess
+    code: with_abscess
+    next: t_L05_01
+  - text: sinus with abscess
+    code: sinus_with_abscess
+    next: t_L05_02
+- id: q_L05_9
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without abscess
+    code: without_abscess
+    next: t_L05_91
+  - text: sinus without abscess
+    code: sinus_without_abscess
+    next: t_L05_92
+- id: t_L05_01
+  type: terminal
+  code: L05.01
+  description: Pilonidal cyst with abscess
+- id: t_L05_02
+  type: terminal
+  code: L05.02
+  description: Pilonidal sinus with abscess
+- id: t_L05_91
+  type: terminal
+  code: L05.91
+  description: Pilonidal cyst without abscess
+- id: t_L05_92
+  type: terminal
+  code: L05.92
+  description: Pilonidal sinus without abscess

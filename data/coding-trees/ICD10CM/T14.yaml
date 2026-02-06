@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T14
+  title: Injury of unspecified body region
+  description: Guided coding for injury of unspecified body region
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T14
+nodes:
+- id: q_T14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other injury of unspecified body region
+    code: other_injury_of_unspecified_bo
+    next: q_T14_8
+  - text: Unspecified injury
+    code: unspecified_injury
+    next: q_T14_9
+- id: q_T14_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T14_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T14_8XXD
+  - text: sequela
+    code: sequela
+    next: t_T14_8XXS
+- id: q_T14_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T14_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T14_90XD
+  - text: sequela
+    code: sequela
+    next: t_T14_90XS
+- id: q_T14_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T14_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T14_91XD
+  - text: sequela
+    code: sequela
+    next: t_T14_91XS
+- id: q_T14_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Injury, unspecified
+    code: injury_unspecified
+    next: q_T14_90
+  - text: Suicide attempt
+    code: suicide_attempt
+    next: q_T14_91
+- id: t_T14_8XXA
+  type: terminal
+  code: T14.8XXA
+  description: Other injury of unspecified body region, initial encounter
+- id: t_T14_8XXD
+  type: terminal
+  code: T14.8XXD
+  description: Other injury of unspecified body region, subsequent encounter
+- id: t_T14_8XXS
+  type: terminal
+  code: T14.8XXS
+  description: Other injury of unspecified body region, sequela
+- id: t_T14_90XA
+  type: terminal
+  code: T14.90XA
+  description: Injury, unspecified, initial encounter
+- id: t_T14_90XD
+  type: terminal
+  code: T14.90XD
+  description: Injury, unspecified, subsequent encounter
+- id: t_T14_90XS
+  type: terminal
+  code: T14.90XS
+  description: Injury, unspecified, sequela
+- id: t_T14_91XA
+  type: terminal
+  code: T14.91XA
+  description: Suicide attempt, initial encounter
+- id: t_T14_91XD
+  type: terminal
+  code: T14.91XD
+  description: Suicide attempt, subsequent encounter
+- id: t_T14_91XS
+  type: terminal
+  code: T14.91XS
+  description: Suicide attempt, sequela

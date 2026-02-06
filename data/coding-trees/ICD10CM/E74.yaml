@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E74
+  title: Other disorders of carbohydrate metabolism
+  description: Guided coding for other disorders of carbohydrate metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E74
+nodes:
+- id: q_E74
+  type: question
+  question: 'Select the specific type of other disorders of carbohydrate metabolism:'
+  answers:
+  - text: Glycogen storage disease
+    code: glycogen_storage_disease
+    next: q_E74_0
+  - text: Disorders of fructose metabolism
+    code: disorders_of_fructose_metaboli
+    next: q_E74_1
+  - text: Disorders of galactose metabolism
+    code: disorders_of_galactose_metabol
+    next: q_E74_2
+  - text: intestinal carbohydrate absorption
+    code: intestinal_carbohydrate_absorp
+    next: q_E74_3
+  - text: Disorders of pyruvate metabolism and gluconeogenesis
+    code: disorders_of_pyruvate_metaboli
+    next: t_E74_4
+  - text: specified disorders of carbohydrate metabolism
+    code: specified_disorders_of_carbohy
+    next: q_E74_8
+  - text: Disorder of carbohydrate metabolism, unspecified
+    code: disorder_of_carbohydrate_metab
+    next: t_E74_9
+- id: q_E74_0
+  type: question
+  question: 'Select the specific type of glycogen storage disease:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E74_00
+  - text: von Gierke disease
+    code: von_gierke_disease
+    next: t_E74_01
+  - text: Pompe disease
+    code: pompe_disease
+    next: t_E74_02
+  - text: Cori disease
+    code: cori_disease
+    next: t_E74_03
+  - text: McArdle disease
+    code: mcardle_disease
+    next: t_E74_04
+  - text: Lysosome-associated membrane protein 2 [LAMP2] deficiency
+    code: lysosome_associated_membrane_p
+    next: t_E74_05
+  - text: Other glycogen storage disease
+    code: other_glycogen_storage_disease
+    next: t_E74_09
+- id: q_E74_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of fructose metabolism, unspecified
+    code: disorder_of_fructose_metabolis
+    next: t_E74_10
+  - text: Essential fructosuria
+    code: essential_fructosuria
+    next: t_E74_11
+  - text: Hereditary fructose intolerance
+    code: hereditary_fructose_intoleranc
+    next: t_E74_12
+  - text: Other disorders of fructose metabolism
+    code: other_disorders_of_fructose_me
+    next: t_E74_19
+- id: q_E74_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E74_20
+  - text: Galactosemia
+    code: galactosemia
+    next: t_E74_21
+  - text: Other disorders of galactose metabolism
+    code: other_disorders_of_galactose_m
+    next: t_E74_29
+- id: q_E74_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sucrase-isomaltase deficiency
+    code: sucrase_isomaltase_deficiency
+    next: t_E74_31
+  - text: Other disorders of intestinal carbohydrate absorption
+    code: other_disorders_of_intestinal_
+    next: t_E74_39
+- id: q_E74_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Glucose transporter protein type 1 deficiency
+    code: glucose_transporter_protein_ty
+    next: t_E74_810
+  - text: Other disorders of glucose transport
+    code: other_disorders_of_glucose_tra
+    next: t_E74_818
+  - text: unspecified
+    code: unspecified
+    next: t_E74_819
+- id: q_E74_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: SLC13A5 Citrate Transporter Disorder
+    code: slc13a5_citrate_transporter_di
+    next: t_E74_820
+  - text: Other disorders of citrate metabolism
+    code: other_disorders_of_citrate_met
+    next: t_E74_829
+- id: q_E74_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorders of glucose transport, not elsewhere classified
+    code: disorders_of_glucose_transport
+    next: q_E74_81
+  - text: Disorders of citrate metabolism
+    code: disorders_of_citrate_metabolis
+    next: q_E74_82
+  - text: Other specified disorders of carbohydrate metabolism
+    code: other_specified_disorders_of_c
+    next: t_E74_89
+- id: t_E74_00
+  type: terminal
+  code: E74.00
+  description: Glycogen storage disease, unspecified
+- id: t_E74_01
+  type: terminal
+  code: E74.01
+  description: von Gierke disease
+- id: t_E74_02
+  type: terminal
+  code: E74.02
+  description: Pompe disease
+- id: t_E74_03
+  type: terminal
+  code: E74.03
+  description: Cori disease
+- id: t_E74_04
+  type: terminal
+  code: E74.04
+  description: McArdle disease
+- id: t_E74_05
+  type: terminal
+  code: E74.05
+  description: Lysosome-associated membrane protein 2 [LAMP2] deficiency
+- id: t_E74_09
+  type: terminal
+  code: E74.09
+  description: Other glycogen storage disease
+- id: t_E74_10
+  type: terminal
+  code: E74.10
+  description: Disorder of fructose metabolism, unspecified
+- id: t_E74_11
+  type: terminal
+  code: E74.11
+  description: Essential fructosuria
+- id: t_E74_12
+  type: terminal
+  code: E74.12
+  description: Hereditary fructose intolerance
+- id: t_E74_19
+  type: terminal
+  code: E74.19
+  description: Other disorders of fructose metabolism
+- id: t_E74_20
+  type: terminal
+  code: E74.20
+  description: Disorders of galactose metabolism, unspecified
+- id: t_E74_21
+  type: terminal
+  code: E74.21
+  description: Galactosemia
+- id: t_E74_29
+  type: terminal
+  code: E74.29
+  description: Other disorders of galactose metabolism
+- id: t_E74_31
+  type: terminal
+  code: E74.31
+  description: Sucrase-isomaltase deficiency
+- id: t_E74_39
+  type: terminal
+  code: E74.39
+  description: Other disorders of intestinal carbohydrate absorption
+- id: t_E74_4
+  type: terminal
+  code: E74.4
+  description: Disorders of pyruvate metabolism and gluconeogenesis
+- id: t_E74_810
+  type: terminal
+  code: E74.810
+  description: Glucose transporter protein type 1 deficiency
+- id: t_E74_818
+  type: terminal
+  code: E74.818
+  description: Other disorders of glucose transport
+- id: t_E74_819
+  type: terminal
+  code: E74.819
+  description: Disorders of glucose transport, unspecified
+- id: t_E74_820
+  type: terminal
+  code: E74.820
+  description: SLC13A5 Citrate Transporter Disorder
+- id: t_E74_829
+  type: terminal
+  code: E74.829
+  description: Other disorders of citrate metabolism
+- id: t_E74_89
+  type: terminal
+  code: E74.89
+  description: Other specified disorders of carbohydrate metabolism
+- id: t_E74_9
+  type: terminal
+  code: E74.9
+  description: Disorder of carbohydrate metabolism, unspecified

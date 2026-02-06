@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K94
+  title: Complications of artificial openings of the digestive system
+  description: Guided coding for complications of artificial openings of the digestive system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K94
+nodes:
+- id: q_K94
+  type: question
+  question: 'Select the specific type of complications of artificial openings of the digestive system:'
+  answers:
+  - text: Colostomy complications
+    code: colostomy_complications
+    next: q_K94_0
+  - text: Enterostomy complications
+    code: enterostomy_complications
+    next: q_K94_1
+  - text: Gastrostomy complications
+    code: gastrostomy_complications
+    next: q_K94_2
+  - text: Esophagostomy complications
+    code: esophagostomy_complications
+    next: q_K94_3
+- id: q_K94_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: complication, unspecified
+    code: complication_unspecified
+    next: t_K94_00
+  - text: hemorrhage
+    code: hemorrhage
+    next: t_K94_01
+  - text: infection
+    code: infection
+    next: t_K94_02
+  - text: malfunction
+    code: malfunction
+    next: t_K94_03
+  - text: Other complications of colostomy
+    code: other_complications_of_colosto
+    next: t_K94_09
+- id: q_K94_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: complication, unspecified
+    code: complication_unspecified
+    next: t_K94_10
+  - text: hemorrhage
+    code: hemorrhage
+    next: t_K94_11
+  - text: infection
+    code: infection
+    next: t_K94_12
+  - text: malfunction
+    code: malfunction
+    next: t_K94_13
+  - text: Other complications of enterostomy
+    code: other_complications_of_enteros
+    next: t_K94_19
+- id: q_K94_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: complication, unspecified
+    code: complication_unspecified
+    next: t_K94_20
+  - text: hemorrhage
+    code: hemorrhage
+    next: t_K94_21
+  - text: infection
+    code: infection
+    next: t_K94_22
+  - text: malfunction
+    code: malfunction
+    next: t_K94_23
+  - text: Other complications of gastrostomy
+    code: other_complications_of_gastros
+    next: t_K94_29
+- id: q_K94_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K94_30
+  - text: hemorrhage
+    code: hemorrhage
+    next: t_K94_31
+  - text: infection
+    code: infection
+    next: t_K94_32
+  - text: malfunction
+    code: malfunction
+    next: t_K94_33
+  - text: Other complications of esophagostomy
+    code: other_complications_of_esophag
+    next: t_K94_39
+- id: t_K94_00
+  type: terminal
+  code: K94.00
+  description: Colostomy complication, unspecified
+- id: t_K94_01
+  type: terminal
+  code: K94.01
+  description: Colostomy hemorrhage
+- id: t_K94_02
+  type: terminal
+  code: K94.02
+  description: Colostomy infection
+- id: t_K94_03
+  type: terminal
+  code: K94.03
+  description: Colostomy malfunction
+- id: t_K94_09
+  type: terminal
+  code: K94.09
+  description: Other complications of colostomy
+- id: t_K94_10
+  type: terminal
+  code: K94.10
+  description: Enterostomy complication, unspecified
+- id: t_K94_11
+  type: terminal
+  code: K94.11
+  description: Enterostomy hemorrhage
+- id: t_K94_12
+  type: terminal
+  code: K94.12
+  description: Enterostomy infection
+- id: t_K94_13
+  type: terminal
+  code: K94.13
+  description: Enterostomy malfunction
+- id: t_K94_19
+  type: terminal
+  code: K94.19
+  description: Other complications of enterostomy
+- id: t_K94_20
+  type: terminal
+  code: K94.20
+  description: Gastrostomy complication, unspecified
+- id: t_K94_21
+  type: terminal
+  code: K94.21
+  description: Gastrostomy hemorrhage
+- id: t_K94_22
+  type: terminal
+  code: K94.22
+  description: Gastrostomy infection
+- id: t_K94_23
+  type: terminal
+  code: K94.23
+  description: Gastrostomy malfunction
+- id: t_K94_29
+  type: terminal
+  code: K94.29
+  description: Other complications of gastrostomy
+- id: t_K94_30
+  type: terminal
+  code: K94.30
+  description: Esophagostomy complications, unspecified
+- id: t_K94_31
+  type: terminal
+  code: K94.31
+  description: Esophagostomy hemorrhage
+- id: t_K94_32
+  type: terminal
+  code: K94.32
+  description: Esophagostomy infection
+- id: t_K94_33
+  type: terminal
+  code: K94.33
+  description: Esophagostomy malfunction
+- id: t_K94_39
+  type: terminal
+  code: K94.39
+  description: Other complications of esophagostomy

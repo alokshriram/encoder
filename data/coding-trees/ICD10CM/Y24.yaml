@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y24
+  title: Other and unspecified firearm discharge, undetermined intent
+  description: Guided coding for other and unspecified firearm discharge, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y24
+nodes:
+- id: q_Y24
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Airgun discharge, undetermined intent
+    code: airgun_discharge_undetermined_
+    next: q_Y24_0
+  - text: firearm discharge, undetermined intent
+    code: firearm_discharge_undetermined
+    next: q_Y24_8
+  - text: Unspecified firearm discharge, undetermined intent
+    code: unspecified_firearm_discharge_
+    next: q_Y24_9
+- id: q_Y24_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y24_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y24_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y24_0XXS
+- id: q_Y24_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y24_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y24_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y24_8XXS
+- id: q_Y24_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y24_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y24_9XXD
+  - text: sequela
+    code: sequela
+    next: t_Y24_9XXS
+- id: t_Y24_0XXA
+  type: terminal
+  code: Y24.0XXA
+  description: Airgun discharge, undetermined intent, initial encounter
+- id: t_Y24_0XXD
+  type: terminal
+  code: Y24.0XXD
+  description: Airgun discharge, undetermined intent, subsequent encounter
+- id: t_Y24_0XXS
+  type: terminal
+  code: Y24.0XXS
+  description: Airgun discharge, undetermined intent, sequela
+- id: t_Y24_8XXA
+  type: terminal
+  code: Y24.8XXA
+  description: Other firearm discharge, undetermined intent, initial encounter
+- id: t_Y24_8XXD
+  type: terminal
+  code: Y24.8XXD
+  description: Other firearm discharge, undetermined intent, subsequent encounter
+- id: t_Y24_8XXS
+  type: terminal
+  code: Y24.8XXS
+  description: Other firearm discharge, undetermined intent, sequela
+- id: t_Y24_9XXA
+  type: terminal
+  code: Y24.9XXA
+  description: Unspecified firearm discharge, undetermined intent, initial encounter
+- id: t_Y24_9XXD
+  type: terminal
+  code: Y24.9XXD
+  description: Unspecified firearm discharge, undetermined intent, subsequent encounter
+- id: t_Y24_9XXS
+  type: terminal
+  code: Y24.9XXS
+  description: Unspecified firearm discharge, undetermined intent, sequela

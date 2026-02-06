@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J91
+  title: Pleural effusion in conditions classified elsewhere
+  description: Guided coding for pleural effusion in conditions classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J91
+nodes:
+- id: q_J91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Malignant pleural effusion
+    code: malignant_pleural_effusion
+    next: t_J91_0
+  - text: other conditions classified elsewhere
+    code: other_conditions_classified_el
+    next: t_J91_8
+- id: t_J91_0
+  type: terminal
+  code: J91.0
+  description: Malignant pleural effusion
+- id: t_J91_8
+  type: terminal
+  code: J91.8
+  description: Pleural effusion in other conditions classified elsewhere

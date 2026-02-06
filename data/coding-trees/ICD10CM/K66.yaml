@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K66
+  title: Other disorders of peritoneum
+  description: Guided coding for other disorders of peritoneum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K66
+nodes:
+- id: q_K66
+  type: question
+  question: 'Select the specific type of other disorders of peritoneum:'
+  answers:
+  - text: Peritoneal adhesions (postprocedural) (postinfection)
+    code: peritoneal_adhesions_postproce
+    next: t_K66_0
+  - text: Hemoperitoneum
+    code: hemoperitoneum
+    next: t_K66_1
+  - text: specified disorders of peritoneum
+    code: specified_disorders_of_periton
+    next: t_K66_8
+  - text: Disorder of peritoneum, unspecified
+    code: disorder_of_peritoneum_unspeci
+    next: t_K66_9
+- id: t_K66_0
+  type: terminal
+  code: K66.0
+  description: Peritoneal adhesions (postprocedural) (postinfection)
+- id: t_K66_1
+  type: terminal
+  code: K66.1
+  description: Hemoperitoneum
+- id: t_K66_8
+  type: terminal
+  code: K66.8
+  description: Other specified disorders of peritoneum
+- id: t_K66_9
+  type: terminal
+  code: K66.9
+  description: Disorder of peritoneum, unspecified

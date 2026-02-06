@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R91
+  title: Abnormal findings on diagnostic imaging of lung
+  description: Guided coding for abnormal findings on diagnostic imaging of lung
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R91
+nodes:
+- id: q_R91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Solitary pulmonary nodule
+    code: solitary_pulmonary_nodule
+    next: t_R91_1
+  - text: Other nonspecific abnormal finding of lung field
+    code: other_nonspecific_abnormal_fin
+    next: t_R91_8
+- id: t_R91_1
+  type: terminal
+  code: R91.1
+  description: Solitary pulmonary nodule
+- id: t_R91_8
+  type: terminal
+  code: R91.8
+  description: Other nonspecific abnormal finding of lung field

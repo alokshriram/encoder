@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L58
+  title: Radiodermatitis
+  description: Guided coding for radiodermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L58
+nodes:
+- id: q_L58
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute radiodermatitis
+    code: acute_radiodermatitis
+    next: t_L58_0
+  - text: Chronic radiodermatitis
+    code: chronic_radiodermatitis
+    next: t_L58_1
+  - text: unspecified
+    code: unspecified
+    next: t_L58_9
+- id: t_L58_0
+  type: terminal
+  code: L58.0
+  description: Acute radiodermatitis
+- id: t_L58_1
+  type: terminal
+  code: L58.1
+  description: Chronic radiodermatitis
+- id: t_L58_9
+  type: terminal
+  code: L58.9
+  description: Radiodermatitis, unspecified

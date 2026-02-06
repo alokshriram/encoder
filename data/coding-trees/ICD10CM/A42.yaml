@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A42
+  title: Actinomycosis
+  description: Guided coding for actinomycosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A42
+nodes:
+- id: q_A42
+  type: question
+  question: 'Select the specific type of actinomycosis:'
+  answers:
+  - text: Pulmonary actinomycosis
+    code: pulmonary_actinomycosis
+    next: t_A42_0
+  - text: Abdominal actinomycosis
+    code: abdominal_actinomycosis
+    next: t_A42_1
+  - text: Cervicofacial actinomycosis
+    code: cervicofacial_actinomycosis
+    next: t_A42_2
+  - text: Actinomycotic sepsis
+    code: actinomycotic_sepsis
+    next: t_A42_7
+  - text: Other forms of actinomycosis
+    code: other_forms_of_actinomycosis
+    next: q_A42_8
+  - text: unspecified
+    code: unspecified
+    next: t_A42_9
+- id: q_A42_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Actinomycotic meningitis
+    code: actinomycotic_meningitis
+    next: t_A42_81
+  - text: Actinomycotic encephalitis
+    code: actinomycotic_encephalitis
+    next: t_A42_82
+  - text: Other forms of actinomycosis
+    code: other_forms_of_actinomycosis
+    next: t_A42_89
+- id: t_A42_0
+  type: terminal
+  code: A42.0
+  description: Pulmonary actinomycosis
+- id: t_A42_1
+  type: terminal
+  code: A42.1
+  description: Abdominal actinomycosis
+- id: t_A42_2
+  type: terminal
+  code: A42.2
+  description: Cervicofacial actinomycosis
+- id: t_A42_7
+  type: terminal
+  code: A42.7
+  description: Actinomycotic sepsis
+- id: t_A42_81
+  type: terminal
+  code: A42.81
+  description: Actinomycotic meningitis
+- id: t_A42_82
+  type: terminal
+  code: A42.82
+  description: Actinomycotic encephalitis
+- id: t_A42_89
+  type: terminal
+  code: A42.89
+  description: Other forms of actinomycosis
+- id: t_A42_9
+  type: terminal
+  code: A42.9
+  description: Actinomycosis, unspecified

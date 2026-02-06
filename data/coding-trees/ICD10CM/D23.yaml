@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D23
+  title: Other benign neoplasms of skin
+  description: Guided coding for other benign neoplasms of skin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D23
+nodes:
+- id: q_D23
+  type: question
+  question: 'Select the specific type of other benign neoplasms of skin:'
+  answers:
+  - text: neoplasm of skin of lip
+    code: neoplasm_of_skin_of_lip
+    next: t_D23_0
+  - text: neoplasm of skin of eyelid, including canthus
+    code: neoplasm_of_skin_of_eyelid_inc
+    next: q_D23_1
+  - text: neoplasm of skin of ear and external auricular canal
+    code: neoplasm_of_skin_of_ear_and_ex
+    next: q_D23_2
+  - text: neoplasm of skin of other and unspecified parts of face
+    code: neoplasm_of_skin_of_other_and_
+    next: q_D23_3
+  - text: neoplasm of skin of scalp and neck
+    code: neoplasm_of_skin_of_scalp_and_
+    next: t_D23_4
+  - text: neoplasm of skin of trunk
+    code: neoplasm_of_skin_of_trunk
+    next: t_D23_5
+  - text: neoplasm of skin of upper limb, including shoulder
+    code: neoplasm_of_skin_of_upper_limb
+    next: q_D23_6
+  - text: neoplasm of skin of lower limb, including hip
+    code: neoplasm_of_skin_of_lower_limb
+    next: q_D23_7
+  - text: neoplasm of skin, unspecified
+    code: neoplasm_of_skin_unspecified
+    next: t_D23_9
+- id: q_D23_11
+  type: question
+  question: 'Select the specific type of other benign neoplasm of skin of right eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_D23_111
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_D23_112
+- id: q_D23_12
+  type: question
+  question: 'Select the specific type of other benign neoplasm of skin of left eyelid, including canthus:'
+  answers:
+  - text: upper eyelid, including canthus
+    code: upper_eyelid_including_canthus
+    next: t_D23_121
+  - text: lower eyelid, including canthus
+    code: lower_eyelid_including_canthus
+    next: t_D23_122
+- id: q_D23_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eyelid, including canthus
+    code: unspecified_eyelid_including_c
+    next: t_D23_10
+  - text: right eyelid, including canthus
+    code: right_eyelid_including_canthus
+    next: q_D23_11
+  - text: left eyelid, including canthus
+    code: left_eyelid_including_canthus
+    next: q_D23_12
+- id: q_D23_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear and external auricular canal
+    code: unspecified_ear_and_external_a
+    next: t_D23_20
+  - text: right ear and external auricular canal
+    code: right_ear_and_external_auricul
+    next: t_D23_21
+  - text: left ear and external auricular canal
+    code: left_ear_and_external_auricula
+    next: t_D23_22
+- id: q_D23_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of face
+    code: unspecified_part_of_face
+    next: t_D23_30
+  - text: parts of face
+    code: parts_of_face
+    next: t_D23_39
+- id: q_D23_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb, including shoulder
+    code: unspecified_upper_limb_includi
+    next: t_D23_60
+  - text: right upper limb, including shoulder
+    code: right_upper_limb_including_sho
+    next: t_D23_61
+  - text: left upper limb, including shoulder
+    code: left_upper_limb_including_shou
+    next: t_D23_62
+- id: q_D23_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb, including hip
+    code: unspecified_lower_limb_includi
+    next: t_D23_70
+  - text: right lower limb, including hip
+    code: right_lower_limb_including_hip
+    next: t_D23_71
+  - text: left lower limb, including hip
+    code: left_lower_limb_including_hip
+    next: t_D23_72
+- id: t_D23_0
+  type: terminal
+  code: D23.0
+  description: Other benign neoplasm of skin of lip
+- id: t_D23_10
+  type: terminal
+  code: D23.10
+  description: Other benign neoplasm of skin of unspecified eyelid, including canthus
+- id: t_D23_111
+  type: terminal
+  code: D23.111
+  description: Other benign neoplasm of skin of right upper eyelid, including canthus
+- id: t_D23_112
+  type: terminal
+  code: D23.112
+  description: Other benign neoplasm of skin of right lower eyelid, including canthus
+- id: t_D23_121
+  type: terminal
+  code: D23.121
+  description: Other benign neoplasm of skin of left upper eyelid, including canthus
+- id: t_D23_122
+  type: terminal
+  code: D23.122
+  description: Other benign neoplasm of skin of left lower eyelid, including canthus
+- id: t_D23_20
+  type: terminal
+  code: D23.20
+  description: Other benign neoplasm of skin of unspecified ear and external auricular canal
+- id: t_D23_21
+  type: terminal
+  code: D23.21
+  description: Other benign neoplasm of skin of right ear and external auricular canal
+- id: t_D23_22
+  type: terminal
+  code: D23.22
+  description: Other benign neoplasm of skin of left ear and external auricular canal
+- id: t_D23_30
+  type: terminal
+  code: D23.30
+  description: Other benign neoplasm of skin of unspecified part of face
+- id: t_D23_39
+  type: terminal
+  code: D23.39
+  description: Other benign neoplasm of skin of other parts of face
+- id: t_D23_4
+  type: terminal
+  code: D23.4
+  description: Other benign neoplasm of skin of scalp and neck
+- id: t_D23_5
+  type: terminal
+  code: D23.5
+  description: Other benign neoplasm of skin of trunk
+- id: t_D23_60
+  type: terminal
+  code: D23.60
+  description: Other benign neoplasm of skin of unspecified upper limb, including shoulder
+- id: t_D23_61
+  type: terminal
+  code: D23.61
+  description: Other benign neoplasm of skin of right upper limb, including shoulder
+- id: t_D23_62
+  type: terminal
+  code: D23.62
+  description: Other benign neoplasm of skin of left upper limb, including shoulder
+- id: t_D23_70
+  type: terminal
+  code: D23.70
+  description: Other benign neoplasm of skin of unspecified lower limb, including hip
+- id: t_D23_71
+  type: terminal
+  code: D23.71
+  description: Other benign neoplasm of skin of right lower limb, including hip
+- id: t_D23_72
+  type: terminal
+  code: D23.72
+  description: Other benign neoplasm of skin of left lower limb, including hip
+- id: t_D23_9
+  type: terminal
+  code: D23.9
+  description: Other benign neoplasm of skin, unspecified

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X81
+  title: Intentional self-harm by jumping or lying in front of moving object
+  description: Guided coding for intentional self-harm by jumping or lying in front of moving object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X81
+nodes:
+- id: q_X81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: motor vehicle
+    code: motor_vehicle
+    next: q_X81_0
+  - text: (subway) train
+    code: subway_train
+    next: q_X81_1
+  - text: other moving object
+    code: other_moving_object
+    next: q_X81_8
+- id: q_X81_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X81_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X81_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X81_0XXS
+- id: q_X81_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X81_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X81_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X81_1XXS
+- id: q_X81_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X81_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X81_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X81_8XXS
+- id: t_X81_0XXA
+  type: terminal
+  code: X81.0XXA
+  description: Intentional self-harm by jumping or lying in front of motor vehicle, initial encounter
+- id: t_X81_0XXD
+  type: terminal
+  code: X81.0XXD
+  description: Intentional self-harm by jumping or lying in front of motor vehicle, subsequent encounter
+- id: t_X81_0XXS
+  type: terminal
+  code: X81.0XXS
+  description: Intentional self-harm by jumping or lying in front of motor vehicle, sequela
+- id: t_X81_1XXA
+  type: terminal
+  code: X81.1XXA
+  description: Intentional self-harm by jumping or lying in front of (subway) train, initial encounter
+- id: t_X81_1XXD
+  type: terminal
+  code: X81.1XXD
+  description: Intentional self-harm by jumping or lying in front of (subway) train, subsequent encounter
+- id: t_X81_1XXS
+  type: terminal
+  code: X81.1XXS
+  description: Intentional self-harm by jumping or lying in front of (subway) train, sequela
+- id: t_X81_8XXA
+  type: terminal
+  code: X81.8XXA
+  description: Intentional self-harm by jumping or lying in front of other moving object, initial encounter
+- id: t_X81_8XXD
+  type: terminal
+  code: X81.8XXD
+  description: Intentional self-harm by jumping or lying in front of other moving object, subsequent encounter
+- id: t_X81_8XXS
+  type: terminal
+  code: X81.8XXS
+  description: Intentional self-harm by jumping or lying in front of other moving object, sequela

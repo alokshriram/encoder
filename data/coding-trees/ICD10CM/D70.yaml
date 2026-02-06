@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D70
+  title: Neutropenia
+  description: Guided coding for neutropenia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D70
+nodes:
+- id: q_D70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital agranulocytosis
+    code: congenital_agranulocytosis
+    next: t_D70_0
+  - text: Agranulocytosis secondary to cancer chemotherapy
+    code: agranulocytosis_secondary_to_c
+    next: t_D70_1
+  - text: Other drug-induced agranulocytosis
+    code: other_drug_induced_agranulocyt
+    next: t_D70_2
+  - text: due to infection
+    code: due_to_infection
+    next: t_D70_3
+  - text: Cyclic neutropenia
+    code: cyclic_neutropenia
+    next: t_D70_4
+  - text: Other neutropenia
+    code: other_neutropenia
+    next: t_D70_8
+  - text: unspecified
+    code: unspecified
+    next: t_D70_9
+- id: t_D70_0
+  type: terminal
+  code: D70.0
+  description: Congenital agranulocytosis
+- id: t_D70_1
+  type: terminal
+  code: D70.1
+  description: Agranulocytosis secondary to cancer chemotherapy
+- id: t_D70_2
+  type: terminal
+  code: D70.2
+  description: Other drug-induced agranulocytosis
+- id: t_D70_3
+  type: terminal
+  code: D70.3
+  description: Neutropenia due to infection
+- id: t_D70_4
+  type: terminal
+  code: D70.4
+  description: Cyclic neutropenia
+- id: t_D70_8
+  type: terminal
+  code: D70.8
+  description: Other neutropenia
+- id: t_D70_9
+  type: terminal
+  code: D70.9
+  description: Neutropenia, unspecified

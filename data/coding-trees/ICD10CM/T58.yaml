@@ -1,0 +1,617 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T58
+  title: Toxic effect of carbon monoxide
+  description: Guided coding for toxic effect of carbon monoxide
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T58
+nodes:
+- id: q_T58
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: from motor vehicle exhaust
+    code: from_motor_vehicle_exhaust
+    next: q_T58_0
+  - text: from utility gas
+    code: from_utility_gas
+    next: q_T58_1
+  - text: from incomplete combustion of other domestic fuels
+    code: from_incomplete_combustion_of_
+    next: q_T58_2X
+  - text: from other source
+    code: from_other_source
+    next: q_T58_8X
+  - text: from unspecified source
+    code: from_unspecified_source
+    next: q_T58_9
+- id: q_T58_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_01XD
+  - text: sequela
+    code: sequela
+    next: t_T58_01XS
+- id: q_T58_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_02XD
+  - text: sequela
+    code: sequela
+    next: t_T58_02XS
+- id: q_T58_03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_03XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_03XD
+  - text: sequela
+    code: sequela
+    next: t_T58_03XS
+- id: q_T58_04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_04XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_04XD
+  - text: sequela
+    code: sequela
+    next: t_T58_04XS
+- id: q_T58_0
+  type: question
+  question: 'Select the specific type of toxic effect of carbon monoxide from motor vehicle exhaust:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T58_01
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T58_02
+  - text: assault
+    code: assault
+    next: q_T58_03
+  - text: undetermined
+    code: undetermined
+    next: q_T58_04
+- id: q_T58_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_11XD
+  - text: sequela
+    code: sequela
+    next: t_T58_11XS
+- id: q_T58_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_12XD
+  - text: sequela
+    code: sequela
+    next: t_T58_12XS
+- id: q_T58_13
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_13XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_13XD
+  - text: sequela
+    code: sequela
+    next: t_T58_13XS
+- id: q_T58_14
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_14XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_14XD
+  - text: sequela
+    code: sequela
+    next: t_T58_14XS
+- id: q_T58_1
+  type: question
+  question: 'Select the specific type of toxic effect of carbon monoxide from utility gas:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T58_11
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T58_12
+  - text: assault
+    code: assault
+    next: q_T58_13
+  - text: undetermined
+    code: undetermined
+    next: q_T58_14
+- id: q_T58_2X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_2X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_2X1D
+  - text: sequela
+    code: sequela
+    next: t_T58_2X1S
+- id: q_T58_2X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_2X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_2X2D
+  - text: sequela
+    code: sequela
+    next: t_T58_2X2S
+- id: q_T58_2X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_2X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_2X3D
+  - text: sequela
+    code: sequela
+    next: t_T58_2X3S
+- id: q_T58_2X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_2X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_2X4D
+  - text: sequela
+    code: sequela
+    next: t_T58_2X4S
+- id: q_T58_2X
+  type: question
+  question: 'Select the specific type of toxic effect of carbon monoxide from incomplete combustion of other domestic fuels:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T58_2X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T58_2X2
+  - text: assault
+    code: assault
+    next: q_T58_2X3
+  - text: undetermined
+    code: undetermined
+    next: q_T58_2X4
+- id: q_T58_8X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_8X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_8X1D
+  - text: sequela
+    code: sequela
+    next: t_T58_8X1S
+- id: q_T58_8X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_8X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_8X2D
+  - text: sequela
+    code: sequela
+    next: t_T58_8X2S
+- id: q_T58_8X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_8X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_8X3D
+  - text: sequela
+    code: sequela
+    next: t_T58_8X3S
+- id: q_T58_8X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_8X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_8X4D
+  - text: sequela
+    code: sequela
+    next: t_T58_8X4S
+- id: q_T58_8X
+  type: question
+  question: 'Select the specific type of toxic effect of carbon monoxide from other source:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T58_8X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T58_8X2
+  - text: assault
+    code: assault
+    next: q_T58_8X3
+  - text: undetermined
+    code: undetermined
+    next: q_T58_8X4
+- id: q_T58_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_91XD
+  - text: sequela
+    code: sequela
+    next: t_T58_91XS
+- id: q_T58_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_92XD
+  - text: sequela
+    code: sequela
+    next: t_T58_92XS
+- id: q_T58_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_93XD
+  - text: sequela
+    code: sequela
+    next: t_T58_93XS
+- id: q_T58_94
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T58_94XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T58_94XD
+  - text: sequela
+    code: sequela
+    next: t_T58_94XS
+- id: q_T58_9
+  type: question
+  question: 'Select the specific type of toxic effect of carbon monoxide from unspecified source:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T58_91
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T58_92
+  - text: assault
+    code: assault
+    next: q_T58_93
+  - text: undetermined
+    code: undetermined
+    next: q_T58_94
+- id: t_T58_01XA
+  type: terminal
+  code: T58.01XA
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, accidental (unintentional), initial encounter
+- id: t_T58_01XD
+  type: terminal
+  code: T58.01XD
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, accidental (unintentional), subsequent encounter
+- id: t_T58_01XS
+  type: terminal
+  code: T58.01XS
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, accidental (unintentional), sequela
+- id: t_T58_02XA
+  type: terminal
+  code: T58.02XA
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, intentional self-harm, initial encounter
+- id: t_T58_02XD
+  type: terminal
+  code: T58.02XD
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, intentional self-harm, subsequent encounter
+- id: t_T58_02XS
+  type: terminal
+  code: T58.02XS
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, intentional self-harm, sequela
+- id: t_T58_03XA
+  type: terminal
+  code: T58.03XA
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, assault, initial encounter
+- id: t_T58_03XD
+  type: terminal
+  code: T58.03XD
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, assault, subsequent encounter
+- id: t_T58_03XS
+  type: terminal
+  code: T58.03XS
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, assault, sequela
+- id: t_T58_04XA
+  type: terminal
+  code: T58.04XA
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, undetermined, initial encounter
+- id: t_T58_04XD
+  type: terminal
+  code: T58.04XD
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, undetermined, subsequent encounter
+- id: t_T58_04XS
+  type: terminal
+  code: T58.04XS
+  description: Toxic effect of carbon monoxide from motor vehicle exhaust, undetermined, sequela
+- id: t_T58_11XA
+  type: terminal
+  code: T58.11XA
+  description: Toxic effect of carbon monoxide from utility gas, accidental (unintentional), initial encounter
+- id: t_T58_11XD
+  type: terminal
+  code: T58.11XD
+  description: Toxic effect of carbon monoxide from utility gas, accidental (unintentional), subsequent encounter
+- id: t_T58_11XS
+  type: terminal
+  code: T58.11XS
+  description: Toxic effect of carbon monoxide from utility gas, accidental (unintentional), sequela
+- id: t_T58_12XA
+  type: terminal
+  code: T58.12XA
+  description: Toxic effect of carbon monoxide from utility gas, intentional self-harm, initial encounter
+- id: t_T58_12XD
+  type: terminal
+  code: T58.12XD
+  description: Toxic effect of carbon monoxide from utility gas, intentional self-harm, subsequent encounter
+- id: t_T58_12XS
+  type: terminal
+  code: T58.12XS
+  description: Toxic effect of carbon monoxide from utility gas, intentional self-harm, sequela
+- id: t_T58_13XA
+  type: terminal
+  code: T58.13XA
+  description: Toxic effect of carbon monoxide from utility gas, assault, initial encounter
+- id: t_T58_13XD
+  type: terminal
+  code: T58.13XD
+  description: Toxic effect of carbon monoxide from utility gas, assault, subsequent encounter
+- id: t_T58_13XS
+  type: terminal
+  code: T58.13XS
+  description: Toxic effect of carbon monoxide from utility gas, assault, sequela
+- id: t_T58_14XA
+  type: terminal
+  code: T58.14XA
+  description: Toxic effect of carbon monoxide from utility gas, undetermined, initial encounter
+- id: t_T58_14XD
+  type: terminal
+  code: T58.14XD
+  description: Toxic effect of carbon monoxide from utility gas, undetermined, subsequent encounter
+- id: t_T58_14XS
+  type: terminal
+  code: T58.14XS
+  description: Toxic effect of carbon monoxide from utility gas, undetermined, sequela
+- id: t_T58_2X1A
+  type: terminal
+  code: T58.2X1A
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, accidental (unintentional),
+    initial encounter
+- id: t_T58_2X1D
+  type: terminal
+  code: T58.2X1D
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, accidental (unintentional),
+    subsequent encounter
+- id: t_T58_2X1S
+  type: terminal
+  code: T58.2X1S
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, accidental (unintentional),
+    sequela
+- id: t_T58_2X2A
+  type: terminal
+  code: T58.2X2A
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, intentional self-harm,
+    initial encounter
+- id: t_T58_2X2D
+  type: terminal
+  code: T58.2X2D
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, intentional self-harm,
+    subsequent encounter
+- id: t_T58_2X2S
+  type: terminal
+  code: T58.2X2S
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, intentional self-harm,
+    sequela
+- id: t_T58_2X3A
+  type: terminal
+  code: T58.2X3A
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, assault, initial encounter
+- id: t_T58_2X3D
+  type: terminal
+  code: T58.2X3D
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, assault, subsequent encounter
+- id: t_T58_2X3S
+  type: terminal
+  code: T58.2X3S
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, assault, sequela
+- id: t_T58_2X4A
+  type: terminal
+  code: T58.2X4A
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, undetermined, initial encounter
+- id: t_T58_2X4D
+  type: terminal
+  code: T58.2X4D
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, undetermined, subsequent
+    encounter
+- id: t_T58_2X4S
+  type: terminal
+  code: T58.2X4S
+  description: Toxic effect of carbon monoxide from incomplete combustion of other domestic fuels, undetermined, sequela
+- id: t_T58_8X1A
+  type: terminal
+  code: T58.8X1A
+  description: Toxic effect of carbon monoxide from other source, accidental (unintentional), initial encounter
+- id: t_T58_8X1D
+  type: terminal
+  code: T58.8X1D
+  description: Toxic effect of carbon monoxide from other source, accidental (unintentional), subsequent encounter
+- id: t_T58_8X1S
+  type: terminal
+  code: T58.8X1S
+  description: Toxic effect of carbon monoxide from other source, accidental (unintentional), sequela
+- id: t_T58_8X2A
+  type: terminal
+  code: T58.8X2A
+  description: Toxic effect of carbon monoxide from other source, intentional self-harm, initial encounter
+- id: t_T58_8X2D
+  type: terminal
+  code: T58.8X2D
+  description: Toxic effect of carbon monoxide from other source, intentional self-harm, subsequent encounter
+- id: t_T58_8X2S
+  type: terminal
+  code: T58.8X2S
+  description: Toxic effect of carbon monoxide from other source, intentional self-harm, sequela
+- id: t_T58_8X3A
+  type: terminal
+  code: T58.8X3A
+  description: Toxic effect of carbon monoxide from other source, assault, initial encounter
+- id: t_T58_8X3D
+  type: terminal
+  code: T58.8X3D
+  description: Toxic effect of carbon monoxide from other source, assault, subsequent encounter
+- id: t_T58_8X3S
+  type: terminal
+  code: T58.8X3S
+  description: Toxic effect of carbon monoxide from other source, assault, sequela
+- id: t_T58_8X4A
+  type: terminal
+  code: T58.8X4A
+  description: Toxic effect of carbon monoxide from other source, undetermined, initial encounter
+- id: t_T58_8X4D
+  type: terminal
+  code: T58.8X4D
+  description: Toxic effect of carbon monoxide from other source, undetermined, subsequent encounter
+- id: t_T58_8X4S
+  type: terminal
+  code: T58.8X4S
+  description: Toxic effect of carbon monoxide from other source, undetermined, sequela
+- id: t_T58_91XA
+  type: terminal
+  code: T58.91XA
+  description: Toxic effect of carbon monoxide from unspecified source, accidental (unintentional), initial encounter
+- id: t_T58_91XD
+  type: terminal
+  code: T58.91XD
+  description: Toxic effect of carbon monoxide from unspecified source, accidental (unintentional), subsequent encounter
+- id: t_T58_91XS
+  type: terminal
+  code: T58.91XS
+  description: Toxic effect of carbon monoxide from unspecified source, accidental (unintentional), sequela
+- id: t_T58_92XA
+  type: terminal
+  code: T58.92XA
+  description: Toxic effect of carbon monoxide from unspecified source, intentional self-harm, initial encounter
+- id: t_T58_92XD
+  type: terminal
+  code: T58.92XD
+  description: Toxic effect of carbon monoxide from unspecified source, intentional self-harm, subsequent encounter
+- id: t_T58_92XS
+  type: terminal
+  code: T58.92XS
+  description: Toxic effect of carbon monoxide from unspecified source, intentional self-harm, sequela
+- id: t_T58_93XA
+  type: terminal
+  code: T58.93XA
+  description: Toxic effect of carbon monoxide from unspecified source, assault, initial encounter
+- id: t_T58_93XD
+  type: terminal
+  code: T58.93XD
+  description: Toxic effect of carbon monoxide from unspecified source, assault, subsequent encounter
+- id: t_T58_93XS
+  type: terminal
+  code: T58.93XS
+  description: Toxic effect of carbon monoxide from unspecified source, assault, sequela
+- id: t_T58_94XA
+  type: terminal
+  code: T58.94XA
+  description: Toxic effect of carbon monoxide from unspecified source, undetermined, initial encounter
+- id: t_T58_94XD
+  type: terminal
+  code: T58.94XD
+  description: Toxic effect of carbon monoxide from unspecified source, undetermined, subsequent encounter
+- id: t_T58_94XS
+  type: terminal
+  code: T58.94XS
+  description: Toxic effect of carbon monoxide from unspecified source, undetermined, sequela

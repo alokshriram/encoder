@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I06
+  title: Rheumatic aortic valve diseases
+  description: Guided coding for rheumatic aortic valve diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I06
+nodes:
+- id: q_I06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: stenosis
+    code: stenosis
+    next: t_I06_0
+  - text: insufficiency
+    code: insufficiency
+    next: t_I06_1
+  - text: stenosis with insufficiency
+    code: stenosis_with_insufficiency
+    next: t_I06_2
+  - text: Other rheumatic aortic valve diseases
+    code: other_rheumatic_aortic_valve_d
+    next: t_I06_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_I06_9
+- id: t_I06_0
+  type: terminal
+  code: I06.0
+  description: Rheumatic aortic stenosis
+- id: t_I06_1
+  type: terminal
+  code: I06.1
+  description: Rheumatic aortic insufficiency
+- id: t_I06_2
+  type: terminal
+  code: I06.2
+  description: Rheumatic aortic stenosis with insufficiency
+- id: t_I06_8
+  type: terminal
+  code: I06.8
+  description: Other rheumatic aortic valve diseases
+- id: t_I06_9
+  type: terminal
+  code: I06.9
+  description: Rheumatic aortic valve disease, unspecified

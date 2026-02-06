@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I37
+  title: Nonrheumatic pulmonary valve disorders
+  description: Guided coding for nonrheumatic pulmonary valve disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I37
+nodes:
+- id: q_I37
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: stenosis
+    code: stenosis
+    next: t_I37_0
+  - text: insufficiency
+    code: insufficiency
+    next: t_I37_1
+  - text: stenosis with insufficiency
+    code: stenosis_with_insufficiency
+    next: t_I37_2
+  - text: Other nonrheumatic pulmonary valve disorders
+    code: other_nonrheumatic_pulmonary_v
+    next: t_I37_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_I37_9
+- id: t_I37_0
+  type: terminal
+  code: I37.0
+  description: Nonrheumatic pulmonary valve stenosis
+- id: t_I37_1
+  type: terminal
+  code: I37.1
+  description: Nonrheumatic pulmonary valve insufficiency
+- id: t_I37_2
+  type: terminal
+  code: I37.2
+  description: Nonrheumatic pulmonary valve stenosis with insufficiency
+- id: t_I37_8
+  type: terminal
+  code: I37.8
+  description: Other nonrheumatic pulmonary valve disorders
+- id: t_I37_9
+  type: terminal
+  code: I37.9
+  description: Nonrheumatic pulmonary valve disorder, unspecified

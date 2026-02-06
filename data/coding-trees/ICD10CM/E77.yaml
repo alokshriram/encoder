@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E77
+  title: Disorders of glycoprotein metabolism
+  description: Guided coding for disorders of glycoprotein metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E77
+nodes:
+- id: q_E77
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Defects in post-translational modification of lysosomal enzymes
+    code: defects_in_post_translational_
+    next: t_E77_0
+  - text: Defects in glycoprotein degradation
+    code: defects_in_glycoprotein_degrad
+    next: t_E77_1
+  - text: Other disorders of glycoprotein metabolism
+    code: other_disorders_of_glycoprotei
+    next: t_E77_8
+  - text: Disorder of glycoprotein metabolism, unspecified
+    code: disorder_of_glycoprotein_metab
+    next: t_E77_9
+- id: t_E77_0
+  type: terminal
+  code: E77.0
+  description: Defects in post-translational modification of lysosomal enzymes
+- id: t_E77_1
+  type: terminal
+  code: E77.1
+  description: Defects in glycoprotein degradation
+- id: t_E77_8
+  type: terminal
+  code: E77.8
+  description: Other disorders of glycoprotein metabolism
+- id: t_E77_9
+  type: terminal
+  code: E77.9
+  description: Disorder of glycoprotein metabolism, unspecified

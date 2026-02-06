@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T68
+  title: Hypothermia
+  description: Guided coding for hypothermia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T68
+nodes:
+- id: q_T68
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T68_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T68_XXXD
+  - text: sequela
+    code: sequela
+    next: t_T68_XXXS
+- id: t_T68_XXXA
+  type: terminal
+  code: T68.XXXA
+  description: Hypothermia, initial encounter
+- id: t_T68_XXXD
+  type: terminal
+  code: T68.XXXD
+  description: Hypothermia, subsequent encounter
+- id: t_T68_XXXS
+  type: terminal
+  code: T68.XXXS
+  description: Hypothermia, sequela

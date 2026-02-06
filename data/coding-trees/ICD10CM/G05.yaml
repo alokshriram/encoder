@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G05
+  title: Encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere
+  description: Guided coding for encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G05
+nodes:
+- id: q_G05
+  type: question
+  question: 'Select the specific type of encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere:'
+  answers:
+  - text: Encephalitis and encephalomyelitis in diseases classified elsewhere
+    code: encephalitis_and_encephalomyel
+    next: t_G05_3
+  - text: Myelitis in diseases classified elsewhere
+    code: myelitis_in_diseases_classifie
+    next: t_G05_4
+- id: t_G05_3
+  type: terminal
+  code: G05.3
+  description: Encephalitis and encephalomyelitis in diseases classified elsewhere
+- id: t_G05_4
+  type: terminal
+  code: G05.4
+  description: Myelitis in diseases classified elsewhere

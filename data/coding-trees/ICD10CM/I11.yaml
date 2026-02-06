@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I11
+  title: Hypertensive heart disease
+  description: Guided coding for hypertensive heart disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I11
+nodes:
+- id: q_I11
+  type: question
+  question: 'Select the specific type of hypertensive heart disease:'
+  answers:
+  - text: with heart failure
+    code: with_heart_failure
+    next: t_I11_0
+  - text: without heart failure
+    code: without_heart_failure
+    next: t_I11_9
+- id: t_I11_0
+  type: terminal
+  code: I11.0
+  description: Hypertensive heart disease with heart failure
+- id: t_I11_9
+  type: terminal
+  code: I11.9
+  description: Hypertensive heart disease without heart failure

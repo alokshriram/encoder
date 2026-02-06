@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R47
+  title: Speech disturbances, not elsewhere classified
+  description: Guided coding for speech disturbances, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R47
+nodes:
+- id: q_R47
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dysphasia and aphasia
+    code: dysphasia_and_aphasia
+    next: q_R47_0
+  - text: Dysarthria and anarthria
+    code: dysarthria_and_anarthria
+    next: t_R47_1
+  - text: Other speech disturbances
+    code: other_speech_disturbances
+    next: q_R47_8
+  - text: Unspecified speech disturbances
+    code: unspecified_speech_disturbance
+    next: t_R47_9
+- id: q_R47_0
+  type: question
+  question: 'Select the specific type of dysphasia and aphasia:'
+  answers:
+  - text: Aphasia
+    code: aphasia
+    next: t_R47_01
+  - text: Dysphasia
+    code: dysphasia
+    next: t_R47_02
+- id: q_R47_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Slurred speech
+    code: slurred_speech
+    next: t_R47_81
+  - text: Fluency disorder in conditions classified elsewhere
+    code: fluency_disorder_in_conditions
+    next: t_R47_82
+  - text: Other speech disturbances
+    code: other_speech_disturbances
+    next: t_R47_89
+- id: t_R47_01
+  type: terminal
+  code: R47.01
+  description: Aphasia
+- id: t_R47_02
+  type: terminal
+  code: R47.02
+  description: Dysphasia
+- id: t_R47_1
+  type: terminal
+  code: R47.1
+  description: Dysarthria and anarthria
+- id: t_R47_81
+  type: terminal
+  code: R47.81
+  description: Slurred speech
+- id: t_R47_82
+  type: terminal
+  code: R47.82
+  description: Fluency disorder in conditions classified elsewhere
+- id: t_R47_89
+  type: terminal
+  code: R47.89
+  description: Other speech disturbances
+- id: t_R47_9
+  type: terminal
+  code: R47.9
+  description: Unspecified speech disturbances

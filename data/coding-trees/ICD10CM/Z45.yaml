@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z45
+  title: Encounter for adjustment and management of implanted device
+  description: Guided coding for encounter for adjustment and management of implanted device
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z45
+nodes:
+- id: q_Z45
+  type: question
+  question: 'Select the specific type of encounter for adjustment and management of implanted device:'
+  answers:
+  - text: cardiac device
+    code: cardiac_device
+    next: q_Z45_0
+  - text: infusion pump
+    code: infusion_pump
+    next: t_Z45_1
+  - text: vascular access device
+    code: vascular_access_device
+    next: t_Z45_2
+  - text: s of the special senses
+    code: s_of_the_special_senses
+    next: q_Z45_3
+  - text: nervous system device
+    code: nervous_system_device
+    next: q_Z45_4
+  - text: other implanted devices
+    code: other_implanted_devices
+    next: q_Z45_8
+  - text: unspecified implanted device
+    code: unspecified_implanted_device
+    next: t_Z45_9
+- id: q_Z45_01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: checking and testing of cardiac pacemaker pulse generator [battery]
+    code: checking_and_testing_of_cardia
+    next: t_Z45_010
+  - text: other part of cardiac pacemaker
+    code: other_part_of_cardiac_pacemake
+    next: t_Z45_018
+- id: q_Z45_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pacemaker
+    code: pacemaker
+    next: q_Z45_01
+  - text: automatic implantable cardiac defibrillator
+    code: automatic_implantable_cardiac_
+    next: t_Z45_02
+  - text: other cardiac device
+    code: other_cardiac_device
+    next: t_Z45_09
+- id: q_Z45_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: bone conduction device
+    code: bone_conduction_device
+    next: t_Z45_320
+  - text: cochlear device
+    code: cochlear_device
+    next: t_Z45_321
+  - text: other implanted hearing device
+    code: other_implanted_hearing_device
+    next: t_Z45_328
+- id: q_Z45_3
+  type: question
+  question: 'Select the specific type of encounter for adjustment and management of implanted devices of the special senses:'
+  answers:
+  - text: visual substitution device
+    code: visual_substitution_device
+    next: t_Z45_31
+  - text: hearing device
+    code: hearing_device
+    next: q_Z45_32
+- id: q_Z45_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cerebrospinal fluid drainage device
+    code: cerebrospinal_fluid_drainage_d
+    next: t_Z45_41
+  - text: neurostimulator
+    code: neurostimulator
+    next: t_Z45_42
+  - text: other implanted nervous system device
+    code: other_implanted_nervous_system
+    next: t_Z45_49
+- id: q_Z45_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast implant
+    code: right_breast_implant
+    next: t_Z45_811
+  - text: left breast implant
+    code: left_breast_implant
+    next: t_Z45_812
+  - text: unspecified breast implant
+    code: unspecified_breast_implant
+    next: t_Z45_819
+- id: q_Z45_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: or removal of breast implant
+    code: or_removal_of_breast_implant
+    next: q_Z45_81
+  - text: or removal of myringotomy device (stent) (tube)
+    code: or_removal_of_myringotomy_devi
+    next: t_Z45_82
+  - text: Encounter for adjustment and management of other implanted devices
+    code: encounter_for_adjustment_and_m
+    next: t_Z45_89
+- id: t_Z45_010
+  type: terminal
+  code: Z45.010
+  description: Encounter for checking and testing of cardiac pacemaker pulse generator [battery]
+- id: t_Z45_018
+  type: terminal
+  code: Z45.018
+  description: Encounter for adjustment and management of other part of cardiac pacemaker
+- id: t_Z45_02
+  type: terminal
+  code: Z45.02
+  description: Encounter for adjustment and management of automatic implantable cardiac defibrillator
+- id: t_Z45_09
+  type: terminal
+  code: Z45.09
+  description: Encounter for adjustment and management of other cardiac device
+- id: t_Z45_1
+  type: terminal
+  code: Z45.1
+  description: Encounter for adjustment and management of infusion pump
+- id: t_Z45_2
+  type: terminal
+  code: Z45.2
+  description: Encounter for adjustment and management of vascular access device
+- id: t_Z45_31
+  type: terminal
+  code: Z45.31
+  description: Encounter for adjustment and management of implanted visual substitution device
+- id: t_Z45_320
+  type: terminal
+  code: Z45.320
+  description: Encounter for adjustment and management of bone conduction device
+- id: t_Z45_321
+  type: terminal
+  code: Z45.321
+  description: Encounter for adjustment and management of cochlear device
+- id: t_Z45_328
+  type: terminal
+  code: Z45.328
+  description: Encounter for adjustment and management of other implanted hearing device
+- id: t_Z45_41
+  type: terminal
+  code: Z45.41
+  description: Encounter for adjustment and management of cerebrospinal fluid drainage device
+- id: t_Z45_42
+  type: terminal
+  code: Z45.42
+  description: Encounter for adjustment and management of neurostimulator
+- id: t_Z45_49
+  type: terminal
+  code: Z45.49
+  description: Encounter for adjustment and management of other implanted nervous system device
+- id: t_Z45_811
+  type: terminal
+  code: Z45.811
+  description: Encounter for adjustment or removal of right breast implant
+- id: t_Z45_812
+  type: terminal
+  code: Z45.812
+  description: Encounter for adjustment or removal of left breast implant
+- id: t_Z45_819
+  type: terminal
+  code: Z45.819
+  description: Encounter for adjustment or removal of unspecified breast implant
+- id: t_Z45_82
+  type: terminal
+  code: Z45.82
+  description: Encounter for adjustment or removal of myringotomy device (stent) (tube)
+- id: t_Z45_89
+  type: terminal
+  code: Z45.89
+  description: Encounter for adjustment and management of other implanted devices
+- id: t_Z45_9
+  type: terminal
+  code: Z45.9
+  description: Encounter for adjustment and management of unspecified implanted device

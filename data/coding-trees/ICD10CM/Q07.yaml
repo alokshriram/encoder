@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q07
+  title: Other congenital malformations of nervous system
+  description: Guided coding for other congenital malformations of nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q07
+nodes:
+- id: q_Q07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Arnold-Chiari syndrome
+    code: arnold_chiari_syndrome
+    next: q_Q07_0
+  - text: specified congenital malformations of nervous system
+    code: specified_congenital_malformat
+    next: t_Q07_8
+  - text: Congenital malformation of nervous system, unspecified
+    code: congenital_malformation_of_ner
+    next: t_Q07_9
+- id: q_Q07_0
+  type: question
+  question: 'Select the specific type of arnold-chiari syndrome:'
+  answers:
+  - text: without spina bifida or hydrocephalus
+    code: without_spina_bifida_or_hydroc
+    next: t_Q07_00
+  - text: with spina bifida
+    code: with_spina_bifida
+    next: t_Q07_01
+  - text: with hydrocephalus
+    code: with_hydrocephalus
+    next: t_Q07_02
+  - text: with spina bifida and hydrocephalus
+    code: with_spina_bifida_and_hydrocep
+    next: t_Q07_03
+- id: t_Q07_00
+  type: terminal
+  code: Q07.00
+  description: Arnold-Chiari syndrome without spina bifida or hydrocephalus
+- id: t_Q07_01
+  type: terminal
+  code: Q07.01
+  description: Arnold-Chiari syndrome with spina bifida
+- id: t_Q07_02
+  type: terminal
+  code: Q07.02
+  description: Arnold-Chiari syndrome with hydrocephalus
+- id: t_Q07_03
+  type: terminal
+  code: Q07.03
+  description: Arnold-Chiari syndrome with spina bifida and hydrocephalus
+- id: t_Q07_8
+  type: terminal
+  code: Q07.8
+  description: Other specified congenital malformations of nervous system
+- id: t_Q07_9
+  type: terminal
+  code: Q07.9
+  description: Congenital malformation of nervous system, unspecified

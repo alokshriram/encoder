@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z15
+  title: Genetic susceptibility to disease
+  description: Guided coding for genetic susceptibility to disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z15
+nodes:
+- id: q_Z15
+  type: question
+  question: 'Select the specific type of genetic susceptibility to disease:'
+  answers:
+  - text: malignant neoplasm
+    code: malignant_neoplasm
+    next: q_Z15_0
+  - text: epilepsy and neurodevelopmental disorders
+    code: epilepsy_and_neurodevelopmenta
+    next: t_Z15_1
+  - text: obesity
+    code: obesity
+    next: t_Z15_2
+  - text: kidney disease
+    code: kidney_disease
+    next: t_Z15_3
+  - text: other disease
+    code: other_disease
+    next: q_Z15_8
+- id: q_Z15_06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: colorectal cancer
+    code: colorectal_cancer
+    next: t_Z15_060
+  - text: other malignant neoplasm of digestive system
+    code: other_malignant_neoplasm_of_di
+    next: t_Z15_068
+- id: q_Z15_0
+  type: question
+  question: 'Select the specific type of genetic susceptibility to malignant neoplasm:'
+  answers:
+  - text: of breast
+    code: of_breast
+    next: t_Z15_01
+  - text: of ovary
+    code: of_ovary
+    next: t_Z15_02
+  - text: of prostate
+    code: of_prostate
+    next: t_Z15_03
+  - text: of endometrium
+    code: of_endometrium
+    next: t_Z15_04
+  - text: of fallopian tube(s)
+    code: of_fallopian_tube_s
+    next: t_Z15_05
+  - text: of digestive system
+    code: of_digestive_system
+    next: q_Z15_06
+  - text: of urinary tract
+    code: of_urinary_tract
+    next: t_Z15_07
+  - text: other malignant neoplasm
+    code: other_malignant_neoplasm
+    next: t_Z15_09
+- id: q_Z15_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: multiple endocrine neoplasia [MEN]
+    code: multiple_endocrine_neoplasia_m
+    next: t_Z15_81
+  - text: Genetic susceptibility to other disease
+    code: genetic_susceptibility_to_othe
+    next: t_Z15_89
+- id: t_Z15_01
+  type: terminal
+  code: Z15.01
+  description: Genetic susceptibility to malignant neoplasm of breast
+- id: t_Z15_02
+  type: terminal
+  code: Z15.02
+  description: Genetic susceptibility to malignant neoplasm of ovary
+- id: t_Z15_03
+  type: terminal
+  code: Z15.03
+  description: Genetic susceptibility to malignant neoplasm of prostate
+- id: t_Z15_04
+  type: terminal
+  code: Z15.04
+  description: Genetic susceptibility to malignant neoplasm of endometrium
+- id: t_Z15_05
+  type: terminal
+  code: Z15.05
+  description: Genetic susceptibility to malignant neoplasm of fallopian tube(s)
+- id: t_Z15_060
+  type: terminal
+  code: Z15.060
+  description: Genetic susceptibility to colorectal cancer
+- id: t_Z15_068
+  type: terminal
+  code: Z15.068
+  description: Genetic susceptibility to other malignant neoplasm of digestive system
+- id: t_Z15_07
+  type: terminal
+  code: Z15.07
+  description: Genetic susceptibility to malignant neoplasm of urinary tract
+- id: t_Z15_09
+  type: terminal
+  code: Z15.09
+  description: Genetic susceptibility to other malignant neoplasm
+- id: t_Z15_1
+  type: terminal
+  code: Z15.1
+  description: Genetic susceptibility to epilepsy and neurodevelopmental disorders
+- id: t_Z15_2
+  type: terminal
+  code: Z15.2
+  description: Genetic susceptibility to obesity
+- id: t_Z15_3
+  type: terminal
+  code: Z15.3
+  description: Genetic susceptibility to kidney disease
+- id: t_Z15_81
+  type: terminal
+  code: Z15.81
+  description: Genetic susceptibility to multiple endocrine neoplasia [MEN]
+- id: t_Z15_89
+  type: terminal
+  code: Z15.89
+  description: Genetic susceptibility to other disease

@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R93
+  title: Abnormal findings on diagnostic imaging of other body structures
+  description: Guided coding for abnormal findings on diagnostic imaging of other body structures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R93
+nodes:
+- id: q_R93
+  type: question
+  question: 'Select the specific type of abnormal findings on diagnostic imaging of other body structures:'
+  answers:
+  - text: skull and head, not elsewhere classified
+    code: skull_and_head_not_elsewhere_c
+    next: t_R93_0
+  - text: heart and coronary circulation
+    code: heart_and_coronary_circulation
+    next: t_R93_1
+  - text: liver and biliary tract
+    code: liver_and_biliary_tract
+    next: t_R93_2
+  - text: parts of digestive tract
+    code: parts_of_digestive_tract
+    next: t_R93_3
+  - text: urinary organs
+    code: urinary_organs
+    next: q_R93_4
+  - text: abdominal regions, including retroperitoneum
+    code: abdominal_regions_including_re
+    next: t_R93_5
+  - text: limbs
+    code: limbs
+    next: t_R93_6
+  - text: parts of musculoskeletal system
+    code: parts_of_musculoskeletal_syste
+    next: t_R93_7
+  - text: specified body structures
+    code: specified_body_structures
+    next: q_R93_8
+  - text: Diagnostic imaging inconclusive due to excess body fat of patient
+    code: diagnostic_imaging_inconclusiv
+    next: t_R93_9
+- id: q_R93_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right kidney
+    code: right_kidney
+    next: t_R93_421
+  - text: left kidney
+    code: left_kidney
+    next: t_R93_422
+  - text: unspecified kidney
+    code: unspecified_kidney
+    next: t_R93_429
+- id: q_R93_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: radiologic findings on diagnostic imaging of renal pelvis, ureter, or bladder
+    code: radiologic_findings_on_diagnos
+    next: t_R93_41
+  - text: radiologic findings on diagnostic imaging of kidney
+    code: radiologic_findings_on_diagnos_2
+    next: q_R93_42
+  - text: radiologic findings on diagnostic imaging of other urinary organs
+    code: radiologic_findings_on_diagnos_3
+    next: t_R93_49
+- id: q_R93_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right testicle
+    code: right_testicle
+    next: t_R93_811
+  - text: left testicle
+    code: left_testicle
+    next: t_R93_812
+  - text: testicles, bilateral
+    code: testicles_bilateral
+    next: t_R93_813
+  - text: unspecified testicle
+    code: unspecified_testicle
+    next: t_R93_819
+- id: q_R93_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: radiologic findings on diagnostic imaging of testis
+    code: radiologic_findings_on_diagnos
+    next: q_R93_81
+  - text: Abnormal findings on diagnostic imaging of other specified body structures
+    code: abnormal_findings_on_diagnosti
+    next: t_R93_89
+- id: t_R93_0
+  type: terminal
+  code: R93.0
+  description: Abnormal findings on diagnostic imaging of skull and head, not elsewhere classified
+- id: t_R93_1
+  type: terminal
+  code: R93.1
+  description: Abnormal findings on diagnostic imaging of heart and coronary circulation
+- id: t_R93_2
+  type: terminal
+  code: R93.2
+  description: Abnormal findings on diagnostic imaging of liver and biliary tract
+- id: t_R93_3
+  type: terminal
+  code: R93.3
+  description: Abnormal findings on diagnostic imaging of other parts of digestive tract
+- id: t_R93_41
+  type: terminal
+  code: R93.41
+  description: Abnormal radiologic findings on diagnostic imaging of renal pelvis, ureter, or bladder
+- id: t_R93_421
+  type: terminal
+  code: R93.421
+  description: Abnormal radiologic findings on diagnostic imaging of right kidney
+- id: t_R93_422
+  type: terminal
+  code: R93.422
+  description: Abnormal radiologic findings on diagnostic imaging of left kidney
+- id: t_R93_429
+  type: terminal
+  code: R93.429
+  description: Abnormal radiologic findings on diagnostic imaging of unspecified kidney
+- id: t_R93_49
+  type: terminal
+  code: R93.49
+  description: Abnormal radiologic findings on diagnostic imaging of other urinary organs
+- id: t_R93_5
+  type: terminal
+  code: R93.5
+  description: Abnormal findings on diagnostic imaging of other abdominal regions, including retroperitoneum
+- id: t_R93_6
+  type: terminal
+  code: R93.6
+  description: Abnormal findings on diagnostic imaging of limbs
+- id: t_R93_7
+  type: terminal
+  code: R93.7
+  description: Abnormal findings on diagnostic imaging of other parts of musculoskeletal system
+- id: t_R93_811
+  type: terminal
+  code: R93.811
+  description: Abnormal radiologic findings on diagnostic imaging of right testicle
+- id: t_R93_812
+  type: terminal
+  code: R93.812
+  description: Abnormal radiologic findings on diagnostic imaging of left testicle
+- id: t_R93_813
+  type: terminal
+  code: R93.813
+  description: Abnormal radiologic findings on diagnostic imaging of testicles, bilateral
+- id: t_R93_819
+  type: terminal
+  code: R93.819
+  description: Abnormal radiologic findings on diagnostic imaging of unspecified testicle
+- id: t_R93_89
+  type: terminal
+  code: R93.89
+  description: Abnormal findings on diagnostic imaging of other specified body structures
+- id: t_R93_9
+  type: terminal
+  code: R93.9
+  description: Diagnostic imaging inconclusive due to excess body fat of patient

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C75
+  title: Malignant neoplasm of other endocrine glands and related structures
+  description: Guided coding for malignant neoplasm of other endocrine glands and related structures
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C75
+nodes:
+- id: q_C75
+  type: question
+  question: 'Select the specific type of malignant neoplasm of other endocrine glands and related structures:'
+  answers:
+  - text: parathyroid gland
+    code: parathyroid_gland
+    next: t_C75_0
+  - text: pituitary gland
+    code: pituitary_gland
+    next: t_C75_1
+  - text: craniopharyngeal duct
+    code: craniopharyngeal_duct
+    next: t_C75_2
+  - text: pineal gland
+    code: pineal_gland
+    next: t_C75_3
+  - text: carotid body
+    code: carotid_body
+    next: t_C75_4
+  - text: aortic body and other paraganglia
+    code: aortic_body_and_other_paragang
+    next: t_C75_5
+  - text: with pluriglandular involvement, unspecified
+    code: with_pluriglandular_involvemen
+    next: t_C75_8
+  - text: endocrine gland, unspecified
+    code: endocrine_gland_unspecified
+    next: t_C75_9
+- id: t_C75_0
+  type: terminal
+  code: C75.0
+  description: Malignant neoplasm of parathyroid gland
+- id: t_C75_1
+  type: terminal
+  code: C75.1
+  description: Malignant neoplasm of pituitary gland
+- id: t_C75_2
+  type: terminal
+  code: C75.2
+  description: Malignant neoplasm of craniopharyngeal duct
+- id: t_C75_3
+  type: terminal
+  code: C75.3
+  description: Malignant neoplasm of pineal gland
+- id: t_C75_4
+  type: terminal
+  code: C75.4
+  description: Malignant neoplasm of carotid body
+- id: t_C75_5
+  type: terminal
+  code: C75.5
+  description: Malignant neoplasm of aortic body and other paraganglia
+- id: t_C75_8
+  type: terminal
+  code: C75.8
+  description: Malignant neoplasm with pluriglandular involvement, unspecified
+- id: t_C75_9
+  type: terminal
+  code: C75.9
+  description: Malignant neoplasm of endocrine gland, unspecified

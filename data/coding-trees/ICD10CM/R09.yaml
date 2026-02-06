@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R09
+  title: Other symptoms and signs involving the circulatory and respiratory system
+  description: Guided coding for other symptoms and signs involving the circulatory and respiratory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R09
+nodes:
+- id: q_R09
+  type: question
+  question: 'Select the specific type of other symptoms and signs involving the circulatory and respiratory system:'
+  answers:
+  - text: Asphyxia and hypoxemia
+    code: asphyxia_and_hypoxemia
+    next: q_R09_0
+  - text: Pleurisy
+    code: pleurisy
+    next: t_R09_1
+  - text: Respiratory arrest
+    code: respiratory_arrest
+    next: t_R09_2
+  - text: Abnormal sputum
+    code: abnormal_sputum
+    next: t_R09_3
+  - text: specified symptoms and signs involving the circulatory and respiratory systems
+    code: specified_symptoms_and_signs_i
+    next: q_R09_8
+  - text: Foreign body sensation of the circulatory and respiratory system
+    code: foreign_body_sensation_of_the_
+    next: q_R09_A
+- id: q_R09_0
+  type: question
+  question: 'Select the specific type of asphyxia and hypoxemia:'
+  answers:
+  - text: Asphyxia
+    code: asphyxia
+    next: t_R09_01
+  - text: Hypoxemia
+    code: hypoxemia
+    next: t_R09_02
+- id: q_R09_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nasal congestion
+    code: nasal_congestion
+    next: t_R09_81
+  - text: Postnasal drip
+    code: postnasal_drip
+    next: t_R09_82
+  - text: Other specified symptoms and signs involving the circulatory and respiratory systems
+    code: other_specified_symptoms_and_s
+    next: t_R09_89
+- id: q_R09_A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: sensation, unspecified
+    code: sensation_unspecified
+    next: t_R09_A0
+  - text: sensation, nose
+    code: sensation_nose
+    next: t_R09_A1
+  - text: sensation, throat
+    code: sensation_throat
+    next: t_R09_A2
+  - text: sensation, other site
+    code: sensation_other_site
+    next: t_R09_A9
+- id: t_R09_01
+  type: terminal
+  code: R09.01
+  description: Asphyxia
+- id: t_R09_02
+  type: terminal
+  code: R09.02
+  description: Hypoxemia
+- id: t_R09_1
+  type: terminal
+  code: R09.1
+  description: Pleurisy
+- id: t_R09_2
+  type: terminal
+  code: R09.2
+  description: Respiratory arrest
+- id: t_R09_3
+  type: terminal
+  code: R09.3
+  description: Abnormal sputum
+- id: t_R09_81
+  type: terminal
+  code: R09.81
+  description: Nasal congestion
+- id: t_R09_82
+  type: terminal
+  code: R09.82
+  description: Postnasal drip
+- id: t_R09_89
+  type: terminal
+  code: R09.89
+  description: Other specified symptoms and signs involving the circulatory and respiratory systems
+- id: t_R09_A0
+  type: terminal
+  code: R09.A0
+  description: Foreign body sensation, unspecified
+- id: t_R09_A1
+  type: terminal
+  code: R09.A1
+  description: Foreign body sensation, nose
+- id: t_R09_A2
+  type: terminal
+  code: R09.A2
+  description: Foreign body sensation, throat
+- id: t_R09_A9
+  type: terminal
+  code: R09.A9
+  description: Foreign body sensation, other site

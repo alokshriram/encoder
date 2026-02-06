@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A51
+  title: Early syphilis
+  description: Guided coding for early syphilis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A51
+nodes:
+- id: q_A51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary genital syphilis
+    code: primary_genital_syphilis
+    next: t_A51_0
+  - text: Primary anal syphilis
+    code: primary_anal_syphilis
+    next: t_A51_1
+  - text: Primary syphilis of other sites
+    code: primary_syphilis_of_other_site
+    next: t_A51_2
+  - text: Secondary syphilis of skin and mucous membranes
+    code: secondary_syphilis_of_skin_and
+    next: q_A51_3
+  - text: Other secondary syphilis
+    code: other_secondary_syphilis
+    next: q_A51_4
+  - text: latent
+    code: latent
+    next: t_A51_5
+  - text: unspecified
+    code: unspecified
+    next: t_A51_9
+- id: q_A51_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Condyloma latum
+    code: condyloma_latum
+    next: t_A51_31
+  - text: Syphilitic alopecia
+    code: syphilitic_alopecia
+    next: t_A51_32
+  - text: Other secondary syphilis of skin
+    code: other_secondary_syphilis_of_sk
+    next: t_A51_39
+- id: q_A51_4
+  type: question
+  question: 'Select the specific type of other secondary syphilis:'
+  answers:
+  - text: Secondary syphilitic meningitis
+    code: secondary_syphilitic_meningiti
+    next: t_A51_41
+  - text: Secondary syphilitic female pelvic disease
+    code: secondary_syphilitic_female_pe
+    next: t_A51_42
+  - text: Secondary syphilitic oculopathy
+    code: secondary_syphilitic_oculopath
+    next: t_A51_43
+  - text: Secondary syphilitic nephritis
+    code: secondary_syphilitic_nephritis
+    next: t_A51_44
+  - text: Secondary syphilitic hepatitis
+    code: secondary_syphilitic_hepatitis
+    next: t_A51_45
+  - text: Secondary syphilitic osteopathy
+    code: secondary_syphilitic_osteopath
+    next: t_A51_46
+  - text: syphilitic conditions
+    code: syphilitic_conditions
+    next: t_A51_49
+- id: t_A51_0
+  type: terminal
+  code: A51.0
+  description: Primary genital syphilis
+- id: t_A51_1
+  type: terminal
+  code: A51.1
+  description: Primary anal syphilis
+- id: t_A51_2
+  type: terminal
+  code: A51.2
+  description: Primary syphilis of other sites
+- id: t_A51_31
+  type: terminal
+  code: A51.31
+  description: Condyloma latum
+- id: t_A51_32
+  type: terminal
+  code: A51.32
+  description: Syphilitic alopecia
+- id: t_A51_39
+  type: terminal
+  code: A51.39
+  description: Other secondary syphilis of skin
+- id: t_A51_41
+  type: terminal
+  code: A51.41
+  description: Secondary syphilitic meningitis
+- id: t_A51_42
+  type: terminal
+  code: A51.42
+  description: Secondary syphilitic female pelvic disease
+- id: t_A51_43
+  type: terminal
+  code: A51.43
+  description: Secondary syphilitic oculopathy
+- id: t_A51_44
+  type: terminal
+  code: A51.44
+  description: Secondary syphilitic nephritis
+- id: t_A51_45
+  type: terminal
+  code: A51.45
+  description: Secondary syphilitic hepatitis
+- id: t_A51_46
+  type: terminal
+  code: A51.46
+  description: Secondary syphilitic osteopathy
+- id: t_A51_49
+  type: terminal
+  code: A51.49
+  description: Other secondary syphilitic conditions
+- id: t_A51_5
+  type: terminal
+  code: A51.5
+  description: Early syphilis, latent
+- id: t_A51_9
+  type: terminal
+  code: A51.9
+  description: Early syphilis, unspecified

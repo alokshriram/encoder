@@ -1,0 +1,316 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X08
+  title: Exposure to other specified smoke, fire and flames
+  description: Guided coding for exposure to other specified smoke, fire and flames
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X08
+nodes:
+- id: q_X08
+  type: question
+  question: 'Select the specific type of exposure to other specified smoke, fire and flames:'
+  answers:
+  - text: bed fire
+    code: bed_fire
+    next: q_X08_0
+  - text: sofa fire
+    code: sofa_fire
+    next: q_X08_1
+  - text: furniture fire
+    code: furniture_fire
+    next: q_X08_2
+  - text: Exposure to other specified smoke, fire and flames
+    code: exposure_to_other_specified_sm
+    next: q_X08_8
+- id: q_X08_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_00XD
+  - text: sequela
+    code: sequela
+    next: t_X08_00XS
+- id: q_X08_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_01XD
+  - text: sequela
+    code: sequela
+    next: t_X08_01XS
+- id: q_X08_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_09XD
+  - text: sequela
+    code: sequela
+    next: t_X08_09XS
+- id: q_X08_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to unspecified burning material
+    code: due_to_unspecified_burning_mat
+    next: q_X08_00
+  - text: due to burning cigarette
+    code: due_to_burning_cigarette
+    next: q_X08_01
+  - text: due to other burning material
+    code: due_to_other_burning_material
+    next: q_X08_09
+- id: q_X08_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_10XD
+  - text: sequela
+    code: sequela
+    next: t_X08_10XS
+- id: q_X08_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_11XD
+  - text: sequela
+    code: sequela
+    next: t_X08_11XS
+- id: q_X08_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_19XD
+  - text: sequela
+    code: sequela
+    next: t_X08_19XS
+- id: q_X08_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to unspecified burning material
+    code: due_to_unspecified_burning_mat
+    next: q_X08_10
+  - text: due to burning cigarette
+    code: due_to_burning_cigarette
+    next: q_X08_11
+  - text: due to other burning material
+    code: due_to_other_burning_material
+    next: q_X08_19
+- id: q_X08_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_20XD
+  - text: sequela
+    code: sequela
+    next: t_X08_20XS
+- id: q_X08_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_21XD
+  - text: sequela
+    code: sequela
+    next: t_X08_21XS
+- id: q_X08_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_29XD
+  - text: sequela
+    code: sequela
+    next: t_X08_29XS
+- id: q_X08_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to unspecified burning material
+    code: due_to_unspecified_burning_mat
+    next: q_X08_20
+  - text: due to burning cigarette
+    code: due_to_burning_cigarette
+    next: q_X08_21
+  - text: due to other burning material
+    code: due_to_other_burning_material
+    next: q_X08_29
+- id: q_X08_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X08_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X08_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X08_8XXS
+- id: t_X08_00XA
+  type: terminal
+  code: X08.00XA
+  description: Exposure to bed fire due to unspecified burning material, initial encounter
+- id: t_X08_00XD
+  type: terminal
+  code: X08.00XD
+  description: Exposure to bed fire due to unspecified burning material, subsequent encounter
+- id: t_X08_00XS
+  type: terminal
+  code: X08.00XS
+  description: Exposure to bed fire due to unspecified burning material, sequela
+- id: t_X08_01XA
+  type: terminal
+  code: X08.01XA
+  description: Exposure to bed fire due to burning cigarette, initial encounter
+- id: t_X08_01XD
+  type: terminal
+  code: X08.01XD
+  description: Exposure to bed fire due to burning cigarette, subsequent encounter
+- id: t_X08_01XS
+  type: terminal
+  code: X08.01XS
+  description: Exposure to bed fire due to burning cigarette, sequela
+- id: t_X08_09XA
+  type: terminal
+  code: X08.09XA
+  description: Exposure to bed fire due to other burning material, initial encounter
+- id: t_X08_09XD
+  type: terminal
+  code: X08.09XD
+  description: Exposure to bed fire due to other burning material, subsequent encounter
+- id: t_X08_09XS
+  type: terminal
+  code: X08.09XS
+  description: Exposure to bed fire due to other burning material, sequela
+- id: t_X08_10XA
+  type: terminal
+  code: X08.10XA
+  description: Exposure to sofa fire due to unspecified burning material, initial encounter
+- id: t_X08_10XD
+  type: terminal
+  code: X08.10XD
+  description: Exposure to sofa fire due to unspecified burning material, subsequent encounter
+- id: t_X08_10XS
+  type: terminal
+  code: X08.10XS
+  description: Exposure to sofa fire due to unspecified burning material, sequela
+- id: t_X08_11XA
+  type: terminal
+  code: X08.11XA
+  description: Exposure to sofa fire due to burning cigarette, initial encounter
+- id: t_X08_11XD
+  type: terminal
+  code: X08.11XD
+  description: Exposure to sofa fire due to burning cigarette, subsequent encounter
+- id: t_X08_11XS
+  type: terminal
+  code: X08.11XS
+  description: Exposure to sofa fire due to burning cigarette, sequela
+- id: t_X08_19XA
+  type: terminal
+  code: X08.19XA
+  description: Exposure to sofa fire due to other burning material, initial encounter
+- id: t_X08_19XD
+  type: terminal
+  code: X08.19XD
+  description: Exposure to sofa fire due to other burning material, subsequent encounter
+- id: t_X08_19XS
+  type: terminal
+  code: X08.19XS
+  description: Exposure to sofa fire due to other burning material, sequela
+- id: t_X08_20XA
+  type: terminal
+  code: X08.20XA
+  description: Exposure to other furniture fire due to unspecified burning material, initial encounter
+- id: t_X08_20XD
+  type: terminal
+  code: X08.20XD
+  description: Exposure to other furniture fire due to unspecified burning material, subsequent encounter
+- id: t_X08_20XS
+  type: terminal
+  code: X08.20XS
+  description: Exposure to other furniture fire due to unspecified burning material, sequela
+- id: t_X08_21XA
+  type: terminal
+  code: X08.21XA
+  description: Exposure to other furniture fire due to burning cigarette, initial encounter
+- id: t_X08_21XD
+  type: terminal
+  code: X08.21XD
+  description: Exposure to other furniture fire due to burning cigarette, subsequent encounter
+- id: t_X08_21XS
+  type: terminal
+  code: X08.21XS
+  description: Exposure to other furniture fire due to burning cigarette, sequela
+- id: t_X08_29XA
+  type: terminal
+  code: X08.29XA
+  description: Exposure to other furniture fire due to other burning material, initial encounter
+- id: t_X08_29XD
+  type: terminal
+  code: X08.29XD
+  description: Exposure to other furniture fire due to other burning material, subsequent encounter
+- id: t_X08_29XS
+  type: terminal
+  code: X08.29XS
+  description: Exposure to other furniture fire due to other burning material, sequela
+- id: t_X08_8XXA
+  type: terminal
+  code: X08.8XXA
+  description: Exposure to other specified smoke, fire and flames, initial encounter
+- id: t_X08_8XXD
+  type: terminal
+  code: X08.8XXD
+  description: Exposure to other specified smoke, fire and flames, subsequent encounter
+- id: t_X08_8XXS
+  type: terminal
+  code: X08.8XXS
+  description: Exposure to other specified smoke, fire and flames, sequela

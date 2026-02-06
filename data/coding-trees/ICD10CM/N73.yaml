@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N73
+  title: Other female pelvic inflammatory diseases
+  description: Guided coding for other female pelvic inflammatory diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N73
+nodes:
+- id: q_N73
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute parametritis and pelvic cellulitis
+    code: acute_parametritis_and_pelvic_
+    next: t_N73_0
+  - text: Chronic parametritis and pelvic cellulitis
+    code: chronic_parametritis_and_pelvi
+    next: t_N73_1
+  - text: Unspecified parametritis and pelvic cellulitis
+    code: unspecified_parametritis_and_p
+    next: t_N73_2
+  - text: Female acute pelvic peritonitis
+    code: female_acute_pelvic_peritoniti
+    next: t_N73_3
+  - text: Female chronic pelvic peritonitis
+    code: female_chronic_pelvic_peritoni
+    next: t_N73_4
+  - text: Female pelvic peritonitis, unspecified
+    code: female_pelvic_peritonitis_unsp
+    next: t_N73_5
+  - text: Female pelvic peritoneal adhesions (postinfective)
+    code: female_pelvic_peritoneal_adhes
+    next: t_N73_6
+  - text: specified female pelvic inflammatory diseases
+    code: specified_female_pelvic_inflam
+    next: t_N73_8
+  - text: Female pelvic inflammatory disease, unspecified
+    code: female_pelvic_inflammatory_dis
+    next: t_N73_9
+- id: t_N73_0
+  type: terminal
+  code: N73.0
+  description: Acute parametritis and pelvic cellulitis
+- id: t_N73_1
+  type: terminal
+  code: N73.1
+  description: Chronic parametritis and pelvic cellulitis
+- id: t_N73_2
+  type: terminal
+  code: N73.2
+  description: Unspecified parametritis and pelvic cellulitis
+- id: t_N73_3
+  type: terminal
+  code: N73.3
+  description: Female acute pelvic peritonitis
+- id: t_N73_4
+  type: terminal
+  code: N73.4
+  description: Female chronic pelvic peritonitis
+- id: t_N73_5
+  type: terminal
+  code: N73.5
+  description: Female pelvic peritonitis, unspecified
+- id: t_N73_6
+  type: terminal
+  code: N73.6
+  description: Female pelvic peritoneal adhesions (postinfective)
+- id: t_N73_8
+  type: terminal
+  code: N73.8
+  description: Other specified female pelvic inflammatory diseases
+- id: t_N73_9
+  type: terminal
+  code: N73.9
+  description: Female pelvic inflammatory disease, unspecified

@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C7A
+  title: Malignant neuroendocrine tumors
+  description: Guided coding for malignant neuroendocrine tumors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C7A
+nodes:
+- id: q_C7A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carcinoid tumors
+    code: carcinoid_tumors
+    next: q_C7A_0
+  - text: poorly differentiated neuroendocrine tumors
+    code: poorly_differentiated_neuroend
+    next: t_C7A_1
+  - text: Other malignant neuroendocrine tumors
+    code: other_malignant_neuroendocrine
+    next: t_C7A_8
+- id: q_C7A_01
+  type: question
+  question: 'Select the specific type of malignant carcinoid tumors of the small intestine:'
+  answers:
+  - text: tumor of the duodenum
+    code: tumor_of_the_duodenum
+    next: t_C7A_010
+  - text: tumor of the jejunum
+    code: tumor_of_the_jejunum
+    next: t_C7A_011
+  - text: tumor of the ileum
+    code: tumor_of_the_ileum
+    next: t_C7A_012
+  - text: tumor of the small intestine, unspecified portion
+    code: tumor_of_the_small_intestine_u
+    next: t_C7A_019
+- id: q_C7A_02
+  type: question
+  question: 'Select the specific type of malignant carcinoid tumors of the appendix, large intestine, and rectum:'
+  answers:
+  - text: tumor of the appendix
+    code: tumor_of_the_appendix
+    next: t_C7A_020
+  - text: tumor of the cecum
+    code: tumor_of_the_cecum
+    next: t_C7A_021
+  - text: tumor of the ascending colon
+    code: tumor_of_the_ascending_colon
+    next: t_C7A_022
+  - text: tumor of the transverse colon
+    code: tumor_of_the_transverse_colon
+    next: t_C7A_023
+  - text: tumor of the descending colon
+    code: tumor_of_the_descending_colon
+    next: t_C7A_024
+  - text: tumor of the sigmoid colon
+    code: tumor_of_the_sigmoid_colon
+    next: t_C7A_025
+  - text: tumor of the rectum
+    code: tumor_of_the_rectum
+    next: t_C7A_026
+  - text: tumor of the large intestine, unspecified portion
+    code: tumor_of_the_large_intestine_u
+    next: t_C7A_029
+- id: q_C7A_09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: tumor of the bronchus and lung
+    code: tumor_of_the_bronchus_and_lung
+    next: t_C7A_090
+  - text: tumor of the thymus
+    code: tumor_of_the_thymus
+    next: t_C7A_091
+  - text: tumor of the stomach
+    code: tumor_of_the_stomach
+    next: t_C7A_092
+  - text: tumor of the kidney
+    code: tumor_of_the_kidney
+    next: t_C7A_093
+  - text: tumor of the foregut, unspecified
+    code: tumor_of_the_foregut_unspecifi
+    next: t_C7A_094
+  - text: tumor of the midgut, unspecified
+    code: tumor_of_the_midgut_unspecifie
+    next: t_C7A_095
+  - text: tumor of the hindgut, unspecified
+    code: tumor_of_the_hindgut_unspecifi
+    next: t_C7A_096
+  - text: Malignant carcinoid tumors of other sites
+    code: malignant_carcinoid_tumors_of_
+    next: t_C7A_098
+- id: q_C7A_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: tumor of unspecified site
+    code: tumor_of_unspecified_site
+    next: t_C7A_00
+  - text: of the small intestine
+    code: of_the_small_intestine
+    next: q_C7A_01
+  - text: of the appendix, large intestine, and rectum
+    code: of_the_appendix_large_intestin
+    next: q_C7A_02
+  - text: of other sites
+    code: of_other_sites
+    next: q_C7A_09
+- id: t_C7A_00
+  type: terminal
+  code: C7A.00
+  description: Malignant carcinoid tumor of unspecified site
+- id: t_C7A_010
+  type: terminal
+  code: C7A.010
+  description: Malignant carcinoid tumor of the duodenum
+- id: t_C7A_011
+  type: terminal
+  code: C7A.011
+  description: Malignant carcinoid tumor of the jejunum
+- id: t_C7A_012
+  type: terminal
+  code: C7A.012
+  description: Malignant carcinoid tumor of the ileum
+- id: t_C7A_019
+  type: terminal
+  code: C7A.019
+  description: Malignant carcinoid tumor of the small intestine, unspecified portion
+- id: t_C7A_020
+  type: terminal
+  code: C7A.020
+  description: Malignant carcinoid tumor of the appendix
+- id: t_C7A_021
+  type: terminal
+  code: C7A.021
+  description: Malignant carcinoid tumor of the cecum
+- id: t_C7A_022
+  type: terminal
+  code: C7A.022
+  description: Malignant carcinoid tumor of the ascending colon
+- id: t_C7A_023
+  type: terminal
+  code: C7A.023
+  description: Malignant carcinoid tumor of the transverse colon
+- id: t_C7A_024
+  type: terminal
+  code: C7A.024
+  description: Malignant carcinoid tumor of the descending colon
+- id: t_C7A_025
+  type: terminal
+  code: C7A.025
+  description: Malignant carcinoid tumor of the sigmoid colon
+- id: t_C7A_026
+  type: terminal
+  code: C7A.026
+  description: Malignant carcinoid tumor of the rectum
+- id: t_C7A_029
+  type: terminal
+  code: C7A.029
+  description: Malignant carcinoid tumor of the large intestine, unspecified portion
+- id: t_C7A_090
+  type: terminal
+  code: C7A.090
+  description: Malignant carcinoid tumor of the bronchus and lung
+- id: t_C7A_091
+  type: terminal
+  code: C7A.091
+  description: Malignant carcinoid tumor of the thymus
+- id: t_C7A_092
+  type: terminal
+  code: C7A.092
+  description: Malignant carcinoid tumor of the stomach
+- id: t_C7A_093
+  type: terminal
+  code: C7A.093
+  description: Malignant carcinoid tumor of the kidney
+- id: t_C7A_094
+  type: terminal
+  code: C7A.094
+  description: Malignant carcinoid tumor of the foregut, unspecified
+- id: t_C7A_095
+  type: terminal
+  code: C7A.095
+  description: Malignant carcinoid tumor of the midgut, unspecified
+- id: t_C7A_096
+  type: terminal
+  code: C7A.096
+  description: Malignant carcinoid tumor of the hindgut, unspecified
+- id: t_C7A_098
+  type: terminal
+  code: C7A.098
+  description: Malignant carcinoid tumors of other sites
+- id: t_C7A_1
+  type: terminal
+  code: C7A.1
+  description: Malignant poorly differentiated neuroendocrine tumors
+- id: t_C7A_8
+  type: terminal
+  code: C7A.8
+  description: Other malignant neuroendocrine tumors

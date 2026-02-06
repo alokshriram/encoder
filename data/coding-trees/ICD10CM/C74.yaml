@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C74
+  title: Malignant neoplasm of adrenal gland
+  description: Guided coding for malignant neoplasm of adrenal gland
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C74
+nodes:
+- id: q_C74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cortex of adrenal gland
+    code: cortex_of_adrenal_gland
+    next: q_C74_0
+  - text: medulla of adrenal gland
+    code: medulla_of_adrenal_gland
+    next: q_C74_1
+  - text: unspecified part of adrenal gland
+    code: unspecified_part_of_adrenal_gl
+    next: q_C74_9
+- id: q_C74_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified adrenal gland
+    code: unspecified_adrenal_gland
+    next: t_C74_00
+  - text: right adrenal gland
+    code: right_adrenal_gland
+    next: t_C74_01
+  - text: left adrenal gland
+    code: left_adrenal_gland
+    next: t_C74_02
+- id: q_C74_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified adrenal gland
+    code: unspecified_adrenal_gland
+    next: t_C74_10
+  - text: right adrenal gland
+    code: right_adrenal_gland
+    next: t_C74_11
+  - text: left adrenal gland
+    code: left_adrenal_gland
+    next: t_C74_12
+- id: q_C74_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified adrenal gland
+    code: unspecified_adrenal_gland
+    next: t_C74_90
+  - text: right adrenal gland
+    code: right_adrenal_gland
+    next: t_C74_91
+  - text: left adrenal gland
+    code: left_adrenal_gland
+    next: t_C74_92
+- id: t_C74_00
+  type: terminal
+  code: C74.00
+  description: Malignant neoplasm of cortex of unspecified adrenal gland
+- id: t_C74_01
+  type: terminal
+  code: C74.01
+  description: Malignant neoplasm of cortex of right adrenal gland
+- id: t_C74_02
+  type: terminal
+  code: C74.02
+  description: Malignant neoplasm of cortex of left adrenal gland
+- id: t_C74_10
+  type: terminal
+  code: C74.10
+  description: Malignant neoplasm of medulla of unspecified adrenal gland
+- id: t_C74_11
+  type: terminal
+  code: C74.11
+  description: Malignant neoplasm of medulla of right adrenal gland
+- id: t_C74_12
+  type: terminal
+  code: C74.12
+  description: Malignant neoplasm of medulla of left adrenal gland
+- id: t_C74_90
+  type: terminal
+  code: C74.90
+  description: Malignant neoplasm of unspecified part of unspecified adrenal gland
+- id: t_C74_91
+  type: terminal
+  code: C74.91
+  description: Malignant neoplasm of unspecified part of right adrenal gland
+- id: t_C74_92
+  type: terminal
+  code: C74.92
+  description: Malignant neoplasm of unspecified part of left adrenal gland

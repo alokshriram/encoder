@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z14
+  title: Genetic carrier
+  description: Guided coding for genetic carrier
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z14
+nodes:
+- id: q_Z14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hemophilia A carrier
+    code: hemophilia_a_carrier
+    next: q_Z14_0
+  - text: Cystic fibrosis carrier
+    code: cystic_fibrosis_carrier
+    next: t_Z14_1
+  - text: of other disease
+    code: of_other_disease
+    next: t_Z14_8
+- id: q_Z14_0
+  type: question
+  question: 'Select the specific type of hemophilia a carrier:'
+  answers:
+  - text: Asymptomatic hemophilia A carrier
+    code: asymptomatic_hemophilia_a_carr
+    next: t_Z14_01
+  - text: Symptomatic hemophilia A carrier
+    code: symptomatic_hemophilia_a_carri
+    next: t_Z14_02
+- id: t_Z14_01
+  type: terminal
+  code: Z14.01
+  description: Asymptomatic hemophilia A carrier
+- id: t_Z14_02
+  type: terminal
+  code: Z14.02
+  description: Symptomatic hemophilia A carrier
+- id: t_Z14_1
+  type: terminal
+  code: Z14.1
+  description: Cystic fibrosis carrier
+- id: t_Z14_8
+  type: terminal
+  code: Z14.8
+  description: Genetic carrier of other disease

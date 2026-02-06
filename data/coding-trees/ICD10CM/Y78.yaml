@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y78
+  title: Radiological devices associated with adverse incidents
+  description: Guided coding for radiological devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y78
+nodes:
+- id: q_Y78
+  type: question
+  question: 'Select the specific type of radiological devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring radiological devices associated with adverse incidents
+    code: diagnostic_and_monitoring_radi
+    next: t_Y78_0
+  - text: Therapeutic (nonsurgical) and rehabilitative radiological devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y78_1
+  - text: Prosthetic and other implants, materials and accessory radiological devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y78_2
+  - text: Surgical instruments, materials and radiological devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y78_3
+  - text: Miscellaneous radiological devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_radiological_dev
+    next: t_Y78_8
+- id: t_Y78_0
+  type: terminal
+  code: Y78.0
+  description: Diagnostic and monitoring radiological devices associated with adverse incidents
+- id: t_Y78_1
+  type: terminal
+  code: Y78.1
+  description: Therapeutic (nonsurgical) and rehabilitative radiological devices associated with adverse incidents
+- id: t_Y78_2
+  type: terminal
+  code: Y78.2
+  description: Prosthetic and other implants, materials and accessory radiological devices associated with adverse incidents
+- id: t_Y78_3
+  type: terminal
+  code: Y78.3
+  description: Surgical instruments, materials and radiological devices (including sutures) associated with adverse incidents
+- id: t_Y78_8
+  type: terminal
+  code: Y78.8
+  description: Miscellaneous radiological devices associated with adverse incidents, not elsewhere classified

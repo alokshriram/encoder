@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P83
+  title: Other conditions of integument specific to newborn
+  description: Guided coding for other conditions of integument specific to newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P83
+nodes:
+- id: q_P83
+  type: question
+  question: 'Select the specific type of other conditions of integument specific to newborn:'
+  answers:
+  - text: Sclerema neonatorum
+    code: sclerema_neonatorum
+    next: t_P83_0
+  - text: Neonatal erythema toxicum
+    code: neonatal_erythema_toxicum
+    next: t_P83_1
+  - text: Hydrops fetalis not due to hemolytic disease
+    code: hydrops_fetalis_not_due_to_hem
+    next: t_P83_2
+  - text: and unspecified edema specific to newborn
+    code: and_unspecified_edema_specific
+    next: q_P83_3
+  - text: Breast engorgement of newborn
+    code: breast_engorgement_of_newborn
+    next: t_P83_4
+  - text: Congenital hydrocele
+    code: congenital_hydrocele
+    next: t_P83_5
+  - text: Umbilical polyp of newborn
+    code: umbilical_polyp_of_newborn
+    next: t_P83_6
+  - text: specified conditions of integument specific to newborn
+    code: specified_conditions_of_integu
+    next: q_P83_8
+  - text: Condition of the integument specific to newborn, unspecified
+    code: condition_of_the_integument_sp
+    next: t_P83_9
+- id: q_P83_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified edema specific to newborn
+    code: unspecified_edema_specific_to_
+    next: t_P83_30
+  - text: edema specific to newborn
+    code: edema_specific_to_newborn
+    next: t_P83_39
+- id: q_P83_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Umbilical granuloma
+    code: umbilical_granuloma
+    next: t_P83_81
+  - text: Other specified conditions of integument specific to newborn
+    code: other_specified_conditions_of_
+    next: t_P83_88
+- id: t_P83_0
+  type: terminal
+  code: P83.0
+  description: Sclerema neonatorum
+- id: t_P83_1
+  type: terminal
+  code: P83.1
+  description: Neonatal erythema toxicum
+- id: t_P83_2
+  type: terminal
+  code: P83.2
+  description: Hydrops fetalis not due to hemolytic disease
+- id: t_P83_30
+  type: terminal
+  code: P83.30
+  description: Unspecified edema specific to newborn
+- id: t_P83_39
+  type: terminal
+  code: P83.39
+  description: Other edema specific to newborn
+- id: t_P83_4
+  type: terminal
+  code: P83.4
+  description: Breast engorgement of newborn
+- id: t_P83_5
+  type: terminal
+  code: P83.5
+  description: Congenital hydrocele
+- id: t_P83_6
+  type: terminal
+  code: P83.6
+  description: Umbilical polyp of newborn
+- id: t_P83_81
+  type: terminal
+  code: P83.81
+  description: Umbilical granuloma
+- id: t_P83_88
+  type: terminal
+  code: P83.88
+  description: Other specified conditions of integument specific to newborn
+- id: t_P83_9
+  type: terminal
+  code: P83.9
+  description: Condition of the integument specific to newborn, unspecified

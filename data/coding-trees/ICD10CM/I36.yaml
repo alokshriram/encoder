@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I36
+  title: Nonrheumatic tricuspid valve disorders
+  description: Guided coding for nonrheumatic tricuspid valve disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I36
+nodes:
+- id: q_I36
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: (valve) stenosis
+    code: valve_stenosis
+    next: t_I36_0
+  - text: (valve) insufficiency
+    code: valve_insufficiency
+    next: t_I36_1
+  - text: (valve) stenosis with insufficiency
+    code: valve_stenosis_with_insufficie
+    next: t_I36_2
+  - text: Other nonrheumatic tricuspid valve disorders
+    code: other_nonrheumatic_tricuspid_v
+    next: t_I36_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_I36_9
+- id: t_I36_0
+  type: terminal
+  code: I36.0
+  description: Nonrheumatic tricuspid (valve) stenosis
+- id: t_I36_1
+  type: terminal
+  code: I36.1
+  description: Nonrheumatic tricuspid (valve) insufficiency
+- id: t_I36_2
+  type: terminal
+  code: I36.2
+  description: Nonrheumatic tricuspid (valve) stenosis with insufficiency
+- id: t_I36_8
+  type: terminal
+  code: I36.8
+  description: Other nonrheumatic tricuspid valve disorders
+- id: t_I36_9
+  type: terminal
+  code: I36.9
+  description: Nonrheumatic tricuspid valve disorder, unspecified

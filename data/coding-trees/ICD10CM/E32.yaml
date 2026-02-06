@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E32
+  title: Diseases of thymus
+  description: Guided coding for diseases of thymus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E32
+nodes:
+- id: q_E32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Persistent hyperplasia of thymus
+    code: persistent_hyperplasia_of_thym
+    next: t_E32_0
+  - text: Abscess of thymus
+    code: abscess_of_thymus
+    next: t_E32_1
+  - text: Other diseases of thymus
+    code: other_diseases_of_thymus
+    next: t_E32_8
+  - text: Disease of thymus, unspecified
+    code: disease_of_thymus_unspecified
+    next: t_E32_9
+- id: t_E32_0
+  type: terminal
+  code: E32.0
+  description: Persistent hyperplasia of thymus
+- id: t_E32_1
+  type: terminal
+  code: E32.1
+  description: Abscess of thymus
+- id: t_E32_8
+  type: terminal
+  code: E32.8
+  description: Other diseases of thymus
+- id: t_E32_9
+  type: terminal
+  code: E32.9
+  description: Disease of thymus, unspecified

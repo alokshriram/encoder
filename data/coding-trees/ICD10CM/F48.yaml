@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F48
+  title: Other nonpsychotic mental disorders
+  description: Guided coding for other nonpsychotic mental disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F48
+nodes:
+- id: q_F48
+  type: question
+  question: 'Select the specific type of other nonpsychotic mental disorders:'
+  answers:
+  - text: Depersonalization-derealization syndrome
+    code: depersonalization_derealizatio
+    next: t_F48_1
+  - text: Pseudobulbar affect
+    code: pseudobulbar_affect
+    next: t_F48_2
+  - text: specified nonpsychotic mental disorders
+    code: specified_nonpsychotic_mental_
+    next: t_F48_8
+  - text: Nonpsychotic mental disorder, unspecified
+    code: nonpsychotic_mental_disorder_u
+    next: t_F48_9
+- id: t_F48_1
+  type: terminal
+  code: F48.1
+  description: Depersonalization-derealization syndrome
+- id: t_F48_2
+  type: terminal
+  code: F48.2
+  description: Pseudobulbar affect
+- id: t_F48_8
+  type: terminal
+  code: F48.8
+  description: Other specified nonpsychotic mental disorders
+- id: t_F48_9
+  type: terminal
+  code: F48.9
+  description: Nonpsychotic mental disorder, unspecified

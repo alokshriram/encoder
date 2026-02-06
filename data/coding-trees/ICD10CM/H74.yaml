@@ -1,0 +1,337 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H74
+  title: Other disorders of middle ear mastoid
+  description: Guided coding for other disorders of middle ear mastoid
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H74
+nodes:
+- id: q_H74
+  type: question
+  question: 'Select the specific type of other disorders of middle ear mastoid:'
+  answers:
+  - text: Tympanosclerosis
+    code: tympanosclerosis
+    next: q_H74_0
+  - text: Adhesive middle ear disease
+    code: adhesive_middle_ear_disease
+    next: q_H74_1
+  - text: Discontinuity and dislocation of ear ossicles
+    code: discontinuity_and_dislocation_
+    next: q_H74_2
+  - text: acquired abnormalities of ear ossicles
+    code: acquired_abnormalities_of_ear_
+    next: q_H74_3
+  - text: Polyp of middle ear
+    code: polyp_of_middle_ear
+    next: q_H74_4
+  - text: specified disorders of middle ear and mastoid
+    code: specified_disorders_of_middle_
+    next: q_H74_8X
+  - text: Unspecified disorder of middle ear and mastoid
+    code: unspecified_disorder_of_middle
+    next: q_H74_9
+- id: q_H74_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H74_01
+  - text: left ear
+    code: left_ear
+    next: t_H74_02
+  - text: bilateral
+    code: bilateral
+    next: t_H74_03
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_09
+- id: q_H74_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle ear disease
+    code: right_middle_ear_disease
+    next: t_H74_11
+  - text: left middle ear disease
+    code: left_middle_ear_disease
+    next: t_H74_12
+  - text: bilateral
+    code: bilateral
+    next: t_H74_13
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_19
+- id: q_H74_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_20
+  - text: right ear ossicles
+    code: right_ear_ossicles
+    next: t_H74_21
+  - text: left ear ossicles
+    code: left_ear_ossicles
+    next: t_H74_22
+  - text: bilateral
+    code: bilateral
+    next: t_H74_23
+- id: q_H74_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H74_311
+  - text: left ear
+    code: left_ear
+    next: t_H74_312
+  - text: bilateral
+    code: bilateral
+    next: t_H74_313
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_319
+- id: q_H74_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H74_321
+  - text: left ear
+    code: left_ear
+    next: t_H74_322
+  - text: bilateral
+    code: bilateral
+    next: t_H74_323
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_329
+- id: q_H74_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear ossicles
+    code: right_ear_ossicles
+    next: t_H74_391
+  - text: left ear ossicles
+    code: left_ear_ossicles
+    next: t_H74_392
+  - text: bilateral
+    code: bilateral
+    next: t_H74_393
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_399
+- id: q_H74_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Ankylosis of ear ossicles
+    code: ankylosis_of_ear_ossicles
+    next: q_H74_31
+  - text: Partial loss of ear ossicles
+    code: partial_loss_of_ear_ossicles
+    next: q_H74_32
+  - text: Other acquired abnormalities of ear ossicles
+    code: other_acquired_abnormalities_o
+    next: q_H74_39
+- id: q_H74_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_40
+  - text: right middle ear
+    code: right_middle_ear
+    next: t_H74_41
+  - text: left middle ear
+    code: left_middle_ear
+    next: t_H74_42
+  - text: bilateral
+    code: bilateral
+    next: t_H74_43
+- id: q_H74_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right middle ear and mastoid
+    code: right_middle_ear_and_mastoid
+    next: t_H74_8X1
+  - text: left middle ear and mastoid
+    code: left_middle_ear_and_mastoid
+    next: t_H74_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H74_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_8X9
+- id: q_H74_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H74_90
+  - text: right middle ear and mastoid
+    code: right_middle_ear_and_mastoid
+    next: t_H74_91
+  - text: left middle ear and mastoid
+    code: left_middle_ear_and_mastoid
+    next: t_H74_92
+  - text: bilateral
+    code: bilateral
+    next: t_H74_93
+- id: t_H74_01
+  type: terminal
+  code: H74.01
+  description: Tympanosclerosis, right ear
+- id: t_H74_02
+  type: terminal
+  code: H74.02
+  description: Tympanosclerosis, left ear
+- id: t_H74_03
+  type: terminal
+  code: H74.03
+  description: Tympanosclerosis, bilateral
+- id: t_H74_09
+  type: terminal
+  code: H74.09
+  description: Tympanosclerosis, unspecified ear
+- id: t_H74_11
+  type: terminal
+  code: H74.11
+  description: Adhesive right middle ear disease
+- id: t_H74_12
+  type: terminal
+  code: H74.12
+  description: Adhesive left middle ear disease
+- id: t_H74_13
+  type: terminal
+  code: H74.13
+  description: Adhesive middle ear disease, bilateral
+- id: t_H74_19
+  type: terminal
+  code: H74.19
+  description: Adhesive middle ear disease, unspecified ear
+- id: t_H74_20
+  type: terminal
+  code: H74.20
+  description: Discontinuity and dislocation of ear ossicles, unspecified ear
+- id: t_H74_21
+  type: terminal
+  code: H74.21
+  description: Discontinuity and dislocation of right ear ossicles
+- id: t_H74_22
+  type: terminal
+  code: H74.22
+  description: Discontinuity and dislocation of left ear ossicles
+- id: t_H74_23
+  type: terminal
+  code: H74.23
+  description: Discontinuity and dislocation of ear ossicles, bilateral
+- id: t_H74_311
+  type: terminal
+  code: H74.311
+  description: Ankylosis of ear ossicles, right ear
+- id: t_H74_312
+  type: terminal
+  code: H74.312
+  description: Ankylosis of ear ossicles, left ear
+- id: t_H74_313
+  type: terminal
+  code: H74.313
+  description: Ankylosis of ear ossicles, bilateral
+- id: t_H74_319
+  type: terminal
+  code: H74.319
+  description: Ankylosis of ear ossicles, unspecified ear
+- id: t_H74_321
+  type: terminal
+  code: H74.321
+  description: Partial loss of ear ossicles, right ear
+- id: t_H74_322
+  type: terminal
+  code: H74.322
+  description: Partial loss of ear ossicles, left ear
+- id: t_H74_323
+  type: terminal
+  code: H74.323
+  description: Partial loss of ear ossicles, bilateral
+- id: t_H74_329
+  type: terminal
+  code: H74.329
+  description: Partial loss of ear ossicles, unspecified ear
+- id: t_H74_391
+  type: terminal
+  code: H74.391
+  description: Other acquired abnormalities of right ear ossicles
+- id: t_H74_392
+  type: terminal
+  code: H74.392
+  description: Other acquired abnormalities of left ear ossicles
+- id: t_H74_393
+  type: terminal
+  code: H74.393
+  description: Other acquired abnormalities of ear ossicles, bilateral
+- id: t_H74_399
+  type: terminal
+  code: H74.399
+  description: Other acquired abnormalities of ear ossicles, unspecified ear
+- id: t_H74_40
+  type: terminal
+  code: H74.40
+  description: Polyp of middle ear, unspecified ear
+- id: t_H74_41
+  type: terminal
+  code: H74.41
+  description: Polyp of right middle ear
+- id: t_H74_42
+  type: terminal
+  code: H74.42
+  description: Polyp of left middle ear
+- id: t_H74_43
+  type: terminal
+  code: H74.43
+  description: Polyp of middle ear, bilateral
+- id: t_H74_8X1
+  type: terminal
+  code: H74.8X1
+  description: Other specified disorders of right middle ear and mastoid
+- id: t_H74_8X2
+  type: terminal
+  code: H74.8X2
+  description: Other specified disorders of left middle ear and mastoid
+- id: t_H74_8X3
+  type: terminal
+  code: H74.8X3
+  description: Other specified disorders of middle ear and mastoid, bilateral
+- id: t_H74_8X9
+  type: terminal
+  code: H74.8X9
+  description: Other specified disorders of middle ear and mastoid, unspecified ear
+- id: t_H74_90
+  type: terminal
+  code: H74.90
+  description: Unspecified disorder of middle ear and mastoid, unspecified ear
+- id: t_H74_91
+  type: terminal
+  code: H74.91
+  description: Unspecified disorder of right middle ear and mastoid
+- id: t_H74_92
+  type: terminal
+  code: H74.92
+  description: Unspecified disorder of left middle ear and mastoid
+- id: t_H74_93
+  type: terminal
+  code: H74.93
+  description: Unspecified disorder of middle ear and mastoid, bilateral

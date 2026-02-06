@@ -1,0 +1,526 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H30
+  title: Chorioretinal inflammation
+  description: Guided coding for chorioretinal inflammation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H30
+nodes:
+- id: q_H30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Focal chorioretinal inflammation
+    code: focal_chorioretinal_inflammati
+    next: q_H30_0
+  - text: Disseminated chorioretinal inflammation
+    code: disseminated_chorioretinal_inf
+    next: q_H30_1
+  - text: Posterior cyclitis
+    code: posterior_cyclitis
+    next: q_H30_2
+  - text: Other chorioretinal inflammations
+    code: other_chorioretinal_inflammati
+    next: q_H30_8
+  - text: Unspecified chorioretinal inflammation
+    code: unspecified_chorioretinal_infl
+    next: q_H30_9
+- id: q_H30_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_001
+  - text: left eye
+    code: left_eye
+    next: t_H30_002
+  - text: bilateral
+    code: bilateral
+    next: t_H30_003
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_009
+- id: q_H30_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_011
+  - text: left eye
+    code: left_eye
+    next: t_H30_012
+  - text: bilateral
+    code: bilateral
+    next: t_H30_013
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_019
+- id: q_H30_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_021
+  - text: left eye
+    code: left_eye
+    next: t_H30_022
+  - text: bilateral
+    code: bilateral
+    next: t_H30_023
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_029
+- id: q_H30_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_031
+  - text: left eye
+    code: left_eye
+    next: t_H30_032
+  - text: bilateral
+    code: bilateral
+    next: t_H30_033
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_039
+- id: q_H30_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_041
+  - text: left eye
+    code: left_eye
+    next: t_H30_042
+  - text: bilateral
+    code: bilateral
+    next: t_H30_043
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_049
+- id: q_H30_0
+  type: question
+  question: 'Select the specific type of focal chorioretinal inflammation:'
+  answers:
+  - text: Unspecified focal chorioretinal inflammation
+    code: unspecified_focal_chorioretina
+    next: q_H30_00
+  - text: juxtapapillary
+    code: juxtapapillary
+    next: q_H30_01
+  - text: of posterior pole
+    code: of_posterior_pole
+    next: q_H30_02
+  - text: peripheral
+    code: peripheral
+    next: q_H30_03
+  - text: macular or paramacular
+    code: macular_or_paramacular
+    next: q_H30_04
+- id: q_H30_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_101
+  - text: left eye
+    code: left_eye
+    next: t_H30_102
+  - text: bilateral
+    code: bilateral
+    next: t_H30_103
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_109
+- id: q_H30_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_111
+  - text: left eye
+    code: left_eye
+    next: t_H30_112
+  - text: bilateral
+    code: bilateral
+    next: t_H30_113
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_119
+- id: q_H30_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_121
+  - text: left eye
+    code: left_eye
+    next: t_H30_122
+  - text: bilateral
+    code: bilateral
+    next: t_H30_123
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_129
+- id: q_H30_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_131
+  - text: left eye
+    code: left_eye
+    next: t_H30_132
+  - text: bilateral
+    code: bilateral
+    next: t_H30_133
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_139
+- id: q_H30_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_141
+  - text: left eye
+    code: left_eye
+    next: t_H30_142
+  - text: bilateral
+    code: bilateral
+    next: t_H30_143
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_149
+- id: q_H30_1
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Unspecified disseminated chorioretinal inflammation
+    code: unspecified_disseminated_chori
+    next: q_H30_10
+  - text: of posterior pole
+    code: of_posterior_pole
+    next: q_H30_11
+  - text: peripheral
+    code: peripheral
+    next: q_H30_12
+  - text: generalized
+    code: generalized
+    next: q_H30_13
+  - text: Acute posterior multifocal placoid pigment epitheliopathy
+    code: acute_posterior_multifocal_pla
+    next: q_H30_14
+- id: q_H30_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_20
+  - text: right eye
+    code: right_eye
+    next: t_H30_21
+  - text: left eye
+    code: left_eye
+    next: t_H30_22
+  - text: bilateral
+    code: bilateral
+    next: t_H30_23
+- id: q_H30_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_811
+  - text: left eye
+    code: left_eye
+    next: t_H30_812
+  - text: bilateral
+    code: bilateral
+    next: t_H30_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_819
+- id: q_H30_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H30_891
+  - text: left eye
+    code: left_eye
+    next: t_H30_892
+  - text: bilateral
+    code: bilateral
+    next: t_H30_893
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_899
+- id: q_H30_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Harada's disease
+    code: harada_s_disease
+    next: q_H30_81
+  - text: Other chorioretinal inflammations
+    code: other_chorioretinal_inflammati
+    next: q_H30_89
+- id: q_H30_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H30_90
+  - text: right eye
+    code: right_eye
+    next: t_H30_91
+  - text: left eye
+    code: left_eye
+    next: t_H30_92
+  - text: bilateral
+    code: bilateral
+    next: t_H30_93
+- id: t_H30_001
+  type: terminal
+  code: H30.001
+  description: Unspecified focal chorioretinal inflammation, right eye
+- id: t_H30_002
+  type: terminal
+  code: H30.002
+  description: Unspecified focal chorioretinal inflammation, left eye
+- id: t_H30_003
+  type: terminal
+  code: H30.003
+  description: Unspecified focal chorioretinal inflammation, bilateral
+- id: t_H30_009
+  type: terminal
+  code: H30.009
+  description: Unspecified focal chorioretinal inflammation, unspecified eye
+- id: t_H30_011
+  type: terminal
+  code: H30.011
+  description: Focal chorioretinal inflammation, juxtapapillary, right eye
+- id: t_H30_012
+  type: terminal
+  code: H30.012
+  description: Focal chorioretinal inflammation, juxtapapillary, left eye
+- id: t_H30_013
+  type: terminal
+  code: H30.013
+  description: Focal chorioretinal inflammation, juxtapapillary, bilateral
+- id: t_H30_019
+  type: terminal
+  code: H30.019
+  description: Focal chorioretinal inflammation, juxtapapillary, unspecified eye
+- id: t_H30_021
+  type: terminal
+  code: H30.021
+  description: Focal chorioretinal inflammation of posterior pole, right eye
+- id: t_H30_022
+  type: terminal
+  code: H30.022
+  description: Focal chorioretinal inflammation of posterior pole, left eye
+- id: t_H30_023
+  type: terminal
+  code: H30.023
+  description: Focal chorioretinal inflammation of posterior pole, bilateral
+- id: t_H30_029
+  type: terminal
+  code: H30.029
+  description: Focal chorioretinal inflammation of posterior pole, unspecified eye
+- id: t_H30_031
+  type: terminal
+  code: H30.031
+  description: Focal chorioretinal inflammation, peripheral, right eye
+- id: t_H30_032
+  type: terminal
+  code: H30.032
+  description: Focal chorioretinal inflammation, peripheral, left eye
+- id: t_H30_033
+  type: terminal
+  code: H30.033
+  description: Focal chorioretinal inflammation, peripheral, bilateral
+- id: t_H30_039
+  type: terminal
+  code: H30.039
+  description: Focal chorioretinal inflammation, peripheral, unspecified eye
+- id: t_H30_041
+  type: terminal
+  code: H30.041
+  description: Focal chorioretinal inflammation, macular or paramacular, right eye
+- id: t_H30_042
+  type: terminal
+  code: H30.042
+  description: Focal chorioretinal inflammation, macular or paramacular, left eye
+- id: t_H30_043
+  type: terminal
+  code: H30.043
+  description: Focal chorioretinal inflammation, macular or paramacular, bilateral
+- id: t_H30_049
+  type: terminal
+  code: H30.049
+  description: Focal chorioretinal inflammation, macular or paramacular, unspecified eye
+- id: t_H30_101
+  type: terminal
+  code: H30.101
+  description: Unspecified disseminated chorioretinal inflammation, right eye
+- id: t_H30_102
+  type: terminal
+  code: H30.102
+  description: Unspecified disseminated chorioretinal inflammation, left eye
+- id: t_H30_103
+  type: terminal
+  code: H30.103
+  description: Unspecified disseminated chorioretinal inflammation, bilateral
+- id: t_H30_109
+  type: terminal
+  code: H30.109
+  description: Unspecified disseminated chorioretinal inflammation, unspecified eye
+- id: t_H30_111
+  type: terminal
+  code: H30.111
+  description: Disseminated chorioretinal inflammation of posterior pole, right eye
+- id: t_H30_112
+  type: terminal
+  code: H30.112
+  description: Disseminated chorioretinal inflammation of posterior pole, left eye
+- id: t_H30_113
+  type: terminal
+  code: H30.113
+  description: Disseminated chorioretinal inflammation of posterior pole, bilateral
+- id: t_H30_119
+  type: terminal
+  code: H30.119
+  description: Disseminated chorioretinal inflammation of posterior pole, unspecified eye
+- id: t_H30_121
+  type: terminal
+  code: H30.121
+  description: Disseminated chorioretinal inflammation, peripheral right eye
+- id: t_H30_122
+  type: terminal
+  code: H30.122
+  description: Disseminated chorioretinal inflammation, peripheral, left eye
+- id: t_H30_123
+  type: terminal
+  code: H30.123
+  description: Disseminated chorioretinal inflammation, peripheral, bilateral
+- id: t_H30_129
+  type: terminal
+  code: H30.129
+  description: Disseminated chorioretinal inflammation, peripheral, unspecified eye
+- id: t_H30_131
+  type: terminal
+  code: H30.131
+  description: Disseminated chorioretinal inflammation, generalized, right eye
+- id: t_H30_132
+  type: terminal
+  code: H30.132
+  description: Disseminated chorioretinal inflammation, generalized, left eye
+- id: t_H30_133
+  type: terminal
+  code: H30.133
+  description: Disseminated chorioretinal inflammation, generalized, bilateral
+- id: t_H30_139
+  type: terminal
+  code: H30.139
+  description: Disseminated chorioretinal inflammation, generalized, unspecified eye
+- id: t_H30_141
+  type: terminal
+  code: H30.141
+  description: Acute posterior multifocal placoid pigment epitheliopathy, right eye
+- id: t_H30_142
+  type: terminal
+  code: H30.142
+  description: Acute posterior multifocal placoid pigment epitheliopathy, left eye
+- id: t_H30_143
+  type: terminal
+  code: H30.143
+  description: Acute posterior multifocal placoid pigment epitheliopathy, bilateral
+- id: t_H30_149
+  type: terminal
+  code: H30.149
+  description: Acute posterior multifocal placoid pigment epitheliopathy, unspecified eye
+- id: t_H30_20
+  type: terminal
+  code: H30.20
+  description: Posterior cyclitis, unspecified eye
+- id: t_H30_21
+  type: terminal
+  code: H30.21
+  description: Posterior cyclitis, right eye
+- id: t_H30_22
+  type: terminal
+  code: H30.22
+  description: Posterior cyclitis, left eye
+- id: t_H30_23
+  type: terminal
+  code: H30.23
+  description: Posterior cyclitis, bilateral
+- id: t_H30_811
+  type: terminal
+  code: H30.811
+  description: Harada's disease, right eye
+- id: t_H30_812
+  type: terminal
+  code: H30.812
+  description: Harada's disease, left eye
+- id: t_H30_813
+  type: terminal
+  code: H30.813
+  description: Harada's disease, bilateral
+- id: t_H30_819
+  type: terminal
+  code: H30.819
+  description: Harada's disease, unspecified eye
+- id: t_H30_891
+  type: terminal
+  code: H30.891
+  description: Other chorioretinal inflammations, right eye
+- id: t_H30_892
+  type: terminal
+  code: H30.892
+  description: Other chorioretinal inflammations, left eye
+- id: t_H30_893
+  type: terminal
+  code: H30.893
+  description: Other chorioretinal inflammations, bilateral
+- id: t_H30_899
+  type: terminal
+  code: H30.899
+  description: Other chorioretinal inflammations, unspecified eye
+- id: t_H30_90
+  type: terminal
+  code: H30.90
+  description: Unspecified chorioretinal inflammation, unspecified eye
+- id: t_H30_91
+  type: terminal
+  code: H30.91
+  description: Unspecified chorioretinal inflammation, right eye
+- id: t_H30_92
+  type: terminal
+  code: H30.92
+  description: Unspecified chorioretinal inflammation, left eye
+- id: t_H30_93
+  type: terminal
+  code: H30.93
+  description: Unspecified chorioretinal inflammation, bilateral

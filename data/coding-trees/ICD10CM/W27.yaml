@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W27
+  title: Contact with nonpowered hand tool
+  description: Guided coding for contact with nonpowered hand tool
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W27
+nodes:
+- id: q_W27
+  type: question
+  question: 'Select the specific type of contact with nonpowered hand tool:'
+  answers:
+  - text: workbench tool
+    code: workbench_tool
+    next: q_W27_0
+  - text: garden tool
+    code: garden_tool
+    next: q_W27_1
+  - text: scissors
+    code: scissors
+    next: q_W27_2
+  - text: needle (sewing)
+    code: needle_sewing
+    next: q_W27_3
+  - text: kitchen utensil
+    code: kitchen_utensil
+    next: q_W27_4
+  - text: paper-cutter
+    code: paper_cutter
+    next: q_W27_5
+  - text: other nonpowered hand tool
+    code: other_nonpowered_hand_tool
+    next: q_W27_8
+- id: q_W27_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_0XXS
+- id: q_W27_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_1XXS
+- id: q_W27_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_2XXS
+- id: q_W27_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_3XXS
+- id: q_W27_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_4XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_4XXS
+- id: q_W27_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_5XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_5XXS
+- id: q_W27_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W27_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W27_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W27_8XXS
+- id: t_W27_0XXA
+  type: terminal
+  code: W27.0XXA
+  description: Contact with workbench tool, initial encounter
+- id: t_W27_0XXD
+  type: terminal
+  code: W27.0XXD
+  description: Contact with workbench tool, subsequent encounter
+- id: t_W27_0XXS
+  type: terminal
+  code: W27.0XXS
+  description: Contact with workbench tool, sequela
+- id: t_W27_1XXA
+  type: terminal
+  code: W27.1XXA
+  description: Contact with garden tool, initial encounter
+- id: t_W27_1XXD
+  type: terminal
+  code: W27.1XXD
+  description: Contact with garden tool, subsequent encounter
+- id: t_W27_1XXS
+  type: terminal
+  code: W27.1XXS
+  description: Contact with garden tool, sequela
+- id: t_W27_2XXA
+  type: terminal
+  code: W27.2XXA
+  description: Contact with scissors, initial encounter
+- id: t_W27_2XXD
+  type: terminal
+  code: W27.2XXD
+  description: Contact with scissors, subsequent encounter
+- id: t_W27_2XXS
+  type: terminal
+  code: W27.2XXS
+  description: Contact with scissors, sequela
+- id: t_W27_3XXA
+  type: terminal
+  code: W27.3XXA
+  description: Contact with needle (sewing), initial encounter
+- id: t_W27_3XXD
+  type: terminal
+  code: W27.3XXD
+  description: Contact with needle (sewing), subsequent encounter
+- id: t_W27_3XXS
+  type: terminal
+  code: W27.3XXS
+  description: Contact with needle (sewing), sequela
+- id: t_W27_4XXA
+  type: terminal
+  code: W27.4XXA
+  description: Contact with kitchen utensil, initial encounter
+- id: t_W27_4XXD
+  type: terminal
+  code: W27.4XXD
+  description: Contact with kitchen utensil, subsequent encounter
+- id: t_W27_4XXS
+  type: terminal
+  code: W27.4XXS
+  description: Contact with kitchen utensil, sequela
+- id: t_W27_5XXA
+  type: terminal
+  code: W27.5XXA
+  description: Contact with paper-cutter, initial encounter
+- id: t_W27_5XXD
+  type: terminal
+  code: W27.5XXD
+  description: Contact with paper-cutter, subsequent encounter
+- id: t_W27_5XXS
+  type: terminal
+  code: W27.5XXS
+  description: Contact with paper-cutter, sequela
+- id: t_W27_8XXA
+  type: terminal
+  code: W27.8XXA
+  description: Contact with other nonpowered hand tool, initial encounter
+- id: t_W27_8XXD
+  type: terminal
+  code: W27.8XXD
+  description: Contact with other nonpowered hand tool, subsequent encounter
+- id: t_W27_8XXS
+  type: terminal
+  code: W27.8XXS
+  description: Contact with other nonpowered hand tool, sequela

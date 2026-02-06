@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H46
+  title: Optic neuritis
+  description: Guided coding for optic neuritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H46
+nodes:
+- id: q_H46
+  type: question
+  question: 'Select the specific type of optic neuritis:'
+  answers:
+  - text: papillitis
+    code: papillitis
+    next: q_H46_0
+  - text: Retrobulbar neuritis
+    code: retrobulbar_neuritis
+    next: q_H46_1
+  - text: Nutritional optic neuropathy
+    code: nutritional_optic_neuropathy
+    next: t_H46_2
+  - text: Toxic optic neuropathy
+    code: toxic_optic_neuropathy
+    next: t_H46_3
+  - text: Other optic neuritis
+    code: other_optic_neuritis
+    next: t_H46_8
+  - text: Unspecified optic neuritis
+    code: unspecified_optic_neuritis
+    next: t_H46_9
+- id: q_H46_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H46_00
+  - text: right eye
+    code: right_eye
+    next: t_H46_01
+  - text: left eye
+    code: left_eye
+    next: t_H46_02
+  - text: bilateral
+    code: bilateral
+    next: t_H46_03
+- id: q_H46_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H46_10
+  - text: right eye
+    code: right_eye
+    next: t_H46_11
+  - text: left eye
+    code: left_eye
+    next: t_H46_12
+  - text: bilateral
+    code: bilateral
+    next: t_H46_13
+- id: t_H46_00
+  type: terminal
+  code: H46.00
+  description: Optic papillitis, unspecified eye
+- id: t_H46_01
+  type: terminal
+  code: H46.01
+  description: Optic papillitis, right eye
+- id: t_H46_02
+  type: terminal
+  code: H46.02
+  description: Optic papillitis, left eye
+- id: t_H46_03
+  type: terminal
+  code: H46.03
+  description: Optic papillitis, bilateral
+- id: t_H46_10
+  type: terminal
+  code: H46.10
+  description: Retrobulbar neuritis, unspecified eye
+- id: t_H46_11
+  type: terminal
+  code: H46.11
+  description: Retrobulbar neuritis, right eye
+- id: t_H46_12
+  type: terminal
+  code: H46.12
+  description: Retrobulbar neuritis, left eye
+- id: t_H46_13
+  type: terminal
+  code: H46.13
+  description: Retrobulbar neuritis, bilateral
+- id: t_H46_2
+  type: terminal
+  code: H46.2
+  description: Nutritional optic neuropathy
+- id: t_H46_3
+  type: terminal
+  code: H46.3
+  description: Toxic optic neuropathy
+- id: t_H46_8
+  type: terminal
+  code: H46.8
+  description: Other optic neuritis
+- id: t_H46_9
+  type: terminal
+  code: H46.9
+  description: Unspecified optic neuritis

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I85
+  title: Esophageal varices
+  description: Guided coding for esophageal varices
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I85
+nodes:
+- id: q_I85
+  type: question
+  question: 'Select the specific type of esophageal varices:'
+  answers:
+  - text: Esophageal varices
+    code: esophageal_varices
+    next: q_I85_0
+  - text: Secondary esophageal varices
+    code: secondary_esophageal_varices
+    next: q_I85_1
+- id: q_I85_0
+  type: question
+  question: 'Select the specific type of esophageal varices:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_I85_00
+  - text: with bleeding
+    code: with_bleeding
+    next: t_I85_01
+- id: q_I85_1
+  type: question
+  question: 'Select the specific type of secondary esophageal varices:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_I85_10
+  - text: with bleeding
+    code: with_bleeding
+    next: t_I85_11
+- id: t_I85_00
+  type: terminal
+  code: I85.00
+  description: Esophageal varices without bleeding
+- id: t_I85_01
+  type: terminal
+  code: I85.01
+  description: Esophageal varices with bleeding
+- id: t_I85_10
+  type: terminal
+  code: I85.10
+  description: Secondary esophageal varices without bleeding
+- id: t_I85_11
+  type: terminal
+  code: I85.11
+  description: Secondary esophageal varices with bleeding

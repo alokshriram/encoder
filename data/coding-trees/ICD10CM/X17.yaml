@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X17
+  title: Contact with hot engines, machinery and tools
+  description: Guided coding for contact with hot engines, machinery and tools
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X17
+nodes:
+- id: q_X17
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X17_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X17_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X17_XXXS
+- id: t_X17_XXXA
+  type: terminal
+  code: X17.XXXA
+  description: Contact with hot engines, machinery and tools, initial encounter
+- id: t_X17_XXXD
+  type: terminal
+  code: X17.XXXD
+  description: Contact with hot engines, machinery and tools, subsequent encounter
+- id: t_X17_XXXS
+  type: terminal
+  code: X17.XXXS
+  description: Contact with hot engines, machinery and tools, sequela

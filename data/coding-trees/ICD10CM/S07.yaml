@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S07
+  title: Crushing injury of head
+  description: Guided coding for crushing injury of head
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S07
+nodes:
+- id: q_S07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: face
+    code: face
+    next: q_S07_0
+  - text: skull
+    code: skull
+    next: q_S07_1
+  - text: other parts of head
+    code: other_parts_of_head
+    next: q_S07_8
+  - text: part unspecified
+    code: part_unspecified
+    next: q_S07_9
+- id: q_S07_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S07_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S07_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S07_0XXS
+- id: q_S07_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S07_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S07_1XXD
+  - text: sequela
+    code: sequela
+    next: t_S07_1XXS
+- id: q_S07_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S07_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S07_8XXD
+  - text: sequela
+    code: sequela
+    next: t_S07_8XXS
+- id: q_S07_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S07_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S07_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S07_9XXS
+- id: t_S07_0XXA
+  type: terminal
+  code: S07.0XXA
+  description: Crushing injury of face, initial encounter
+- id: t_S07_0XXD
+  type: terminal
+  code: S07.0XXD
+  description: Crushing injury of face, subsequent encounter
+- id: t_S07_0XXS
+  type: terminal
+  code: S07.0XXS
+  description: Crushing injury of face, sequela
+- id: t_S07_1XXA
+  type: terminal
+  code: S07.1XXA
+  description: Crushing injury of skull, initial encounter
+- id: t_S07_1XXD
+  type: terminal
+  code: S07.1XXD
+  description: Crushing injury of skull, subsequent encounter
+- id: t_S07_1XXS
+  type: terminal
+  code: S07.1XXS
+  description: Crushing injury of skull, sequela
+- id: t_S07_8XXA
+  type: terminal
+  code: S07.8XXA
+  description: Crushing injury of other parts of head, initial encounter
+- id: t_S07_8XXD
+  type: terminal
+  code: S07.8XXD
+  description: Crushing injury of other parts of head, subsequent encounter
+- id: t_S07_8XXS
+  type: terminal
+  code: S07.8XXS
+  description: Crushing injury of other parts of head, sequela
+- id: t_S07_9XXA
+  type: terminal
+  code: S07.9XXA
+  description: Crushing injury of head, part unspecified, initial encounter
+- id: t_S07_9XXD
+  type: terminal
+  code: S07.9XXD
+  description: Crushing injury of head, part unspecified, subsequent encounter
+- id: t_S07_9XXS
+  type: terminal
+  code: S07.9XXS
+  description: Crushing injury of head, part unspecified, sequela

@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K62
+  title: Other diseases of anus and rectum
+  description: Guided coding for other diseases of anus and rectum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K62
+nodes:
+- id: q_K62
+  type: question
+  question: 'Select the specific type of other diseases of anus and rectum:'
+  answers:
+  - text: Anal polyp
+    code: anal_polyp
+    next: t_K62_0
+  - text: Rectal polyp
+    code: rectal_polyp
+    next: t_K62_1
+  - text: Anal prolapse
+    code: anal_prolapse
+    next: t_K62_2
+  - text: Rectal prolapse
+    code: rectal_prolapse
+    next: t_K62_3
+  - text: Stenosis of anus and rectum
+    code: stenosis_of_anus_and_rectum
+    next: t_K62_4
+  - text: Hemorrhage of anus and rectum
+    code: hemorrhage_of_anus_and_rectum
+    next: t_K62_5
+  - text: Ulcer of anus and rectum
+    code: ulcer_of_anus_and_rectum
+    next: t_K62_6
+  - text: Radiation proctitis
+    code: radiation_proctitis
+    next: t_K62_7
+  - text: specified diseases of anus and rectum
+    code: specified_diseases_of_anus_and
+    next: q_K62_8
+  - text: Disease of anus and rectum, unspecified
+    code: disease_of_anus_and_rectum_uns
+    next: t_K62_9
+- id: q_K62_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anal sphincter tear (healed) (nontraumatic) (old)
+    code: anal_sphincter_tear_healed_non
+    next: t_K62_81
+  - text: Dysplasia of anus
+    code: dysplasia_of_anus
+    next: t_K62_82
+  - text: Other specified diseases of anus and rectum
+    code: other_specified_diseases_of_an
+    next: t_K62_89
+- id: t_K62_0
+  type: terminal
+  code: K62.0
+  description: Anal polyp
+- id: t_K62_1
+  type: terminal
+  code: K62.1
+  description: Rectal polyp
+- id: t_K62_2
+  type: terminal
+  code: K62.2
+  description: Anal prolapse
+- id: t_K62_3
+  type: terminal
+  code: K62.3
+  description: Rectal prolapse
+- id: t_K62_4
+  type: terminal
+  code: K62.4
+  description: Stenosis of anus and rectum
+- id: t_K62_5
+  type: terminal
+  code: K62.5
+  description: Hemorrhage of anus and rectum
+- id: t_K62_6
+  type: terminal
+  code: K62.6
+  description: Ulcer of anus and rectum
+- id: t_K62_7
+  type: terminal
+  code: K62.7
+  description: Radiation proctitis
+- id: t_K62_81
+  type: terminal
+  code: K62.81
+  description: Anal sphincter tear (healed) (nontraumatic) (old)
+- id: t_K62_82
+  type: terminal
+  code: K62.82
+  description: Dysplasia of anus
+- id: t_K62_89
+  type: terminal
+  code: K62.89
+  description: Other specified diseases of anus and rectum
+- id: t_K62_9
+  type: terminal
+  code: K62.9
+  description: Disease of anus and rectum, unspecified

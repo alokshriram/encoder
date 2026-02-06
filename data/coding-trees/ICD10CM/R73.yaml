@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R73
+  title: Elevated blood glucose level
+  description: Guided coding for elevated blood glucose level
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R73
+nodes:
+- id: q_R73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abnormal glucose
+    code: abnormal_glucose
+    next: q_R73_0
+  - text: Hyperglycemia, unspecified
+    code: hyperglycemia_unspecified
+    next: t_R73_9
+- id: q_R73_0
+  type: question
+  question: 'Select the specific type of abnormal glucose:'
+  answers:
+  - text: Impaired fasting glucose
+    code: impaired_fasting_glucose
+    next: t_R73_01
+  - text: Impaired glucose tolerance (oral)
+    code: impaired_glucose_tolerance_ora
+    next: t_R73_02
+  - text: Prediabetes
+    code: prediabetes
+    next: t_R73_03
+  - text: Other abnormal glucose
+    code: other_abnormal_glucose
+    next: t_R73_09
+- id: t_R73_01
+  type: terminal
+  code: R73.01
+  description: Impaired fasting glucose
+- id: t_R73_02
+  type: terminal
+  code: R73.02
+  description: Impaired glucose tolerance (oral)
+- id: t_R73_03
+  type: terminal
+  code: R73.03
+  description: Prediabetes
+- id: t_R73_09
+  type: terminal
+  code: R73.09
+  description: Other abnormal glucose
+- id: t_R73_9
+  type: terminal
+  code: R73.9
+  description: Hyperglycemia, unspecified

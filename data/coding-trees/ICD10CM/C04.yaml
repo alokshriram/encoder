@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C04
+  title: Malignant neoplasm of floor of mouth
+  description: Guided coding for malignant neoplasm of floor of mouth
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C04
+nodes:
+- id: q_C04
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: anterior floor of mouth
+    code: anterior_floor_of_mouth
+    next: t_C04_0
+  - text: lateral floor of mouth
+    code: lateral_floor_of_mouth
+    next: t_C04_1
+  - text: overlapping sites of floor of mouth
+    code: overlapping_sites_of_floor_of_
+    next: t_C04_8
+  - text: unspecified
+    code: unspecified
+    next: t_C04_9
+- id: t_C04_0
+  type: terminal
+  code: C04.0
+  description: Malignant neoplasm of anterior floor of mouth
+- id: t_C04_1
+  type: terminal
+  code: C04.1
+  description: Malignant neoplasm of lateral floor of mouth
+- id: t_C04_8
+  type: terminal
+  code: C04.8
+  description: Malignant neoplasm of overlapping sites of floor of mouth
+- id: t_C04_9
+  type: terminal
+  code: C04.9
+  description: Malignant neoplasm of floor of mouth, unspecified

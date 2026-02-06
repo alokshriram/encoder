@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B85
+  title: Pediculosis and phthiriasis
+  description: Guided coding for pediculosis and phthiriasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B85
+nodes:
+- id: q_B85
+  type: question
+  question: 'Select the specific type of pediculosis and phthiriasis:'
+  answers:
+  - text: due to Pediculus humanus capitis
+    code: due_to_pediculus_humanus_capit
+    next: t_B85_0
+  - text: due to Pediculus humanus corporis
+    code: due_to_pediculus_humanus_corpo
+    next: t_B85_1
+  - text: Pediculosis, unspecified
+    code: pediculosis_unspecified
+    next: t_B85_2
+  - text: Phthiriasis
+    code: phthiriasis
+    next: t_B85_3
+  - text: Mixed pediculosis and phthiriasis
+    code: mixed_pediculosis_and_phthiria
+    next: t_B85_4
+- id: t_B85_0
+  type: terminal
+  code: B85.0
+  description: Pediculosis due to Pediculus humanus capitis
+- id: t_B85_1
+  type: terminal
+  code: B85.1
+  description: Pediculosis due to Pediculus humanus corporis
+- id: t_B85_2
+  type: terminal
+  code: B85.2
+  description: Pediculosis, unspecified
+- id: t_B85_3
+  type: terminal
+  code: B85.3
+  description: Phthiriasis
+- id: t_B85_4
+  type: terminal
+  code: B85.4
+  description: Mixed pediculosis and phthiriasis

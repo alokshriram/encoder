@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D58
+  title: Other hereditary hemolytic anemias
+  description: Guided coding for other hereditary hemolytic anemias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D58
+nodes:
+- id: q_D58
+  type: question
+  question: 'Select the specific type of other hereditary hemolytic anemias:'
+  answers:
+  - text: Hereditary spherocytosis
+    code: hereditary_spherocytosis
+    next: t_D58_0
+  - text: Hereditary elliptocytosis
+    code: hereditary_elliptocytosis
+    next: t_D58_1
+  - text: hemoglobinopathies
+    code: hemoglobinopathies
+    next: t_D58_2
+  - text: specified hereditary hemolytic anemias
+    code: specified_hereditary_hemolytic
+    next: t_D58_8
+  - text: Hereditary hemolytic anemia, unspecified
+    code: hereditary_hemolytic_anemia_un
+    next: t_D58_9
+- id: t_D58_0
+  type: terminal
+  code: D58.0
+  description: Hereditary spherocytosis
+- id: t_D58_1
+  type: terminal
+  code: D58.1
+  description: Hereditary elliptocytosis
+- id: t_D58_2
+  type: terminal
+  code: D58.2
+  description: Other hemoglobinopathies
+- id: t_D58_8
+  type: terminal
+  code: D58.8
+  description: Other specified hereditary hemolytic anemias
+- id: t_D58_9
+  type: terminal
+  code: D58.9
+  description: Hereditary hemolytic anemia, unspecified

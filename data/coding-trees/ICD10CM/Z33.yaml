@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z33
+  title: Pregnant state
+  description: Guided coding for pregnant state
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z33
+nodes:
+- id: q_Z33
+  type: question
+  question: 'Select the specific type of pregnant state:'
+  answers:
+  - text: incidental
+    code: incidental
+    next: t_Z33_1
+  - text: Encounter for elective termination of pregnancy
+    code: encounter_for_elective_termina
+    next: t_Z33_2
+  - text: gestational carrier
+    code: gestational_carrier
+    next: t_Z33_3
+- id: t_Z33_1
+  type: terminal
+  code: Z33.1
+  description: Pregnant state, incidental
+- id: t_Z33_2
+  type: terminal
+  code: Z33.2
+  description: Encounter for elective termination of pregnancy
+- id: t_Z33_3
+  type: terminal
+  code: Z33.3
+  description: Pregnant state, gestational carrier

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O63
+  title: Long labor
+  description: Guided coding for long labor
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O63
+nodes:
+- id: q_O63
+  type: question
+  question: 'Select the specific type of long labor:'
+  answers:
+  - text: Prolonged first stage (of labor)
+    code: prolonged_first_stage_of_labor
+    next: t_O63_0
+  - text: Prolonged second stage (of labor)
+    code: prolonged_second_stage_of_labo
+    next: t_O63_1
+  - text: Delayed delivery of second twin, triplet, etc.
+    code: delayed_delivery_of_second_twi
+    next: t_O63_2
+  - text: unspecified
+    code: unspecified
+    next: t_O63_9
+- id: t_O63_0
+  type: terminal
+  code: O63.0
+  description: Prolonged first stage (of labor)
+- id: t_O63_1
+  type: terminal
+  code: O63.1
+  description: Prolonged second stage (of labor)
+- id: t_O63_2
+  type: terminal
+  code: O63.2
+  description: Delayed delivery of second twin, triplet, etc.
+- id: t_O63_9
+  type: terminal
+  code: O63.9
+  description: Long labor, unspecified

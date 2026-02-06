@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z38
+  title: Liveborn infants according to place of birth and type of delivery
+  description: Guided coding for liveborn infants according to place of birth and type of delivery
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z38
+nodes:
+- id: q_Z38
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Single liveborn infant, born in hospital
+    code: single_liveborn_infant_born_in
+    next: q_Z38_0
+  - text: Single liveborn infant, born outside hospital
+    code: single_liveborn_infant_born_ou
+    next: t_Z38_1
+  - text: Single liveborn infant, unspecified as to place of birth
+    code: single_liveborn_infant_unspeci
+    next: t_Z38_2
+  - text: Twin liveborn infant, born in hospital
+    code: twin_liveborn_infant_born_in_h
+    next: q_Z38_3
+  - text: Twin liveborn infant, born outside hospital
+    code: twin_liveborn_infant_born_outs
+    next: t_Z38_4
+  - text: Twin liveborn infant, unspecified as to place of birth
+    code: twin_liveborn_infant_unspecifi
+    next: t_Z38_5
+  - text: Other multiple liveborn infant, born in hospital
+    code: other_multiple_liveborn_infant
+    next: q_Z38_6
+  - text: Other multiple liveborn infant, born outside hospital
+    code: other_multiple_liveborn_infant_2
+    next: t_Z38_7
+  - text: Other multiple liveborn infant, unspecified as to place of birth
+    code: other_multiple_liveborn_infant_3
+    next: t_Z38_8
+- id: q_Z38_0
+  type: question
+  question: 'Select the specific type of single liveborn infant, born in hospital:'
+  answers:
+  - text: delivered vaginally
+    code: delivered_vaginally
+    next: t_Z38_00
+  - text: delivered by cesarean
+    code: delivered_by_cesarean
+    next: t_Z38_01
+- id: q_Z38_3
+  type: question
+  question: 'Select the specific type of twin liveborn infant, born in hospital:'
+  answers:
+  - text: delivered vaginally
+    code: delivered_vaginally
+    next: t_Z38_30
+  - text: delivered by cesarean
+    code: delivered_by_cesarean
+    next: t_Z38_31
+- id: q_Z38_6
+  type: question
+  question: 'Select the specific type of other multiple liveborn infant, born in hospital:'
+  answers:
+  - text: Triplet liveborn infant, delivered vaginally
+    code: triplet_liveborn_infant_delive
+    next: t_Z38_61
+  - text: Triplet liveborn infant, delivered by cesarean
+    code: triplet_liveborn_infant_delive_2
+    next: t_Z38_62
+  - text: Quadruplet liveborn infant, delivered vaginally
+    code: quadruplet_liveborn_infant_del
+    next: t_Z38_63
+  - text: Quadruplet liveborn infant, delivered by cesarean
+    code: quadruplet_liveborn_infant_del_2
+    next: t_Z38_64
+  - text: Quintuplet liveborn infant, delivered vaginally
+    code: quintuplet_liveborn_infant_del
+    next: t_Z38_65
+  - text: Quintuplet liveborn infant, delivered by cesarean
+    code: quintuplet_liveborn_infant_del_2
+    next: t_Z38_66
+  - text: delivered vaginally
+    code: delivered_vaginally
+    next: t_Z38_68
+  - text: delivered by cesarean
+    code: delivered_by_cesarean
+    next: t_Z38_69
+- id: t_Z38_00
+  type: terminal
+  code: Z38.00
+  description: Single liveborn infant, delivered vaginally
+- id: t_Z38_01
+  type: terminal
+  code: Z38.01
+  description: Single liveborn infant, delivered by cesarean
+- id: t_Z38_1
+  type: terminal
+  code: Z38.1
+  description: Single liveborn infant, born outside hospital
+- id: t_Z38_2
+  type: terminal
+  code: Z38.2
+  description: Single liveborn infant, unspecified as to place of birth
+- id: t_Z38_30
+  type: terminal
+  code: Z38.30
+  description: Twin liveborn infant, delivered vaginally
+- id: t_Z38_31
+  type: terminal
+  code: Z38.31
+  description: Twin liveborn infant, delivered by cesarean
+- id: t_Z38_4
+  type: terminal
+  code: Z38.4
+  description: Twin liveborn infant, born outside hospital
+- id: t_Z38_5
+  type: terminal
+  code: Z38.5
+  description: Twin liveborn infant, unspecified as to place of birth
+- id: t_Z38_61
+  type: terminal
+  code: Z38.61
+  description: Triplet liveborn infant, delivered vaginally
+- id: t_Z38_62
+  type: terminal
+  code: Z38.62
+  description: Triplet liveborn infant, delivered by cesarean
+- id: t_Z38_63
+  type: terminal
+  code: Z38.63
+  description: Quadruplet liveborn infant, delivered vaginally
+- id: t_Z38_64
+  type: terminal
+  code: Z38.64
+  description: Quadruplet liveborn infant, delivered by cesarean
+- id: t_Z38_65
+  type: terminal
+  code: Z38.65
+  description: Quintuplet liveborn infant, delivered vaginally
+- id: t_Z38_66
+  type: terminal
+  code: Z38.66
+  description: Quintuplet liveborn infant, delivered by cesarean
+- id: t_Z38_68
+  type: terminal
+  code: Z38.68
+  description: Other multiple liveborn infant, delivered vaginally
+- id: t_Z38_69
+  type: terminal
+  code: Z38.69
+  description: Other multiple liveborn infant, delivered by cesarean
+- id: t_Z38_7
+  type: terminal
+  code: Z38.7
+  description: Other multiple liveborn infant, born outside hospital
+- id: t_Z38_8
+  type: terminal
+  code: Z38.8
+  description: Other multiple liveborn infant, unspecified as to place of birth

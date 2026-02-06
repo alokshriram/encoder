@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D24
+  title: Benign neoplasm of breast
+  description: Guided coding for benign neoplasm of breast
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D24
+nodes:
+- id: q_D24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: t_D24_1
+  - text: left breast
+    code: left_breast
+    next: t_D24_2
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_D24_9
+- id: t_D24_1
+  type: terminal
+  code: D24.1
+  description: Benign neoplasm of right breast
+- id: t_D24_2
+  type: terminal
+  code: D24.2
+  description: Benign neoplasm of left breast
+- id: t_D24_9
+  type: terminal
+  code: D24.9
+  description: Benign neoplasm of unspecified breast

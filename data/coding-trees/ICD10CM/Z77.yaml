@@ -1,0 +1,247 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z77
+  title: Other contact with and (suspected) exposures hazardous to health
+  description: Guided coding for other contact with and (suspected) exposures hazardous to health
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z77
+nodes:
+- id: q_Z77
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contact with and (suspected) exposure to hazardous, chiefly nonmedicinal, chemicals
+    code: contact_with_and_suspected_exp
+    next: q_Z77_0
+  - text: Contact with and (suspected) exposure to environmental pollution and hazards in the physical environment
+    code: contact_with_and_suspected_exp_2
+    next: q_Z77_1
+  - text: Contact with and (suspected) exposure to other hazardous substances
+    code: contact_with_and_suspected_exp_3
+    next: q_Z77_2
+  - text: Contact with and (suspected) exposure to war theater
+    code: contact_with_and_suspected_exp_4
+    next: q_Z77_3
+  - text: Other contact with and (suspected) exposures hazardous to health
+    code: other_contact_with_and_suspect
+    next: t_Z77_9
+- id: q_Z77_01
+  type: question
+  question: 'Select the specific type of contact with and (suspected) exposure to hazardous metals:'
+  answers:
+  - text: arsenic
+    code: arsenic
+    next: t_Z77_010
+  - text: lead
+    code: lead
+    next: t_Z77_011
+  - text: uranium
+    code: uranium
+    next: t_Z77_012
+  - text: other hazardous metals
+    code: other_hazardous_metals
+    next: t_Z77_018
+- id: q_Z77_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: aromatic amines
+    code: aromatic_amines
+    next: t_Z77_020
+  - text: benzene
+    code: benzene
+    next: t_Z77_021
+  - text: other hazardous aromatic compounds
+    code: other_hazardous_aromatic_compo
+    next: t_Z77_028
+- id: q_Z77_09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: asbestos
+    code: asbestos
+    next: t_Z77_090
+  - text: Contact with and (suspected) exposure to other hazardous, chiefly nonmedicinal, chemicals
+    code: contact_with_and_suspected_exp
+    next: t_Z77_098
+- id: q_Z77_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hazardous metals
+    code: hazardous_metals
+    next: q_Z77_01
+  - text: hazardous aromatic compounds
+    code: hazardous_aromatic_compounds
+    next: q_Z77_02
+  - text: other hazardous, chiefly nonmedicinal, chemicals
+    code: other_hazardous_chiefly_nonmed
+    next: q_Z77_09
+- id: q_Z77_11
+  type: question
+  question: 'Select the specific type of contact with and (suspected) exposure to environmental pollution:'
+  answers:
+  - text: air pollution
+    code: air_pollution
+    next: t_Z77_110
+  - text: water pollution
+    code: water_pollution
+    next: t_Z77_111
+  - text: soil pollution
+    code: soil_pollution
+    next: t_Z77_112
+  - text: other environmental pollution
+    code: other_environmental_pollution
+    next: t_Z77_118
+- id: q_Z77_12
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: mold (toxic)
+    code: mold_toxic
+    next: t_Z77_120
+  - text: harmful algae and algae toxins
+    code: harmful_algae_and_algae_toxins
+    next: t_Z77_121
+  - text: noise
+    code: noise
+    next: t_Z77_122
+  - text: radon and other naturally occurring radiation
+    code: radon_and_other_naturally_occu
+    next: t_Z77_123
+  - text: other hazards in the physical environment
+    code: other_hazards_in_the_physical_
+    next: t_Z77_128
+- id: q_Z77_1
+  type: question
+  question: 'Select the specific type of contact with and (suspected) exposure to environmental pollution and hazards in the
+    physical environment:'
+  answers:
+  - text: Contact with and (suspected) exposure to environmental pollution
+    code: contact_with_and_suspected_exp
+    next: q_Z77_11
+  - text: hazards in the physical environment
+    code: hazards_in_the_physical_enviro
+    next: q_Z77_12
+- id: q_Z77_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: potentially hazardous body fluids
+    code: potentially_hazardous_body_flu
+    next: t_Z77_21
+  - text: environmental tobacco smoke (acute) (chronic)
+    code: environmental_tobacco_smoke_ac
+    next: t_Z77_22
+  - text: Contact with and (suspected) exposure to other hazardous substances
+    code: contact_with_and_suspected_exp
+    next: t_Z77_29
+- id: q_Z77_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Gulf War theater
+    code: gulf_war_theater
+    next: t_Z77_31
+  - text: other war theater
+    code: other_war_theater
+    next: t_Z77_39
+- id: t_Z77_010
+  type: terminal
+  code: Z77.010
+  description: Contact with and (suspected) exposure to arsenic
+- id: t_Z77_011
+  type: terminal
+  code: Z77.011
+  description: Contact with and (suspected) exposure to lead
+- id: t_Z77_012
+  type: terminal
+  code: Z77.012
+  description: Contact with and (suspected) exposure to uranium
+- id: t_Z77_018
+  type: terminal
+  code: Z77.018
+  description: Contact with and (suspected) exposure to other hazardous metals
+- id: t_Z77_020
+  type: terminal
+  code: Z77.020
+  description: Contact with and (suspected) exposure to aromatic amines
+- id: t_Z77_021
+  type: terminal
+  code: Z77.021
+  description: Contact with and (suspected) exposure to benzene
+- id: t_Z77_028
+  type: terminal
+  code: Z77.028
+  description: Contact with and (suspected) exposure to other hazardous aromatic compounds
+- id: t_Z77_090
+  type: terminal
+  code: Z77.090
+  description: Contact with and (suspected) exposure to asbestos
+- id: t_Z77_098
+  type: terminal
+  code: Z77.098
+  description: Contact with and (suspected) exposure to other hazardous, chiefly nonmedicinal, chemicals
+- id: t_Z77_110
+  type: terminal
+  code: Z77.110
+  description: Contact with and (suspected) exposure to air pollution
+- id: t_Z77_111
+  type: terminal
+  code: Z77.111
+  description: Contact with and (suspected) exposure to water pollution
+- id: t_Z77_112
+  type: terminal
+  code: Z77.112
+  description: Contact with and (suspected) exposure to soil pollution
+- id: t_Z77_118
+  type: terminal
+  code: Z77.118
+  description: Contact with and (suspected) exposure to other environmental pollution
+- id: t_Z77_120
+  type: terminal
+  code: Z77.120
+  description: Contact with and (suspected) exposure to mold (toxic)
+- id: t_Z77_121
+  type: terminal
+  code: Z77.121
+  description: Contact with and (suspected) exposure to harmful algae and algae toxins
+- id: t_Z77_122
+  type: terminal
+  code: Z77.122
+  description: Contact with and (suspected) exposure to noise
+- id: t_Z77_123
+  type: terminal
+  code: Z77.123
+  description: Contact with and (suspected) exposure to radon and other naturally occurring radiation
+- id: t_Z77_128
+  type: terminal
+  code: Z77.128
+  description: Contact with and (suspected) exposure to other hazards in the physical environment
+- id: t_Z77_21
+  type: terminal
+  code: Z77.21
+  description: Contact with and (suspected) exposure to potentially hazardous body fluids
+- id: t_Z77_22
+  type: terminal
+  code: Z77.22
+  description: Contact with and (suspected) exposure to environmental tobacco smoke (acute) (chronic)
+- id: t_Z77_29
+  type: terminal
+  code: Z77.29
+  description: Contact with and (suspected) exposure to other hazardous substances
+- id: t_Z77_31
+  type: terminal
+  code: Z77.31
+  description: Contact with and (suspected) exposure to Gulf War theater
+- id: t_Z77_39
+  type: terminal
+  code: Z77.39
+  description: Contact with and (suspected) exposure to other war theater
+- id: t_Z77_9
+  type: terminal
+  code: Z77.9
+  description: Other contact with and (suspected) exposures hazardous to health

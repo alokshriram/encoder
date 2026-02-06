@@ -1,0 +1,844 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E10
+  title: Type 1 diabetes mellitus
+  description: Guided coding for type 1 diabetes mellitus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E10
+nodes:
+- id: q_E10
+  type: question
+  question: 'Select the specific type of type 1 diabetes mellitus:'
+  answers:
+  - text: with ketoacidosis
+    code: with_ketoacidosis
+    next: q_E10_1
+  - text: with kidney complications
+    code: with_kidney_complications
+    next: q_E10_2
+  - text: with ophthalmic complications
+    code: with_ophthalmic_complications
+    next: q_E10_3
+  - text: with neurological complications
+    code: with_neurological_complication
+    next: q_E10_4
+  - text: with circulatory complications
+    code: with_circulatory_complications
+    next: q_E10_5
+  - text: with other specified complications
+    code: with_other_specified_complicat
+    next: q_E10_6
+  - text: with unspecified complications
+    code: with_unspecified_complications
+    next: t_E10_8
+  - text: without complications
+    code: without_complications
+    next: t_E10_9
+  - text: presymptomatic
+    code: presymptomatic
+    next: q_E10_A
+- id: q_E10_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_E10_10
+  - text: with coma
+    code: with_coma
+    next: t_E10_11
+- id: q_E10_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: diabetic nephropathy
+    code: diabetic_nephropathy
+    next: t_E10_21
+  - text: diabetic chronic kidney disease
+    code: diabetic_chronic_kidney_diseas
+    next: t_E10_22
+  - text: other diabetic kidney complication
+    code: other_diabetic_kidney_complica
+    next: t_E10_29
+- id: q_E10_31
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: t_E10_311
+  - text: without macular edema
+    code: without_macular_edema
+    next: t_E10_319
+- id: q_E10_321
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3211
+  - text: left eye
+    code: left_eye
+    next: t_E10_3212
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3219
+- id: q_E10_329
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3291
+  - text: left eye
+    code: left_eye
+    next: t_E10_3292
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3293
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3299
+- id: q_E10_32
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E10_321
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E10_329
+- id: q_E10_331
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3311
+  - text: left eye
+    code: left_eye
+    next: t_E10_3312
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3313
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3319
+- id: q_E10_339
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3391
+  - text: left eye
+    code: left_eye
+    next: t_E10_3392
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3393
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3399
+- id: q_E10_33
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E10_331
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E10_339
+- id: q_E10_341
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3411
+  - text: left eye
+    code: left_eye
+    next: t_E10_3412
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3413
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3419
+- id: q_E10_349
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3491
+  - text: left eye
+    code: left_eye
+    next: t_E10_3492
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3493
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3499
+- id: q_E10_34
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E10_341
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E10_349
+- id: q_E10_351
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3511
+  - text: left eye
+    code: left_eye
+    next: t_E10_3512
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3513
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3519
+- id: q_E10_352
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3521
+  - text: left eye
+    code: left_eye
+    next: t_E10_3522
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3523
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3529
+- id: q_E10_353
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3531
+  - text: left eye
+    code: left_eye
+    next: t_E10_3532
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3533
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3539
+- id: q_E10_354
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3541
+  - text: left eye
+    code: left_eye
+    next: t_E10_3542
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3543
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3549
+- id: q_E10_355
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3551
+  - text: left eye
+    code: left_eye
+    next: t_E10_3552
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3553
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3559
+- id: q_E10_359
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_3591
+  - text: left eye
+    code: left_eye
+    next: t_E10_3592
+  - text: bilateral
+    code: bilateral
+    next: t_E10_3593
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_3599
+- id: q_E10_35
+  type: question
+  question: 'Select the specific type of type 1 diabetes mellitus with proliferative diabetic retinopathy:'
+  answers:
+  - text: with macular edema
+    code: with_macular_edema
+    next: q_E10_351
+  - text: with traction retinal detachment involving the macula
+    code: with_traction_retinal_detachme
+    next: q_E10_352
+  - text: with traction retinal detachment not involving the macula
+    code: with_traction_retinal_detachme_2
+    next: q_E10_353
+  - text: with combined traction retinal detachment and rhegmatogenous retinal detachment
+    code: with_combined_traction_retinal
+    next: q_E10_354
+  - text: stable proliferative diabetic retinopathy
+    code: stable_proliferative_diabetic_
+    next: q_E10_355
+  - text: without macular edema
+    code: without_macular_edema
+    next: q_E10_359
+- id: q_E10_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_E10_37X1
+  - text: left eye
+    code: left_eye
+    next: t_E10_37X2
+  - text: bilateral
+    code: bilateral
+    next: t_E10_37X3
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_E10_37X9
+- id: q_E10_3
+  type: question
+  question: 'Select the specific type of type 1 diabetes mellitus with ophthalmic complications:'
+  answers:
+  - text: unspecified diabetic retinopathy
+    code: unspecified_diabetic_retinopat
+    next: q_E10_31
+  - text: mild nonproliferative diabetic retinopathy
+    code: mild_nonproliferative_diabetic
+    next: q_E10_32
+  - text: moderate nonproliferative diabetic retinopathy
+    code: moderate_nonproliferative_diab
+    next: q_E10_33
+  - text: severe nonproliferative diabetic retinopathy
+    code: severe_nonproliferative_diabet
+    next: q_E10_34
+  - text: proliferative diabetic retinopathy
+    code: proliferative_diabetic_retinop
+    next: q_E10_35
+  - text: diabetic cataract
+    code: diabetic_cataract
+    next: t_E10_36
+  - text: diabetic macular edema, resolved following treatment
+    code: diabetic_macular_edema_resolve
+    next: q_E10_37
+  - text: other diabetic ophthalmic complication
+    code: other_diabetic_ophthalmic_comp
+    next: t_E10_39
+- id: q_E10_4
+  type: question
+  question: 'Select the specific type of type 1 diabetes mellitus with neurological complications:'
+  answers:
+  - text: diabetic neuropathy, unspecified
+    code: diabetic_neuropathy_unspecifie
+    next: t_E10_40
+  - text: diabetic mononeuropathy
+    code: diabetic_mononeuropathy
+    next: t_E10_41
+  - text: diabetic polyneuropathy
+    code: diabetic_polyneuropathy
+    next: t_E10_42
+  - text: diabetic autonomic (poly)neuropathy
+    code: diabetic_autonomic_poly_neurop
+    next: t_E10_43
+  - text: diabetic amyotrophy
+    code: diabetic_amyotrophy
+    next: t_E10_44
+  - text: other diabetic neurological complication
+    code: other_diabetic_neurological_co
+    next: t_E10_49
+- id: q_E10_5
+  type: question
+  question: Are complications present?
+  answers:
+  - text: diabetic peripheral angiopathy without gangrene
+    code: diabetic_peripheral_angiopathy
+    next: t_E10_51
+  - text: diabetic peripheral angiopathy with gangrene
+    code: diabetic_peripheral_angiopathy_2
+    next: t_E10_52
+  - text: other circulatory complications
+    code: other_circulatory_complication
+    next: t_E10_59
+- id: q_E10_61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: neuropathic arthropathy
+    code: neuropathic_arthropathy
+    next: t_E10_610
+  - text: other diabetic arthropathy
+    code: other_diabetic_arthropathy
+    next: t_E10_618
+- id: q_E10_62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diabetic dermatitis
+    code: diabetic_dermatitis
+    next: t_E10_620
+  - text: foot ulcer
+    code: foot_ulcer
+    next: t_E10_621
+  - text: other skin ulcer
+    code: other_skin_ulcer
+    next: t_E10_622
+  - text: other skin complications
+    code: other_skin_complications
+    next: t_E10_628
+- id: q_E10_63
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: periodontal disease
+    code: periodontal_disease
+    next: t_E10_630
+  - text: other oral complications
+    code: other_oral_complications
+    next: t_E10_638
+- id: q_E10_64
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with coma
+    code: with_coma
+    next: t_E10_641
+  - text: without coma
+    code: without_coma
+    next: t_E10_649
+- id: q_E10_6
+  type: question
+  question: 'Select the specific type of type 1 diabetes mellitus with other specified complications:'
+  answers:
+  - text: diabetic arthropathy
+    code: diabetic_arthropathy
+    next: q_E10_61
+  - text: skin complications
+    code: skin_complications
+    next: q_E10_62
+  - text: oral complications
+    code: oral_complications
+    next: q_E10_63
+  - text: hypoglycemia
+    code: hypoglycemia
+    next: q_E10_64
+  - text: hyperglycemia
+    code: hyperglycemia
+    next: t_E10_65
+  - text: complication
+    code: complication
+    next: t_E10_69
+- id: q_E10_A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E10_A0
+  - text: Stage 1
+    code: stage_1
+    next: t_E10_A1
+  - text: Stage 2
+    code: stage_2
+    next: t_E10_A2
+- id: t_E10_10
+  type: terminal
+  code: E10.10
+  description: Type 1 diabetes mellitus with ketoacidosis without coma
+- id: t_E10_11
+  type: terminal
+  code: E10.11
+  description: Type 1 diabetes mellitus with ketoacidosis with coma
+- id: t_E10_21
+  type: terminal
+  code: E10.21
+  description: Type 1 diabetes mellitus with diabetic nephropathy
+- id: t_E10_22
+  type: terminal
+  code: E10.22
+  description: Type 1 diabetes mellitus with diabetic chronic kidney disease
+- id: t_E10_29
+  type: terminal
+  code: E10.29
+  description: Type 1 diabetes mellitus with other diabetic kidney complication
+- id: t_E10_311
+  type: terminal
+  code: E10.311
+  description: Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema
+- id: t_E10_319
+  type: terminal
+  code: E10.319
+  description: Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+- id: t_E10_3211
+  type: terminal
+  code: E10.3211
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E10_3212
+  type: terminal
+  code: E10.3212
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E10_3213
+  type: terminal
+  code: E10.3213
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E10_3219
+  type: terminal
+  code: E10.3219
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+- id: t_E10_3291
+  type: terminal
+  code: E10.3291
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E10_3292
+  type: terminal
+  code: E10.3292
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E10_3293
+  type: terminal
+  code: E10.3293
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E10_3299
+  type: terminal
+  code: E10.3299
+  description: Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E10_3311
+  type: terminal
+  code: E10.3311
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E10_3312
+  type: terminal
+  code: E10.3312
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E10_3313
+  type: terminal
+  code: E10.3313
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E10_3319
+  type: terminal
+  code: E10.3319
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified
+    eye
+- id: t_E10_3391
+  type: terminal
+  code: E10.3391
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E10_3392
+  type: terminal
+  code: E10.3392
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E10_3393
+  type: terminal
+  code: E10.3393
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E10_3399
+  type: terminal
+  code: E10.3399
+  description: Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E10_3411
+  type: terminal
+  code: E10.3411
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+- id: t_E10_3412
+  type: terminal
+  code: E10.3412
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+- id: t_E10_3413
+  type: terminal
+  code: E10.3413
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E10_3419
+  type: terminal
+  code: E10.3419
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified
+    eye
+- id: t_E10_3491
+  type: terminal
+  code: E10.3491
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+- id: t_E10_3492
+  type: terminal
+  code: E10.3492
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+- id: t_E10_3493
+  type: terminal
+  code: E10.3493
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E10_3499
+  type: terminal
+  code: E10.3499
+  description: Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified
+    eye
+- id: t_E10_3511
+  type: terminal
+  code: E10.3511
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+- id: t_E10_3512
+  type: terminal
+  code: E10.3512
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+- id: t_E10_3513
+  type: terminal
+  code: E10.3513
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+- id: t_E10_3519
+  type: terminal
+  code: E10.3519
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+- id: t_E10_3521
+  type: terminal
+  code: E10.3521
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, right eye
+- id: t_E10_3522
+  type: terminal
+  code: E10.3522
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, left eye
+- id: t_E10_3523
+  type: terminal
+  code: E10.3523
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, bilateral
+- id: t_E10_3529
+  type: terminal
+  code: E10.3529
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving
+    the macula, unspecified eye
+- id: t_E10_3531
+  type: terminal
+  code: E10.3531
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, right eye
+- id: t_E10_3532
+  type: terminal
+  code: E10.3532
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, left eye
+- id: t_E10_3533
+  type: terminal
+  code: E10.3533
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, bilateral
+- id: t_E10_3539
+  type: terminal
+  code: E10.3539
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving
+    the macula, unspecified eye
+- id: t_E10_3541
+  type: terminal
+  code: E10.3541
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, right eye
+- id: t_E10_3542
+  type: terminal
+  code: E10.3542
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, left eye
+- id: t_E10_3543
+  type: terminal
+  code: E10.3543
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, bilateral
+- id: t_E10_3549
+  type: terminal
+  code: E10.3549
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment
+    and rhegmatogenous retinal detachment, unspecified eye
+- id: t_E10_3551
+  type: terminal
+  code: E10.3551
+  description: Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+- id: t_E10_3552
+  type: terminal
+  code: E10.3552
+  description: Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+- id: t_E10_3553
+  type: terminal
+  code: E10.3553
+  description: Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+- id: t_E10_3559
+  type: terminal
+  code: E10.3559
+  description: Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+- id: t_E10_3591
+  type: terminal
+  code: E10.3591
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+- id: t_E10_3592
+  type: terminal
+  code: E10.3592
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+- id: t_E10_3593
+  type: terminal
+  code: E10.3593
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+- id: t_E10_3599
+  type: terminal
+  code: E10.3599
+  description: Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+- id: t_E10_36
+  type: terminal
+  code: E10.36
+  description: Type 1 diabetes mellitus with diabetic cataract
+- id: t_E10_37X1
+  type: terminal
+  code: E10.37X1
+  description: Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+- id: t_E10_37X2
+  type: terminal
+  code: E10.37X2
+  description: Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+- id: t_E10_37X3
+  type: terminal
+  code: E10.37X3
+  description: Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+- id: t_E10_37X9
+  type: terminal
+  code: E10.37X9
+  description: Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+- id: t_E10_39
+  type: terminal
+  code: E10.39
+  description: Type 1 diabetes mellitus with other diabetic ophthalmic complication
+- id: t_E10_40
+  type: terminal
+  code: E10.40
+  description: Type 1 diabetes mellitus with diabetic neuropathy, unspecified
+- id: t_E10_41
+  type: terminal
+  code: E10.41
+  description: Type 1 diabetes mellitus with diabetic mononeuropathy
+- id: t_E10_42
+  type: terminal
+  code: E10.42
+  description: Type 1 diabetes mellitus with diabetic polyneuropathy
+- id: t_E10_43
+  type: terminal
+  code: E10.43
+  description: Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy
+- id: t_E10_44
+  type: terminal
+  code: E10.44
+  description: Type 1 diabetes mellitus with diabetic amyotrophy
+- id: t_E10_49
+  type: terminal
+  code: E10.49
+  description: Type 1 diabetes mellitus with other diabetic neurological complication
+- id: t_E10_51
+  type: terminal
+  code: E10.51
+  description: Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+- id: t_E10_52
+  type: terminal
+  code: E10.52
+  description: Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+- id: t_E10_59
+  type: terminal
+  code: E10.59
+  description: Type 1 diabetes mellitus with other circulatory complications
+- id: t_E10_610
+  type: terminal
+  code: E10.610
+  description: Type 1 diabetes mellitus with diabetic neuropathic arthropathy
+- id: t_E10_618
+  type: terminal
+  code: E10.618
+  description: Type 1 diabetes mellitus with other diabetic arthropathy
+- id: t_E10_620
+  type: terminal
+  code: E10.620
+  description: Type 1 diabetes mellitus with diabetic dermatitis
+- id: t_E10_621
+  type: terminal
+  code: E10.621
+  description: Type 1 diabetes mellitus with foot ulcer
+- id: t_E10_622
+  type: terminal
+  code: E10.622
+  description: Type 1 diabetes mellitus with other skin ulcer
+- id: t_E10_628
+  type: terminal
+  code: E10.628
+  description: Type 1 diabetes mellitus with other skin complications
+- id: t_E10_630
+  type: terminal
+  code: E10.630
+  description: Type 1 diabetes mellitus with periodontal disease
+- id: t_E10_638
+  type: terminal
+  code: E10.638
+  description: Type 1 diabetes mellitus with other oral complications
+- id: t_E10_641
+  type: terminal
+  code: E10.641
+  description: Type 1 diabetes mellitus with hypoglycemia with coma
+- id: t_E10_649
+  type: terminal
+  code: E10.649
+  description: Type 1 diabetes mellitus with hypoglycemia without coma
+- id: t_E10_65
+  type: terminal
+  code: E10.65
+  description: Type 1 diabetes mellitus with hyperglycemia
+- id: t_E10_69
+  type: terminal
+  code: E10.69
+  description: Type 1 diabetes mellitus with other specified complication
+- id: t_E10_8
+  type: terminal
+  code: E10.8
+  description: Type 1 diabetes mellitus with unspecified complications
+- id: t_E10_9
+  type: terminal
+  code: E10.9
+  description: Type 1 diabetes mellitus without complications
+- id: t_E10_A0
+  type: terminal
+  code: E10.A0
+  description: Type 1 diabetes mellitus, presymptomatic, unspecified
+- id: t_E10_A1
+  type: terminal
+  code: E10.A1
+  description: Type 1 diabetes mellitus, presymptomatic, Stage 1
+- id: t_E10_A2
+  type: terminal
+  code: E10.A2
+  description: Type 1 diabetes mellitus, presymptomatic, Stage 2

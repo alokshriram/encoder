@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D14
+  title: Benign neoplasm of middle ear and respiratory system
+  description: Guided coding for benign neoplasm of middle ear and respiratory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D14
+nodes:
+- id: q_D14
+  type: question
+  question: 'Select the specific type of benign neoplasm of middle ear and respiratory system:'
+  answers:
+  - text: ear, nasal cavity and accessory sinuses
+    code: ear_nasal_cavity_and_accessory
+    next: t_D14_0
+  - text: larynx
+    code: larynx
+    next: t_D14_1
+  - text: trachea
+    code: trachea
+    next: t_D14_2
+  - text: bronchus and lung
+    code: bronchus_and_lung
+    next: q_D14_3
+  - text: respiratory system, unspecified
+    code: respiratory_system_unspecified
+    next: t_D14_4
+- id: q_D14_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus and lung
+    code: unspecified_bronchus_and_lung
+    next: t_D14_30
+  - text: right bronchus and lung
+    code: right_bronchus_and_lung
+    next: t_D14_31
+  - text: left bronchus and lung
+    code: left_bronchus_and_lung
+    next: t_D14_32
+- id: t_D14_0
+  type: terminal
+  code: D14.0
+  description: Benign neoplasm of middle ear, nasal cavity and accessory sinuses
+- id: t_D14_1
+  type: terminal
+  code: D14.1
+  description: Benign neoplasm of larynx
+- id: t_D14_2
+  type: terminal
+  code: D14.2
+  description: Benign neoplasm of trachea
+- id: t_D14_30
+  type: terminal
+  code: D14.30
+  description: Benign neoplasm of unspecified bronchus and lung
+- id: t_D14_31
+  type: terminal
+  code: D14.31
+  description: Benign neoplasm of right bronchus and lung
+- id: t_D14_32
+  type: terminal
+  code: D14.32
+  description: Benign neoplasm of left bronchus and lung
+- id: t_D14_4
+  type: terminal
+  code: D14.4
+  description: Benign neoplasm of respiratory system, unspecified

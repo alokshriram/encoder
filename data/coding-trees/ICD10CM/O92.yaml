@@ -1,0 +1,198 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O92
+  title: Other disorders of breast and disorders of lactation associated with pregnancy and the puerperium
+  description: Guided coding for other disorders of breast and disorders of lactation associated with pregnancy and the puerperium
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O92
+nodes:
+- id: q_O92
+  type: question
+  question: 'Select the specific type of other disorders of breast and disorders of lactation associated with pregnancy and
+    the puerperium:'
+  answers:
+  - text: Retracted nipple associated with pregnancy, the puerperium, and lactation
+    code: retracted_nipple_associated_wi
+    next: q_O92_0
+  - text: Cracked nipple associated with pregnancy, the puerperium, and lactation
+    code: cracked_nipple_associated_with
+    next: q_O92_1
+  - text: and unspecified disorders of breast associated with pregnancy and the puerperium
+    code: and_unspecified_disorders_of_b
+    next: q_O92_2
+  - text: Agalactia
+    code: agalactia
+    next: t_O92_3
+  - text: Hypogalactia
+    code: hypogalactia
+    next: t_O92_4
+  - text: Suppressed lactation
+    code: suppressed_lactation
+    next: t_O92_5
+  - text: Galactorrhea
+    code: galactorrhea
+    next: t_O92_6
+  - text: and unspecified disorders of lactation
+    code: and_unspecified_disorders_of_l
+    next: q_O92_7
+- id: q_O92_01
+  type: question
+  question: 'Select the specific type of retracted nipple associated with pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O92_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O92_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O92_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O92_019
+- id: q_O92_0
+  type: question
+  question: 'Select the specific type of retracted nipple associated with pregnancy, the puerperium, and lactation:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O92_01
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O92_02
+  - text: lactation
+    code: lactation
+    next: t_O92_03
+- id: q_O92_11
+  type: question
+  question: 'Select the specific type of cracked nipple associated with pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O92_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O92_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O92_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O92_119
+- id: q_O92_1
+  type: question
+  question: 'Select the specific type of cracked nipple associated with pregnancy, the puerperium, and lactation:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O92_11
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O92_12
+  - text: lactation
+    code: lactation
+    next: t_O92_13
+- id: q_O92_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified disorder of breast associated with pregnancy and the puerperium
+    code: unspecified_disorder_of_breast
+    next: t_O92_20
+  - text: disorders of breast associated with pregnancy and the puerperium
+    code: disorders_of_breast_associated
+    next: t_O92_29
+- id: q_O92_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified disorders of lactation
+    code: unspecified_disorders_of_lacta
+    next: t_O92_70
+  - text: disorders of lactation
+    code: disorders_of_lactation
+    next: t_O92_79
+- id: t_O92_011
+  type: terminal
+  code: O92.011
+  description: Retracted nipple associated with pregnancy, first trimester
+- id: t_O92_012
+  type: terminal
+  code: O92.012
+  description: Retracted nipple associated with pregnancy, second trimester
+- id: t_O92_013
+  type: terminal
+  code: O92.013
+  description: Retracted nipple associated with pregnancy, third trimester
+- id: t_O92_019
+  type: terminal
+  code: O92.019
+  description: Retracted nipple associated with pregnancy, unspecified trimester
+- id: t_O92_02
+  type: terminal
+  code: O92.02
+  description: Retracted nipple associated with the puerperium
+- id: t_O92_03
+  type: terminal
+  code: O92.03
+  description: Retracted nipple associated with lactation
+- id: t_O92_111
+  type: terminal
+  code: O92.111
+  description: Cracked nipple associated with pregnancy, first trimester
+- id: t_O92_112
+  type: terminal
+  code: O92.112
+  description: Cracked nipple associated with pregnancy, second trimester
+- id: t_O92_113
+  type: terminal
+  code: O92.113
+  description: Cracked nipple associated with pregnancy, third trimester
+- id: t_O92_119
+  type: terminal
+  code: O92.119
+  description: Cracked nipple associated with pregnancy, unspecified trimester
+- id: t_O92_12
+  type: terminal
+  code: O92.12
+  description: Cracked nipple associated with the puerperium
+- id: t_O92_13
+  type: terminal
+  code: O92.13
+  description: Cracked nipple associated with lactation
+- id: t_O92_20
+  type: terminal
+  code: O92.20
+  description: Unspecified disorder of breast associated with pregnancy and the puerperium
+- id: t_O92_29
+  type: terminal
+  code: O92.29
+  description: Other disorders of breast associated with pregnancy and the puerperium
+- id: t_O92_3
+  type: terminal
+  code: O92.3
+  description: Agalactia
+- id: t_O92_4
+  type: terminal
+  code: O92.4
+  description: Hypogalactia
+- id: t_O92_5
+  type: terminal
+  code: O92.5
+  description: Suppressed lactation
+- id: t_O92_6
+  type: terminal
+  code: O92.6
+  description: Galactorrhea
+- id: t_O92_70
+  type: terminal
+  code: O92.70
+  description: Unspecified disorders of lactation
+- id: t_O92_79
+  type: terminal
+  code: O92.79
+  description: Other disorders of lactation

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K21
+  title: Gastro-esophageal reflux disease
+  description: Guided coding for gastro-esophageal reflux disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K21
+nodes:
+- id: q_K21
+  type: question
+  question: 'Select the specific type of gastro-esophageal reflux disease:'
+  answers:
+  - text: with esophagitis
+    code: with_esophagitis
+    next: q_K21_0
+  - text: without esophagitis
+    code: without_esophagitis
+    next: t_K21_9
+- id: q_K21_0
+  type: question
+  question: 'Select the specific type of gastro-esophageal reflux disease with esophagitis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K21_00
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K21_01
+- id: t_K21_00
+  type: terminal
+  code: K21.00
+  description: Gastro-esophageal reflux disease with esophagitis, without bleeding
+- id: t_K21_01
+  type: terminal
+  code: K21.01
+  description: Gastro-esophageal reflux disease with esophagitis, with bleeding
+- id: t_K21_9
+  type: terminal
+  code: K21.9
+  description: Gastro-esophageal reflux disease without esophagitis

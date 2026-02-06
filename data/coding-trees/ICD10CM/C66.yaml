@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C66
+  title: Malignant neoplasm of ureter
+  description: Guided coding for malignant neoplasm of ureter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C66
+nodes:
+- id: q_C66
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ureter
+    code: right_ureter
+    next: t_C66_1
+  - text: left ureter
+    code: left_ureter
+    next: t_C66_2
+  - text: unspecified ureter
+    code: unspecified_ureter
+    next: t_C66_9
+- id: t_C66_1
+  type: terminal
+  code: C66.1
+  description: Malignant neoplasm of right ureter
+- id: t_C66_2
+  type: terminal
+  code: C66.2
+  description: Malignant neoplasm of left ureter
+- id: t_C66_9
+  type: terminal
+  code: C66.9
+  description: Malignant neoplasm of unspecified ureter

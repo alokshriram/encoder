@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X19
+  title: Contact with other heat and hot substances
+  description: Guided coding for contact with other heat and hot substances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X19
+nodes:
+- id: q_X19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X19_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X19_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X19_XXXS
+- id: t_X19_XXXA
+  type: terminal
+  code: X19.XXXA
+  description: Contact with other heat and hot substances, initial encounter
+- id: t_X19_XXXD
+  type: terminal
+  code: X19.XXXD
+  description: Contact with other heat and hot substances, subsequent encounter
+- id: t_X19_XXXS
+  type: terminal
+  code: X19.XXXS
+  description: Contact with other heat and hot substances, sequela

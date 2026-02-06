@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N85
+  title: Other noninflammatory disorders of uterus, except cervix
+  description: Guided coding for other noninflammatory disorders of uterus, except cervix
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N85
+nodes:
+- id: q_N85
+  type: question
+  question: 'Select the specific type of other noninflammatory disorders of uterus, except cervix:'
+  answers:
+  - text: Endometrial hyperplasia
+    code: endometrial_hyperplasia
+    next: q_N85_0
+  - text: Hypertrophy of uterus
+    code: hypertrophy_of_uterus
+    next: t_N85_2
+  - text: Subinvolution of uterus
+    code: subinvolution_of_uterus
+    next: t_N85_3
+  - text: Malposition of uterus
+    code: malposition_of_uterus
+    next: t_N85_4
+  - text: Inversion of uterus
+    code: inversion_of_uterus
+    next: t_N85_5
+  - text: Intrauterine synechiae
+    code: intrauterine_synechiae
+    next: t_N85_6
+  - text: Hematometra
+    code: hematometra
+    next: t_N85_7
+  - text: specified noninflammatory disorders of uterus
+    code: specified_noninflammatory_diso
+    next: t_N85_8
+  - text: Noninflammatory disorder of uterus, unspecified
+    code: noninflammatory_disorder_of_ut
+    next: t_N85_9
+  - text: Isthmocele
+    code: isthmocele
+    next: t_N85_A
+- id: q_N85_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N85_00
+  - text: Benign endometrial hyperplasia
+    code: benign_endometrial_hyperplasia
+    next: t_N85_01
+  - text: intraepithelial neoplasia [EIN]
+    code: intraepithelial_neoplasia_ein
+    next: t_N85_02
+- id: t_N85_00
+  type: terminal
+  code: N85.00
+  description: Endometrial hyperplasia, unspecified
+- id: t_N85_01
+  type: terminal
+  code: N85.01
+  description: Benign endometrial hyperplasia
+- id: t_N85_02
+  type: terminal
+  code: N85.02
+  description: Endometrial intraepithelial neoplasia [EIN]
+- id: t_N85_2
+  type: terminal
+  code: N85.2
+  description: Hypertrophy of uterus
+- id: t_N85_3
+  type: terminal
+  code: N85.3
+  description: Subinvolution of uterus
+- id: t_N85_4
+  type: terminal
+  code: N85.4
+  description: Malposition of uterus
+- id: t_N85_5
+  type: terminal
+  code: N85.5
+  description: Inversion of uterus
+- id: t_N85_6
+  type: terminal
+  code: N85.6
+  description: Intrauterine synechiae
+- id: t_N85_7
+  type: terminal
+  code: N85.7
+  description: Hematometra
+- id: t_N85_8
+  type: terminal
+  code: N85.8
+  description: Other specified noninflammatory disorders of uterus
+- id: t_N85_9
+  type: terminal
+  code: N85.9
+  description: Noninflammatory disorder of uterus, unspecified
+- id: t_N85_A
+  type: terminal
+  code: N85.A
+  description: Isthmocele

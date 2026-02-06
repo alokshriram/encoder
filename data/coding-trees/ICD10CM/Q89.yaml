@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q89
+  title: Other congenital malformations, not elsewhere classified
+  description: Guided coding for other congenital malformations, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q89
+nodes:
+- id: q_Q89
+  type: question
+  question: 'Select the specific type of other congenital malformations, not elsewhere classified:'
+  answers:
+  - text: Congenital absence and malformations of spleen
+    code: congenital_absence_and_malform
+    next: q_Q89_0
+  - text: Congenital malformations of adrenal gland
+    code: congenital_malformations_of_ad
+    next: t_Q89_1
+  - text: Congenital malformations of other endocrine glands
+    code: congenital_malformations_of_ot
+    next: t_Q89_2
+  - text: Situs inversus
+    code: situs_inversus
+    next: t_Q89_3
+  - text: Conjoined twins
+    code: conjoined_twins
+    next: t_Q89_4
+  - text: Multiple congenital malformations, not elsewhere classified
+    code: multiple_congenital_malformati
+    next: t_Q89_7
+  - text: specified congenital malformations
+    code: specified_congenital_malformat
+    next: q_Q89_8
+  - text: Congenital malformation, unspecified
+    code: congenital_malformation_unspec
+    next: t_Q89_9
+- id: q_Q89_0
+  type: question
+  question: 'Select the specific type of congenital absence and malformations of spleen:'
+  answers:
+  - text: Asplenia (congenital)
+    code: asplenia_congenital
+    next: t_Q89_01
+  - text: malformations of spleen
+    code: malformations_of_spleen
+    next: t_Q89_09
+- id: q_Q89_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Kabuki syndrome
+    code: kabuki_syndrome
+    next: t_Q89_81
+  - text: Other specified congenital malformations
+    code: other_specified_congenital_mal
+    next: t_Q89_89
+- id: t_Q89_01
+  type: terminal
+  code: Q89.01
+  description: Asplenia (congenital)
+- id: t_Q89_09
+  type: terminal
+  code: Q89.09
+  description: Congenital malformations of spleen
+- id: t_Q89_1
+  type: terminal
+  code: Q89.1
+  description: Congenital malformations of adrenal gland
+- id: t_Q89_2
+  type: terminal
+  code: Q89.2
+  description: Congenital malformations of other endocrine glands
+- id: t_Q89_3
+  type: terminal
+  code: Q89.3
+  description: Situs inversus
+- id: t_Q89_4
+  type: terminal
+  code: Q89.4
+  description: Conjoined twins
+- id: t_Q89_7
+  type: terminal
+  code: Q89.7
+  description: Multiple congenital malformations, not elsewhere classified
+- id: t_Q89_81
+  type: terminal
+  code: Q89.81
+  description: Kabuki syndrome
+- id: t_Q89_89
+  type: terminal
+  code: Q89.89
+  description: Other specified congenital malformations
+- id: t_Q89_9
+  type: terminal
+  code: Q89.9
+  description: Congenital malformation, unspecified

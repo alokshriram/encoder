@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K29
+  title: Gastritis and duodenitis
+  description: Guided coding for gastritis and duodenitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K29
+nodes:
+- id: q_K29
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute gastritis
+    code: acute_gastritis
+    next: q_K29_0
+  - text: Alcoholic gastritis
+    code: alcoholic_gastritis
+    next: q_K29_2
+  - text: Chronic superficial gastritis
+    code: chronic_superficial_gastritis
+    next: q_K29_3
+  - text: Chronic atrophic gastritis
+    code: chronic_atrophic_gastritis
+    next: q_K29_4
+  - text: Unspecified chronic gastritis
+    code: unspecified_chronic_gastritis
+    next: q_K29_5
+  - text: Other gastritis
+    code: other_gastritis
+    next: q_K29_6
+  - text: Gastritis, unspecified
+    code: gastritis_unspecified
+    next: q_K29_7
+  - text: Duodenitis
+    code: duodenitis
+    next: q_K29_8
+  - text: Gastroduodenitis, unspecified
+    code: gastroduodenitis_unspecified
+    next: q_K29_9
+- id: q_K29_0
+  type: question
+  question: 'Select the specific type of acute gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_00
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_01
+- id: q_K29_2
+  type: question
+  question: 'Select the specific type of alcoholic gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_20
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_21
+- id: q_K29_3
+  type: question
+  question: 'Select the specific type of chronic superficial gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_30
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_31
+- id: q_K29_4
+  type: question
+  question: 'Select the specific type of chronic atrophic gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_40
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_41
+- id: q_K29_5
+  type: question
+  question: 'Select the specific type of unspecified chronic gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_50
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_51
+- id: q_K29_6
+  type: question
+  question: 'Select the specific type of other gastritis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_60
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_61
+- id: q_K29_7
+  type: question
+  question: 'Select the specific type of gastritis, unspecified:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_70
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_71
+- id: q_K29_8
+  type: question
+  question: 'Select the specific type of duodenitis:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_80
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_81
+- id: q_K29_9
+  type: question
+  question: 'Select the specific type of gastroduodenitis, unspecified:'
+  answers:
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K29_90
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K29_91
+- id: t_K29_00
+  type: terminal
+  code: K29.00
+  description: Acute gastritis without bleeding
+- id: t_K29_01
+  type: terminal
+  code: K29.01
+  description: Acute gastritis with bleeding
+- id: t_K29_20
+  type: terminal
+  code: K29.20
+  description: Alcoholic gastritis without bleeding
+- id: t_K29_21
+  type: terminal
+  code: K29.21
+  description: Alcoholic gastritis with bleeding
+- id: t_K29_30
+  type: terminal
+  code: K29.30
+  description: Chronic superficial gastritis without bleeding
+- id: t_K29_31
+  type: terminal
+  code: K29.31
+  description: Chronic superficial gastritis with bleeding
+- id: t_K29_40
+  type: terminal
+  code: K29.40
+  description: Chronic atrophic gastritis without bleeding
+- id: t_K29_41
+  type: terminal
+  code: K29.41
+  description: Chronic atrophic gastritis with bleeding
+- id: t_K29_50
+  type: terminal
+  code: K29.50
+  description: Unspecified chronic gastritis without bleeding
+- id: t_K29_51
+  type: terminal
+  code: K29.51
+  description: Unspecified chronic gastritis with bleeding
+- id: t_K29_60
+  type: terminal
+  code: K29.60
+  description: Other gastritis without bleeding
+- id: t_K29_61
+  type: terminal
+  code: K29.61
+  description: Other gastritis with bleeding
+- id: t_K29_70
+  type: terminal
+  code: K29.70
+  description: Gastritis, unspecified, without bleeding
+- id: t_K29_71
+  type: terminal
+  code: K29.71
+  description: Gastritis, unspecified, with bleeding
+- id: t_K29_80
+  type: terminal
+  code: K29.80
+  description: Duodenitis without bleeding
+- id: t_K29_81
+  type: terminal
+  code: K29.81
+  description: Duodenitis with bleeding
+- id: t_K29_90
+  type: terminal
+  code: K29.90
+  description: Gastroduodenitis, unspecified, without bleeding
+- id: t_K29_91
+  type: terminal
+  code: K29.91
+  description: Gastroduodenitis, unspecified, with bleeding

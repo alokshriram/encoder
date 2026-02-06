@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O67
+  title: Labor and delivery complicated by intrapartum hemorrhage, not elsewhere classified
+  description: Guided coding for labor and delivery complicated by intrapartum hemorrhage, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O67
+nodes:
+- id: q_O67
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intrapartum hemorrhage with coagulation defect
+    code: intrapartum_hemorrhage_with_co
+    next: t_O67_0
+  - text: Other intrapartum hemorrhage
+    code: other_intrapartum_hemorrhage
+    next: t_O67_8
+  - text: Intrapartum hemorrhage, unspecified
+    code: intrapartum_hemorrhage_unspeci
+    next: t_O67_9
+- id: t_O67_0
+  type: terminal
+  code: O67.0
+  description: Intrapartum hemorrhage with coagulation defect
+- id: t_O67_8
+  type: terminal
+  code: O67.8
+  description: Other intrapartum hemorrhage
+- id: t_O67_9
+  type: terminal
+  code: O67.9
+  description: Intrapartum hemorrhage, unspecified

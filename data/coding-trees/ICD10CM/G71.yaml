@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G71
+  title: Primary disorders of muscles
+  description: Guided coding for primary disorders of muscles
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G71
+nodes:
+- id: q_G71
+  type: question
+  question: 'Select the specific type of primary disorders of muscles:'
+  answers:
+  - text: Muscular dystrophy
+    code: muscular_dystrophy
+    next: q_G71_0
+  - text: Myotonic disorders
+    code: myotonic_disorders
+    next: q_G71_1
+  - text: Congenital myopathies
+    code: congenital_myopathies
+    next: q_G71_2
+  - text: Mitochondrial myopathy, not elsewhere classified
+    code: mitochondrial_myopathy_not_els
+    next: t_G71_3
+  - text: Other primary disorders of muscles
+    code: other_primary_disorders_of_mus
+    next: t_G71_8
+  - text: disorder of muscle, unspecified
+    code: disorder_of_muscle_unspecified
+    next: t_G71_9
+- id: q_G71_034
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G71_0340
+  - text: alpha sarcoglycan dysfunction
+    code: alpha_sarcoglycan_dysfunction
+    next: t_G71_0341
+  - text: beta sarcoglycan dysfunction
+    code: beta_sarcoglycan_dysfunction
+    next: t_G71_0342
+  - text: other sarcoglycan dysfunction
+    code: other_sarcoglycan_dysfunction
+    next: t_G71_0349
+- id: q_G71_03
+  type: question
+  question: 'Select the specific type of limb girdle muscular dystrophies:'
+  answers:
+  - text: Autosomal dominant limb girdle muscular dystrophy
+    code: autosomal_dominant_limb_girdle
+    next: t_G71_031
+  - text: Autosomal recessive limb girdle muscular dystrophy due to calpain-3 dysfunction
+    code: autosomal_recessive_limb_girdl
+    next: t_G71_032
+  - text: dystrophy due to dysferlin dysfunction
+    code: dystrophy_due_to_dysferlin_dys
+    next: t_G71_033
+  - text: dystrophy due to sarcoglycan dysfunction
+    code: dystrophy_due_to_sarcoglycan_d
+    next: q_G71_034
+  - text: dystrophy due to anoctamin-5 dysfunction
+    code: dystrophy_due_to_anoctamin_5_d
+    next: t_G71_035
+  - text: dystrophy due to fukutin related protein dysfunction
+    code: dystrophy_due_to_fukutin_relat
+    next: t_G71_036
+  - text: Other limb girdle muscular dystrophy
+    code: other_limb_girdle_muscular_dys
+    next: t_G71_038
+  - text: dystrophy, unspecified
+    code: dystrophy_unspecified
+    next: t_G71_039
+- id: q_G71_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G71_00
+  - text: Duchenne or Becker muscular dystrophy
+    code: duchenne_or_becker_muscular_dy
+    next: t_G71_01
+  - text: Facioscapulohumeral muscular dystrophy
+    code: facioscapulohumeral_muscular_d
+    next: t_G71_02
+  - text: Limb girdle muscular dystrophies
+    code: limb_girdle_muscular_dystrophi
+    next: q_G71_03
+  - text: Other specified muscular dystrophies
+    code: other_specified_muscular_dystr
+    next: t_G71_09
+- id: q_G71_1
+  type: question
+  question: 'Select the specific type of myotonic disorders:'
+  answers:
+  - text: muscular dystrophy
+    code: muscular_dystrophy
+    next: t_G71_11
+  - text: Myotonia congenita
+    code: myotonia_congenita
+    next: t_G71_12
+  - text: chondrodystrophy
+    code: chondrodystrophy
+    next: t_G71_13
+  - text: Drug induced myotonia
+    code: drug_induced_myotonia
+    next: t_G71_14
+  - text: Other specified myotonic disorders
+    code: other_specified_myotonic_disor
+    next: t_G71_19
+- id: q_G71_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: X-linked myotubular myopathy
+    code: x_linked_myotubular_myopathy
+    next: t_G71_220
+  - text: Other centronuclear myopathy
+    code: other_centronuclear_myopathy
+    next: t_G71_228
+- id: q_G71_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: myopathy, unspecified
+    code: myopathy_unspecified
+    next: t_G71_20
+  - text: Nemaline myopathy
+    code: nemaline_myopathy
+    next: t_G71_21
+  - text: Centronuclear myopathy
+    code: centronuclear_myopathy
+    next: q_G71_22
+  - text: Other congenital myopathy
+    code: other_congenital_myopathy
+    next: t_G71_29
+- id: t_G71_00
+  type: terminal
+  code: G71.00
+  description: Muscular dystrophy, unspecified
+- id: t_G71_01
+  type: terminal
+  code: G71.01
+  description: Duchenne or Becker muscular dystrophy
+- id: t_G71_02
+  type: terminal
+  code: G71.02
+  description: Facioscapulohumeral muscular dystrophy
+- id: t_G71_031
+  type: terminal
+  code: G71.031
+  description: Autosomal dominant limb girdle muscular dystrophy
+- id: t_G71_032
+  type: terminal
+  code: G71.032
+  description: Autosomal recessive limb girdle muscular dystrophy due to calpain-3 dysfunction
+- id: t_G71_033
+  type: terminal
+  code: G71.033
+  description: Limb girdle muscular dystrophy due to dysferlin dysfunction
+- id: t_G71_0340
+  type: terminal
+  code: G71.0340
+  description: Limb girdle muscular dystrophy due to sarcoglycan dysfunction, unspecified
+- id: t_G71_0341
+  type: terminal
+  code: G71.0341
+  description: Limb girdle muscular dystrophy due to alpha sarcoglycan dysfunction
+- id: t_G71_0342
+  type: terminal
+  code: G71.0342
+  description: Limb girdle muscular dystrophy due to beta sarcoglycan dysfunction
+- id: t_G71_0349
+  type: terminal
+  code: G71.0349
+  description: Limb girdle muscular dystrophy due to other sarcoglycan dysfunction
+- id: t_G71_035
+  type: terminal
+  code: G71.035
+  description: Limb girdle muscular dystrophy due to anoctamin-5 dysfunction
+- id: t_G71_036
+  type: terminal
+  code: G71.036
+  description: Limb girdle muscular dystrophy due to fukutin related protein dysfunction
+- id: t_G71_038
+  type: terminal
+  code: G71.038
+  description: Other limb girdle muscular dystrophy
+- id: t_G71_039
+  type: terminal
+  code: G71.039
+  description: Limb girdle muscular dystrophy, unspecified
+- id: t_G71_09
+  type: terminal
+  code: G71.09
+  description: Other specified muscular dystrophies
+- id: t_G71_11
+  type: terminal
+  code: G71.11
+  description: Myotonic muscular dystrophy
+- id: t_G71_12
+  type: terminal
+  code: G71.12
+  description: Myotonia congenita
+- id: t_G71_13
+  type: terminal
+  code: G71.13
+  description: Myotonic chondrodystrophy
+- id: t_G71_14
+  type: terminal
+  code: G71.14
+  description: Drug induced myotonia
+- id: t_G71_19
+  type: terminal
+  code: G71.19
+  description: Other specified myotonic disorders
+- id: t_G71_20
+  type: terminal
+  code: G71.20
+  description: Congenital myopathy, unspecified
+- id: t_G71_21
+  type: terminal
+  code: G71.21
+  description: Nemaline myopathy
+- id: t_G71_220
+  type: terminal
+  code: G71.220
+  description: X-linked myotubular myopathy
+- id: t_G71_228
+  type: terminal
+  code: G71.228
+  description: Other centronuclear myopathy
+- id: t_G71_29
+  type: terminal
+  code: G71.29
+  description: Other congenital myopathy
+- id: t_G71_3
+  type: terminal
+  code: G71.3
+  description: Mitochondrial myopathy, not elsewhere classified
+- id: t_G71_8
+  type: terminal
+  code: G71.8
+  description: Other primary disorders of muscles
+- id: t_G71_9
+  type: terminal
+  code: G71.9
+  description: Primary disorder of muscle, unspecified

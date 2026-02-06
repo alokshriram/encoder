@@ -1,0 +1,283 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V75
+  title: Bus occupant injured in collision with railway train or railway vehicle
+  description: Guided coding for bus occupant injured in collision with railway train or railway vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V75
+nodes:
+- id: q_V75
+  type: question
+  question: 'Select the specific type of bus occupant injured in collision with railway train or railway vehicle:'
+  answers:
+  - text: Driver of bus injured in collision with railway train or railway vehicle in nontraffic accident
+    code: driver_of_bus_injured_in_colli
+    next: q_V75_0
+  - text: Passenger on bus injured in collision with railway train or railway vehicle in nontraffic accident
+    code: passenger_on_bus_injured_in_co
+    next: q_V75_1
+  - text: Person on outside of bus injured in collision with railway train or railway vehicle in nontraffic accident
+    code: person_on_outside_of_bus_injur
+    next: q_V75_2
+  - text: Unspecified occupant of bus injured in collision with railway train or railway vehicle in nontraffic accident
+    code: unspecified_occupant_of_bus_in
+    next: q_V75_3
+  - text: Person boarding or alighting from bus injured in collision with railway train or railway vehicle
+    code: person_boarding_or_alighting_f
+    next: q_V75_4
+  - text: Driver of bus injured in collision with railway train or railway vehicle in traffic accident
+    code: driver_of_bus_injured_in_colli_2
+    next: q_V75_5
+  - text: Passenger on bus injured in collision with railway train or railway vehicle in traffic accident
+    code: passenger_on_bus_injured_in_co_2
+    next: q_V75_6
+  - text: Person on outside of bus injured in collision with railway train or railway vehicle in traffic accident
+    code: person_on_outside_of_bus_injur_2
+    next: q_V75_7
+  - text: Unspecified occupant of bus injured in collision with railway train or railway vehicle in traffic accident
+    code: unspecified_occupant_of_bus_in_2
+    next: q_V75_9
+- id: q_V75_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_0XXS
+- id: q_V75_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_1XXS
+- id: q_V75_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_2XXS
+- id: q_V75_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_3XXS
+- id: q_V75_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_4XXS
+- id: q_V75_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_5XXS
+- id: q_V75_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_6XXS
+- id: q_V75_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_7XXS
+- id: q_V75_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V75_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V75_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V75_9XXS
+- id: t_V75_0XXA
+  type: terminal
+  code: V75.0XXA
+  description: Driver of bus injured in collision with railway train or railway vehicle in nontraffic accident, initial encounter
+- id: t_V75_0XXD
+  type: terminal
+  code: V75.0XXD
+  description: Driver of bus injured in collision with railway train or railway vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V75_0XXS
+  type: terminal
+  code: V75.0XXS
+  description: Driver of bus injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V75_1XXA
+  type: terminal
+  code: V75.1XXA
+  description: Passenger on bus injured in collision with railway train or railway vehicle in nontraffic accident, initial
+    encounter
+- id: t_V75_1XXD
+  type: terminal
+  code: V75.1XXD
+  description: Passenger on bus injured in collision with railway train or railway vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V75_1XXS
+  type: terminal
+  code: V75.1XXS
+  description: Passenger on bus injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V75_2XXA
+  type: terminal
+  code: V75.2XXA
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V75_2XXD
+  type: terminal
+  code: V75.2XXD
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V75_2XXS
+  type: terminal
+  code: V75.2XXS
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V75_3XXA
+  type: terminal
+  code: V75.3XXA
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V75_3XXD
+  type: terminal
+  code: V75.3XXD
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V75_3XXS
+  type: terminal
+  code: V75.3XXS
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V75_4XXA
+  type: terminal
+  code: V75.4XXA
+  description: Person boarding or alighting from bus injured in collision with railway train or railway vehicle, initial encounter
+- id: t_V75_4XXD
+  type: terminal
+  code: V75.4XXD
+  description: Person boarding or alighting from bus injured in collision with railway train or railway vehicle, subsequent
+    encounter
+- id: t_V75_4XXS
+  type: terminal
+  code: V75.4XXS
+  description: Person boarding or alighting from bus injured in collision with railway train or railway vehicle, sequela
+- id: t_V75_5XXA
+  type: terminal
+  code: V75.5XXA
+  description: Driver of bus injured in collision with railway train or railway vehicle in traffic accident, initial encounter
+- id: t_V75_5XXD
+  type: terminal
+  code: V75.5XXD
+  description: Driver of bus injured in collision with railway train or railway vehicle in traffic accident, subsequent encounter
+- id: t_V75_5XXS
+  type: terminal
+  code: V75.5XXS
+  description: Driver of bus injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V75_6XXA
+  type: terminal
+  code: V75.6XXA
+  description: Passenger on bus injured in collision with railway train or railway vehicle in traffic accident, initial encounter
+- id: t_V75_6XXD
+  type: terminal
+  code: V75.6XXD
+  description: Passenger on bus injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V75_6XXS
+  type: terminal
+  code: V75.6XXS
+  description: Passenger on bus injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V75_7XXA
+  type: terminal
+  code: V75.7XXA
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V75_7XXD
+  type: terminal
+  code: V75.7XXD
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V75_7XXS
+  type: terminal
+  code: V75.7XXS
+  description: Person on outside of bus injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V75_9XXA
+  type: terminal
+  code: V75.9XXA
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in traffic accident,
+    initial encounter
+- id: t_V75_9XXD
+  type: terminal
+  code: V75.9XXD
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in traffic accident,
+    subsequent encounter
+- id: t_V75_9XXS
+  type: terminal
+  code: V75.9XXS
+  description: Unspecified occupant of bus injured in collision with railway train or railway vehicle in traffic accident,
+    sequela

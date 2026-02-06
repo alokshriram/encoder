@@ -1,0 +1,893 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R40
+  title: Somnolence, stupor and coma
+  description: Guided coding for somnolence, stupor and coma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R40
+nodes:
+- id: q_R40
+  type: question
+  question: 'Select the specific type of somnolence, stupor and coma:'
+  answers:
+  - text: Somnolence
+    code: somnolence
+    next: t_R40_0
+  - text: Stupor
+    code: stupor
+    next: t_R40_1
+  - text: Coma
+    code: coma
+    next: q_R40_2
+  - text: Persistent vegetative state
+    code: persistent_vegetative_state
+    next: t_R40_3
+  - text: Transient alteration of awareness
+    code: transient_alteration_of_awaren
+    next: t_R40_4
+- id: q_R40_211
+  type: question
+  question: 'Select the specific type of coma scale, eyes open, never:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2110
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2111
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2112
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2113
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2114
+- id: q_R40_212
+  type: question
+  question: 'Select the specific type of coma scale, eyes open, to pain:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2120
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2121
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2122
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2123
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2124
+- id: q_R40_213
+  type: question
+  question: 'Select the specific type of coma scale, eyes open, to sound:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2130
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2131
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2132
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2133
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2134
+- id: q_R40_214
+  type: question
+  question: 'Select the specific type of coma scale, eyes open, spontaneous:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2140
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2141
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2142
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2143
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2144
+- id: q_R40_21
+  type: question
+  question: 'Select the specific type of coma scale, eyes open:'
+  answers:
+  - text: never
+    code: never
+    next: q_R40_211
+  - text: to pain
+    code: to_pain
+    next: q_R40_212
+  - text: to sound
+    code: to_sound
+    next: q_R40_213
+  - text: spontaneous
+    code: spontaneous
+    next: q_R40_214
+- id: q_R40_221
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response, none:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2210
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2211
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2212
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2213
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2214
+- id: q_R40_222
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response, incomprehensible words:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2220
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2221
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2222
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2223
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2224
+- id: q_R40_223
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response, inappropriate words:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2230
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2231
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2232
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2233
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2234
+- id: q_R40_224
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response, confused conversation:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2240
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2241
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2242
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2243
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2244
+- id: q_R40_225
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response, oriented:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2250
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2251
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2252
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2253
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2254
+- id: q_R40_22
+  type: question
+  question: 'Select the specific type of coma scale, best verbal response:'
+  answers:
+  - text: none
+    code: none
+    next: q_R40_221
+  - text: incomprehensible words
+    code: incomprehensible_words
+    next: q_R40_222
+  - text: inappropriate words
+    code: inappropriate_words
+    next: q_R40_223
+  - text: confused conversation
+    code: confused_conversation
+    next: q_R40_224
+  - text: oriented
+    code: oriented
+    next: q_R40_225
+- id: q_R40_231
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, none:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2310
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2311
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2312
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2313
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2314
+- id: q_R40_232
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, extension:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2320
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2321
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2322
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2323
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2324
+- id: q_R40_233
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, abnormal flexion:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2330
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2331
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2332
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2333
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2334
+- id: q_R40_234
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, flexion withdrawal:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2340
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2341
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2342
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2343
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2344
+- id: q_R40_235
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, localizes pain:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2350
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2351
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2352
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2353
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2354
+- id: q_R40_236
+  type: question
+  question: 'Select the specific type of coma scale, best motor response, obeys commands:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2360
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2361
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2362
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2363
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2364
+- id: q_R40_23
+  type: question
+  question: 'Select the specific type of coma scale, best motor response:'
+  answers:
+  - text: none
+    code: none
+    next: q_R40_231
+  - text: extension
+    code: extension
+    next: q_R40_232
+  - text: abnormal flexion
+    code: abnormal_flexion
+    next: q_R40_233
+  - text: flexion withdrawal
+    code: flexion_withdrawal
+    next: q_R40_234
+  - text: localizes pain
+    code: localizes_pain
+    next: q_R40_235
+  - text: obeys commands
+    code: obeys_commands
+    next: q_R40_236
+- id: q_R40_241
+  type: question
+  question: 'Select the specific type of glasgow coma scale score 13-15:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2410
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2411
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2412
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2413
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2414
+- id: q_R40_242
+  type: question
+  question: 'Select the specific type of glasgow coma scale score 9-12:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2420
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2421
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2422
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2423
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2424
+- id: q_R40_243
+  type: question
+  question: 'Select the specific type of glasgow coma scale score 3-8:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2430
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2431
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2432
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2433
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2434
+- id: q_R40_244
+  type: question
+  question: 'Select the specific type of other coma, without documented glasgow coma scale score, or with partial score reported:'
+  answers:
+  - text: unspecified time
+    code: unspecified_time
+    next: t_R40_2440
+  - text: in the field [EMT or ambulance]
+    code: in_the_field_emt_or_ambulance
+    next: t_R40_2441
+  - text: at arrival to emergency department
+    code: at_arrival_to_emergency_depart
+    next: t_R40_2442
+  - text: at hospital admission
+    code: at_hospital_admission
+    next: t_R40_2443
+  - text: 24 hours or more after hospital admission
+    code: 24_hours_or_more_after_hospita
+    next: t_R40_2444
+- id: q_R40_24
+  type: question
+  question: 'Select the specific type of glasgow coma scale, total score:'
+  answers:
+  - text: scale score 13-15
+    code: scale_score_13_15
+    next: q_R40_241
+  - text: scale score 9-12
+    code: scale_score_9_12
+    next: q_R40_242
+  - text: scale score 3-8
+    code: scale_score_3_8
+    next: q_R40_243
+  - text: Other coma, without documented Glasgow coma scale score, or with partial score reported
+    code: other_coma_without_documented_
+    next: q_R40_244
+- id: q_R40_2
+  type: question
+  question: 'Select the specific type of coma:'
+  answers:
+  - text: Unspecified coma
+    code: unspecified_coma
+    next: t_R40_20
+  - text: scale, eyes open
+    code: scale_eyes_open
+    next: q_R40_21
+  - text: scale, best verbal response
+    code: scale_best_verbal_response
+    next: q_R40_22
+  - text: scale, best motor response
+    code: scale_best_motor_response
+    next: q_R40_23
+  - text: Glasgow coma scale, total score
+    code: glasgow_coma_scale_total_score
+    next: q_R40_24
+  - text: Nontraumatic coma due to underlying condition
+    code: nontraumatic_coma_due_to_under
+    next: t_R40_2A
+- id: t_R40_0
+  type: terminal
+  code: R40.0
+  description: Somnolence
+- id: t_R40_1
+  type: terminal
+  code: R40.1
+  description: Stupor
+- id: t_R40_20
+  type: terminal
+  code: R40.20
+  description: Unspecified coma
+- id: t_R40_2110
+  type: terminal
+  code: R40.2110
+  description: Coma scale, eyes open, never, unspecified time
+- id: t_R40_2111
+  type: terminal
+  code: R40.2111
+  description: Coma scale, eyes open, never, in the field [EMT or ambulance]
+- id: t_R40_2112
+  type: terminal
+  code: R40.2112
+  description: Coma scale, eyes open, never, at arrival to emergency department
+- id: t_R40_2113
+  type: terminal
+  code: R40.2113
+  description: Coma scale, eyes open, never, at hospital admission
+- id: t_R40_2114
+  type: terminal
+  code: R40.2114
+  description: Coma scale, eyes open, never, 24 hours or more after hospital admission
+- id: t_R40_2120
+  type: terminal
+  code: R40.2120
+  description: Coma scale, eyes open, to pain, unspecified time
+- id: t_R40_2121
+  type: terminal
+  code: R40.2121
+  description: Coma scale, eyes open, to pain, in the field [EMT or ambulance]
+- id: t_R40_2122
+  type: terminal
+  code: R40.2122
+  description: Coma scale, eyes open, to pain, at arrival to emergency department
+- id: t_R40_2123
+  type: terminal
+  code: R40.2123
+  description: Coma scale, eyes open, to pain, at hospital admission
+- id: t_R40_2124
+  type: terminal
+  code: R40.2124
+  description: Coma scale, eyes open, to pain, 24 hours or more after hospital admission
+- id: t_R40_2130
+  type: terminal
+  code: R40.2130
+  description: Coma scale, eyes open, to sound, unspecified time
+- id: t_R40_2131
+  type: terminal
+  code: R40.2131
+  description: Coma scale, eyes open, to sound, in the field [EMT or ambulance]
+- id: t_R40_2132
+  type: terminal
+  code: R40.2132
+  description: Coma scale, eyes open, to sound, at arrival to emergency department
+- id: t_R40_2133
+  type: terminal
+  code: R40.2133
+  description: Coma scale, eyes open, to sound, at hospital admission
+- id: t_R40_2134
+  type: terminal
+  code: R40.2134
+  description: Coma scale, eyes open, to sound, 24 hours or more after hospital admission
+- id: t_R40_2140
+  type: terminal
+  code: R40.2140
+  description: Coma scale, eyes open, spontaneous, unspecified time
+- id: t_R40_2141
+  type: terminal
+  code: R40.2141
+  description: Coma scale, eyes open, spontaneous, in the field [EMT or ambulance]
+- id: t_R40_2142
+  type: terminal
+  code: R40.2142
+  description: Coma scale, eyes open, spontaneous, at arrival to emergency department
+- id: t_R40_2143
+  type: terminal
+  code: R40.2143
+  description: Coma scale, eyes open, spontaneous, at hospital admission
+- id: t_R40_2144
+  type: terminal
+  code: R40.2144
+  description: Coma scale, eyes open, spontaneous, 24 hours or more after hospital admission
+- id: t_R40_2210
+  type: terminal
+  code: R40.2210
+  description: Coma scale, best verbal response, none, unspecified time
+- id: t_R40_2211
+  type: terminal
+  code: R40.2211
+  description: Coma scale, best verbal response, none, in the field [EMT or ambulance]
+- id: t_R40_2212
+  type: terminal
+  code: R40.2212
+  description: Coma scale, best verbal response, none, at arrival to emergency department
+- id: t_R40_2213
+  type: terminal
+  code: R40.2213
+  description: Coma scale, best verbal response, none, at hospital admission
+- id: t_R40_2214
+  type: terminal
+  code: R40.2214
+  description: Coma scale, best verbal response, none, 24 hours or more after hospital admission
+- id: t_R40_2220
+  type: terminal
+  code: R40.2220
+  description: Coma scale, best verbal response, incomprehensible words, unspecified time
+- id: t_R40_2221
+  type: terminal
+  code: R40.2221
+  description: Coma scale, best verbal response, incomprehensible words, in the field [EMT or ambulance]
+- id: t_R40_2222
+  type: terminal
+  code: R40.2222
+  description: Coma scale, best verbal response, incomprehensible words, at arrival to emergency department
+- id: t_R40_2223
+  type: terminal
+  code: R40.2223
+  description: Coma scale, best verbal response, incomprehensible words, at hospital admission
+- id: t_R40_2224
+  type: terminal
+  code: R40.2224
+  description: Coma scale, best verbal response, incomprehensible words, 24 hours or more after hospital admission
+- id: t_R40_2230
+  type: terminal
+  code: R40.2230
+  description: Coma scale, best verbal response, inappropriate words, unspecified time
+- id: t_R40_2231
+  type: terminal
+  code: R40.2231
+  description: Coma scale, best verbal response, inappropriate words, in the field [EMT or ambulance]
+- id: t_R40_2232
+  type: terminal
+  code: R40.2232
+  description: Coma scale, best verbal response, inappropriate words, at arrival to emergency department
+- id: t_R40_2233
+  type: terminal
+  code: R40.2233
+  description: Coma scale, best verbal response, inappropriate words, at hospital admission
+- id: t_R40_2234
+  type: terminal
+  code: R40.2234
+  description: Coma scale, best verbal response, inappropriate words, 24 hours or more after hospital admission
+- id: t_R40_2240
+  type: terminal
+  code: R40.2240
+  description: Coma scale, best verbal response, confused conversation, unspecified time
+- id: t_R40_2241
+  type: terminal
+  code: R40.2241
+  description: Coma scale, best verbal response, confused conversation, in the field [EMT or ambulance]
+- id: t_R40_2242
+  type: terminal
+  code: R40.2242
+  description: Coma scale, best verbal response, confused conversation, at arrival to emergency department
+- id: t_R40_2243
+  type: terminal
+  code: R40.2243
+  description: Coma scale, best verbal response, confused conversation, at hospital admission
+- id: t_R40_2244
+  type: terminal
+  code: R40.2244
+  description: Coma scale, best verbal response, confused conversation, 24 hours or more after hospital admission
+- id: t_R40_2250
+  type: terminal
+  code: R40.2250
+  description: Coma scale, best verbal response, oriented, unspecified time
+- id: t_R40_2251
+  type: terminal
+  code: R40.2251
+  description: Coma scale, best verbal response, oriented, in the field [EMT or ambulance]
+- id: t_R40_2252
+  type: terminal
+  code: R40.2252
+  description: Coma scale, best verbal response, oriented, at arrival to emergency department
+- id: t_R40_2253
+  type: terminal
+  code: R40.2253
+  description: Coma scale, best verbal response, oriented, at hospital admission
+- id: t_R40_2254
+  type: terminal
+  code: R40.2254
+  description: Coma scale, best verbal response, oriented, 24 hours or more after hospital admission
+- id: t_R40_2310
+  type: terminal
+  code: R40.2310
+  description: Coma scale, best motor response, none, unspecified time
+- id: t_R40_2311
+  type: terminal
+  code: R40.2311
+  description: Coma scale, best motor response, none, in the field [EMT or ambulance]
+- id: t_R40_2312
+  type: terminal
+  code: R40.2312
+  description: Coma scale, best motor response, none, at arrival to emergency department
+- id: t_R40_2313
+  type: terminal
+  code: R40.2313
+  description: Coma scale, best motor response, none, at hospital admission
+- id: t_R40_2314
+  type: terminal
+  code: R40.2314
+  description: Coma scale, best motor response, none, 24 hours or more after hospital admission
+- id: t_R40_2320
+  type: terminal
+  code: R40.2320
+  description: Coma scale, best motor response, extension, unspecified time
+- id: t_R40_2321
+  type: terminal
+  code: R40.2321
+  description: Coma scale, best motor response, extension, in the field [EMT or ambulance]
+- id: t_R40_2322
+  type: terminal
+  code: R40.2322
+  description: Coma scale, best motor response, extension, at arrival to emergency department
+- id: t_R40_2323
+  type: terminal
+  code: R40.2323
+  description: Coma scale, best motor response, extension, at hospital admission
+- id: t_R40_2324
+  type: terminal
+  code: R40.2324
+  description: Coma scale, best motor response, extension, 24 hours or more after hospital admission
+- id: t_R40_2330
+  type: terminal
+  code: R40.2330
+  description: Coma scale, best motor response, abnormal flexion, unspecified time
+- id: t_R40_2331
+  type: terminal
+  code: R40.2331
+  description: Coma scale, best motor response, abnormal flexion, in the field [EMT or ambulance]
+- id: t_R40_2332
+  type: terminal
+  code: R40.2332
+  description: Coma scale, best motor response, abnormal flexion, at arrival to emergency department
+- id: t_R40_2333
+  type: terminal
+  code: R40.2333
+  description: Coma scale, best motor response, abnormal flexion, at hospital admission
+- id: t_R40_2334
+  type: terminal
+  code: R40.2334
+  description: Coma scale, best motor response, abnormal flexion, 24 hours or more after hospital admission
+- id: t_R40_2340
+  type: terminal
+  code: R40.2340
+  description: Coma scale, best motor response, flexion withdrawal, unspecified time
+- id: t_R40_2341
+  type: terminal
+  code: R40.2341
+  description: Coma scale, best motor response, flexion withdrawal, in the field [EMT or ambulance]
+- id: t_R40_2342
+  type: terminal
+  code: R40.2342
+  description: Coma scale, best motor response, flexion withdrawal, at arrival to emergency department
+- id: t_R40_2343
+  type: terminal
+  code: R40.2343
+  description: Coma scale, best motor response, flexion withdrawal, at hospital admission
+- id: t_R40_2344
+  type: terminal
+  code: R40.2344
+  description: Coma scale, best motor response, flexion withdrawal, 24 hours or more after hospital admission
+- id: t_R40_2350
+  type: terminal
+  code: R40.2350
+  description: Coma scale, best motor response, localizes pain, unspecified time
+- id: t_R40_2351
+  type: terminal
+  code: R40.2351
+  description: Coma scale, best motor response, localizes pain, in the field [EMT or ambulance]
+- id: t_R40_2352
+  type: terminal
+  code: R40.2352
+  description: Coma scale, best motor response, localizes pain, at arrival to emergency department
+- id: t_R40_2353
+  type: terminal
+  code: R40.2353
+  description: Coma scale, best motor response, localizes pain, at hospital admission
+- id: t_R40_2354
+  type: terminal
+  code: R40.2354
+  description: Coma scale, best motor response, localizes pain, 24 hours or more after hospital admission
+- id: t_R40_2360
+  type: terminal
+  code: R40.2360
+  description: Coma scale, best motor response, obeys commands, unspecified time
+- id: t_R40_2361
+  type: terminal
+  code: R40.2361
+  description: Coma scale, best motor response, obeys commands, in the field [EMT or ambulance]
+- id: t_R40_2362
+  type: terminal
+  code: R40.2362
+  description: Coma scale, best motor response, obeys commands, at arrival to emergency department
+- id: t_R40_2363
+  type: terminal
+  code: R40.2363
+  description: Coma scale, best motor response, obeys commands, at hospital admission
+- id: t_R40_2364
+  type: terminal
+  code: R40.2364
+  description: Coma scale, best motor response, obeys commands, 24 hours or more after hospital admission
+- id: t_R40_2410
+  type: terminal
+  code: R40.2410
+  description: Glasgow coma scale score 13-15, unspecified time
+- id: t_R40_2411
+  type: terminal
+  code: R40.2411
+  description: Glasgow coma scale score 13-15, in the field [EMT or ambulance]
+- id: t_R40_2412
+  type: terminal
+  code: R40.2412
+  description: Glasgow coma scale score 13-15, at arrival to emergency department
+- id: t_R40_2413
+  type: terminal
+  code: R40.2413
+  description: Glasgow coma scale score 13-15, at hospital admission
+- id: t_R40_2414
+  type: terminal
+  code: R40.2414
+  description: Glasgow coma scale score 13-15, 24 hours or more after hospital admission
+- id: t_R40_2420
+  type: terminal
+  code: R40.2420
+  description: Glasgow coma scale score 9-12, unspecified time
+- id: t_R40_2421
+  type: terminal
+  code: R40.2421
+  description: Glasgow coma scale score 9-12, in the field [EMT or ambulance]
+- id: t_R40_2422
+  type: terminal
+  code: R40.2422
+  description: Glasgow coma scale score 9-12, at arrival to emergency department
+- id: t_R40_2423
+  type: terminal
+  code: R40.2423
+  description: Glasgow coma scale score 9-12, at hospital admission
+- id: t_R40_2424
+  type: terminal
+  code: R40.2424
+  description: Glasgow coma scale score 9-12, 24 hours or more after hospital admission
+- id: t_R40_2430
+  type: terminal
+  code: R40.2430
+  description: Glasgow coma scale score 3-8, unspecified time
+- id: t_R40_2431
+  type: terminal
+  code: R40.2431
+  description: Glasgow coma scale score 3-8, in the field [EMT or ambulance]
+- id: t_R40_2432
+  type: terminal
+  code: R40.2432
+  description: Glasgow coma scale score 3-8, at arrival to emergency department
+- id: t_R40_2433
+  type: terminal
+  code: R40.2433
+  description: Glasgow coma scale score 3-8, at hospital admission
+- id: t_R40_2434
+  type: terminal
+  code: R40.2434
+  description: Glasgow coma scale score 3-8, 24 hours or more after hospital admission
+- id: t_R40_2440
+  type: terminal
+  code: R40.2440
+  description: Other coma, without documented Glasgow coma scale score, or with partial score reported, unspecified time
+- id: t_R40_2441
+  type: terminal
+  code: R40.2441
+  description: Other coma, without documented Glasgow coma scale score, or with partial score reported, in the field [EMT
+    or ambulance]
+- id: t_R40_2442
+  type: terminal
+  code: R40.2442
+  description: Other coma, without documented Glasgow coma scale score, or with partial score reported, at arrival to emergency
+    department
+- id: t_R40_2443
+  type: terminal
+  code: R40.2443
+  description: Other coma, without documented Glasgow coma scale score, or with partial score reported, at hospital admission
+- id: t_R40_2444
+  type: terminal
+  code: R40.2444
+  description: Other coma, without documented Glasgow coma scale score, or with partial score reported, 24 hours or more after
+    hospital admission
+- id: t_R40_2A
+  type: terminal
+  code: R40.2A
+  description: Nontraumatic coma due to underlying condition
+- id: t_R40_3
+  type: terminal
+  code: R40.3
+  description: Persistent vegetative state
+- id: t_R40_4
+  type: terminal
+  code: R40.4
+  description: Transient alteration of awareness

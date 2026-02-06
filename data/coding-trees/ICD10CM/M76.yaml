@@ -1,0 +1,337 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M76
+  title: Enthesopathies, lower limb, excluding foot
+  description: Guided coding for enthesopathies, lower limb, excluding foot
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M76
+nodes:
+- id: q_M76
+  type: question
+  question: 'Select the specific type of enthesopathies, lower limb, excluding foot:'
+  answers:
+  - text: Gluteal tendinitis
+    code: gluteal_tendinitis
+    next: q_M76_0
+  - text: Psoas tendinitis
+    code: psoas_tendinitis
+    next: q_M76_1
+  - text: Iliac crest spur
+    code: iliac_crest_spur
+    next: q_M76_2
+  - text: Iliotibial band syndrome
+    code: iliotibial_band_syndrome
+    next: q_M76_3
+  - text: Tibial collateral bursitis [Pellegrini-Stieda]
+    code: tibial_collateral_bursitis_pel
+    next: q_M76_4
+  - text: Patellar tendinitis
+    code: patellar_tendinitis
+    next: q_M76_5
+  - text: Achilles tendinitis
+    code: achilles_tendinitis
+    next: q_M76_6
+  - text: Peroneal tendinitis
+    code: peroneal_tendinitis
+    next: q_M76_7
+  - text: Other specified enthesopathies of lower limb, excluding foot
+    code: other_specified_enthesopathies
+    next: q_M76_8
+  - text: Unspecified enthesopathy, lower limb, excluding foot
+    code: unspecified_enthesopathy_lower
+    next: t_M76_9
+- id: q_M76_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M76_00
+  - text: right hip
+    code: right_hip
+    next: t_M76_01
+  - text: left hip
+    code: left_hip
+    next: t_M76_02
+- id: q_M76_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M76_10
+  - text: right hip
+    code: right_hip
+    next: t_M76_11
+  - text: left hip
+    code: left_hip
+    next: t_M76_12
+- id: q_M76_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M76_20
+  - text: right hip
+    code: right_hip
+    next: t_M76_21
+  - text: left hip
+    code: left_hip
+    next: t_M76_22
+- id: q_M76_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_30
+  - text: right leg
+    code: right_leg
+    next: t_M76_31
+  - text: left leg
+    code: left_leg
+    next: t_M76_32
+- id: q_M76_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_40
+  - text: right leg
+    code: right_leg
+    next: t_M76_41
+  - text: left leg
+    code: left_leg
+    next: t_M76_42
+- id: q_M76_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M76_50
+  - text: right knee
+    code: right_knee
+    next: t_M76_51
+  - text: left knee
+    code: left_knee
+    next: t_M76_52
+- id: q_M76_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_60
+  - text: right leg
+    code: right_leg
+    next: t_M76_61
+  - text: left leg
+    code: left_leg
+    next: t_M76_62
+- id: q_M76_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_70
+  - text: right leg
+    code: right_leg
+    next: t_M76_71
+  - text: left leg
+    code: left_leg
+    next: t_M76_72
+- id: q_M76_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M76_811
+  - text: left leg
+    code: left_leg
+    next: t_M76_812
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_819
+- id: q_M76_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_M76_821
+  - text: left leg
+    code: left_leg
+    next: t_M76_822
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M76_829
+- id: q_M76_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower limb, excluding foot
+    code: right_lower_limb_excluding_foo
+    next: t_M76_891
+  - text: left lower limb, excluding foot
+    code: left_lower_limb_excluding_foot
+    next: t_M76_892
+  - text: unspecified lower limb, excluding foot
+    code: unspecified_lower_limb_excludi
+    next: t_M76_899
+- id: q_M76_8
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Anterior tibial syndrome
+    code: anterior_tibial_syndrome
+    next: q_M76_81
+  - text: Posterior tibial tendinitis
+    code: posterior_tibial_tendinitis
+    next: q_M76_82
+  - text: Other specified enthesopathies of lower limb, excluding foot
+    code: other_specified_enthesopathies
+    next: q_M76_89
+- id: t_M76_00
+  type: terminal
+  code: M76.00
+  description: Gluteal tendinitis, unspecified hip
+- id: t_M76_01
+  type: terminal
+  code: M76.01
+  description: Gluteal tendinitis, right hip
+- id: t_M76_02
+  type: terminal
+  code: M76.02
+  description: Gluteal tendinitis, left hip
+- id: t_M76_10
+  type: terminal
+  code: M76.10
+  description: Psoas tendinitis, unspecified hip
+- id: t_M76_11
+  type: terminal
+  code: M76.11
+  description: Psoas tendinitis, right hip
+- id: t_M76_12
+  type: terminal
+  code: M76.12
+  description: Psoas tendinitis, left hip
+- id: t_M76_20
+  type: terminal
+  code: M76.20
+  description: Iliac crest spur, unspecified hip
+- id: t_M76_21
+  type: terminal
+  code: M76.21
+  description: Iliac crest spur, right hip
+- id: t_M76_22
+  type: terminal
+  code: M76.22
+  description: Iliac crest spur, left hip
+- id: t_M76_30
+  type: terminal
+  code: M76.30
+  description: Iliotibial band syndrome, unspecified leg
+- id: t_M76_31
+  type: terminal
+  code: M76.31
+  description: Iliotibial band syndrome, right leg
+- id: t_M76_32
+  type: terminal
+  code: M76.32
+  description: Iliotibial band syndrome, left leg
+- id: t_M76_40
+  type: terminal
+  code: M76.40
+  description: Tibial collateral bursitis [Pellegrini-Stieda], unspecified leg
+- id: t_M76_41
+  type: terminal
+  code: M76.41
+  description: Tibial collateral bursitis [Pellegrini-Stieda], right leg
+- id: t_M76_42
+  type: terminal
+  code: M76.42
+  description: Tibial collateral bursitis [Pellegrini-Stieda], left leg
+- id: t_M76_50
+  type: terminal
+  code: M76.50
+  description: Patellar tendinitis, unspecified knee
+- id: t_M76_51
+  type: terminal
+  code: M76.51
+  description: Patellar tendinitis, right knee
+- id: t_M76_52
+  type: terminal
+  code: M76.52
+  description: Patellar tendinitis, left knee
+- id: t_M76_60
+  type: terminal
+  code: M76.60
+  description: Achilles tendinitis, unspecified leg
+- id: t_M76_61
+  type: terminal
+  code: M76.61
+  description: Achilles tendinitis, right leg
+- id: t_M76_62
+  type: terminal
+  code: M76.62
+  description: Achilles tendinitis, left leg
+- id: t_M76_70
+  type: terminal
+  code: M76.70
+  description: Peroneal tendinitis, unspecified leg
+- id: t_M76_71
+  type: terminal
+  code: M76.71
+  description: Peroneal tendinitis, right leg
+- id: t_M76_72
+  type: terminal
+  code: M76.72
+  description: Peroneal tendinitis, left leg
+- id: t_M76_811
+  type: terminal
+  code: M76.811
+  description: Anterior tibial syndrome, right leg
+- id: t_M76_812
+  type: terminal
+  code: M76.812
+  description: Anterior tibial syndrome, left leg
+- id: t_M76_819
+  type: terminal
+  code: M76.819
+  description: Anterior tibial syndrome, unspecified leg
+- id: t_M76_821
+  type: terminal
+  code: M76.821
+  description: Posterior tibial tendinitis, right leg
+- id: t_M76_822
+  type: terminal
+  code: M76.822
+  description: Posterior tibial tendinitis, left leg
+- id: t_M76_829
+  type: terminal
+  code: M76.829
+  description: Posterior tibial tendinitis, unspecified leg
+- id: t_M76_891
+  type: terminal
+  code: M76.891
+  description: Other specified enthesopathies of right lower limb, excluding foot
+- id: t_M76_892
+  type: terminal
+  code: M76.892
+  description: Other specified enthesopathies of left lower limb, excluding foot
+- id: t_M76_899
+  type: terminal
+  code: M76.899
+  description: Other specified enthesopathies of unspecified lower limb, excluding foot
+- id: t_M76_9
+  type: terminal
+  code: M76.9
+  description: Unspecified enthesopathy, lower limb, excluding foot

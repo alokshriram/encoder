@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D49
+  title: Neoplasms of unspecified behavior
+  description: Guided coding for neoplasms of unspecified behavior
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D49
+nodes:
+- id: q_D49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neoplasm of unspecified behavior of digestive system
+    code: neoplasm_of_unspecified_behavi
+    next: t_D49_0
+  - text: Neoplasm of unspecified behavior of respiratory system
+    code: neoplasm_of_unspecified_behavi_2
+    next: t_D49_1
+  - text: Neoplasm of unspecified behavior of bone, soft tissue, and skin
+    code: neoplasm_of_unspecified_behavi_3
+    next: t_D49_2
+  - text: Neoplasm of unspecified behavior of breast
+    code: neoplasm_of_unspecified_behavi_4
+    next: t_D49_3
+  - text: Neoplasm of unspecified behavior of bladder
+    code: neoplasm_of_unspecified_behavi_5
+    next: t_D49_4
+  - text: Neoplasm of unspecified behavior of other genitourinary organs
+    code: neoplasm_of_unspecified_behavi_6
+    next: q_D49_5
+  - text: Neoplasm of unspecified behavior of brain
+    code: neoplasm_of_unspecified_behavi_7
+    next: t_D49_6
+  - text: Neoplasm of unspecified behavior of endocrine glands and other parts of nervous system
+    code: neoplasm_of_unspecified_behavi_8
+    next: t_D49_7
+  - text: Neoplasm of unspecified behavior of other specified sites
+    code: neoplasm_of_unspecified_behavi_9
+    next: q_D49_8
+  - text: Neoplasm of unspecified behavior of unspecified site
+    code: neoplasm_of_unspecified_behavi_10
+    next: t_D49_9
+- id: q_D49_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right kidney
+    code: right_kidney
+    next: t_D49_511
+  - text: left kidney
+    code: left_kidney
+    next: t_D49_512
+  - text: unspecified kidney
+    code: unspecified_kidney
+    next: t_D49_519
+- id: q_D49_5
+  type: question
+  question: 'Select the specific type of neoplasm of unspecified behavior of other genitourinary organs:'
+  answers:
+  - text: kidney
+    code: kidney
+    next: q_D49_51
+  - text: organ
+    code: organ
+    next: t_D49_59
+- id: q_D49_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: retina and choroid
+    code: retina_and_choroid
+    next: t_D49_81
+  - text: Neoplasm of unspecified behavior of other specified sites
+    code: neoplasm_of_unspecified_behavi
+    next: t_D49_89
+- id: t_D49_0
+  type: terminal
+  code: D49.0
+  description: Neoplasm of unspecified behavior of digestive system
+- id: t_D49_1
+  type: terminal
+  code: D49.1
+  description: Neoplasm of unspecified behavior of respiratory system
+- id: t_D49_2
+  type: terminal
+  code: D49.2
+  description: Neoplasm of unspecified behavior of bone, soft tissue, and skin
+- id: t_D49_3
+  type: terminal
+  code: D49.3
+  description: Neoplasm of unspecified behavior of breast
+- id: t_D49_4
+  type: terminal
+  code: D49.4
+  description: Neoplasm of unspecified behavior of bladder
+- id: t_D49_511
+  type: terminal
+  code: D49.511
+  description: Neoplasm of unspecified behavior of right kidney
+- id: t_D49_512
+  type: terminal
+  code: D49.512
+  description: Neoplasm of unspecified behavior of left kidney
+- id: t_D49_519
+  type: terminal
+  code: D49.519
+  description: Neoplasm of unspecified behavior of unspecified kidney
+- id: t_D49_59
+  type: terminal
+  code: D49.59
+  description: Neoplasm of unspecified behavior of other genitourinary organ
+- id: t_D49_6
+  type: terminal
+  code: D49.6
+  description: Neoplasm of unspecified behavior of brain
+- id: t_D49_7
+  type: terminal
+  code: D49.7
+  description: Neoplasm of unspecified behavior of endocrine glands and other parts of nervous system
+- id: t_D49_81
+  type: terminal
+  code: D49.81
+  description: Neoplasm of unspecified behavior of retina and choroid
+- id: t_D49_89
+  type: terminal
+  code: D49.89
+  description: Neoplasm of unspecified behavior of other specified sites
+- id: t_D49_9
+  type: terminal
+  code: D49.9
+  description: Neoplasm of unspecified behavior of unspecified site

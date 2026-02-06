@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z97
+  title: Presence of other devices
+  description: Guided coding for presence of other devices
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z97
+nodes:
+- id: q_Z97
+  type: question
+  question: 'Select the specific type of presence of other devices:'
+  answers:
+  - text: artificial eye
+    code: artificial_eye
+    next: t_Z97_0
+  - text: artificial limb (complete) (partial)
+    code: artificial_limb_complete_parti
+    next: q_Z97_1
+  - text: dental prosthetic device (complete) (partial)
+    code: dental_prosthetic_device_compl
+    next: t_Z97_2
+  - text: spectacles and contact lenses
+    code: spectacles_and_contact_lenses
+    next: t_Z97_3
+  - text: external hearing-aid
+    code: external_hearing_aid
+    next: t_Z97_4
+  - text: (intrauterine) contraceptive device
+    code: intrauterine_contraceptive_dev
+    next: t_Z97_5
+  - text: specified devices
+    code: specified_devices
+    next: t_Z97_8
+- id: q_Z97_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z97_10
+  - text: right arm (complete) (partial)
+    code: right_arm_complete_partial
+    next: t_Z97_11
+  - text: left arm (complete) (partial)
+    code: left_arm_complete_partial
+    next: t_Z97_12
+  - text: right leg (complete) (partial)
+    code: right_leg_complete_partial
+    next: t_Z97_13
+  - text: left leg (complete) (partial)
+    code: left_leg_complete_partial
+    next: t_Z97_14
+  - text: arms, bilateral (complete) (partial)
+    code: arms_bilateral_complete_partia
+    next: t_Z97_15
+  - text: legs, bilateral (complete) (partial)
+    code: legs_bilateral_complete_partia
+    next: t_Z97_16
+- id: t_Z97_0
+  type: terminal
+  code: Z97.0
+  description: Presence of artificial eye
+- id: t_Z97_10
+  type: terminal
+  code: Z97.10
+  description: Presence of artificial limb (complete) (partial), unspecified
+- id: t_Z97_11
+  type: terminal
+  code: Z97.11
+  description: Presence of artificial right arm (complete) (partial)
+- id: t_Z97_12
+  type: terminal
+  code: Z97.12
+  description: Presence of artificial left arm (complete) (partial)
+- id: t_Z97_13
+  type: terminal
+  code: Z97.13
+  description: Presence of artificial right leg (complete) (partial)
+- id: t_Z97_14
+  type: terminal
+  code: Z97.14
+  description: Presence of artificial left leg (complete) (partial)
+- id: t_Z97_15
+  type: terminal
+  code: Z97.15
+  description: Presence of artificial arms, bilateral (complete) (partial)
+- id: t_Z97_16
+  type: terminal
+  code: Z97.16
+  description: Presence of artificial legs, bilateral (complete) (partial)
+- id: t_Z97_2
+  type: terminal
+  code: Z97.2
+  description: Presence of dental prosthetic device (complete) (partial)
+- id: t_Z97_3
+  type: terminal
+  code: Z97.3
+  description: Presence of spectacles and contact lenses
+- id: t_Z97_4
+  type: terminal
+  code: Z97.4
+  description: Presence of external hearing-aid
+- id: t_Z97_5
+  type: terminal
+  code: Z97.5
+  description: Presence of (intrauterine) contraceptive device
+- id: t_Z97_8
+  type: terminal
+  code: Z97.8
+  description: Presence of other specified devices

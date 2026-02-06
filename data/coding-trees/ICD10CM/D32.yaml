@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D32
+  title: Benign neoplasm of meninges
+  description: Guided coding for benign neoplasm of meninges
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D32
+nodes:
+- id: q_D32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cerebral meninges
+    code: cerebral_meninges
+    next: t_D32_0
+  - text: spinal meninges
+    code: spinal_meninges
+    next: t_D32_1
+  - text: unspecified
+    code: unspecified
+    next: t_D32_9
+- id: t_D32_0
+  type: terminal
+  code: D32.0
+  description: Benign neoplasm of cerebral meninges
+- id: t_D32_1
+  type: terminal
+  code: D32.1
+  description: Benign neoplasm of spinal meninges
+- id: t_D32_9
+  type: terminal
+  code: D32.9
+  description: Benign neoplasm of meninges, unspecified

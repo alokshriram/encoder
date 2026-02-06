@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X13
+  title: Contact with steam and other hot vapors
+  description: Guided coding for contact with steam and other hot vapors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X13
+nodes:
+- id: q_X13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Inhalation of steam and other hot vapors
+    code: inhalation_of_steam_and_other_
+    next: q_X13_0
+  - text: Other contact with steam and other hot vapors
+    code: other_contact_with_steam_and_o
+    next: q_X13_1
+- id: q_X13_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X13_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X13_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X13_0XXS
+- id: q_X13_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X13_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X13_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X13_1XXS
+- id: t_X13_0XXA
+  type: terminal
+  code: X13.0XXA
+  description: Inhalation of steam and other hot vapors, initial encounter
+- id: t_X13_0XXD
+  type: terminal
+  code: X13.0XXD
+  description: Inhalation of steam and other hot vapors, subsequent encounter
+- id: t_X13_0XXS
+  type: terminal
+  code: X13.0XXS
+  description: Inhalation of steam and other hot vapors, sequela
+- id: t_X13_1XXA
+  type: terminal
+  code: X13.1XXA
+  description: Other contact with steam and other hot vapors, initial encounter
+- id: t_X13_1XXD
+  type: terminal
+  code: X13.1XXD
+  description: Other contact with steam and other hot vapors, subsequent encounter
+- id: t_X13_1XXS
+  type: terminal
+  code: X13.1XXS
+  description: Other contact with steam and other hot vapors, sequela

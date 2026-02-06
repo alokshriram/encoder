@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G82
+  title: Paraplegia (paraparesis) and quadriplegia (quadriparesis)
+  description: Guided coding for paraplegia (paraparesis) and quadriplegia (quadriparesis)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G82
+nodes:
+- id: q_G82
+  type: question
+  question: 'Select the specific type of paraplegia (paraparesis) and quadriplegia (quadriparesis):'
+  answers:
+  - text: Paraplegia
+    code: paraplegia
+    next: q_G82_2
+  - text: Quadriplegia
+    code: quadriplegia
+    next: q_G82_5
+- id: q_G82_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G82_20
+  - text: complete
+    code: complete
+    next: t_G82_21
+  - text: incomplete
+    code: incomplete
+    next: t_G82_22
+- id: q_G82_5
+  type: question
+  question: 'Select the specific type of quadriplegia:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_G82_50
+  - text: C1-C4 complete
+    code: c1_c4_complete
+    next: t_G82_51
+  - text: C1-C4 incomplete
+    code: c1_c4_incomplete
+    next: t_G82_52
+  - text: C5-C7 complete
+    code: c5_c7_complete
+    next: t_G82_53
+  - text: C5-C7 incomplete
+    code: c5_c7_incomplete
+    next: t_G82_54
+- id: t_G82_20
+  type: terminal
+  code: G82.20
+  description: Paraplegia, unspecified
+- id: t_G82_21
+  type: terminal
+  code: G82.21
+  description: Paraplegia, complete
+- id: t_G82_22
+  type: terminal
+  code: G82.22
+  description: Paraplegia, incomplete
+- id: t_G82_50
+  type: terminal
+  code: G82.50
+  description: Quadriplegia, unspecified
+- id: t_G82_51
+  type: terminal
+  code: G82.51
+  description: Quadriplegia, C1-C4 complete
+- id: t_G82_52
+  type: terminal
+  code: G82.52
+  description: Quadriplegia, C1-C4 incomplete
+- id: t_G82_53
+  type: terminal
+  code: G82.53
+  description: Quadriplegia, C5-C7 complete
+- id: t_G82_54
+  type: terminal
+  code: G82.54
+  description: Quadriplegia, C5-C7 incomplete

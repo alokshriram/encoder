@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O71
+  title: Other obstetric trauma
+  description: Guided coding for other obstetric trauma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O71
+nodes:
+- id: q_O71
+  type: question
+  question: 'Select the specific type of other obstetric trauma:'
+  answers:
+  - text: Rupture of uterus (spontaneous) before onset of labor
+    code: rupture_of_uterus_spontaneous_
+    next: q_O71_0
+  - text: Rupture of uterus during labor
+    code: rupture_of_uterus_during_labor
+    next: t_O71_1
+  - text: Postpartum inversion of uterus
+    code: postpartum_inversion_of_uterus
+    next: t_O71_2
+  - text: Obstetric laceration of cervix
+    code: obstetric_laceration_of_cervix
+    next: t_O71_3
+  - text: Obstetric high vaginal laceration alone
+    code: obstetric_high_vaginal_lacerat
+    next: t_O71_4
+  - text: injury to pelvic organs
+    code: injury_to_pelvic_organs
+    next: t_O71_5
+  - text: Obstetric damage to pelvic joints and ligaments
+    code: obstetric_damage_to_pelvic_joi
+    next: t_O71_6
+  - text: Obstetric hematoma of pelvis
+    code: obstetric_hematoma_of_pelvis
+    next: t_O71_7
+  - text: specified obstetric trauma
+    code: specified_obstetric_trauma
+    next: q_O71_8
+  - text: Obstetric trauma, unspecified
+    code: obstetric_trauma_unspecified
+    next: t_O71_9
+- id: q_O71_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: before onset of labor, unspecified trimester
+    code: before_onset_of_labor_unspecif
+    next: t_O71_00
+  - text: before onset of labor, second trimester
+    code: before_onset_of_labor_second_t
+    next: t_O71_02
+  - text: before onset of labor, third trimester
+    code: before_onset_of_labor_third_tr
+    next: t_O71_03
+- id: q_O71_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Laceration of uterus, not elsewhere classified
+    code: laceration_of_uterus_not_elsew
+    next: t_O71_81
+  - text: trauma to perineum and vulva
+    code: trauma_to_perineum_and_vulva
+    next: t_O71_82
+  - text: Other specified obstetric trauma
+    code: other_specified_obstetric_trau
+    next: t_O71_89
+- id: t_O71_00
+  type: terminal
+  code: O71.00
+  description: Rupture of uterus before onset of labor, unspecified trimester
+- id: t_O71_02
+  type: terminal
+  code: O71.02
+  description: Rupture of uterus before onset of labor, second trimester
+- id: t_O71_03
+  type: terminal
+  code: O71.03
+  description: Rupture of uterus before onset of labor, third trimester
+- id: t_O71_1
+  type: terminal
+  code: O71.1
+  description: Rupture of uterus during labor
+- id: t_O71_2
+  type: terminal
+  code: O71.2
+  description: Postpartum inversion of uterus
+- id: t_O71_3
+  type: terminal
+  code: O71.3
+  description: Obstetric laceration of cervix
+- id: t_O71_4
+  type: terminal
+  code: O71.4
+  description: Obstetric high vaginal laceration alone
+- id: t_O71_5
+  type: terminal
+  code: O71.5
+  description: Other obstetric injury to pelvic organs
+- id: t_O71_6
+  type: terminal
+  code: O71.6
+  description: Obstetric damage to pelvic joints and ligaments
+- id: t_O71_7
+  type: terminal
+  code: O71.7
+  description: Obstetric hematoma of pelvis
+- id: t_O71_81
+  type: terminal
+  code: O71.81
+  description: Laceration of uterus, not elsewhere classified
+- id: t_O71_82
+  type: terminal
+  code: O71.82
+  description: Other specified trauma to perineum and vulva
+- id: t_O71_89
+  type: terminal
+  code: O71.89
+  description: Other specified obstetric trauma
+- id: t_O71_9
+  type: terminal
+  code: O71.9
+  description: Obstetric trauma, unspecified

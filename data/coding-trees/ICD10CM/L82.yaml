@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L82
+  title: Seborrheic keratosis
+  description: Guided coding for seborrheic keratosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L82
+nodes:
+- id: q_L82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Inflamed seborrheic keratosis
+    code: inflamed_seborrheic_keratosis
+    next: t_L82_0
+  - text: Other seborrheic keratosis
+    code: other_seborrheic_keratosis
+    next: t_L82_1
+- id: t_L82_0
+  type: terminal
+  code: L82.0
+  description: Inflamed seborrheic keratosis
+- id: t_L82_1
+  type: terminal
+  code: L82.1
+  description: Other seborrheic keratosis

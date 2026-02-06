@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X15
+  title: Contact with hot household appliances
+  description: Guided coding for contact with hot household appliances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X15
+nodes:
+- id: q_X15
+  type: question
+  question: 'Select the specific type of contact with hot household appliances:'
+  answers:
+  - text: stove (kitchen)
+    code: stove_kitchen
+    next: q_X15_0
+  - text: toaster
+    code: toaster
+    next: q_X15_1
+  - text: hotplate
+    code: hotplate
+    next: q_X15_2
+  - text: saucepan or skillet
+    code: saucepan_or_skillet
+    next: q_X15_3
+  - text: other hot household appliances
+    code: other_hot_household_appliances
+    next: q_X15_8
+- id: q_X15_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X15_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X15_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X15_0XXS
+- id: q_X15_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X15_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X15_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X15_1XXS
+- id: q_X15_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X15_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X15_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X15_2XXS
+- id: q_X15_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X15_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X15_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X15_3XXS
+- id: q_X15_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X15_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X15_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X15_8XXS
+- id: t_X15_0XXA
+  type: terminal
+  code: X15.0XXA
+  description: Contact with hot stove (kitchen), initial encounter
+- id: t_X15_0XXD
+  type: terminal
+  code: X15.0XXD
+  description: Contact with hot stove (kitchen), subsequent encounter
+- id: t_X15_0XXS
+  type: terminal
+  code: X15.0XXS
+  description: Contact with hot stove (kitchen), sequela
+- id: t_X15_1XXA
+  type: terminal
+  code: X15.1XXA
+  description: Contact with hot toaster, initial encounter
+- id: t_X15_1XXD
+  type: terminal
+  code: X15.1XXD
+  description: Contact with hot toaster, subsequent encounter
+- id: t_X15_1XXS
+  type: terminal
+  code: X15.1XXS
+  description: Contact with hot toaster, sequela
+- id: t_X15_2XXA
+  type: terminal
+  code: X15.2XXA
+  description: Contact with hotplate, initial encounter
+- id: t_X15_2XXD
+  type: terminal
+  code: X15.2XXD
+  description: Contact with hotplate, subsequent encounter
+- id: t_X15_2XXS
+  type: terminal
+  code: X15.2XXS
+  description: Contact with hotplate, sequela
+- id: t_X15_3XXA
+  type: terminal
+  code: X15.3XXA
+  description: Contact with hot saucepan or skillet, initial encounter
+- id: t_X15_3XXD
+  type: terminal
+  code: X15.3XXD
+  description: Contact with hot saucepan or skillet, subsequent encounter
+- id: t_X15_3XXS
+  type: terminal
+  code: X15.3XXS
+  description: Contact with hot saucepan or skillet, sequela
+- id: t_X15_8XXA
+  type: terminal
+  code: X15.8XXA
+  description: Contact with other hot household appliances, initial encounter
+- id: t_X15_8XXD
+  type: terminal
+  code: X15.8XXD
+  description: Contact with other hot household appliances, subsequent encounter
+- id: t_X15_8XXS
+  type: terminal
+  code: X15.8XXS
+  description: Contact with other hot household appliances, sequela

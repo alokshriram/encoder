@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R80
+  title: Proteinuria
+  description: Guided coding for proteinuria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R80
+nodes:
+- id: q_R80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Isolated proteinuria
+    code: isolated_proteinuria
+    next: t_R80_0
+  - text: Persistent proteinuria, unspecified
+    code: persistent_proteinuria_unspeci
+    next: t_R80_1
+  - text: Orthostatic proteinuria, unspecified
+    code: orthostatic_proteinuria_unspec
+    next: t_R80_2
+  - text: Bence Jones proteinuria
+    code: bence_jones_proteinuria
+    next: t_R80_3
+  - text: Other proteinuria
+    code: other_proteinuria
+    next: t_R80_8
+  - text: unspecified
+    code: unspecified
+    next: t_R80_9
+- id: t_R80_0
+  type: terminal
+  code: R80.0
+  description: Isolated proteinuria
+- id: t_R80_1
+  type: terminal
+  code: R80.1
+  description: Persistent proteinuria, unspecified
+- id: t_R80_2
+  type: terminal
+  code: R80.2
+  description: Orthostatic proteinuria, unspecified
+- id: t_R80_3
+  type: terminal
+  code: R80.3
+  description: Bence Jones proteinuria
+- id: t_R80_8
+  type: terminal
+  code: R80.8
+  description: Other proteinuria
+- id: t_R80_9
+  type: terminal
+  code: R80.9
+  description: Proteinuria, unspecified

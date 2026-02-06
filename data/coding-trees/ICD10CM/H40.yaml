@@ -1,0 +1,2241 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H40
+  title: Glaucoma
+  description: Guided coding for glaucoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H40
+nodes:
+- id: q_H40
+  type: question
+  question: 'Select the specific type of glaucoma:'
+  answers:
+  - text: suspect
+    code: suspect
+    next: q_H40_0
+  - text: Open-angle glaucoma
+    code: open_angle_glaucoma
+    next: q_H40_1
+  - text: Primary angle-closure glaucoma
+    code: primary_angle_closure_glaucoma
+    next: q_H40_2
+  - text: secondary to eye trauma
+    code: secondary_to_eye_trauma
+    next: q_H40_3
+  - text: secondary to eye inflammation
+    code: secondary_to_eye_inflammation
+    next: q_H40_4
+  - text: secondary to other eye disorders
+    code: secondary_to_other_eye_disorde
+    next: q_H40_5
+  - text: secondary to drugs
+    code: secondary_to_drugs
+    next: q_H40_6
+  - text: Other glaucoma
+    code: other_glaucoma
+    next: q_H40_8
+  - text: Unspecified glaucoma
+    code: unspecified_glaucoma
+    next: t_H40_9
+- id: q_H40_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_001
+  - text: left eye
+    code: left_eye
+    next: t_H40_002
+  - text: bilateral
+    code: bilateral
+    next: t_H40_003
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_009
+- id: q_H40_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_011
+  - text: left eye
+    code: left_eye
+    next: t_H40_012
+  - text: bilateral
+    code: bilateral
+    next: t_H40_013
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_019
+- id: q_H40_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_021
+  - text: left eye
+    code: left_eye
+    next: t_H40_022
+  - text: bilateral
+    code: bilateral
+    next: t_H40_023
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_029
+- id: q_H40_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_031
+  - text: left eye
+    code: left_eye
+    next: t_H40_032
+  - text: bilateral
+    code: bilateral
+    next: t_H40_033
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_039
+- id: q_H40_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_041
+  - text: left eye
+    code: left_eye
+    next: t_H40_042
+  - text: bilateral
+    code: bilateral
+    next: t_H40_043
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_049
+- id: q_H40_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_051
+  - text: left eye
+    code: left_eye
+    next: t_H40_052
+  - text: bilateral
+    code: bilateral
+    next: t_H40_053
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_059
+- id: q_H40_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_061
+  - text: left eye
+    code: left_eye
+    next: t_H40_062
+  - text: bilateral
+    code: bilateral
+    next: t_H40_063
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_069
+- id: q_H40_0
+  type: question
+  question: 'Select the specific type of glaucoma suspect:'
+  answers:
+  - text: Preglaucoma, unspecified
+    code: preglaucoma_unspecified
+    next: q_H40_00
+  - text: Open angle with borderline findings, low risk
+    code: open_angle_with_borderline_fin
+    next: q_H40_01
+  - text: Open angle with borderline findings, high risk
+    code: open_angle_with_borderline_fin_2
+    next: q_H40_02
+  - text: Anatomical narrow angle
+    code: anatomical_narrow_angle
+    next: q_H40_03
+  - text: Steroid responder
+    code: steroid_responder
+    next: q_H40_04
+  - text: Ocular hypertension
+    code: ocular_hypertension
+    next: q_H40_05
+  - text: Primary angle closure without glaucoma damage
+    code: primary_angle_closure_without_
+    next: q_H40_06
+- id: q_H40_10
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_10X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_10X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_10X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_10X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_10X4
+- id: q_H40_111
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1110
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1111
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1112
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1113
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1114
+- id: q_H40_112
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1120
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1121
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1122
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1123
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1124
+- id: q_H40_113
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1130
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1131
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1132
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1133
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1134
+- id: q_H40_119
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1190
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1191
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1192
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1193
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1194
+- id: q_H40_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H40_111
+  - text: left eye
+    code: left_eye
+    next: q_H40_112
+  - text: bilateral
+    code: bilateral
+    next: q_H40_113
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_119
+- id: q_H40_121
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1210
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1211
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1212
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1213
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1214
+- id: q_H40_122
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1220
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1221
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1222
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1223
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1224
+- id: q_H40_123
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1230
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1231
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1232
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1233
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1234
+- id: q_H40_129
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1290
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1291
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1292
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1293
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1294
+- id: q_H40_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H40_121
+  - text: left eye
+    code: left_eye
+    next: q_H40_122
+  - text: bilateral
+    code: bilateral
+    next: q_H40_123
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_129
+- id: q_H40_131
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1310
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1311
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1312
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1313
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1314
+- id: q_H40_132
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1320
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1321
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1322
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1323
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1324
+- id: q_H40_133
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1330
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1331
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1332
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1333
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1334
+- id: q_H40_139
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1390
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1391
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1392
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1393
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1394
+- id: q_H40_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H40_131
+  - text: left eye
+    code: left_eye
+    next: q_H40_132
+  - text: bilateral
+    code: bilateral
+    next: q_H40_133
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_139
+- id: q_H40_141
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1410
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1411
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1412
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1413
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1414
+- id: q_H40_142
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1420
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1421
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1422
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1423
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1424
+- id: q_H40_143
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1430
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1431
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1432
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1433
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1434
+- id: q_H40_149
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_1490
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_1491
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_1492
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_1493
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_1494
+- id: q_H40_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H40_141
+  - text: left eye
+    code: left_eye
+    next: q_H40_142
+  - text: bilateral
+    code: bilateral
+    next: q_H40_143
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_149
+- id: q_H40_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_151
+  - text: left eye
+    code: left_eye
+    next: t_H40_152
+  - text: bilateral
+    code: bilateral
+    next: t_H40_153
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_159
+- id: q_H40_1
+  type: question
+  question: 'Select the specific type of open-angle glaucoma:'
+  answers:
+  - text: Unspecified open-angle glaucoma
+    code: unspecified_open_angle_glaucom
+    next: q_H40_10
+  - text: Primary open-angle glaucoma
+    code: primary_open_angle_glaucoma
+    next: q_H40_11
+  - text: Low-tension glaucoma
+    code: low_tension_glaucoma
+    next: q_H40_12
+  - text: Pigmentary glaucoma
+    code: pigmentary_glaucoma
+    next: q_H40_13
+  - text: Capsular glaucoma with pseudoexfoliation of lens
+    code: capsular_glaucoma_with_pseudoe
+    next: q_H40_14
+  - text: Residual stage of open-angle glaucoma
+    code: residual_stage_of_open_angle_g
+    next: q_H40_15
+- id: q_H40_20
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_20X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_20X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_20X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_20X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_20X4
+- id: q_H40_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_211
+  - text: left eye
+    code: left_eye
+    next: t_H40_212
+  - text: bilateral
+    code: bilateral
+    next: t_H40_213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_219
+- id: q_H40_221
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_2210
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_2211
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_2212
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_2213
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_2214
+- id: q_H40_222
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_2220
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_2221
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_2222
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_2223
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_2224
+- id: q_H40_223
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_2230
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_2231
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_2232
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_2233
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_2234
+- id: q_H40_229
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_2290
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_2291
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_2292
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_2293
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_2294
+- id: q_H40_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: q_H40_221
+  - text: left eye
+    code: left_eye
+    next: q_H40_222
+  - text: bilateral
+    code: bilateral
+    next: q_H40_223
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_229
+- id: q_H40_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_231
+  - text: left eye
+    code: left_eye
+    next: t_H40_232
+  - text: bilateral
+    code: bilateral
+    next: t_H40_233
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_239
+- id: q_H40_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_241
+  - text: left eye
+    code: left_eye
+    next: t_H40_242
+  - text: bilateral
+    code: bilateral
+    next: t_H40_243
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_249
+- id: q_H40_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified primary angle-closure glaucoma
+    code: unspecified_primary_angle_clos
+    next: q_H40_20
+  - text: Acute angle-closure glaucoma
+    code: acute_angle_closure_glaucoma
+    next: q_H40_21
+  - text: Chronic angle-closure glaucoma
+    code: chronic_angle_closure_glaucoma
+    next: q_H40_22
+  - text: Intermittent angle-closure glaucoma
+    code: intermittent_angle_closure_gla
+    next: q_H40_23
+  - text: Residual stage of angle-closure glaucoma
+    code: residual_stage_of_angle_closur
+    next: q_H40_24
+- id: q_H40_30
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_30X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_30X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_30X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_30X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_30X4
+- id: q_H40_31
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_31X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_31X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_31X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_31X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_31X4
+- id: q_H40_32
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_32X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_32X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_32X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_32X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_32X4
+- id: q_H40_33
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_33X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_33X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_33X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_33X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_33X4
+- id: q_H40_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_30
+  - text: right eye
+    code: right_eye
+    next: q_H40_31
+  - text: left eye
+    code: left_eye
+    next: q_H40_32
+  - text: bilateral
+    code: bilateral
+    next: q_H40_33
+- id: q_H40_40
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_40X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_40X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_40X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_40X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_40X4
+- id: q_H40_41
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_41X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_41X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_41X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_41X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_41X4
+- id: q_H40_42
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_42X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_42X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_42X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_42X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_42X4
+- id: q_H40_43
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_43X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_43X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_43X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_43X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_43X4
+- id: q_H40_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_40
+  - text: right eye
+    code: right_eye
+    next: q_H40_41
+  - text: left eye
+    code: left_eye
+    next: q_H40_42
+  - text: bilateral
+    code: bilateral
+    next: q_H40_43
+- id: q_H40_50
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_50X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_50X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_50X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_50X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_50X4
+- id: q_H40_51
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_51X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_51X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_51X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_51X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_51X4
+- id: q_H40_52
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_52X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_52X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_52X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_52X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_52X4
+- id: q_H40_53
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_53X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_53X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_53X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_53X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_53X4
+- id: q_H40_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_50
+  - text: right eye
+    code: right_eye
+    next: q_H40_51
+  - text: left eye
+    code: left_eye
+    next: q_H40_52
+  - text: bilateral
+    code: bilateral
+    next: q_H40_53
+- id: q_H40_60
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_60X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_60X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_60X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_60X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_60X4
+- id: q_H40_61
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_61X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_61X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_61X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_61X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_61X4
+- id: q_H40_62
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_62X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_62X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_62X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_62X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_62X4
+- id: q_H40_63
+  type: question
+  question: What is the severity?
+  answers:
+  - text: stage unspecified
+    code: stage_unspecified
+    next: t_H40_63X0
+  - text: mild stage
+    code: mild_stage
+    next: t_H40_63X1
+  - text: moderate stage
+    code: moderate_stage
+    next: t_H40_63X2
+  - text: severe stage
+    code: severe_stage
+    next: t_H40_63X3
+  - text: indeterminate stage
+    code: indeterminate_stage
+    next: t_H40_63X4
+- id: q_H40_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: q_H40_60
+  - text: right eye
+    code: right_eye
+    next: q_H40_61
+  - text: left eye
+    code: left_eye
+    next: q_H40_62
+  - text: bilateral
+    code: bilateral
+    next: q_H40_63
+- id: q_H40_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_811
+  - text: left eye
+    code: left_eye
+    next: t_H40_812
+  - text: bilateral
+    code: bilateral
+    next: t_H40_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_819
+- id: q_H40_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_821
+  - text: left eye
+    code: left_eye
+    next: t_H40_822
+  - text: bilateral
+    code: bilateral
+    next: t_H40_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_829
+- id: q_H40_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_831
+  - text: left eye
+    code: left_eye
+    next: t_H40_832
+  - text: bilateral
+    code: bilateral
+    next: t_H40_833
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_839
+- id: q_H40_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H40_841
+  - text: left eye
+    code: left_eye
+    next: t_H40_842
+  - text: bilateral
+    code: bilateral
+    next: t_H40_843
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H40_849
+- id: q_H40_8
+  type: question
+  question: 'Select the specific type of other glaucoma:'
+  answers:
+  - text: Glaucoma with increased episcleral venous pressure
+    code: glaucoma_with_increased_episcl
+    next: q_H40_81
+  - text: Hypersecretion glaucoma
+    code: hypersecretion_glaucoma
+    next: q_H40_82
+  - text: Aqueous misdirection
+    code: aqueous_misdirection
+    next: q_H40_83
+  - text: Neovascular secondary angle closure glaucoma
+    code: neovascular_secondary_angle_cl
+    next: q_H40_84
+  - text: specified glaucoma
+    code: specified_glaucoma
+    next: t_H40_89
+- id: t_H40_001
+  type: terminal
+  code: H40.001
+  description: Preglaucoma, unspecified, right eye
+- id: t_H40_002
+  type: terminal
+  code: H40.002
+  description: Preglaucoma, unspecified, left eye
+- id: t_H40_003
+  type: terminal
+  code: H40.003
+  description: Preglaucoma, unspecified, bilateral
+- id: t_H40_009
+  type: terminal
+  code: H40.009
+  description: Preglaucoma, unspecified, unspecified eye
+- id: t_H40_011
+  type: terminal
+  code: H40.011
+  description: Open angle with borderline findings, low risk, right eye
+- id: t_H40_012
+  type: terminal
+  code: H40.012
+  description: Open angle with borderline findings, low risk, left eye
+- id: t_H40_013
+  type: terminal
+  code: H40.013
+  description: Open angle with borderline findings, low risk, bilateral
+- id: t_H40_019
+  type: terminal
+  code: H40.019
+  description: Open angle with borderline findings, low risk, unspecified eye
+- id: t_H40_021
+  type: terminal
+  code: H40.021
+  description: Open angle with borderline findings, high risk, right eye
+- id: t_H40_022
+  type: terminal
+  code: H40.022
+  description: Open angle with borderline findings, high risk, left eye
+- id: t_H40_023
+  type: terminal
+  code: H40.023
+  description: Open angle with borderline findings, high risk, bilateral
+- id: t_H40_029
+  type: terminal
+  code: H40.029
+  description: Open angle with borderline findings, high risk, unspecified eye
+- id: t_H40_031
+  type: terminal
+  code: H40.031
+  description: Anatomical narrow angle, right eye
+- id: t_H40_032
+  type: terminal
+  code: H40.032
+  description: Anatomical narrow angle, left eye
+- id: t_H40_033
+  type: terminal
+  code: H40.033
+  description: Anatomical narrow angle, bilateral
+- id: t_H40_039
+  type: terminal
+  code: H40.039
+  description: Anatomical narrow angle, unspecified eye
+- id: t_H40_041
+  type: terminal
+  code: H40.041
+  description: Steroid responder, right eye
+- id: t_H40_042
+  type: terminal
+  code: H40.042
+  description: Steroid responder, left eye
+- id: t_H40_043
+  type: terminal
+  code: H40.043
+  description: Steroid responder, bilateral
+- id: t_H40_049
+  type: terminal
+  code: H40.049
+  description: Steroid responder, unspecified eye
+- id: t_H40_051
+  type: terminal
+  code: H40.051
+  description: Ocular hypertension, right eye
+- id: t_H40_052
+  type: terminal
+  code: H40.052
+  description: Ocular hypertension, left eye
+- id: t_H40_053
+  type: terminal
+  code: H40.053
+  description: Ocular hypertension, bilateral
+- id: t_H40_059
+  type: terminal
+  code: H40.059
+  description: Ocular hypertension, unspecified eye
+- id: t_H40_061
+  type: terminal
+  code: H40.061
+  description: Primary angle closure without glaucoma damage, right eye
+- id: t_H40_062
+  type: terminal
+  code: H40.062
+  description: Primary angle closure without glaucoma damage, left eye
+- id: t_H40_063
+  type: terminal
+  code: H40.063
+  description: Primary angle closure without glaucoma damage, bilateral
+- id: t_H40_069
+  type: terminal
+  code: H40.069
+  description: Primary angle closure without glaucoma damage, unspecified eye
+- id: t_H40_10X0
+  type: terminal
+  code: H40.10X0
+  description: Unspecified open-angle glaucoma, stage unspecified
+- id: t_H40_10X1
+  type: terminal
+  code: H40.10X1
+  description: Unspecified open-angle glaucoma, mild stage
+- id: t_H40_10X2
+  type: terminal
+  code: H40.10X2
+  description: Unspecified open-angle glaucoma, moderate stage
+- id: t_H40_10X3
+  type: terminal
+  code: H40.10X3
+  description: Unspecified open-angle glaucoma, severe stage
+- id: t_H40_10X4
+  type: terminal
+  code: H40.10X4
+  description: Unspecified open-angle glaucoma, indeterminate stage
+- id: t_H40_1110
+  type: terminal
+  code: H40.1110
+  description: Primary open-angle glaucoma, right eye, stage unspecified
+- id: t_H40_1111
+  type: terminal
+  code: H40.1111
+  description: Primary open-angle glaucoma, right eye, mild stage
+- id: t_H40_1112
+  type: terminal
+  code: H40.1112
+  description: Primary open-angle glaucoma, right eye, moderate stage
+- id: t_H40_1113
+  type: terminal
+  code: H40.1113
+  description: Primary open-angle glaucoma, right eye, severe stage
+- id: t_H40_1114
+  type: terminal
+  code: H40.1114
+  description: Primary open-angle glaucoma, right eye, indeterminate stage
+- id: t_H40_1120
+  type: terminal
+  code: H40.1120
+  description: Primary open-angle glaucoma, left eye, stage unspecified
+- id: t_H40_1121
+  type: terminal
+  code: H40.1121
+  description: Primary open-angle glaucoma, left eye, mild stage
+- id: t_H40_1122
+  type: terminal
+  code: H40.1122
+  description: Primary open-angle glaucoma, left eye, moderate stage
+- id: t_H40_1123
+  type: terminal
+  code: H40.1123
+  description: Primary open-angle glaucoma, left eye, severe stage
+- id: t_H40_1124
+  type: terminal
+  code: H40.1124
+  description: Primary open-angle glaucoma, left eye, indeterminate stage
+- id: t_H40_1130
+  type: terminal
+  code: H40.1130
+  description: Primary open-angle glaucoma, bilateral, stage unspecified
+- id: t_H40_1131
+  type: terminal
+  code: H40.1131
+  description: Primary open-angle glaucoma, bilateral, mild stage
+- id: t_H40_1132
+  type: terminal
+  code: H40.1132
+  description: Primary open-angle glaucoma, bilateral, moderate stage
+- id: t_H40_1133
+  type: terminal
+  code: H40.1133
+  description: Primary open-angle glaucoma, bilateral, severe stage
+- id: t_H40_1134
+  type: terminal
+  code: H40.1134
+  description: Primary open-angle glaucoma, bilateral, indeterminate stage
+- id: t_H40_1190
+  type: terminal
+  code: H40.1190
+  description: Primary open-angle glaucoma, unspecified eye, stage unspecified
+- id: t_H40_1191
+  type: terminal
+  code: H40.1191
+  description: Primary open-angle glaucoma, unspecified eye, mild stage
+- id: t_H40_1192
+  type: terminal
+  code: H40.1192
+  description: Primary open-angle glaucoma, unspecified eye, moderate stage
+- id: t_H40_1193
+  type: terminal
+  code: H40.1193
+  description: Primary open-angle glaucoma, unspecified eye, severe stage
+- id: t_H40_1194
+  type: terminal
+  code: H40.1194
+  description: Primary open-angle glaucoma, unspecified eye, indeterminate stage
+- id: t_H40_1210
+  type: terminal
+  code: H40.1210
+  description: Low-tension glaucoma, right eye, stage unspecified
+- id: t_H40_1211
+  type: terminal
+  code: H40.1211
+  description: Low-tension glaucoma, right eye, mild stage
+- id: t_H40_1212
+  type: terminal
+  code: H40.1212
+  description: Low-tension glaucoma, right eye, moderate stage
+- id: t_H40_1213
+  type: terminal
+  code: H40.1213
+  description: Low-tension glaucoma, right eye, severe stage
+- id: t_H40_1214
+  type: terminal
+  code: H40.1214
+  description: Low-tension glaucoma, right eye, indeterminate stage
+- id: t_H40_1220
+  type: terminal
+  code: H40.1220
+  description: Low-tension glaucoma, left eye, stage unspecified
+- id: t_H40_1221
+  type: terminal
+  code: H40.1221
+  description: Low-tension glaucoma, left eye, mild stage
+- id: t_H40_1222
+  type: terminal
+  code: H40.1222
+  description: Low-tension glaucoma, left eye, moderate stage
+- id: t_H40_1223
+  type: terminal
+  code: H40.1223
+  description: Low-tension glaucoma, left eye, severe stage
+- id: t_H40_1224
+  type: terminal
+  code: H40.1224
+  description: Low-tension glaucoma, left eye, indeterminate stage
+- id: t_H40_1230
+  type: terminal
+  code: H40.1230
+  description: Low-tension glaucoma, bilateral, stage unspecified
+- id: t_H40_1231
+  type: terminal
+  code: H40.1231
+  description: Low-tension glaucoma, bilateral, mild stage
+- id: t_H40_1232
+  type: terminal
+  code: H40.1232
+  description: Low-tension glaucoma, bilateral, moderate stage
+- id: t_H40_1233
+  type: terminal
+  code: H40.1233
+  description: Low-tension glaucoma, bilateral, severe stage
+- id: t_H40_1234
+  type: terminal
+  code: H40.1234
+  description: Low-tension glaucoma, bilateral, indeterminate stage
+- id: t_H40_1290
+  type: terminal
+  code: H40.1290
+  description: Low-tension glaucoma, unspecified eye, stage unspecified
+- id: t_H40_1291
+  type: terminal
+  code: H40.1291
+  description: Low-tension glaucoma, unspecified eye, mild stage
+- id: t_H40_1292
+  type: terminal
+  code: H40.1292
+  description: Low-tension glaucoma, unspecified eye, moderate stage
+- id: t_H40_1293
+  type: terminal
+  code: H40.1293
+  description: Low-tension glaucoma, unspecified eye, severe stage
+- id: t_H40_1294
+  type: terminal
+  code: H40.1294
+  description: Low-tension glaucoma, unspecified eye, indeterminate stage
+- id: t_H40_1310
+  type: terminal
+  code: H40.1310
+  description: Pigmentary glaucoma, right eye, stage unspecified
+- id: t_H40_1311
+  type: terminal
+  code: H40.1311
+  description: Pigmentary glaucoma, right eye, mild stage
+- id: t_H40_1312
+  type: terminal
+  code: H40.1312
+  description: Pigmentary glaucoma, right eye, moderate stage
+- id: t_H40_1313
+  type: terminal
+  code: H40.1313
+  description: Pigmentary glaucoma, right eye, severe stage
+- id: t_H40_1314
+  type: terminal
+  code: H40.1314
+  description: Pigmentary glaucoma, right eye, indeterminate stage
+- id: t_H40_1320
+  type: terminal
+  code: H40.1320
+  description: Pigmentary glaucoma, left eye, stage unspecified
+- id: t_H40_1321
+  type: terminal
+  code: H40.1321
+  description: Pigmentary glaucoma, left eye, mild stage
+- id: t_H40_1322
+  type: terminal
+  code: H40.1322
+  description: Pigmentary glaucoma, left eye, moderate stage
+- id: t_H40_1323
+  type: terminal
+  code: H40.1323
+  description: Pigmentary glaucoma, left eye, severe stage
+- id: t_H40_1324
+  type: terminal
+  code: H40.1324
+  description: Pigmentary glaucoma, left eye, indeterminate stage
+- id: t_H40_1330
+  type: terminal
+  code: H40.1330
+  description: Pigmentary glaucoma, bilateral, stage unspecified
+- id: t_H40_1331
+  type: terminal
+  code: H40.1331
+  description: Pigmentary glaucoma, bilateral, mild stage
+- id: t_H40_1332
+  type: terminal
+  code: H40.1332
+  description: Pigmentary glaucoma, bilateral, moderate stage
+- id: t_H40_1333
+  type: terminal
+  code: H40.1333
+  description: Pigmentary glaucoma, bilateral, severe stage
+- id: t_H40_1334
+  type: terminal
+  code: H40.1334
+  description: Pigmentary glaucoma, bilateral, indeterminate stage
+- id: t_H40_1390
+  type: terminal
+  code: H40.1390
+  description: Pigmentary glaucoma, unspecified eye, stage unspecified
+- id: t_H40_1391
+  type: terminal
+  code: H40.1391
+  description: Pigmentary glaucoma, unspecified eye, mild stage
+- id: t_H40_1392
+  type: terminal
+  code: H40.1392
+  description: Pigmentary glaucoma, unspecified eye, moderate stage
+- id: t_H40_1393
+  type: terminal
+  code: H40.1393
+  description: Pigmentary glaucoma, unspecified eye, severe stage
+- id: t_H40_1394
+  type: terminal
+  code: H40.1394
+  description: Pigmentary glaucoma, unspecified eye, indeterminate stage
+- id: t_H40_1410
+  type: terminal
+  code: H40.1410
+  description: Capsular glaucoma with pseudoexfoliation of lens, right eye, stage unspecified
+- id: t_H40_1411
+  type: terminal
+  code: H40.1411
+  description: Capsular glaucoma with pseudoexfoliation of lens, right eye, mild stage
+- id: t_H40_1412
+  type: terminal
+  code: H40.1412
+  description: Capsular glaucoma with pseudoexfoliation of lens, right eye, moderate stage
+- id: t_H40_1413
+  type: terminal
+  code: H40.1413
+  description: Capsular glaucoma with pseudoexfoliation of lens, right eye, severe stage
+- id: t_H40_1414
+  type: terminal
+  code: H40.1414
+  description: Capsular glaucoma with pseudoexfoliation of lens, right eye, indeterminate stage
+- id: t_H40_1420
+  type: terminal
+  code: H40.1420
+  description: Capsular glaucoma with pseudoexfoliation of lens, left eye, stage unspecified
+- id: t_H40_1421
+  type: terminal
+  code: H40.1421
+  description: Capsular glaucoma with pseudoexfoliation of lens, left eye, mild stage
+- id: t_H40_1422
+  type: terminal
+  code: H40.1422
+  description: Capsular glaucoma with pseudoexfoliation of lens, left eye, moderate stage
+- id: t_H40_1423
+  type: terminal
+  code: H40.1423
+  description: Capsular glaucoma with pseudoexfoliation of lens, left eye, severe stage
+- id: t_H40_1424
+  type: terminal
+  code: H40.1424
+  description: Capsular glaucoma with pseudoexfoliation of lens, left eye, indeterminate stage
+- id: t_H40_1430
+  type: terminal
+  code: H40.1430
+  description: Capsular glaucoma with pseudoexfoliation of lens, bilateral, stage unspecified
+- id: t_H40_1431
+  type: terminal
+  code: H40.1431
+  description: Capsular glaucoma with pseudoexfoliation of lens, bilateral, mild stage
+- id: t_H40_1432
+  type: terminal
+  code: H40.1432
+  description: Capsular glaucoma with pseudoexfoliation of lens, bilateral, moderate stage
+- id: t_H40_1433
+  type: terminal
+  code: H40.1433
+  description: Capsular glaucoma with pseudoexfoliation of lens, bilateral, severe stage
+- id: t_H40_1434
+  type: terminal
+  code: H40.1434
+  description: Capsular glaucoma with pseudoexfoliation of lens, bilateral, indeterminate stage
+- id: t_H40_1490
+  type: terminal
+  code: H40.1490
+  description: Capsular glaucoma with pseudoexfoliation of lens, unspecified eye, stage unspecified
+- id: t_H40_1491
+  type: terminal
+  code: H40.1491
+  description: Capsular glaucoma with pseudoexfoliation of lens, unspecified eye, mild stage
+- id: t_H40_1492
+  type: terminal
+  code: H40.1492
+  description: Capsular glaucoma with pseudoexfoliation of lens, unspecified eye, moderate stage
+- id: t_H40_1493
+  type: terminal
+  code: H40.1493
+  description: Capsular glaucoma with pseudoexfoliation of lens, unspecified eye, severe stage
+- id: t_H40_1494
+  type: terminal
+  code: H40.1494
+  description: Capsular glaucoma with pseudoexfoliation of lens, unspecified eye, indeterminate stage
+- id: t_H40_151
+  type: terminal
+  code: H40.151
+  description: Residual stage of open-angle glaucoma, right eye
+- id: t_H40_152
+  type: terminal
+  code: H40.152
+  description: Residual stage of open-angle glaucoma, left eye
+- id: t_H40_153
+  type: terminal
+  code: H40.153
+  description: Residual stage of open-angle glaucoma, bilateral
+- id: t_H40_159
+  type: terminal
+  code: H40.159
+  description: Residual stage of open-angle glaucoma, unspecified eye
+- id: t_H40_20X0
+  type: terminal
+  code: H40.20X0
+  description: Unspecified primary angle-closure glaucoma, stage unspecified
+- id: t_H40_20X1
+  type: terminal
+  code: H40.20X1
+  description: Unspecified primary angle-closure glaucoma, mild stage
+- id: t_H40_20X2
+  type: terminal
+  code: H40.20X2
+  description: Unspecified primary angle-closure glaucoma, moderate stage
+- id: t_H40_20X3
+  type: terminal
+  code: H40.20X3
+  description: Unspecified primary angle-closure glaucoma, severe stage
+- id: t_H40_20X4
+  type: terminal
+  code: H40.20X4
+  description: Unspecified primary angle-closure glaucoma, indeterminate stage
+- id: t_H40_211
+  type: terminal
+  code: H40.211
+  description: Acute angle-closure glaucoma, right eye
+- id: t_H40_212
+  type: terminal
+  code: H40.212
+  description: Acute angle-closure glaucoma, left eye
+- id: t_H40_213
+  type: terminal
+  code: H40.213
+  description: Acute angle-closure glaucoma, bilateral
+- id: t_H40_219
+  type: terminal
+  code: H40.219
+  description: Acute angle-closure glaucoma, unspecified eye
+- id: t_H40_2210
+  type: terminal
+  code: H40.2210
+  description: Chronic angle-closure glaucoma, right eye, stage unspecified
+- id: t_H40_2211
+  type: terminal
+  code: H40.2211
+  description: Chronic angle-closure glaucoma, right eye, mild stage
+- id: t_H40_2212
+  type: terminal
+  code: H40.2212
+  description: Chronic angle-closure glaucoma, right eye, moderate stage
+- id: t_H40_2213
+  type: terminal
+  code: H40.2213
+  description: Chronic angle-closure glaucoma, right eye, severe stage
+- id: t_H40_2214
+  type: terminal
+  code: H40.2214
+  description: Chronic angle-closure glaucoma, right eye, indeterminate stage
+- id: t_H40_2220
+  type: terminal
+  code: H40.2220
+  description: Chronic angle-closure glaucoma, left eye, stage unspecified
+- id: t_H40_2221
+  type: terminal
+  code: H40.2221
+  description: Chronic angle-closure glaucoma, left eye, mild stage
+- id: t_H40_2222
+  type: terminal
+  code: H40.2222
+  description: Chronic angle-closure glaucoma, left eye, moderate stage
+- id: t_H40_2223
+  type: terminal
+  code: H40.2223
+  description: Chronic angle-closure glaucoma, left eye, severe stage
+- id: t_H40_2224
+  type: terminal
+  code: H40.2224
+  description: Chronic angle-closure glaucoma, left eye, indeterminate stage
+- id: t_H40_2230
+  type: terminal
+  code: H40.2230
+  description: Chronic angle-closure glaucoma, bilateral, stage unspecified
+- id: t_H40_2231
+  type: terminal
+  code: H40.2231
+  description: Chronic angle-closure glaucoma, bilateral, mild stage
+- id: t_H40_2232
+  type: terminal
+  code: H40.2232
+  description: Chronic angle-closure glaucoma, bilateral, moderate stage
+- id: t_H40_2233
+  type: terminal
+  code: H40.2233
+  description: Chronic angle-closure glaucoma, bilateral, severe stage
+- id: t_H40_2234
+  type: terminal
+  code: H40.2234
+  description: Chronic angle-closure glaucoma, bilateral, indeterminate stage
+- id: t_H40_2290
+  type: terminal
+  code: H40.2290
+  description: Chronic angle-closure glaucoma, unspecified eye, stage unspecified
+- id: t_H40_2291
+  type: terminal
+  code: H40.2291
+  description: Chronic angle-closure glaucoma, unspecified eye, mild stage
+- id: t_H40_2292
+  type: terminal
+  code: H40.2292
+  description: Chronic angle-closure glaucoma, unspecified eye, moderate stage
+- id: t_H40_2293
+  type: terminal
+  code: H40.2293
+  description: Chronic angle-closure glaucoma, unspecified eye, severe stage
+- id: t_H40_2294
+  type: terminal
+  code: H40.2294
+  description: Chronic angle-closure glaucoma, unspecified eye, indeterminate stage
+- id: t_H40_231
+  type: terminal
+  code: H40.231
+  description: Intermittent angle-closure glaucoma, right eye
+- id: t_H40_232
+  type: terminal
+  code: H40.232
+  description: Intermittent angle-closure glaucoma, left eye
+- id: t_H40_233
+  type: terminal
+  code: H40.233
+  description: Intermittent angle-closure glaucoma, bilateral
+- id: t_H40_239
+  type: terminal
+  code: H40.239
+  description: Intermittent angle-closure glaucoma, unspecified eye
+- id: t_H40_241
+  type: terminal
+  code: H40.241
+  description: Residual stage of angle-closure glaucoma, right eye
+- id: t_H40_242
+  type: terminal
+  code: H40.242
+  description: Residual stage of angle-closure glaucoma, left eye
+- id: t_H40_243
+  type: terminal
+  code: H40.243
+  description: Residual stage of angle-closure glaucoma, bilateral
+- id: t_H40_249
+  type: terminal
+  code: H40.249
+  description: Residual stage of angle-closure glaucoma, unspecified eye
+- id: t_H40_30X0
+  type: terminal
+  code: H40.30X0
+  description: Glaucoma secondary to eye trauma, unspecified eye, stage unspecified
+- id: t_H40_30X1
+  type: terminal
+  code: H40.30X1
+  description: Glaucoma secondary to eye trauma, unspecified eye, mild stage
+- id: t_H40_30X2
+  type: terminal
+  code: H40.30X2
+  description: Glaucoma secondary to eye trauma, unspecified eye, moderate stage
+- id: t_H40_30X3
+  type: terminal
+  code: H40.30X3
+  description: Glaucoma secondary to eye trauma, unspecified eye, severe stage
+- id: t_H40_30X4
+  type: terminal
+  code: H40.30X4
+  description: Glaucoma secondary to eye trauma, unspecified eye, indeterminate stage
+- id: t_H40_31X0
+  type: terminal
+  code: H40.31X0
+  description: Glaucoma secondary to eye trauma, right eye, stage unspecified
+- id: t_H40_31X1
+  type: terminal
+  code: H40.31X1
+  description: Glaucoma secondary to eye trauma, right eye, mild stage
+- id: t_H40_31X2
+  type: terminal
+  code: H40.31X2
+  description: Glaucoma secondary to eye trauma, right eye, moderate stage
+- id: t_H40_31X3
+  type: terminal
+  code: H40.31X3
+  description: Glaucoma secondary to eye trauma, right eye, severe stage
+- id: t_H40_31X4
+  type: terminal
+  code: H40.31X4
+  description: Glaucoma secondary to eye trauma, right eye, indeterminate stage
+- id: t_H40_32X0
+  type: terminal
+  code: H40.32X0
+  description: Glaucoma secondary to eye trauma, left eye, stage unspecified
+- id: t_H40_32X1
+  type: terminal
+  code: H40.32X1
+  description: Glaucoma secondary to eye trauma, left eye, mild stage
+- id: t_H40_32X2
+  type: terminal
+  code: H40.32X2
+  description: Glaucoma secondary to eye trauma, left eye, moderate stage
+- id: t_H40_32X3
+  type: terminal
+  code: H40.32X3
+  description: Glaucoma secondary to eye trauma, left eye, severe stage
+- id: t_H40_32X4
+  type: terminal
+  code: H40.32X4
+  description: Glaucoma secondary to eye trauma, left eye, indeterminate stage
+- id: t_H40_33X0
+  type: terminal
+  code: H40.33X0
+  description: Glaucoma secondary to eye trauma, bilateral, stage unspecified
+- id: t_H40_33X1
+  type: terminal
+  code: H40.33X1
+  description: Glaucoma secondary to eye trauma, bilateral, mild stage
+- id: t_H40_33X2
+  type: terminal
+  code: H40.33X2
+  description: Glaucoma secondary to eye trauma, bilateral, moderate stage
+- id: t_H40_33X3
+  type: terminal
+  code: H40.33X3
+  description: Glaucoma secondary to eye trauma, bilateral, severe stage
+- id: t_H40_33X4
+  type: terminal
+  code: H40.33X4
+  description: Glaucoma secondary to eye trauma, bilateral, indeterminate stage
+- id: t_H40_40X0
+  type: terminal
+  code: H40.40X0
+  description: Glaucoma secondary to eye inflammation, unspecified eye, stage unspecified
+- id: t_H40_40X1
+  type: terminal
+  code: H40.40X1
+  description: Glaucoma secondary to eye inflammation, unspecified eye, mild stage
+- id: t_H40_40X2
+  type: terminal
+  code: H40.40X2
+  description: Glaucoma secondary to eye inflammation, unspecified eye, moderate stage
+- id: t_H40_40X3
+  type: terminal
+  code: H40.40X3
+  description: Glaucoma secondary to eye inflammation, unspecified eye, severe stage
+- id: t_H40_40X4
+  type: terminal
+  code: H40.40X4
+  description: Glaucoma secondary to eye inflammation, unspecified eye, indeterminate stage
+- id: t_H40_41X0
+  type: terminal
+  code: H40.41X0
+  description: Glaucoma secondary to eye inflammation, right eye, stage unspecified
+- id: t_H40_41X1
+  type: terminal
+  code: H40.41X1
+  description: Glaucoma secondary to eye inflammation, right eye, mild stage
+- id: t_H40_41X2
+  type: terminal
+  code: H40.41X2
+  description: Glaucoma secondary to eye inflammation, right eye, moderate stage
+- id: t_H40_41X3
+  type: terminal
+  code: H40.41X3
+  description: Glaucoma secondary to eye inflammation, right eye, severe stage
+- id: t_H40_41X4
+  type: terminal
+  code: H40.41X4
+  description: Glaucoma secondary to eye inflammation, right eye, indeterminate stage
+- id: t_H40_42X0
+  type: terminal
+  code: H40.42X0
+  description: Glaucoma secondary to eye inflammation, left eye, stage unspecified
+- id: t_H40_42X1
+  type: terminal
+  code: H40.42X1
+  description: Glaucoma secondary to eye inflammation, left eye, mild stage
+- id: t_H40_42X2
+  type: terminal
+  code: H40.42X2
+  description: Glaucoma secondary to eye inflammation, left eye, moderate stage
+- id: t_H40_42X3
+  type: terminal
+  code: H40.42X3
+  description: Glaucoma secondary to eye inflammation, left eye, severe stage
+- id: t_H40_42X4
+  type: terminal
+  code: H40.42X4
+  description: Glaucoma secondary to eye inflammation, left eye, indeterminate stage
+- id: t_H40_43X0
+  type: terminal
+  code: H40.43X0
+  description: Glaucoma secondary to eye inflammation, bilateral, stage unspecified
+- id: t_H40_43X1
+  type: terminal
+  code: H40.43X1
+  description: Glaucoma secondary to eye inflammation, bilateral, mild stage
+- id: t_H40_43X2
+  type: terminal
+  code: H40.43X2
+  description: Glaucoma secondary to eye inflammation, bilateral, moderate stage
+- id: t_H40_43X3
+  type: terminal
+  code: H40.43X3
+  description: Glaucoma secondary to eye inflammation, bilateral, severe stage
+- id: t_H40_43X4
+  type: terminal
+  code: H40.43X4
+  description: Glaucoma secondary to eye inflammation, bilateral, indeterminate stage
+- id: t_H40_50X0
+  type: terminal
+  code: H40.50X0
+  description: Glaucoma secondary to other eye disorders, unspecified eye, stage unspecified
+- id: t_H40_50X1
+  type: terminal
+  code: H40.50X1
+  description: Glaucoma secondary to other eye disorders, unspecified eye, mild stage
+- id: t_H40_50X2
+  type: terminal
+  code: H40.50X2
+  description: Glaucoma secondary to other eye disorders, unspecified eye, moderate stage
+- id: t_H40_50X3
+  type: terminal
+  code: H40.50X3
+  description: Glaucoma secondary to other eye disorders, unspecified eye, severe stage
+- id: t_H40_50X4
+  type: terminal
+  code: H40.50X4
+  description: Glaucoma secondary to other eye disorders, unspecified eye, indeterminate stage
+- id: t_H40_51X0
+  type: terminal
+  code: H40.51X0
+  description: Glaucoma secondary to other eye disorders, right eye, stage unspecified
+- id: t_H40_51X1
+  type: terminal
+  code: H40.51X1
+  description: Glaucoma secondary to other eye disorders, right eye, mild stage
+- id: t_H40_51X2
+  type: terminal
+  code: H40.51X2
+  description: Glaucoma secondary to other eye disorders, right eye, moderate stage
+- id: t_H40_51X3
+  type: terminal
+  code: H40.51X3
+  description: Glaucoma secondary to other eye disorders, right eye, severe stage
+- id: t_H40_51X4
+  type: terminal
+  code: H40.51X4
+  description: Glaucoma secondary to other eye disorders, right eye, indeterminate stage
+- id: t_H40_52X0
+  type: terminal
+  code: H40.52X0
+  description: Glaucoma secondary to other eye disorders, left eye, stage unspecified
+- id: t_H40_52X1
+  type: terminal
+  code: H40.52X1
+  description: Glaucoma secondary to other eye disorders, left eye, mild stage
+- id: t_H40_52X2
+  type: terminal
+  code: H40.52X2
+  description: Glaucoma secondary to other eye disorders, left eye, moderate stage
+- id: t_H40_52X3
+  type: terminal
+  code: H40.52X3
+  description: Glaucoma secondary to other eye disorders, left eye, severe stage
+- id: t_H40_52X4
+  type: terminal
+  code: H40.52X4
+  description: Glaucoma secondary to other eye disorders, left eye, indeterminate stage
+- id: t_H40_53X0
+  type: terminal
+  code: H40.53X0
+  description: Glaucoma secondary to other eye disorders, bilateral, stage unspecified
+- id: t_H40_53X1
+  type: terminal
+  code: H40.53X1
+  description: Glaucoma secondary to other eye disorders, bilateral, mild stage
+- id: t_H40_53X2
+  type: terminal
+  code: H40.53X2
+  description: Glaucoma secondary to other eye disorders, bilateral, moderate stage
+- id: t_H40_53X3
+  type: terminal
+  code: H40.53X3
+  description: Glaucoma secondary to other eye disorders, bilateral, severe stage
+- id: t_H40_53X4
+  type: terminal
+  code: H40.53X4
+  description: Glaucoma secondary to other eye disorders, bilateral, indeterminate stage
+- id: t_H40_60X0
+  type: terminal
+  code: H40.60X0
+  description: Glaucoma secondary to drugs, unspecified eye, stage unspecified
+- id: t_H40_60X1
+  type: terminal
+  code: H40.60X1
+  description: Glaucoma secondary to drugs, unspecified eye, mild stage
+- id: t_H40_60X2
+  type: terminal
+  code: H40.60X2
+  description: Glaucoma secondary to drugs, unspecified eye, moderate stage
+- id: t_H40_60X3
+  type: terminal
+  code: H40.60X3
+  description: Glaucoma secondary to drugs, unspecified eye, severe stage
+- id: t_H40_60X4
+  type: terminal
+  code: H40.60X4
+  description: Glaucoma secondary to drugs, unspecified eye, indeterminate stage
+- id: t_H40_61X0
+  type: terminal
+  code: H40.61X0
+  description: Glaucoma secondary to drugs, right eye, stage unspecified
+- id: t_H40_61X1
+  type: terminal
+  code: H40.61X1
+  description: Glaucoma secondary to drugs, right eye, mild stage
+- id: t_H40_61X2
+  type: terminal
+  code: H40.61X2
+  description: Glaucoma secondary to drugs, right eye, moderate stage
+- id: t_H40_61X3
+  type: terminal
+  code: H40.61X3
+  description: Glaucoma secondary to drugs, right eye, severe stage
+- id: t_H40_61X4
+  type: terminal
+  code: H40.61X4
+  description: Glaucoma secondary to drugs, right eye, indeterminate stage
+- id: t_H40_62X0
+  type: terminal
+  code: H40.62X0
+  description: Glaucoma secondary to drugs, left eye, stage unspecified
+- id: t_H40_62X1
+  type: terminal
+  code: H40.62X1
+  description: Glaucoma secondary to drugs, left eye, mild stage
+- id: t_H40_62X2
+  type: terminal
+  code: H40.62X2
+  description: Glaucoma secondary to drugs, left eye, moderate stage
+- id: t_H40_62X3
+  type: terminal
+  code: H40.62X3
+  description: Glaucoma secondary to drugs, left eye, severe stage
+- id: t_H40_62X4
+  type: terminal
+  code: H40.62X4
+  description: Glaucoma secondary to drugs, left eye, indeterminate stage
+- id: t_H40_63X0
+  type: terminal
+  code: H40.63X0
+  description: Glaucoma secondary to drugs, bilateral, stage unspecified
+- id: t_H40_63X1
+  type: terminal
+  code: H40.63X1
+  description: Glaucoma secondary to drugs, bilateral, mild stage
+- id: t_H40_63X2
+  type: terminal
+  code: H40.63X2
+  description: Glaucoma secondary to drugs, bilateral, moderate stage
+- id: t_H40_63X3
+  type: terminal
+  code: H40.63X3
+  description: Glaucoma secondary to drugs, bilateral, severe stage
+- id: t_H40_63X4
+  type: terminal
+  code: H40.63X4
+  description: Glaucoma secondary to drugs, bilateral, indeterminate stage
+- id: t_H40_811
+  type: terminal
+  code: H40.811
+  description: Glaucoma with increased episcleral venous pressure, right eye
+- id: t_H40_812
+  type: terminal
+  code: H40.812
+  description: Glaucoma with increased episcleral venous pressure, left eye
+- id: t_H40_813
+  type: terminal
+  code: H40.813
+  description: Glaucoma with increased episcleral venous pressure, bilateral
+- id: t_H40_819
+  type: terminal
+  code: H40.819
+  description: Glaucoma with increased episcleral venous pressure, unspecified eye
+- id: t_H40_821
+  type: terminal
+  code: H40.821
+  description: Hypersecretion glaucoma, right eye
+- id: t_H40_822
+  type: terminal
+  code: H40.822
+  description: Hypersecretion glaucoma, left eye
+- id: t_H40_823
+  type: terminal
+  code: H40.823
+  description: Hypersecretion glaucoma, bilateral
+- id: t_H40_829
+  type: terminal
+  code: H40.829
+  description: Hypersecretion glaucoma, unspecified eye
+- id: t_H40_831
+  type: terminal
+  code: H40.831
+  description: Aqueous misdirection, right eye
+- id: t_H40_832
+  type: terminal
+  code: H40.832
+  description: Aqueous misdirection, left eye
+- id: t_H40_833
+  type: terminal
+  code: H40.833
+  description: Aqueous misdirection, bilateral
+- id: t_H40_839
+  type: terminal
+  code: H40.839
+  description: Aqueous misdirection, unspecified eye
+- id: t_H40_841
+  type: terminal
+  code: H40.841
+  description: Neovascular secondary angle closure glaucoma, right eye
+- id: t_H40_842
+  type: terminal
+  code: H40.842
+  description: Neovascular secondary angle closure glaucoma, left eye
+- id: t_H40_843
+  type: terminal
+  code: H40.843
+  description: Neovascular secondary angle closure glaucoma, bilateral
+- id: t_H40_849
+  type: terminal
+  code: H40.849
+  description: Neovascular secondary angle closure glaucoma, unspecified eye
+- id: t_H40_89
+  type: terminal
+  code: H40.89
+  description: Other specified glaucoma
+- id: t_H40_9
+  type: terminal
+  code: H40.9
+  description: Unspecified glaucoma

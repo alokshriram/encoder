@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W92
+  title: Exposure to excessive heat of man-made origin
+  description: Guided coding for exposure to excessive heat of man-made origin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W92
+nodes:
+- id: q_W92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W92_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W92_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W92_XXXS
+- id: t_W92_XXXA
+  type: terminal
+  code: W92.XXXA
+  description: Exposure to excessive heat of man-made origin, initial encounter
+- id: t_W92_XXXD
+  type: terminal
+  code: W92.XXXD
+  description: Exposure to excessive heat of man-made origin, subsequent encounter
+- id: t_W92_XXXS
+  type: terminal
+  code: W92.XXXS
+  description: Exposure to excessive heat of man-made origin, sequela

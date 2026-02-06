@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L92
+  title: Granulomatous disorders of skin and subcutaneous tissue
+  description: Guided coding for granulomatous disorders of skin and subcutaneous tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L92
+nodes:
+- id: q_L92
+  type: question
+  question: 'Select the specific type of granulomatous disorders of skin and subcutaneous tissue:'
+  answers:
+  - text: Granuloma annulare
+    code: granuloma_annulare
+    next: t_L92_0
+  - text: Necrobiosis lipoidica, not elsewhere classified
+    code: necrobiosis_lipoidica_not_else
+    next: t_L92_1
+  - text: Granuloma faciale [eosinophilic granuloma of skin]
+    code: granuloma_faciale_eosinophilic
+    next: t_L92_2
+  - text: Foreign body granuloma of the skin and subcutaneous tissue
+    code: foreign_body_granuloma_of_the_
+    next: t_L92_3
+  - text: Other granulomatous disorders of the skin and subcutaneous tissue
+    code: other_granulomatous_disorders_
+    next: t_L92_8
+  - text: disorder of the skin and subcutaneous tissue, unspecified
+    code: disorder_of_the_skin_and_subcu
+    next: t_L92_9
+- id: t_L92_0
+  type: terminal
+  code: L92.0
+  description: Granuloma annulare
+- id: t_L92_1
+  type: terminal
+  code: L92.1
+  description: Necrobiosis lipoidica, not elsewhere classified
+- id: t_L92_2
+  type: terminal
+  code: L92.2
+  description: Granuloma faciale [eosinophilic granuloma of skin]
+- id: t_L92_3
+  type: terminal
+  code: L92.3
+  description: Foreign body granuloma of the skin and subcutaneous tissue
+- id: t_L92_8
+  type: terminal
+  code: L92.8
+  description: Other granulomatous disorders of the skin and subcutaneous tissue
+- id: t_L92_9
+  type: terminal
+  code: L92.9
+  description: Granulomatous disorder of the skin and subcutaneous tissue, unspecified

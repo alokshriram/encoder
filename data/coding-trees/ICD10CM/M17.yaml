@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M17
+  title: Osteoarthritis of knee
+  description: Guided coding for osteoarthritis of knee
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M17
+nodes:
+- id: q_M17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Bilateral primary osteoarthritis of knee
+    code: bilateral_primary_osteoarthrit
+    next: t_M17_0
+  - text: Unilateral primary osteoarthritis of knee
+    code: unilateral_primary_osteoarthri
+    next: q_M17_1
+  - text: Bilateral post-traumatic osteoarthritis of knee
+    code: bilateral_post_traumatic_osteo
+    next: t_M17_2
+  - text: Unilateral post-traumatic osteoarthritis of knee
+    code: unilateral_post_traumatic_oste
+    next: q_M17_3
+  - text: Other bilateral secondary osteoarthritis of knee
+    code: other_bilateral_secondary_oste
+    next: t_M17_4
+  - text: Other unilateral secondary osteoarthritis of knee
+    code: other_unilateral_secondary_ost
+    next: t_M17_5
+  - text: unspecified
+    code: unspecified
+    next: t_M17_9
+- id: q_M17_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteoarthritis, unspecified knee
+    code: osteoarthritis_unspecified_kne
+    next: t_M17_10
+  - text: osteoarthritis, right knee
+    code: osteoarthritis_right_knee
+    next: t_M17_11
+  - text: osteoarthritis, left knee
+    code: osteoarthritis_left_knee
+    next: t_M17_12
+- id: q_M17_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: osteoarthritis, unspecified knee
+    code: osteoarthritis_unspecified_kne
+    next: t_M17_30
+  - text: osteoarthritis, right knee
+    code: osteoarthritis_right_knee
+    next: t_M17_31
+  - text: osteoarthritis, left knee
+    code: osteoarthritis_left_knee
+    next: t_M17_32
+- id: t_M17_0
+  type: terminal
+  code: M17.0
+  description: Bilateral primary osteoarthritis of knee
+- id: t_M17_10
+  type: terminal
+  code: M17.10
+  description: Unilateral primary osteoarthritis, unspecified knee
+- id: t_M17_11
+  type: terminal
+  code: M17.11
+  description: Unilateral primary osteoarthritis, right knee
+- id: t_M17_12
+  type: terminal
+  code: M17.12
+  description: Unilateral primary osteoarthritis, left knee
+- id: t_M17_2
+  type: terminal
+  code: M17.2
+  description: Bilateral post-traumatic osteoarthritis of knee
+- id: t_M17_30
+  type: terminal
+  code: M17.30
+  description: Unilateral post-traumatic osteoarthritis, unspecified knee
+- id: t_M17_31
+  type: terminal
+  code: M17.31
+  description: Unilateral post-traumatic osteoarthritis, right knee
+- id: t_M17_32
+  type: terminal
+  code: M17.32
+  description: Unilateral post-traumatic osteoarthritis, left knee
+- id: t_M17_4
+  type: terminal
+  code: M17.4
+  description: Other bilateral secondary osteoarthritis of knee
+- id: t_M17_5
+  type: terminal
+  code: M17.5
+  description: Other unilateral secondary osteoarthritis of knee
+- id: t_M17_9
+  type: terminal
+  code: M17.9
+  description: Osteoarthritis of knee, unspecified

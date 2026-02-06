@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K13
+  title: Other diseases of lip and oral mucosa
+  description: Guided coding for other diseases of lip and oral mucosa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K13
+nodes:
+- id: q_K13
+  type: question
+  question: 'Select the specific type of other diseases of lip and oral mucosa:'
+  answers:
+  - text: Diseases of lips
+    code: diseases_of_lips
+    next: t_K13_0
+  - text: Cheek and lip biting
+    code: cheek_and_lip_biting
+    next: t_K13_1
+  - text: Leukoplakia and other disturbances of oral epithelium, including tongue
+    code: leukoplakia_and_other_disturba
+    next: q_K13_2
+  - text: Hairy leukoplakia
+    code: hairy_leukoplakia
+    next: t_K13_3
+  - text: Granuloma and granuloma-like lesions of oral mucosa
+    code: granuloma_and_granuloma_like_l
+    next: t_K13_4
+  - text: Oral submucous fibrosis
+    code: oral_submucous_fibrosis
+    next: t_K13_5
+  - text: Irritative hyperplasia of oral mucosa
+    code: irritative_hyperplasia_of_oral
+    next: t_K13_6
+  - text: and unspecified lesions of oral mucosa
+    code: and_unspecified_lesions_of_ora
+    next: q_K13_7
+- id: q_K13_2
+  type: question
+  question: 'Select the specific type of leukoplakia and other disturbances of oral epithelium, including tongue:'
+  answers:
+  - text: of oral mucosa, including tongue
+    code: of_oral_mucosa_including_tongu
+    next: t_K13_21
+  - text: Minimal keratinized residual ridge mucosa
+    code: minimal_keratinized_residual_r
+    next: t_K13_22
+  - text: Excessive keratinized residual ridge mucosa
+    code: excessive_keratinized_residual
+    next: t_K13_23
+  - text: Leukokeratosis nicotina palati
+    code: leukokeratosis_nicotina_palati
+    next: t_K13_24
+  - text: Other disturbances of oral epithelium, including tongue
+    code: other_disturbances_of_oral_epi
+    next: t_K13_29
+- id: q_K13_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified lesions of oral mucosa
+    code: unspecified_lesions_of_oral_mu
+    next: t_K13_70
+  - text: lesions of oral mucosa
+    code: lesions_of_oral_mucosa
+    next: t_K13_79
+- id: t_K13_0
+  type: terminal
+  code: K13.0
+  description: Diseases of lips
+- id: t_K13_1
+  type: terminal
+  code: K13.1
+  description: Cheek and lip biting
+- id: t_K13_21
+  type: terminal
+  code: K13.21
+  description: Leukoplakia of oral mucosa, including tongue
+- id: t_K13_22
+  type: terminal
+  code: K13.22
+  description: Minimal keratinized residual ridge mucosa
+- id: t_K13_23
+  type: terminal
+  code: K13.23
+  description: Excessive keratinized residual ridge mucosa
+- id: t_K13_24
+  type: terminal
+  code: K13.24
+  description: Leukokeratosis nicotina palati
+- id: t_K13_29
+  type: terminal
+  code: K13.29
+  description: Other disturbances of oral epithelium, including tongue
+- id: t_K13_3
+  type: terminal
+  code: K13.3
+  description: Hairy leukoplakia
+- id: t_K13_4
+  type: terminal
+  code: K13.4
+  description: Granuloma and granuloma-like lesions of oral mucosa
+- id: t_K13_5
+  type: terminal
+  code: K13.5
+  description: Oral submucous fibrosis
+- id: t_K13_6
+  type: terminal
+  code: K13.6
+  description: Irritative hyperplasia of oral mucosa
+- id: t_K13_70
+  type: terminal
+  code: K13.70
+  description: Unspecified lesions of oral mucosa
+- id: t_K13_79
+  type: terminal
+  code: K13.79
+  description: Other lesions of oral mucosa

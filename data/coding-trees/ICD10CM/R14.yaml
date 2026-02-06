@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R14
+  title: Flatulence and related conditions
+  description: Guided coding for flatulence and related conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R14
+nodes:
+- id: q_R14
+  type: question
+  question: 'Select the specific type of flatulence and related conditions:'
+  answers:
+  - text: Abdominal distension (gaseous)
+    code: abdominal_distension_gaseous
+    next: t_R14_0
+  - text: Gas pain
+    code: gas_pain
+    next: t_R14_1
+  - text: Eructation
+    code: eructation
+    next: t_R14_2
+  - text: Flatulence
+    code: flatulence
+    next: t_R14_3
+- id: t_R14_0
+  type: terminal
+  code: R14.0
+  description: Abdominal distension (gaseous)
+- id: t_R14_1
+  type: terminal
+  code: R14.1
+  description: Gas pain
+- id: t_R14_2
+  type: terminal
+  code: R14.2
+  description: Eructation
+- id: t_R14_3
+  type: terminal
+  code: R14.3
+  description: Flatulence

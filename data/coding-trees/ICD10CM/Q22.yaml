@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q22
+  title: Congenital malformations of pulmonary and tricuspid valves
+  description: Guided coding for congenital malformations of pulmonary and tricuspid valves
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q22
+nodes:
+- id: q_Q22
+  type: question
+  question: 'Select the specific type of congenital malformations of pulmonary and tricuspid valves:'
+  answers:
+  - text: Pulmonary valve atresia
+    code: pulmonary_valve_atresia
+    next: t_Q22_0
+  - text: pulmonary valve stenosis
+    code: pulmonary_valve_stenosis
+    next: t_Q22_1
+  - text: pulmonary valve insufficiency
+    code: pulmonary_valve_insufficiency
+    next: t_Q22_2
+  - text: Other congenital malformations of pulmonary valve
+    code: other_congenital_malformations
+    next: t_Q22_3
+  - text: tricuspid stenosis
+    code: tricuspid_stenosis
+    next: t_Q22_4
+  - text: Ebstein's anomaly
+    code: ebstein_s_anomaly
+    next: t_Q22_5
+  - text: Hypoplastic right heart syndrome
+    code: hypoplastic_right_heart_syndro
+    next: t_Q22_6
+  - text: Other congenital malformations of tricuspid valve
+    code: other_congenital_malformations_2
+    next: t_Q22_8
+  - text: malformation of tricuspid valve, unspecified
+    code: malformation_of_tricuspid_valv
+    next: t_Q22_9
+- id: t_Q22_0
+  type: terminal
+  code: Q22.0
+  description: Pulmonary valve atresia
+- id: t_Q22_1
+  type: terminal
+  code: Q22.1
+  description: Congenital pulmonary valve stenosis
+- id: t_Q22_2
+  type: terminal
+  code: Q22.2
+  description: Congenital pulmonary valve insufficiency
+- id: t_Q22_3
+  type: terminal
+  code: Q22.3
+  description: Other congenital malformations of pulmonary valve
+- id: t_Q22_4
+  type: terminal
+  code: Q22.4
+  description: Congenital tricuspid stenosis
+- id: t_Q22_5
+  type: terminal
+  code: Q22.5
+  description: Ebstein's anomaly
+- id: t_Q22_6
+  type: terminal
+  code: Q22.6
+  description: Hypoplastic right heart syndrome
+- id: t_Q22_8
+  type: terminal
+  code: Q22.8
+  description: Other congenital malformations of tricuspid valve
+- id: t_Q22_9
+  type: terminal
+  code: Q22.9
+  description: Congenital malformation of tricuspid valve, unspecified

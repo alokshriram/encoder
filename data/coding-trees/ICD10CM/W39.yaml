@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W39
+  title: Discharge of firework
+  description: Guided coding for discharge of firework
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W39
+nodes:
+- id: q_W39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W39_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W39_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W39_XXXS
+- id: t_W39_XXXA
+  type: terminal
+  code: W39.XXXA
+  description: Discharge of firework, initial encounter
+- id: t_W39_XXXD
+  type: terminal
+  code: W39.XXXD
+  description: Discharge of firework, subsequent encounter
+- id: t_W39_XXXS
+  type: terminal
+  code: W39.XXXS
+  description: Discharge of firework, sequela

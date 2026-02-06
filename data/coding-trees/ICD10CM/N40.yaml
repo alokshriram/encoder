@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N40
+  title: Benign prostatic hyperplasia
+  description: Guided coding for benign prostatic hyperplasia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N40
+nodes:
+- id: q_N40
+  type: question
+  question: 'Select the specific type of benign prostatic hyperplasia:'
+  answers:
+  - text: without lower urinary tract symptoms
+    code: without_lower_urinary_tract_sy
+    next: t_N40_0
+  - text: with lower urinary tract symptoms
+    code: with_lower_urinary_tract_sympt
+    next: t_N40_1
+  - text: Nodular prostate without lower urinary tract symptoms
+    code: nodular_prostate_without_lower
+    next: t_N40_2
+  - text: Nodular prostate with lower urinary tract symptoms
+    code: nodular_prostate_with_lower_ur
+    next: t_N40_3
+- id: t_N40_0
+  type: terminal
+  code: N40.0
+  description: Benign prostatic hyperplasia without lower urinary tract symptoms
+- id: t_N40_1
+  type: terminal
+  code: N40.1
+  description: Benign prostatic hyperplasia with lower urinary tract symptoms
+- id: t_N40_2
+  type: terminal
+  code: N40.2
+  description: Nodular prostate without lower urinary tract symptoms
+- id: t_N40_3
+  type: terminal
+  code: N40.3
+  description: Nodular prostate with lower urinary tract symptoms

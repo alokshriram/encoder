@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D56
+  title: Thalassemia
+  description: Guided coding for thalassemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D56
+nodes:
+- id: q_D56
+  type: question
+  question: 'Select the specific type of thalassemia:'
+  answers:
+  - text: Alpha thalassemia
+    code: alpha_thalassemia
+    next: t_D56_0
+  - text: Beta thalassemia
+    code: beta_thalassemia
+    next: t_D56_1
+  - text: Delta-beta thalassemia
+    code: delta_beta_thalassemia
+    next: t_D56_2
+  - text: minor
+    code: minor
+    next: t_D56_3
+  - text: Hereditary persistence of fetal hemoglobin [HPFH]
+    code: hereditary_persistence_of_feta
+    next: t_D56_4
+  - text: Hemoglobin E-beta thalassemia
+    code: hemoglobin_e_beta_thalassemia
+    next: t_D56_5
+  - text: Other thalassemias
+    code: other_thalassemias
+    next: t_D56_8
+  - text: unspecified
+    code: unspecified
+    next: t_D56_9
+- id: t_D56_0
+  type: terminal
+  code: D56.0
+  description: Alpha thalassemia
+- id: t_D56_1
+  type: terminal
+  code: D56.1
+  description: Beta thalassemia
+- id: t_D56_2
+  type: terminal
+  code: D56.2
+  description: Delta-beta thalassemia
+- id: t_D56_3
+  type: terminal
+  code: D56.3
+  description: Thalassemia minor
+- id: t_D56_4
+  type: terminal
+  code: D56.4
+  description: Hereditary persistence of fetal hemoglobin [HPFH]
+- id: t_D56_5
+  type: terminal
+  code: D56.5
+  description: Hemoglobin E-beta thalassemia
+- id: t_D56_8
+  type: terminal
+  code: D56.8
+  description: Other thalassemias
+- id: t_D56_9
+  type: terminal
+  code: D56.9
+  description: Thalassemia, unspecified

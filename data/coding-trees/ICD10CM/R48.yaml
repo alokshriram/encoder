@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R48
+  title: Dyslexia and other symbolic dysfunctions, not elsewhere classified
+  description: Guided coding for dyslexia and other symbolic dysfunctions, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R48
+nodes:
+- id: q_R48
+  type: question
+  question: 'Select the specific type of dyslexia and other symbolic dysfunctions, not elsewhere classified:'
+  answers:
+  - text: alexia
+    code: alexia
+    next: t_R48_0
+  - text: Agnosia
+    code: agnosia
+    next: t_R48_1
+  - text: Apraxia
+    code: apraxia
+    next: t_R48_2
+  - text: Visual agnosia
+    code: visual_agnosia
+    next: t_R48_3
+  - text: Other symbolic dysfunctions
+    code: other_symbolic_dysfunctions
+    next: t_R48_8
+  - text: Unspecified symbolic dysfunctions
+    code: unspecified_symbolic_dysfuncti
+    next: t_R48_9
+- id: t_R48_0
+  type: terminal
+  code: R48.0
+  description: Dyslexia and alexia
+- id: t_R48_1
+  type: terminal
+  code: R48.1
+  description: Agnosia
+- id: t_R48_2
+  type: terminal
+  code: R48.2
+  description: Apraxia
+- id: t_R48_3
+  type: terminal
+  code: R48.3
+  description: Visual agnosia
+- id: t_R48_8
+  type: terminal
+  code: R48.8
+  description: Other symbolic dysfunctions
+- id: t_R48_9
+  type: terminal
+  code: R48.9
+  description: Unspecified symbolic dysfunctions

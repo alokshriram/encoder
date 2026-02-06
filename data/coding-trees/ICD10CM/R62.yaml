@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R62
+  title: Lack of expected normal physiological development in childhood and adults
+  description: Guided coding for lack of expected normal physiological development in childhood and adults
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R62
+nodes:
+- id: q_R62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Delayed milestone in childhood
+    code: delayed_milestone_in_childhood
+    next: t_R62_0
+  - text: Other and unspecified lack of expected normal physiological development in childhood
+    code: other_and_unspecified_lack_of_
+    next: q_R62_5
+  - text: Adult failure to thrive
+    code: adult_failure_to_thrive
+    next: t_R62_7
+- id: q_R62_5
+  type: question
+  question: 'Select the specific type of other and unspecified lack of expected normal physiological development in childhood:'
+  answers:
+  - text: Unspecified lack of expected normal physiological development in childhood
+    code: unspecified_lack_of_expected_n
+    next: t_R62_50
+  - text: Failure to thrive (child)
+    code: failure_to_thrive_child
+    next: t_R62_51
+  - text: Short stature (child)
+    code: short_stature_child
+    next: t_R62_52
+  - text: lack of expected normal physiological development in childhood
+    code: lack_of_expected_normal_physio
+    next: t_R62_59
+- id: t_R62_0
+  type: terminal
+  code: R62.0
+  description: Delayed milestone in childhood
+- id: t_R62_50
+  type: terminal
+  code: R62.50
+  description: Unspecified lack of expected normal physiological development in childhood
+- id: t_R62_51
+  type: terminal
+  code: R62.51
+  description: Failure to thrive (child)
+- id: t_R62_52
+  type: terminal
+  code: R62.52
+  description: Short stature (child)
+- id: t_R62_59
+  type: terminal
+  code: R62.59
+  description: Other lack of expected normal physiological development in childhood
+- id: t_R62_7
+  type: terminal
+  code: R62.7
+  description: Adult failure to thrive

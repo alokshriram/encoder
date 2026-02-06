@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C41
+  title: Malignant neoplasm of bone and articular cartilage of other and unspecified sites
+  description: Guided coding for malignant neoplasm of bone and articular cartilage of other and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C41
+nodes:
+- id: q_C41
+  type: question
+  question: 'Select the specific type of malignant neoplasm of bone and articular cartilage of other and unspecified sites:'
+  answers:
+  - text: bones of skull and face
+    code: bones_of_skull_and_face
+    next: t_C41_0
+  - text: mandible
+    code: mandible
+    next: t_C41_1
+  - text: vertebral column
+    code: vertebral_column
+    next: t_C41_2
+  - text: ribs, sternum and clavicle
+    code: ribs_sternum_and_clavicle
+    next: t_C41_3
+  - text: pelvic bones, sacrum and coccyx
+    code: pelvic_bones_sacrum_and_coccyx
+    next: t_C41_4
+  - text: cartilage, unspecified
+    code: cartilage_unspecified
+    next: t_C41_9
+- id: t_C41_0
+  type: terminal
+  code: C41.0
+  description: Malignant neoplasm of bones of skull and face
+- id: t_C41_1
+  type: terminal
+  code: C41.1
+  description: Malignant neoplasm of mandible
+- id: t_C41_2
+  type: terminal
+  code: C41.2
+  description: Malignant neoplasm of vertebral column
+- id: t_C41_3
+  type: terminal
+  code: C41.3
+  description: Malignant neoplasm of ribs, sternum and clavicle
+- id: t_C41_4
+  type: terminal
+  code: C41.4
+  description: Malignant neoplasm of pelvic bones, sacrum and coccyx
+- id: t_C41_9
+  type: terminal
+  code: C41.9
+  description: Malignant neoplasm of bone and articular cartilage, unspecified

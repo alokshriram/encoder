@@ -1,0 +1,729 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T51
+  title: Toxic effect of alcohol
+  description: Guided coding for toxic effect of alcohol
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T51
+nodes:
+- id: q_T51
+  type: question
+  question: 'Select the specific type of toxic effect of alcohol:'
+  answers:
+  - text: ethanol
+    code: ethanol
+    next: q_T51_0X
+  - text: methanol
+    code: methanol
+    next: q_T51_1X
+  - text: 2-Propanol
+    code: 2_propanol
+    next: q_T51_2X
+  - text: fusel oil
+    code: fusel_oil
+    next: q_T51_3X
+  - text: other alcohols
+    code: other_alcohols
+    next: q_T51_8X
+  - text: unspecified alcohol
+    code: unspecified_alcohol
+    next: q_T51_9
+- id: q_T51_0X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_0X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_0X1D
+  - text: sequela
+    code: sequela
+    next: t_T51_0X1S
+- id: q_T51_0X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_0X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_0X2D
+  - text: sequela
+    code: sequela
+    next: t_T51_0X2S
+- id: q_T51_0X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_0X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_0X3D
+  - text: sequela
+    code: sequela
+    next: t_T51_0X3S
+- id: q_T51_0X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_0X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_0X4D
+  - text: sequela
+    code: sequela
+    next: t_T51_0X4S
+- id: q_T51_0X
+  type: question
+  question: 'Select the specific type of toxic effect of ethanol:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_0X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_0X2
+  - text: assault
+    code: assault
+    next: q_T51_0X3
+  - text: undetermined
+    code: undetermined
+    next: q_T51_0X4
+- id: q_T51_1X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_1X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_1X1D
+  - text: sequela
+    code: sequela
+    next: t_T51_1X1S
+- id: q_T51_1X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_1X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_1X2D
+  - text: sequela
+    code: sequela
+    next: t_T51_1X2S
+- id: q_T51_1X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_1X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_1X3D
+  - text: sequela
+    code: sequela
+    next: t_T51_1X3S
+- id: q_T51_1X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_1X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_1X4D
+  - text: sequela
+    code: sequela
+    next: t_T51_1X4S
+- id: q_T51_1X
+  type: question
+  question: 'Select the specific type of toxic effect of methanol:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_1X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_1X2
+  - text: assault
+    code: assault
+    next: q_T51_1X3
+  - text: undetermined
+    code: undetermined
+    next: q_T51_1X4
+- id: q_T51_2X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_2X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_2X1D
+  - text: sequela
+    code: sequela
+    next: t_T51_2X1S
+- id: q_T51_2X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_2X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_2X2D
+  - text: sequela
+    code: sequela
+    next: t_T51_2X2S
+- id: q_T51_2X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_2X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_2X3D
+  - text: sequela
+    code: sequela
+    next: t_T51_2X3S
+- id: q_T51_2X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_2X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_2X4D
+  - text: sequela
+    code: sequela
+    next: t_T51_2X4S
+- id: q_T51_2X
+  type: question
+  question: 'Select the specific type of toxic effect of 2-propanol:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_2X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_2X2
+  - text: assault
+    code: assault
+    next: q_T51_2X3
+  - text: undetermined
+    code: undetermined
+    next: q_T51_2X4
+- id: q_T51_3X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_3X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_3X1D
+  - text: sequela
+    code: sequela
+    next: t_T51_3X1S
+- id: q_T51_3X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_3X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_3X2D
+  - text: sequela
+    code: sequela
+    next: t_T51_3X2S
+- id: q_T51_3X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_3X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_3X3D
+  - text: sequela
+    code: sequela
+    next: t_T51_3X3S
+- id: q_T51_3X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_3X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_3X4D
+  - text: sequela
+    code: sequela
+    next: t_T51_3X4S
+- id: q_T51_3X
+  type: question
+  question: 'Select the specific type of toxic effect of fusel oil:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_3X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_3X2
+  - text: assault
+    code: assault
+    next: q_T51_3X3
+  - text: undetermined
+    code: undetermined
+    next: q_T51_3X4
+- id: q_T51_8X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_8X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_8X1D
+  - text: sequela
+    code: sequela
+    next: t_T51_8X1S
+- id: q_T51_8X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_8X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_8X2D
+  - text: sequela
+    code: sequela
+    next: t_T51_8X2S
+- id: q_T51_8X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_8X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_8X3D
+  - text: sequela
+    code: sequela
+    next: t_T51_8X3S
+- id: q_T51_8X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_8X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_8X4D
+  - text: sequela
+    code: sequela
+    next: t_T51_8X4S
+- id: q_T51_8X
+  type: question
+  question: 'Select the specific type of toxic effect of other alcohols:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_8X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_8X2
+  - text: assault
+    code: assault
+    next: q_T51_8X3
+  - text: undetermined
+    code: undetermined
+    next: q_T51_8X4
+- id: q_T51_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_91XD
+  - text: sequela
+    code: sequela
+    next: t_T51_91XS
+- id: q_T51_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_92XD
+  - text: sequela
+    code: sequela
+    next: t_T51_92XS
+- id: q_T51_93
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_93XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_93XD
+  - text: sequela
+    code: sequela
+    next: t_T51_93XS
+- id: q_T51_94
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T51_94XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T51_94XD
+  - text: sequela
+    code: sequela
+    next: t_T51_94XS
+- id: q_T51_9
+  type: question
+  question: 'Select the specific type of toxic effect of unspecified alcohol:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T51_91
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T51_92
+  - text: assault
+    code: assault
+    next: q_T51_93
+  - text: undetermined
+    code: undetermined
+    next: q_T51_94
+- id: t_T51_0X1A
+  type: terminal
+  code: T51.0X1A
+  description: Toxic effect of ethanol, accidental (unintentional), initial encounter
+- id: t_T51_0X1D
+  type: terminal
+  code: T51.0X1D
+  description: Toxic effect of ethanol, accidental (unintentional), subsequent encounter
+- id: t_T51_0X1S
+  type: terminal
+  code: T51.0X1S
+  description: Toxic effect of ethanol, accidental (unintentional), sequela
+- id: t_T51_0X2A
+  type: terminal
+  code: T51.0X2A
+  description: Toxic effect of ethanol, intentional self-harm, initial encounter
+- id: t_T51_0X2D
+  type: terminal
+  code: T51.0X2D
+  description: Toxic effect of ethanol, intentional self-harm, subsequent encounter
+- id: t_T51_0X2S
+  type: terminal
+  code: T51.0X2S
+  description: Toxic effect of ethanol, intentional self-harm, sequela
+- id: t_T51_0X3A
+  type: terminal
+  code: T51.0X3A
+  description: Toxic effect of ethanol, assault, initial encounter
+- id: t_T51_0X3D
+  type: terminal
+  code: T51.0X3D
+  description: Toxic effect of ethanol, assault, subsequent encounter
+- id: t_T51_0X3S
+  type: terminal
+  code: T51.0X3S
+  description: Toxic effect of ethanol, assault, sequela
+- id: t_T51_0X4A
+  type: terminal
+  code: T51.0X4A
+  description: Toxic effect of ethanol, undetermined, initial encounter
+- id: t_T51_0X4D
+  type: terminal
+  code: T51.0X4D
+  description: Toxic effect of ethanol, undetermined, subsequent encounter
+- id: t_T51_0X4S
+  type: terminal
+  code: T51.0X4S
+  description: Toxic effect of ethanol, undetermined, sequela
+- id: t_T51_1X1A
+  type: terminal
+  code: T51.1X1A
+  description: Toxic effect of methanol, accidental (unintentional), initial encounter
+- id: t_T51_1X1D
+  type: terminal
+  code: T51.1X1D
+  description: Toxic effect of methanol, accidental (unintentional), subsequent encounter
+- id: t_T51_1X1S
+  type: terminal
+  code: T51.1X1S
+  description: Toxic effect of methanol, accidental (unintentional), sequela
+- id: t_T51_1X2A
+  type: terminal
+  code: T51.1X2A
+  description: Toxic effect of methanol, intentional self-harm, initial encounter
+- id: t_T51_1X2D
+  type: terminal
+  code: T51.1X2D
+  description: Toxic effect of methanol, intentional self-harm, subsequent encounter
+- id: t_T51_1X2S
+  type: terminal
+  code: T51.1X2S
+  description: Toxic effect of methanol, intentional self-harm, sequela
+- id: t_T51_1X3A
+  type: terminal
+  code: T51.1X3A
+  description: Toxic effect of methanol, assault, initial encounter
+- id: t_T51_1X3D
+  type: terminal
+  code: T51.1X3D
+  description: Toxic effect of methanol, assault, subsequent encounter
+- id: t_T51_1X3S
+  type: terminal
+  code: T51.1X3S
+  description: Toxic effect of methanol, assault, sequela
+- id: t_T51_1X4A
+  type: terminal
+  code: T51.1X4A
+  description: Toxic effect of methanol, undetermined, initial encounter
+- id: t_T51_1X4D
+  type: terminal
+  code: T51.1X4D
+  description: Toxic effect of methanol, undetermined, subsequent encounter
+- id: t_T51_1X4S
+  type: terminal
+  code: T51.1X4S
+  description: Toxic effect of methanol, undetermined, sequela
+- id: t_T51_2X1A
+  type: terminal
+  code: T51.2X1A
+  description: Toxic effect of 2-Propanol, accidental (unintentional), initial encounter
+- id: t_T51_2X1D
+  type: terminal
+  code: T51.2X1D
+  description: Toxic effect of 2-Propanol, accidental (unintentional), subsequent encounter
+- id: t_T51_2X1S
+  type: terminal
+  code: T51.2X1S
+  description: Toxic effect of 2-Propanol, accidental (unintentional), sequela
+- id: t_T51_2X2A
+  type: terminal
+  code: T51.2X2A
+  description: Toxic effect of 2-Propanol, intentional self-harm, initial encounter
+- id: t_T51_2X2D
+  type: terminal
+  code: T51.2X2D
+  description: Toxic effect of 2-Propanol, intentional self-harm, subsequent encounter
+- id: t_T51_2X2S
+  type: terminal
+  code: T51.2X2S
+  description: Toxic effect of 2-Propanol, intentional self-harm, sequela
+- id: t_T51_2X3A
+  type: terminal
+  code: T51.2X3A
+  description: Toxic effect of 2-Propanol, assault, initial encounter
+- id: t_T51_2X3D
+  type: terminal
+  code: T51.2X3D
+  description: Toxic effect of 2-Propanol, assault, subsequent encounter
+- id: t_T51_2X3S
+  type: terminal
+  code: T51.2X3S
+  description: Toxic effect of 2-Propanol, assault, sequela
+- id: t_T51_2X4A
+  type: terminal
+  code: T51.2X4A
+  description: Toxic effect of 2-Propanol, undetermined, initial encounter
+- id: t_T51_2X4D
+  type: terminal
+  code: T51.2X4D
+  description: Toxic effect of 2-Propanol, undetermined, subsequent encounter
+- id: t_T51_2X4S
+  type: terminal
+  code: T51.2X4S
+  description: Toxic effect of 2-Propanol, undetermined, sequela
+- id: t_T51_3X1A
+  type: terminal
+  code: T51.3X1A
+  description: Toxic effect of fusel oil, accidental (unintentional), initial encounter
+- id: t_T51_3X1D
+  type: terminal
+  code: T51.3X1D
+  description: Toxic effect of fusel oil, accidental (unintentional), subsequent encounter
+- id: t_T51_3X1S
+  type: terminal
+  code: T51.3X1S
+  description: Toxic effect of fusel oil, accidental (unintentional), sequela
+- id: t_T51_3X2A
+  type: terminal
+  code: T51.3X2A
+  description: Toxic effect of fusel oil, intentional self-harm, initial encounter
+- id: t_T51_3X2D
+  type: terminal
+  code: T51.3X2D
+  description: Toxic effect of fusel oil, intentional self-harm, subsequent encounter
+- id: t_T51_3X2S
+  type: terminal
+  code: T51.3X2S
+  description: Toxic effect of fusel oil, intentional self-harm, sequela
+- id: t_T51_3X3A
+  type: terminal
+  code: T51.3X3A
+  description: Toxic effect of fusel oil, assault, initial encounter
+- id: t_T51_3X3D
+  type: terminal
+  code: T51.3X3D
+  description: Toxic effect of fusel oil, assault, subsequent encounter
+- id: t_T51_3X3S
+  type: terminal
+  code: T51.3X3S
+  description: Toxic effect of fusel oil, assault, sequela
+- id: t_T51_3X4A
+  type: terminal
+  code: T51.3X4A
+  description: Toxic effect of fusel oil, undetermined, initial encounter
+- id: t_T51_3X4D
+  type: terminal
+  code: T51.3X4D
+  description: Toxic effect of fusel oil, undetermined, subsequent encounter
+- id: t_T51_3X4S
+  type: terminal
+  code: T51.3X4S
+  description: Toxic effect of fusel oil, undetermined, sequela
+- id: t_T51_8X1A
+  type: terminal
+  code: T51.8X1A
+  description: Toxic effect of other alcohols, accidental (unintentional), initial encounter
+- id: t_T51_8X1D
+  type: terminal
+  code: T51.8X1D
+  description: Toxic effect of other alcohols, accidental (unintentional), subsequent encounter
+- id: t_T51_8X1S
+  type: terminal
+  code: T51.8X1S
+  description: Toxic effect of other alcohols, accidental (unintentional), sequela
+- id: t_T51_8X2A
+  type: terminal
+  code: T51.8X2A
+  description: Toxic effect of other alcohols, intentional self-harm, initial encounter
+- id: t_T51_8X2D
+  type: terminal
+  code: T51.8X2D
+  description: Toxic effect of other alcohols, intentional self-harm, subsequent encounter
+- id: t_T51_8X2S
+  type: terminal
+  code: T51.8X2S
+  description: Toxic effect of other alcohols, intentional self-harm, sequela
+- id: t_T51_8X3A
+  type: terminal
+  code: T51.8X3A
+  description: Toxic effect of other alcohols, assault, initial encounter
+- id: t_T51_8X3D
+  type: terminal
+  code: T51.8X3D
+  description: Toxic effect of other alcohols, assault, subsequent encounter
+- id: t_T51_8X3S
+  type: terminal
+  code: T51.8X3S
+  description: Toxic effect of other alcohols, assault, sequela
+- id: t_T51_8X4A
+  type: terminal
+  code: T51.8X4A
+  description: Toxic effect of other alcohols, undetermined, initial encounter
+- id: t_T51_8X4D
+  type: terminal
+  code: T51.8X4D
+  description: Toxic effect of other alcohols, undetermined, subsequent encounter
+- id: t_T51_8X4S
+  type: terminal
+  code: T51.8X4S
+  description: Toxic effect of other alcohols, undetermined, sequela
+- id: t_T51_91XA
+  type: terminal
+  code: T51.91XA
+  description: Toxic effect of unspecified alcohol, accidental (unintentional), initial encounter
+- id: t_T51_91XD
+  type: terminal
+  code: T51.91XD
+  description: Toxic effect of unspecified alcohol, accidental (unintentional), subsequent encounter
+- id: t_T51_91XS
+  type: terminal
+  code: T51.91XS
+  description: Toxic effect of unspecified alcohol, accidental (unintentional), sequela
+- id: t_T51_92XA
+  type: terminal
+  code: T51.92XA
+  description: Toxic effect of unspecified alcohol, intentional self-harm, initial encounter
+- id: t_T51_92XD
+  type: terminal
+  code: T51.92XD
+  description: Toxic effect of unspecified alcohol, intentional self-harm, subsequent encounter
+- id: t_T51_92XS
+  type: terminal
+  code: T51.92XS
+  description: Toxic effect of unspecified alcohol, intentional self-harm, sequela
+- id: t_T51_93XA
+  type: terminal
+  code: T51.93XA
+  description: Toxic effect of unspecified alcohol, assault, initial encounter
+- id: t_T51_93XD
+  type: terminal
+  code: T51.93XD
+  description: Toxic effect of unspecified alcohol, assault, subsequent encounter
+- id: t_T51_93XS
+  type: terminal
+  code: T51.93XS
+  description: Toxic effect of unspecified alcohol, assault, sequela
+- id: t_T51_94XA
+  type: terminal
+  code: T51.94XA
+  description: Toxic effect of unspecified alcohol, undetermined, initial encounter
+- id: t_T51_94XD
+  type: terminal
+  code: T51.94XD
+  description: Toxic effect of unspecified alcohol, undetermined, subsequent encounter
+- id: t_T51_94XS
+  type: terminal
+  code: T51.94XS
+  description: Toxic effect of unspecified alcohol, undetermined, sequela

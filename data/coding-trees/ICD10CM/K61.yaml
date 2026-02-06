@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K61
+  title: Abscess of anal and rectal regions
+  description: Guided coding for abscess of anal and rectal regions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K61
+nodes:
+- id: q_K61
+  type: question
+  question: 'Select the specific type of abscess of anal and rectal regions:'
+  answers:
+  - text: Anal abscess
+    code: anal_abscess
+    next: t_K61_0
+  - text: Rectal abscess
+    code: rectal_abscess
+    next: t_K61_1
+  - text: Anorectal abscess
+    code: anorectal_abscess
+    next: t_K61_2
+  - text: Ischiorectal abscess
+    code: ischiorectal_abscess
+    next: q_K61_3
+  - text: Intrasphincteric abscess
+    code: intrasphincteric_abscess
+    next: t_K61_4
+  - text: Supralevator abscess
+    code: supralevator_abscess
+    next: t_K61_5
+- id: q_K61_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Horseshoe abscess
+    code: horseshoe_abscess
+    next: t_K61_31
+  - text: Other ischiorectal abscess
+    code: other_ischiorectal_abscess
+    next: t_K61_39
+- id: t_K61_0
+  type: terminal
+  code: K61.0
+  description: Anal abscess
+- id: t_K61_1
+  type: terminal
+  code: K61.1
+  description: Rectal abscess
+- id: t_K61_2
+  type: terminal
+  code: K61.2
+  description: Anorectal abscess
+- id: t_K61_31
+  type: terminal
+  code: K61.31
+  description: Horseshoe abscess
+- id: t_K61_39
+  type: terminal
+  code: K61.39
+  description: Other ischiorectal abscess
+- id: t_K61_4
+  type: terminal
+  code: K61.4
+  description: Intrasphincteric abscess
+- id: t_K61_5
+  type: terminal
+  code: K61.5
+  description: Supralevator abscess

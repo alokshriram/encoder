@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z59
+  title: Problems related to housing and economic circumstances
+  description: Guided coding for problems related to housing and economic circumstances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z59
+nodes:
+- id: q_Z59
+  type: question
+  question: 'Select the specific type of problems related to housing and economic circumstances:'
+  answers:
+  - text: Homelessness
+    code: homelessness
+    next: q_Z59_0
+  - text: Inadequate housing
+    code: inadequate_housing
+    next: q_Z59_1
+  - text: Discord with neighbors, lodgers and landlord
+    code: discord_with_neighbors_lodgers
+    next: t_Z59_2
+  - text: living in residential institution
+    code: living_in_residential_institut
+    next: t_Z59_3
+  - text: Lack of adequate food
+    code: lack_of_adequate_food
+    next: q_Z59_4
+  - text: Extreme poverty
+    code: extreme_poverty
+    next: t_Z59_5
+  - text: Low income
+    code: low_income
+    next: t_Z59_6
+  - text: Insufficient social insurance and welfare support
+    code: insufficient_social_insurance_
+    next: q_Z59_7
+  - text: Other problems related to housing and economic circumstances
+    code: other_problems_related_to_hous
+    next: q_Z59_8
+  - text: Problem related to housing and economic circumstances, unspecified
+    code: problem_related_to_housing_and
+    next: t_Z59_9
+- id: q_Z59_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z59_00
+  - text: Sheltered homelessness
+    code: sheltered_homelessness
+    next: t_Z59_01
+  - text: Unsheltered homelessness
+    code: unsheltered_homelessness
+    next: t_Z59_02
+- id: q_Z59_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z59_10
+  - text: environmental temperature
+    code: environmental_temperature
+    next: t_Z59_11
+  - text: utilities
+    code: utilities
+    next: t_Z59_12
+  - text: Other inadequate housing
+    code: other_inadequate_housing
+    next: t_Z59_19
+- id: q_Z59_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Food insecurity
+    code: food_insecurity
+    next: t_Z59_41
+  - text: Other specified lack of adequate food
+    code: other_specified_lack_of_adequa
+    next: t_Z59_48
+- id: q_Z59_7
+  type: question
+  question: 'Select the specific type of insufficient social insurance and welfare support:'
+  answers:
+  - text: health insurance coverage
+    code: health_insurance_coverage
+    next: t_Z59_71
+  - text: welfare support
+    code: welfare_support
+    next: t_Z59_72
+- id: q_Z59_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with risk of homelessness
+    code: with_risk_of_homelessness
+    next: t_Z59_811
+  - text: homelessness in past 12 months
+    code: homelessness_in_past_12_months
+    next: t_Z59_812
+  - text: unspecified
+    code: unspecified
+    next: t_Z59_819
+- id: q_Z59_86
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: difficulty paying for utilities
+    code: difficulty_paying_for_utilitie
+    next: t_Z59_861
+  - text: Other specified financial insecurity
+    code: other_specified_financial_inse
+    next: t_Z59_868
+  - text: unspecified
+    code: unspecified
+    next: t_Z59_869
+- id: q_Z59_8
+  type: question
+  question: 'Select the specific type of other problems related to housing and economic circumstances:'
+  answers:
+  - text: Housing instability, housed
+    code: housing_instability_housed
+    next: q_Z59_81
+  - text: Transportation insecurity
+    code: transportation_insecurity
+    next: t_Z59_82
+  - text: Financial insecurity
+    code: financial_insecurity
+    next: q_Z59_86
+  - text: Material hardship due to limited financial resources, not elsewhere classified
+    code: material_hardship_due_to_limit
+    next: t_Z59_87
+  - text: Other problems related to housing and economic circumstances
+    code: other_problems_related_to_hous
+    next: t_Z59_89
+- id: t_Z59_00
+  type: terminal
+  code: Z59.00
+  description: Homelessness unspecified
+- id: t_Z59_01
+  type: terminal
+  code: Z59.01
+  description: Sheltered homelessness
+- id: t_Z59_02
+  type: terminal
+  code: Z59.02
+  description: Unsheltered homelessness
+- id: t_Z59_10
+  type: terminal
+  code: Z59.10
+  description: Inadequate housing, unspecified
+- id: t_Z59_11
+  type: terminal
+  code: Z59.11
+  description: Inadequate housing environmental temperature
+- id: t_Z59_12
+  type: terminal
+  code: Z59.12
+  description: Inadequate housing utilities
+- id: t_Z59_19
+  type: terminal
+  code: Z59.19
+  description: Other inadequate housing
+- id: t_Z59_2
+  type: terminal
+  code: Z59.2
+  description: Discord with neighbors, lodgers and landlord
+- id: t_Z59_3
+  type: terminal
+  code: Z59.3
+  description: Problems related to living in residential institution
+- id: t_Z59_41
+  type: terminal
+  code: Z59.41
+  description: Food insecurity
+- id: t_Z59_48
+  type: terminal
+  code: Z59.48
+  description: Other specified lack of adequate food
+- id: t_Z59_5
+  type: terminal
+  code: Z59.5
+  description: Extreme poverty
+- id: t_Z59_6
+  type: terminal
+  code: Z59.6
+  description: Low income
+- id: t_Z59_71
+  type: terminal
+  code: Z59.71
+  description: Insufficient health insurance coverage
+- id: t_Z59_72
+  type: terminal
+  code: Z59.72
+  description: Insufficient welfare support
+- id: t_Z59_811
+  type: terminal
+  code: Z59.811
+  description: Housing instability, housed, with risk of homelessness
+- id: t_Z59_812
+  type: terminal
+  code: Z59.812
+  description: Housing instability, housed, homelessness in past 12 months
+- id: t_Z59_819
+  type: terminal
+  code: Z59.819
+  description: Housing instability, housed unspecified
+- id: t_Z59_82
+  type: terminal
+  code: Z59.82
+  description: Transportation insecurity
+- id: t_Z59_861
+  type: terminal
+  code: Z59.861
+  description: Financial insecurity, difficulty paying for utilities
+- id: t_Z59_868
+  type: terminal
+  code: Z59.868
+  description: Other specified financial insecurity
+- id: t_Z59_869
+  type: terminal
+  code: Z59.869
+  description: Financial insecurity, unspecified
+- id: t_Z59_87
+  type: terminal
+  code: Z59.87
+  description: Material hardship due to limited financial resources, not elsewhere classified
+- id: t_Z59_89
+  type: terminal
+  code: Z59.89
+  description: Other problems related to housing and economic circumstances
+- id: t_Z59_9
+  type: terminal
+  code: Z59.9
+  description: Problem related to housing and economic circumstances, unspecified

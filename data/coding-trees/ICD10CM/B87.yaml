@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B87
+  title: Myiasis
+  description: Guided coding for myiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B87
+nodes:
+- id: q_B87
+  type: question
+  question: 'Select the specific type of myiasis:'
+  answers:
+  - text: Cutaneous myiasis
+    code: cutaneous_myiasis
+    next: t_B87_0
+  - text: Wound myiasis
+    code: wound_myiasis
+    next: t_B87_1
+  - text: Ocular myiasis
+    code: ocular_myiasis
+    next: t_B87_2
+  - text: Nasopharyngeal myiasis
+    code: nasopharyngeal_myiasis
+    next: t_B87_3
+  - text: Aural myiasis
+    code: aural_myiasis
+    next: t_B87_4
+  - text: of other sites
+    code: of_other_sites
+    next: q_B87_8
+  - text: unspecified
+    code: unspecified
+    next: t_B87_9
+- id: q_B87_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Genitourinary myiasis
+    code: genitourinary_myiasis
+    next: t_B87_81
+  - text: Intestinal myiasis
+    code: intestinal_myiasis
+    next: t_B87_82
+  - text: Myiasis of other sites
+    code: myiasis_of_other_sites
+    next: t_B87_89
+- id: t_B87_0
+  type: terminal
+  code: B87.0
+  description: Cutaneous myiasis
+- id: t_B87_1
+  type: terminal
+  code: B87.1
+  description: Wound myiasis
+- id: t_B87_2
+  type: terminal
+  code: B87.2
+  description: Ocular myiasis
+- id: t_B87_3
+  type: terminal
+  code: B87.3
+  description: Nasopharyngeal myiasis
+- id: t_B87_4
+  type: terminal
+  code: B87.4
+  description: Aural myiasis
+- id: t_B87_81
+  type: terminal
+  code: B87.81
+  description: Genitourinary myiasis
+- id: t_B87_82
+  type: terminal
+  code: B87.82
+  description: Intestinal myiasis
+- id: t_B87_89
+  type: terminal
+  code: B87.89
+  description: Myiasis of other sites
+- id: t_B87_9
+  type: terminal
+  code: B87.9
+  description: Myiasis, unspecified

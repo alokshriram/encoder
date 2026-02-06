@@ -1,0 +1,275 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V47
+  title: Car occupant injured in collision with fixed or stationary object
+  description: Guided coding for car occupant injured in collision with fixed or stationary object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V47
+nodes:
+- id: q_V47
+  type: question
+  question: 'Select the specific type of car occupant injured in collision with fixed or stationary object:'
+  answers:
+  - text: driver injured in collision with fixed or stationary object in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V47_0
+  - text: passenger injured in collision with fixed or stationary object in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V47_1
+  - text: Person on outside of car injured in collision with fixed or stationary object in nontraffic accident
+    code: person_on_outside_of_car_injur
+    next: q_V47_2
+  - text: Unspecified car occupant injured in collision with fixed or stationary object in nontraffic accident
+    code: unspecified_car_occupant_injur
+    next: q_V47_3
+  - text: Person boarding or alighting a car injured in collision with fixed or stationary object
+    code: person_boarding_or_alighting_a
+    next: q_V47_4
+  - text: driver injured in collision with fixed or stationary object in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V47_5
+  - text: passenger injured in collision with fixed or stationary object in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V47_6
+  - text: Person on outside of car injured in collision with fixed or stationary object in traffic accident
+    code: person_on_outside_of_car_injur_2
+    next: q_V47_7
+  - text: Unspecified car occupant injured in collision with fixed or stationary object in traffic accident
+    code: unspecified_car_occupant_injur_2
+    next: q_V47_9
+- id: q_V47_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_0XXS
+- id: q_V47_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_1XXS
+- id: q_V47_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_2XXS
+- id: q_V47_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_3XXS
+- id: q_V47_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_4XXS
+- id: q_V47_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_5XXS
+- id: q_V47_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_6XXS
+- id: q_V47_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_7XXS
+- id: q_V47_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V47_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V47_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V47_9XXS
+- id: t_V47_0XXA
+  type: terminal
+  code: V47.0XXA
+  description: Car driver injured in collision with fixed or stationary object in nontraffic accident, initial encounter
+- id: t_V47_0XXD
+  type: terminal
+  code: V47.0XXD
+  description: Car driver injured in collision with fixed or stationary object in nontraffic accident, subsequent encounter
+- id: t_V47_0XXS
+  type: terminal
+  code: V47.0XXS
+  description: Car driver injured in collision with fixed or stationary object in nontraffic accident, sequela
+- id: t_V47_1XXA
+  type: terminal
+  code: V47.1XXA
+  description: Car passenger injured in collision with fixed or stationary object in nontraffic accident, initial encounter
+- id: t_V47_1XXD
+  type: terminal
+  code: V47.1XXD
+  description: Car passenger injured in collision with fixed or stationary object in nontraffic accident, subsequent encounter
+- id: t_V47_1XXS
+  type: terminal
+  code: V47.1XXS
+  description: Car passenger injured in collision with fixed or stationary object in nontraffic accident, sequela
+- id: t_V47_2XXA
+  type: terminal
+  code: V47.2XXA
+  description: Person on outside of car injured in collision with fixed or stationary object in nontraffic accident, initial
+    encounter
+- id: t_V47_2XXD
+  type: terminal
+  code: V47.2XXD
+  description: Person on outside of car injured in collision with fixed or stationary object in nontraffic accident, subsequent
+    encounter
+- id: t_V47_2XXS
+  type: terminal
+  code: V47.2XXS
+  description: Person on outside of car injured in collision with fixed or stationary object in nontraffic accident, sequela
+- id: t_V47_3XXA
+  type: terminal
+  code: V47.3XXA
+  description: Unspecified car occupant injured in collision with fixed or stationary object in nontraffic accident, initial
+    encounter
+- id: t_V47_3XXD
+  type: terminal
+  code: V47.3XXD
+  description: Unspecified car occupant injured in collision with fixed or stationary object in nontraffic accident, subsequent
+    encounter
+- id: t_V47_3XXS
+  type: terminal
+  code: V47.3XXS
+  description: Unspecified car occupant injured in collision with fixed or stationary object in nontraffic accident, sequela
+- id: t_V47_4XXA
+  type: terminal
+  code: V47.4XXA
+  description: Person boarding or alighting a car injured in collision with fixed or stationary object, initial encounter
+- id: t_V47_4XXD
+  type: terminal
+  code: V47.4XXD
+  description: Person boarding or alighting a car injured in collision with fixed or stationary object, subsequent encounter
+- id: t_V47_4XXS
+  type: terminal
+  code: V47.4XXS
+  description: Person boarding or alighting a car injured in collision with fixed or stationary object, sequela
+- id: t_V47_5XXA
+  type: terminal
+  code: V47.5XXA
+  description: Car driver injured in collision with fixed or stationary object in traffic accident, initial encounter
+- id: t_V47_5XXD
+  type: terminal
+  code: V47.5XXD
+  description: Car driver injured in collision with fixed or stationary object in traffic accident, subsequent encounter
+- id: t_V47_5XXS
+  type: terminal
+  code: V47.5XXS
+  description: Car driver injured in collision with fixed or stationary object in traffic accident, sequela
+- id: t_V47_6XXA
+  type: terminal
+  code: V47.6XXA
+  description: Car passenger injured in collision with fixed or stationary object in traffic accident, initial encounter
+- id: t_V47_6XXD
+  type: terminal
+  code: V47.6XXD
+  description: Car passenger injured in collision with fixed or stationary object in traffic accident, subsequent encounter
+- id: t_V47_6XXS
+  type: terminal
+  code: V47.6XXS
+  description: Car passenger injured in collision with fixed or stationary object in traffic accident, sequela
+- id: t_V47_7XXA
+  type: terminal
+  code: V47.7XXA
+  description: Person on outside of car injured in collision with fixed or stationary object in traffic accident, initial
+    encounter
+- id: t_V47_7XXD
+  type: terminal
+  code: V47.7XXD
+  description: Person on outside of car injured in collision with fixed or stationary object in traffic accident, subsequent
+    encounter
+- id: t_V47_7XXS
+  type: terminal
+  code: V47.7XXS
+  description: Person on outside of car injured in collision with fixed or stationary object in traffic accident, sequela
+- id: t_V47_9XXA
+  type: terminal
+  code: V47.9XXA
+  description: Unspecified car occupant injured in collision with fixed or stationary object in traffic accident, initial
+    encounter
+- id: t_V47_9XXD
+  type: terminal
+  code: V47.9XXD
+  description: Unspecified car occupant injured in collision with fixed or stationary object in traffic accident, subsequent
+    encounter
+- id: t_V47_9XXS
+  type: terminal
+  code: V47.9XXS
+  description: Unspecified car occupant injured in collision with fixed or stationary object in traffic accident, sequela

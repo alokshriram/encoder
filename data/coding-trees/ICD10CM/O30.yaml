@@ -1,0 +1,833 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O30
+  title: Multiple gestation
+  description: Guided coding for multiple gestation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O30
+nodes:
+- id: q_O30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Twin pregnancy
+    code: twin_pregnancy
+    next: q_O30_0
+  - text: Triplet pregnancy
+    code: triplet_pregnancy
+    next: q_O30_1
+  - text: Quadruplet pregnancy
+    code: quadruplet_pregnancy
+    next: q_O30_2
+  - text: Other specified multiple gestation
+    code: other_specified_multiple_gesta
+    next: q_O30_8
+  - text: unspecified
+    code: unspecified
+    next: q_O30_9
+- id: q_O30_00
+  type: question
+  question: 'Select the specific type of twin pregnancy, unspecified number of placenta and unspecified number of amniotic
+    sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_001
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_002
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_003
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_009
+- id: q_O30_01
+  type: question
+  question: 'Select the specific type of twin pregnancy, monochorionic/monoamniotic:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_019
+- id: q_O30_02
+  type: question
+  question: 'Select the specific type of conjoined twin pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_021
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_022
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_023
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_029
+- id: q_O30_03
+  type: question
+  question: 'Select the specific type of twin pregnancy, monochorionic/diamniotic:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_031
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_032
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_033
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_039
+- id: q_O30_04
+  type: question
+  question: 'Select the specific type of twin pregnancy, dichorionic/diamniotic:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_041
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_042
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_043
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_049
+- id: q_O30_09
+  type: question
+  question: 'Select the specific type of twin pregnancy, unable to determine number of placenta and number of amniotic sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_091
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_092
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_093
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_099
+- id: q_O30_0
+  type: question
+  question: 'Select the specific type of twin pregnancy:'
+  answers:
+  - text: unspecified number of placenta and unspecified number of amniotic sacs
+    code: unspecified_number_of_placenta
+    next: q_O30_00
+  - text: monochorionic/monoamniotic
+    code: monochorionic_monoamniotic
+    next: q_O30_01
+  - text: Conjoined twin pregnancy
+    code: conjoined_twin_pregnancy
+    next: q_O30_02
+  - text: monochorionic/diamniotic
+    code: monochorionic_diamniotic
+    next: q_O30_03
+  - text: dichorionic/diamniotic
+    code: dichorionic_diamniotic
+    next: q_O30_04
+  - text: unable to determine number of placenta and number of amniotic sacs
+    code: unable_to_determine_number_of_
+    next: q_O30_09
+- id: q_O30_10
+  type: question
+  question: 'Select the specific type of triplet pregnancy, unspecified number of placenta and unspecified number of amniotic
+    sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_101
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_102
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_103
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_109
+- id: q_O30_11
+  type: question
+  question: 'Select the specific type of triplet pregnancy with two or more monochorionic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_119
+- id: q_O30_12
+  type: question
+  question: 'Select the specific type of triplet pregnancy with two or more monoamniotic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_121
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_122
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_123
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_129
+- id: q_O30_13
+  type: question
+  question: 'Select the specific type of triplet pregnancy, trichorionic/triamniotic:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_131
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_132
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_133
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_139
+- id: q_O30_19
+  type: question
+  question: 'Select the specific type of triplet pregnancy, unable to determine number of placenta and number of amniotic
+    sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_191
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_192
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_193
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_199
+- id: q_O30_1
+  type: question
+  question: 'Select the specific type of triplet pregnancy:'
+  answers:
+  - text: unspecified number of placenta and unspecified number of amniotic sacs
+    code: unspecified_number_of_placenta
+    next: q_O30_10
+  - text: with two or more monochorionic fetuses
+    code: with_two_or_more_monochorionic
+    next: q_O30_11
+  - text: with two or more monoamniotic fetuses
+    code: with_two_or_more_monoamniotic_
+    next: q_O30_12
+  - text: trichorionic/triamniotic
+    code: trichorionic_triamniotic
+    next: q_O30_13
+  - text: unable to determine number of placenta and number of amniotic sacs
+    code: unable_to_determine_number_of_
+    next: q_O30_19
+- id: q_O30_20
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy, unspecified number of placenta and unspecified number of amniotic
+    sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_201
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_202
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_203
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_209
+- id: q_O30_21
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy with two or more monochorionic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_213
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_219
+- id: q_O30_22
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy with two or more monoamniotic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_221
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_222
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_223
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_229
+- id: q_O30_23
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy, quadrachorionic/quadra-amniotic:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_231
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_232
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_233
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_239
+- id: q_O30_29
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy, unable to determine number of placenta and number of amniotic
+    sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_291
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_292
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_293
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_299
+- id: q_O30_2
+  type: question
+  question: 'Select the specific type of quadruplet pregnancy:'
+  answers:
+  - text: unspecified number of placenta and unspecified number of amniotic sacs
+    code: unspecified_number_of_placenta
+    next: q_O30_20
+  - text: with two or more monochorionic fetuses
+    code: with_two_or_more_monochorionic
+    next: q_O30_21
+  - text: with two or more monoamniotic fetuses
+    code: with_two_or_more_monoamniotic_
+    next: q_O30_22
+  - text: quadrachorionic/quadra-amniotic
+    code: quadrachorionic_quadra_amnioti
+    next: q_O30_23
+  - text: unable to determine number of placenta and number of amniotic sacs
+    code: unable_to_determine_number_of_
+    next: q_O30_29
+- id: q_O30_80
+  type: question
+  question: 'Select the specific type of other specified multiple gestation, unspecified number of placenta and unspecified
+    number of amniotic sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_801
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_802
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_803
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_809
+- id: q_O30_81
+  type: question
+  question: 'Select the specific type of other specified multiple gestation with two or more monochorionic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_811
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_812
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_813
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_819
+- id: q_O30_82
+  type: question
+  question: 'Select the specific type of other specified multiple gestation with two or more monoamniotic fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_821
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_822
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_823
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_829
+- id: q_O30_83
+  type: question
+  question: 'Select the specific type of other specified multiple gestation, number of chorions and amnions are both equal
+    to the number of fetuses:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_831
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_832
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_833
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_839
+- id: q_O30_89
+  type: question
+  question: 'Select the specific type of other specified multiple gestation, unable to determine number of placenta and number
+    of amniotic sacs:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_891
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_892
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_893
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_899
+- id: q_O30_8
+  type: question
+  question: 'Select the specific type of other specified multiple gestation:'
+  answers:
+  - text: unspecified number of placenta and unspecified number of amniotic sacs
+    code: unspecified_number_of_placenta
+    next: q_O30_80
+  - text: with two or more monochorionic fetuses
+    code: with_two_or_more_monochorionic
+    next: q_O30_81
+  - text: with two or more monoamniotic fetuses
+    code: with_two_or_more_monoamniotic_
+    next: q_O30_82
+  - text: number of chorions and amnions are both equal to the number of fetuses
+    code: number_of_chorions_and_amnions
+    next: q_O30_83
+  - text: unable to determine number of placenta and number of amniotic sacs
+    code: unable_to_determine_number_of_
+    next: q_O30_89
+- id: q_O30_9
+  type: question
+  question: 'Select the specific type of multiple gestation, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O30_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O30_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O30_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O30_93
+- id: t_O30_001
+  type: terminal
+  code: O30.001
+  description: Twin pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, first trimester
+- id: t_O30_002
+  type: terminal
+  code: O30.002
+  description: Twin pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, second trimester
+- id: t_O30_003
+  type: terminal
+  code: O30.003
+  description: Twin pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, third trimester
+- id: t_O30_009
+  type: terminal
+  code: O30.009
+  description: Twin pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, unspecified trimester
+- id: t_O30_011
+  type: terminal
+  code: O30.011
+  description: Twin pregnancy, monochorionic/monoamniotic, first trimester
+- id: t_O30_012
+  type: terminal
+  code: O30.012
+  description: Twin pregnancy, monochorionic/monoamniotic, second trimester
+- id: t_O30_013
+  type: terminal
+  code: O30.013
+  description: Twin pregnancy, monochorionic/monoamniotic, third trimester
+- id: t_O30_019
+  type: terminal
+  code: O30.019
+  description: Twin pregnancy, monochorionic/monoamniotic, unspecified trimester
+- id: t_O30_021
+  type: terminal
+  code: O30.021
+  description: Conjoined twin pregnancy, first trimester
+- id: t_O30_022
+  type: terminal
+  code: O30.022
+  description: Conjoined twin pregnancy, second trimester
+- id: t_O30_023
+  type: terminal
+  code: O30.023
+  description: Conjoined twin pregnancy, third trimester
+- id: t_O30_029
+  type: terminal
+  code: O30.029
+  description: Conjoined twin pregnancy, unspecified trimester
+- id: t_O30_031
+  type: terminal
+  code: O30.031
+  description: Twin pregnancy, monochorionic/diamniotic, first trimester
+- id: t_O30_032
+  type: terminal
+  code: O30.032
+  description: Twin pregnancy, monochorionic/diamniotic, second trimester
+- id: t_O30_033
+  type: terminal
+  code: O30.033
+  description: Twin pregnancy, monochorionic/diamniotic, third trimester
+- id: t_O30_039
+  type: terminal
+  code: O30.039
+  description: Twin pregnancy, monochorionic/diamniotic, unspecified trimester
+- id: t_O30_041
+  type: terminal
+  code: O30.041
+  description: Twin pregnancy, dichorionic/diamniotic, first trimester
+- id: t_O30_042
+  type: terminal
+  code: O30.042
+  description: Twin pregnancy, dichorionic/diamniotic, second trimester
+- id: t_O30_043
+  type: terminal
+  code: O30.043
+  description: Twin pregnancy, dichorionic/diamniotic, third trimester
+- id: t_O30_049
+  type: terminal
+  code: O30.049
+  description: Twin pregnancy, dichorionic/diamniotic, unspecified trimester
+- id: t_O30_091
+  type: terminal
+  code: O30.091
+  description: Twin pregnancy, unable to determine number of placenta and number of amniotic sacs, first trimester
+- id: t_O30_092
+  type: terminal
+  code: O30.092
+  description: Twin pregnancy, unable to determine number of placenta and number of amniotic sacs, second trimester
+- id: t_O30_093
+  type: terminal
+  code: O30.093
+  description: Twin pregnancy, unable to determine number of placenta and number of amniotic sacs, third trimester
+- id: t_O30_099
+  type: terminal
+  code: O30.099
+  description: Twin pregnancy, unable to determine number of placenta and number of amniotic sacs, unspecified trimester
+- id: t_O30_101
+  type: terminal
+  code: O30.101
+  description: Triplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, first trimester
+- id: t_O30_102
+  type: terminal
+  code: O30.102
+  description: Triplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, second trimester
+- id: t_O30_103
+  type: terminal
+  code: O30.103
+  description: Triplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, third trimester
+- id: t_O30_109
+  type: terminal
+  code: O30.109
+  description: Triplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, unspecified trimester
+- id: t_O30_111
+  type: terminal
+  code: O30.111
+  description: Triplet pregnancy with two or more monochorionic fetuses, first trimester
+- id: t_O30_112
+  type: terminal
+  code: O30.112
+  description: Triplet pregnancy with two or more monochorionic fetuses, second trimester
+- id: t_O30_113
+  type: terminal
+  code: O30.113
+  description: Triplet pregnancy with two or more monochorionic fetuses, third trimester
+- id: t_O30_119
+  type: terminal
+  code: O30.119
+  description: Triplet pregnancy with two or more monochorionic fetuses, unspecified trimester
+- id: t_O30_121
+  type: terminal
+  code: O30.121
+  description: Triplet pregnancy with two or more monoamniotic fetuses, first trimester
+- id: t_O30_122
+  type: terminal
+  code: O30.122
+  description: Triplet pregnancy with two or more monoamniotic fetuses, second trimester
+- id: t_O30_123
+  type: terminal
+  code: O30.123
+  description: Triplet pregnancy with two or more monoamniotic fetuses, third trimester
+- id: t_O30_129
+  type: terminal
+  code: O30.129
+  description: Triplet pregnancy with two or more monoamniotic fetuses, unspecified trimester
+- id: t_O30_131
+  type: terminal
+  code: O30.131
+  description: Triplet pregnancy, trichorionic/triamniotic, first trimester
+- id: t_O30_132
+  type: terminal
+  code: O30.132
+  description: Triplet pregnancy, trichorionic/triamniotic, second trimester
+- id: t_O30_133
+  type: terminal
+  code: O30.133
+  description: Triplet pregnancy, trichorionic/triamniotic, third trimester
+- id: t_O30_139
+  type: terminal
+  code: O30.139
+  description: Triplet pregnancy, trichorionic/triamniotic, unspecified trimester
+- id: t_O30_191
+  type: terminal
+  code: O30.191
+  description: Triplet pregnancy, unable to determine number of placenta and number of amniotic sacs, first trimester
+- id: t_O30_192
+  type: terminal
+  code: O30.192
+  description: Triplet pregnancy, unable to determine number of placenta and number of amniotic sacs, second trimester
+- id: t_O30_193
+  type: terminal
+  code: O30.193
+  description: Triplet pregnancy, unable to determine number of placenta and number of amniotic sacs, third trimester
+- id: t_O30_199
+  type: terminal
+  code: O30.199
+  description: Triplet pregnancy, unable to determine number of placenta and number of amniotic sacs, unspecified trimester
+- id: t_O30_201
+  type: terminal
+  code: O30.201
+  description: Quadruplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, first trimester
+- id: t_O30_202
+  type: terminal
+  code: O30.202
+  description: Quadruplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, second trimester
+- id: t_O30_203
+  type: terminal
+  code: O30.203
+  description: Quadruplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, third trimester
+- id: t_O30_209
+  type: terminal
+  code: O30.209
+  description: Quadruplet pregnancy, unspecified number of placenta and unspecified number of amniotic sacs, unspecified trimester
+- id: t_O30_211
+  type: terminal
+  code: O30.211
+  description: Quadruplet pregnancy with two or more monochorionic fetuses, first trimester
+- id: t_O30_212
+  type: terminal
+  code: O30.212
+  description: Quadruplet pregnancy with two or more monochorionic fetuses, second trimester
+- id: t_O30_213
+  type: terminal
+  code: O30.213
+  description: Quadruplet pregnancy with two or more monochorionic fetuses, third trimester
+- id: t_O30_219
+  type: terminal
+  code: O30.219
+  description: Quadruplet pregnancy with two or more monochorionic fetuses, unspecified trimester
+- id: t_O30_221
+  type: terminal
+  code: O30.221
+  description: Quadruplet pregnancy with two or more monoamniotic fetuses, first trimester
+- id: t_O30_222
+  type: terminal
+  code: O30.222
+  description: Quadruplet pregnancy with two or more monoamniotic fetuses, second trimester
+- id: t_O30_223
+  type: terminal
+  code: O30.223
+  description: Quadruplet pregnancy with two or more monoamniotic fetuses, third trimester
+- id: t_O30_229
+  type: terminal
+  code: O30.229
+  description: Quadruplet pregnancy with two or more monoamniotic fetuses, unspecified trimester
+- id: t_O30_231
+  type: terminal
+  code: O30.231
+  description: Quadruplet pregnancy, quadrachorionic/quadra-amniotic, first trimester
+- id: t_O30_232
+  type: terminal
+  code: O30.232
+  description: Quadruplet pregnancy, quadrachorionic/quadra-amniotic, second trimester
+- id: t_O30_233
+  type: terminal
+  code: O30.233
+  description: Quadruplet pregnancy, quadrachorionic/quadra-amniotic, third trimester
+- id: t_O30_239
+  type: terminal
+  code: O30.239
+  description: Quadruplet pregnancy, quadrachorionic/quadra-amniotic, unspecified trimester
+- id: t_O30_291
+  type: terminal
+  code: O30.291
+  description: Quadruplet pregnancy, unable to determine number of placenta and number of amniotic sacs, first trimester
+- id: t_O30_292
+  type: terminal
+  code: O30.292
+  description: Quadruplet pregnancy, unable to determine number of placenta and number of amniotic sacs, second trimester
+- id: t_O30_293
+  type: terminal
+  code: O30.293
+  description: Quadruplet pregnancy, unable to determine number of placenta and number of amniotic sacs, third trimester
+- id: t_O30_299
+  type: terminal
+  code: O30.299
+  description: Quadruplet pregnancy, unable to determine number of placenta and number of amniotic sacs, unspecified trimester
+- id: t_O30_801
+  type: terminal
+  code: O30.801
+  description: Other specified multiple gestation, unspecified number of placenta and unspecified number of amniotic sacs,
+    first trimester
+- id: t_O30_802
+  type: terminal
+  code: O30.802
+  description: Other specified multiple gestation, unspecified number of placenta and unspecified number of amniotic sacs,
+    second trimester
+- id: t_O30_803
+  type: terminal
+  code: O30.803
+  description: Other specified multiple gestation, unspecified number of placenta and unspecified number of amniotic sacs,
+    third trimester
+- id: t_O30_809
+  type: terminal
+  code: O30.809
+  description: Other specified multiple gestation, unspecified number of placenta and unspecified number of amniotic sacs,
+    unspecified trimester
+- id: t_O30_811
+  type: terminal
+  code: O30.811
+  description: Other specified multiple gestation with two or more monochorionic fetuses, first trimester
+- id: t_O30_812
+  type: terminal
+  code: O30.812
+  description: Other specified multiple gestation with two or more monochorionic fetuses, second trimester
+- id: t_O30_813
+  type: terminal
+  code: O30.813
+  description: Other specified multiple gestation with two or more monochorionic fetuses, third trimester
+- id: t_O30_819
+  type: terminal
+  code: O30.819
+  description: Other specified multiple gestation with two or more monochorionic fetuses, unspecified trimester
+- id: t_O30_821
+  type: terminal
+  code: O30.821
+  description: Other specified multiple gestation with two or more monoamniotic fetuses, first trimester
+- id: t_O30_822
+  type: terminal
+  code: O30.822
+  description: Other specified multiple gestation with two or more monoamniotic fetuses, second trimester
+- id: t_O30_823
+  type: terminal
+  code: O30.823
+  description: Other specified multiple gestation with two or more monoamniotic fetuses, third trimester
+- id: t_O30_829
+  type: terminal
+  code: O30.829
+  description: Other specified multiple gestation with two or more monoamniotic fetuses, unspecified trimester
+- id: t_O30_831
+  type: terminal
+  code: O30.831
+  description: Other specified multiple gestation, number of chorions and amnions are both equal to the number of fetuses,
+    first trimester
+- id: t_O30_832
+  type: terminal
+  code: O30.832
+  description: Other specified multiple gestation, number of chorions and amnions are both equal to the number of fetuses,
+    second trimester
+- id: t_O30_833
+  type: terminal
+  code: O30.833
+  description: Other specified multiple gestation, number of chorions and amnions are both equal to the number of fetuses,
+    third trimester
+- id: t_O30_839
+  type: terminal
+  code: O30.839
+  description: Other specified multiple gestation, number of chorions and amnions are both equal to the number of fetuses,
+    unspecified trimester
+- id: t_O30_891
+  type: terminal
+  code: O30.891
+  description: Other specified multiple gestation, unable to determine number of placenta and number of amniotic sacs, first
+    trimester
+- id: t_O30_892
+  type: terminal
+  code: O30.892
+  description: Other specified multiple gestation, unable to determine number of placenta and number of amniotic sacs, second
+    trimester
+- id: t_O30_893
+  type: terminal
+  code: O30.893
+  description: Other specified multiple gestation, unable to determine number of placenta and number of amniotic sacs, third
+    trimester
+- id: t_O30_899
+  type: terminal
+  code: O30.899
+  description: Other specified multiple gestation, unable to determine number of placenta and number of amniotic sacs, unspecified
+    trimester
+- id: t_O30_90
+  type: terminal
+  code: O30.90
+  description: Multiple gestation, unspecified, unspecified trimester
+- id: t_O30_91
+  type: terminal
+  code: O30.91
+  description: Multiple gestation, unspecified, first trimester
+- id: t_O30_92
+  type: terminal
+  code: O30.92
+  description: Multiple gestation, unspecified, second trimester
+- id: t_O30_93
+  type: terminal
+  code: O30.93
+  description: Multiple gestation, unspecified, third trimester

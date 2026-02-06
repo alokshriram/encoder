@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O86
+  title: Other puerperal infections
+  description: Guided coding for other puerperal infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O86
+nodes:
+- id: q_O86
+  type: question
+  question: 'Select the specific type of other puerperal infections:'
+  answers:
+  - text: Infection of obstetric surgical wound
+    code: infection_of_obstetric_surgica
+    next: q_O86_0
+  - text: infection of genital tract following delivery
+    code: infection_of_genital_tract_fol
+    next: q_O86_1
+  - text: Urinary tract infection following delivery
+    code: urinary_tract_infection_follow
+    next: q_O86_2
+  - text: Pyrexia of unknown origin following delivery
+    code: pyrexia_of_unknown_origin_foll
+    next: t_O86_4
+  - text: specified puerperal infections
+    code: specified_puerperal_infections
+    next: q_O86_8
+- id: q_O86_0
+  type: question
+  question: 'Select the specific type of infection of obstetric surgical wound:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_O86_00
+  - text: superficial incisional site
+    code: superficial_incisional_site
+    next: t_O86_01
+  - text: deep incisional site
+    code: deep_incisional_site
+    next: t_O86_02
+  - text: organ and space site
+    code: organ_and_space_site
+    next: t_O86_03
+  - text: Sepsis following an obstetrical procedure
+    code: sepsis_following_an_obstetrica
+    next: t_O86_04
+  - text: other surgical site
+    code: other_surgical_site
+    next: t_O86_09
+- id: q_O86_1
+  type: question
+  question: 'Select the specific type of other infection of genital tract following delivery:'
+  answers:
+  - text: Cervicitis following delivery
+    code: cervicitis_following_delivery
+    next: t_O86_11
+  - text: Endometritis following delivery
+    code: endometritis_following_deliver
+    next: t_O86_12
+  - text: Vaginitis following delivery
+    code: vaginitis_following_delivery
+    next: t_O86_13
+  - text: Other infection of genital tract following delivery
+    code: other_infection_of_genital_tra
+    next: t_O86_19
+- id: q_O86_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_O86_20
+  - text: Infection of kidney following delivery
+    code: infection_of_kidney_following_
+    next: t_O86_21
+  - text: Infection of bladder following delivery
+    code: infection_of_bladder_following
+    next: t_O86_22
+  - text: Other urinary tract infection following delivery
+    code: other_urinary_tract_infection_
+    next: t_O86_29
+- id: q_O86_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Puerperal septic thrombophlebitis
+    code: puerperal_septic_thrombophlebi
+    next: t_O86_81
+  - text: Other specified puerperal infections
+    code: other_specified_puerperal_infe
+    next: t_O86_89
+- id: t_O86_00
+  type: terminal
+  code: O86.00
+  description: Infection of obstetric surgical wound, unspecified
+- id: t_O86_01
+  type: terminal
+  code: O86.01
+  description: Infection of obstetric surgical wound, superficial incisional site
+- id: t_O86_02
+  type: terminal
+  code: O86.02
+  description: Infection of obstetric surgical wound, deep incisional site
+- id: t_O86_03
+  type: terminal
+  code: O86.03
+  description: Infection of obstetric surgical wound, organ and space site
+- id: t_O86_04
+  type: terminal
+  code: O86.04
+  description: Sepsis following an obstetrical procedure
+- id: t_O86_09
+  type: terminal
+  code: O86.09
+  description: Infection of obstetric surgical wound, other surgical site
+- id: t_O86_11
+  type: terminal
+  code: O86.11
+  description: Cervicitis following delivery
+- id: t_O86_12
+  type: terminal
+  code: O86.12
+  description: Endometritis following delivery
+- id: t_O86_13
+  type: terminal
+  code: O86.13
+  description: Vaginitis following delivery
+- id: t_O86_19
+  type: terminal
+  code: O86.19
+  description: Other infection of genital tract following delivery
+- id: t_O86_20
+  type: terminal
+  code: O86.20
+  description: Urinary tract infection following delivery, unspecified
+- id: t_O86_21
+  type: terminal
+  code: O86.21
+  description: Infection of kidney following delivery
+- id: t_O86_22
+  type: terminal
+  code: O86.22
+  description: Infection of bladder following delivery
+- id: t_O86_29
+  type: terminal
+  code: O86.29
+  description: Other urinary tract infection following delivery
+- id: t_O86_4
+  type: terminal
+  code: O86.4
+  description: Pyrexia of unknown origin following delivery
+- id: t_O86_81
+  type: terminal
+  code: O86.81
+  description: Puerperal septic thrombophlebitis
+- id: t_O86_89
+  type: terminal
+  code: O86.89
+  description: Other specified puerperal infections

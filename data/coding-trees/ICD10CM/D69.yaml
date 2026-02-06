@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D69
+  title: Purpura and other hemorrhagic conditions
+  description: Guided coding for purpura and other hemorrhagic conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D69
+nodes:
+- id: q_D69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Allergic purpura
+    code: allergic_purpura
+    next: t_D69_0
+  - text: Qualitative platelet defects
+    code: qualitative_platelet_defects
+    next: t_D69_1
+  - text: Other nonthrombocytopenic purpura
+    code: other_nonthrombocytopenic_purp
+    next: t_D69_2
+  - text: Immune thrombocytopenic purpura
+    code: immune_thrombocytopenic_purpur
+    next: t_D69_3
+  - text: Other primary thrombocytopenia
+    code: other_primary_thrombocytopenia
+    next: q_D69_4
+  - text: Secondary thrombocytopenia
+    code: secondary_thrombocytopenia
+    next: q_D69_5
+  - text: Thrombocytopenia, unspecified
+    code: thrombocytopenia_unspecified
+    next: t_D69_6
+  - text: Other specified hemorrhagic conditions
+    code: other_specified_hemorrhagic_co
+    next: t_D69_8
+  - text: Hemorrhagic condition, unspecified
+    code: hemorrhagic_condition_unspecif
+    next: t_D69_9
+- id: q_D69_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Evans syndrome
+    code: evans_syndrome
+    next: t_D69_41
+  - text: Congenital and hereditary thrombocytopenia purpura
+    code: congenital_and_hereditary_thro
+    next: t_D69_42
+  - text: Other primary thrombocytopenia
+    code: other_primary_thrombocytopenia
+    next: t_D69_49
+- id: q_D69_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Posttransfusion purpura
+    code: posttransfusion_purpura
+    next: t_D69_51
+  - text: Other secondary thrombocytopenia
+    code: other_secondary_thrombocytopen
+    next: t_D69_59
+- id: t_D69_0
+  type: terminal
+  code: D69.0
+  description: Allergic purpura
+- id: t_D69_1
+  type: terminal
+  code: D69.1
+  description: Qualitative platelet defects
+- id: t_D69_2
+  type: terminal
+  code: D69.2
+  description: Other nonthrombocytopenic purpura
+- id: t_D69_3
+  type: terminal
+  code: D69.3
+  description: Immune thrombocytopenic purpura
+- id: t_D69_41
+  type: terminal
+  code: D69.41
+  description: Evans syndrome
+- id: t_D69_42
+  type: terminal
+  code: D69.42
+  description: Congenital and hereditary thrombocytopenia purpura
+- id: t_D69_49
+  type: terminal
+  code: D69.49
+  description: Other primary thrombocytopenia
+- id: t_D69_51
+  type: terminal
+  code: D69.51
+  description: Posttransfusion purpura
+- id: t_D69_59
+  type: terminal
+  code: D69.59
+  description: Other secondary thrombocytopenia
+- id: t_D69_6
+  type: terminal
+  code: D69.6
+  description: Thrombocytopenia, unspecified
+- id: t_D69_8
+  type: terminal
+  code: D69.8
+  description: Other specified hemorrhagic conditions
+- id: t_D69_9
+  type: terminal
+  code: D69.9
+  description: Hemorrhagic condition, unspecified

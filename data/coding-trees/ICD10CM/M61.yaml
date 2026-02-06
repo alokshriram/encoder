@@ -1,0 +1,1429 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M61
+  title: Calcification and ossification of muscle
+  description: Guided coding for calcification and ossification of muscle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M61
+nodes:
+- id: q_M61
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Myositis ossificans traumatica
+    code: myositis_ossificans_traumatica
+    next: q_M61_0
+  - text: Myositis ossificans progressiva
+    code: myositis_ossificans_progressiv
+    next: q_M61_1
+  - text: Paralytic calcification and ossification of muscle
+    code: paralytic_calcification_and_os
+    next: q_M61_2
+  - text: s associated with burns
+    code: s_associated_with_burns
+    next: q_M61_3
+  - text: Other calcification of muscle
+    code: other_calcification_of_muscle
+    next: q_M61_4
+  - text: Other ossification of muscle
+    code: other_ossification_of_muscle
+    next: q_M61_5
+  - text: unspecified
+    code: unspecified
+    next: t_M61_9
+- id: q_M61_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_019
+- id: q_M61_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_021
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_022
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_029
+- id: q_M61_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_031
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_032
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_039
+- id: q_M61_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_041
+  - text: left hand
+    code: left_hand
+    next: t_M61_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_049
+- id: q_M61_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_051
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_052
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_059
+- id: q_M61_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_061
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_062
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_069
+- id: q_M61_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M61_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M61_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M61_079
+- id: q_M61_0
+  type: question
+  question: 'Select the specific type of myositis ossificans traumatica:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_00
+  - text: shoulder
+    code: shoulder
+    next: q_M61_01
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_02
+  - text: forearm
+    code: forearm
+    next: q_M61_03
+  - text: hand
+    code: hand
+    next: q_M61_04
+  - text: thigh
+    code: thigh
+    next: q_M61_05
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_06
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M61_07
+  - text: other site
+    code: other_site
+    next: t_M61_08
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_09
+- id: q_M61_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_119
+- id: q_M61_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_121
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_122
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_129
+- id: q_M61_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_131
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_132
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_139
+- id: q_M61_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_141
+  - text: left hand
+    code: left_hand
+    next: t_M61_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_143
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M61_144
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M61_145
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M61_146
+- id: q_M61_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_151
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_152
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_159
+- id: q_M61_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_161
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_162
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_169
+- id: q_M61_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M61_171
+  - text: left ankle
+    code: left_ankle
+    next: t_M61_172
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M61_173
+  - text: right foot
+    code: right_foot
+    next: t_M61_174
+  - text: left foot
+    code: left_foot
+    next: t_M61_175
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M61_176
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M61_177
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M61_178
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M61_179
+- id: q_M61_1
+  type: question
+  question: 'Select the specific type of myositis ossificans progressiva:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_10
+  - text: shoulder
+    code: shoulder
+    next: q_M61_11
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_12
+  - text: forearm
+    code: forearm
+    next: q_M61_13
+  - text: hand and finger(s)
+    code: hand_and_finger_s
+    next: q_M61_14
+  - text: thigh
+    code: thigh
+    next: q_M61_15
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_16
+  - text: ankle, foot and toe(s)
+    code: ankle_foot_and_toe_s
+    next: q_M61_17
+  - text: other site
+    code: other_site
+    next: t_M61_18
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_19
+- id: q_M61_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_219
+- id: q_M61_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_221
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_222
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_229
+- id: q_M61_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_231
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_232
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_239
+- id: q_M61_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_241
+  - text: left hand
+    code: left_hand
+    next: t_M61_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_249
+- id: q_M61_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_251
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_252
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_259
+- id: q_M61_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_261
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_262
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_269
+- id: q_M61_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M61_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M61_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M61_279
+- id: q_M61_2
+  type: question
+  question: 'Select the specific type of paralytic calcification and ossification of muscle:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_20
+  - text: shoulder
+    code: shoulder
+    next: q_M61_21
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_22
+  - text: forearm
+    code: forearm
+    next: q_M61_23
+  - text: hand
+    code: hand
+    next: q_M61_24
+  - text: thigh
+    code: thigh
+    next: q_M61_25
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M61_27
+  - text: other site
+    code: other_site
+    next: t_M61_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_29
+- id: q_M61_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_311
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_312
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_319
+- id: q_M61_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_321
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_322
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_329
+- id: q_M61_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_331
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_332
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_339
+- id: q_M61_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_341
+  - text: left hand
+    code: left_hand
+    next: t_M61_342
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_349
+- id: q_M61_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_351
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_352
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_359
+- id: q_M61_36
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_361
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_362
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_369
+- id: q_M61_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M61_371
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M61_372
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M61_379
+- id: q_M61_3
+  type: question
+  question: 'Select the specific type of calcification and ossification of muscles associated with burns:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_30
+  - text: shoulder
+    code: shoulder
+    next: q_M61_31
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_32
+  - text: forearm
+    code: forearm
+    next: q_M61_33
+  - text: hand
+    code: hand
+    next: q_M61_34
+  - text: thigh
+    code: thigh
+    next: q_M61_35
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_36
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M61_37
+  - text: other site
+    code: other_site
+    next: t_M61_38
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_39
+- id: q_M61_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_411
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_412
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_419
+- id: q_M61_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_421
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_422
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_429
+- id: q_M61_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_431
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_432
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_439
+- id: q_M61_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_441
+  - text: left hand
+    code: left_hand
+    next: t_M61_442
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_449
+- id: q_M61_45
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_451
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_452
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_459
+- id: q_M61_46
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_461
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_462
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_469
+- id: q_M61_47
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M61_471
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M61_472
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M61_479
+- id: q_M61_4
+  type: question
+  question: 'Select the specific type of other calcification of muscle:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_40
+  - text: shoulder
+    code: shoulder
+    next: q_M61_41
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_42
+  - text: forearm
+    code: forearm
+    next: q_M61_43
+  - text: hand
+    code: hand
+    next: q_M61_44
+  - text: thigh
+    code: thigh
+    next: q_M61_45
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_46
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M61_47
+  - text: other site
+    code: other_site
+    next: t_M61_48
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_49
+- id: q_M61_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M61_511
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M61_512
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M61_519
+- id: q_M61_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M61_521
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M61_522
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M61_529
+- id: q_M61_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M61_531
+  - text: left forearm
+    code: left_forearm
+    next: t_M61_532
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M61_539
+- id: q_M61_54
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M61_541
+  - text: left hand
+    code: left_hand
+    next: t_M61_542
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M61_549
+- id: q_M61_55
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M61_551
+  - text: left thigh
+    code: left_thigh
+    next: t_M61_552
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M61_559
+- id: q_M61_56
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M61_561
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M61_562
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M61_569
+- id: q_M61_57
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M61_571
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M61_572
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M61_579
+- id: q_M61_5
+  type: question
+  question: 'Select the specific type of other ossification of muscle:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M61_50
+  - text: shoulder
+    code: shoulder
+    next: q_M61_51
+  - text: upper arm
+    code: upper_arm
+    next: q_M61_52
+  - text: forearm
+    code: forearm
+    next: q_M61_53
+  - text: hand
+    code: hand
+    next: q_M61_54
+  - text: thigh
+    code: thigh
+    next: q_M61_55
+  - text: lower leg
+    code: lower_leg
+    next: q_M61_56
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M61_57
+  - text: other site
+    code: other_site
+    next: t_M61_58
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M61_59
+- id: t_M61_00
+  type: terminal
+  code: M61.00
+  description: Myositis ossificans traumatica, unspecified site
+- id: t_M61_011
+  type: terminal
+  code: M61.011
+  description: Myositis ossificans traumatica, right shoulder
+- id: t_M61_012
+  type: terminal
+  code: M61.012
+  description: Myositis ossificans traumatica, left shoulder
+- id: t_M61_019
+  type: terminal
+  code: M61.019
+  description: Myositis ossificans traumatica, unspecified shoulder
+- id: t_M61_021
+  type: terminal
+  code: M61.021
+  description: Myositis ossificans traumatica, right upper arm
+- id: t_M61_022
+  type: terminal
+  code: M61.022
+  description: Myositis ossificans traumatica, left upper arm
+- id: t_M61_029
+  type: terminal
+  code: M61.029
+  description: Myositis ossificans traumatica, unspecified upper arm
+- id: t_M61_031
+  type: terminal
+  code: M61.031
+  description: Myositis ossificans traumatica, right forearm
+- id: t_M61_032
+  type: terminal
+  code: M61.032
+  description: Myositis ossificans traumatica, left forearm
+- id: t_M61_039
+  type: terminal
+  code: M61.039
+  description: Myositis ossificans traumatica, unspecified forearm
+- id: t_M61_041
+  type: terminal
+  code: M61.041
+  description: Myositis ossificans traumatica, right hand
+- id: t_M61_042
+  type: terminal
+  code: M61.042
+  description: Myositis ossificans traumatica, left hand
+- id: t_M61_049
+  type: terminal
+  code: M61.049
+  description: Myositis ossificans traumatica, unspecified hand
+- id: t_M61_051
+  type: terminal
+  code: M61.051
+  description: Myositis ossificans traumatica, right thigh
+- id: t_M61_052
+  type: terminal
+  code: M61.052
+  description: Myositis ossificans traumatica, left thigh
+- id: t_M61_059
+  type: terminal
+  code: M61.059
+  description: Myositis ossificans traumatica, unspecified thigh
+- id: t_M61_061
+  type: terminal
+  code: M61.061
+  description: Myositis ossificans traumatica, right lower leg
+- id: t_M61_062
+  type: terminal
+  code: M61.062
+  description: Myositis ossificans traumatica, left lower leg
+- id: t_M61_069
+  type: terminal
+  code: M61.069
+  description: Myositis ossificans traumatica, unspecified lower leg
+- id: t_M61_071
+  type: terminal
+  code: M61.071
+  description: Myositis ossificans traumatica, right ankle and foot
+- id: t_M61_072
+  type: terminal
+  code: M61.072
+  description: Myositis ossificans traumatica, left ankle and foot
+- id: t_M61_079
+  type: terminal
+  code: M61.079
+  description: Myositis ossificans traumatica, unspecified ankle and foot
+- id: t_M61_08
+  type: terminal
+  code: M61.08
+  description: Myositis ossificans traumatica, other site
+- id: t_M61_09
+  type: terminal
+  code: M61.09
+  description: Myositis ossificans traumatica, multiple sites
+- id: t_M61_10
+  type: terminal
+  code: M61.10
+  description: Myositis ossificans progressiva, unspecified site
+- id: t_M61_111
+  type: terminal
+  code: M61.111
+  description: Myositis ossificans progressiva, right shoulder
+- id: t_M61_112
+  type: terminal
+  code: M61.112
+  description: Myositis ossificans progressiva, left shoulder
+- id: t_M61_119
+  type: terminal
+  code: M61.119
+  description: Myositis ossificans progressiva, unspecified shoulder
+- id: t_M61_121
+  type: terminal
+  code: M61.121
+  description: Myositis ossificans progressiva, right upper arm
+- id: t_M61_122
+  type: terminal
+  code: M61.122
+  description: Myositis ossificans progressiva, left upper arm
+- id: t_M61_129
+  type: terminal
+  code: M61.129
+  description: Myositis ossificans progressiva, unspecified upper arm
+- id: t_M61_131
+  type: terminal
+  code: M61.131
+  description: Myositis ossificans progressiva, right forearm
+- id: t_M61_132
+  type: terminal
+  code: M61.132
+  description: Myositis ossificans progressiva, left forearm
+- id: t_M61_139
+  type: terminal
+  code: M61.139
+  description: Myositis ossificans progressiva, unspecified forearm
+- id: t_M61_141
+  type: terminal
+  code: M61.141
+  description: Myositis ossificans progressiva, right hand
+- id: t_M61_142
+  type: terminal
+  code: M61.142
+  description: Myositis ossificans progressiva, left hand
+- id: t_M61_143
+  type: terminal
+  code: M61.143
+  description: Myositis ossificans progressiva, unspecified hand
+- id: t_M61_144
+  type: terminal
+  code: M61.144
+  description: Myositis ossificans progressiva, right finger(s)
+- id: t_M61_145
+  type: terminal
+  code: M61.145
+  description: Myositis ossificans progressiva, left finger(s)
+- id: t_M61_146
+  type: terminal
+  code: M61.146
+  description: Myositis ossificans progressiva, unspecified finger(s)
+- id: t_M61_151
+  type: terminal
+  code: M61.151
+  description: Myositis ossificans progressiva, right thigh
+- id: t_M61_152
+  type: terminal
+  code: M61.152
+  description: Myositis ossificans progressiva, left thigh
+- id: t_M61_159
+  type: terminal
+  code: M61.159
+  description: Myositis ossificans progressiva, unspecified thigh
+- id: t_M61_161
+  type: terminal
+  code: M61.161
+  description: Myositis ossificans progressiva, right lower leg
+- id: t_M61_162
+  type: terminal
+  code: M61.162
+  description: Myositis ossificans progressiva, left lower leg
+- id: t_M61_169
+  type: terminal
+  code: M61.169
+  description: Myositis ossificans progressiva, unspecified lower leg
+- id: t_M61_171
+  type: terminal
+  code: M61.171
+  description: Myositis ossificans progressiva, right ankle
+- id: t_M61_172
+  type: terminal
+  code: M61.172
+  description: Myositis ossificans progressiva, left ankle
+- id: t_M61_173
+  type: terminal
+  code: M61.173
+  description: Myositis ossificans progressiva, unspecified ankle
+- id: t_M61_174
+  type: terminal
+  code: M61.174
+  description: Myositis ossificans progressiva, right foot
+- id: t_M61_175
+  type: terminal
+  code: M61.175
+  description: Myositis ossificans progressiva, left foot
+- id: t_M61_176
+  type: terminal
+  code: M61.176
+  description: Myositis ossificans progressiva, unspecified foot
+- id: t_M61_177
+  type: terminal
+  code: M61.177
+  description: Myositis ossificans progressiva, right toe(s)
+- id: t_M61_178
+  type: terminal
+  code: M61.178
+  description: Myositis ossificans progressiva, left toe(s)
+- id: t_M61_179
+  type: terminal
+  code: M61.179
+  description: Myositis ossificans progressiva, unspecified toe(s)
+- id: t_M61_18
+  type: terminal
+  code: M61.18
+  description: Myositis ossificans progressiva, other site
+- id: t_M61_19
+  type: terminal
+  code: M61.19
+  description: Myositis ossificans progressiva, multiple sites
+- id: t_M61_20
+  type: terminal
+  code: M61.20
+  description: Paralytic calcification and ossification of muscle, unspecified site
+- id: t_M61_211
+  type: terminal
+  code: M61.211
+  description: Paralytic calcification and ossification of muscle, right shoulder
+- id: t_M61_212
+  type: terminal
+  code: M61.212
+  description: Paralytic calcification and ossification of muscle, left shoulder
+- id: t_M61_219
+  type: terminal
+  code: M61.219
+  description: Paralytic calcification and ossification of muscle, unspecified shoulder
+- id: t_M61_221
+  type: terminal
+  code: M61.221
+  description: Paralytic calcification and ossification of muscle, right upper arm
+- id: t_M61_222
+  type: terminal
+  code: M61.222
+  description: Paralytic calcification and ossification of muscle, left upper arm
+- id: t_M61_229
+  type: terminal
+  code: M61.229
+  description: Paralytic calcification and ossification of muscle, unspecified upper arm
+- id: t_M61_231
+  type: terminal
+  code: M61.231
+  description: Paralytic calcification and ossification of muscle, right forearm
+- id: t_M61_232
+  type: terminal
+  code: M61.232
+  description: Paralytic calcification and ossification of muscle, left forearm
+- id: t_M61_239
+  type: terminal
+  code: M61.239
+  description: Paralytic calcification and ossification of muscle, unspecified forearm
+- id: t_M61_241
+  type: terminal
+  code: M61.241
+  description: Paralytic calcification and ossification of muscle, right hand
+- id: t_M61_242
+  type: terminal
+  code: M61.242
+  description: Paralytic calcification and ossification of muscle, left hand
+- id: t_M61_249
+  type: terminal
+  code: M61.249
+  description: Paralytic calcification and ossification of muscle, unspecified hand
+- id: t_M61_251
+  type: terminal
+  code: M61.251
+  description: Paralytic calcification and ossification of muscle, right thigh
+- id: t_M61_252
+  type: terminal
+  code: M61.252
+  description: Paralytic calcification and ossification of muscle, left thigh
+- id: t_M61_259
+  type: terminal
+  code: M61.259
+  description: Paralytic calcification and ossification of muscle, unspecified thigh
+- id: t_M61_261
+  type: terminal
+  code: M61.261
+  description: Paralytic calcification and ossification of muscle, right lower leg
+- id: t_M61_262
+  type: terminal
+  code: M61.262
+  description: Paralytic calcification and ossification of muscle, left lower leg
+- id: t_M61_269
+  type: terminal
+  code: M61.269
+  description: Paralytic calcification and ossification of muscle, unspecified lower leg
+- id: t_M61_271
+  type: terminal
+  code: M61.271
+  description: Paralytic calcification and ossification of muscle, right ankle and foot
+- id: t_M61_272
+  type: terminal
+  code: M61.272
+  description: Paralytic calcification and ossification of muscle, left ankle and foot
+- id: t_M61_279
+  type: terminal
+  code: M61.279
+  description: Paralytic calcification and ossification of muscle, unspecified ankle and foot
+- id: t_M61_28
+  type: terminal
+  code: M61.28
+  description: Paralytic calcification and ossification of muscle, other site
+- id: t_M61_29
+  type: terminal
+  code: M61.29
+  description: Paralytic calcification and ossification of muscle, multiple sites
+- id: t_M61_30
+  type: terminal
+  code: M61.30
+  description: Calcification and ossification of muscles associated with burns, unspecified site
+- id: t_M61_311
+  type: terminal
+  code: M61.311
+  description: Calcification and ossification of muscles associated with burns, right shoulder
+- id: t_M61_312
+  type: terminal
+  code: M61.312
+  description: Calcification and ossification of muscles associated with burns, left shoulder
+- id: t_M61_319
+  type: terminal
+  code: M61.319
+  description: Calcification and ossification of muscles associated with burns, unspecified shoulder
+- id: t_M61_321
+  type: terminal
+  code: M61.321
+  description: Calcification and ossification of muscles associated with burns, right upper arm
+- id: t_M61_322
+  type: terminal
+  code: M61.322
+  description: Calcification and ossification of muscles associated with burns, left upper arm
+- id: t_M61_329
+  type: terminal
+  code: M61.329
+  description: Calcification and ossification of muscles associated with burns, unspecified upper arm
+- id: t_M61_331
+  type: terminal
+  code: M61.331
+  description: Calcification and ossification of muscles associated with burns, right forearm
+- id: t_M61_332
+  type: terminal
+  code: M61.332
+  description: Calcification and ossification of muscles associated with burns, left forearm
+- id: t_M61_339
+  type: terminal
+  code: M61.339
+  description: Calcification and ossification of muscles associated with burns, unspecified forearm
+- id: t_M61_341
+  type: terminal
+  code: M61.341
+  description: Calcification and ossification of muscles associated with burns, right hand
+- id: t_M61_342
+  type: terminal
+  code: M61.342
+  description: Calcification and ossification of muscles associated with burns, left hand
+- id: t_M61_349
+  type: terminal
+  code: M61.349
+  description: Calcification and ossification of muscles associated with burns, unspecified hand
+- id: t_M61_351
+  type: terminal
+  code: M61.351
+  description: Calcification and ossification of muscles associated with burns, right thigh
+- id: t_M61_352
+  type: terminal
+  code: M61.352
+  description: Calcification and ossification of muscles associated with burns, left thigh
+- id: t_M61_359
+  type: terminal
+  code: M61.359
+  description: Calcification and ossification of muscles associated with burns, unspecified thigh
+- id: t_M61_361
+  type: terminal
+  code: M61.361
+  description: Calcification and ossification of muscles associated with burns, right lower leg
+- id: t_M61_362
+  type: terminal
+  code: M61.362
+  description: Calcification and ossification of muscles associated with burns, left lower leg
+- id: t_M61_369
+  type: terminal
+  code: M61.369
+  description: Calcification and ossification of muscles associated with burns, unspecified lower leg
+- id: t_M61_371
+  type: terminal
+  code: M61.371
+  description: Calcification and ossification of muscles associated with burns, right ankle and foot
+- id: t_M61_372
+  type: terminal
+  code: M61.372
+  description: Calcification and ossification of muscles associated with burns, left ankle and foot
+- id: t_M61_379
+  type: terminal
+  code: M61.379
+  description: Calcification and ossification of muscles associated with burns, unspecified ankle and foot
+- id: t_M61_38
+  type: terminal
+  code: M61.38
+  description: Calcification and ossification of muscles associated with burns, other site
+- id: t_M61_39
+  type: terminal
+  code: M61.39
+  description: Calcification and ossification of muscles associated with burns, multiple sites
+- id: t_M61_40
+  type: terminal
+  code: M61.40
+  description: Other calcification of muscle, unspecified site
+- id: t_M61_411
+  type: terminal
+  code: M61.411
+  description: Other calcification of muscle, right shoulder
+- id: t_M61_412
+  type: terminal
+  code: M61.412
+  description: Other calcification of muscle, left shoulder
+- id: t_M61_419
+  type: terminal
+  code: M61.419
+  description: Other calcification of muscle, unspecified shoulder
+- id: t_M61_421
+  type: terminal
+  code: M61.421
+  description: Other calcification of muscle, right upper arm
+- id: t_M61_422
+  type: terminal
+  code: M61.422
+  description: Other calcification of muscle, left upper arm
+- id: t_M61_429
+  type: terminal
+  code: M61.429
+  description: Other calcification of muscle, unspecified upper arm
+- id: t_M61_431
+  type: terminal
+  code: M61.431
+  description: Other calcification of muscle, right forearm
+- id: t_M61_432
+  type: terminal
+  code: M61.432
+  description: Other calcification of muscle, left forearm
+- id: t_M61_439
+  type: terminal
+  code: M61.439
+  description: Other calcification of muscle, unspecified forearm
+- id: t_M61_441
+  type: terminal
+  code: M61.441
+  description: Other calcification of muscle, right hand
+- id: t_M61_442
+  type: terminal
+  code: M61.442
+  description: Other calcification of muscle, left hand
+- id: t_M61_449
+  type: terminal
+  code: M61.449
+  description: Other calcification of muscle, unspecified hand
+- id: t_M61_451
+  type: terminal
+  code: M61.451
+  description: Other calcification of muscle, right thigh
+- id: t_M61_452
+  type: terminal
+  code: M61.452
+  description: Other calcification of muscle, left thigh
+- id: t_M61_459
+  type: terminal
+  code: M61.459
+  description: Other calcification of muscle, unspecified thigh
+- id: t_M61_461
+  type: terminal
+  code: M61.461
+  description: Other calcification of muscle, right lower leg
+- id: t_M61_462
+  type: terminal
+  code: M61.462
+  description: Other calcification of muscle, left lower leg
+- id: t_M61_469
+  type: terminal
+  code: M61.469
+  description: Other calcification of muscle, unspecified lower leg
+- id: t_M61_471
+  type: terminal
+  code: M61.471
+  description: Other calcification of muscle, right ankle and foot
+- id: t_M61_472
+  type: terminal
+  code: M61.472
+  description: Other calcification of muscle, left ankle and foot
+- id: t_M61_479
+  type: terminal
+  code: M61.479
+  description: Other calcification of muscle, unspecified ankle and foot
+- id: t_M61_48
+  type: terminal
+  code: M61.48
+  description: Other calcification of muscle, other site
+- id: t_M61_49
+  type: terminal
+  code: M61.49
+  description: Other calcification of muscle, multiple sites
+- id: t_M61_50
+  type: terminal
+  code: M61.50
+  description: Other ossification of muscle, unspecified site
+- id: t_M61_511
+  type: terminal
+  code: M61.511
+  description: Other ossification of muscle, right shoulder
+- id: t_M61_512
+  type: terminal
+  code: M61.512
+  description: Other ossification of muscle, left shoulder
+- id: t_M61_519
+  type: terminal
+  code: M61.519
+  description: Other ossification of muscle, unspecified shoulder
+- id: t_M61_521
+  type: terminal
+  code: M61.521
+  description: Other ossification of muscle, right upper arm
+- id: t_M61_522
+  type: terminal
+  code: M61.522
+  description: Other ossification of muscle, left upper arm
+- id: t_M61_529
+  type: terminal
+  code: M61.529
+  description: Other ossification of muscle, unspecified upper arm
+- id: t_M61_531
+  type: terminal
+  code: M61.531
+  description: Other ossification of muscle, right forearm
+- id: t_M61_532
+  type: terminal
+  code: M61.532
+  description: Other ossification of muscle, left forearm
+- id: t_M61_539
+  type: terminal
+  code: M61.539
+  description: Other ossification of muscle, unspecified forearm
+- id: t_M61_541
+  type: terminal
+  code: M61.541
+  description: Other ossification of muscle, right hand
+- id: t_M61_542
+  type: terminal
+  code: M61.542
+  description: Other ossification of muscle, left hand
+- id: t_M61_549
+  type: terminal
+  code: M61.549
+  description: Other ossification of muscle, unspecified hand
+- id: t_M61_551
+  type: terminal
+  code: M61.551
+  description: Other ossification of muscle, right thigh
+- id: t_M61_552
+  type: terminal
+  code: M61.552
+  description: Other ossification of muscle, left thigh
+- id: t_M61_559
+  type: terminal
+  code: M61.559
+  description: Other ossification of muscle, unspecified thigh
+- id: t_M61_561
+  type: terminal
+  code: M61.561
+  description: Other ossification of muscle, right lower leg
+- id: t_M61_562
+  type: terminal
+  code: M61.562
+  description: Other ossification of muscle, left lower leg
+- id: t_M61_569
+  type: terminal
+  code: M61.569
+  description: Other ossification of muscle, unspecified lower leg
+- id: t_M61_571
+  type: terminal
+  code: M61.571
+  description: Other ossification of muscle, right ankle and foot
+- id: t_M61_572
+  type: terminal
+  code: M61.572
+  description: Other ossification of muscle, left ankle and foot
+- id: t_M61_579
+  type: terminal
+  code: M61.579
+  description: Other ossification of muscle, unspecified ankle and foot
+- id: t_M61_58
+  type: terminal
+  code: M61.58
+  description: Other ossification of muscle, other site
+- id: t_M61_59
+  type: terminal
+  code: M61.59
+  description: Other ossification of muscle, multiple sites
+- id: t_M61_9
+  type: terminal
+  code: M61.9
+  description: Calcification and ossification of muscle, unspecified

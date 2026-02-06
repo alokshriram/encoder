@@ -1,0 +1,100 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C96
+  title: Other and unspecified malignant neoplasms of lymphoid, hematopoietic and related tissue
+  description: Guided coding for other and unspecified malignant neoplasms of lymphoid, hematopoietic and related tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C96
+nodes:
+- id: q_C96
+  type: question
+  question: 'Select the specific type of other and unspecified malignant neoplasms of lymphoid, hematopoietic and related
+    tissue:'
+  answers:
+  - text: Multifocal and multisystemic (disseminated) Langerhans-cell histiocytosis
+    code: multifocal_and_multisystemic_d
+    next: t_C96_0
+  - text: Malignant mast cell neoplasm
+    code: malignant_mast_cell_neoplasm
+    next: q_C96_2
+  - text: Sarcoma of dendritic cells (accessory cells)
+    code: sarcoma_of_dendritic_cells_acc
+    next: t_C96_4
+  - text: Multifocal and unisystemic Langerhans-cell histiocytosis
+    code: multifocal_and_unisystemic_lan
+    next: t_C96_5
+  - text: Unifocal Langerhans-cell histiocytosis
+    code: unifocal_langerhans_cell_histi
+    next: t_C96_6
+  - text: Malignant neoplasm of lymphoid, hematopoietic and related tissue, unspecified
+    code: malignant_neoplasm_of_lymphoid
+    next: t_C96_9
+  - text: Histiocytic sarcoma
+    code: histiocytic_sarcoma
+    next: t_C96_A
+  - text: specified malignant neoplasms of lymphoid, hematopoietic and related tissue
+    code: specified_malignant_neoplasms_
+    next: t_C96_Z
+- id: q_C96_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_C96_20
+  - text: Aggressive systemic mastocytosis
+    code: aggressive_systemic_mastocytos
+    next: t_C96_21
+  - text: Mast cell sarcoma
+    code: mast_cell_sarcoma
+    next: t_C96_22
+  - text: Other malignant mast cell neoplasm
+    code: other_malignant_mast_cell_neop
+    next: t_C96_29
+- id: t_C96_0
+  type: terminal
+  code: C96.0
+  description: Multifocal and multisystemic (disseminated) Langerhans-cell histiocytosis
+- id: t_C96_20
+  type: terminal
+  code: C96.20
+  description: Malignant mast cell neoplasm, unspecified
+- id: t_C96_21
+  type: terminal
+  code: C96.21
+  description: Aggressive systemic mastocytosis
+- id: t_C96_22
+  type: terminal
+  code: C96.22
+  description: Mast cell sarcoma
+- id: t_C96_29
+  type: terminal
+  code: C96.29
+  description: Other malignant mast cell neoplasm
+- id: t_C96_4
+  type: terminal
+  code: C96.4
+  description: Sarcoma of dendritic cells (accessory cells)
+- id: t_C96_5
+  type: terminal
+  code: C96.5
+  description: Multifocal and unisystemic Langerhans-cell histiocytosis
+- id: t_C96_6
+  type: terminal
+  code: C96.6
+  description: Unifocal Langerhans-cell histiocytosis
+- id: t_C96_9
+  type: terminal
+  code: C96.9
+  description: Malignant neoplasm of lymphoid, hematopoietic and related tissue, unspecified
+- id: t_C96_A
+  type: terminal
+  code: C96.A
+  description: Histiocytic sarcoma
+- id: t_C96_Z
+  type: terminal
+  code: C96.Z
+  description: Other specified malignant neoplasms of lymphoid, hematopoietic and related tissue

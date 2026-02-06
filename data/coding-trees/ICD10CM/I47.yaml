@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I47
+  title: Paroxysmal tachycardia
+  description: Guided coding for paroxysmal tachycardia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I47
+nodes:
+- id: q_I47
+  type: question
+  question: 'Select the specific type of paroxysmal tachycardia:'
+  answers:
+  - text: Re-entry ventricular arrhythmia
+    code: re_entry_ventricular_arrhythmi
+    next: t_I47_0
+  - text: Supraventricular tachycardia
+    code: supraventricular_tachycardia
+    next: q_I47_1
+  - text: Ventricular tachycardia
+    code: ventricular_tachycardia
+    next: q_I47_2
+  - text: unspecified
+    code: unspecified
+    next: t_I47_9
+- id: q_I47_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I47_10
+  - text: Inappropriate sinus tachycardia, so stated
+    code: inappropriate_sinus_tachycardi
+    next: t_I47_11
+  - text: Other supraventricular tachycardia
+    code: other_supraventricular_tachyca
+    next: t_I47_19
+- id: q_I47_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I47_20
+  - text: Torsades de pointes
+    code: torsades_de_pointes
+    next: t_I47_21
+  - text: Other ventricular tachycardia
+    code: other_ventricular_tachycardia
+    next: t_I47_29
+- id: t_I47_0
+  type: terminal
+  code: I47.0
+  description: Re-entry ventricular arrhythmia
+- id: t_I47_10
+  type: terminal
+  code: I47.10
+  description: Supraventricular tachycardia, unspecified
+- id: t_I47_11
+  type: terminal
+  code: I47.11
+  description: Inappropriate sinus tachycardia, so stated
+- id: t_I47_19
+  type: terminal
+  code: I47.19
+  description: Other supraventricular tachycardia
+- id: t_I47_20
+  type: terminal
+  code: I47.20
+  description: Ventricular tachycardia, unspecified
+- id: t_I47_21
+  type: terminal
+  code: I47.21
+  description: Torsades de pointes
+- id: t_I47_29
+  type: terminal
+  code: I47.29
+  description: Other ventricular tachycardia
+- id: t_I47_9
+  type: terminal
+  code: I47.9
+  description: Paroxysmal tachycardia, unspecified

@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J98
+  title: Other respiratory disorders
+  description: Guided coding for other respiratory disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J98
+nodes:
+- id: q_J98
+  type: question
+  question: 'Select the specific type of other respiratory disorders:'
+  answers:
+  - text: Diseases of bronchus, not elsewhere classified
+    code: diseases_of_bronchus_not_elsew
+    next: q_J98_0
+  - text: Pulmonary collapse
+    code: pulmonary_collapse
+    next: q_J98_1
+  - text: Interstitial emphysema
+    code: interstitial_emphysema
+    next: t_J98_2
+  - text: Compensatory emphysema
+    code: compensatory_emphysema
+    next: t_J98_3
+  - text: disorders of lung
+    code: disorders_of_lung
+    next: t_J98_4
+  - text: Diseases of mediastinum, not elsewhere classified
+    code: diseases_of_mediastinum_not_el
+    next: q_J98_5
+  - text: Disorders of diaphragm
+    code: disorders_of_diaphragm
+    next: t_J98_6
+  - text: specified respiratory disorders
+    code: specified_respiratory_disorder
+    next: t_J98_8
+  - text: Respiratory disorder, unspecified
+    code: respiratory_disorder_unspecifi
+    next: t_J98_9
+- id: q_J98_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute bronchospasm
+    code: acute_bronchospasm
+    next: t_J98_01
+  - text: Other diseases of bronchus, not elsewhere classified
+    code: other_diseases_of_bronchus_not
+    next: t_J98_09
+- id: q_J98_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Atelectasis
+    code: atelectasis
+    next: t_J98_11
+  - text: Other pulmonary collapse
+    code: other_pulmonary_collapse
+    next: t_J98_19
+- id: q_J98_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mediastinitis
+    code: mediastinitis
+    next: t_J98_51
+  - text: Other diseases of mediastinum, not elsewhere classified
+    code: other_diseases_of_mediastinum_
+    next: t_J98_59
+- id: t_J98_01
+  type: terminal
+  code: J98.01
+  description: Acute bronchospasm
+- id: t_J98_09
+  type: terminal
+  code: J98.09
+  description: Other diseases of bronchus, not elsewhere classified
+- id: t_J98_11
+  type: terminal
+  code: J98.11
+  description: Atelectasis
+- id: t_J98_19
+  type: terminal
+  code: J98.19
+  description: Other pulmonary collapse
+- id: t_J98_2
+  type: terminal
+  code: J98.2
+  description: Interstitial emphysema
+- id: t_J98_3
+  type: terminal
+  code: J98.3
+  description: Compensatory emphysema
+- id: t_J98_4
+  type: terminal
+  code: J98.4
+  description: Other disorders of lung
+- id: t_J98_51
+  type: terminal
+  code: J98.51
+  description: Mediastinitis
+- id: t_J98_59
+  type: terminal
+  code: J98.59
+  description: Other diseases of mediastinum, not elsewhere classified
+- id: t_J98_6
+  type: terminal
+  code: J98.6
+  description: Disorders of diaphragm
+- id: t_J98_8
+  type: terminal
+  code: J98.8
+  description: Other specified respiratory disorders
+- id: t_J98_9
+  type: terminal
+  code: J98.9
+  description: Respiratory disorder, unspecified

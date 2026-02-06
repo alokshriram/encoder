@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K75
+  title: Other inflammatory liver diseases
+  description: Guided coding for other inflammatory liver diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K75
+nodes:
+- id: q_K75
+  type: question
+  question: 'Select the specific type of other inflammatory liver diseases:'
+  answers:
+  - text: Abscess of liver
+    code: abscess_of_liver
+    next: t_K75_0
+  - text: Phlebitis of portal vein
+    code: phlebitis_of_portal_vein
+    next: t_K75_1
+  - text: Nonspecific reactive hepatitis
+    code: nonspecific_reactive_hepatitis
+    next: t_K75_2
+  - text: Granulomatous hepatitis, not elsewhere classified
+    code: granulomatous_hepatitis_not_el
+    next: t_K75_3
+  - text: Autoimmune hepatitis
+    code: autoimmune_hepatitis
+    next: t_K75_4
+  - text: specified inflammatory liver diseases
+    code: specified_inflammatory_liver_d
+    next: q_K75_8
+  - text: Inflammatory liver disease, unspecified
+    code: inflammatory_liver_disease_uns
+    next: t_K75_9
+- id: q_K75_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nonalcoholic steatohepatitis (NASH)
+    code: nonalcoholic_steatohepatitis_n
+    next: t_K75_81
+  - text: Other specified inflammatory liver diseases
+    code: other_specified_inflammatory_l
+    next: t_K75_89
+- id: t_K75_0
+  type: terminal
+  code: K75.0
+  description: Abscess of liver
+- id: t_K75_1
+  type: terminal
+  code: K75.1
+  description: Phlebitis of portal vein
+- id: t_K75_2
+  type: terminal
+  code: K75.2
+  description: Nonspecific reactive hepatitis
+- id: t_K75_3
+  type: terminal
+  code: K75.3
+  description: Granulomatous hepatitis, not elsewhere classified
+- id: t_K75_4
+  type: terminal
+  code: K75.4
+  description: Autoimmune hepatitis
+- id: t_K75_81
+  type: terminal
+  code: K75.81
+  description: Nonalcoholic steatohepatitis (NASH)
+- id: t_K75_89
+  type: terminal
+  code: K75.89
+  description: Other specified inflammatory liver diseases
+- id: t_K75_9
+  type: terminal
+  code: K75.9
+  description: Inflammatory liver disease, unspecified

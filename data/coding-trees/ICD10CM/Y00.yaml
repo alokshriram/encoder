@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y00
+  title: Assault by blunt object
+  description: Guided coding for assault by blunt object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y00
+nodes:
+- id: q_Y00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y00_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y00_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y00_XXXS
+- id: t_Y00_XXXA
+  type: terminal
+  code: Y00.XXXA
+  description: Assault by blunt object, initial encounter
+- id: t_Y00_XXXD
+  type: terminal
+  code: Y00.XXXD
+  description: Assault by blunt object, subsequent encounter
+- id: t_Y00_XXXS
+  type: terminal
+  code: Y00.XXXS
+  description: Assault by blunt object, sequela

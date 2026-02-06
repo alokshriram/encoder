@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W13
+  title: Fall from, out of or through building or structure
+  description: Guided coding for fall from, out of or through building or structure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W13
+nodes:
+- id: q_W13
+  type: question
+  question: 'Select the specific type of fall from, out of or through building or structure:'
+  answers:
+  - text: balcony
+    code: balcony
+    next: q_W13_0
+  - text: bridge
+    code: bridge
+    next: q_W13_1
+  - text: roof
+    code: roof
+    next: q_W13_2
+  - text: through floor
+    code: through_floor
+    next: q_W13_3
+  - text: window
+    code: window
+    next: q_W13_4
+  - text: other building or structure
+    code: other_building_or_structure
+    next: q_W13_8
+  - text: building, not otherwise specified
+    code: building_not_otherwise_specifi
+    next: q_W13_9
+- id: q_W13_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_0XXS
+- id: q_W13_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_1XXS
+- id: q_W13_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_2XXS
+- id: q_W13_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_3XXS
+- id: q_W13_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_4XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_4XXS
+- id: q_W13_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_8XXS
+- id: q_W13_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W13_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W13_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W13_9XXS
+- id: t_W13_0XXA
+  type: terminal
+  code: W13.0XXA
+  description: Fall from, out of or through balcony, initial encounter
+- id: t_W13_0XXD
+  type: terminal
+  code: W13.0XXD
+  description: Fall from, out of or through balcony, subsequent encounter
+- id: t_W13_0XXS
+  type: terminal
+  code: W13.0XXS
+  description: Fall from, out of or through balcony, sequela
+- id: t_W13_1XXA
+  type: terminal
+  code: W13.1XXA
+  description: Fall from, out of or through bridge, initial encounter
+- id: t_W13_1XXD
+  type: terminal
+  code: W13.1XXD
+  description: Fall from, out of or through bridge, subsequent encounter
+- id: t_W13_1XXS
+  type: terminal
+  code: W13.1XXS
+  description: Fall from, out of or through bridge, sequela
+- id: t_W13_2XXA
+  type: terminal
+  code: W13.2XXA
+  description: Fall from, out of or through roof, initial encounter
+- id: t_W13_2XXD
+  type: terminal
+  code: W13.2XXD
+  description: Fall from, out of or through roof, subsequent encounter
+- id: t_W13_2XXS
+  type: terminal
+  code: W13.2XXS
+  description: Fall from, out of or through roof, sequela
+- id: t_W13_3XXA
+  type: terminal
+  code: W13.3XXA
+  description: Fall through floor, initial encounter
+- id: t_W13_3XXD
+  type: terminal
+  code: W13.3XXD
+  description: Fall through floor, subsequent encounter
+- id: t_W13_3XXS
+  type: terminal
+  code: W13.3XXS
+  description: Fall through floor, sequela
+- id: t_W13_4XXA
+  type: terminal
+  code: W13.4XXA
+  description: Fall from, out of or through window, initial encounter
+- id: t_W13_4XXD
+  type: terminal
+  code: W13.4XXD
+  description: Fall from, out of or through window, subsequent encounter
+- id: t_W13_4XXS
+  type: terminal
+  code: W13.4XXS
+  description: Fall from, out of or through window, sequela
+- id: t_W13_8XXA
+  type: terminal
+  code: W13.8XXA
+  description: Fall from, out of or through other building or structure, initial encounter
+- id: t_W13_8XXD
+  type: terminal
+  code: W13.8XXD
+  description: Fall from, out of or through other building or structure, subsequent encounter
+- id: t_W13_8XXS
+  type: terminal
+  code: W13.8XXS
+  description: Fall from, out of or through other building or structure, sequela
+- id: t_W13_9XXA
+  type: terminal
+  code: W13.9XXA
+  description: Fall from, out of or through building, not otherwise specified, initial encounter
+- id: t_W13_9XXD
+  type: terminal
+  code: W13.9XXD
+  description: Fall from, out of or through building, not otherwise specified, subsequent encounter
+- id: t_W13_9XXS
+  type: terminal
+  code: W13.9XXS
+  description: Fall from, out of or through building, not otherwise specified, sequela

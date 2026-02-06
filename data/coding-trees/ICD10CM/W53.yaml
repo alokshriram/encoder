@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W53
+  title: Contact with rodent
+  description: Guided coding for contact with rodent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W53
+nodes:
+- id: q_W53
+  type: question
+  question: 'Select the specific type of contact with rodent:'
+  answers:
+  - text: mouse
+    code: mouse
+    next: q_W53_0
+  - text: rat
+    code: rat
+    next: q_W53_1
+  - text: squirrel
+    code: squirrel
+    next: q_W53_2
+  - text: other rodent
+    code: other_rodent
+    next: q_W53_8
+- id: q_W53_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_01XD
+  - text: sequela
+    code: sequela
+    next: t_W53_01XS
+- id: q_W53_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_09XD
+  - text: sequela
+    code: sequela
+    next: t_W53_09XS
+- id: q_W53_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bitten by mouse
+    code: bitten_by_mouse
+    next: q_W53_01
+  - text: Other contact with mouse
+    code: other_contact_with_mouse
+    next: q_W53_09
+- id: q_W53_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_11XD
+  - text: sequela
+    code: sequela
+    next: t_W53_11XS
+- id: q_W53_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_19XD
+  - text: sequela
+    code: sequela
+    next: t_W53_19XS
+- id: q_W53_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bitten by rat
+    code: bitten_by_rat
+    next: q_W53_11
+  - text: Other contact with rat
+    code: other_contact_with_rat
+    next: q_W53_19
+- id: q_W53_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_21XD
+  - text: sequela
+    code: sequela
+    next: t_W53_21XS
+- id: q_W53_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_29XD
+  - text: sequela
+    code: sequela
+    next: t_W53_29XS
+- id: q_W53_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bitten by squirrel
+    code: bitten_by_squirrel
+    next: q_W53_21
+  - text: Other contact with squirrel
+    code: other_contact_with_squirrel
+    next: q_W53_29
+- id: q_W53_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_81XD
+  - text: sequela
+    code: sequela
+    next: t_W53_81XS
+- id: q_W53_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W53_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W53_89XD
+  - text: sequela
+    code: sequela
+    next: t_W53_89XS
+- id: q_W53_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bitten by other rodent
+    code: bitten_by_other_rodent
+    next: q_W53_81
+  - text: Other contact with other rodent
+    code: other_contact_with_other_roden
+    next: q_W53_89
+- id: t_W53_01XA
+  type: terminal
+  code: W53.01XA
+  description: Bitten by mouse, initial encounter
+- id: t_W53_01XD
+  type: terminal
+  code: W53.01XD
+  description: Bitten by mouse, subsequent encounter
+- id: t_W53_01XS
+  type: terminal
+  code: W53.01XS
+  description: Bitten by mouse, sequela
+- id: t_W53_09XA
+  type: terminal
+  code: W53.09XA
+  description: Other contact with mouse, initial encounter
+- id: t_W53_09XD
+  type: terminal
+  code: W53.09XD
+  description: Other contact with mouse, subsequent encounter
+- id: t_W53_09XS
+  type: terminal
+  code: W53.09XS
+  description: Other contact with mouse, sequela
+- id: t_W53_11XA
+  type: terminal
+  code: W53.11XA
+  description: Bitten by rat, initial encounter
+- id: t_W53_11XD
+  type: terminal
+  code: W53.11XD
+  description: Bitten by rat, subsequent encounter
+- id: t_W53_11XS
+  type: terminal
+  code: W53.11XS
+  description: Bitten by rat, sequela
+- id: t_W53_19XA
+  type: terminal
+  code: W53.19XA
+  description: Other contact with rat, initial encounter
+- id: t_W53_19XD
+  type: terminal
+  code: W53.19XD
+  description: Other contact with rat, subsequent encounter
+- id: t_W53_19XS
+  type: terminal
+  code: W53.19XS
+  description: Other contact with rat, sequela
+- id: t_W53_21XA
+  type: terminal
+  code: W53.21XA
+  description: Bitten by squirrel, initial encounter
+- id: t_W53_21XD
+  type: terminal
+  code: W53.21XD
+  description: Bitten by squirrel, subsequent encounter
+- id: t_W53_21XS
+  type: terminal
+  code: W53.21XS
+  description: Bitten by squirrel, sequela
+- id: t_W53_29XA
+  type: terminal
+  code: W53.29XA
+  description: Other contact with squirrel, initial encounter
+- id: t_W53_29XD
+  type: terminal
+  code: W53.29XD
+  description: Other contact with squirrel, subsequent encounter
+- id: t_W53_29XS
+  type: terminal
+  code: W53.29XS
+  description: Other contact with squirrel, sequela
+- id: t_W53_81XA
+  type: terminal
+  code: W53.81XA
+  description: Bitten by other rodent, initial encounter
+- id: t_W53_81XD
+  type: terminal
+  code: W53.81XD
+  description: Bitten by other rodent, subsequent encounter
+- id: t_W53_81XS
+  type: terminal
+  code: W53.81XS
+  description: Bitten by other rodent, sequela
+- id: t_W53_89XA
+  type: terminal
+  code: W53.89XA
+  description: Other contact with other rodent, initial encounter
+- id: t_W53_89XD
+  type: terminal
+  code: W53.89XD
+  description: Other contact with other rodent, subsequent encounter
+- id: t_W53_89XS
+  type: terminal
+  code: W53.89XS
+  description: Other contact with other rodent, sequela

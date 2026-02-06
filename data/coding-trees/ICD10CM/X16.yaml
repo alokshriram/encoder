@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X16
+  title: Contact with hot heating appliances, radiators and pipes
+  description: Guided coding for contact with hot heating appliances, radiators and pipes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X16
+nodes:
+- id: q_X16
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X16_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X16_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X16_XXXS
+- id: t_X16_XXXA
+  type: terminal
+  code: X16.XXXA
+  description: Contact with hot heating appliances, radiators and pipes, initial encounter
+- id: t_X16_XXXD
+  type: terminal
+  code: X16.XXXD
+  description: Contact with hot heating appliances, radiators and pipes, subsequent encounter
+- id: t_X16_XXXS
+  type: terminal
+  code: X16.XXXS
+  description: Contact with hot heating appliances, radiators and pipes, sequela

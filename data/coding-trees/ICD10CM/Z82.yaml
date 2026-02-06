@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z82
+  title: Family history of certain disabilities and chronic diseases (leading to disablement)
+  description: Guided coding for family history of certain disabilities and chronic diseases (leading to disablement)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z82
+nodes:
+- id: q_Z82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: epilepsy and other diseases of the nervous system
+    code: epilepsy_and_other_diseases_of
+    next: t_Z82_0
+  - text: blindness and visual loss
+    code: blindness_and_visual_loss
+    next: t_Z82_1
+  - text: deafness and hearing loss
+    code: deafness_and_hearing_loss
+    next: t_Z82_2
+  - text: stroke
+    code: stroke
+    next: t_Z82_3
+  - text: ischemic heart disease and other diseases of the circulatory system
+    code: ischemic_heart_disease_and_oth
+    next: q_Z82_4
+  - text: asthma and other chronic lower respiratory diseases
+    code: asthma_and_other_chronic_lower
+    next: t_Z82_5
+  - text: arthritis and other diseases of the musculoskeletal system and connective tissue
+    code: arthritis_and_other_diseases_o
+    next: q_Z82_6
+  - text: congenital malformations, deformations and chromosomal abnormalities
+    code: congenital_malformations_defor
+    next: q_Z82_7
+  - text: other disabilities and chronic diseases leading to disablement, not elsewhere classified
+    code: other_disabilities_and_chronic
+    next: t_Z82_8
+- id: q_Z82_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: sudden cardiac death
+    code: sudden_cardiac_death
+    next: t_Z82_41
+  - text: Family history of ischemic heart disease and other diseases of the circulatory system
+    code: family_history_of_ischemic_hea
+    next: t_Z82_49
+- id: q_Z82_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Family history of arthritis
+    code: family_history_of_arthritis
+    next: t_Z82_61
+  - text: osteoporosis
+    code: osteoporosis
+    next: t_Z82_62
+  - text: other diseases of the musculoskeletal system and connective tissue
+    code: other_diseases_of_the_musculos
+    next: t_Z82_69
+- id: q_Z82_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: polycystic kidney
+    code: polycystic_kidney
+    next: t_Z82_71
+  - text: other congenital malformations, deformations and chromosomal abnormalities
+    code: other_congenital_malformations
+    next: t_Z82_79
+- id: t_Z82_0
+  type: terminal
+  code: Z82.0
+  description: Family history of epilepsy and other diseases of the nervous system
+- id: t_Z82_1
+  type: terminal
+  code: Z82.1
+  description: Family history of blindness and visual loss
+- id: t_Z82_2
+  type: terminal
+  code: Z82.2
+  description: Family history of deafness and hearing loss
+- id: t_Z82_3
+  type: terminal
+  code: Z82.3
+  description: Family history of stroke
+- id: t_Z82_41
+  type: terminal
+  code: Z82.41
+  description: Family history of sudden cardiac death
+- id: t_Z82_49
+  type: terminal
+  code: Z82.49
+  description: Family history of ischemic heart disease and other diseases of the circulatory system
+- id: t_Z82_5
+  type: terminal
+  code: Z82.5
+  description: Family history of asthma and other chronic lower respiratory diseases
+- id: t_Z82_61
+  type: terminal
+  code: Z82.61
+  description: Family history of arthritis
+- id: t_Z82_62
+  type: terminal
+  code: Z82.62
+  description: Family history of osteoporosis
+- id: t_Z82_69
+  type: terminal
+  code: Z82.69
+  description: Family history of other diseases of the musculoskeletal system and connective tissue
+- id: t_Z82_71
+  type: terminal
+  code: Z82.71
+  description: Family history of polycystic kidney
+- id: t_Z82_79
+  type: terminal
+  code: Z82.79
+  description: Family history of other congenital malformations, deformations and chromosomal abnormalities
+- id: t_Z82_8
+  type: terminal
+  code: Z82.8
+  description: Family history of other disabilities and chronic diseases leading to disablement, not elsewhere classified

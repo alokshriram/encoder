@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q27
+  title: Other congenital malformations of peripheral vascular system
+  description: Guided coding for other congenital malformations of peripheral vascular system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q27
+nodes:
+- id: q_Q27
+  type: question
+  question: 'Select the specific type of other congenital malformations of peripheral vascular system:'
+  answers:
+  - text: Congenital absence and hypoplasia of umbilical artery
+    code: congenital_absence_and_hypopla
+    next: t_Q27_0
+  - text: Congenital renal artery stenosis
+    code: congenital_renal_artery_stenos
+    next: t_Q27_1
+  - text: renal artery
+    code: renal_artery
+    next: t_Q27_2
+  - text: Arteriovenous malformation (peripheral)
+    code: arteriovenous_malformation_per
+    next: q_Q27_3
+  - text: Congenital phlebectasia
+    code: congenital_phlebectasia
+    next: t_Q27_4
+  - text: specified congenital malformations of peripheral vascular system
+    code: specified_congenital_malformat
+    next: t_Q27_8
+  - text: Congenital malformation of peripheral vascular system, unspecified
+    code: congenital_malformation_of_per
+    next: t_Q27_9
+- id: q_Q27_3
+  type: question
+  question: 'Select the specific type of arteriovenous malformation (peripheral):'
+  answers:
+  - text: malformation, site unspecified
+    code: malformation_site_unspecified
+    next: t_Q27_30
+  - text: of vessel of upper limb
+    code: of_vessel_of_upper_limb
+    next: t_Q27_31
+  - text: of vessel of lower limb
+    code: of_vessel_of_lower_limb
+    next: t_Q27_32
+  - text: of digestive system vessel
+    code: of_digestive_system_vessel
+    next: t_Q27_33
+  - text: of renal vessel
+    code: of_renal_vessel
+    next: t_Q27_34
+  - text: malformation, other site
+    code: malformation_other_site
+    next: t_Q27_39
+- id: t_Q27_0
+  type: terminal
+  code: Q27.0
+  description: Congenital absence and hypoplasia of umbilical artery
+- id: t_Q27_1
+  type: terminal
+  code: Q27.1
+  description: Congenital renal artery stenosis
+- id: t_Q27_2
+  type: terminal
+  code: Q27.2
+  description: Other congenital malformations of renal artery
+- id: t_Q27_30
+  type: terminal
+  code: Q27.30
+  description: Arteriovenous malformation, site unspecified
+- id: t_Q27_31
+  type: terminal
+  code: Q27.31
+  description: Arteriovenous malformation of vessel of upper limb
+- id: t_Q27_32
+  type: terminal
+  code: Q27.32
+  description: Arteriovenous malformation of vessel of lower limb
+- id: t_Q27_33
+  type: terminal
+  code: Q27.33
+  description: Arteriovenous malformation of digestive system vessel
+- id: t_Q27_34
+  type: terminal
+  code: Q27.34
+  description: Arteriovenous malformation of renal vessel
+- id: t_Q27_39
+  type: terminal
+  code: Q27.39
+  description: Arteriovenous malformation, other site
+- id: t_Q27_4
+  type: terminal
+  code: Q27.4
+  description: Congenital phlebectasia
+- id: t_Q27_8
+  type: terminal
+  code: Q27.8
+  description: Other specified congenital malformations of peripheral vascular system
+- id: t_Q27_9
+  type: terminal
+  code: Q27.9
+  description: Congenital malformation of peripheral vascular system, unspecified

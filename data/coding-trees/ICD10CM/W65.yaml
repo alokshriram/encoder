@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W65
+  title: Accidental drowning and submersion while in bath-tub
+  description: Guided coding for accidental drowning and submersion while in bath-tub
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W65
+nodes:
+- id: q_W65
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W65_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W65_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W65_XXXS
+- id: t_W65_XXXA
+  type: terminal
+  code: W65.XXXA
+  description: Accidental drowning and submersion while in bath-tub, initial encounter
+- id: t_W65_XXXD
+  type: terminal
+  code: W65.XXXD
+  description: Accidental drowning and submersion while in bath-tub, subsequent encounter
+- id: t_W65_XXXS
+  type: terminal
+  code: W65.XXXS
+  description: Accidental drowning and submersion while in bath-tub, sequela

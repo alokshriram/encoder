@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W28
+  title: Contact with powered lawn mower
+  description: Guided coding for contact with powered lawn mower
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W28
+nodes:
+- id: q_W28
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W28_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W28_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W28_XXXS
+- id: t_W28_XXXA
+  type: terminal
+  code: W28.XXXA
+  description: Contact with powered lawn mower, initial encounter
+- id: t_W28_XXXD
+  type: terminal
+  code: W28.XXXD
+  description: Contact with powered lawn mower, subsequent encounter
+- id: t_W28_XXXS
+  type: terminal
+  code: W28.XXXS
+  description: Contact with powered lawn mower, sequela

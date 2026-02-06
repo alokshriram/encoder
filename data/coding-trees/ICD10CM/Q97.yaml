@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q97
+  title: Other sex chromosome abnormalities, female phenotype, not elsewhere classified
+  description: Guided coding for other sex chromosome abnormalities, female phenotype, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q97
+nodes:
+- id: q_Q97
+  type: question
+  question: 'Select the specific type of other sex chromosome abnormalities, female phenotype, not elsewhere classified:'
+  answers:
+  - text: Karyotype 47, XXX
+    code: karyotype_47_xxx
+    next: t_Q97_0
+  - text: Female with more than three X chromosomes
+    code: female_with_more_than_three_x_
+    next: t_Q97_1
+  - text: Mosaicism, lines with various numbers of X chromosomes
+    code: mosaicism_lines_with_various_n
+    next: t_Q97_2
+  - text: Female with 46, XY karyotype
+    code: female_with_46_xy_karyotype
+    next: t_Q97_3
+  - text: specified sex chromosome abnormalities, female phenotype
+    code: specified_sex_chromosome_abnor
+    next: t_Q97_8
+  - text: Sex chromosome abnormality, female phenotype, unspecified
+    code: sex_chromosome_abnormality_fem
+    next: t_Q97_9
+- id: t_Q97_0
+  type: terminal
+  code: Q97.0
+  description: Karyotype 47, XXX
+- id: t_Q97_1
+  type: terminal
+  code: Q97.1
+  description: Female with more than three X chromosomes
+- id: t_Q97_2
+  type: terminal
+  code: Q97.2
+  description: Mosaicism, lines with various numbers of X chromosomes
+- id: t_Q97_3
+  type: terminal
+  code: Q97.3
+  description: Female with 46, XY karyotype
+- id: t_Q97_8
+  type: terminal
+  code: Q97.8
+  description: Other specified sex chromosome abnormalities, female phenotype
+- id: t_Q97_9
+  type: terminal
+  code: Q97.9
+  description: Sex chromosome abnormality, female phenotype, unspecified

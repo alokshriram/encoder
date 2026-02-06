@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C95
+  title: Leukemia of unspecified cell type
+  description: Guided coding for leukemia of unspecified cell type
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C95
+nodes:
+- id: q_C95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute leukemia of unspecified cell type
+    code: acute_leukemia_of_unspecified_
+    next: q_C95_0
+  - text: Chronic leukemia of unspecified cell type
+    code: chronic_leukemia_of_unspecifie
+    next: q_C95_1
+  - text: Leukemia, unspecified
+    code: leukemia_unspecified
+    next: q_C95_9
+- id: q_C95_0
+  type: question
+  question: 'Select the specific type of acute leukemia of unspecified cell type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C95_00
+  - text: in remission
+    code: in_remission
+    next: t_C95_01
+  - text: in relapse
+    code: in_relapse
+    next: t_C95_02
+- id: q_C95_1
+  type: question
+  question: 'Select the specific type of chronic leukemia of unspecified cell type:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C95_10
+  - text: in remission
+    code: in_remission
+    next: t_C95_11
+  - text: in relapse
+    code: in_relapse
+    next: t_C95_12
+- id: q_C95_9
+  type: question
+  question: 'Select the specific type of leukemia, unspecified:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C95_90
+  - text: in remission
+    code: in_remission
+    next: t_C95_91
+  - text: in relapse
+    code: in_relapse
+    next: t_C95_92
+- id: t_C95_00
+  type: terminal
+  code: C95.00
+  description: Acute leukemia of unspecified cell type not having achieved remission
+- id: t_C95_01
+  type: terminal
+  code: C95.01
+  description: Acute leukemia of unspecified cell type, in remission
+- id: t_C95_02
+  type: terminal
+  code: C95.02
+  description: Acute leukemia of unspecified cell type, in relapse
+- id: t_C95_10
+  type: terminal
+  code: C95.10
+  description: Chronic leukemia of unspecified cell type not having achieved remission
+- id: t_C95_11
+  type: terminal
+  code: C95.11
+  description: Chronic leukemia of unspecified cell type, in remission
+- id: t_C95_12
+  type: terminal
+  code: C95.12
+  description: Chronic leukemia of unspecified cell type, in relapse
+- id: t_C95_90
+  type: terminal
+  code: C95.90
+  description: Leukemia, unspecified not having achieved remission
+- id: t_C95_91
+  type: terminal
+  code: C95.91
+  description: Leukemia, unspecified, in remission
+- id: t_C95_92
+  type: terminal
+  code: C95.92
+  description: Leukemia, unspecified, in relapse

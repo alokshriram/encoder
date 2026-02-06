@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O14
+  title: Pre-eclampsia
+  description: Guided coding for pre-eclampsia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O14
+nodes:
+- id: q_O14
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Mild to moderate pre-eclampsia
+    code: mild_to_moderate_pre_eclampsia
+    next: q_O14_0
+  - text: Severe pre-eclampsia
+    code: severe_pre_eclampsia
+    next: q_O14_1
+  - text: HELLP syndrome
+    code: hellp_syndrome
+    next: q_O14_2
+  - text: Unspecified pre-eclampsia
+    code: unspecified_pre_eclampsia
+    next: q_O14_9
+- id: q_O14_0
+  type: question
+  question: 'Select the specific type of mild to moderate pre-eclampsia:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O14_00
+  - text: second trimester
+    code: second_trimester
+    next: t_O14_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O14_03
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O14_04
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O14_05
+- id: q_O14_1
+  type: question
+  question: 'Select the specific type of severe pre-eclampsia:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O14_10
+  - text: second trimester
+    code: second_trimester
+    next: t_O14_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O14_13
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O14_14
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O14_15
+- id: q_O14_2
+  type: question
+  question: 'Select the specific type of hellp syndrome:'
+  answers:
+  - text: (HELLP), unspecified trimester
+    code: hellp_unspecified_trimester
+    next: t_O14_20
+  - text: (HELLP), second trimester
+    code: hellp_second_trimester
+    next: t_O14_22
+  - text: (HELLP), third trimester
+    code: hellp_third_trimester
+    next: t_O14_23
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O14_24
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O14_25
+- id: q_O14_9
+  type: question
+  question: 'Select the specific type of unspecified pre-eclampsia:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O14_90
+  - text: second trimester
+    code: second_trimester
+    next: t_O14_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O14_93
+  - text: complicating childbirth
+    code: complicating_childbirth
+    next: t_O14_94
+  - text: complicating the puerperium
+    code: complicating_the_puerperium
+    next: t_O14_95
+- id: t_O14_00
+  type: terminal
+  code: O14.00
+  description: Mild to moderate pre-eclampsia, unspecified trimester
+- id: t_O14_02
+  type: terminal
+  code: O14.02
+  description: Mild to moderate pre-eclampsia, second trimester
+- id: t_O14_03
+  type: terminal
+  code: O14.03
+  description: Mild to moderate pre-eclampsia, third trimester
+- id: t_O14_04
+  type: terminal
+  code: O14.04
+  description: Mild to moderate pre-eclampsia, complicating childbirth
+- id: t_O14_05
+  type: terminal
+  code: O14.05
+  description: Mild to moderate pre-eclampsia, complicating the puerperium
+- id: t_O14_10
+  type: terminal
+  code: O14.10
+  description: Severe pre-eclampsia, unspecified trimester
+- id: t_O14_12
+  type: terminal
+  code: O14.12
+  description: Severe pre-eclampsia, second trimester
+- id: t_O14_13
+  type: terminal
+  code: O14.13
+  description: Severe pre-eclampsia, third trimester
+- id: t_O14_14
+  type: terminal
+  code: O14.14
+  description: Severe pre-eclampsia complicating childbirth
+- id: t_O14_15
+  type: terminal
+  code: O14.15
+  description: Severe pre-eclampsia, complicating the puerperium
+- id: t_O14_20
+  type: terminal
+  code: O14.20
+  description: HELLP syndrome (HELLP), unspecified trimester
+- id: t_O14_22
+  type: terminal
+  code: O14.22
+  description: HELLP syndrome (HELLP), second trimester
+- id: t_O14_23
+  type: terminal
+  code: O14.23
+  description: HELLP syndrome (HELLP), third trimester
+- id: t_O14_24
+  type: terminal
+  code: O14.24
+  description: HELLP syndrome, complicating childbirth
+- id: t_O14_25
+  type: terminal
+  code: O14.25
+  description: HELLP syndrome, complicating the puerperium
+- id: t_O14_90
+  type: terminal
+  code: O14.90
+  description: Unspecified pre-eclampsia, unspecified trimester
+- id: t_O14_92
+  type: terminal
+  code: O14.92
+  description: Unspecified pre-eclampsia, second trimester
+- id: t_O14_93
+  type: terminal
+  code: O14.93
+  description: Unspecified pre-eclampsia, third trimester
+- id: t_O14_94
+  type: terminal
+  code: O14.94
+  description: Unspecified pre-eclampsia, complicating childbirth
+- id: t_O14_95
+  type: terminal
+  code: O14.95
+  description: Unspecified pre-eclampsia, complicating the puerperium

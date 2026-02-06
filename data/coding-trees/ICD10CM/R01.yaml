@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R01
+  title: Cardiac murmurs and other cardiac sounds
+  description: Guided coding for cardiac murmurs and other cardiac sounds
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R01
+nodes:
+- id: q_R01
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Benign and innocent cardiac murmurs
+    code: benign_and_innocent_cardiac_mu
+    next: t_R01_0
+  - text: murmur, unspecified
+    code: murmur_unspecified
+    next: t_R01_1
+  - text: Other cardiac sounds
+    code: other_cardiac_sounds
+    next: t_R01_2
+- id: t_R01_0
+  type: terminal
+  code: R01.0
+  description: Benign and innocent cardiac murmurs
+- id: t_R01_1
+  type: terminal
+  code: R01.1
+  description: Cardiac murmur, unspecified
+- id: t_R01_2
+  type: terminal
+  code: R01.2
+  description: Other cardiac sounds

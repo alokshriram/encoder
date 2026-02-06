@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W51
+  title: Accidental striking against or bumped into by another person
+  description: Guided coding for accidental striking against or bumped into by another person
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W51
+nodes:
+- id: q_W51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W51_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W51_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W51_XXXS
+- id: t_W51_XXXA
+  type: terminal
+  code: W51.XXXA
+  description: Accidental striking against or bumped into by another person, initial encounter
+- id: t_W51_XXXD
+  type: terminal
+  code: W51.XXXD
+  description: Accidental striking against or bumped into by another person, subsequent encounter
+- id: t_W51_XXXS
+  type: terminal
+  code: W51.XXXS
+  description: Accidental striking against or bumped into by another person, sequela

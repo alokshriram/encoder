@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B01
+  title: Varicella [chickenpox]
+  description: Guided coding for varicella [chickenpox]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B01
+nodes:
+- id: q_B01
+  type: question
+  question: 'Select the specific type of varicella [chickenpox]:'
+  answers:
+  - text: meningitis
+    code: meningitis
+    next: t_B01_0
+  - text: encephalitis, myelitis and encephalomyelitis
+    code: encephalitis_myelitis_and_ence
+    next: q_B01_1
+  - text: pneumonia
+    code: pneumonia
+    next: t_B01_2
+  - text: with other complications
+    code: with_other_complications
+    next: q_B01_8
+  - text: without complication
+    code: without_complication
+    next: t_B01_9
+- id: q_B01_1
+  type: question
+  question: 'Select the specific type of varicella encephalitis, myelitis and encephalomyelitis:'
+  answers:
+  - text: encephalitis and encephalomyelitis
+    code: encephalitis_and_encephalomyel
+    next: t_B01_11
+  - text: myelitis
+    code: myelitis
+    next: t_B01_12
+- id: q_B01_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: keratitis
+    code: keratitis
+    next: t_B01_81
+  - text: Other varicella complications
+    code: other_varicella_complications
+    next: t_B01_89
+- id: t_B01_0
+  type: terminal
+  code: B01.0
+  description: Varicella meningitis
+- id: t_B01_11
+  type: terminal
+  code: B01.11
+  description: Varicella encephalitis and encephalomyelitis
+- id: t_B01_12
+  type: terminal
+  code: B01.12
+  description: Varicella myelitis
+- id: t_B01_2
+  type: terminal
+  code: B01.2
+  description: Varicella pneumonia
+- id: t_B01_81
+  type: terminal
+  code: B01.81
+  description: Varicella keratitis
+- id: t_B01_89
+  type: terminal
+  code: B01.89
+  description: Other varicella complications
+- id: t_B01_9
+  type: terminal
+  code: B01.9
+  description: Varicella without complication

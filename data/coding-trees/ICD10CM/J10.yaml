@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J10
+  title: Influenza due to other identified influenza virus
+  description: Guided coding for influenza due to other identified influenza virus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J10
+nodes:
+- id: q_J10
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with pneumonia
+    code: with_pneumonia
+    next: q_J10_0
+  - text: with other respiratory manifestations
+    code: with_other_respiratory_manifes
+    next: t_J10_1
+  - text: with gastrointestinal manifestations
+    code: with_gastrointestinal_manifest
+    next: t_J10_2
+  - text: with other manifestations
+    code: with_other_manifestations
+    next: q_J10_8
+- id: q_J10_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified type of pneumonia
+    code: unspecified_type_of_pneumonia
+    next: t_J10_00
+  - text: the same other identified influenza virus pneumonia
+    code: the_same_other_identified_infl
+    next: t_J10_01
+  - text: other specified pneumonia
+    code: other_specified_pneumonia
+    next: t_J10_08
+- id: q_J10_8
+  type: question
+  question: 'Select the specific type of influenza due to other identified influenza virus with other manifestations:'
+  answers:
+  - text: encephalopathy
+    code: encephalopathy
+    next: t_J10_81
+  - text: myocarditis
+    code: myocarditis
+    next: t_J10_82
+  - text: otitis media
+    code: otitis_media
+    next: t_J10_83
+  - text: Influenza due to other identified influenza virus with other manifestations
+    code: influenza_due_to_other_identif
+    next: t_J10_89
+- id: t_J10_00
+  type: terminal
+  code: J10.00
+  description: Influenza due to other identified influenza virus with unspecified type of pneumonia
+- id: t_J10_01
+  type: terminal
+  code: J10.01
+  description: Influenza due to other identified influenza virus with the same other identified influenza virus pneumonia
+- id: t_J10_08
+  type: terminal
+  code: J10.08
+  description: Influenza due to other identified influenza virus with other specified pneumonia
+- id: t_J10_1
+  type: terminal
+  code: J10.1
+  description: Influenza due to other identified influenza virus with other respiratory manifestations
+- id: t_J10_2
+  type: terminal
+  code: J10.2
+  description: Influenza due to other identified influenza virus with gastrointestinal manifestations
+- id: t_J10_81
+  type: terminal
+  code: J10.81
+  description: Influenza due to other identified influenza virus with encephalopathy
+- id: t_J10_82
+  type: terminal
+  code: J10.82
+  description: Influenza due to other identified influenza virus with myocarditis
+- id: t_J10_83
+  type: terminal
+  code: J10.83
+  description: Influenza due to other identified influenza virus with otitis media
+- id: t_J10_89
+  type: terminal
+  code: J10.89
+  description: Influenza due to other identified influenza virus with other manifestations

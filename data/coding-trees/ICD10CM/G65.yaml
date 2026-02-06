@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G65
+  title: Sequelae of inflammatory and toxic polyneuropathies
+  description: Guided coding for sequelae of inflammatory and toxic polyneuropathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G65
+nodes:
+- id: q_G65
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Guillain-Barre syndrome
+    code: guillain_barre_syndrome
+    next: t_G65_0
+  - text: other inflammatory polyneuropathy
+    code: other_inflammatory_polyneuropa
+    next: t_G65_1
+  - text: toxic polyneuropathy
+    code: toxic_polyneuropathy
+    next: t_G65_2
+- id: t_G65_0
+  type: terminal
+  code: G65.0
+  description: Sequelae of Guillain-Barre syndrome
+- id: t_G65_1
+  type: terminal
+  code: G65.1
+  description: Sequelae of other inflammatory polyneuropathy
+- id: t_G65_2
+  type: terminal
+  code: G65.2
+  description: Sequelae of toxic polyneuropathy

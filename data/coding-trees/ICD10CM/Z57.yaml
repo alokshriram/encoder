@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z57
+  title: Occupational exposure to risk factors
+  description: Guided coding for occupational exposure to risk factors
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z57
+nodes:
+- id: q_Z57
+  type: question
+  question: 'Select the specific type of occupational exposure to risk factors:'
+  answers:
+  - text: noise
+    code: noise
+    next: t_Z57_0
+  - text: radiation
+    code: radiation
+    next: t_Z57_1
+  - text: dust
+    code: dust
+    next: t_Z57_2
+  - text: other air contaminants
+    code: other_air_contaminants
+    next: q_Z57_3
+  - text: toxic agents in agriculture
+    code: toxic_agents_in_agriculture
+    next: t_Z57_4
+  - text: toxic agents in other industries
+    code: toxic_agents_in_other_industri
+    next: t_Z57_5
+  - text: extreme temperature
+    code: extreme_temperature
+    next: t_Z57_6
+  - text: vibration
+    code: vibration
+    next: t_Z57_7
+  - text: other risk factors
+    code: other_risk_factors
+    next: t_Z57_8
+  - text: unspecified risk factor
+    code: unspecified_risk_factor
+    next: t_Z57_9
+- id: q_Z57_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: environmental tobacco smoke
+    code: environmental_tobacco_smoke
+    next: t_Z57_31
+  - text: Occupational exposure to other air contaminants
+    code: occupational_exposure_to_other
+    next: t_Z57_39
+- id: t_Z57_0
+  type: terminal
+  code: Z57.0
+  description: Occupational exposure to noise
+- id: t_Z57_1
+  type: terminal
+  code: Z57.1
+  description: Occupational exposure to radiation
+- id: t_Z57_2
+  type: terminal
+  code: Z57.2
+  description: Occupational exposure to dust
+- id: t_Z57_31
+  type: terminal
+  code: Z57.31
+  description: Occupational exposure to environmental tobacco smoke
+- id: t_Z57_39
+  type: terminal
+  code: Z57.39
+  description: Occupational exposure to other air contaminants
+- id: t_Z57_4
+  type: terminal
+  code: Z57.4
+  description: Occupational exposure to toxic agents in agriculture
+- id: t_Z57_5
+  type: terminal
+  code: Z57.5
+  description: Occupational exposure to toxic agents in other industries
+- id: t_Z57_6
+  type: terminal
+  code: Z57.6
+  description: Occupational exposure to extreme temperature
+- id: t_Z57_7
+  type: terminal
+  code: Z57.7
+  description: Occupational exposure to vibration
+- id: t_Z57_8
+  type: terminal
+  code: Z57.8
+  description: Occupational exposure to other risk factors
+- id: t_Z57_9
+  type: terminal
+  code: Z57.9
+  description: Occupational exposure to unspecified risk factor

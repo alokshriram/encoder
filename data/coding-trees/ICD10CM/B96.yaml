@@ -1,0 +1,142 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B96
+  title: Other bacterial agents as the cause of diseases classified elsewhere
+  description: Guided coding for other bacterial agents as the cause of diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B96
+nodes:
+- id: q_B96
+  type: question
+  question: 'Select the specific type of other bacterial agents as the cause of diseases classified elsewhere:'
+  answers:
+  - text: Mycoplasma pneumoniae [M. pneumoniae] as the cause of diseases classified elsewhere
+    code: mycoplasma_pneumoniae_m_pneumo
+    next: t_B96_0
+  - text: Klebsiella pneumoniae [K. pneumoniae] as the cause of diseases classified elsewhere
+    code: klebsiella_pneumoniae_k_pneumo
+    next: t_B96_1
+  - text: Escherichia coli [E. coli ] as the cause of diseases classified elsewhere
+    code: escherichia_coli_e_coli_as_the
+    next: q_B96_2
+  - text: Hemophilus influenzae [H. influenzae] as the cause of diseases classified elsewhere
+    code: hemophilus_influenzae_h_influe
+    next: t_B96_3
+  - text: Proteus (mirabilis) (morganii) as the cause of diseases classified elsewhere
+    code: proteus_mirabilis_morganii_as_
+    next: t_B96_4
+  - text: Pseudomonas (aeruginosa) (mallei) (pseudomallei) as the cause of diseases classified elsewhere
+    code: pseudomonas_aeruginosa_mallei_
+    next: t_B96_5
+  - text: Bacteroides fragilis [B. fragilis] as the cause of diseases classified elsewhere
+    code: bacteroides_fragilis_b_fragili
+    next: t_B96_6
+  - text: Clostridium perfringens [C. perfringens] as the cause of diseases classified elsewhere
+    code: clostridium_perfringens_c_perf
+    next: t_B96_7
+  - text: specified bacterial agents as the cause of diseases classified elsewhere
+    code: specified_bacterial_agents_as_
+    next: q_B96_8
+- id: q_B96_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+    code: unspecified_escherichia_coli_e
+    next: t_B96_20
+  - text: Shiga toxin-producing Escherichia coli [E. coli] [STEC] O157 as the cause of diseases classified elsewhere
+    code: shiga_toxin_producing_escheric
+    next: t_B96_21
+  - text: Other specified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified elsewhere
+    code: other_specified_shiga_toxin_pr
+    next: t_B96_22
+  - text: Unspecified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified elsewhere
+    code: unspecified_shiga_toxin_produc
+    next: t_B96_23
+  - text: Other Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+    code: other_escherichia_coli_e_coli_
+    next: t_B96_29
+- id: q_B96_8
+  type: question
+  question: 'Select the specific type of other specified bacterial agents as the cause of diseases classified elsewhere:'
+  answers:
+  - text: Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere
+    code: helicobacter_pylori_h_pylori_a
+    next: t_B96_81
+  - text: Vibrio vulnificus as the cause of diseases classified elsewhere
+    code: vibrio_vulnificus_as_the_cause
+    next: t_B96_82
+  - text: Acinetobacter baumannii as the cause of diseases classified elsewhere
+    code: acinetobacter_baumannii_as_the
+    next: t_B96_83
+  - text: Other specified bacterial agents as the cause of diseases classified elsewhere
+    code: other_specified_bacterial_agen
+    next: t_B96_89
+- id: t_B96_0
+  type: terminal
+  code: B96.0
+  description: Mycoplasma pneumoniae [M. pneumoniae] as the cause of diseases classified elsewhere
+- id: t_B96_1
+  type: terminal
+  code: B96.1
+  description: Klebsiella pneumoniae [K. pneumoniae] as the cause of diseases classified elsewhere
+- id: t_B96_20
+  type: terminal
+  code: B96.20
+  description: Unspecified Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+- id: t_B96_21
+  type: terminal
+  code: B96.21
+  description: Shiga toxin-producing Escherichia coli [E. coli] [STEC] O157 as the cause of diseases classified elsewhere
+- id: t_B96_22
+  type: terminal
+  code: B96.22
+  description: Other specified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified
+    elsewhere
+- id: t_B96_23
+  type: terminal
+  code: B96.23
+  description: Unspecified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified elsewhere
+- id: t_B96_29
+  type: terminal
+  code: B96.29
+  description: Other Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+- id: t_B96_3
+  type: terminal
+  code: B96.3
+  description: Hemophilus influenzae [H. influenzae] as the cause of diseases classified elsewhere
+- id: t_B96_4
+  type: terminal
+  code: B96.4
+  description: Proteus (mirabilis) (morganii) as the cause of diseases classified elsewhere
+- id: t_B96_5
+  type: terminal
+  code: B96.5
+  description: Pseudomonas (aeruginosa) (mallei) (pseudomallei) as the cause of diseases classified elsewhere
+- id: t_B96_6
+  type: terminal
+  code: B96.6
+  description: Bacteroides fragilis [B. fragilis] as the cause of diseases classified elsewhere
+- id: t_B96_7
+  type: terminal
+  code: B96.7
+  description: Clostridium perfringens [C. perfringens] as the cause of diseases classified elsewhere
+- id: t_B96_81
+  type: terminal
+  code: B96.81
+  description: Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere
+- id: t_B96_82
+  type: terminal
+  code: B96.82
+  description: Vibrio vulnificus as the cause of diseases classified elsewhere
+- id: t_B96_83
+  type: terminal
+  code: B96.83
+  description: Acinetobacter baumannii as the cause of diseases classified elsewhere
+- id: t_B96_89
+  type: terminal
+  code: B96.89
+  description: Other specified bacterial agents as the cause of diseases classified elsewhere

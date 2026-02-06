@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N71
+  title: Inflammatory disease of uterus, except cervix
+  description: Guided coding for inflammatory disease of uterus, except cervix
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N71
+nodes:
+- id: q_N71
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute inflammatory disease of uterus
+    code: acute_inflammatory_disease_of_
+    next: t_N71_0
+  - text: Chronic inflammatory disease of uterus
+    code: chronic_inflammatory_disease_o
+    next: t_N71_1
+  - text: unspecified
+    code: unspecified
+    next: t_N71_9
+- id: t_N71_0
+  type: terminal
+  code: N71.0
+  description: Acute inflammatory disease of uterus
+- id: t_N71_1
+  type: terminal
+  code: N71.1
+  description: Chronic inflammatory disease of uterus
+- id: t_N71_9
+  type: terminal
+  code: N71.9
+  description: Inflammatory disease of uterus, unspecified

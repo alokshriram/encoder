@@ -1,0 +1,603 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H61
+  title: Other disorders of external ear
+  description: Guided coding for other disorders of external ear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H61
+nodes:
+- id: q_H61
+  type: question
+  question: 'Select the specific type of other disorders of external ear:'
+  answers:
+  - text: Chondritis and perichondritis of external ear
+    code: chondritis_and_perichondritis_
+    next: q_H61_0
+  - text: Noninfective disorders of pinna
+    code: noninfective_disorders_of_pinn
+    next: q_H61_1
+  - text: Impacted cerumen
+    code: impacted_cerumen
+    next: q_H61_2
+  - text: Acquired stenosis of external ear canal
+    code: acquired_stenosis_of_external_
+    next: q_H61_3
+  - text: specified disorders of external ear
+    code: specified_disorders_of_externa
+    next: q_H61_8
+  - text: Disorder of external ear, unspecified
+    code: disorder_of_external_ear_unspe
+    next: q_H61_9
+- id: q_H61_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear
+    code: right_external_ear
+    next: t_H61_001
+  - text: left external ear
+    code: left_external_ear
+    next: t_H61_002
+  - text: bilateral
+    code: bilateral
+    next: t_H61_003
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_009
+- id: q_H61_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear
+    code: right_external_ear
+    next: t_H61_011
+  - text: left external ear
+    code: left_external_ear
+    next: t_H61_012
+  - text: bilateral
+    code: bilateral
+    next: t_H61_013
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_019
+- id: q_H61_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear
+    code: right_external_ear
+    next: t_H61_021
+  - text: left external ear
+    code: left_external_ear
+    next: t_H61_022
+  - text: bilateral
+    code: bilateral
+    next: t_H61_023
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_029
+- id: q_H61_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear
+    code: right_external_ear
+    next: t_H61_031
+  - text: left external ear
+    code: left_external_ear
+    next: t_H61_032
+  - text: bilateral
+    code: bilateral
+    next: t_H61_033
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_039
+- id: q_H61_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified perichondritis of external ear
+    code: unspecified_perichondritis_of_
+    next: q_H61_00
+  - text: Acute perichondritis of external ear
+    code: acute_perichondritis_of_extern
+    next: q_H61_01
+  - text: Chronic perichondritis of external ear
+    code: chronic_perichondritis_of_exte
+    next: q_H61_02
+  - text: of external ear
+    code: of_external_ear
+    next: q_H61_03
+- id: q_H61_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H61_101
+  - text: left ear
+    code: left_ear
+    next: t_H61_102
+  - text: bilateral
+    code: bilateral
+    next: t_H61_103
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_109
+- id: q_H61_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H61_111
+  - text: left ear
+    code: left_ear
+    next: t_H61_112
+  - text: bilateral
+    code: bilateral
+    next: t_H61_113
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_119
+- id: q_H61_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H61_121
+  - text: left ear
+    code: left_ear
+    next: t_H61_122
+  - text: bilateral
+    code: bilateral
+    next: t_H61_123
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_129
+- id: q_H61_19
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Noninfective disorders of pinna, right ear
+    code: noninfective_disorders_of_pinn
+    next: t_H61_191
+  - text: Noninfective disorders of pinna, left ear
+    code: noninfective_disorders_of_pinn_2
+    next: t_H61_192
+  - text: Noninfective disorders of pinna, bilateral
+    code: noninfective_disorders_of_pinn_3
+    next: t_H61_193
+  - text: Noninfective disorders of pinna, unspecified ear
+    code: noninfective_disorders_of_pinn_4
+    next: t_H61_199
+- id: q_H61_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified noninfective disorders of pinna
+    code: unspecified_noninfective_disor
+    next: q_H61_10
+  - text: Acquired deformity of pinna
+    code: acquired_deformity_of_pinna
+    next: q_H61_11
+  - text: Hematoma of pinna
+    code: hematoma_of_pinna
+    next: q_H61_12
+  - text: Other noninfective disorders of pinna
+    code: other_noninfective_disorders_o
+    next: q_H61_19
+- id: q_H61_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_20
+  - text: right ear
+    code: right_ear
+    next: t_H61_21
+  - text: left ear
+    code: left_ear
+    next: t_H61_22
+  - text: bilateral
+    code: bilateral
+    next: t_H61_23
+- id: q_H61_30
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear canal, unspecified
+    code: right_external_ear_canal_unspe
+    next: t_H61_301
+  - text: left external ear canal, unspecified
+    code: left_external_ear_canal_unspec
+    next: t_H61_302
+  - text: bilateral
+    code: bilateral
+    next: t_H61_303
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_309
+- id: q_H61_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear canal secondary to trauma
+    code: right_external_ear_canal_secon
+    next: t_H61_311
+  - text: left external ear canal secondary to trauma
+    code: left_external_ear_canal_second
+    next: t_H61_312
+  - text: bilateral
+    code: bilateral
+    next: t_H61_313
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_319
+- id: q_H61_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear canal secondary to inflammation and infection
+    code: right_external_ear_canal_secon
+    next: t_H61_321
+  - text: left external ear canal secondary to inflammation and infection
+    code: left_external_ear_canal_second
+    next: t_H61_322
+  - text: bilateral
+    code: bilateral
+    next: t_H61_323
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_329
+- id: q_H61_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear canal
+    code: right_external_ear_canal
+    next: t_H61_391
+  - text: left external ear canal
+    code: left_external_ear_canal
+    next: t_H61_392
+  - text: bilateral
+    code: bilateral
+    next: t_H61_393
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_399
+- id: q_H61_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_H61_30
+  - text: secondary to trauma
+    code: secondary_to_trauma
+    next: q_H61_31
+  - text: secondary to inflammation and infection
+    code: secondary_to_inflammation_and_
+    next: q_H61_32
+  - text: Other acquired stenosis of external ear canal
+    code: other_acquired_stenosis_of_ext
+    next: q_H61_39
+- id: q_H61_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external canal
+    code: right_external_canal
+    next: t_H61_811
+  - text: left external canal
+    code: left_external_canal
+    next: t_H61_812
+  - text: bilateral
+    code: bilateral
+    next: t_H61_813
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_819
+- id: q_H61_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear
+    code: right_external_ear
+    next: t_H61_891
+  - text: left external ear
+    code: left_external_ear
+    next: t_H61_892
+  - text: bilateral
+    code: bilateral
+    next: t_H61_893
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_899
+- id: q_H61_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Exostosis of external canal
+    code: exostosis_of_external_canal
+    next: q_H61_81
+  - text: Other specified disorders of external ear
+    code: other_specified_disorders_of_e
+    next: q_H61_89
+- id: q_H61_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H61_90
+  - text: right external ear, unspecified
+    code: right_external_ear_unspecified
+    next: t_H61_91
+  - text: left external ear, unspecified
+    code: left_external_ear_unspecified
+    next: t_H61_92
+  - text: bilateral
+    code: bilateral
+    next: t_H61_93
+- id: t_H61_001
+  type: terminal
+  code: H61.001
+  description: Unspecified perichondritis of right external ear
+- id: t_H61_002
+  type: terminal
+  code: H61.002
+  description: Unspecified perichondritis of left external ear
+- id: t_H61_003
+  type: terminal
+  code: H61.003
+  description: Unspecified perichondritis of external ear, bilateral
+- id: t_H61_009
+  type: terminal
+  code: H61.009
+  description: Unspecified perichondritis of external ear, unspecified ear
+- id: t_H61_011
+  type: terminal
+  code: H61.011
+  description: Acute perichondritis of right external ear
+- id: t_H61_012
+  type: terminal
+  code: H61.012
+  description: Acute perichondritis of left external ear
+- id: t_H61_013
+  type: terminal
+  code: H61.013
+  description: Acute perichondritis of external ear, bilateral
+- id: t_H61_019
+  type: terminal
+  code: H61.019
+  description: Acute perichondritis of external ear, unspecified ear
+- id: t_H61_021
+  type: terminal
+  code: H61.021
+  description: Chronic perichondritis of right external ear
+- id: t_H61_022
+  type: terminal
+  code: H61.022
+  description: Chronic perichondritis of left external ear
+- id: t_H61_023
+  type: terminal
+  code: H61.023
+  description: Chronic perichondritis of external ear, bilateral
+- id: t_H61_029
+  type: terminal
+  code: H61.029
+  description: Chronic perichondritis of external ear, unspecified ear
+- id: t_H61_031
+  type: terminal
+  code: H61.031
+  description: Chondritis of right external ear
+- id: t_H61_032
+  type: terminal
+  code: H61.032
+  description: Chondritis of left external ear
+- id: t_H61_033
+  type: terminal
+  code: H61.033
+  description: Chondritis of external ear, bilateral
+- id: t_H61_039
+  type: terminal
+  code: H61.039
+  description: Chondritis of external ear, unspecified ear
+- id: t_H61_101
+  type: terminal
+  code: H61.101
+  description: Unspecified noninfective disorders of pinna, right ear
+- id: t_H61_102
+  type: terminal
+  code: H61.102
+  description: Unspecified noninfective disorders of pinna, left ear
+- id: t_H61_103
+  type: terminal
+  code: H61.103
+  description: Unspecified noninfective disorders of pinna, bilateral
+- id: t_H61_109
+  type: terminal
+  code: H61.109
+  description: Unspecified noninfective disorders of pinna, unspecified ear
+- id: t_H61_111
+  type: terminal
+  code: H61.111
+  description: Acquired deformity of pinna, right ear
+- id: t_H61_112
+  type: terminal
+  code: H61.112
+  description: Acquired deformity of pinna, left ear
+- id: t_H61_113
+  type: terminal
+  code: H61.113
+  description: Acquired deformity of pinna, bilateral
+- id: t_H61_119
+  type: terminal
+  code: H61.119
+  description: Acquired deformity of pinna, unspecified ear
+- id: t_H61_121
+  type: terminal
+  code: H61.121
+  description: Hematoma of pinna, right ear
+- id: t_H61_122
+  type: terminal
+  code: H61.122
+  description: Hematoma of pinna, left ear
+- id: t_H61_123
+  type: terminal
+  code: H61.123
+  description: Hematoma of pinna, bilateral
+- id: t_H61_129
+  type: terminal
+  code: H61.129
+  description: Hematoma of pinna, unspecified ear
+- id: t_H61_191
+  type: terminal
+  code: H61.191
+  description: Noninfective disorders of pinna, right ear
+- id: t_H61_192
+  type: terminal
+  code: H61.192
+  description: Noninfective disorders of pinna, left ear
+- id: t_H61_193
+  type: terminal
+  code: H61.193
+  description: Noninfective disorders of pinna, bilateral
+- id: t_H61_199
+  type: terminal
+  code: H61.199
+  description: Noninfective disorders of pinna, unspecified ear
+- id: t_H61_20
+  type: terminal
+  code: H61.20
+  description: Impacted cerumen, unspecified ear
+- id: t_H61_21
+  type: terminal
+  code: H61.21
+  description: Impacted cerumen, right ear
+- id: t_H61_22
+  type: terminal
+  code: H61.22
+  description: Impacted cerumen, left ear
+- id: t_H61_23
+  type: terminal
+  code: H61.23
+  description: Impacted cerumen, bilateral
+- id: t_H61_301
+  type: terminal
+  code: H61.301
+  description: Acquired stenosis of right external ear canal, unspecified
+- id: t_H61_302
+  type: terminal
+  code: H61.302
+  description: Acquired stenosis of left external ear canal, unspecified
+- id: t_H61_303
+  type: terminal
+  code: H61.303
+  description: Acquired stenosis of external ear canal, unspecified, bilateral
+- id: t_H61_309
+  type: terminal
+  code: H61.309
+  description: Acquired stenosis of external ear canal, unspecified, unspecified ear
+- id: t_H61_311
+  type: terminal
+  code: H61.311
+  description: Acquired stenosis of right external ear canal secondary to trauma
+- id: t_H61_312
+  type: terminal
+  code: H61.312
+  description: Acquired stenosis of left external ear canal secondary to trauma
+- id: t_H61_313
+  type: terminal
+  code: H61.313
+  description: Acquired stenosis of external ear canal secondary to trauma, bilateral
+- id: t_H61_319
+  type: terminal
+  code: H61.319
+  description: Acquired stenosis of external ear canal secondary to trauma, unspecified ear
+- id: t_H61_321
+  type: terminal
+  code: H61.321
+  description: Acquired stenosis of right external ear canal secondary to inflammation and infection
+- id: t_H61_322
+  type: terminal
+  code: H61.322
+  description: Acquired stenosis of left external ear canal secondary to inflammation and infection
+- id: t_H61_323
+  type: terminal
+  code: H61.323
+  description: Acquired stenosis of external ear canal secondary to inflammation and infection, bilateral
+- id: t_H61_329
+  type: terminal
+  code: H61.329
+  description: Acquired stenosis of external ear canal secondary to inflammation and infection, unspecified ear
+- id: t_H61_391
+  type: terminal
+  code: H61.391
+  description: Other acquired stenosis of right external ear canal
+- id: t_H61_392
+  type: terminal
+  code: H61.392
+  description: Other acquired stenosis of left external ear canal
+- id: t_H61_393
+  type: terminal
+  code: H61.393
+  description: Other acquired stenosis of external ear canal, bilateral
+- id: t_H61_399
+  type: terminal
+  code: H61.399
+  description: Other acquired stenosis of external ear canal, unspecified ear
+- id: t_H61_811
+  type: terminal
+  code: H61.811
+  description: Exostosis of right external canal
+- id: t_H61_812
+  type: terminal
+  code: H61.812
+  description: Exostosis of left external canal
+- id: t_H61_813
+  type: terminal
+  code: H61.813
+  description: Exostosis of external canal, bilateral
+- id: t_H61_819
+  type: terminal
+  code: H61.819
+  description: Exostosis of external canal, unspecified ear
+- id: t_H61_891
+  type: terminal
+  code: H61.891
+  description: Other specified disorders of right external ear
+- id: t_H61_892
+  type: terminal
+  code: H61.892
+  description: Other specified disorders of left external ear
+- id: t_H61_893
+  type: terminal
+  code: H61.893
+  description: Other specified disorders of external ear, bilateral
+- id: t_H61_899
+  type: terminal
+  code: H61.899
+  description: Other specified disorders of external ear, unspecified ear
+- id: t_H61_90
+  type: terminal
+  code: H61.90
+  description: Disorder of external ear, unspecified, unspecified ear
+- id: t_H61_91
+  type: terminal
+  code: H61.91
+  description: Disorder of right external ear, unspecified
+- id: t_H61_92
+  type: terminal
+  code: H61.92
+  description: Disorder of left external ear, unspecified
+- id: t_H61_93
+  type: terminal
+  code: H61.93
+  description: Disorder of external ear, unspecified, bilateral

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A07
+  title: Other protozoal intestinal diseases
+  description: Guided coding for other protozoal intestinal diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A07
+nodes:
+- id: q_A07
+  type: question
+  question: 'Select the specific type of other protozoal intestinal diseases:'
+  answers:
+  - text: Balantidiasis
+    code: balantidiasis
+    next: t_A07_0
+  - text: Giardiasis [lambliasis]
+    code: giardiasis_lambliasis
+    next: t_A07_1
+  - text: Cryptosporidiosis
+    code: cryptosporidiosis
+    next: t_A07_2
+  - text: Isosporiasis
+    code: isosporiasis
+    next: t_A07_3
+  - text: Cyclosporiasis
+    code: cyclosporiasis
+    next: t_A07_4
+  - text: specified protozoal intestinal diseases
+    code: specified_protozoal_intestinal
+    next: t_A07_8
+  - text: Protozoal intestinal disease, unspecified
+    code: protozoal_intestinal_disease_u
+    next: t_A07_9
+- id: t_A07_0
+  type: terminal
+  code: A07.0
+  description: Balantidiasis
+- id: t_A07_1
+  type: terminal
+  code: A07.1
+  description: Giardiasis [lambliasis]
+- id: t_A07_2
+  type: terminal
+  code: A07.2
+  description: Cryptosporidiosis
+- id: t_A07_3
+  type: terminal
+  code: A07.3
+  description: Isosporiasis
+- id: t_A07_4
+  type: terminal
+  code: A07.4
+  description: Cyclosporiasis
+- id: t_A07_8
+  type: terminal
+  code: A07.8
+  description: Other specified protozoal intestinal diseases
+- id: t_A07_9
+  type: terminal
+  code: A07.9
+  description: Protozoal intestinal disease, unspecified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L68
+  title: Hypertrichosis
+  description: Guided coding for hypertrichosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L68
+nodes:
+- id: q_L68
+  type: question
+  question: 'Select the specific type of hypertrichosis:'
+  answers:
+  - text: Hirsutism
+    code: hirsutism
+    next: t_L68_0
+  - text: Acquired hypertrichosis lanuginosa
+    code: acquired_hypertrichosis_lanugi
+    next: t_L68_1
+  - text: Localized hypertrichosis
+    code: localized_hypertrichosis
+    next: t_L68_2
+  - text: Polytrichia
+    code: polytrichia
+    next: t_L68_3
+  - text: Other hypertrichosis
+    code: other_hypertrichosis
+    next: t_L68_8
+  - text: unspecified
+    code: unspecified
+    next: t_L68_9
+- id: t_L68_0
+  type: terminal
+  code: L68.0
+  description: Hirsutism
+- id: t_L68_1
+  type: terminal
+  code: L68.1
+  description: Acquired hypertrichosis lanuginosa
+- id: t_L68_2
+  type: terminal
+  code: L68.2
+  description: Localized hypertrichosis
+- id: t_L68_3
+  type: terminal
+  code: L68.3
+  description: Polytrichia
+- id: t_L68_8
+  type: terminal
+  code: L68.8
+  description: Other hypertrichosis
+- id: t_L68_9
+  type: terminal
+  code: L68.9
+  description: Hypertrichosis, unspecified

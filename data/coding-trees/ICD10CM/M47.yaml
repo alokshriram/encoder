@@ -1,0 +1,386 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M47
+  title: Spondylosis
+  description: Guided coding for spondylosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M47
+nodes:
+- id: q_M47
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anterior spinal and vertebral artery compression syndromes
+    code: anterior_spinal_and_vertebral_
+    next: q_M47_0
+  - text: Other spondylosis with myelopathy
+    code: other_spondylosis_with_myelopa
+    next: q_M47_1
+  - text: Other spondylosis with radiculopathy
+    code: other_spondylosis_with_radicul
+    next: q_M47_2
+  - text: Other spondylosis
+    code: other_spondylosis
+    next: q_M47_8
+  - text: unspecified
+    code: unspecified
+    next: t_M47_9
+- id: q_M47_01
+  type: question
+  question: 'Select the specific type of anterior spinal artery compression syndromes:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_011
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_012
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M47_013
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M47_014
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M47_015
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M47_016
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_019
+- id: q_M47_02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_021
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_022
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_029
+- id: q_M47_0
+  type: question
+  question: 'Select the specific type of anterior spinal and vertebral artery compression syndromes:'
+  answers:
+  - text: artery compression syndromes
+    code: artery_compression_syndromes
+    next: q_M47_01
+  - text: Vertebral artery compression syndromes
+    code: vertebral_artery_compression_s
+    next: q_M47_02
+- id: q_M47_1
+  type: question
+  question: 'Select the specific type of other spondylosis with myelopathy:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_10
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_11
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_12
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M47_13
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M47_14
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M47_15
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M47_16
+- id: q_M47_2
+  type: question
+  question: 'Select the specific type of other spondylosis with radiculopathy:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_20
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_21
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_22
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M47_23
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M47_24
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M47_25
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M47_26
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M47_27
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M47_28
+- id: q_M47_81
+  type: question
+  question: 'Select the specific type of spondylosis without myelopathy or radiculopathy:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_811
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_812
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M47_813
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M47_814
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M47_815
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M47_816
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M47_817
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M47_818
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_819
+- id: q_M47_89
+  type: question
+  question: 'Select the specific type of other spondylosis:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M47_891
+  - text: cervical region
+    code: cervical_region
+    next: t_M47_892
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M47_893
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M47_894
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M47_895
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M47_896
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M47_897
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M47_898
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M47_899
+- id: q_M47_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Spondylosis without myelopathy or radiculopathy
+    code: spondylosis_without_myelopathy
+    next: q_M47_81
+  - text: Other spondylosis
+    code: other_spondylosis
+    next: q_M47_89
+- id: t_M47_011
+  type: terminal
+  code: M47.011
+  description: Anterior spinal artery compression syndromes, occipito-atlanto-axial region
+- id: t_M47_012
+  type: terminal
+  code: M47.012
+  description: Anterior spinal artery compression syndromes, cervical region
+- id: t_M47_013
+  type: terminal
+  code: M47.013
+  description: Anterior spinal artery compression syndromes, cervicothoracic region
+- id: t_M47_014
+  type: terminal
+  code: M47.014
+  description: Anterior spinal artery compression syndromes, thoracic region
+- id: t_M47_015
+  type: terminal
+  code: M47.015
+  description: Anterior spinal artery compression syndromes, thoracolumbar region
+- id: t_M47_016
+  type: terminal
+  code: M47.016
+  description: Anterior spinal artery compression syndromes, lumbar region
+- id: t_M47_019
+  type: terminal
+  code: M47.019
+  description: Anterior spinal artery compression syndromes, site unspecified
+- id: t_M47_021
+  type: terminal
+  code: M47.021
+  description: Vertebral artery compression syndromes, occipito-atlanto-axial region
+- id: t_M47_022
+  type: terminal
+  code: M47.022
+  description: Vertebral artery compression syndromes, cervical region
+- id: t_M47_029
+  type: terminal
+  code: M47.029
+  description: Vertebral artery compression syndromes, site unspecified
+- id: t_M47_10
+  type: terminal
+  code: M47.10
+  description: Other spondylosis with myelopathy, site unspecified
+- id: t_M47_11
+  type: terminal
+  code: M47.11
+  description: Other spondylosis with myelopathy, occipito-atlanto-axial region
+- id: t_M47_12
+  type: terminal
+  code: M47.12
+  description: Other spondylosis with myelopathy, cervical region
+- id: t_M47_13
+  type: terminal
+  code: M47.13
+  description: Other spondylosis with myelopathy, cervicothoracic region
+- id: t_M47_14
+  type: terminal
+  code: M47.14
+  description: Other spondylosis with myelopathy, thoracic region
+- id: t_M47_15
+  type: terminal
+  code: M47.15
+  description: Other spondylosis with myelopathy, thoracolumbar region
+- id: t_M47_16
+  type: terminal
+  code: M47.16
+  description: Other spondylosis with myelopathy, lumbar region
+- id: t_M47_20
+  type: terminal
+  code: M47.20
+  description: Other spondylosis with radiculopathy, site unspecified
+- id: t_M47_21
+  type: terminal
+  code: M47.21
+  description: Other spondylosis with radiculopathy, occipito-atlanto-axial region
+- id: t_M47_22
+  type: terminal
+  code: M47.22
+  description: Other spondylosis with radiculopathy, cervical region
+- id: t_M47_23
+  type: terminal
+  code: M47.23
+  description: Other spondylosis with radiculopathy, cervicothoracic region
+- id: t_M47_24
+  type: terminal
+  code: M47.24
+  description: Other spondylosis with radiculopathy, thoracic region
+- id: t_M47_25
+  type: terminal
+  code: M47.25
+  description: Other spondylosis with radiculopathy, thoracolumbar region
+- id: t_M47_26
+  type: terminal
+  code: M47.26
+  description: Other spondylosis with radiculopathy, lumbar region
+- id: t_M47_27
+  type: terminal
+  code: M47.27
+  description: Other spondylosis with radiculopathy, lumbosacral region
+- id: t_M47_28
+  type: terminal
+  code: M47.28
+  description: Other spondylosis with radiculopathy, sacral and sacrococcygeal region
+- id: t_M47_811
+  type: terminal
+  code: M47.811
+  description: Spondylosis without myelopathy or radiculopathy, occipito-atlanto-axial region
+- id: t_M47_812
+  type: terminal
+  code: M47.812
+  description: Spondylosis without myelopathy or radiculopathy, cervical region
+- id: t_M47_813
+  type: terminal
+  code: M47.813
+  description: Spondylosis without myelopathy or radiculopathy, cervicothoracic region
+- id: t_M47_814
+  type: terminal
+  code: M47.814
+  description: Spondylosis without myelopathy or radiculopathy, thoracic region
+- id: t_M47_815
+  type: terminal
+  code: M47.815
+  description: Spondylosis without myelopathy or radiculopathy, thoracolumbar region
+- id: t_M47_816
+  type: terminal
+  code: M47.816
+  description: Spondylosis without myelopathy or radiculopathy, lumbar region
+- id: t_M47_817
+  type: terminal
+  code: M47.817
+  description: Spondylosis without myelopathy or radiculopathy, lumbosacral region
+- id: t_M47_818
+  type: terminal
+  code: M47.818
+  description: Spondylosis without myelopathy or radiculopathy, sacral and sacrococcygeal region
+- id: t_M47_819
+  type: terminal
+  code: M47.819
+  description: Spondylosis without myelopathy or radiculopathy, site unspecified
+- id: t_M47_891
+  type: terminal
+  code: M47.891
+  description: Other spondylosis, occipito-atlanto-axial region
+- id: t_M47_892
+  type: terminal
+  code: M47.892
+  description: Other spondylosis, cervical region
+- id: t_M47_893
+  type: terminal
+  code: M47.893
+  description: Other spondylosis, cervicothoracic region
+- id: t_M47_894
+  type: terminal
+  code: M47.894
+  description: Other spondylosis, thoracic region
+- id: t_M47_895
+  type: terminal
+  code: M47.895
+  description: Other spondylosis, thoracolumbar region
+- id: t_M47_896
+  type: terminal
+  code: M47.896
+  description: Other spondylosis, lumbar region
+- id: t_M47_897
+  type: terminal
+  code: M47.897
+  description: Other spondylosis, lumbosacral region
+- id: t_M47_898
+  type: terminal
+  code: M47.898
+  description: Other spondylosis, sacral and sacrococcygeal region
+- id: t_M47_899
+  type: terminal
+  code: M47.899
+  description: Other spondylosis, site unspecified
+- id: t_M47_9
+  type: terminal
+  code: M47.9
+  description: Spondylosis, unspecified

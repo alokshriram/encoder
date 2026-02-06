@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P94
+  title: Disorders of muscle tone of newborn
+  description: Guided coding for disorders of muscle tone of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P94
+nodes:
+- id: q_P94
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Transient neonatal myasthenia gravis
+    code: transient_neonatal_myasthenia_
+    next: t_P94_0
+  - text: Congenital hypertonia
+    code: congenital_hypertonia
+    next: t_P94_1
+  - text: Congenital hypotonia
+    code: congenital_hypotonia
+    next: t_P94_2
+  - text: Other disorders of muscle tone of newborn
+    code: other_disorders_of_muscle_tone
+    next: t_P94_8
+  - text: Disorder of muscle tone of newborn, unspecified
+    code: disorder_of_muscle_tone_of_new
+    next: t_P94_9
+- id: t_P94_0
+  type: terminal
+  code: P94.0
+  description: Transient neonatal myasthenia gravis
+- id: t_P94_1
+  type: terminal
+  code: P94.1
+  description: Congenital hypertonia
+- id: t_P94_2
+  type: terminal
+  code: P94.2
+  description: Congenital hypotonia
+- id: t_P94_8
+  type: terminal
+  code: P94.8
+  description: Other disorders of muscle tone of newborn
+- id: t_P94_9
+  type: terminal
+  code: P94.9
+  description: Disorder of muscle tone of newborn, unspecified

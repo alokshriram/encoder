@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R43
+  title: Disturbances of smell and taste
+  description: Guided coding for disturbances of smell and taste
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R43
+nodes:
+- id: q_R43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anosmia
+    code: anosmia
+    next: t_R43_0
+  - text: Parosmia
+    code: parosmia
+    next: t_R43_1
+  - text: Parageusia
+    code: parageusia
+    next: t_R43_2
+  - text: Other disturbances of smell and taste
+    code: other_disturbances_of_smell_an
+    next: t_R43_8
+  - text: Unspecified disturbances of smell and taste
+    code: unspecified_disturbances_of_sm
+    next: t_R43_9
+- id: t_R43_0
+  type: terminal
+  code: R43.0
+  description: Anosmia
+- id: t_R43_1
+  type: terminal
+  code: R43.1
+  description: Parosmia
+- id: t_R43_2
+  type: terminal
+  code: R43.2
+  description: Parageusia
+- id: t_R43_8
+  type: terminal
+  code: R43.8
+  description: Other disturbances of smell and taste
+- id: t_R43_9
+  type: terminal
+  code: R43.9
+  description: Unspecified disturbances of smell and taste

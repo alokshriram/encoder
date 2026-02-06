@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O44
+  title: Placenta previa
+  description: Guided coding for placenta previa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O44
+nodes:
+- id: q_O44
+  type: question
+  question: Are complications present?
+  answers:
+  - text: Complete placenta previa NOS or without hemorrhage
+    code: complete_placenta_previa_nos_o
+    next: q_O44_0
+  - text: Complete placenta previa with hemorrhage
+    code: complete_placenta_previa_with_
+    next: q_O44_1
+  - text: Partial placenta previa without hemorrhage
+    code: partial_placenta_previa_withou
+    next: q_O44_2
+  - text: Partial placenta previa with hemorrhage
+    code: partial_placenta_previa_with_h
+    next: q_O44_3
+  - text: Low lying placenta NOS or without hemorrhage
+    code: low_lying_placenta_nos_or_with
+    next: q_O44_4
+  - text: Low lying placenta with hemorrhage
+    code: low_lying_placenta_with_hemorr
+    next: q_O44_5
+- id: q_O44_0
+  type: question
+  question: 'Select the specific type of complete placenta previa nos or without hemorrhage:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O44_00
+  - text: first trimester
+    code: first_trimester
+    next: t_O44_01
+  - text: second trimester
+    code: second_trimester
+    next: t_O44_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O44_03
+- id: q_O44_1
+  type: question
+  question: 'Select the specific type of complete placenta previa with hemorrhage:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O44_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O44_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O44_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O44_13
+- id: q_O44_2
+  type: question
+  question: Are complications present?
+  answers:
+  - text: NOS or without hemorrhage, unspecified trimester
+    code: nos_or_without_hemorrhage_unsp
+    next: t_O44_20
+  - text: NOS or without hemorrhage, first trimester
+    code: nos_or_without_hemorrhage_firs
+    next: t_O44_21
+  - text: NOS or without hemorrhage, second trimester
+    code: nos_or_without_hemorrhage_seco
+    next: t_O44_22
+  - text: NOS or without hemorrhage, third trimester
+    code: nos_or_without_hemorrhage_thir
+    next: t_O44_23
+- id: q_O44_3
+  type: question
+  question: 'Select the specific type of partial placenta previa with hemorrhage:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O44_30
+  - text: first trimester
+    code: first_trimester
+    next: t_O44_31
+  - text: second trimester
+    code: second_trimester
+    next: t_O44_32
+  - text: third trimester
+    code: third_trimester
+    next: t_O44_33
+- id: q_O44_4
+  type: question
+  question: 'Select the specific type of low lying placenta nos or without hemorrhage:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O44_40
+  - text: first trimester
+    code: first_trimester
+    next: t_O44_41
+  - text: second trimester
+    code: second_trimester
+    next: t_O44_42
+  - text: third trimester
+    code: third_trimester
+    next: t_O44_43
+- id: q_O44_5
+  type: question
+  question: 'Select the specific type of low lying placenta with hemorrhage:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O44_50
+  - text: first trimester
+    code: first_trimester
+    next: t_O44_51
+  - text: second trimester
+    code: second_trimester
+    next: t_O44_52
+  - text: third trimester
+    code: third_trimester
+    next: t_O44_53
+- id: t_O44_00
+  type: terminal
+  code: O44.00
+  description: Complete placenta previa NOS or without hemorrhage, unspecified trimester
+- id: t_O44_01
+  type: terminal
+  code: O44.01
+  description: Complete placenta previa NOS or without hemorrhage, first trimester
+- id: t_O44_02
+  type: terminal
+  code: O44.02
+  description: Complete placenta previa NOS or without hemorrhage, second trimester
+- id: t_O44_03
+  type: terminal
+  code: O44.03
+  description: Complete placenta previa NOS or without hemorrhage, third trimester
+- id: t_O44_10
+  type: terminal
+  code: O44.10
+  description: Complete placenta previa with hemorrhage, unspecified trimester
+- id: t_O44_11
+  type: terminal
+  code: O44.11
+  description: Complete placenta previa with hemorrhage, first trimester
+- id: t_O44_12
+  type: terminal
+  code: O44.12
+  description: Complete placenta previa with hemorrhage, second trimester
+- id: t_O44_13
+  type: terminal
+  code: O44.13
+  description: Complete placenta previa with hemorrhage, third trimester
+- id: t_O44_20
+  type: terminal
+  code: O44.20
+  description: Partial placenta previa NOS or without hemorrhage, unspecified trimester
+- id: t_O44_21
+  type: terminal
+  code: O44.21
+  description: Partial placenta previa NOS or without hemorrhage, first trimester
+- id: t_O44_22
+  type: terminal
+  code: O44.22
+  description: Partial placenta previa NOS or without hemorrhage, second trimester
+- id: t_O44_23
+  type: terminal
+  code: O44.23
+  description: Partial placenta previa NOS or without hemorrhage, third trimester
+- id: t_O44_30
+  type: terminal
+  code: O44.30
+  description: Partial placenta previa with hemorrhage, unspecified trimester
+- id: t_O44_31
+  type: terminal
+  code: O44.31
+  description: Partial placenta previa with hemorrhage, first trimester
+- id: t_O44_32
+  type: terminal
+  code: O44.32
+  description: Partial placenta previa with hemorrhage, second trimester
+- id: t_O44_33
+  type: terminal
+  code: O44.33
+  description: Partial placenta previa with hemorrhage, third trimester
+- id: t_O44_40
+  type: terminal
+  code: O44.40
+  description: Low lying placenta NOS or without hemorrhage, unspecified trimester
+- id: t_O44_41
+  type: terminal
+  code: O44.41
+  description: Low lying placenta NOS or without hemorrhage, first trimester
+- id: t_O44_42
+  type: terminal
+  code: O44.42
+  description: Low lying placenta NOS or without hemorrhage, second trimester
+- id: t_O44_43
+  type: terminal
+  code: O44.43
+  description: Low lying placenta NOS or without hemorrhage, third trimester
+- id: t_O44_50
+  type: terminal
+  code: O44.50
+  description: Low lying placenta with hemorrhage, unspecified trimester
+- id: t_O44_51
+  type: terminal
+  code: O44.51
+  description: Low lying placenta with hemorrhage, first trimester
+- id: t_O44_52
+  type: terminal
+  code: O44.52
+  description: Low lying placenta with hemorrhage, second trimester
+- id: t_O44_53
+  type: terminal
+  code: O44.53
+  description: Low lying placenta with hemorrhage, third trimester

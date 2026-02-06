@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A41
+  title: Other sepsis
+  description: Guided coding for other sepsis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A41
+nodes:
+- id: q_A41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sepsis due to Staphylococcus aureus
+    code: sepsis_due_to_staphylococcus_a
+    next: q_A41_0
+  - text: Sepsis due to other specified staphylococcus
+    code: sepsis_due_to_other_specified_
+    next: t_A41_1
+  - text: Sepsis due to unspecified staphylococcus
+    code: sepsis_due_to_unspecified_stap
+    next: t_A41_2
+  - text: Sepsis due to Hemophilus influenzae
+    code: sepsis_due_to_hemophilus_influ
+    next: t_A41_3
+  - text: Sepsis due to anaerobes
+    code: sepsis_due_to_anaerobes
+    next: t_A41_4
+  - text: Sepsis due to other Gram-negative organisms
+    code: sepsis_due_to_other_gram_negat
+    next: q_A41_5
+  - text: specified sepsis
+    code: specified_sepsis
+    next: q_A41_8
+  - text: Sepsis, unspecified organism
+    code: sepsis_unspecified_organism
+    next: t_A41_9
+- id: q_A41_0
+  type: question
+  question: 'Select the specific type of sepsis due to staphylococcus aureus:'
+  answers:
+  - text: Methicillin susceptible Staphylococcus aureus
+    code: methicillin_susceptible_staphy
+    next: t_A41_01
+  - text: Methicillin resistant Staphylococcus aureus
+    code: methicillin_resistant_staphylo
+    next: t_A41_02
+- id: q_A41_5
+  type: question
+  question: 'Select the specific type of sepsis due to other gram-negative organisms:'
+  answers:
+  - text: Gram-negative sepsis, unspecified
+    code: gram_negative_sepsis_unspecifi
+    next: t_A41_50
+  - text: Escherichia coli [E. coli]
+    code: escherichia_coli_e_coli
+    next: t_A41_51
+  - text: Pseudomonas
+    code: pseudomonas
+    next: t_A41_52
+  - text: Serratia
+    code: serratia
+    next: t_A41_53
+  - text: Acinetobacter baumannii
+    code: acinetobacter_baumannii
+    next: t_A41_54
+  - text: Other Gram-negative sepsis
+    code: other_gram_negative_sepsis
+    next: t_A41_59
+- id: q_A41_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sepsis due to Enterococcus
+    code: sepsis_due_to_enterococcus
+    next: t_A41_81
+  - text: Other specified sepsis
+    code: other_specified_sepsis
+    next: t_A41_89
+- id: t_A41_01
+  type: terminal
+  code: A41.01
+  description: Sepsis due to Methicillin susceptible Staphylococcus aureus
+- id: t_A41_02
+  type: terminal
+  code: A41.02
+  description: Sepsis due to Methicillin resistant Staphylococcus aureus
+- id: t_A41_1
+  type: terminal
+  code: A41.1
+  description: Sepsis due to other specified staphylococcus
+- id: t_A41_2
+  type: terminal
+  code: A41.2
+  description: Sepsis due to unspecified staphylococcus
+- id: t_A41_3
+  type: terminal
+  code: A41.3
+  description: Sepsis due to Hemophilus influenzae
+- id: t_A41_4
+  type: terminal
+  code: A41.4
+  description: Sepsis due to anaerobes
+- id: t_A41_50
+  type: terminal
+  code: A41.50
+  description: Gram-negative sepsis, unspecified
+- id: t_A41_51
+  type: terminal
+  code: A41.51
+  description: Sepsis due to Escherichia coli [E. coli]
+- id: t_A41_52
+  type: terminal
+  code: A41.52
+  description: Sepsis due to Pseudomonas
+- id: t_A41_53
+  type: terminal
+  code: A41.53
+  description: Sepsis due to Serratia
+- id: t_A41_54
+  type: terminal
+  code: A41.54
+  description: Sepsis due to Acinetobacter baumannii
+- id: t_A41_59
+  type: terminal
+  code: A41.59
+  description: Other Gram-negative sepsis
+- id: t_A41_81
+  type: terminal
+  code: A41.81
+  description: Sepsis due to Enterococcus
+- id: t_A41_89
+  type: terminal
+  code: A41.89
+  description: Other specified sepsis
+- id: t_A41_9
+  type: terminal
+  code: A41.9
+  description: Sepsis, unspecified organism

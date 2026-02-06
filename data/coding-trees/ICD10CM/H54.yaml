@@ -1,0 +1,477 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H54
+  title: Blindness and low vision
+  description: Guided coding for blindness and low vision
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H54
+nodes:
+- id: q_H54
+  type: question
+  question: 'Select the specific type of blindness and low vision:'
+  answers:
+  - text: Blindness, both eyes, different category levels
+    code: blindness_both_eyes_different_
+    next: q_H54_0X
+  - text: Blindness, one eye, low vision other eye
+    code: blindness_one_eye_low_vision_o
+    next: q_H54_1
+  - text: Low vision, both eyes, different category levels
+    code: low_vision_both_eyes_different
+    next: q_H54_2X
+  - text: Unqualified visual loss, both eyes
+    code: unqualified_visual_loss_both_e
+    next: t_H54_3
+  - text: Blindness, one eye
+    code: blindness_one_eye
+    next: q_H54_4
+  - text: Low vision, one eye
+    code: low_vision_one_eye
+    next: q_H54_5
+  - text: Unqualified visual loss, one eye
+    code: unqualified_visual_loss_one_ey
+    next: q_H54_6
+  - text: Unspecified visual loss
+    code: unspecified_visual_loss
+    next: t_H54_7
+  - text: Legal blindness, as defined in USA
+    code: legal_blindness_as_defined_in_
+    next: t_H54_8
+- id: q_H54_0X3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: eye category 3, blindness left eye category 3
+    code: eye_category_3_blindness_left_
+    next: t_H54_0X33
+  - text: eye category 3, blindness left eye category 4
+    code: eye_category_3_blindness_left__2
+    next: t_H54_0X34
+  - text: eye category 3, blindness left eye category 5
+    code: eye_category_3_blindness_left__3
+    next: t_H54_0X35
+- id: q_H54_0X4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: eye category 4, blindness left eye category 3
+    code: eye_category_4_blindness_left_
+    next: t_H54_0X43
+  - text: eye category 4, blindness left eye category 4
+    code: eye_category_4_blindness_left__2
+    next: t_H54_0X44
+  - text: eye category 4, blindness left eye category 5
+    code: eye_category_4_blindness_left__3
+    next: t_H54_0X45
+- id: q_H54_0X5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: eye category 5, blindness left eye category 3
+    code: eye_category_5_blindness_left_
+    next: t_H54_0X53
+  - text: eye category 5, blindness left eye category 4
+    code: eye_category_5_blindness_left__2
+    next: t_H54_0X54
+  - text: eye category 5, blindness left eye category 5
+    code: eye_category_5_blindness_left__3
+    next: t_H54_0X55
+- id: q_H54_0X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Blindness right eye, category 3
+    code: blindness_right_eye_category_3
+    next: q_H54_0X3
+  - text: Blindness right eye, category 4
+    code: blindness_right_eye_category_4
+    next: q_H54_0X4
+  - text: Blindness right eye, category 5
+    code: blindness_right_eye_category_5
+    next: q_H54_0X5
+- id: q_H54_113
+  type: question
+  question: 'Select the specific type of blindness right eye category 3, low vision left eye:'
+  answers:
+  - text: category 1
+    code: category_1
+    next: t_H54_1131
+  - text: category 2
+    code: category_2
+    next: t_H54_1132
+- id: q_H54_114
+  type: question
+  question: 'Select the specific type of blindness right eye category 4, low vision left eye:'
+  answers:
+  - text: category 1
+    code: category_1
+    next: t_H54_1141
+  - text: category 2
+    code: category_2
+    next: t_H54_1142
+- id: q_H54_115
+  type: question
+  question: 'Select the specific type of blindness right eye category 5, low vision left eye:'
+  answers:
+  - text: category 1
+    code: category_1
+    next: t_H54_1151
+  - text: category 2
+    code: category_2
+    next: t_H54_1152
+- id: q_H54_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Blindness right eye category 3, low vision left eye
+    code: blindness_right_eye_category_3
+    next: q_H54_113
+  - text: Blindness right eye category 4, low vision left eye
+    code: blindness_right_eye_category_4
+    next: q_H54_114
+  - text: Blindness right eye category 5, low vision left eye
+    code: blindness_right_eye_category_5
+    next: q_H54_115
+- id: q_H54_121
+  type: question
+  question: 'Select the specific type of low vision right eye category 1, blindness left eye:'
+  answers:
+  - text: category 3
+    code: category_3
+    next: t_H54_1213
+  - text: category 4
+    code: category_4
+    next: t_H54_1214
+  - text: category 5
+    code: category_5
+    next: t_H54_1215
+- id: q_H54_122
+  type: question
+  question: 'Select the specific type of low vision right eye category 2, blindness left eye:'
+  answers:
+  - text: category 3
+    code: category_3
+    next: t_H54_1223
+  - text: category 4
+    code: category_4
+    next: t_H54_1224
+  - text: category 5
+    code: category_5
+    next: t_H54_1225
+- id: q_H54_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Low vision right eye category 1, blindness left eye
+    code: low_vision_right_eye_category_
+    next: q_H54_121
+  - text: Low vision right eye category 2, blindness left eye
+    code: low_vision_right_eye_category__2
+    next: q_H54_122
+- id: q_H54_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eyes
+    code: unspecified_eyes
+    next: t_H54_10
+  - text: right eye, low vision left eye
+    code: right_eye_low_vision_left_eye
+    next: q_H54_11
+  - text: left eye, low vision right eye
+    code: left_eye_low_vision_right_eye
+    next: q_H54_12
+- id: q_H54_2X1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: vision right eye category 1, low vision left eye category 1
+    code: vision_right_eye_category_1_lo
+    next: t_H54_2X11
+  - text: vision right eye category 1, low vision left eye category 2
+    code: vision_right_eye_category_1_lo_2
+    next: t_H54_2X12
+- id: q_H54_2X2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: vision right eye category 2, low vision left eye category 1
+    code: vision_right_eye_category_2_lo
+    next: t_H54_2X21
+  - text: vision right eye category 2, low vision left eye category 2
+    code: vision_right_eye_category_2_lo_2
+    next: t_H54_2X22
+- id: q_H54_2X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye, category 1
+    code: right_eye_category_1
+    next: q_H54_2X1
+  - text: right eye, category 2
+    code: right_eye_category_2
+    next: q_H54_2X2
+- id: q_H54_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Blindness right eye category 3, normal vision left eye
+    code: blindness_right_eye_category_3
+    next: t_H54_413A
+  - text: Blindness right eye category 4, normal vision left eye
+    code: blindness_right_eye_category_4
+    next: t_H54_414A
+  - text: Blindness right eye category 5, normal vision left eye
+    code: blindness_right_eye_category_5
+    next: t_H54_415A
+- id: q_H54_42A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Blindness left eye category 3, normal vision right eye
+    code: blindness_left_eye_category_3_
+    next: t_H54_42A3
+  - text: Blindness left eye category 4, normal vision right eye
+    code: blindness_left_eye_category_4_
+    next: t_H54_42A4
+  - text: Blindness left eye category 5, normal vision right eye
+    code: blindness_left_eye_category_5_
+    next: t_H54_42A5
+- id: q_H54_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H54_40
+  - text: right eye, normal vision left eye
+    code: right_eye_normal_vision_left_e
+    next: q_H54_41
+  - text: left eye, category 3-5
+    code: left_eye_category_3_5
+    next: q_H54_42A
+- id: q_H54_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: vision right eye category 1, normal vision left eye
+    code: vision_right_eye_category_1_no
+    next: t_H54_511A
+  - text: vision right eye category 2, normal vision left eye
+    code: vision_right_eye_category_2_no
+    next: t_H54_512A
+- id: q_H54_52A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: vision left eye category 1, normal vision right eye
+    code: vision_left_eye_category_1_nor
+    next: t_H54_52A1
+  - text: vision left eye category 2, normal vision right eye
+    code: vision_left_eye_category_2_nor
+    next: t_H54_52A2
+- id: q_H54_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H54_50
+  - text: right eye, normal vision left eye
+    code: right_eye_normal_vision_left_e
+    next: q_H54_51
+  - text: left eye, category 1-2
+    code: left_eye_category_1_2
+    next: q_H54_52A
+- id: q_H54_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_H54_60
+  - text: right eye, normal vision left eye
+    code: right_eye_normal_vision_left_e
+    next: t_H54_61
+  - text: left eye, normal vision right eye
+    code: left_eye_normal_vision_right_e
+    next: t_H54_62
+- id: t_H54_0X33
+  type: terminal
+  code: H54.0X33
+  description: Blindness right eye category 3, blindness left eye category 3
+- id: t_H54_0X34
+  type: terminal
+  code: H54.0X34
+  description: Blindness right eye category 3, blindness left eye category 4
+- id: t_H54_0X35
+  type: terminal
+  code: H54.0X35
+  description: Blindness right eye category 3, blindness left eye category 5
+- id: t_H54_0X43
+  type: terminal
+  code: H54.0X43
+  description: Blindness right eye category 4, blindness left eye category 3
+- id: t_H54_0X44
+  type: terminal
+  code: H54.0X44
+  description: Blindness right eye category 4, blindness left eye category 4
+- id: t_H54_0X45
+  type: terminal
+  code: H54.0X45
+  description: Blindness right eye category 4, blindness left eye category 5
+- id: t_H54_0X53
+  type: terminal
+  code: H54.0X53
+  description: Blindness right eye category 5, blindness left eye category 3
+- id: t_H54_0X54
+  type: terminal
+  code: H54.0X54
+  description: Blindness right eye category 5, blindness left eye category 4
+- id: t_H54_0X55
+  type: terminal
+  code: H54.0X55
+  description: Blindness right eye category 5, blindness left eye category 5
+- id: t_H54_10
+  type: terminal
+  code: H54.10
+  description: Blindness, one eye, low vision other eye, unspecified eyes
+- id: t_H54_1131
+  type: terminal
+  code: H54.1131
+  description: Blindness right eye category 3, low vision left eye category 1
+- id: t_H54_1132
+  type: terminal
+  code: H54.1132
+  description: Blindness right eye category 3, low vision left eye category 2
+- id: t_H54_1141
+  type: terminal
+  code: H54.1141
+  description: Blindness right eye category 4, low vision left eye category 1
+- id: t_H54_1142
+  type: terminal
+  code: H54.1142
+  description: Blindness right eye category 4, low vision left eye category 2
+- id: t_H54_1151
+  type: terminal
+  code: H54.1151
+  description: Blindness right eye category 5, low vision left eye category 1
+- id: t_H54_1152
+  type: terminal
+  code: H54.1152
+  description: Blindness right eye category 5, low vision left eye category 2
+- id: t_H54_1213
+  type: terminal
+  code: H54.1213
+  description: Low vision right eye category 1, blindness left eye category 3
+- id: t_H54_1214
+  type: terminal
+  code: H54.1214
+  description: Low vision right eye category 1, blindness left eye category 4
+- id: t_H54_1215
+  type: terminal
+  code: H54.1215
+  description: Low vision right eye category 1, blindness left eye category 5
+- id: t_H54_1223
+  type: terminal
+  code: H54.1223
+  description: Low vision right eye category 2, blindness left eye category 3
+- id: t_H54_1224
+  type: terminal
+  code: H54.1224
+  description: Low vision right eye category 2, blindness left eye category 4
+- id: t_H54_1225
+  type: terminal
+  code: H54.1225
+  description: Low vision right eye category 2, blindness left eye category 5
+- id: t_H54_2X11
+  type: terminal
+  code: H54.2X11
+  description: Low vision right eye category 1, low vision left eye category 1
+- id: t_H54_2X12
+  type: terminal
+  code: H54.2X12
+  description: Low vision right eye category 1, low vision left eye category 2
+- id: t_H54_2X21
+  type: terminal
+  code: H54.2X21
+  description: Low vision right eye category 2, low vision left eye category 1
+- id: t_H54_2X22
+  type: terminal
+  code: H54.2X22
+  description: Low vision right eye category 2, low vision left eye category 2
+- id: t_H54_3
+  type: terminal
+  code: H54.3
+  description: Unqualified visual loss, both eyes
+- id: t_H54_40
+  type: terminal
+  code: H54.40
+  description: Blindness, one eye, unspecified eye
+- id: t_H54_413A
+  type: terminal
+  code: H54.413A
+  description: Blindness right eye category 3, normal vision left eye
+- id: t_H54_414A
+  type: terminal
+  code: H54.414A
+  description: Blindness right eye category 4, normal vision left eye
+- id: t_H54_415A
+  type: terminal
+  code: H54.415A
+  description: Blindness right eye category 5, normal vision left eye
+- id: t_H54_42A3
+  type: terminal
+  code: H54.42A3
+  description: Blindness left eye category 3, normal vision right eye
+- id: t_H54_42A4
+  type: terminal
+  code: H54.42A4
+  description: Blindness left eye category 4, normal vision right eye
+- id: t_H54_42A5
+  type: terminal
+  code: H54.42A5
+  description: Blindness left eye category 5, normal vision right eye
+- id: t_H54_50
+  type: terminal
+  code: H54.50
+  description: Low vision, one eye, unspecified eye
+- id: t_H54_511A
+  type: terminal
+  code: H54.511A
+  description: Low vision right eye category 1, normal vision left eye
+- id: t_H54_512A
+  type: terminal
+  code: H54.512A
+  description: Low vision right eye category 2, normal vision left eye
+- id: t_H54_52A1
+  type: terminal
+  code: H54.52A1
+  description: Low vision left eye category 1, normal vision right eye
+- id: t_H54_52A2
+  type: terminal
+  code: H54.52A2
+  description: Low vision left eye category 2, normal vision right eye
+- id: t_H54_60
+  type: terminal
+  code: H54.60
+  description: Unqualified visual loss, one eye, unspecified
+- id: t_H54_61
+  type: terminal
+  code: H54.61
+  description: Unqualified visual loss, right eye, normal vision left eye
+- id: t_H54_62
+  type: terminal
+  code: H54.62
+  description: Unqualified visual loss, left eye, normal vision right eye
+- id: t_H54_7
+  type: terminal
+  code: H54.7
+  description: Unspecified visual loss
+- id: t_H54_8
+  type: terminal
+  code: H54.8
+  description: Legal blindness, as defined in USA

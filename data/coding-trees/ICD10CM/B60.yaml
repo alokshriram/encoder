@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B60
+  title: Other protozoal diseases, not elsewhere classified
+  description: Guided coding for other protozoal diseases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B60
+nodes:
+- id: q_B60
+  type: question
+  question: 'Select the specific type of other protozoal diseases, not elsewhere classified:'
+  answers:
+  - text: Babesiosis
+    code: babesiosis
+    next: q_B60_0
+  - text: Acanthamebiasis
+    code: acanthamebiasis
+    next: q_B60_1
+  - text: Naegleriasis
+    code: naegleriasis
+    next: t_B60_2
+  - text: specified protozoal diseases
+    code: specified_protozoal_diseases
+    next: t_B60_8
+- id: q_B60_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B60_00
+  - text: due to Babesia microti
+    code: due_to_babesia_microti
+    next: t_B60_01
+  - text: due to Babesia duncani
+    code: due_to_babesia_duncani
+    next: t_B60_02
+  - text: due to Babesia divergens
+    code: due_to_babesia_divergens
+    next: t_B60_03
+  - text: Other babesiosis
+    code: other_babesiosis
+    next: t_B60_09
+- id: q_B60_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B60_10
+  - text: Meningoencephalitis due to Acanthamoeba (culbertsoni)
+    code: meningoencephalitis_due_to_aca
+    next: t_B60_11
+  - text: Conjunctivitis due to Acanthamoeba
+    code: conjunctivitis_due_to_acantham
+    next: t_B60_12
+  - text: Keratoconjunctivitis due to Acanthamoeba
+    code: keratoconjunctivitis_due_to_ac
+    next: t_B60_13
+  - text: Other acanthamebic disease
+    code: other_acanthamebic_disease
+    next: t_B60_19
+- id: t_B60_00
+  type: terminal
+  code: B60.00
+  description: Babesiosis, unspecified
+- id: t_B60_01
+  type: terminal
+  code: B60.01
+  description: Babesiosis due to Babesia microti
+- id: t_B60_02
+  type: terminal
+  code: B60.02
+  description: Babesiosis due to Babesia duncani
+- id: t_B60_03
+  type: terminal
+  code: B60.03
+  description: Babesiosis due to Babesia divergens
+- id: t_B60_09
+  type: terminal
+  code: B60.09
+  description: Other babesiosis
+- id: t_B60_10
+  type: terminal
+  code: B60.10
+  description: Acanthamebiasis, unspecified
+- id: t_B60_11
+  type: terminal
+  code: B60.11
+  description: Meningoencephalitis due to Acanthamoeba (culbertsoni)
+- id: t_B60_12
+  type: terminal
+  code: B60.12
+  description: Conjunctivitis due to Acanthamoeba
+- id: t_B60_13
+  type: terminal
+  code: B60.13
+  description: Keratoconjunctivitis due to Acanthamoeba
+- id: t_B60_19
+  type: terminal
+  code: B60.19
+  description: Other acanthamebic disease
+- id: t_B60_2
+  type: terminal
+  code: B60.2
+  description: Naegleriasis
+- id: t_B60_8
+  type: terminal
+  code: B60.8
+  description: Other specified protozoal diseases

@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E66
+  title: Overweight and obesity
+  description: Guided coding for overweight and obesity
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E66
+nodes:
+- id: q_E66
+  type: question
+  question: 'Select the specific type of overweight and obesity:'
+  answers:
+  - text: Obesity due to excess calories
+    code: obesity_due_to_excess_calories
+    next: q_E66_0
+  - text: Drug-induced obesity
+    code: drug_induced_obesity
+    next: t_E66_1
+  - text: Morbid (severe) obesity with alveolar hypoventilation
+    code: morbid_severe_obesity_with_alv
+    next: t_E66_2
+  - text: Overweight
+    code: overweight
+    next: t_E66_3
+  - text: Other obesity
+    code: other_obesity
+    next: q_E66_8
+  - text: Obesity, unspecified
+    code: obesity_unspecified
+    next: t_E66_9
+- id: q_E66_0
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Morbid (severe) obesity due to excess calories
+    code: morbid_severe_obesity_due_to_e
+    next: t_E66_01
+  - text: Other obesity due to excess calories
+    code: other_obesity_due_to_excess_ca
+    next: t_E66_09
+- id: q_E66_81
+  type: question
+  question: 'Select the specific type of obesity class:'
+  answers:
+  - text: Obesity, class 1
+    code: obesity_class_1
+    next: t_E66_811
+  - text: Obesity, class 2
+    code: obesity_class_2
+    next: t_E66_812
+  - text: Obesity, class 3
+    code: obesity_class_3
+    next: t_E66_813
+- id: q_E66_8
+  type: question
+  question: 'Select the specific type of other obesity:'
+  answers:
+  - text: Obesity class
+    code: obesity_class
+    next: q_E66_81
+  - text: not elsewhere classified
+    code: not_elsewhere_classified
+    next: t_E66_89
+- id: t_E66_01
+  type: terminal
+  code: E66.01
+  description: Morbid (severe) obesity due to excess calories
+- id: t_E66_09
+  type: terminal
+  code: E66.09
+  description: Other obesity due to excess calories
+- id: t_E66_1
+  type: terminal
+  code: E66.1
+  description: Drug-induced obesity
+- id: t_E66_2
+  type: terminal
+  code: E66.2
+  description: Morbid (severe) obesity with alveolar hypoventilation
+- id: t_E66_3
+  type: terminal
+  code: E66.3
+  description: Overweight
+- id: t_E66_811
+  type: terminal
+  code: E66.811
+  description: Obesity, class 1
+- id: t_E66_812
+  type: terminal
+  code: E66.812
+  description: Obesity, class 2
+- id: t_E66_813
+  type: terminal
+  code: E66.813
+  description: Obesity, class 3
+- id: t_E66_89
+  type: terminal
+  code: E66.89
+  description: Other obesity not elsewhere classified
+- id: t_E66_9
+  type: terminal
+  code: E66.9
+  description: Obesity, unspecified

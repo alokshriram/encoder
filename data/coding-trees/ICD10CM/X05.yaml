@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X05
+  title: Exposure to ignition or melting of nightwear
+  description: Guided coding for exposure to ignition or melting of nightwear
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X05
+nodes:
+- id: q_X05
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X05_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X05_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X05_XXXS
+- id: t_X05_XXXA
+  type: terminal
+  code: X05.XXXA
+  description: Exposure to ignition or melting of nightwear, initial encounter
+- id: t_X05_XXXD
+  type: terminal
+  code: X05.XXXD
+  description: Exposure to ignition or melting of nightwear, subsequent encounter
+- id: t_X05_XXXS
+  type: terminal
+  code: X05.XXXS
+  description: Exposure to ignition or melting of nightwear, sequela

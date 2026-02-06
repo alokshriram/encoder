@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A84
+  title: Tick-borne viral encephalitis
+  description: Guided coding for tick-borne viral encephalitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A84
+nodes:
+- id: q_A84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Far Eastern tick-borne encephalitis [Russian spring-summer encephalitis]
+    code: far_eastern_tick_borne_encepha
+    next: t_A84_0
+  - text: Central European tick-borne encephalitis
+    code: central_european_tick_borne_en
+    next: t_A84_1
+  - text: Other tick-borne viral encephalitis
+    code: other_tick_borne_viral_encepha
+    next: q_A84_8
+  - text: unspecified
+    code: unspecified
+    next: t_A84_9
+- id: q_A84_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Powassan virus disease
+    code: powassan_virus_disease
+    next: t_A84_81
+  - text: Other tick-borne viral encephalitis
+    code: other_tick_borne_viral_encepha
+    next: t_A84_89
+- id: t_A84_0
+  type: terminal
+  code: A84.0
+  description: Far Eastern tick-borne encephalitis [Russian spring-summer encephalitis]
+- id: t_A84_1
+  type: terminal
+  code: A84.1
+  description: Central European tick-borne encephalitis
+- id: t_A84_81
+  type: terminal
+  code: A84.81
+  description: Powassan virus disease
+- id: t_A84_89
+  type: terminal
+  code: A84.89
+  description: Other tick-borne viral encephalitis
+- id: t_A84_9
+  type: terminal
+  code: A84.9
+  description: Tick-borne viral encephalitis, unspecified

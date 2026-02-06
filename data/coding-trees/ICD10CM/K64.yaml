@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K64
+  title: Hemorrhoids and perianal venous thrombosis
+  description: Guided coding for hemorrhoids and perianal venous thrombosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K64
+nodes:
+- id: q_K64
+  type: question
+  question: 'Select the specific type of hemorrhoids and perianal venous thrombosis:'
+  answers:
+  - text: First degree hemorrhoids
+    code: first_degree_hemorrhoids
+    next: t_K64_0
+  - text: Second degree hemorrhoids
+    code: second_degree_hemorrhoids
+    next: t_K64_1
+  - text: Third degree hemorrhoids
+    code: third_degree_hemorrhoids
+    next: t_K64_2
+  - text: Fourth degree hemorrhoids
+    code: fourth_degree_hemorrhoids
+    next: t_K64_3
+  - text: Residual hemorrhoidal skin tags
+    code: residual_hemorrhoidal_skin_tag
+    next: t_K64_4
+  - text: Perianal venous thrombosis
+    code: perianal_venous_thrombosis
+    next: t_K64_5
+  - text: Other hemorrhoids
+    code: other_hemorrhoids
+    next: t_K64_8
+  - text: Unspecified hemorrhoids
+    code: unspecified_hemorrhoids
+    next: t_K64_9
+- id: t_K64_0
+  type: terminal
+  code: K64.0
+  description: First degree hemorrhoids
+- id: t_K64_1
+  type: terminal
+  code: K64.1
+  description: Second degree hemorrhoids
+- id: t_K64_2
+  type: terminal
+  code: K64.2
+  description: Third degree hemorrhoids
+- id: t_K64_3
+  type: terminal
+  code: K64.3
+  description: Fourth degree hemorrhoids
+- id: t_K64_4
+  type: terminal
+  code: K64.4
+  description: Residual hemorrhoidal skin tags
+- id: t_K64_5
+  type: terminal
+  code: K64.5
+  description: Perianal venous thrombosis
+- id: t_K64_8
+  type: terminal
+  code: K64.8
+  description: Other hemorrhoids
+- id: t_K64_9
+  type: terminal
+  code: K64.9
+  description: Unspecified hemorrhoids

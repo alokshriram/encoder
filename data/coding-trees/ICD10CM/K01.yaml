@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K01
+  title: Embedded and impacted teeth
+  description: Guided coding for embedded and impacted teeth
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K01
+nodes:
+- id: q_K01
+  type: question
+  question: 'Select the specific type of embedded and impacted teeth:'
+  answers:
+  - text: teeth
+    code: teeth
+    next: t_K01_0
+  - text: Impacted teeth
+    code: impacted_teeth
+    next: t_K01_1
+- id: t_K01_0
+  type: terminal
+  code: K01.0
+  description: Embedded teeth
+- id: t_K01_1
+  type: terminal
+  code: K01.1
+  description: Impacted teeth

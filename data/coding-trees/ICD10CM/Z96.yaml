@@ -1,0 +1,372 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z96
+  title: Presence of other functional implants
+  description: Guided coding for presence of other functional implants
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z96
+nodes:
+- id: q_Z96
+  type: question
+  question: 'Select the specific type of presence of other functional implants:'
+  answers:
+  - text: urogenital implants
+    code: urogenital_implants
+    next: t_Z96_0
+  - text: intraocular lens
+    code: intraocular_lens
+    next: t_Z96_1
+  - text: otological and audiological implants
+    code: otological_and_audiological_im
+    next: q_Z96_2
+  - text: artificial larynx
+    code: artificial_larynx
+    next: t_Z96_3
+  - text: endocrine implants
+    code: endocrine_implants
+    next: q_Z96_4
+  - text: tooth-root and mandibular implants
+    code: tooth_root_and_mandibular_impl
+    next: t_Z96_5
+  - text: orthopedic joint implants
+    code: orthopedic_joint_implants
+    next: q_Z96_6
+  - text: bone and tendon implants
+    code: bone_and_tendon_implants
+    next: t_Z96_7
+  - text: specified functional implants
+    code: specified_functional_implants
+    next: q_Z96_8
+  - text: functional implant, unspecified
+    code: functional_implant_unspecified
+    next: t_Z96_9
+- id: q_Z96_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: implant, unspecified
+    code: implant_unspecified
+    next: t_Z96_20
+  - text: Cochlear implant status
+    code: cochlear_implant_status
+    next: t_Z96_21
+  - text: Myringotomy tube(s) status
+    code: myringotomy_tube_s_status
+    next: t_Z96_22
+  - text: other otological and audiological implants
+    code: other_otological_and_audiologi
+    next: t_Z96_29
+- id: q_Z96_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: insulin pump (external) (internal)
+    code: insulin_pump_external_internal
+    next: t_Z96_41
+  - text: other endocrine implants
+    code: other_endocrine_implants
+    next: t_Z96_49
+- id: q_Z96_61
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial shoulder joint
+    code: right_artificial_shoulder_join
+    next: t_Z96_611
+  - text: left artificial shoulder joint
+    code: left_artificial_shoulder_joint
+    next: t_Z96_612
+  - text: unspecified artificial shoulder joint
+    code: unspecified_artificial_shoulde
+    next: t_Z96_619
+- id: q_Z96_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial elbow joint
+    code: right_artificial_elbow_joint
+    next: t_Z96_621
+  - text: left artificial elbow joint
+    code: left_artificial_elbow_joint
+    next: t_Z96_622
+  - text: unspecified artificial elbow joint
+    code: unspecified_artificial_elbow_j
+    next: t_Z96_629
+- id: q_Z96_63
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial wrist joint
+    code: right_artificial_wrist_joint
+    next: t_Z96_631
+  - text: left artificial wrist joint
+    code: left_artificial_wrist_joint
+    next: t_Z96_632
+  - text: unspecified artificial wrist joint
+    code: unspecified_artificial_wrist_j
+    next: t_Z96_639
+- id: q_Z96_64
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial hip joint
+    code: right_artificial_hip_joint
+    next: t_Z96_641
+  - text: left artificial hip joint
+    code: left_artificial_hip_joint
+    next: t_Z96_642
+  - text: bilateral
+    code: bilateral
+    next: t_Z96_643
+  - text: unspecified artificial hip joint
+    code: unspecified_artificial_hip_joi
+    next: t_Z96_649
+- id: q_Z96_65
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial knee joint
+    code: right_artificial_knee_joint
+    next: t_Z96_651
+  - text: left artificial knee joint
+    code: left_artificial_knee_joint
+    next: t_Z96_652
+  - text: bilateral
+    code: bilateral
+    next: t_Z96_653
+  - text: unspecified artificial knee joint
+    code: unspecified_artificial_knee_jo
+    next: t_Z96_659
+- id: q_Z96_66
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial ankle joint
+    code: right_artificial_ankle_joint
+    next: t_Z96_661
+  - text: left artificial ankle joint
+    code: left_artificial_ankle_joint
+    next: t_Z96_662
+  - text: unspecified artificial ankle joint
+    code: unspecified_artificial_ankle_j
+    next: t_Z96_669
+- id: q_Z96_69
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Finger-joint replacement of right hand
+    code: finger_joint_replacement_of_ri
+    next: t_Z96_691
+  - text: Finger-joint replacement of left hand
+    code: finger_joint_replacement_of_le
+    next: t_Z96_692
+  - text: Finger-joint replacement, bilateral
+    code: finger_joint_replacement_bilat
+    next: t_Z96_693
+  - text: Presence of other orthopedic joint implants
+    code: presence_of_other_orthopedic_j
+    next: t_Z96_698
+- id: q_Z96_6
+  type: question
+  question: 'Select the specific type of presence of orthopedic joint implants:'
+  answers:
+  - text: unspecified orthopedic joint implant
+    code: unspecified_orthopedic_joint_i
+    next: t_Z96_60
+  - text: artificial shoulder joint
+    code: artificial_shoulder_joint
+    next: q_Z96_61
+  - text: artificial elbow joint
+    code: artificial_elbow_joint
+    next: q_Z96_62
+  - text: artificial wrist joint
+    code: artificial_wrist_joint
+    next: q_Z96_63
+  - text: artificial hip joint
+    code: artificial_hip_joint
+    next: q_Z96_64
+  - text: artificial knee joint
+    code: artificial_knee_joint
+    next: q_Z96_65
+  - text: artificial ankle joint
+    code: artificial_ankle_joint
+    next: q_Z96_66
+  - text: other orthopedic joint implants
+    code: other_orthopedic_joint_implant
+    next: q_Z96_69
+- id: q_Z96_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: artificial skin
+    code: artificial_skin
+    next: t_Z96_81
+  - text: neurostimulator
+    code: neurostimulator
+    next: t_Z96_82
+  - text: Presence of other specified functional implants
+    code: presence_of_other_specified_fu
+    next: t_Z96_89
+- id: t_Z96_0
+  type: terminal
+  code: Z96.0
+  description: Presence of urogenital implants
+- id: t_Z96_1
+  type: terminal
+  code: Z96.1
+  description: Presence of intraocular lens
+- id: t_Z96_20
+  type: terminal
+  code: Z96.20
+  description: Presence of otological and audiological implant, unspecified
+- id: t_Z96_21
+  type: terminal
+  code: Z96.21
+  description: Cochlear implant status
+- id: t_Z96_22
+  type: terminal
+  code: Z96.22
+  description: Myringotomy tube(s) status
+- id: t_Z96_29
+  type: terminal
+  code: Z96.29
+  description: Presence of other otological and audiological implants
+- id: t_Z96_3
+  type: terminal
+  code: Z96.3
+  description: Presence of artificial larynx
+- id: t_Z96_41
+  type: terminal
+  code: Z96.41
+  description: Presence of insulin pump (external) (internal)
+- id: t_Z96_49
+  type: terminal
+  code: Z96.49
+  description: Presence of other endocrine implants
+- id: t_Z96_5
+  type: terminal
+  code: Z96.5
+  description: Presence of tooth-root and mandibular implants
+- id: t_Z96_60
+  type: terminal
+  code: Z96.60
+  description: Presence of unspecified orthopedic joint implant
+- id: t_Z96_611
+  type: terminal
+  code: Z96.611
+  description: Presence of right artificial shoulder joint
+- id: t_Z96_612
+  type: terminal
+  code: Z96.612
+  description: Presence of left artificial shoulder joint
+- id: t_Z96_619
+  type: terminal
+  code: Z96.619
+  description: Presence of unspecified artificial shoulder joint
+- id: t_Z96_621
+  type: terminal
+  code: Z96.621
+  description: Presence of right artificial elbow joint
+- id: t_Z96_622
+  type: terminal
+  code: Z96.622
+  description: Presence of left artificial elbow joint
+- id: t_Z96_629
+  type: terminal
+  code: Z96.629
+  description: Presence of unspecified artificial elbow joint
+- id: t_Z96_631
+  type: terminal
+  code: Z96.631
+  description: Presence of right artificial wrist joint
+- id: t_Z96_632
+  type: terminal
+  code: Z96.632
+  description: Presence of left artificial wrist joint
+- id: t_Z96_639
+  type: terminal
+  code: Z96.639
+  description: Presence of unspecified artificial wrist joint
+- id: t_Z96_641
+  type: terminal
+  code: Z96.641
+  description: Presence of right artificial hip joint
+- id: t_Z96_642
+  type: terminal
+  code: Z96.642
+  description: Presence of left artificial hip joint
+- id: t_Z96_643
+  type: terminal
+  code: Z96.643
+  description: Presence of artificial hip joint, bilateral
+- id: t_Z96_649
+  type: terminal
+  code: Z96.649
+  description: Presence of unspecified artificial hip joint
+- id: t_Z96_651
+  type: terminal
+  code: Z96.651
+  description: Presence of right artificial knee joint
+- id: t_Z96_652
+  type: terminal
+  code: Z96.652
+  description: Presence of left artificial knee joint
+- id: t_Z96_653
+  type: terminal
+  code: Z96.653
+  description: Presence of artificial knee joint, bilateral
+- id: t_Z96_659
+  type: terminal
+  code: Z96.659
+  description: Presence of unspecified artificial knee joint
+- id: t_Z96_661
+  type: terminal
+  code: Z96.661
+  description: Presence of right artificial ankle joint
+- id: t_Z96_662
+  type: terminal
+  code: Z96.662
+  description: Presence of left artificial ankle joint
+- id: t_Z96_669
+  type: terminal
+  code: Z96.669
+  description: Presence of unspecified artificial ankle joint
+- id: t_Z96_691
+  type: terminal
+  code: Z96.691
+  description: Finger-joint replacement of right hand
+- id: t_Z96_692
+  type: terminal
+  code: Z96.692
+  description: Finger-joint replacement of left hand
+- id: t_Z96_693
+  type: terminal
+  code: Z96.693
+  description: Finger-joint replacement, bilateral
+- id: t_Z96_698
+  type: terminal
+  code: Z96.698
+  description: Presence of other orthopedic joint implants
+- id: t_Z96_7
+  type: terminal
+  code: Z96.7
+  description: Presence of other bone and tendon implants
+- id: t_Z96_81
+  type: terminal
+  code: Z96.81
+  description: Presence of artificial skin
+- id: t_Z96_82
+  type: terminal
+  code: Z96.82
+  description: Presence of neurostimulator
+- id: t_Z96_89
+  type: terminal
+  code: Z96.89
+  description: Presence of other specified functional implants
+- id: t_Z96_9
+  type: terminal
+  code: Z96.9
+  description: Presence of functional implant, unspecified

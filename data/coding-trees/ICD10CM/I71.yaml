@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I71
+  title: Aortic aneurysm and dissection
+  description: Guided coding for aortic aneurysm and dissection
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I71
+nodes:
+- id: q_I71
+  type: question
+  question: 'Select the specific type of aortic aneurysm and dissection:'
+  answers:
+  - text: Dissection of aorta
+    code: dissection_of_aorta
+    next: q_I71_0
+  - text: Thoracic aortic aneurysm, ruptured
+    code: thoracic_aortic_aneurysm_ruptu
+    next: q_I71_1
+  - text: Thoracic aortic aneurysm, without rupture
+    code: thoracic_aortic_aneurysm_witho
+    next: q_I71_2
+  - text: Abdominal aortic aneurysm, ruptured
+    code: abdominal_aortic_aneurysm_rupt
+    next: q_I71_3
+  - text: Abdominal aortic aneurysm, without rupture
+    code: abdominal_aortic_aneurysm_with
+    next: q_I71_4
+  - text: Thoracoabdominal aortic aneurysm, ruptured
+    code: thoracoabdominal_aortic_aneury
+    next: q_I71_5
+  - text: Thoracoabdominal aortic aneurysm, without rupture
+    code: thoracoabdominal_aortic_aneury_2
+    next: q_I71_6
+  - text: of unspecified site, ruptured
+    code: of_unspecified_site_ruptured
+    next: t_I71_8
+  - text: of unspecified site, without rupture
+    code: of_unspecified_site_without_ru
+    next: t_I71_9
+- id: q_I71_01
+  type: question
+  question: 'Select the specific type of dissection of thoracic aorta:'
+  answers:
+  - text: ascending aorta
+    code: ascending_aorta
+    next: t_I71_010
+  - text: aortic arch
+    code: aortic_arch
+    next: t_I71_011
+  - text: descending thoracic aorta
+    code: descending_thoracic_aorta
+    next: t_I71_012
+  - text: unspecified
+    code: unspecified
+    next: t_I71_019
+- id: q_I71_0
+  type: question
+  question: 'Select the specific type of dissection of aorta:'
+  answers:
+  - text: unspecified site of aorta
+    code: unspecified_site_of_aorta
+    next: t_I71_00
+  - text: thoracic aorta
+    code: thoracic_aorta
+    next: q_I71_01
+  - text: abdominal aorta
+    code: abdominal_aorta
+    next: t_I71_02
+  - text: thoracoabdominal aorta
+    code: thoracoabdominal_aorta
+    next: t_I71_03
+- id: q_I71_1
+  type: question
+  question: 'Select the specific type of thoracic aortic aneurysm, ruptured:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_10
+  - text: Aneurysm of the ascending aorta, ruptured
+    code: aneurysm_of_the_ascending_aort
+    next: t_I71_11
+  - text: Aneurysm of the aortic arch, ruptured
+    code: aneurysm_of_the_aortic_arch_ru
+    next: t_I71_12
+  - text: Aneurysm of the descending thoracic aorta, ruptured
+    code: aneurysm_of_the_descending_tho
+    next: t_I71_13
+- id: q_I71_2
+  type: question
+  question: 'Select the specific type of thoracic aortic aneurysm, without rupture:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_20
+  - text: Aneurysm of the ascending aorta, without rupture
+    code: aneurysm_of_the_ascending_aort
+    next: t_I71_21
+  - text: Aneurysm of the aortic arch, without rupture
+    code: aneurysm_of_the_aortic_arch_wi
+    next: t_I71_22
+  - text: Aneurysm of the descending thoracic aorta, without rupture
+    code: aneurysm_of_the_descending_tho
+    next: t_I71_23
+- id: q_I71_3
+  type: question
+  question: 'Select the specific type of abdominal aortic aneurysm, ruptured:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_30
+  - text: Pararenal abdominal aortic aneurysm, ruptured
+    code: pararenal_abdominal_aortic_ane
+    next: t_I71_31
+  - text: Juxtarenal abdominal aortic aneurysm, ruptured
+    code: juxtarenal_abdominal_aortic_an
+    next: t_I71_32
+  - text: Infrarenal abdominal aortic aneurysm, ruptured
+    code: infrarenal_abdominal_aortic_an
+    next: t_I71_33
+- id: q_I71_4
+  type: question
+  question: 'Select the specific type of abdominal aortic aneurysm, without rupture:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_40
+  - text: Pararenal abdominal aortic aneurysm, without rupture
+    code: pararenal_abdominal_aortic_ane
+    next: t_I71_41
+  - text: Juxtarenal abdominal aortic aneurysm, without rupture
+    code: juxtarenal_abdominal_aortic_an
+    next: t_I71_42
+  - text: Infrarenal abdominal aortic aneurysm, without rupture
+    code: infrarenal_abdominal_aortic_an
+    next: t_I71_43
+- id: q_I71_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_50
+  - text: Supraceliac aneurysm of the thoracoabdominal aorta, ruptured
+    code: supraceliac_aneurysm_of_the_th
+    next: t_I71_51
+  - text: Paravisceral aneurysm of the thoracoabdominal aorta, ruptured
+    code: paravisceral_aneurysm_of_the_t
+    next: t_I71_52
+- id: q_I71_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I71_60
+  - text: Supraceliac aneurysm of the thoracoabdominal aorta, without rupture
+    code: supraceliac_aneurysm_of_the_th
+    next: t_I71_61
+  - text: Paravisceral aneurysm of the thoracoabdominal aorta, without rupture
+    code: paravisceral_aneurysm_of_the_t
+    next: t_I71_62
+- id: t_I71_00
+  type: terminal
+  code: I71.00
+  description: Dissection of unspecified site of aorta
+- id: t_I71_010
+  type: terminal
+  code: I71.010
+  description: Dissection of ascending aorta
+- id: t_I71_011
+  type: terminal
+  code: I71.011
+  description: Dissection of aortic arch
+- id: t_I71_012
+  type: terminal
+  code: I71.012
+  description: Dissection of descending thoracic aorta
+- id: t_I71_019
+  type: terminal
+  code: I71.019
+  description: Dissection of thoracic aorta, unspecified
+- id: t_I71_02
+  type: terminal
+  code: I71.02
+  description: Dissection of abdominal aorta
+- id: t_I71_03
+  type: terminal
+  code: I71.03
+  description: Dissection of thoracoabdominal aorta
+- id: t_I71_10
+  type: terminal
+  code: I71.10
+  description: Thoracic aortic aneurysm, ruptured, unspecified
+- id: t_I71_11
+  type: terminal
+  code: I71.11
+  description: Aneurysm of the ascending aorta, ruptured
+- id: t_I71_12
+  type: terminal
+  code: I71.12
+  description: Aneurysm of the aortic arch, ruptured
+- id: t_I71_13
+  type: terminal
+  code: I71.13
+  description: Aneurysm of the descending thoracic aorta, ruptured
+- id: t_I71_20
+  type: terminal
+  code: I71.20
+  description: Thoracic aortic aneurysm, without rupture, unspecified
+- id: t_I71_21
+  type: terminal
+  code: I71.21
+  description: Aneurysm of the ascending aorta, without rupture
+- id: t_I71_22
+  type: terminal
+  code: I71.22
+  description: Aneurysm of the aortic arch, without rupture
+- id: t_I71_23
+  type: terminal
+  code: I71.23
+  description: Aneurysm of the descending thoracic aorta, without rupture
+- id: t_I71_30
+  type: terminal
+  code: I71.30
+  description: Abdominal aortic aneurysm, ruptured, unspecified
+- id: t_I71_31
+  type: terminal
+  code: I71.31
+  description: Pararenal abdominal aortic aneurysm, ruptured
+- id: t_I71_32
+  type: terminal
+  code: I71.32
+  description: Juxtarenal abdominal aortic aneurysm, ruptured
+- id: t_I71_33
+  type: terminal
+  code: I71.33
+  description: Infrarenal abdominal aortic aneurysm, ruptured
+- id: t_I71_40
+  type: terminal
+  code: I71.40
+  description: Abdominal aortic aneurysm, without rupture, unspecified
+- id: t_I71_41
+  type: terminal
+  code: I71.41
+  description: Pararenal abdominal aortic aneurysm, without rupture
+- id: t_I71_42
+  type: terminal
+  code: I71.42
+  description: Juxtarenal abdominal aortic aneurysm, without rupture
+- id: t_I71_43
+  type: terminal
+  code: I71.43
+  description: Infrarenal abdominal aortic aneurysm, without rupture
+- id: t_I71_50
+  type: terminal
+  code: I71.50
+  description: Thoracoabdominal aortic aneurysm, ruptured, unspecified
+- id: t_I71_51
+  type: terminal
+  code: I71.51
+  description: Supraceliac aneurysm of the thoracoabdominal aorta, ruptured
+- id: t_I71_52
+  type: terminal
+  code: I71.52
+  description: Paravisceral aneurysm of the thoracoabdominal aorta, ruptured
+- id: t_I71_60
+  type: terminal
+  code: I71.60
+  description: Thoracoabdominal aortic aneurysm, without rupture, unspecified
+- id: t_I71_61
+  type: terminal
+  code: I71.61
+  description: Supraceliac aneurysm of the thoracoabdominal aorta, without rupture
+- id: t_I71_62
+  type: terminal
+  code: I71.62
+  description: Paravisceral aneurysm of the thoracoabdominal aorta, without rupture
+- id: t_I71_8
+  type: terminal
+  code: I71.8
+  description: Aortic aneurysm of unspecified site, ruptured
+- id: t_I71_9
+  type: terminal
+  code: I71.9
+  description: Aortic aneurysm of unspecified site, without rupture

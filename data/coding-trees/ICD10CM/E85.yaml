@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E85
+  title: Amyloidosis
+  description: Guided coding for amyloidosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E85
+nodes:
+- id: q_E85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Non-neuropathic heredofamilial amyloidosis
+    code: non_neuropathic_heredofamilial
+    next: t_E85_0
+  - text: Neuropathic heredofamilial amyloidosis
+    code: neuropathic_heredofamilial_amy
+    next: t_E85_1
+  - text: Heredofamilial amyloidosis, unspecified
+    code: heredofamilial_amyloidosis_uns
+    next: t_E85_2
+  - text: Secondary systemic amyloidosis
+    code: secondary_systemic_amyloidosis
+    next: t_E85_3
+  - text: Organ-limited amyloidosis
+    code: organ_limited_amyloidosis
+    next: t_E85_4
+  - text: Other amyloidosis
+    code: other_amyloidosis
+    next: q_E85_8
+  - text: unspecified
+    code: unspecified
+    next: t_E85_9
+- id: q_E85_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Light chain (AL) amyloidosis
+    code: light_chain_al_amyloidosis
+    next: t_E85_81
+  - text: Wild-type transthyretin-related (ATTR) amyloidosis
+    code: wild_type_transthyretin_relate
+    next: t_E85_82
+  - text: Other amyloidosis
+    code: other_amyloidosis
+    next: t_E85_89
+- id: t_E85_0
+  type: terminal
+  code: E85.0
+  description: Non-neuropathic heredofamilial amyloidosis
+- id: t_E85_1
+  type: terminal
+  code: E85.1
+  description: Neuropathic heredofamilial amyloidosis
+- id: t_E85_2
+  type: terminal
+  code: E85.2
+  description: Heredofamilial amyloidosis, unspecified
+- id: t_E85_3
+  type: terminal
+  code: E85.3
+  description: Secondary systemic amyloidosis
+- id: t_E85_4
+  type: terminal
+  code: E85.4
+  description: Organ-limited amyloidosis
+- id: t_E85_81
+  type: terminal
+  code: E85.81
+  description: Light chain (AL) amyloidosis
+- id: t_E85_82
+  type: terminal
+  code: E85.82
+  description: Wild-type transthyretin-related (ATTR) amyloidosis
+- id: t_E85_89
+  type: terminal
+  code: E85.89
+  description: Other amyloidosis
+- id: t_E85_9
+  type: terminal
+  code: E85.9
+  description: Amyloidosis, unspecified

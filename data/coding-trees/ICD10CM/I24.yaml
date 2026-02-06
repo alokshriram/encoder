@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I24
+  title: Other acute ischemic heart diseases
+  description: Guided coding for other acute ischemic heart diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I24
+nodes:
+- id: q_I24
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute coronary thrombosis not resulting in myocardial infarction
+    code: acute_coronary_thrombosis_not_
+    next: t_I24_0
+  - text: Dressler's syndrome
+    code: dressler_s_syndrome
+    next: t_I24_1
+  - text: forms of acute ischemic heart disease
+    code: forms_of_acute_ischemic_heart_
+    next: q_I24_8
+  - text: Acute ischemic heart disease, unspecified
+    code: acute_ischemic_heart_disease_u
+    next: t_I24_9
+- id: q_I24_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute coronary microvascular dysfunction
+    code: acute_coronary_microvascular_d
+    next: t_I24_81
+  - text: Other forms of acute ischemic heart disease
+    code: other_forms_of_acute_ischemic_
+    next: t_I24_89
+- id: t_I24_0
+  type: terminal
+  code: I24.0
+  description: Acute coronary thrombosis not resulting in myocardial infarction
+- id: t_I24_1
+  type: terminal
+  code: I24.1
+  description: Dressler's syndrome
+- id: t_I24_81
+  type: terminal
+  code: I24.81
+  description: Acute coronary microvascular dysfunction
+- id: t_I24_89
+  type: terminal
+  code: I24.89
+  description: Other forms of acute ischemic heart disease
+- id: t_I24_9
+  type: terminal
+  code: I24.9
+  description: Acute ischemic heart disease, unspecified

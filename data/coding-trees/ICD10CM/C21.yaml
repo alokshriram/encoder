@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C21
+  title: Malignant neoplasm of anus and anal canal
+  description: Guided coding for malignant neoplasm of anus and anal canal
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C21
+nodes:
+- id: q_C21
+  type: question
+  question: 'Select the specific type of malignant neoplasm of anus and anal canal:'
+  answers:
+  - text: anus, unspecified
+    code: anus_unspecified
+    next: t_C21_0
+  - text: anal canal
+    code: anal_canal
+    next: t_C21_1
+  - text: cloacogenic zone
+    code: cloacogenic_zone
+    next: t_C21_2
+  - text: overlapping sites of rectum, anus and anal canal
+    code: overlapping_sites_of_rectum_an
+    next: t_C21_8
+- id: t_C21_0
+  type: terminal
+  code: C21.0
+  description: Malignant neoplasm of anus, unspecified
+- id: t_C21_1
+  type: terminal
+  code: C21.1
+  description: Malignant neoplasm of anal canal
+- id: t_C21_2
+  type: terminal
+  code: C21.2
+  description: Malignant neoplasm of cloacogenic zone
+- id: t_C21_8
+  type: terminal
+  code: C21.8
+  description: Malignant neoplasm of overlapping sites of rectum, anus and anal canal

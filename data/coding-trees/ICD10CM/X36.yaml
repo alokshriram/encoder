@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X36
+  title: Avalanche, landslide and other earth movements
+  description: Guided coding for avalanche, landslide and other earth movements
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X36
+nodes:
+- id: q_X36
+  type: question
+  question: 'Select the specific type of avalanche, landslide and other earth movements:'
+  answers:
+  - text: Collapse of dam or man-made structure causing earth movement
+    code: collapse_of_dam_or_man_made_st
+    next: q_X36_0
+  - text: landslide, or mudslide
+    code: landslide_or_mudslide
+    next: q_X36_1
+- id: q_X36_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X36_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X36_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X36_0XXS
+- id: q_X36_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X36_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X36_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X36_1XXS
+- id: t_X36_0XXA
+  type: terminal
+  code: X36.0XXA
+  description: Collapse of dam or man-made structure causing earth movement, initial encounter
+- id: t_X36_0XXD
+  type: terminal
+  code: X36.0XXD
+  description: Collapse of dam or man-made structure causing earth movement, subsequent encounter
+- id: t_X36_0XXS
+  type: terminal
+  code: X36.0XXS
+  description: Collapse of dam or man-made structure causing earth movement, sequela
+- id: t_X36_1XXA
+  type: terminal
+  code: X36.1XXA
+  description: Avalanche, landslide, or mudslide, initial encounter
+- id: t_X36_1XXD
+  type: terminal
+  code: X36.1XXD
+  description: Avalanche, landslide, or mudslide, subsequent encounter
+- id: t_X36_1XXS
+  type: terminal
+  code: X36.1XXS
+  description: Avalanche, landslide, or mudslide, sequela

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K81
+  title: Cholecystitis
+  description: Guided coding for cholecystitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K81
+nodes:
+- id: q_K81
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute cholecystitis
+    code: acute_cholecystitis
+    next: t_K81_0
+  - text: Chronic cholecystitis
+    code: chronic_cholecystitis
+    next: t_K81_1
+  - text: Acute cholecystitis with chronic cholecystitis
+    code: acute_cholecystitis_with_chron
+    next: t_K81_2
+  - text: unspecified
+    code: unspecified
+    next: t_K81_9
+- id: t_K81_0
+  type: terminal
+  code: K81.0
+  description: Acute cholecystitis
+- id: t_K81_1
+  type: terminal
+  code: K81.1
+  description: Chronic cholecystitis
+- id: t_K81_2
+  type: terminal
+  code: K81.2
+  description: Acute cholecystitis with chronic cholecystitis
+- id: t_K81_9
+  type: terminal
+  code: K81.9
+  description: Cholecystitis, unspecified

@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z62
+  title: Problems related to upbringing
+  description: Guided coding for problems related to upbringing
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z62
+nodes:
+- id: q_Z62
+  type: question
+  question: 'Select the specific type of problems related to upbringing:'
+  answers:
+  - text: Inadequate parental supervision and control
+    code: inadequate_parental_supervisio
+    next: t_Z62_0
+  - text: Parental overprotection
+    code: parental_overprotection
+    next: t_Z62_1
+  - text: Upbringing away from parents
+    code: upbringing_away_from_parents
+    next: q_Z62_2
+  - text: Hostility towards and scapegoating of child
+    code: hostility_towards_and_scapegoa
+    next: t_Z62_3
+  - text: Inappropriate (excessive) parental pressure
+    code: inappropriate_excessive_parent
+    next: t_Z62_6
+  - text: Other specified problems related to upbringing
+    code: other_specified_problems_relat
+    next: q_Z62_8
+  - text: Problem related to upbringing, unspecified
+    code: problem_related_to_upbringing_
+    next: t_Z62_9
+- id: q_Z62_2
+  type: question
+  question: 'Select the specific type of upbringing away from parents:'
+  answers:
+  - text: Child in welfare custody
+    code: child_in_welfare_custody
+    next: t_Z62_21
+  - text: Institutional upbringing
+    code: institutional_upbringing
+    next: t_Z62_22
+  - text: Child in custody of non-parental relative
+    code: child_in_custody_of_non_parent
+    next: t_Z62_23
+  - text: Child in custody of non-relative guardian
+    code: child_in_custody_of_non_relati
+    next: t_Z62_24
+  - text: Other upbringing away from parents
+    code: other_upbringing_away_from_par
+    next: t_Z62_29
+- id: q_Z62_81
+  type: question
+  question: 'Select the specific type of personal history of abuse in childhood:'
+  answers:
+  - text: physical and sexual abuse in childhood
+    code: physical_and_sexual_abuse_in_c
+    next: t_Z62_810
+  - text: psychological abuse in childhood
+    code: psychological_abuse_in_childho
+    next: t_Z62_811
+  - text: neglect in childhood
+    code: neglect_in_childhood
+    next: t_Z62_812
+  - text: forced labor or sexual exploitation in childhood
+    code: forced_labor_or_sexual_exploit
+    next: t_Z62_813
+  - text: child financial abuse
+    code: child_financial_abuse
+    next: t_Z62_814
+  - text: intimate partner abuse in childhood
+    code: intimate_partner_abuse_in_chil
+    next: t_Z62_815
+  - text: unspecified abuse in childhood
+    code: unspecified_abuse_in_childhood
+    next: t_Z62_819
+- id: q_Z62_82
+  type: question
+  question: 'Select the specific type of parent-child conflict:'
+  answers:
+  - text: Parent-biological child conflict
+    code: parent_biological_child_confli
+    next: t_Z62_820
+  - text: Parent-adopted child conflict
+    code: parent_adopted_child_conflict
+    next: t_Z62_821
+  - text: Parent-foster child conflict
+    code: parent_foster_child_conflict
+    next: t_Z62_822
+  - text: Parent-step child conflict
+    code: parent_step_child_conflict
+    next: t_Z62_823
+- id: q_Z62_83
+  type: question
+  question: 'Select the specific type of non-parental relative or guardian-child conflict:'
+  answers:
+  - text: relative-child conflict
+    code: relative_child_conflict
+    next: t_Z62_831
+  - text: Non-relative guardian-child conflict
+    code: non_relative_guardian_child_co
+    next: t_Z62_832
+  - text: Group home staff-child conflict
+    code: group_home_staff_child_conflic
+    next: t_Z62_833
+- id: q_Z62_89
+  type: question
+  question: 'Select the specific type of other specified problems related to upbringing:'
+  answers:
+  - text: Parent-child estrangement NEC
+    code: parent_child_estrangement_nec
+    next: t_Z62_890
+  - text: Sibling rivalry
+    code: sibling_rivalry
+    next: t_Z62_891
+  - text: Runaway [from current living environment]
+    code: runaway_from_current_living_en
+    next: t_Z62_892
+  - text: Other specified problems related to upbringing
+    code: other_specified_problems_relat
+    next: t_Z62_898
+- id: q_Z62_8
+  type: question
+  question: 'Select the specific type of other specified problems related to upbringing:'
+  answers:
+  - text: Personal history of abuse in childhood
+    code: personal_history_of_abuse_in_c
+    next: q_Z62_81
+  - text: Parent-child conflict
+    code: parent_child_conflict
+    next: q_Z62_82
+  - text: Non-parental relative or guardian-child conflict
+    code: non_parental_relative_or_guard
+    next: q_Z62_83
+  - text: Other specified problems related to upbringing
+    code: other_specified_problems_relat
+    next: q_Z62_89
+- id: t_Z62_0
+  type: terminal
+  code: Z62.0
+  description: Inadequate parental supervision and control
+- id: t_Z62_1
+  type: terminal
+  code: Z62.1
+  description: Parental overprotection
+- id: t_Z62_21
+  type: terminal
+  code: Z62.21
+  description: Child in welfare custody
+- id: t_Z62_22
+  type: terminal
+  code: Z62.22
+  description: Institutional upbringing
+- id: t_Z62_23
+  type: terminal
+  code: Z62.23
+  description: Child in custody of non-parental relative
+- id: t_Z62_24
+  type: terminal
+  code: Z62.24
+  description: Child in custody of non-relative guardian
+- id: t_Z62_29
+  type: terminal
+  code: Z62.29
+  description: Other upbringing away from parents
+- id: t_Z62_3
+  type: terminal
+  code: Z62.3
+  description: Hostility towards and scapegoating of child
+- id: t_Z62_6
+  type: terminal
+  code: Z62.6
+  description: Inappropriate (excessive) parental pressure
+- id: t_Z62_810
+  type: terminal
+  code: Z62.810
+  description: Personal history of physical and sexual abuse in childhood
+- id: t_Z62_811
+  type: terminal
+  code: Z62.811
+  description: Personal history of psychological abuse in childhood
+- id: t_Z62_812
+  type: terminal
+  code: Z62.812
+  description: Personal history of neglect in childhood
+- id: t_Z62_813
+  type: terminal
+  code: Z62.813
+  description: Personal history of forced labor or sexual exploitation in childhood
+- id: t_Z62_814
+  type: terminal
+  code: Z62.814
+  description: Personal history of child financial abuse
+- id: t_Z62_815
+  type: terminal
+  code: Z62.815
+  description: Personal history of intimate partner abuse in childhood
+- id: t_Z62_819
+  type: terminal
+  code: Z62.819
+  description: Personal history of unspecified abuse in childhood
+- id: t_Z62_820
+  type: terminal
+  code: Z62.820
+  description: Parent-biological child conflict
+- id: t_Z62_821
+  type: terminal
+  code: Z62.821
+  description: Parent-adopted child conflict
+- id: t_Z62_822
+  type: terminal
+  code: Z62.822
+  description: Parent-foster child conflict
+- id: t_Z62_823
+  type: terminal
+  code: Z62.823
+  description: Parent-step child conflict
+- id: t_Z62_831
+  type: terminal
+  code: Z62.831
+  description: Non-parental relative-child conflict
+- id: t_Z62_832
+  type: terminal
+  code: Z62.832
+  description: Non-relative guardian-child conflict
+- id: t_Z62_833
+  type: terminal
+  code: Z62.833
+  description: Group home staff-child conflict
+- id: t_Z62_890
+  type: terminal
+  code: Z62.890
+  description: Parent-child estrangement NEC
+- id: t_Z62_891
+  type: terminal
+  code: Z62.891
+  description: Sibling rivalry
+- id: t_Z62_892
+  type: terminal
+  code: Z62.892
+  description: Runaway [from current living environment]
+- id: t_Z62_898
+  type: terminal
+  code: Z62.898
+  description: Other specified problems related to upbringing
+- id: t_Z62_9
+  type: terminal
+  code: Z62.9
+  description: Problem related to upbringing, unspecified

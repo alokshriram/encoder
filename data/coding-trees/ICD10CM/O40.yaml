@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O40
+  title: Polyhydramnios
+  description: Guided coding for polyhydramnios
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O40
+nodes:
+- id: q_O40
+  type: question
+  question: 'Select the specific type of polyhydramnios:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: q_O40_1
+  - text: second trimester
+    code: second_trimester
+    next: q_O40_2
+  - text: third trimester
+    code: third_trimester
+    next: q_O40_3
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: q_O40_9
+- id: q_O40_1
+  type: question
+  question: 'Select the specific type of polyhydramnios, first trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O40_1XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O40_1XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O40_1XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O40_1XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O40_1XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O40_1XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O40_1XX9
+- id: q_O40_2
+  type: question
+  question: 'Select the specific type of polyhydramnios, second trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O40_2XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O40_2XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O40_2XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O40_2XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O40_2XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O40_2XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O40_2XX9
+- id: q_O40_3
+  type: question
+  question: 'Select the specific type of polyhydramnios, third trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O40_3XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O40_3XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O40_3XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O40_3XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O40_3XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O40_3XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O40_3XX9
+- id: q_O40_9
+  type: question
+  question: 'Select the specific type of polyhydramnios, unspecified trimester:'
+  answers:
+  - text: not applicable or unspecified
+    code: not_applicable_or_unspecified
+    next: t_O40_9XX0
+  - text: fetus 1
+    code: fetus_1
+    next: t_O40_9XX1
+  - text: fetus 2
+    code: fetus_2
+    next: t_O40_9XX2
+  - text: fetus 3
+    code: fetus_3
+    next: t_O40_9XX3
+  - text: fetus 4
+    code: fetus_4
+    next: t_O40_9XX4
+  - text: fetus 5
+    code: fetus_5
+    next: t_O40_9XX5
+  - text: other fetus
+    code: other_fetus
+    next: t_O40_9XX9
+- id: t_O40_1XX0
+  type: terminal
+  code: O40.1XX0
+  description: Polyhydramnios, first trimester, not applicable or unspecified
+- id: t_O40_1XX1
+  type: terminal
+  code: O40.1XX1
+  description: Polyhydramnios, first trimester, fetus 1
+- id: t_O40_1XX2
+  type: terminal
+  code: O40.1XX2
+  description: Polyhydramnios, first trimester, fetus 2
+- id: t_O40_1XX3
+  type: terminal
+  code: O40.1XX3
+  description: Polyhydramnios, first trimester, fetus 3
+- id: t_O40_1XX4
+  type: terminal
+  code: O40.1XX4
+  description: Polyhydramnios, first trimester, fetus 4
+- id: t_O40_1XX5
+  type: terminal
+  code: O40.1XX5
+  description: Polyhydramnios, first trimester, fetus 5
+- id: t_O40_1XX9
+  type: terminal
+  code: O40.1XX9
+  description: Polyhydramnios, first trimester, other fetus
+- id: t_O40_2XX0
+  type: terminal
+  code: O40.2XX0
+  description: Polyhydramnios, second trimester, not applicable or unspecified
+- id: t_O40_2XX1
+  type: terminal
+  code: O40.2XX1
+  description: Polyhydramnios, second trimester, fetus 1
+- id: t_O40_2XX2
+  type: terminal
+  code: O40.2XX2
+  description: Polyhydramnios, second trimester, fetus 2
+- id: t_O40_2XX3
+  type: terminal
+  code: O40.2XX3
+  description: Polyhydramnios, second trimester, fetus 3
+- id: t_O40_2XX4
+  type: terminal
+  code: O40.2XX4
+  description: Polyhydramnios, second trimester, fetus 4
+- id: t_O40_2XX5
+  type: terminal
+  code: O40.2XX5
+  description: Polyhydramnios, second trimester, fetus 5
+- id: t_O40_2XX9
+  type: terminal
+  code: O40.2XX9
+  description: Polyhydramnios, second trimester, other fetus
+- id: t_O40_3XX0
+  type: terminal
+  code: O40.3XX0
+  description: Polyhydramnios, third trimester, not applicable or unspecified
+- id: t_O40_3XX1
+  type: terminal
+  code: O40.3XX1
+  description: Polyhydramnios, third trimester, fetus 1
+- id: t_O40_3XX2
+  type: terminal
+  code: O40.3XX2
+  description: Polyhydramnios, third trimester, fetus 2
+- id: t_O40_3XX3
+  type: terminal
+  code: O40.3XX3
+  description: Polyhydramnios, third trimester, fetus 3
+- id: t_O40_3XX4
+  type: terminal
+  code: O40.3XX4
+  description: Polyhydramnios, third trimester, fetus 4
+- id: t_O40_3XX5
+  type: terminal
+  code: O40.3XX5
+  description: Polyhydramnios, third trimester, fetus 5
+- id: t_O40_3XX9
+  type: terminal
+  code: O40.3XX9
+  description: Polyhydramnios, third trimester, other fetus
+- id: t_O40_9XX0
+  type: terminal
+  code: O40.9XX0
+  description: Polyhydramnios, unspecified trimester, not applicable or unspecified
+- id: t_O40_9XX1
+  type: terminal
+  code: O40.9XX1
+  description: Polyhydramnios, unspecified trimester, fetus 1
+- id: t_O40_9XX2
+  type: terminal
+  code: O40.9XX2
+  description: Polyhydramnios, unspecified trimester, fetus 2
+- id: t_O40_9XX3
+  type: terminal
+  code: O40.9XX3
+  description: Polyhydramnios, unspecified trimester, fetus 3
+- id: t_O40_9XX4
+  type: terminal
+  code: O40.9XX4
+  description: Polyhydramnios, unspecified trimester, fetus 4
+- id: t_O40_9XX5
+  type: terminal
+  code: O40.9XX5
+  description: Polyhydramnios, unspecified trimester, fetus 5
+- id: t_O40_9XX9
+  type: terminal
+  code: O40.9XX9
+  description: Polyhydramnios, unspecified trimester, other fetus

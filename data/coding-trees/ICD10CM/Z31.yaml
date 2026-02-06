@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z31
+  title: Encounter for procreative management
+  description: Guided coding for encounter for procreative management
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z31
+nodes:
+- id: q_Z31
+  type: question
+  question: 'Select the specific type of encounter for procreative management:'
+  answers:
+  - text: reversal of previous sterilization
+    code: reversal_of_previous_steriliza
+    next: t_Z31_0
+  - text: investigation and testing
+    code: investigation_and_testing
+    next: q_Z31_4
+  - text: genetic counseling
+    code: genetic_counseling
+    next: t_Z31_5
+  - text: general counseling and advice on procreation
+    code: general_counseling_and_advice_
+    next: q_Z31_6
+  - text: and counseling for gestational carrier
+    code: and_counseling_for_gestational
+    next: t_Z31_7
+  - text: other procreative management
+    code: other_procreative_management
+    next: q_Z31_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z31_9
+- id: q_Z31_43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of female for testing for genetic disease carrier status for procreative management
+    code: of_female_for_testing_for_gene
+    next: t_Z31_430
+  - text: other genetic testing of female for procreative management
+    code: other_genetic_testing_of_femal
+    next: t_Z31_438
+- id: q_Z31_44
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: of male for testing for genetic disease carrier status for procreative management
+    code: of_male_for_testing_for_geneti
+    next: t_Z31_440
+  - text: testing of male partner of patient with recurrent pregnancy loss
+    code: testing_of_male_partner_of_pat
+    next: t_Z31_441
+  - text: other genetic testing of male for procreative management
+    code: other_genetic_testing_of_male_
+    next: t_Z31_448
+- id: q_Z31_4
+  type: question
+  question: 'Select the specific type of encounter for procreative investigation and testing:'
+  answers:
+  - text: fertility testing
+    code: fertility_testing
+    next: t_Z31_41
+  - text: Aftercare following sterilization reversal
+    code: aftercare_following_sterilizat
+    next: t_Z31_42
+  - text: genetic testing of female for procreative management
+    code: genetic_testing_of_female_for_
+    next: q_Z31_43
+  - text: genetic testing of male for procreative management
+    code: genetic_testing_of_male_for_pr
+    next: q_Z31_44
+  - text: other procreative investigation and testing
+    code: other_procreative_investigatio
+    next: t_Z31_49
+- id: q_Z31_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Procreative counseling and advice using natural family planning
+    code: procreative_counseling_and_adv
+    next: t_Z31_61
+  - text: fertility preservation counseling
+    code: fertility_preservation_counsel
+    next: t_Z31_62
+  - text: other general counseling and advice on procreation
+    code: other_general_counseling_and_a
+    next: t_Z31_69
+- id: q_Z31_8
+  type: question
+  question: 'Select the specific type of encounter for other procreative management:'
+  answers:
+  - text: male factor infertility in female patient
+    code: male_factor_infertility_in_fem
+    next: t_Z31_81
+  - text: Rh incompatibility status
+    code: rh_incompatibility_status
+    next: t_Z31_82
+  - text: assisted reproductive fertility procedure cycle
+    code: assisted_reproductive_fertilit
+    next: t_Z31_83
+  - text: fertility preservation procedure
+    code: fertility_preservation_procedu
+    next: t_Z31_84
+  - text: Encounter for other procreative management
+    code: encounter_for_other_procreativ
+    next: t_Z31_89
+- id: t_Z31_0
+  type: terminal
+  code: Z31.0
+  description: Encounter for reversal of previous sterilization
+- id: t_Z31_41
+  type: terminal
+  code: Z31.41
+  description: Encounter for fertility testing
+- id: t_Z31_42
+  type: terminal
+  code: Z31.42
+  description: Aftercare following sterilization reversal
+- id: t_Z31_430
+  type: terminal
+  code: Z31.430
+  description: Encounter of female for testing for genetic disease carrier status for procreative management
+- id: t_Z31_438
+  type: terminal
+  code: Z31.438
+  description: Encounter for other genetic testing of female for procreative management
+- id: t_Z31_440
+  type: terminal
+  code: Z31.440
+  description: Encounter of male for testing for genetic disease carrier status for procreative management
+- id: t_Z31_441
+  type: terminal
+  code: Z31.441
+  description: Encounter for testing of male partner of patient with recurrent pregnancy loss
+- id: t_Z31_448
+  type: terminal
+  code: Z31.448
+  description: Encounter for other genetic testing of male for procreative management
+- id: t_Z31_49
+  type: terminal
+  code: Z31.49
+  description: Encounter for other procreative investigation and testing
+- id: t_Z31_5
+  type: terminal
+  code: Z31.5
+  description: Encounter for procreative genetic counseling
+- id: t_Z31_61
+  type: terminal
+  code: Z31.61
+  description: Procreative counseling and advice using natural family planning
+- id: t_Z31_62
+  type: terminal
+  code: Z31.62
+  description: Encounter for fertility preservation counseling
+- id: t_Z31_69
+  type: terminal
+  code: Z31.69
+  description: Encounter for other general counseling and advice on procreation
+- id: t_Z31_7
+  type: terminal
+  code: Z31.7
+  description: Encounter for procreative management and counseling for gestational carrier
+- id: t_Z31_81
+  type: terminal
+  code: Z31.81
+  description: Encounter for male factor infertility in female patient
+- id: t_Z31_82
+  type: terminal
+  code: Z31.82
+  description: Encounter for Rh incompatibility status
+- id: t_Z31_83
+  type: terminal
+  code: Z31.83
+  description: Encounter for assisted reproductive fertility procedure cycle
+- id: t_Z31_84
+  type: terminal
+  code: Z31.84
+  description: Encounter for fertility preservation procedure
+- id: t_Z31_89
+  type: terminal
+  code: Z31.89
+  description: Encounter for other procreative management
+- id: t_Z31_9
+  type: terminal
+  code: Z31.9
+  description: Encounter for procreative management, unspecified

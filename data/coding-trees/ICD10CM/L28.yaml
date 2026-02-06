@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L28
+  title: Lichen simplex chronicus and prurigo
+  description: Guided coding for lichen simplex chronicus and prurigo
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L28
+nodes:
+- id: q_L28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lichen simplex chronicus
+    code: lichen_simplex_chronicus
+    next: t_L28_0
+  - text: Prurigo nodularis
+    code: prurigo_nodularis
+    next: t_L28_1
+  - text: Other prurigo
+    code: other_prurigo
+    next: t_L28_2
+- id: t_L28_0
+  type: terminal
+  code: L28.0
+  description: Lichen simplex chronicus
+- id: t_L28_1
+  type: terminal
+  code: L28.1
+  description: Prurigo nodularis
+- id: t_L28_2
+  type: terminal
+  code: L28.2
+  description: Other prurigo

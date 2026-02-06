@@ -1,0 +1,687 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T86
+  title: Complications of transplanted organs and tissue
+  description: Guided coding for complications of transplanted organs and tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T86
+nodes:
+- id: q_T86
+  type: question
+  question: 'Select the specific type of complications of transplanted organs and tissue:'
+  answers:
+  - text: bone marrow transplant
+    code: bone_marrow_transplant
+    next: q_T86_0
+  - text: kidney transplant
+    code: kidney_transplant
+    next: q_T86_1
+  - text: heart transplant
+    code: heart_transplant
+    next: q_T86_2
+  - text: heart-lung transplant
+    code: heart_lung_transplant
+    next: q_T86_3
+  - text: liver transplant
+    code: liver_transplant
+    next: q_T86_4
+  - text: stem cell transplant
+    code: stem_cell_transplant
+    next: t_T86_5
+  - text: other transplanted organs and tissues
+    code: other_transplanted_organs_and_
+    next: q_T86_8
+  - text: Complication of unspecified transplanted organ and tissue
+    code: complication_of_unspecified_tr
+    next: q_T86_9
+- id: q_T86_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of bone marrow transplant
+    code: unspecified_complication_of_bo
+    next: t_T86_00
+  - text: Bone marrow transplant rejection
+    code: bone_marrow_transplant_rejecti
+    next: t_T86_01
+  - text: Bone marrow transplant failure
+    code: bone_marrow_transplant_failure
+    next: t_T86_02
+  - text: Bone marrow transplant infection
+    code: bone_marrow_transplant_infecti
+    next: t_T86_03
+  - text: Other complications of bone marrow transplant
+    code: other_complications_of_bone_ma
+    next: t_T86_09
+- id: q_T86_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of kidney transplant
+    code: unspecified_complication_of_ki
+    next: t_T86_10
+  - text: Kidney transplant rejection
+    code: kidney_transplant_rejection
+    next: t_T86_11
+  - text: Kidney transplant failure
+    code: kidney_transplant_failure
+    next: t_T86_12
+  - text: Kidney transplant infection
+    code: kidney_transplant_infection
+    next: t_T86_13
+  - text: Other complication of kidney transplant
+    code: other_complication_of_kidney_t
+    next: t_T86_19
+- id: q_T86_29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cardiac allograft vasculopathy
+    code: cardiac_allograft_vasculopathy
+    next: t_T86_290
+  - text: Other complications of heart transplant
+    code: other_complications_of_heart_t
+    next: t_T86_298
+- id: q_T86_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of heart transplant
+    code: unspecified_complication_of_he
+    next: t_T86_20
+  - text: Heart transplant rejection
+    code: heart_transplant_rejection
+    next: t_T86_21
+  - text: Heart transplant failure
+    code: heart_transplant_failure
+    next: t_T86_22
+  - text: Heart transplant infection
+    code: heart_transplant_infection
+    next: t_T86_23
+  - text: Other complications of heart transplant
+    code: other_complications_of_heart_t
+    next: q_T86_29
+- id: q_T86_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of heart-lung transplant
+    code: unspecified_complication_of_he
+    next: t_T86_30
+  - text: Heart-lung transplant rejection
+    code: heart_lung_transplant_rejectio
+    next: t_T86_31
+  - text: Heart-lung transplant failure
+    code: heart_lung_transplant_failure
+    next: t_T86_32
+  - text: Heart-lung transplant infection
+    code: heart_lung_transplant_infectio
+    next: t_T86_33
+  - text: Other complications of heart-lung transplant
+    code: other_complications_of_heart_l
+    next: t_T86_39
+- id: q_T86_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of liver transplant
+    code: unspecified_complication_of_li
+    next: t_T86_40
+  - text: Liver transplant rejection
+    code: liver_transplant_rejection
+    next: t_T86_41
+  - text: Liver transplant failure
+    code: liver_transplant_failure
+    next: t_T86_42
+  - text: Liver transplant infection
+    code: liver_transplant_infection
+    next: t_T86_43
+  - text: Other complications of liver transplant
+    code: other_complications_of_liver_t
+    next: t_T86_49
+- id: q_T86_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Lung transplant rejection
+    code: lung_transplant_rejection
+    next: t_T86_810
+  - text: Lung transplant failure
+    code: lung_transplant_failure
+    next: t_T86_811
+  - text: Lung transplant infection
+    code: lung_transplant_infection
+    next: t_T86_812
+  - text: Other complications of lung transplant
+    code: other_complications_of_lung_tr
+    next: t_T86_818
+  - text: Unspecified complication of lung transplant
+    code: unspecified_complication_of_lu
+    next: t_T86_819
+- id: q_T86_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Skin graft (allograft) rejection
+    code: skin_graft_allograft_rejection
+    next: t_T86_820
+  - text: Skin graft (allograft) (autograft) failure
+    code: skin_graft_allograft_autograft
+    next: t_T86_821
+  - text: Skin graft (allograft) (autograft) infection
+    code: skin_graft_allograft_autograft_2
+    next: t_T86_822
+  - text: Other complications of skin graft (allograft) (autograft)
+    code: other_complications_of_skin_gr
+    next: t_T86_828
+  - text: Unspecified complication of skin graft (allograft) (autograft)
+    code: unspecified_complication_of_sk
+    next: t_T86_829
+- id: q_T86_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bone graft rejection
+    code: bone_graft_rejection
+    next: t_T86_830
+  - text: Bone graft failure
+    code: bone_graft_failure
+    next: t_T86_831
+  - text: Bone graft infection
+    code: bone_graft_infection
+    next: t_T86_832
+  - text: Other complications of bone graft
+    code: other_complications_of_bone_gr
+    next: t_T86_838
+  - text: Unspecified complication of bone graft
+    code: unspecified_complication_of_bo
+    next: t_T86_839
+- id: q_T86_840
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_T86_8401
+  - text: left eye
+    code: left_eye
+    next: t_T86_8402
+  - text: bilateral
+    code: bilateral
+    next: t_T86_8403
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_T86_8409
+- id: q_T86_841
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_T86_8411
+  - text: left eye
+    code: left_eye
+    next: t_T86_8412
+  - text: bilateral
+    code: bilateral
+    next: t_T86_8413
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_T86_8419
+- id: q_T86_842
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_T86_8421
+  - text: left eye
+    code: left_eye
+    next: t_T86_8422
+  - text: bilateral
+    code: bilateral
+    next: t_T86_8423
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_T86_8429
+- id: q_T86_848
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_T86_8481
+  - text: left eye
+    code: left_eye
+    next: t_T86_8482
+  - text: bilateral
+    code: bilateral
+    next: t_T86_8483
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_T86_8489
+- id: q_T86_849
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_T86_8491
+  - text: left eye
+    code: left_eye
+    next: t_T86_8492
+  - text: bilateral
+    code: bilateral
+    next: t_T86_8493
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_T86_8499
+- id: q_T86_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Corneal transplant rejection
+    code: corneal_transplant_rejection
+    next: q_T86_840
+  - text: Corneal transplant failure
+    code: corneal_transplant_failure
+    next: q_T86_841
+  - text: Corneal transplant infection
+    code: corneal_transplant_infection
+    next: q_T86_842
+  - text: Other complications of corneal transplant
+    code: other_complications_of_corneal
+    next: q_T86_848
+  - text: Unspecified complication of corneal transplant
+    code: unspecified_complication_of_co
+    next: q_T86_849
+- id: q_T86_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Intestine transplant rejection
+    code: intestine_transplant_rejection
+    next: t_T86_850
+  - text: Intestine transplant failure
+    code: intestine_transplant_failure
+    next: t_T86_851
+  - text: Intestine transplant infection
+    code: intestine_transplant_infection
+    next: t_T86_852
+  - text: Other complications of intestine transplant
+    code: other_complications_of_intesti
+    next: t_T86_858
+  - text: Unspecified complication of intestine transplant
+    code: unspecified_complication_of_in
+    next: t_T86_859
+- id: q_T86_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other transplanted tissue rejection
+    code: other_transplanted_tissue_reje
+    next: t_T86_890
+  - text: Other transplanted tissue failure
+    code: other_transplanted_tissue_fail
+    next: t_T86_891
+  - text: Other transplanted tissue infection
+    code: other_transplanted_tissue_infe
+    next: t_T86_892
+  - text: Other complications of other transplanted tissue
+    code: other_complications_of_other_t
+    next: t_T86_898
+  - text: Unspecified complication of other transplanted tissue
+    code: unspecified_complication_of_ot
+    next: t_T86_899
+- id: q_T86_8
+  type: question
+  question: 'Select the specific type of complications of other transplanted organs and tissues:'
+  answers:
+  - text: lung transplant
+    code: lung_transplant
+    next: q_T86_81
+  - text: skin graft (allograft) (autograft)
+    code: skin_graft_allograft_autograft
+    next: q_T86_82
+  - text: bone graft
+    code: bone_graft
+    next: q_T86_83
+  - text: corneal transplant
+    code: corneal_transplant
+    next: q_T86_84
+  - text: Complication of intestine transplant
+    code: complication_of_intestine_tran
+    next: q_T86_85
+  - text: tissue
+    code: tissue
+    next: q_T86_89
+- id: q_T86_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified complication of unspecified transplanted organ and tissue
+    code: unspecified_complication_of_un
+    next: t_T86_90
+  - text: Unspecified transplanted organ and tissue rejection
+    code: unspecified_transplanted_organ
+    next: t_T86_91
+  - text: Unspecified transplanted organ and tissue failure
+    code: unspecified_transplanted_organ_2
+    next: t_T86_92
+  - text: Unspecified transplanted organ and tissue infection
+    code: unspecified_transplanted_organ_3
+    next: t_T86_93
+  - text: Other complications of unspecified transplanted organ and tissue
+    code: other_complications_of_unspeci
+    next: t_T86_99
+- id: t_T86_00
+  type: terminal
+  code: T86.00
+  description: Unspecified complication of bone marrow transplant
+- id: t_T86_01
+  type: terminal
+  code: T86.01
+  description: Bone marrow transplant rejection
+- id: t_T86_02
+  type: terminal
+  code: T86.02
+  description: Bone marrow transplant failure
+- id: t_T86_03
+  type: terminal
+  code: T86.03
+  description: Bone marrow transplant infection
+- id: t_T86_09
+  type: terminal
+  code: T86.09
+  description: Other complications of bone marrow transplant
+- id: t_T86_10
+  type: terminal
+  code: T86.10
+  description: Unspecified complication of kidney transplant
+- id: t_T86_11
+  type: terminal
+  code: T86.11
+  description: Kidney transplant rejection
+- id: t_T86_12
+  type: terminal
+  code: T86.12
+  description: Kidney transplant failure
+- id: t_T86_13
+  type: terminal
+  code: T86.13
+  description: Kidney transplant infection
+- id: t_T86_19
+  type: terminal
+  code: T86.19
+  description: Other complication of kidney transplant
+- id: t_T86_20
+  type: terminal
+  code: T86.20
+  description: Unspecified complication of heart transplant
+- id: t_T86_21
+  type: terminal
+  code: T86.21
+  description: Heart transplant rejection
+- id: t_T86_22
+  type: terminal
+  code: T86.22
+  description: Heart transplant failure
+- id: t_T86_23
+  type: terminal
+  code: T86.23
+  description: Heart transplant infection
+- id: t_T86_290
+  type: terminal
+  code: T86.290
+  description: Cardiac allograft vasculopathy
+- id: t_T86_298
+  type: terminal
+  code: T86.298
+  description: Other complications of heart transplant
+- id: t_T86_30
+  type: terminal
+  code: T86.30
+  description: Unspecified complication of heart-lung transplant
+- id: t_T86_31
+  type: terminal
+  code: T86.31
+  description: Heart-lung transplant rejection
+- id: t_T86_32
+  type: terminal
+  code: T86.32
+  description: Heart-lung transplant failure
+- id: t_T86_33
+  type: terminal
+  code: T86.33
+  description: Heart-lung transplant infection
+- id: t_T86_39
+  type: terminal
+  code: T86.39
+  description: Other complications of heart-lung transplant
+- id: t_T86_40
+  type: terminal
+  code: T86.40
+  description: Unspecified complication of liver transplant
+- id: t_T86_41
+  type: terminal
+  code: T86.41
+  description: Liver transplant rejection
+- id: t_T86_42
+  type: terminal
+  code: T86.42
+  description: Liver transplant failure
+- id: t_T86_43
+  type: terminal
+  code: T86.43
+  description: Liver transplant infection
+- id: t_T86_49
+  type: terminal
+  code: T86.49
+  description: Other complications of liver transplant
+- id: t_T86_5
+  type: terminal
+  code: T86.5
+  description: Complications of stem cell transplant
+- id: t_T86_810
+  type: terminal
+  code: T86.810
+  description: Lung transplant rejection
+- id: t_T86_811
+  type: terminal
+  code: T86.811
+  description: Lung transplant failure
+- id: t_T86_812
+  type: terminal
+  code: T86.812
+  description: Lung transplant infection
+- id: t_T86_818
+  type: terminal
+  code: T86.818
+  description: Other complications of lung transplant
+- id: t_T86_819
+  type: terminal
+  code: T86.819
+  description: Unspecified complication of lung transplant
+- id: t_T86_820
+  type: terminal
+  code: T86.820
+  description: Skin graft (allograft) rejection
+- id: t_T86_821
+  type: terminal
+  code: T86.821
+  description: Skin graft (allograft) (autograft) failure
+- id: t_T86_822
+  type: terminal
+  code: T86.822
+  description: Skin graft (allograft) (autograft) infection
+- id: t_T86_828
+  type: terminal
+  code: T86.828
+  description: Other complications of skin graft (allograft) (autograft)
+- id: t_T86_829
+  type: terminal
+  code: T86.829
+  description: Unspecified complication of skin graft (allograft) (autograft)
+- id: t_T86_830
+  type: terminal
+  code: T86.830
+  description: Bone graft rejection
+- id: t_T86_831
+  type: terminal
+  code: T86.831
+  description: Bone graft failure
+- id: t_T86_832
+  type: terminal
+  code: T86.832
+  description: Bone graft infection
+- id: t_T86_838
+  type: terminal
+  code: T86.838
+  description: Other complications of bone graft
+- id: t_T86_839
+  type: terminal
+  code: T86.839
+  description: Unspecified complication of bone graft
+- id: t_T86_8401
+  type: terminal
+  code: T86.8401
+  description: Corneal transplant rejection, right eye
+- id: t_T86_8402
+  type: terminal
+  code: T86.8402
+  description: Corneal transplant rejection, left eye
+- id: t_T86_8403
+  type: terminal
+  code: T86.8403
+  description: Corneal transplant rejection, bilateral
+- id: t_T86_8409
+  type: terminal
+  code: T86.8409
+  description: Corneal transplant rejection, unspecified eye
+- id: t_T86_8411
+  type: terminal
+  code: T86.8411
+  description: Corneal transplant failure, right eye
+- id: t_T86_8412
+  type: terminal
+  code: T86.8412
+  description: Corneal transplant failure, left eye
+- id: t_T86_8413
+  type: terminal
+  code: T86.8413
+  description: Corneal transplant failure, bilateral
+- id: t_T86_8419
+  type: terminal
+  code: T86.8419
+  description: Corneal transplant failure, unspecified eye
+- id: t_T86_8421
+  type: terminal
+  code: T86.8421
+  description: Corneal transplant infection, right eye
+- id: t_T86_8422
+  type: terminal
+  code: T86.8422
+  description: Corneal transplant infection, left eye
+- id: t_T86_8423
+  type: terminal
+  code: T86.8423
+  description: Corneal transplant infection, bilateral
+- id: t_T86_8429
+  type: terminal
+  code: T86.8429
+  description: Corneal transplant infection, unspecified eye
+- id: t_T86_8481
+  type: terminal
+  code: T86.8481
+  description: Other complications of corneal transplant, right eye
+- id: t_T86_8482
+  type: terminal
+  code: T86.8482
+  description: Other complications of corneal transplant, left eye
+- id: t_T86_8483
+  type: terminal
+  code: T86.8483
+  description: Other complications of corneal transplant, bilateral
+- id: t_T86_8489
+  type: terminal
+  code: T86.8489
+  description: Other complications of corneal transplant, unspecified eye
+- id: t_T86_8491
+  type: terminal
+  code: T86.8491
+  description: Unspecified complication of corneal transplant, right eye
+- id: t_T86_8492
+  type: terminal
+  code: T86.8492
+  description: Unspecified complication of corneal transplant, left eye
+- id: t_T86_8493
+  type: terminal
+  code: T86.8493
+  description: Unspecified complication of corneal transplant, bilateral
+- id: t_T86_8499
+  type: terminal
+  code: T86.8499
+  description: Unspecified complication of corneal transplant, unspecified eye
+- id: t_T86_850
+  type: terminal
+  code: T86.850
+  description: Intestine transplant rejection
+- id: t_T86_851
+  type: terminal
+  code: T86.851
+  description: Intestine transplant failure
+- id: t_T86_852
+  type: terminal
+  code: T86.852
+  description: Intestine transplant infection
+- id: t_T86_858
+  type: terminal
+  code: T86.858
+  description: Other complications of intestine transplant
+- id: t_T86_859
+  type: terminal
+  code: T86.859
+  description: Unspecified complication of intestine transplant
+- id: t_T86_890
+  type: terminal
+  code: T86.890
+  description: Other transplanted tissue rejection
+- id: t_T86_891
+  type: terminal
+  code: T86.891
+  description: Other transplanted tissue failure
+- id: t_T86_892
+  type: terminal
+  code: T86.892
+  description: Other transplanted tissue infection
+- id: t_T86_898
+  type: terminal
+  code: T86.898
+  description: Other complications of other transplanted tissue
+- id: t_T86_899
+  type: terminal
+  code: T86.899
+  description: Unspecified complication of other transplanted tissue
+- id: t_T86_90
+  type: terminal
+  code: T86.90
+  description: Unspecified complication of unspecified transplanted organ and tissue
+- id: t_T86_91
+  type: terminal
+  code: T86.91
+  description: Unspecified transplanted organ and tissue rejection
+- id: t_T86_92
+  type: terminal
+  code: T86.92
+  description: Unspecified transplanted organ and tissue failure
+- id: t_T86_93
+  type: terminal
+  code: T86.93
+  description: Unspecified transplanted organ and tissue infection
+- id: t_T86_99
+  type: terminal
+  code: T86.99
+  description: Other complications of unspecified transplanted organ and tissue

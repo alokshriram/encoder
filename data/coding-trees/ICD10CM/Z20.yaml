@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z20
+  title: Contact with and (suspected) exposure to communicable diseases
+  description: Guided coding for contact with and (suspected) exposure to communicable diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z20
+nodes:
+- id: q_Z20
+  type: question
+  question: 'Select the specific type of contact with and (suspected) exposure to communicable diseases:'
+  answers:
+  - text: intestinal infectious diseases
+    code: intestinal_infectious_diseases
+    next: q_Z20_0
+  - text: tuberculosis
+    code: tuberculosis
+    next: t_Z20_1
+  - text: infections with a predominantly sexual mode of transmission
+    code: infections_with_a_predominantl
+    next: t_Z20_2
+  - text: rabies
+    code: rabies
+    next: t_Z20_3
+  - text: rubella
+    code: rubella
+    next: t_Z20_4
+  - text: viral hepatitis
+    code: viral_hepatitis
+    next: t_Z20_5
+  - text: human immunodeficiency virus [HIV]
+    code: human_immunodeficiency_virus_h
+    next: t_Z20_6
+  - text: pediculosis, acariasis and other infestations
+    code: pediculosis_acariasis_and_othe
+    next: t_Z20_7
+  - text: other communicable diseases
+    code: other_communicable_diseases
+    next: q_Z20_8
+  - text: unspecified communicable disease
+    code: unspecified_communicable_disea
+    next: t_Z20_9
+- id: q_Z20_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to Escherichia coli (E. coli)
+    code: due_to_escherichia_coli_e_coli
+    next: t_Z20_01
+  - text: other intestinal infectious diseases
+    code: other_intestinal_infectious_di
+    next: t_Z20_09
+- id: q_Z20_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: anthrax
+    code: anthrax
+    next: t_Z20_810
+  - text: meningococcus
+    code: meningococcus
+    next: t_Z20_811
+  - text: Contact with and (suspected) exposure to other bacterial communicable diseases
+    code: contact_with_and_suspected_exp
+    next: t_Z20_818
+- id: q_Z20_82
+  type: question
+  question: 'Select the specific type of contact with and (suspected) exposure to other viral communicable diseases:'
+  answers:
+  - text: varicella
+    code: varicella
+    next: t_Z20_820
+  - text: Zika virus
+    code: zika_virus
+    next: t_Z20_821
+  - text: COVID-19
+    code: covid_19
+    next: t_Z20_822
+  - text: Contact with and (suspected) exposure to other viral communicable diseases
+    code: contact_with_and_suspected_exp
+    next: t_Z20_828
+- id: q_Z20_8
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: bacterial communicable diseases
+    code: bacterial_communicable_disease
+    next: q_Z20_81
+  - text: viral communicable diseases
+    code: viral_communicable_diseases
+    next: q_Z20_82
+  - text: Contact with and (suspected) exposure to other communicable diseases
+    code: contact_with_and_suspected_exp
+    next: t_Z20_89
+- id: t_Z20_01
+  type: terminal
+  code: Z20.01
+  description: Contact with and (suspected) exposure to intestinal infectious diseases due to Escherichia coli (E. coli)
+- id: t_Z20_09
+  type: terminal
+  code: Z20.09
+  description: Contact with and (suspected) exposure to other intestinal infectious diseases
+- id: t_Z20_1
+  type: terminal
+  code: Z20.1
+  description: Contact with and (suspected) exposure to tuberculosis
+- id: t_Z20_2
+  type: terminal
+  code: Z20.2
+  description: Contact with and (suspected) exposure to infections with a predominantly sexual mode of transmission
+- id: t_Z20_3
+  type: terminal
+  code: Z20.3
+  description: Contact with and (suspected) exposure to rabies
+- id: t_Z20_4
+  type: terminal
+  code: Z20.4
+  description: Contact with and (suspected) exposure to rubella
+- id: t_Z20_5
+  type: terminal
+  code: Z20.5
+  description: Contact with and (suspected) exposure to viral hepatitis
+- id: t_Z20_6
+  type: terminal
+  code: Z20.6
+  description: Contact with and (suspected) exposure to human immunodeficiency virus [HIV]
+- id: t_Z20_7
+  type: terminal
+  code: Z20.7
+  description: Contact with and (suspected) exposure to pediculosis, acariasis and other infestations
+- id: t_Z20_810
+  type: terminal
+  code: Z20.810
+  description: Contact with and (suspected) exposure to anthrax
+- id: t_Z20_811
+  type: terminal
+  code: Z20.811
+  description: Contact with and (suspected) exposure to meningococcus
+- id: t_Z20_818
+  type: terminal
+  code: Z20.818
+  description: Contact with and (suspected) exposure to other bacterial communicable diseases
+- id: t_Z20_820
+  type: terminal
+  code: Z20.820
+  description: Contact with and (suspected) exposure to varicella
+- id: t_Z20_821
+  type: terminal
+  code: Z20.821
+  description: Contact with and (suspected) exposure to Zika virus
+- id: t_Z20_822
+  type: terminal
+  code: Z20.822
+  description: Contact with and (suspected) exposure to COVID-19
+- id: t_Z20_828
+  type: terminal
+  code: Z20.828
+  description: Contact with and (suspected) exposure to other viral communicable diseases
+- id: t_Z20_89
+  type: terminal
+  code: Z20.89
+  description: Contact with and (suspected) exposure to other communicable diseases
+- id: t_Z20_9
+  type: terminal
+  code: Z20.9
+  description: Contact with and (suspected) exposure to unspecified communicable disease

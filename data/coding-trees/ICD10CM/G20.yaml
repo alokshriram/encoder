@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G20
+  title: Parkinson's disease
+  description: Guided coding for parkinson's disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G20
+nodes:
+- id: q_G20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: without dyskinesia
+    code: without_dyskinesia
+    next: q_G20_A
+  - text: with dyskinesia
+    code: with_dyskinesia
+    next: q_G20_B
+  - text: Parkinsonism, unspecified
+    code: parkinsonism_unspecified
+    next: t_G20_C
+- id: q_G20_A
+  type: question
+  question: 'Select the specific type of parkinson''s disease without dyskinesia:'
+  answers:
+  - text: without mention of fluctuations
+    code: without_mention_of_fluctuation
+    next: t_G20_A1
+  - text: with fluctuations
+    code: with_fluctuations
+    next: t_G20_A2
+- id: q_G20_B
+  type: question
+  question: 'Select the specific type of parkinson''s disease with dyskinesia:'
+  answers:
+  - text: without mention of fluctuations
+    code: without_mention_of_fluctuation
+    next: t_G20_B1
+  - text: with fluctuations
+    code: with_fluctuations
+    next: t_G20_B2
+- id: t_G20_A1
+  type: terminal
+  code: G20.A1
+  description: Parkinson's disease without dyskinesia, without mention of fluctuations
+- id: t_G20_A2
+  type: terminal
+  code: G20.A2
+  description: Parkinson's disease without dyskinesia, with fluctuations
+- id: t_G20_B1
+  type: terminal
+  code: G20.B1
+  description: Parkinson's disease with dyskinesia, without mention of fluctuations
+- id: t_G20_B2
+  type: terminal
+  code: G20.B2
+  description: Parkinson's disease with dyskinesia, with fluctuations
+- id: t_G20_C
+  type: terminal
+  code: G20.C
+  description: Parkinsonism, unspecified

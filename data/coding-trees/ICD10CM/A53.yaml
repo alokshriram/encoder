@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A53
+  title: Other and unspecified syphilis
+  description: Guided coding for other and unspecified syphilis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A53
+nodes:
+- id: q_A53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Latent syphilis, unspecified as early or late
+    code: latent_syphilis_unspecified_as
+    next: t_A53_0
+  - text: Syphilis, unspecified
+    code: syphilis_unspecified
+    next: t_A53_9
+- id: t_A53_0
+  type: terminal
+  code: A53.0
+  description: Latent syphilis, unspecified as early or late
+- id: t_A53_9
+  type: terminal
+  code: A53.9
+  description: Syphilis, unspecified

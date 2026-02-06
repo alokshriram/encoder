@@ -1,0 +1,1170 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M08
+  title: Juvenile arthritis
+  description: Guided coding for juvenile arthritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M08
+nodes:
+- id: q_M08
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified juvenile rheumatoid arthritis
+    code: unspecified_juvenile_rheumatoi
+    next: q_M08_0
+  - text: ankylosing spondylitis
+    code: ankylosing_spondylitis
+    next: t_M08_1
+  - text: rheumatoid arthritis with systemic onset
+    code: rheumatoid_arthritis_with_syst
+    next: q_M08_2
+  - text: rheumatoid polyarthritis (seronegative)
+    code: rheumatoid_polyarthritis_seron
+    next: t_M08_3
+  - text: Pauciarticular juvenile rheumatoid arthritis
+    code: pauciarticular_juvenile_rheuma
+    next: q_M08_4
+  - text: Other juvenile arthritis
+    code: other_juvenile_arthritis
+    next: q_M08_8
+  - text: unspecified
+    code: unspecified
+    next: q_M08_9
+- id: q_M08_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M08_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M08_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M08_019
+- id: q_M08_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: arthritis, right elbow
+    code: arthritis_right_elbow
+    next: t_M08_021
+  - text: arthritis, left elbow
+    code: arthritis_left_elbow
+    next: t_M08_022
+  - text: arthritis, unspecified elbow
+    code: arthritis_unspecified_elbow
+    next: t_M08_029
+- id: q_M08_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M08_031
+  - text: left wrist
+    code: left_wrist
+    next: t_M08_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M08_039
+- id: q_M08_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M08_041
+  - text: left hand
+    code: left_hand
+    next: t_M08_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M08_049
+- id: q_M08_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M08_051
+  - text: left hip
+    code: left_hip
+    next: t_M08_052
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M08_059
+- id: q_M08_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M08_061
+  - text: left knee
+    code: left_knee
+    next: t_M08_062
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M08_069
+- id: q_M08_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M08_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M08_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M08_079
+- id: q_M08_0
+  type: question
+  question: 'Select the specific type of unspecified juvenile rheumatoid arthritis:'
+  answers:
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_M08_00
+  - text: shoulder
+    code: shoulder
+    next: q_M08_01
+  - text: of elbow
+    code: of_elbow
+    next: q_M08_02
+  - text: wrist
+    code: wrist
+    next: q_M08_03
+  - text: hand
+    code: hand
+    next: q_M08_04
+  - text: hip
+    code: hip
+    next: q_M08_05
+  - text: knee
+    code: knee
+    next: q_M08_06
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M08_07
+  - text: vertebrae
+    code: vertebrae
+    next: t_M08_08
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M08_09
+  - text: other specified site
+    code: other_specified_site
+    next: t_M08_0A
+- id: q_M08_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M08_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M08_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M08_219
+- id: q_M08_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M08_221
+  - text: left elbow
+    code: left_elbow
+    next: t_M08_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M08_229
+- id: q_M08_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M08_231
+  - text: left wrist
+    code: left_wrist
+    next: t_M08_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M08_239
+- id: q_M08_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M08_241
+  - text: left hand
+    code: left_hand
+    next: t_M08_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M08_249
+- id: q_M08_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M08_251
+  - text: left hip
+    code: left_hip
+    next: t_M08_252
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M08_259
+- id: q_M08_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M08_261
+  - text: left knee
+    code: left_knee
+    next: t_M08_262
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M08_269
+- id: q_M08_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M08_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M08_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M08_279
+- id: q_M08_2
+  type: question
+  question: 'Select the specific type of juvenile rheumatoid arthritis with systemic onset:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M08_20
+  - text: shoulder
+    code: shoulder
+    next: q_M08_21
+  - text: elbow
+    code: elbow
+    next: q_M08_22
+  - text: wrist
+    code: wrist
+    next: q_M08_23
+  - text: hand
+    code: hand
+    next: q_M08_24
+  - text: hip
+    code: hip
+    next: q_M08_25
+  - text: knee
+    code: knee
+    next: q_M08_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M08_27
+  - text: vertebrae
+    code: vertebrae
+    next: t_M08_28
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M08_29
+  - text: other specified site
+    code: other_specified_site
+    next: t_M08_2A
+- id: q_M08_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M08_411
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M08_412
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M08_419
+- id: q_M08_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M08_421
+  - text: left elbow
+    code: left_elbow
+    next: t_M08_422
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M08_429
+- id: q_M08_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M08_431
+  - text: left wrist
+    code: left_wrist
+    next: t_M08_432
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M08_439
+- id: q_M08_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M08_441
+  - text: left hand
+    code: left_hand
+    next: t_M08_442
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M08_449
+- id: q_M08_45
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M08_451
+  - text: left hip
+    code: left_hip
+    next: t_M08_452
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M08_459
+- id: q_M08_46
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M08_461
+  - text: left knee
+    code: left_knee
+    next: t_M08_462
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M08_469
+- id: q_M08_47
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M08_471
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M08_472
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M08_479
+- id: q_M08_4
+  type: question
+  question: 'Select the specific type of pauciarticular juvenile rheumatoid arthritis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M08_40
+  - text: shoulder
+    code: shoulder
+    next: q_M08_41
+  - text: elbow
+    code: elbow
+    next: q_M08_42
+  - text: wrist
+    code: wrist
+    next: q_M08_43
+  - text: hand
+    code: hand
+    next: q_M08_44
+  - text: hip
+    code: hip
+    next: q_M08_45
+  - text: knee
+    code: knee
+    next: q_M08_46
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M08_47
+  - text: vertebrae
+    code: vertebrae
+    next: t_M08_48
+  - text: other specified site
+    code: other_specified_site
+    next: t_M08_4A
+- id: q_M08_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M08_811
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M08_812
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M08_819
+- id: q_M08_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M08_821
+  - text: left elbow
+    code: left_elbow
+    next: t_M08_822
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M08_829
+- id: q_M08_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M08_831
+  - text: left wrist
+    code: left_wrist
+    next: t_M08_832
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M08_839
+- id: q_M08_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M08_841
+  - text: left hand
+    code: left_hand
+    next: t_M08_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M08_849
+- id: q_M08_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M08_851
+  - text: left hip
+    code: left_hip
+    next: t_M08_852
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M08_859
+- id: q_M08_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M08_861
+  - text: left knee
+    code: left_knee
+    next: t_M08_862
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M08_869
+- id: q_M08_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M08_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M08_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M08_879
+- id: q_M08_8
+  type: question
+  question: 'Select the specific type of other juvenile arthritis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M08_80
+  - text: shoulder
+    code: shoulder
+    next: q_M08_81
+  - text: elbow
+    code: elbow
+    next: q_M08_82
+  - text: wrist
+    code: wrist
+    next: q_M08_83
+  - text: hand
+    code: hand
+    next: q_M08_84
+  - text: hip
+    code: hip
+    next: q_M08_85
+  - text: knee
+    code: knee
+    next: q_M08_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M08_87
+  - text: other specified site
+    code: other_specified_site
+    next: t_M08_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M08_89
+- id: q_M08_91
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M08_911
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M08_912
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M08_919
+- id: q_M08_92
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: t_M08_921
+  - text: left elbow
+    code: left_elbow
+    next: t_M08_922
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M08_929
+- id: q_M08_93
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M08_931
+  - text: left wrist
+    code: left_wrist
+    next: t_M08_932
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M08_939
+- id: q_M08_94
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M08_941
+  - text: left hand
+    code: left_hand
+    next: t_M08_942
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M08_949
+- id: q_M08_95
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: t_M08_951
+  - text: left hip
+    code: left_hip
+    next: t_M08_952
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M08_959
+- id: q_M08_96
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: t_M08_961
+  - text: left knee
+    code: left_knee
+    next: t_M08_962
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M08_969
+- id: q_M08_97
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M08_971
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M08_972
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M08_979
+- id: q_M08_9
+  type: question
+  question: 'Select the specific type of juvenile arthritis, unspecified:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M08_90
+  - text: shoulder
+    code: shoulder
+    next: q_M08_91
+  - text: elbow
+    code: elbow
+    next: q_M08_92
+  - text: wrist
+    code: wrist
+    next: q_M08_93
+  - text: hand
+    code: hand
+    next: q_M08_94
+  - text: hip
+    code: hip
+    next: q_M08_95
+  - text: knee
+    code: knee
+    next: q_M08_96
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M08_97
+  - text: vertebrae
+    code: vertebrae
+    next: t_M08_98
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M08_99
+  - text: other specified site
+    code: other_specified_site
+    next: t_M08_9A
+- id: t_M08_00
+  type: terminal
+  code: M08.00
+  description: Unspecified juvenile rheumatoid arthritis of unspecified site
+- id: t_M08_011
+  type: terminal
+  code: M08.011
+  description: Unspecified juvenile rheumatoid arthritis, right shoulder
+- id: t_M08_012
+  type: terminal
+  code: M08.012
+  description: Unspecified juvenile rheumatoid arthritis, left shoulder
+- id: t_M08_019
+  type: terminal
+  code: M08.019
+  description: Unspecified juvenile rheumatoid arthritis, unspecified shoulder
+- id: t_M08_021
+  type: terminal
+  code: M08.021
+  description: Unspecified juvenile rheumatoid arthritis, right elbow
+- id: t_M08_022
+  type: terminal
+  code: M08.022
+  description: Unspecified juvenile rheumatoid arthritis, left elbow
+- id: t_M08_029
+  type: terminal
+  code: M08.029
+  description: Unspecified juvenile rheumatoid arthritis, unspecified elbow
+- id: t_M08_031
+  type: terminal
+  code: M08.031
+  description: Unspecified juvenile rheumatoid arthritis, right wrist
+- id: t_M08_032
+  type: terminal
+  code: M08.032
+  description: Unspecified juvenile rheumatoid arthritis, left wrist
+- id: t_M08_039
+  type: terminal
+  code: M08.039
+  description: Unspecified juvenile rheumatoid arthritis, unspecified wrist
+- id: t_M08_041
+  type: terminal
+  code: M08.041
+  description: Unspecified juvenile rheumatoid arthritis, right hand
+- id: t_M08_042
+  type: terminal
+  code: M08.042
+  description: Unspecified juvenile rheumatoid arthritis, left hand
+- id: t_M08_049
+  type: terminal
+  code: M08.049
+  description: Unspecified juvenile rheumatoid arthritis, unspecified hand
+- id: t_M08_051
+  type: terminal
+  code: M08.051
+  description: Unspecified juvenile rheumatoid arthritis, right hip
+- id: t_M08_052
+  type: terminal
+  code: M08.052
+  description: Unspecified juvenile rheumatoid arthritis, left hip
+- id: t_M08_059
+  type: terminal
+  code: M08.059
+  description: Unspecified juvenile rheumatoid arthritis, unspecified hip
+- id: t_M08_061
+  type: terminal
+  code: M08.061
+  description: Unspecified juvenile rheumatoid arthritis, right knee
+- id: t_M08_062
+  type: terminal
+  code: M08.062
+  description: Unspecified juvenile rheumatoid arthritis, left knee
+- id: t_M08_069
+  type: terminal
+  code: M08.069
+  description: Unspecified juvenile rheumatoid arthritis, unspecified knee
+- id: t_M08_071
+  type: terminal
+  code: M08.071
+  description: Unspecified juvenile rheumatoid arthritis, right ankle and foot
+- id: t_M08_072
+  type: terminal
+  code: M08.072
+  description: Unspecified juvenile rheumatoid arthritis, left ankle and foot
+- id: t_M08_079
+  type: terminal
+  code: M08.079
+  description: Unspecified juvenile rheumatoid arthritis, unspecified ankle and foot
+- id: t_M08_08
+  type: terminal
+  code: M08.08
+  description: Unspecified juvenile rheumatoid arthritis, vertebrae
+- id: t_M08_09
+  type: terminal
+  code: M08.09
+  description: Unspecified juvenile rheumatoid arthritis, multiple sites
+- id: t_M08_0A
+  type: terminal
+  code: M08.0A
+  description: Unspecified juvenile rheumatoid arthritis, other specified site
+- id: t_M08_1
+  type: terminal
+  code: M08.1
+  description: Juvenile ankylosing spondylitis
+- id: t_M08_20
+  type: terminal
+  code: M08.20
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified site
+- id: t_M08_211
+  type: terminal
+  code: M08.211
+  description: Juvenile rheumatoid arthritis with systemic onset, right shoulder
+- id: t_M08_212
+  type: terminal
+  code: M08.212
+  description: Juvenile rheumatoid arthritis with systemic onset, left shoulder
+- id: t_M08_219
+  type: terminal
+  code: M08.219
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified shoulder
+- id: t_M08_221
+  type: terminal
+  code: M08.221
+  description: Juvenile rheumatoid arthritis with systemic onset, right elbow
+- id: t_M08_222
+  type: terminal
+  code: M08.222
+  description: Juvenile rheumatoid arthritis with systemic onset, left elbow
+- id: t_M08_229
+  type: terminal
+  code: M08.229
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified elbow
+- id: t_M08_231
+  type: terminal
+  code: M08.231
+  description: Juvenile rheumatoid arthritis with systemic onset, right wrist
+- id: t_M08_232
+  type: terminal
+  code: M08.232
+  description: Juvenile rheumatoid arthritis with systemic onset, left wrist
+- id: t_M08_239
+  type: terminal
+  code: M08.239
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified wrist
+- id: t_M08_241
+  type: terminal
+  code: M08.241
+  description: Juvenile rheumatoid arthritis with systemic onset, right hand
+- id: t_M08_242
+  type: terminal
+  code: M08.242
+  description: Juvenile rheumatoid arthritis with systemic onset, left hand
+- id: t_M08_249
+  type: terminal
+  code: M08.249
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified hand
+- id: t_M08_251
+  type: terminal
+  code: M08.251
+  description: Juvenile rheumatoid arthritis with systemic onset, right hip
+- id: t_M08_252
+  type: terminal
+  code: M08.252
+  description: Juvenile rheumatoid arthritis with systemic onset, left hip
+- id: t_M08_259
+  type: terminal
+  code: M08.259
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified hip
+- id: t_M08_261
+  type: terminal
+  code: M08.261
+  description: Juvenile rheumatoid arthritis with systemic onset, right knee
+- id: t_M08_262
+  type: terminal
+  code: M08.262
+  description: Juvenile rheumatoid arthritis with systemic onset, left knee
+- id: t_M08_269
+  type: terminal
+  code: M08.269
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified knee
+- id: t_M08_271
+  type: terminal
+  code: M08.271
+  description: Juvenile rheumatoid arthritis with systemic onset, right ankle and foot
+- id: t_M08_272
+  type: terminal
+  code: M08.272
+  description: Juvenile rheumatoid arthritis with systemic onset, left ankle and foot
+- id: t_M08_279
+  type: terminal
+  code: M08.279
+  description: Juvenile rheumatoid arthritis with systemic onset, unspecified ankle and foot
+- id: t_M08_28
+  type: terminal
+  code: M08.28
+  description: Juvenile rheumatoid arthritis with systemic onset, vertebrae
+- id: t_M08_29
+  type: terminal
+  code: M08.29
+  description: Juvenile rheumatoid arthritis with systemic onset, multiple sites
+- id: t_M08_2A
+  type: terminal
+  code: M08.2A
+  description: Juvenile rheumatoid arthritis with systemic onset, other specified site
+- id: t_M08_3
+  type: terminal
+  code: M08.3
+  description: Juvenile rheumatoid polyarthritis (seronegative)
+- id: t_M08_40
+  type: terminal
+  code: M08.40
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified site
+- id: t_M08_411
+  type: terminal
+  code: M08.411
+  description: Pauciarticular juvenile rheumatoid arthritis, right shoulder
+- id: t_M08_412
+  type: terminal
+  code: M08.412
+  description: Pauciarticular juvenile rheumatoid arthritis, left shoulder
+- id: t_M08_419
+  type: terminal
+  code: M08.419
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified shoulder
+- id: t_M08_421
+  type: terminal
+  code: M08.421
+  description: Pauciarticular juvenile rheumatoid arthritis, right elbow
+- id: t_M08_422
+  type: terminal
+  code: M08.422
+  description: Pauciarticular juvenile rheumatoid arthritis, left elbow
+- id: t_M08_429
+  type: terminal
+  code: M08.429
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified elbow
+- id: t_M08_431
+  type: terminal
+  code: M08.431
+  description: Pauciarticular juvenile rheumatoid arthritis, right wrist
+- id: t_M08_432
+  type: terminal
+  code: M08.432
+  description: Pauciarticular juvenile rheumatoid arthritis, left wrist
+- id: t_M08_439
+  type: terminal
+  code: M08.439
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified wrist
+- id: t_M08_441
+  type: terminal
+  code: M08.441
+  description: Pauciarticular juvenile rheumatoid arthritis, right hand
+- id: t_M08_442
+  type: terminal
+  code: M08.442
+  description: Pauciarticular juvenile rheumatoid arthritis, left hand
+- id: t_M08_449
+  type: terminal
+  code: M08.449
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified hand
+- id: t_M08_451
+  type: terminal
+  code: M08.451
+  description: Pauciarticular juvenile rheumatoid arthritis, right hip
+- id: t_M08_452
+  type: terminal
+  code: M08.452
+  description: Pauciarticular juvenile rheumatoid arthritis, left hip
+- id: t_M08_459
+  type: terminal
+  code: M08.459
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified hip
+- id: t_M08_461
+  type: terminal
+  code: M08.461
+  description: Pauciarticular juvenile rheumatoid arthritis, right knee
+- id: t_M08_462
+  type: terminal
+  code: M08.462
+  description: Pauciarticular juvenile rheumatoid arthritis, left knee
+- id: t_M08_469
+  type: terminal
+  code: M08.469
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified knee
+- id: t_M08_471
+  type: terminal
+  code: M08.471
+  description: Pauciarticular juvenile rheumatoid arthritis, right ankle and foot
+- id: t_M08_472
+  type: terminal
+  code: M08.472
+  description: Pauciarticular juvenile rheumatoid arthritis, left ankle and foot
+- id: t_M08_479
+  type: terminal
+  code: M08.479
+  description: Pauciarticular juvenile rheumatoid arthritis, unspecified ankle and foot
+- id: t_M08_48
+  type: terminal
+  code: M08.48
+  description: Pauciarticular juvenile rheumatoid arthritis, vertebrae
+- id: t_M08_4A
+  type: terminal
+  code: M08.4A
+  description: Pauciarticular juvenile rheumatoid arthritis, other specified site
+- id: t_M08_80
+  type: terminal
+  code: M08.80
+  description: Other juvenile arthritis, unspecified site
+- id: t_M08_811
+  type: terminal
+  code: M08.811
+  description: Other juvenile arthritis, right shoulder
+- id: t_M08_812
+  type: terminal
+  code: M08.812
+  description: Other juvenile arthritis, left shoulder
+- id: t_M08_819
+  type: terminal
+  code: M08.819
+  description: Other juvenile arthritis, unspecified shoulder
+- id: t_M08_821
+  type: terminal
+  code: M08.821
+  description: Other juvenile arthritis, right elbow
+- id: t_M08_822
+  type: terminal
+  code: M08.822
+  description: Other juvenile arthritis, left elbow
+- id: t_M08_829
+  type: terminal
+  code: M08.829
+  description: Other juvenile arthritis, unspecified elbow
+- id: t_M08_831
+  type: terminal
+  code: M08.831
+  description: Other juvenile arthritis, right wrist
+- id: t_M08_832
+  type: terminal
+  code: M08.832
+  description: Other juvenile arthritis, left wrist
+- id: t_M08_839
+  type: terminal
+  code: M08.839
+  description: Other juvenile arthritis, unspecified wrist
+- id: t_M08_841
+  type: terminal
+  code: M08.841
+  description: Other juvenile arthritis, right hand
+- id: t_M08_842
+  type: terminal
+  code: M08.842
+  description: Other juvenile arthritis, left hand
+- id: t_M08_849
+  type: terminal
+  code: M08.849
+  description: Other juvenile arthritis, unspecified hand
+- id: t_M08_851
+  type: terminal
+  code: M08.851
+  description: Other juvenile arthritis, right hip
+- id: t_M08_852
+  type: terminal
+  code: M08.852
+  description: Other juvenile arthritis, left hip
+- id: t_M08_859
+  type: terminal
+  code: M08.859
+  description: Other juvenile arthritis, unspecified hip
+- id: t_M08_861
+  type: terminal
+  code: M08.861
+  description: Other juvenile arthritis, right knee
+- id: t_M08_862
+  type: terminal
+  code: M08.862
+  description: Other juvenile arthritis, left knee
+- id: t_M08_869
+  type: terminal
+  code: M08.869
+  description: Other juvenile arthritis, unspecified knee
+- id: t_M08_871
+  type: terminal
+  code: M08.871
+  description: Other juvenile arthritis, right ankle and foot
+- id: t_M08_872
+  type: terminal
+  code: M08.872
+  description: Other juvenile arthritis, left ankle and foot
+- id: t_M08_879
+  type: terminal
+  code: M08.879
+  description: Other juvenile arthritis, unspecified ankle and foot
+- id: t_M08_88
+  type: terminal
+  code: M08.88
+  description: Other juvenile arthritis, other specified site
+- id: t_M08_89
+  type: terminal
+  code: M08.89
+  description: Other juvenile arthritis, multiple sites
+- id: t_M08_90
+  type: terminal
+  code: M08.90
+  description: Juvenile arthritis, unspecified, unspecified site
+- id: t_M08_911
+  type: terminal
+  code: M08.911
+  description: Juvenile arthritis, unspecified, right shoulder
+- id: t_M08_912
+  type: terminal
+  code: M08.912
+  description: Juvenile arthritis, unspecified, left shoulder
+- id: t_M08_919
+  type: terminal
+  code: M08.919
+  description: Juvenile arthritis, unspecified, unspecified shoulder
+- id: t_M08_921
+  type: terminal
+  code: M08.921
+  description: Juvenile arthritis, unspecified, right elbow
+- id: t_M08_922
+  type: terminal
+  code: M08.922
+  description: Juvenile arthritis, unspecified, left elbow
+- id: t_M08_929
+  type: terminal
+  code: M08.929
+  description: Juvenile arthritis, unspecified, unspecified elbow
+- id: t_M08_931
+  type: terminal
+  code: M08.931
+  description: Juvenile arthritis, unspecified, right wrist
+- id: t_M08_932
+  type: terminal
+  code: M08.932
+  description: Juvenile arthritis, unspecified, left wrist
+- id: t_M08_939
+  type: terminal
+  code: M08.939
+  description: Juvenile arthritis, unspecified, unspecified wrist
+- id: t_M08_941
+  type: terminal
+  code: M08.941
+  description: Juvenile arthritis, unspecified, right hand
+- id: t_M08_942
+  type: terminal
+  code: M08.942
+  description: Juvenile arthritis, unspecified, left hand
+- id: t_M08_949
+  type: terminal
+  code: M08.949
+  description: Juvenile arthritis, unspecified, unspecified hand
+- id: t_M08_951
+  type: terminal
+  code: M08.951
+  description: Juvenile arthritis, unspecified, right hip
+- id: t_M08_952
+  type: terminal
+  code: M08.952
+  description: Juvenile arthritis, unspecified, left hip
+- id: t_M08_959
+  type: terminal
+  code: M08.959
+  description: Juvenile arthritis, unspecified, unspecified hip
+- id: t_M08_961
+  type: terminal
+  code: M08.961
+  description: Juvenile arthritis, unspecified, right knee
+- id: t_M08_962
+  type: terminal
+  code: M08.962
+  description: Juvenile arthritis, unspecified, left knee
+- id: t_M08_969
+  type: terminal
+  code: M08.969
+  description: Juvenile arthritis, unspecified, unspecified knee
+- id: t_M08_971
+  type: terminal
+  code: M08.971
+  description: Juvenile arthritis, unspecified, right ankle and foot
+- id: t_M08_972
+  type: terminal
+  code: M08.972
+  description: Juvenile arthritis, unspecified, left ankle and foot
+- id: t_M08_979
+  type: terminal
+  code: M08.979
+  description: Juvenile arthritis, unspecified, unspecified ankle and foot
+- id: t_M08_98
+  type: terminal
+  code: M08.98
+  description: Juvenile arthritis, unspecified, vertebrae
+- id: t_M08_99
+  type: terminal
+  code: M08.99
+  description: Juvenile arthritis, unspecified, multiple sites
+- id: t_M08_9A
+  type: terminal
+  code: M08.9A
+  description: Juvenile arthritis, unspecified, other specified site

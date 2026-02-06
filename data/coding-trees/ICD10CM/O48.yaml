@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O48
+  title: Late pregnancy
+  description: Guided coding for late pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O48
+nodes:
+- id: q_O48
+  type: question
+  question: 'Select the specific type of late pregnancy:'
+  answers:
+  - text: Post-term pregnancy
+    code: post_term_pregnancy
+    next: t_O48_0
+  - text: Prolonged pregnancy
+    code: prolonged_pregnancy
+    next: t_O48_1
+- id: t_O48_0
+  type: terminal
+  code: O48.0
+  description: Post-term pregnancy
+- id: t_O48_1
+  type: terminal
+  code: O48.1
+  description: Prolonged pregnancy

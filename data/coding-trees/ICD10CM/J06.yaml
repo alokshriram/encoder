@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J06
+  title: Acute upper respiratory infections of multiple and unspecified sites
+  description: Guided coding for acute upper respiratory infections of multiple and unspecified sites
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J06
+nodes:
+- id: q_J06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: laryngopharyngitis
+    code: laryngopharyngitis
+    next: t_J06_0
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_J06_9
+- id: t_J06_0
+  type: terminal
+  code: J06.0
+  description: Acute laryngopharyngitis
+- id: t_J06_9
+  type: terminal
+  code: J06.9
+  description: Acute upper respiratory infection, unspecified

@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q70
+  title: Syndactyly
+  description: Guided coding for syndactyly
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q70
+nodes:
+- id: q_Q70
+  type: question
+  question: 'Select the specific type of syndactyly:'
+  answers:
+  - text: Fused fingers
+    code: fused_fingers
+    next: q_Q70_0
+  - text: Webbed fingers
+    code: webbed_fingers
+    next: q_Q70_1
+  - text: Fused toes
+    code: fused_toes
+    next: q_Q70_2
+  - text: Webbed toes
+    code: webbed_toes
+    next: q_Q70_3
+  - text: Polysyndactyly, unspecified
+    code: polysyndactyly_unspecified
+    next: t_Q70_4
+  - text: unspecified
+    code: unspecified
+    next: t_Q70_9
+- id: q_Q70_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_Q70_00
+  - text: right hand
+    code: right_hand
+    next: t_Q70_01
+  - text: left hand
+    code: left_hand
+    next: t_Q70_02
+  - text: bilateral
+    code: bilateral
+    next: t_Q70_03
+- id: q_Q70_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_Q70_10
+  - text: right hand
+    code: right_hand
+    next: t_Q70_11
+  - text: left hand
+    code: left_hand
+    next: t_Q70_12
+  - text: bilateral
+    code: bilateral
+    next: t_Q70_13
+- id: q_Q70_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q70_20
+  - text: right foot
+    code: right_foot
+    next: t_Q70_21
+  - text: left foot
+    code: left_foot
+    next: t_Q70_22
+  - text: bilateral
+    code: bilateral
+    next: t_Q70_23
+- id: q_Q70_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_Q70_30
+  - text: right foot
+    code: right_foot
+    next: t_Q70_31
+  - text: left foot
+    code: left_foot
+    next: t_Q70_32
+  - text: bilateral
+    code: bilateral
+    next: t_Q70_33
+- id: t_Q70_00
+  type: terminal
+  code: Q70.00
+  description: Fused fingers, unspecified hand
+- id: t_Q70_01
+  type: terminal
+  code: Q70.01
+  description: Fused fingers, right hand
+- id: t_Q70_02
+  type: terminal
+  code: Q70.02
+  description: Fused fingers, left hand
+- id: t_Q70_03
+  type: terminal
+  code: Q70.03
+  description: Fused fingers, bilateral
+- id: t_Q70_10
+  type: terminal
+  code: Q70.10
+  description: Webbed fingers, unspecified hand
+- id: t_Q70_11
+  type: terminal
+  code: Q70.11
+  description: Webbed fingers, right hand
+- id: t_Q70_12
+  type: terminal
+  code: Q70.12
+  description: Webbed fingers, left hand
+- id: t_Q70_13
+  type: terminal
+  code: Q70.13
+  description: Webbed fingers, bilateral
+- id: t_Q70_20
+  type: terminal
+  code: Q70.20
+  description: Fused toes, unspecified foot
+- id: t_Q70_21
+  type: terminal
+  code: Q70.21
+  description: Fused toes, right foot
+- id: t_Q70_22
+  type: terminal
+  code: Q70.22
+  description: Fused toes, left foot
+- id: t_Q70_23
+  type: terminal
+  code: Q70.23
+  description: Fused toes, bilateral
+- id: t_Q70_30
+  type: terminal
+  code: Q70.30
+  description: Webbed toes, unspecified foot
+- id: t_Q70_31
+  type: terminal
+  code: Q70.31
+  description: Webbed toes, right foot
+- id: t_Q70_32
+  type: terminal
+  code: Q70.32
+  description: Webbed toes, left foot
+- id: t_Q70_33
+  type: terminal
+  code: Q70.33
+  description: Webbed toes, bilateral
+- id: t_Q70_4
+  type: terminal
+  code: Q70.4
+  description: Polysyndactyly, unspecified
+- id: t_Q70_9
+  type: terminal
+  code: Q70.9
+  description: Syndactyly, unspecified

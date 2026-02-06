@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R46
+  title: Symptoms and signs involving appearance and behavior
+  description: Guided coding for symptoms and signs involving appearance and behavior
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R46
+nodes:
+- id: q_R46
+  type: question
+  question: 'Select the specific type of symptoms and signs involving appearance and behavior:'
+  answers:
+  - text: Very low level of personal hygiene
+    code: very_low_level_of_personal_hyg
+    next: t_R46_0
+  - text: Bizarre personal appearance
+    code: bizarre_personal_appearance
+    next: t_R46_1
+  - text: Strange and inexplicable behavior
+    code: strange_and_inexplicable_behav
+    next: t_R46_2
+  - text: Overactivity
+    code: overactivity
+    next: t_R46_3
+  - text: Slowness and poor responsiveness
+    code: slowness_and_poor_responsivene
+    next: t_R46_4
+  - text: Suspiciousness and marked evasiveness
+    code: suspiciousness_and_marked_evas
+    next: t_R46_5
+  - text: Undue concern and preoccupation with stressful events
+    code: undue_concern_and_preoccupatio
+    next: t_R46_6
+  - text: Verbosity and circumstantial detail obscuring reason for contact
+    code: verbosity_and_circumstantial_d
+    next: t_R46_7
+  - text: Other symptoms and signs involving appearance and behavior
+    code: other_symptoms_and_signs_invol
+    next: q_R46_8
+- id: q_R46_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Obsessive-compulsive behavior
+    code: obsessive_compulsive_behavior
+    next: t_R46_81
+  - text: Other symptoms and signs involving appearance and behavior
+    code: other_symptoms_and_signs_invol
+    next: t_R46_89
+- id: t_R46_0
+  type: terminal
+  code: R46.0
+  description: Very low level of personal hygiene
+- id: t_R46_1
+  type: terminal
+  code: R46.1
+  description: Bizarre personal appearance
+- id: t_R46_2
+  type: terminal
+  code: R46.2
+  description: Strange and inexplicable behavior
+- id: t_R46_3
+  type: terminal
+  code: R46.3
+  description: Overactivity
+- id: t_R46_4
+  type: terminal
+  code: R46.4
+  description: Slowness and poor responsiveness
+- id: t_R46_5
+  type: terminal
+  code: R46.5
+  description: Suspiciousness and marked evasiveness
+- id: t_R46_6
+  type: terminal
+  code: R46.6
+  description: Undue concern and preoccupation with stressful events
+- id: t_R46_7
+  type: terminal
+  code: R46.7
+  description: Verbosity and circumstantial detail obscuring reason for contact
+- id: t_R46_81
+  type: terminal
+  code: R46.81
+  description: Obsessive-compulsive behavior
+- id: t_R46_89
+  type: terminal
+  code: R46.89
+  description: Other symptoms and signs involving appearance and behavior

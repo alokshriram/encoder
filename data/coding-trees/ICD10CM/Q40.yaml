@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q40
+  title: Other congenital malformations of upper alimentary tract
+  description: Guided coding for other congenital malformations of upper alimentary tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q40
+nodes:
+- id: q_Q40
+  type: question
+  question: 'Select the specific type of other congenital malformations of upper alimentary tract:'
+  answers:
+  - text: Congenital hypertrophic pyloric stenosis
+    code: congenital_hypertrophic_pylori
+    next: t_Q40_0
+  - text: Congenital hiatus hernia
+    code: congenital_hiatus_hernia
+    next: t_Q40_1
+  - text: specified congenital malformations of stomach
+    code: specified_congenital_malformat
+    next: t_Q40_2
+  - text: Congenital malformation of stomach, unspecified
+    code: congenital_malformation_of_sto
+    next: t_Q40_3
+  - text: specified congenital malformations of upper alimentary tract
+    code: specified_congenital_malformat_2
+    next: t_Q40_8
+  - text: Congenital malformation of upper alimentary tract, unspecified
+    code: congenital_malformation_of_upp
+    next: t_Q40_9
+- id: t_Q40_0
+  type: terminal
+  code: Q40.0
+  description: Congenital hypertrophic pyloric stenosis
+- id: t_Q40_1
+  type: terminal
+  code: Q40.1
+  description: Congenital hiatus hernia
+- id: t_Q40_2
+  type: terminal
+  code: Q40.2
+  description: Other specified congenital malformations of stomach
+- id: t_Q40_3
+  type: terminal
+  code: Q40.3
+  description: Congenital malformation of stomach, unspecified
+- id: t_Q40_8
+  type: terminal
+  code: Q40.8
+  description: Other specified congenital malformations of upper alimentary tract
+- id: t_Q40_9
+  type: terminal
+  code: Q40.9
+  description: Congenital malformation of upper alimentary tract, unspecified

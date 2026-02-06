@@ -1,0 +1,351 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H52
+  title: Disorders of refraction and accommodation
+  description: Guided coding for disorders of refraction and accommodation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H52
+nodes:
+- id: q_H52
+  type: question
+  question: 'Select the specific type of disorders of refraction and accommodation:'
+  answers:
+  - text: Hypermetropia
+    code: hypermetropia
+    next: q_H52_0
+  - text: Myopia
+    code: myopia
+    next: q_H52_1
+  - text: Astigmatism
+    code: astigmatism
+    next: q_H52_2
+  - text: Anisometropia and aniseikonia
+    code: anisometropia_and_aniseikonia
+    next: q_H52_3
+  - text: Presbyopia
+    code: presbyopia
+    next: t_H52_4
+  - text: accommodation
+    code: accommodation
+    next: q_H52_5
+  - text: Other disorders of refraction
+    code: other_disorders_of_refraction
+    next: t_H52_6
+  - text: Unspecified disorder of refraction
+    code: unspecified_disorder_of_refrac
+    next: t_H52_7
+- id: q_H52_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_00
+  - text: right eye
+    code: right_eye
+    next: t_H52_01
+  - text: left eye
+    code: left_eye
+    next: t_H52_02
+  - text: bilateral
+    code: bilateral
+    next: t_H52_03
+- id: q_H52_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_10
+  - text: right eye
+    code: right_eye
+    next: t_H52_11
+  - text: left eye
+    code: left_eye
+    next: t_H52_12
+  - text: bilateral
+    code: bilateral
+    next: t_H52_13
+- id: q_H52_20
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_201
+  - text: left eye
+    code: left_eye
+    next: t_H52_202
+  - text: bilateral
+    code: bilateral
+    next: t_H52_203
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_209
+- id: q_H52_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_211
+  - text: left eye
+    code: left_eye
+    next: t_H52_212
+  - text: bilateral
+    code: bilateral
+    next: t_H52_213
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_219
+- id: q_H52_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_221
+  - text: left eye
+    code: left_eye
+    next: t_H52_222
+  - text: bilateral
+    code: bilateral
+    next: t_H52_223
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_229
+- id: q_H52_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified astigmatism
+    code: unspecified_astigmatism
+    next: q_H52_20
+  - text: Irregular astigmatism
+    code: irregular_astigmatism
+    next: q_H52_21
+  - text: Regular astigmatism
+    code: regular_astigmatism
+    next: q_H52_22
+- id: q_H52_3
+  type: question
+  question: 'Select the specific type of anisometropia and aniseikonia:'
+  answers:
+  - text: Anisometropia
+    code: anisometropia
+    next: t_H52_31
+  - text: Aniseikonia
+    code: aniseikonia
+    next: t_H52_32
+- id: q_H52_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_511
+  - text: left eye
+    code: left_eye
+    next: t_H52_512
+  - text: bilateral
+    code: bilateral
+    next: t_H52_513
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_519
+- id: q_H52_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_521
+  - text: left eye
+    code: left_eye
+    next: t_H52_522
+  - text: bilateral
+    code: bilateral
+    next: t_H52_523
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_529
+- id: q_H52_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H52_531
+  - text: left eye
+    code: left_eye
+    next: t_H52_532
+  - text: bilateral
+    code: bilateral
+    next: t_H52_533
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H52_539
+- id: q_H52_5
+  type: question
+  question: 'Select the specific type of disorders of accommodation:'
+  answers:
+  - text: Internal ophthalmoplegia (complete) (total)
+    code: internal_ophthalmoplegia_compl
+    next: q_H52_51
+  - text: Paresis of accommodation
+    code: paresis_of_accommodation
+    next: q_H52_52
+  - text: Spasm of accommodation
+    code: spasm_of_accommodation
+    next: q_H52_53
+- id: t_H52_00
+  type: terminal
+  code: H52.00
+  description: Hypermetropia, unspecified eye
+- id: t_H52_01
+  type: terminal
+  code: H52.01
+  description: Hypermetropia, right eye
+- id: t_H52_02
+  type: terminal
+  code: H52.02
+  description: Hypermetropia, left eye
+- id: t_H52_03
+  type: terminal
+  code: H52.03
+  description: Hypermetropia, bilateral
+- id: t_H52_10
+  type: terminal
+  code: H52.10
+  description: Myopia, unspecified eye
+- id: t_H52_11
+  type: terminal
+  code: H52.11
+  description: Myopia, right eye
+- id: t_H52_12
+  type: terminal
+  code: H52.12
+  description: Myopia, left eye
+- id: t_H52_13
+  type: terminal
+  code: H52.13
+  description: Myopia, bilateral
+- id: t_H52_201
+  type: terminal
+  code: H52.201
+  description: Unspecified astigmatism, right eye
+- id: t_H52_202
+  type: terminal
+  code: H52.202
+  description: Unspecified astigmatism, left eye
+- id: t_H52_203
+  type: terminal
+  code: H52.203
+  description: Unspecified astigmatism, bilateral
+- id: t_H52_209
+  type: terminal
+  code: H52.209
+  description: Unspecified astigmatism, unspecified eye
+- id: t_H52_211
+  type: terminal
+  code: H52.211
+  description: Irregular astigmatism, right eye
+- id: t_H52_212
+  type: terminal
+  code: H52.212
+  description: Irregular astigmatism, left eye
+- id: t_H52_213
+  type: terminal
+  code: H52.213
+  description: Irregular astigmatism, bilateral
+- id: t_H52_219
+  type: terminal
+  code: H52.219
+  description: Irregular astigmatism, unspecified eye
+- id: t_H52_221
+  type: terminal
+  code: H52.221
+  description: Regular astigmatism, right eye
+- id: t_H52_222
+  type: terminal
+  code: H52.222
+  description: Regular astigmatism, left eye
+- id: t_H52_223
+  type: terminal
+  code: H52.223
+  description: Regular astigmatism, bilateral
+- id: t_H52_229
+  type: terminal
+  code: H52.229
+  description: Regular astigmatism, unspecified eye
+- id: t_H52_31
+  type: terminal
+  code: H52.31
+  description: Anisometropia
+- id: t_H52_32
+  type: terminal
+  code: H52.32
+  description: Aniseikonia
+- id: t_H52_4
+  type: terminal
+  code: H52.4
+  description: Presbyopia
+- id: t_H52_511
+  type: terminal
+  code: H52.511
+  description: Internal ophthalmoplegia (complete) (total), right eye
+- id: t_H52_512
+  type: terminal
+  code: H52.512
+  description: Internal ophthalmoplegia (complete) (total), left eye
+- id: t_H52_513
+  type: terminal
+  code: H52.513
+  description: Internal ophthalmoplegia (complete) (total), bilateral
+- id: t_H52_519
+  type: terminal
+  code: H52.519
+  description: Internal ophthalmoplegia (complete) (total), unspecified eye
+- id: t_H52_521
+  type: terminal
+  code: H52.521
+  description: Paresis of accommodation, right eye
+- id: t_H52_522
+  type: terminal
+  code: H52.522
+  description: Paresis of accommodation, left eye
+- id: t_H52_523
+  type: terminal
+  code: H52.523
+  description: Paresis of accommodation, bilateral
+- id: t_H52_529
+  type: terminal
+  code: H52.529
+  description: Paresis of accommodation, unspecified eye
+- id: t_H52_531
+  type: terminal
+  code: H52.531
+  description: Spasm of accommodation, right eye
+- id: t_H52_532
+  type: terminal
+  code: H52.532
+  description: Spasm of accommodation, left eye
+- id: t_H52_533
+  type: terminal
+  code: H52.533
+  description: Spasm of accommodation, bilateral
+- id: t_H52_539
+  type: terminal
+  code: H52.539
+  description: Spasm of accommodation, unspecified eye
+- id: t_H52_6
+  type: terminal
+  code: H52.6
+  description: Other disorders of refraction
+- id: t_H52_7
+  type: terminal
+  code: H52.7
+  description: Unspecified disorder of refraction

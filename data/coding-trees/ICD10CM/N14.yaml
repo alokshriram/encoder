@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N14
+  title: Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions
+  description: Guided coding for drug- and heavy-metal-induced tubulo-interstitial and tubular conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N14
+nodes:
+- id: q_N14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Analgesic nephropathy
+    code: analgesic_nephropathy
+    next: t_N14_0
+  - text: Nephropathy induced by other drugs, medicaments and biological substances
+    code: nephropathy_induced_by_other_d
+    next: q_N14_1
+  - text: Nephropathy induced by unspecified drug, medicament or biological substance
+    code: nephropathy_induced_by_unspeci
+    next: t_N14_2
+  - text: Nephropathy induced by heavy metals
+    code: nephropathy_induced_by_heavy_m
+    next: t_N14_3
+  - text: Toxic nephropathy, not elsewhere classified
+    code: toxic_nephropathy_not_elsewher
+    next: t_N14_4
+- id: q_N14_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Contrast-induced nephropathy
+    code: contrast_induced_nephropathy
+    next: t_N14_11
+  - text: Nephropathy induced by other drugs, medicaments and biological substances
+    code: nephropathy_induced_by_other_d
+    next: t_N14_19
+- id: t_N14_0
+  type: terminal
+  code: N14.0
+  description: Analgesic nephropathy
+- id: t_N14_11
+  type: terminal
+  code: N14.11
+  description: Contrast-induced nephropathy
+- id: t_N14_19
+  type: terminal
+  code: N14.19
+  description: Nephropathy induced by other drugs, medicaments and biological substances
+- id: t_N14_2
+  type: terminal
+  code: N14.2
+  description: Nephropathy induced by unspecified drug, medicament or biological substance
+- id: t_N14_3
+  type: terminal
+  code: N14.3
+  description: Nephropathy induced by heavy metals
+- id: t_N14_4
+  type: terminal
+  code: N14.4
+  description: Toxic nephropathy, not elsewhere classified

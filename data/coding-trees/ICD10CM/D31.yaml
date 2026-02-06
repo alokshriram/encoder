@@ -1,0 +1,239 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D31
+  title: Benign neoplasm of eye and adnexa
+  description: Guided coding for benign neoplasm of eye and adnexa
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D31
+nodes:
+- id: q_D31
+  type: question
+  question: 'Select the specific type of benign neoplasm of eye and adnexa:'
+  answers:
+  - text: conjunctiva
+    code: conjunctiva
+    next: q_D31_0
+  - text: cornea
+    code: cornea
+    next: q_D31_1
+  - text: retina
+    code: retina
+    next: q_D31_2
+  - text: choroid
+    code: choroid
+    next: q_D31_3
+  - text: ciliary body
+    code: ciliary_body
+    next: q_D31_4
+  - text: lacrimal gland and duct
+    code: lacrimal_gland_and_duct
+    next: q_D31_5
+  - text: unspecified site of orbit
+    code: unspecified_site_of_orbit
+    next: q_D31_6
+  - text: unspecified part of eye
+    code: unspecified_part_of_eye
+    next: q_D31_9
+- id: q_D31_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified conjunctiva
+    code: unspecified_conjunctiva
+    next: t_D31_00
+  - text: right conjunctiva
+    code: right_conjunctiva
+    next: t_D31_01
+  - text: left conjunctiva
+    code: left_conjunctiva
+    next: t_D31_02
+- id: q_D31_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified cornea
+    code: unspecified_cornea
+    next: t_D31_10
+  - text: right cornea
+    code: right_cornea
+    next: t_D31_11
+  - text: left cornea
+    code: left_cornea
+    next: t_D31_12
+- id: q_D31_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified retina
+    code: unspecified_retina
+    next: t_D31_20
+  - text: right retina
+    code: right_retina
+    next: t_D31_21
+  - text: left retina
+    code: left_retina
+    next: t_D31_22
+- id: q_D31_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified choroid
+    code: unspecified_choroid
+    next: t_D31_30
+  - text: right choroid
+    code: right_choroid
+    next: t_D31_31
+  - text: left choroid
+    code: left_choroid
+    next: t_D31_32
+- id: q_D31_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ciliary body
+    code: unspecified_ciliary_body
+    next: t_D31_40
+  - text: right ciliary body
+    code: right_ciliary_body
+    next: t_D31_41
+  - text: left ciliary body
+    code: left_ciliary_body
+    next: t_D31_42
+- id: q_D31_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lacrimal gland and duct
+    code: unspecified_lacrimal_gland_and
+    next: t_D31_50
+  - text: right lacrimal gland and duct
+    code: right_lacrimal_gland_and_duct
+    next: t_D31_51
+  - text: left lacrimal gland and duct
+    code: left_lacrimal_gland_and_duct
+    next: t_D31_52
+- id: q_D31_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified orbit
+    code: unspecified_orbit
+    next: t_D31_60
+  - text: right orbit
+    code: right_orbit
+    next: t_D31_61
+  - text: left orbit
+    code: left_orbit
+    next: t_D31_62
+- id: q_D31_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_D31_90
+  - text: right eye
+    code: right_eye
+    next: t_D31_91
+  - text: left eye
+    code: left_eye
+    next: t_D31_92
+- id: t_D31_00
+  type: terminal
+  code: D31.00
+  description: Benign neoplasm of unspecified conjunctiva
+- id: t_D31_01
+  type: terminal
+  code: D31.01
+  description: Benign neoplasm of right conjunctiva
+- id: t_D31_02
+  type: terminal
+  code: D31.02
+  description: Benign neoplasm of left conjunctiva
+- id: t_D31_10
+  type: terminal
+  code: D31.10
+  description: Benign neoplasm of unspecified cornea
+- id: t_D31_11
+  type: terminal
+  code: D31.11
+  description: Benign neoplasm of right cornea
+- id: t_D31_12
+  type: terminal
+  code: D31.12
+  description: Benign neoplasm of left cornea
+- id: t_D31_20
+  type: terminal
+  code: D31.20
+  description: Benign neoplasm of unspecified retina
+- id: t_D31_21
+  type: terminal
+  code: D31.21
+  description: Benign neoplasm of right retina
+- id: t_D31_22
+  type: terminal
+  code: D31.22
+  description: Benign neoplasm of left retina
+- id: t_D31_30
+  type: terminal
+  code: D31.30
+  description: Benign neoplasm of unspecified choroid
+- id: t_D31_31
+  type: terminal
+  code: D31.31
+  description: Benign neoplasm of right choroid
+- id: t_D31_32
+  type: terminal
+  code: D31.32
+  description: Benign neoplasm of left choroid
+- id: t_D31_40
+  type: terminal
+  code: D31.40
+  description: Benign neoplasm of unspecified ciliary body
+- id: t_D31_41
+  type: terminal
+  code: D31.41
+  description: Benign neoplasm of right ciliary body
+- id: t_D31_42
+  type: terminal
+  code: D31.42
+  description: Benign neoplasm of left ciliary body
+- id: t_D31_50
+  type: terminal
+  code: D31.50
+  description: Benign neoplasm of unspecified lacrimal gland and duct
+- id: t_D31_51
+  type: terminal
+  code: D31.51
+  description: Benign neoplasm of right lacrimal gland and duct
+- id: t_D31_52
+  type: terminal
+  code: D31.52
+  description: Benign neoplasm of left lacrimal gland and duct
+- id: t_D31_60
+  type: terminal
+  code: D31.60
+  description: Benign neoplasm of unspecified site of unspecified orbit
+- id: t_D31_61
+  type: terminal
+  code: D31.61
+  description: Benign neoplasm of unspecified site of right orbit
+- id: t_D31_62
+  type: terminal
+  code: D31.62
+  description: Benign neoplasm of unspecified site of left orbit
+- id: t_D31_90
+  type: terminal
+  code: D31.90
+  description: Benign neoplasm of unspecified part of unspecified eye
+- id: t_D31_91
+  type: terminal
+  code: D31.91
+  description: Benign neoplasm of unspecified part of right eye
+- id: t_D31_92
+  type: terminal
+  code: D31.92
+  description: Benign neoplasm of unspecified part of left eye

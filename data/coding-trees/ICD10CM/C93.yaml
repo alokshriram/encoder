@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C93
+  title: Monocytic leukemia
+  description: Guided coding for monocytic leukemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C93
+nodes:
+- id: q_C93
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute monoblastic/monocytic leukemia
+    code: acute_monoblastic_monocytic_le
+    next: q_C93_0
+  - text: Chronic myelomonocytic leukemia
+    code: chronic_myelomonocytic_leukemi
+    next: q_C93_1
+  - text: Juvenile myelomonocytic leukemia
+    code: juvenile_myelomonocytic_leukem
+    next: q_C93_3
+  - text: unspecified
+    code: unspecified
+    next: q_C93_9
+  - text: Other monocytic leukemia
+    code: other_monocytic_leukemia
+    next: q_C93_Z
+- id: q_C93_0
+  type: question
+  question: 'Select the specific type of acute monoblastic/monocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C93_00
+  - text: in remission
+    code: in_remission
+    next: t_C93_01
+  - text: in relapse
+    code: in_relapse
+    next: t_C93_02
+- id: q_C93_1
+  type: question
+  question: 'Select the specific type of chronic myelomonocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C93_10
+  - text: in remission
+    code: in_remission
+    next: t_C93_11
+  - text: in relapse
+    code: in_relapse
+    next: t_C93_12
+- id: q_C93_3
+  type: question
+  question: 'Select the specific type of juvenile myelomonocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C93_30
+  - text: in remission
+    code: in_remission
+    next: t_C93_31
+  - text: in relapse
+    code: in_relapse
+    next: t_C93_32
+- id: q_C93_9
+  type: question
+  question: 'Select the specific type of monocytic leukemia, unspecified:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C93_90
+  - text: in remission
+    code: in_remission
+    next: t_C93_91
+  - text: in relapse
+    code: in_relapse
+    next: t_C93_92
+- id: q_C93_Z
+  type: question
+  question: 'Select the specific type of other monocytic leukemia:'
+  answers:
+  - text: not having achieved remission
+    code: not_having_achieved_remission
+    next: t_C93_Z0
+  - text: in remission
+    code: in_remission
+    next: t_C93_Z1
+  - text: in relapse
+    code: in_relapse
+    next: t_C93_Z2
+- id: t_C93_00
+  type: terminal
+  code: C93.00
+  description: Acute monoblastic/monocytic leukemia, not having achieved remission
+- id: t_C93_01
+  type: terminal
+  code: C93.01
+  description: Acute monoblastic/monocytic leukemia, in remission
+- id: t_C93_02
+  type: terminal
+  code: C93.02
+  description: Acute monoblastic/monocytic leukemia, in relapse
+- id: t_C93_10
+  type: terminal
+  code: C93.10
+  description: Chronic myelomonocytic leukemia not having achieved remission
+- id: t_C93_11
+  type: terminal
+  code: C93.11
+  description: Chronic myelomonocytic leukemia, in remission
+- id: t_C93_12
+  type: terminal
+  code: C93.12
+  description: Chronic myelomonocytic leukemia, in relapse
+- id: t_C93_30
+  type: terminal
+  code: C93.30
+  description: Juvenile myelomonocytic leukemia, not having achieved remission
+- id: t_C93_31
+  type: terminal
+  code: C93.31
+  description: Juvenile myelomonocytic leukemia, in remission
+- id: t_C93_32
+  type: terminal
+  code: C93.32
+  description: Juvenile myelomonocytic leukemia, in relapse
+- id: t_C93_90
+  type: terminal
+  code: C93.90
+  description: Monocytic leukemia, unspecified, not having achieved remission
+- id: t_C93_91
+  type: terminal
+  code: C93.91
+  description: Monocytic leukemia, unspecified in remission
+- id: t_C93_92
+  type: terminal
+  code: C93.92
+  description: Monocytic leukemia, unspecified in relapse
+- id: t_C93_Z0
+  type: terminal
+  code: C93.Z0
+  description: Other monocytic leukemia, not having achieved remission
+- id: t_C93_Z1
+  type: terminal
+  code: C93.Z1
+  description: Other monocytic leukemia, in remission
+- id: t_C93_Z2
+  type: terminal
+  code: C93.Z2
+  description: Other monocytic leukemia, in relapse

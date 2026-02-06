@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E56
+  title: Other vitamin deficiencies
+  description: Guided coding for other vitamin deficiencies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E56
+nodes:
+- id: q_E56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Deficiency of vitamin E
+    code: deficiency_of_vitamin_e
+    next: t_E56_0
+  - text: Deficiency of vitamin K
+    code: deficiency_of_vitamin_k
+    next: t_E56_1
+  - text: Deficiency of other vitamins
+    code: deficiency_of_other_vitamins
+    next: t_E56_8
+  - text: Vitamin deficiency, unspecified
+    code: vitamin_deficiency_unspecified
+    next: t_E56_9
+- id: t_E56_0
+  type: terminal
+  code: E56.0
+  description: Deficiency of vitamin E
+- id: t_E56_1
+  type: terminal
+  code: E56.1
+  description: Deficiency of vitamin K
+- id: t_E56_8
+  type: terminal
+  code: E56.8
+  description: Deficiency of other vitamins
+- id: t_E56_9
+  type: terminal
+  code: E56.9
+  description: Vitamin deficiency, unspecified

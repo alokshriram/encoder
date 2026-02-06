@@ -1,0 +1,344 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H73
+  title: Other disorders of tympanic membrane
+  description: Guided coding for other disorders of tympanic membrane
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H73
+nodes:
+- id: q_H73
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute myringitis
+    code: acute_myringitis
+    next: q_H73_0
+  - text: Chronic myringitis
+    code: chronic_myringitis
+    next: q_H73_1
+  - text: Unspecified myringitis
+    code: unspecified_myringitis
+    next: q_H73_2
+  - text: specified disorders of tympanic membrane
+    code: specified_disorders_of_tympani
+    next: q_H73_8
+  - text: Unspecified disorder of tympanic membrane
+    code: unspecified_disorder_of_tympan
+    next: q_H73_9
+- id: q_H73_00
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute myringitis, right ear
+    code: acute_myringitis_right_ear
+    next: t_H73_001
+  - text: Acute myringitis, left ear
+    code: acute_myringitis_left_ear
+    next: t_H73_002
+  - text: Acute myringitis, bilateral
+    code: acute_myringitis_bilateral
+    next: t_H73_003
+  - text: Acute myringitis, unspecified ear
+    code: acute_myringitis_unspecified_e
+    next: t_H73_009
+- id: q_H73_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H73_011
+  - text: left ear
+    code: left_ear
+    next: t_H73_012
+  - text: bilateral
+    code: bilateral
+    next: t_H73_013
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_019
+- id: q_H73_09
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H73_091
+  - text: left ear
+    code: left_ear
+    next: t_H73_092
+  - text: bilateral
+    code: bilateral
+    next: t_H73_093
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_099
+- id: q_H73_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Unspecified acute myringitis
+    code: unspecified_acute_myringitis
+    next: q_H73_00
+  - text: Bullous myringitis
+    code: bullous_myringitis
+    next: q_H73_01
+  - text: Other acute myringitis
+    code: other_acute_myringitis
+    next: q_H73_09
+- id: q_H73_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_10
+  - text: right ear
+    code: right_ear
+    next: t_H73_11
+  - text: left ear
+    code: left_ear
+    next: t_H73_12
+  - text: bilateral
+    code: bilateral
+    next: t_H73_13
+- id: q_H73_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_20
+  - text: right ear
+    code: right_ear
+    next: t_H73_21
+  - text: left ear
+    code: left_ear
+    next: t_H73_22
+  - text: bilateral
+    code: bilateral
+    next: t_H73_23
+- id: q_H73_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H73_811
+  - text: left ear
+    code: left_ear
+    next: t_H73_812
+  - text: bilateral
+    code: bilateral
+    next: t_H73_813
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_819
+- id: q_H73_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H73_821
+  - text: left ear
+    code: left_ear
+    next: t_H73_822
+  - text: bilateral
+    code: bilateral
+    next: t_H73_823
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_829
+- id: q_H73_89
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H73_891
+  - text: left ear
+    code: left_ear
+    next: t_H73_892
+  - text: bilateral
+    code: bilateral
+    next: t_H73_893
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_899
+- id: q_H73_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Atrophic flaccid tympanic membrane
+    code: atrophic_flaccid_tympanic_memb
+    next: q_H73_81
+  - text: Atrophic nonflaccid tympanic membrane
+    code: atrophic_nonflaccid_tympanic_m
+    next: q_H73_82
+  - text: Other specified disorders of tympanic membrane
+    code: other_specified_disorders_of_t
+    next: q_H73_89
+- id: q_H73_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H73_90
+  - text: right ear
+    code: right_ear
+    next: t_H73_91
+  - text: left ear
+    code: left_ear
+    next: t_H73_92
+  - text: bilateral
+    code: bilateral
+    next: t_H73_93
+- id: t_H73_001
+  type: terminal
+  code: H73.001
+  description: Acute myringitis, right ear
+- id: t_H73_002
+  type: terminal
+  code: H73.002
+  description: Acute myringitis, left ear
+- id: t_H73_003
+  type: terminal
+  code: H73.003
+  description: Acute myringitis, bilateral
+- id: t_H73_009
+  type: terminal
+  code: H73.009
+  description: Acute myringitis, unspecified ear
+- id: t_H73_011
+  type: terminal
+  code: H73.011
+  description: Bullous myringitis, right ear
+- id: t_H73_012
+  type: terminal
+  code: H73.012
+  description: Bullous myringitis, left ear
+- id: t_H73_013
+  type: terminal
+  code: H73.013
+  description: Bullous myringitis, bilateral
+- id: t_H73_019
+  type: terminal
+  code: H73.019
+  description: Bullous myringitis, unspecified ear
+- id: t_H73_091
+  type: terminal
+  code: H73.091
+  description: Other acute myringitis, right ear
+- id: t_H73_092
+  type: terminal
+  code: H73.092
+  description: Other acute myringitis, left ear
+- id: t_H73_093
+  type: terminal
+  code: H73.093
+  description: Other acute myringitis, bilateral
+- id: t_H73_099
+  type: terminal
+  code: H73.099
+  description: Other acute myringitis, unspecified ear
+- id: t_H73_10
+  type: terminal
+  code: H73.10
+  description: Chronic myringitis, unspecified ear
+- id: t_H73_11
+  type: terminal
+  code: H73.11
+  description: Chronic myringitis, right ear
+- id: t_H73_12
+  type: terminal
+  code: H73.12
+  description: Chronic myringitis, left ear
+- id: t_H73_13
+  type: terminal
+  code: H73.13
+  description: Chronic myringitis, bilateral
+- id: t_H73_20
+  type: terminal
+  code: H73.20
+  description: Unspecified myringitis, unspecified ear
+- id: t_H73_21
+  type: terminal
+  code: H73.21
+  description: Unspecified myringitis, right ear
+- id: t_H73_22
+  type: terminal
+  code: H73.22
+  description: Unspecified myringitis, left ear
+- id: t_H73_23
+  type: terminal
+  code: H73.23
+  description: Unspecified myringitis, bilateral
+- id: t_H73_811
+  type: terminal
+  code: H73.811
+  description: Atrophic flaccid tympanic membrane, right ear
+- id: t_H73_812
+  type: terminal
+  code: H73.812
+  description: Atrophic flaccid tympanic membrane, left ear
+- id: t_H73_813
+  type: terminal
+  code: H73.813
+  description: Atrophic flaccid tympanic membrane, bilateral
+- id: t_H73_819
+  type: terminal
+  code: H73.819
+  description: Atrophic flaccid tympanic membrane, unspecified ear
+- id: t_H73_821
+  type: terminal
+  code: H73.821
+  description: Atrophic nonflaccid tympanic membrane, right ear
+- id: t_H73_822
+  type: terminal
+  code: H73.822
+  description: Atrophic nonflaccid tympanic membrane, left ear
+- id: t_H73_823
+  type: terminal
+  code: H73.823
+  description: Atrophic nonflaccid tympanic membrane, bilateral
+- id: t_H73_829
+  type: terminal
+  code: H73.829
+  description: Atrophic nonflaccid tympanic membrane, unspecified ear
+- id: t_H73_891
+  type: terminal
+  code: H73.891
+  description: Other specified disorders of tympanic membrane, right ear
+- id: t_H73_892
+  type: terminal
+  code: H73.892
+  description: Other specified disorders of tympanic membrane, left ear
+- id: t_H73_893
+  type: terminal
+  code: H73.893
+  description: Other specified disorders of tympanic membrane, bilateral
+- id: t_H73_899
+  type: terminal
+  code: H73.899
+  description: Other specified disorders of tympanic membrane, unspecified ear
+- id: t_H73_90
+  type: terminal
+  code: H73.90
+  description: Unspecified disorder of tympanic membrane, unspecified ear
+- id: t_H73_91
+  type: terminal
+  code: H73.91
+  description: Unspecified disorder of tympanic membrane, right ear
+- id: t_H73_92
+  type: terminal
+  code: H73.92
+  description: Unspecified disorder of tympanic membrane, left ear
+- id: t_H73_93
+  type: terminal
+  code: H73.93
+  description: Unspecified disorder of tympanic membrane, bilateral

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q34
+  title: Other congenital malformations of respiratory system
+  description: Guided coding for other congenital malformations of respiratory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q34
+nodes:
+- id: q_Q34
+  type: question
+  question: 'Select the specific type of other congenital malformations of respiratory system:'
+  answers:
+  - text: Anomaly of pleura
+    code: anomaly_of_pleura
+    next: t_Q34_0
+  - text: Congenital cyst of mediastinum
+    code: congenital_cyst_of_mediastinum
+    next: t_Q34_1
+  - text: specified congenital malformations of respiratory system
+    code: specified_congenital_malformat
+    next: t_Q34_8
+  - text: Congenital malformation of respiratory system, unspecified
+    code: congenital_malformation_of_res
+    next: t_Q34_9
+- id: t_Q34_0
+  type: terminal
+  code: Q34.0
+  description: Anomaly of pleura
+- id: t_Q34_1
+  type: terminal
+  code: Q34.1
+  description: Congenital cyst of mediastinum
+- id: t_Q34_8
+  type: terminal
+  code: Q34.8
+  description: Other specified congenital malformations of respiratory system
+- id: t_Q34_9
+  type: terminal
+  code: Q34.9
+  description: Congenital malformation of respiratory system, unspecified

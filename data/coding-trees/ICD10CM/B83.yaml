@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B83
+  title: Other helminthiases
+  description: Guided coding for other helminthiases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B83
+nodes:
+- id: q_B83
+  type: question
+  question: 'Select the specific type of other helminthiases:'
+  answers:
+  - text: Visceral larva migrans
+    code: visceral_larva_migrans
+    next: t_B83_0
+  - text: Gnathostomiasis
+    code: gnathostomiasis
+    next: t_B83_1
+  - text: Angiostrongyliasis due to Parastrongylus cantonensis
+    code: angiostrongyliasis_due_to_para
+    next: t_B83_2
+  - text: Syngamiasis
+    code: syngamiasis
+    next: t_B83_3
+  - text: Internal hirudiniasis
+    code: internal_hirudiniasis
+    next: t_B83_4
+  - text: specified helminthiases
+    code: specified_helminthiases
+    next: t_B83_8
+  - text: Helminthiasis, unspecified
+    code: helminthiasis_unspecified
+    next: t_B83_9
+- id: t_B83_0
+  type: terminal
+  code: B83.0
+  description: Visceral larva migrans
+- id: t_B83_1
+  type: terminal
+  code: B83.1
+  description: Gnathostomiasis
+- id: t_B83_2
+  type: terminal
+  code: B83.2
+  description: Angiostrongyliasis due to Parastrongylus cantonensis
+- id: t_B83_3
+  type: terminal
+  code: B83.3
+  description: Syngamiasis
+- id: t_B83_4
+  type: terminal
+  code: B83.4
+  description: Internal hirudiniasis
+- id: t_B83_8
+  type: terminal
+  code: B83.8
+  description: Other specified helminthiases
+- id: t_B83_9
+  type: terminal
+  code: B83.9
+  description: Helminthiasis, unspecified

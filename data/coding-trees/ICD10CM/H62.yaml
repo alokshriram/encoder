@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H62
+  title: Disorders of external ear in diseases classified elsewhere
+  description: Guided coding for disorders of external ear in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H62
+nodes:
+- id: q_H62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Otitis externa in other diseases classified elsewhere
+    code: otitis_externa_in_other_diseas
+    next: q_H62_4
+  - text: Other disorders of external ear in diseases classified elsewhere
+    code: other_disorders_of_external_ea
+    next: q_H62_8X
+- id: q_H62_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H62_40
+  - text: right ear
+    code: right_ear
+    next: t_H62_41
+  - text: left ear
+    code: left_ear
+    next: t_H62_42
+  - text: bilateral
+    code: bilateral
+    next: t_H62_43
+- id: q_H62_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right external ear in diseases classified elsewhere
+    code: right_external_ear_in_diseases
+    next: t_H62_8X1
+  - text: left external ear in diseases classified elsewhere
+    code: left_external_ear_in_diseases_
+    next: t_H62_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H62_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H62_8X9
+- id: t_H62_40
+  type: terminal
+  code: H62.40
+  description: Otitis externa in other diseases classified elsewhere, unspecified ear
+- id: t_H62_41
+  type: terminal
+  code: H62.41
+  description: Otitis externa in other diseases classified elsewhere, right ear
+- id: t_H62_42
+  type: terminal
+  code: H62.42
+  description: Otitis externa in other diseases classified elsewhere, left ear
+- id: t_H62_43
+  type: terminal
+  code: H62.43
+  description: Otitis externa in other diseases classified elsewhere, bilateral
+- id: t_H62_8X1
+  type: terminal
+  code: H62.8X1
+  description: Other disorders of right external ear in diseases classified elsewhere
+- id: t_H62_8X2
+  type: terminal
+  code: H62.8X2
+  description: Other disorders of left external ear in diseases classified elsewhere
+- id: t_H62_8X3
+  type: terminal
+  code: H62.8X3
+  description: Other disorders of external ear in diseases classified elsewhere, bilateral
+- id: t_H62_8X9
+  type: terminal
+  code: H62.8X9
+  description: Other disorders of external ear in diseases classified elsewhere, unspecified ear

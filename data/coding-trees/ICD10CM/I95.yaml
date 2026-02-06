@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I95
+  title: Hypotension
+  description: Guided coding for hypotension
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I95
+nodes:
+- id: q_I95
+  type: question
+  question: 'Select the specific type of hypotension:'
+  answers:
+  - text: Idiopathic hypotension
+    code: idiopathic_hypotension
+    next: t_I95_0
+  - text: Orthostatic hypotension
+    code: orthostatic_hypotension
+    next: t_I95_1
+  - text: due to drugs
+    code: due_to_drugs
+    next: t_I95_2
+  - text: of hemodialysis
+    code: of_hemodialysis
+    next: t_I95_3
+  - text: Other hypotension
+    code: other_hypotension
+    next: q_I95_8
+  - text: unspecified
+    code: unspecified
+    next: t_I95_9
+- id: q_I95_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Postprocedural hypotension
+    code: postprocedural_hypotension
+    next: t_I95_81
+  - text: Other hypotension
+    code: other_hypotension
+    next: t_I95_89
+- id: t_I95_0
+  type: terminal
+  code: I95.0
+  description: Idiopathic hypotension
+- id: t_I95_1
+  type: terminal
+  code: I95.1
+  description: Orthostatic hypotension
+- id: t_I95_2
+  type: terminal
+  code: I95.2
+  description: Hypotension due to drugs
+- id: t_I95_3
+  type: terminal
+  code: I95.3
+  description: Hypotension of hemodialysis
+- id: t_I95_81
+  type: terminal
+  code: I95.81
+  description: Postprocedural hypotension
+- id: t_I95_89
+  type: terminal
+  code: I95.89
+  description: Other hypotension
+- id: t_I95_9
+  type: terminal
+  code: I95.9
+  description: Hypotension, unspecified

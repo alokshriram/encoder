@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R60
+  title: Edema, not elsewhere classified
+  description: Guided coding for edema, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R60
+nodes:
+- id: q_R60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Localized edema
+    code: localized_edema
+    next: t_R60_0
+  - text: Generalized edema
+    code: generalized_edema
+    next: t_R60_1
+  - text: unspecified
+    code: unspecified
+    next: t_R60_9
+- id: t_R60_0
+  type: terminal
+  code: R60.0
+  description: Localized edema
+- id: t_R60_1
+  type: terminal
+  code: R60.1
+  description: Generalized edema
+- id: t_R60_9
+  type: terminal
+  code: R60.9
+  description: Edema, unspecified

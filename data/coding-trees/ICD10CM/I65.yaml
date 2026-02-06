@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I65
+  title: Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction
+  description: Guided coding for occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I65
+nodes:
+- id: q_I65
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: vertebral artery
+    code: vertebral_artery
+    next: q_I65_0
+  - text: basilar artery
+    code: basilar_artery
+    next: t_I65_1
+  - text: carotid artery
+    code: carotid_artery
+    next: q_I65_2
+  - text: other precerebral arteries
+    code: other_precerebral_arteries
+    next: t_I65_8
+  - text: unspecified precerebral artery
+    code: unspecified_precerebral_artery
+    next: t_I65_9
+- id: q_I65_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right vertebral artery
+    code: right_vertebral_artery
+    next: t_I65_01
+  - text: left vertebral artery
+    code: left_vertebral_artery
+    next: t_I65_02
+  - text: bilateral vertebral arteries
+    code: bilateral_vertebral_arteries
+    next: t_I65_03
+  - text: unspecified vertebral artery
+    code: unspecified_vertebral_artery
+    next: t_I65_09
+- id: q_I65_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right carotid artery
+    code: right_carotid_artery
+    next: t_I65_21
+  - text: left carotid artery
+    code: left_carotid_artery
+    next: t_I65_22
+  - text: bilateral carotid arteries
+    code: bilateral_carotid_arteries
+    next: t_I65_23
+  - text: unspecified carotid artery
+    code: unspecified_carotid_artery
+    next: t_I65_29
+- id: t_I65_01
+  type: terminal
+  code: I65.01
+  description: Occlusion and stenosis of right vertebral artery
+- id: t_I65_02
+  type: terminal
+  code: I65.02
+  description: Occlusion and stenosis of left vertebral artery
+- id: t_I65_03
+  type: terminal
+  code: I65.03
+  description: Occlusion and stenosis of bilateral vertebral arteries
+- id: t_I65_09
+  type: terminal
+  code: I65.09
+  description: Occlusion and stenosis of unspecified vertebral artery
+- id: t_I65_1
+  type: terminal
+  code: I65.1
+  description: Occlusion and stenosis of basilar artery
+- id: t_I65_21
+  type: terminal
+  code: I65.21
+  description: Occlusion and stenosis of right carotid artery
+- id: t_I65_22
+  type: terminal
+  code: I65.22
+  description: Occlusion and stenosis of left carotid artery
+- id: t_I65_23
+  type: terminal
+  code: I65.23
+  description: Occlusion and stenosis of bilateral carotid arteries
+- id: t_I65_29
+  type: terminal
+  code: I65.29
+  description: Occlusion and stenosis of unspecified carotid artery
+- id: t_I65_8
+  type: terminal
+  code: I65.8
+  description: Occlusion and stenosis of other precerebral arteries
+- id: t_I65_9
+  type: terminal
+  code: I65.9
+  description: Occlusion and stenosis of unspecified precerebral artery

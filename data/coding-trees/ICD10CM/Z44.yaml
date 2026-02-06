@@ -1,0 +1,267 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z44
+  title: Encounter for fitting and adjustment of external prosthetic device
+  description: Guided coding for encounter for fitting and adjustment of external prosthetic device
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z44
+nodes:
+- id: q_Z44
+  type: question
+  question: 'Select the specific type of encounter for fitting and adjustment of external prosthetic device:'
+  answers:
+  - text: artificial arm
+    code: artificial_arm
+    next: q_Z44_0
+  - text: artificial leg
+    code: artificial_leg
+    next: q_Z44_1
+  - text: artificial eye
+    code: artificial_eye
+    next: q_Z44_2
+  - text: breast prosthesis
+    code: breast_prosthesis
+    next: q_Z44_3
+  - text: other external prosthetic devices
+    code: other_external_prosthetic_devi
+    next: t_Z44_8
+  - text: unspecified external prosthetic device
+    code: unspecified_external_prostheti
+    next: t_Z44_9
+- id: q_Z44_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial arm
+    code: right_artificial_arm
+    next: t_Z44_001
+  - text: left artificial arm
+    code: left_artificial_arm
+    next: t_Z44_002
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_Z44_009
+- id: q_Z44_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial arm
+    code: right_artificial_arm
+    next: t_Z44_011
+  - text: left artificial arm
+    code: left_artificial_arm
+    next: t_Z44_012
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_Z44_019
+- id: q_Z44_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right arm
+    code: right_arm
+    next: t_Z44_021
+  - text: left arm
+    code: left_arm
+    next: t_Z44_022
+  - text: unspecified arm
+    code: unspecified_arm
+    next: t_Z44_029
+- id: q_Z44_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified artificial arm
+    code: unspecified_artificial_arm
+    next: q_Z44_00
+  - text: complete artificial arm
+    code: complete_artificial_arm
+    next: q_Z44_01
+  - text: partial artificial arm
+    code: partial_artificial_arm
+    next: q_Z44_02
+- id: q_Z44_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial leg
+    code: right_artificial_leg
+    next: t_Z44_101
+  - text: left artificial leg
+    code: left_artificial_leg
+    next: t_Z44_102
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_Z44_109
+- id: q_Z44_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right artificial leg
+    code: right_artificial_leg
+    next: t_Z44_111
+  - text: left artificial leg
+    code: left_artificial_leg
+    next: t_Z44_112
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_Z44_119
+- id: q_Z44_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right leg
+    code: right_leg
+    next: t_Z44_121
+  - text: left leg
+    code: left_leg
+    next: t_Z44_122
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_Z44_129
+- id: q_Z44_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified artificial leg
+    code: unspecified_artificial_leg
+    next: q_Z44_10
+  - text: complete artificial leg
+    code: complete_artificial_leg
+    next: q_Z44_11
+  - text: partial artificial leg
+    code: partial_artificial_leg
+    next: q_Z44_12
+- id: q_Z44_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z44_20
+  - text: right eye
+    code: right_eye
+    next: t_Z44_21
+  - text: left eye
+    code: left_eye
+    next: t_Z44_22
+- id: q_Z44_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified breast
+    code: unspecified_breast
+    next: t_Z44_30
+  - text: right breast prosthesis
+    code: right_breast_prosthesis
+    next: t_Z44_31
+  - text: left breast prosthesis
+    code: left_breast_prosthesis
+    next: t_Z44_32
+- id: t_Z44_001
+  type: terminal
+  code: Z44.001
+  description: Encounter for fitting and adjustment of unspecified right artificial arm
+- id: t_Z44_002
+  type: terminal
+  code: Z44.002
+  description: Encounter for fitting and adjustment of unspecified left artificial arm
+- id: t_Z44_009
+  type: terminal
+  code: Z44.009
+  description: Encounter for fitting and adjustment of unspecified artificial arm, unspecified arm
+- id: t_Z44_011
+  type: terminal
+  code: Z44.011
+  description: Encounter for fitting and adjustment of complete right artificial arm
+- id: t_Z44_012
+  type: terminal
+  code: Z44.012
+  description: Encounter for fitting and adjustment of complete left artificial arm
+- id: t_Z44_019
+  type: terminal
+  code: Z44.019
+  description: Encounter for fitting and adjustment of complete artificial arm, unspecified arm
+- id: t_Z44_021
+  type: terminal
+  code: Z44.021
+  description: Encounter for fitting and adjustment of partial artificial right arm
+- id: t_Z44_022
+  type: terminal
+  code: Z44.022
+  description: Encounter for fitting and adjustment of partial artificial left arm
+- id: t_Z44_029
+  type: terminal
+  code: Z44.029
+  description: Encounter for fitting and adjustment of partial artificial arm, unspecified arm
+- id: t_Z44_101
+  type: terminal
+  code: Z44.101
+  description: Encounter for fitting and adjustment of unspecified right artificial leg
+- id: t_Z44_102
+  type: terminal
+  code: Z44.102
+  description: Encounter for fitting and adjustment of unspecified left artificial leg
+- id: t_Z44_109
+  type: terminal
+  code: Z44.109
+  description: Encounter for fitting and adjustment of unspecified artificial leg, unspecified leg
+- id: t_Z44_111
+  type: terminal
+  code: Z44.111
+  description: Encounter for fitting and adjustment of complete right artificial leg
+- id: t_Z44_112
+  type: terminal
+  code: Z44.112
+  description: Encounter for fitting and adjustment of complete left artificial leg
+- id: t_Z44_119
+  type: terminal
+  code: Z44.119
+  description: Encounter for fitting and adjustment of complete artificial leg, unspecified leg
+- id: t_Z44_121
+  type: terminal
+  code: Z44.121
+  description: Encounter for fitting and adjustment of partial artificial right leg
+- id: t_Z44_122
+  type: terminal
+  code: Z44.122
+  description: Encounter for fitting and adjustment of partial artificial left leg
+- id: t_Z44_129
+  type: terminal
+  code: Z44.129
+  description: Encounter for fitting and adjustment of partial artificial leg, unspecified leg
+- id: t_Z44_20
+  type: terminal
+  code: Z44.20
+  description: Encounter for fitting and adjustment of artificial eye, unspecified
+- id: t_Z44_21
+  type: terminal
+  code: Z44.21
+  description: Encounter for fitting and adjustment of artificial right eye
+- id: t_Z44_22
+  type: terminal
+  code: Z44.22
+  description: Encounter for fitting and adjustment of artificial left eye
+- id: t_Z44_30
+  type: terminal
+  code: Z44.30
+  description: Encounter for fitting and adjustment of external breast prosthesis, unspecified breast
+- id: t_Z44_31
+  type: terminal
+  code: Z44.31
+  description: Encounter for fitting and adjustment of external right breast prosthesis
+- id: t_Z44_32
+  type: terminal
+  code: Z44.32
+  description: Encounter for fitting and adjustment of external left breast prosthesis
+- id: t_Z44_8
+  type: terminal
+  code: Z44.8
+  description: Encounter for fitting and adjustment of other external prosthetic devices
+- id: t_Z44_9
+  type: terminal
+  code: Z44.9
+  description: Encounter for fitting and adjustment of unspecified external prosthetic device

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L67
+  title: Hair color and hair shaft abnormalities
+  description: Guided coding for hair color and hair shaft abnormalities
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L67
+nodes:
+- id: q_L67
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Trichorrhexis nodosa
+    code: trichorrhexis_nodosa
+    next: t_L67_0
+  - text: Variations in hair color
+    code: variations_in_hair_color
+    next: t_L67_1
+  - text: Other hair color and hair shaft abnormalities
+    code: other_hair_color_and_hair_shaf
+    next: t_L67_8
+  - text: abnormality, unspecified
+    code: abnormality_unspecified
+    next: t_L67_9
+- id: t_L67_0
+  type: terminal
+  code: L67.0
+  description: Trichorrhexis nodosa
+- id: t_L67_1
+  type: terminal
+  code: L67.1
+  description: Variations in hair color
+- id: t_L67_8
+  type: terminal
+  code: L67.8
+  description: Other hair color and hair shaft abnormalities
+- id: t_L67_9
+  type: terminal
+  code: L67.9
+  description: Hair color and hair shaft abnormality, unspecified

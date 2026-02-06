@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R16
+  title: Hepatomegaly and splenomegaly, not elsewhere classified
+  description: Guided coding for hepatomegaly and splenomegaly, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R16
+nodes:
+- id: q_R16
+  type: question
+  question: 'Select the specific type of hepatomegaly and splenomegaly, not elsewhere classified:'
+  answers:
+  - text: Hepatomegaly, not elsewhere classified
+    code: hepatomegaly_not_elsewhere_cla
+    next: t_R16_0
+  - text: Splenomegaly, not elsewhere classified
+    code: splenomegaly_not_elsewhere_cla
+    next: t_R16_1
+  - text: with splenomegaly, not elsewhere classified
+    code: with_splenomegaly_not_elsewher
+    next: t_R16_2
+- id: t_R16_0
+  type: terminal
+  code: R16.0
+  description: Hepatomegaly, not elsewhere classified
+- id: t_R16_1
+  type: terminal
+  code: R16.1
+  description: Splenomegaly, not elsewhere classified
+- id: t_R16_2
+  type: terminal
+  code: R16.2
+  description: Hepatomegaly with splenomegaly, not elsewhere classified

@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A22
+  title: Anthrax
+  description: Guided coding for anthrax
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A22
+nodes:
+- id: q_A22
+  type: question
+  question: 'Select the specific type of anthrax:'
+  answers:
+  - text: Cutaneous anthrax
+    code: cutaneous_anthrax
+    next: t_A22_0
+  - text: Pulmonary anthrax
+    code: pulmonary_anthrax
+    next: t_A22_1
+  - text: Gastrointestinal anthrax
+    code: gastrointestinal_anthrax
+    next: t_A22_2
+  - text: sepsis
+    code: sepsis
+    next: t_A22_7
+  - text: Other forms of anthrax
+    code: other_forms_of_anthrax
+    next: t_A22_8
+  - text: unspecified
+    code: unspecified
+    next: t_A22_9
+- id: t_A22_0
+  type: terminal
+  code: A22.0
+  description: Cutaneous anthrax
+- id: t_A22_1
+  type: terminal
+  code: A22.1
+  description: Pulmonary anthrax
+- id: t_A22_2
+  type: terminal
+  code: A22.2
+  description: Gastrointestinal anthrax
+- id: t_A22_7
+  type: terminal
+  code: A22.7
+  description: Anthrax sepsis
+- id: t_A22_8
+  type: terminal
+  code: A22.8
+  description: Other forms of anthrax
+- id: t_A22_9
+  type: terminal
+  code: A22.9
+  description: Anthrax, unspecified

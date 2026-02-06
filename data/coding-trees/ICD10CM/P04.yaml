@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P04
+  title: Newborn affected by noxious substances transmitted via placenta or breast milk
+  description: Guided coding for newborn affected by noxious substances transmitted via placenta or breast milk
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P04
+nodes:
+- id: q_P04
+  type: question
+  question: 'Select the specific type of newborn affected by noxious substances transmitted via placenta or breast milk:'
+  answers:
+  - text: maternal anesthesia and analgesia in pregnancy, labor and delivery
+    code: maternal_anesthesia_and_analge
+    next: t_P04_0
+  - text: other maternal medication
+    code: other_maternal_medication
+    next: q_P04_1
+  - text: maternal use of tobacco
+    code: maternal_use_of_tobacco
+    next: t_P04_2
+  - text: maternal use of alcohol
+    code: maternal_use_of_alcohol
+    next: t_P04_3
+  - text: maternal use of drugs of addiction
+    code: maternal_use_of_drugs_of_addic
+    next: q_P04_4
+  - text: maternal use of nutritional chemical substances
+    code: maternal_use_of_nutritional_ch
+    next: t_P04_5
+  - text: maternal exposure to environmental chemical substances
+    code: maternal_exposure_to_environme
+    next: t_P04_6
+  - text: other maternal noxious substances
+    code: other_maternal_noxious_substan
+    next: q_P04_8
+  - text: maternal noxious substance, unspecified
+    code: maternal_noxious_substance_uns
+    next: t_P04_9
+- id: q_P04_1
+  type: question
+  question: 'Select the specific type of newborn affected by other maternal medication:'
+  answers:
+  - text: maternal antineoplastic chemotherapy
+    code: maternal_antineoplastic_chemot
+    next: t_P04_11
+  - text: maternal cytotoxic drugs
+    code: maternal_cytotoxic_drugs
+    next: t_P04_12
+  - text: maternal use of anticonvulsants
+    code: maternal_use_of_anticonvulsant
+    next: t_P04_13
+  - text: maternal use of opiates
+    code: maternal_use_of_opiates
+    next: t_P04_14
+  - text: maternal use of antidepressants
+    code: maternal_use_of_antidepressant
+    next: t_P04_15
+  - text: maternal use of amphetamines
+    code: maternal_use_of_amphetamines
+    next: t_P04_16
+  - text: maternal use of sedative-hypnotics
+    code: maternal_use_of_sedative_hypno
+    next: t_P04_17
+  - text: Newborn affected by other maternal medication
+    code: newborn_affected_by_other_mate
+    next: t_P04_18
+  - text: maternal use of unspecified medication
+    code: maternal_use_of_unspecified_me
+    next: t_P04_19
+  - text: maternal use of anxiolytics
+    code: maternal_use_of_anxiolytics
+    next: t_P04_1A
+- id: q_P04_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified drugs of addiction
+    code: unspecified_drugs_of_addiction
+    next: t_P04_40
+  - text: cocaine
+    code: cocaine
+    next: t_P04_41
+  - text: hallucinogens
+    code: hallucinogens
+    next: t_P04_42
+  - text: other drugs of addiction
+    code: other_drugs_of_addiction
+    next: t_P04_49
+- id: q_P04_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: maternal use of cannabis
+    code: maternal_use_of_cannabis
+    next: t_P04_81
+  - text: Newborn affected by other maternal noxious substances
+    code: newborn_affected_by_other_mate
+    next: t_P04_89
+- id: t_P04_0
+  type: terminal
+  code: P04.0
+  description: Newborn affected by maternal anesthesia and analgesia in pregnancy, labor and delivery
+- id: t_P04_11
+  type: terminal
+  code: P04.11
+  description: Newborn affected by maternal antineoplastic chemotherapy
+- id: t_P04_12
+  type: terminal
+  code: P04.12
+  description: Newborn affected by maternal cytotoxic drugs
+- id: t_P04_13
+  type: terminal
+  code: P04.13
+  description: Newborn affected by maternal use of anticonvulsants
+- id: t_P04_14
+  type: terminal
+  code: P04.14
+  description: Newborn affected by maternal use of opiates
+- id: t_P04_15
+  type: terminal
+  code: P04.15
+  description: Newborn affected by maternal use of antidepressants
+- id: t_P04_16
+  type: terminal
+  code: P04.16
+  description: Newborn affected by maternal use of amphetamines
+- id: t_P04_17
+  type: terminal
+  code: P04.17
+  description: Newborn affected by maternal use of sedative-hypnotics
+- id: t_P04_18
+  type: terminal
+  code: P04.18
+  description: Newborn affected by other maternal medication
+- id: t_P04_19
+  type: terminal
+  code: P04.19
+  description: Newborn affected by maternal use of unspecified medication
+- id: t_P04_1A
+  type: terminal
+  code: P04.1A
+  description: Newborn affected by maternal use of anxiolytics
+- id: t_P04_2
+  type: terminal
+  code: P04.2
+  description: Newborn affected by maternal use of tobacco
+- id: t_P04_3
+  type: terminal
+  code: P04.3
+  description: Newborn affected by maternal use of alcohol
+- id: t_P04_40
+  type: terminal
+  code: P04.40
+  description: Newborn affected by maternal use of unspecified drugs of addiction
+- id: t_P04_41
+  type: terminal
+  code: P04.41
+  description: Newborn affected by maternal use of cocaine
+- id: t_P04_42
+  type: terminal
+  code: P04.42
+  description: Newborn affected by maternal use of hallucinogens
+- id: t_P04_49
+  type: terminal
+  code: P04.49
+  description: Newborn affected by maternal use of other drugs of addiction
+- id: t_P04_5
+  type: terminal
+  code: P04.5
+  description: Newborn affected by maternal use of nutritional chemical substances
+- id: t_P04_6
+  type: terminal
+  code: P04.6
+  description: Newborn affected by maternal exposure to environmental chemical substances
+- id: t_P04_81
+  type: terminal
+  code: P04.81
+  description: Newborn affected by maternal use of cannabis
+- id: t_P04_89
+  type: terminal
+  code: P04.89
+  description: Newborn affected by other maternal noxious substances
+- id: t_P04_9
+  type: terminal
+  code: P04.9
+  description: Newborn affected by maternal noxious substance, unspecified

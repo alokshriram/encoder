@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z56
+  title: Problems related to employment and unemployment
+  description: Guided coding for problems related to employment and unemployment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z56
+nodes:
+- id: q_Z56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unemployment, unspecified
+    code: unemployment_unspecified
+    next: t_Z56_0
+  - text: Change of job
+    code: change_of_job
+    next: t_Z56_1
+  - text: Threat of job loss
+    code: threat_of_job_loss
+    next: t_Z56_2
+  - text: Stressful work schedule
+    code: stressful_work_schedule
+    next: t_Z56_3
+  - text: Discord with boss and workmates
+    code: discord_with_boss_and_workmate
+    next: t_Z56_4
+  - text: Uncongenial work environment
+    code: uncongenial_work_environment
+    next: t_Z56_5
+  - text: Other physical and mental strain related to work
+    code: other_physical_and_mental_stra
+    next: t_Z56_6
+  - text: Other problems related to employment
+    code: other_problems_related_to_empl
+    next: q_Z56_8
+  - text: Unspecified problems related to employment
+    code: unspecified_problems_related_t
+    next: t_Z56_9
+- id: q_Z56_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Sexual harassment on the job
+    code: sexual_harassment_on_the_job
+    next: t_Z56_81
+  - text: Military deployment status
+    code: military_deployment_status
+    next: t_Z56_82
+  - text: Other problems related to employment
+    code: other_problems_related_to_empl
+    next: t_Z56_89
+- id: t_Z56_0
+  type: terminal
+  code: Z56.0
+  description: Unemployment, unspecified
+- id: t_Z56_1
+  type: terminal
+  code: Z56.1
+  description: Change of job
+- id: t_Z56_2
+  type: terminal
+  code: Z56.2
+  description: Threat of job loss
+- id: t_Z56_3
+  type: terminal
+  code: Z56.3
+  description: Stressful work schedule
+- id: t_Z56_4
+  type: terminal
+  code: Z56.4
+  description: Discord with boss and workmates
+- id: t_Z56_5
+  type: terminal
+  code: Z56.5
+  description: Uncongenial work environment
+- id: t_Z56_6
+  type: terminal
+  code: Z56.6
+  description: Other physical and mental strain related to work
+- id: t_Z56_81
+  type: terminal
+  code: Z56.81
+  description: Sexual harassment on the job
+- id: t_Z56_82
+  type: terminal
+  code: Z56.82
+  description: Military deployment status
+- id: t_Z56_89
+  type: terminal
+  code: Z56.89
+  description: Other problems related to employment
+- id: t_Z56_9
+  type: terminal
+  code: Z56.9
+  description: Unspecified problems related to employment

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G06
+  title: Intracranial and intraspinal abscess and granuloma
+  description: Guided coding for intracranial and intraspinal abscess and granuloma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G06
+nodes:
+- id: q_G06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abscess and granuloma
+    code: abscess_and_granuloma
+    next: t_G06_0
+  - text: Intraspinal abscess and granuloma
+    code: intraspinal_abscess_and_granul
+    next: t_G06_1
+  - text: Extradural and subdural abscess, unspecified
+    code: extradural_and_subdural_absces
+    next: t_G06_2
+- id: t_G06_0
+  type: terminal
+  code: G06.0
+  description: Intracranial abscess and granuloma
+- id: t_G06_1
+  type: terminal
+  code: G06.1
+  description: Intraspinal abscess and granuloma
+- id: t_G06_2
+  type: terminal
+  code: G06.2
+  description: Extradural and subdural abscess, unspecified

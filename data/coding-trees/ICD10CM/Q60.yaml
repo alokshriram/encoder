@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q60
+  title: Renal agenesis and other reduction defects of kidney
+  description: Guided coding for renal agenesis and other reduction defects of kidney
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q60
+nodes:
+- id: q_Q60
+  type: question
+  question: 'Select the specific type of renal agenesis and other reduction defects of kidney:'
+  answers:
+  - text: agenesis, unilateral
+    code: agenesis_unilateral
+    next: t_Q60_0
+  - text: agenesis, bilateral
+    code: agenesis_bilateral
+    next: t_Q60_1
+  - text: agenesis, unspecified
+    code: agenesis_unspecified
+    next: t_Q60_2
+  - text: hypoplasia, unilateral
+    code: hypoplasia_unilateral
+    next: t_Q60_3
+  - text: hypoplasia, bilateral
+    code: hypoplasia_bilateral
+    next: t_Q60_4
+  - text: hypoplasia, unspecified
+    code: hypoplasia_unspecified
+    next: t_Q60_5
+  - text: Potter's syndrome
+    code: potter_s_syndrome
+    next: t_Q60_6
+- id: t_Q60_0
+  type: terminal
+  code: Q60.0
+  description: Renal agenesis, unilateral
+- id: t_Q60_1
+  type: terminal
+  code: Q60.1
+  description: Renal agenesis, bilateral
+- id: t_Q60_2
+  type: terminal
+  code: Q60.2
+  description: Renal agenesis, unspecified
+- id: t_Q60_3
+  type: terminal
+  code: Q60.3
+  description: Renal hypoplasia, unilateral
+- id: t_Q60_4
+  type: terminal
+  code: Q60.4
+  description: Renal hypoplasia, bilateral
+- id: t_Q60_5
+  type: terminal
+  code: Q60.5
+  description: Renal hypoplasia, unspecified
+- id: t_Q60_6
+  type: terminal
+  code: Q60.6
+  description: Potter's syndrome

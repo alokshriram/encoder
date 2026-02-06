@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O20
+  title: Hemorrhage in early pregnancy
+  description: Guided coding for hemorrhage in early pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O20
+nodes:
+- id: q_O20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Threatened abortion
+    code: threatened_abortion
+    next: t_O20_0
+  - text: Other hemorrhage in early pregnancy
+    code: other_hemorrhage_in_early_preg
+    next: t_O20_8
+  - text: unspecified
+    code: unspecified
+    next: t_O20_9
+- id: t_O20_0
+  type: terminal
+  code: O20.0
+  description: Threatened abortion
+- id: t_O20_8
+  type: terminal
+  code: O20.8
+  description: Other hemorrhage in early pregnancy
+- id: t_O20_9
+  type: terminal
+  code: O20.9
+  description: Hemorrhage in early pregnancy, unspecified

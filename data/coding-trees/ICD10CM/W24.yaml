@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W24
+  title: Contact with lifting and transmission devices, not elsewhere classified
+  description: Guided coding for contact with lifting and transmission devices, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W24
+nodes:
+- id: q_W24
+  type: question
+  question: 'Select the specific type of contact with lifting and transmission devices, not elsewhere classified:'
+  answers:
+  - text: devices, not elsewhere classified
+    code: devices_not_elsewhere_classifi
+    next: q_W24_0
+  - text: transmission devices, not elsewhere classified
+    code: transmission_devices_not_elsew
+    next: q_W24_1
+- id: q_W24_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W24_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W24_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W24_0XXS
+- id: q_W24_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W24_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W24_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W24_1XXS
+- id: t_W24_0XXA
+  type: terminal
+  code: W24.0XXA
+  description: Contact with lifting devices, not elsewhere classified, initial encounter
+- id: t_W24_0XXD
+  type: terminal
+  code: W24.0XXD
+  description: Contact with lifting devices, not elsewhere classified, subsequent encounter
+- id: t_W24_0XXS
+  type: terminal
+  code: W24.0XXS
+  description: Contact with lifting devices, not elsewhere classified, sequela
+- id: t_W24_1XXA
+  type: terminal
+  code: W24.1XXA
+  description: Contact with transmission devices, not elsewhere classified, initial encounter
+- id: t_W24_1XXD
+  type: terminal
+  code: W24.1XXD
+  description: Contact with transmission devices, not elsewhere classified, subsequent encounter
+- id: t_W24_1XXS
+  type: terminal
+  code: W24.1XXS
+  description: Contact with transmission devices, not elsewhere classified, sequela

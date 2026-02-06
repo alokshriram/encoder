@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z47
+  title: Orthopedic aftercare
+  description: Guided coding for orthopedic aftercare
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z47
+nodes:
+- id: q_Z47
+  type: question
+  question: 'Select the specific type of orthopedic aftercare:'
+  answers:
+  - text: Aftercare following joint replacement surgery
+    code: aftercare_following_joint_repl
+    next: t_Z47_1
+  - text: Encounter for removal of internal fixation device
+    code: encounter_for_removal_of_inter
+    next: t_Z47_2
+  - text: Aftercare following explantation of joint prosthesis
+    code: aftercare_following_explantati
+    next: q_Z47_3
+  - text: Encounter for other orthopedic aftercare
+    code: encounter_for_other_orthopedic
+    next: q_Z47_8
+- id: q_Z47_3
+  type: question
+  question: 'Select the specific type of aftercare following explantation of joint prosthesis:'
+  answers:
+  - text: shoulder joint prosthesis
+    code: shoulder_joint_prosthesis
+    next: t_Z47_31
+  - text: hip joint prosthesis
+    code: hip_joint_prosthesis
+    next: t_Z47_32
+  - text: knee joint prosthesis
+    code: knee_joint_prosthesis
+    next: t_Z47_33
+- id: q_Z47_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: orthopedic aftercare following surgical amputation
+    code: orthopedic_aftercare_following
+    next: t_Z47_81
+  - text: orthopedic aftercare following scoliosis surgery
+    code: orthopedic_aftercare_following_2
+    next: t_Z47_82
+  - text: Encounter for other orthopedic aftercare
+    code: encounter_for_other_orthopedic
+    next: t_Z47_89
+- id: t_Z47_1
+  type: terminal
+  code: Z47.1
+  description: Aftercare following joint replacement surgery
+- id: t_Z47_2
+  type: terminal
+  code: Z47.2
+  description: Encounter for removal of internal fixation device
+- id: t_Z47_31
+  type: terminal
+  code: Z47.31
+  description: Aftercare following explantation of shoulder joint prosthesis
+- id: t_Z47_32
+  type: terminal
+  code: Z47.32
+  description: Aftercare following explantation of hip joint prosthesis
+- id: t_Z47_33
+  type: terminal
+  code: Z47.33
+  description: Aftercare following explantation of knee joint prosthesis
+- id: t_Z47_81
+  type: terminal
+  code: Z47.81
+  description: Encounter for orthopedic aftercare following surgical amputation
+- id: t_Z47_82
+  type: terminal
+  code: Z47.82
+  description: Encounter for orthopedic aftercare following scoliosis surgery
+- id: t_Z47_89
+  type: terminal
+  code: Z47.89
+  description: Encounter for other orthopedic aftercare

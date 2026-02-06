@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y82
+  title: Other and unspecified medical devices associated with adverse incidents
+  description: Guided coding for other and unspecified medical devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y82
+nodes:
+- id: q_Y82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: medical devices associated with adverse incidents
+    code: medical_devices_associated_wit
+    next: t_Y82_8
+  - text: Unspecified medical devices associated with adverse incidents
+    code: unspecified_medical_devices_as
+    next: t_Y82_9
+- id: t_Y82_8
+  type: terminal
+  code: Y82.8
+  description: Other medical devices associated with adverse incidents
+- id: t_Y82_9
+  type: terminal
+  code: Y82.9
+  description: Unspecified medical devices associated with adverse incidents

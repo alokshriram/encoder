@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C17
+  title: Malignant neoplasm of small intestine
+  description: Guided coding for malignant neoplasm of small intestine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C17
+nodes:
+- id: q_C17
+  type: question
+  question: 'Select the specific type of malignant neoplasm of small intestine:'
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: t_C17_0
+  - text: jejunum
+    code: jejunum
+    next: t_C17_1
+  - text: ileum
+    code: ileum
+    next: t_C17_2
+  - text: Meckel's diverticulum, malignant
+    code: meckel_s_diverticulum_malignan
+    next: t_C17_3
+  - text: overlapping sites of small intestine
+    code: overlapping_sites_of_small_int
+    next: t_C17_8
+  - text: unspecified
+    code: unspecified
+    next: t_C17_9
+- id: t_C17_0
+  type: terminal
+  code: C17.0
+  description: Malignant neoplasm of duodenum
+- id: t_C17_1
+  type: terminal
+  code: C17.1
+  description: Malignant neoplasm of jejunum
+- id: t_C17_2
+  type: terminal
+  code: C17.2
+  description: Malignant neoplasm of ileum
+- id: t_C17_3
+  type: terminal
+  code: C17.3
+  description: Meckel's diverticulum, malignant
+- id: t_C17_8
+  type: terminal
+  code: C17.8
+  description: Malignant neoplasm of overlapping sites of small intestine
+- id: t_C17_9
+  type: terminal
+  code: C17.9
+  description: Malignant neoplasm of small intestine, unspecified

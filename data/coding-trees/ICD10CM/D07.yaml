@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D07
+  title: Carcinoma in situ of other and unspecified genital organs
+  description: Guided coding for carcinoma in situ of other and unspecified genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D07
+nodes:
+- id: q_D07
+  type: question
+  question: 'Select the specific type of carcinoma in situ of other and unspecified genital organs:'
+  answers:
+  - text: endometrium
+    code: endometrium
+    next: t_D07_0
+  - text: vulva
+    code: vulva
+    next: t_D07_1
+  - text: vagina
+    code: vagina
+    next: t_D07_2
+  - text: female genital organs
+    code: female_genital_organs
+    next: q_D07_3
+  - text: penis
+    code: penis
+    next: t_D07_4
+  - text: prostate
+    code: prostate
+    next: t_D07_5
+  - text: male genital organs
+    code: male_genital_organs
+    next: q_D07_6
+- id: q_D07_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified female genital organs
+    code: unspecified_female_genital_org
+    next: t_D07_30
+  - text: female genital organs
+    code: female_genital_organs
+    next: t_D07_39
+- id: q_D07_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified male genital organs
+    code: unspecified_male_genital_organ
+    next: t_D07_60
+  - text: scrotum
+    code: scrotum
+    next: t_D07_61
+  - text: male genital organs
+    code: male_genital_organs
+    next: t_D07_69
+- id: t_D07_0
+  type: terminal
+  code: D07.0
+  description: Carcinoma in situ of endometrium
+- id: t_D07_1
+  type: terminal
+  code: D07.1
+  description: Carcinoma in situ of vulva
+- id: t_D07_2
+  type: terminal
+  code: D07.2
+  description: Carcinoma in situ of vagina
+- id: t_D07_30
+  type: terminal
+  code: D07.30
+  description: Carcinoma in situ of unspecified female genital organs
+- id: t_D07_39
+  type: terminal
+  code: D07.39
+  description: Carcinoma in situ of other female genital organs
+- id: t_D07_4
+  type: terminal
+  code: D07.4
+  description: Carcinoma in situ of penis
+- id: t_D07_5
+  type: terminal
+  code: D07.5
+  description: Carcinoma in situ of prostate
+- id: t_D07_60
+  type: terminal
+  code: D07.60
+  description: Carcinoma in situ of unspecified male genital organs
+- id: t_D07_61
+  type: terminal
+  code: D07.61
+  description: Carcinoma in situ of scrotum
+- id: t_D07_69
+  type: terminal
+  code: D07.69
+  description: Carcinoma in situ of other male genital organs

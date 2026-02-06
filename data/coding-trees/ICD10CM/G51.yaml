@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G51
+  title: Facial nerve disorders
+  description: Guided coding for facial nerve disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G51
+nodes:
+- id: q_G51
+  type: question
+  question: 'Select the specific type of facial nerve disorders:'
+  answers:
+  - text: Bell's palsy
+    code: bell_s_palsy
+    next: t_G51_0
+  - text: Geniculate ganglionitis
+    code: geniculate_ganglionitis
+    next: t_G51_1
+  - text: Melkersson's syndrome
+    code: melkersson_s_syndrome
+    next: t_G51_2
+  - text: Clonic hemifacial spasm
+    code: clonic_hemifacial_spasm
+    next: q_G51_3
+  - text: myokymia
+    code: myokymia
+    next: t_G51_4
+  - text: Other disorders of facial nerve
+    code: other_disorders_of_facial_nerv
+    next: t_G51_8
+  - text: Disorder of facial nerve, unspecified
+    code: disorder_of_facial_nerve_unspe
+    next: t_G51_9
+- id: q_G51_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right
+    code: right
+    next: t_G51_31
+  - text: left
+    code: left
+    next: t_G51_32
+  - text: bilateral
+    code: bilateral
+    next: t_G51_33
+  - text: unspecified
+    code: unspecified
+    next: t_G51_39
+- id: t_G51_0
+  type: terminal
+  code: G51.0
+  description: Bell's palsy
+- id: t_G51_1
+  type: terminal
+  code: G51.1
+  description: Geniculate ganglionitis
+- id: t_G51_2
+  type: terminal
+  code: G51.2
+  description: Melkersson's syndrome
+- id: t_G51_31
+  type: terminal
+  code: G51.31
+  description: Clonic hemifacial spasm, right
+- id: t_G51_32
+  type: terminal
+  code: G51.32
+  description: Clonic hemifacial spasm, left
+- id: t_G51_33
+  type: terminal
+  code: G51.33
+  description: Clonic hemifacial spasm, bilateral
+- id: t_G51_39
+  type: terminal
+  code: G51.39
+  description: Clonic hemifacial spasm, unspecified
+- id: t_G51_4
+  type: terminal
+  code: G51.4
+  description: Facial myokymia
+- id: t_G51_8
+  type: terminal
+  code: G51.8
+  description: Other disorders of facial nerve
+- id: t_G51_9
+  type: terminal
+  code: G51.9
+  description: Disorder of facial nerve, unspecified

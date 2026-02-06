@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B46
+  title: Zygomycosis
+  description: Guided coding for zygomycosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B46
+nodes:
+- id: q_B46
+  type: question
+  question: 'Select the specific type of zygomycosis:'
+  answers:
+  - text: Pulmonary mucormycosis
+    code: pulmonary_mucormycosis
+    next: t_B46_0
+  - text: Rhinocerebral mucormycosis
+    code: rhinocerebral_mucormycosis
+    next: t_B46_1
+  - text: Gastrointestinal mucormycosis
+    code: gastrointestinal_mucormycosis
+    next: t_B46_2
+  - text: Cutaneous mucormycosis
+    code: cutaneous_mucormycosis
+    next: t_B46_3
+  - text: Disseminated mucormycosis
+    code: disseminated_mucormycosis
+    next: t_B46_4
+  - text: Mucormycosis, unspecified
+    code: mucormycosis_unspecified
+    next: t_B46_5
+  - text: Other zygomycoses
+    code: other_zygomycoses
+    next: t_B46_8
+  - text: unspecified
+    code: unspecified
+    next: t_B46_9
+- id: t_B46_0
+  type: terminal
+  code: B46.0
+  description: Pulmonary mucormycosis
+- id: t_B46_1
+  type: terminal
+  code: B46.1
+  description: Rhinocerebral mucormycosis
+- id: t_B46_2
+  type: terminal
+  code: B46.2
+  description: Gastrointestinal mucormycosis
+- id: t_B46_3
+  type: terminal
+  code: B46.3
+  description: Cutaneous mucormycosis
+- id: t_B46_4
+  type: terminal
+  code: B46.4
+  description: Disseminated mucormycosis
+- id: t_B46_5
+  type: terminal
+  code: B46.5
+  description: Mucormycosis, unspecified
+- id: t_B46_8
+  type: terminal
+  code: B46.8
+  description: Other zygomycoses
+- id: t_B46_9
+  type: terminal
+  code: B46.9
+  description: Zygomycosis, unspecified

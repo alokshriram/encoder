@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B81
+  title: Other intestinal helminthiases, not elsewhere classified
+  description: Guided coding for other intestinal helminthiases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B81
+nodes:
+- id: q_B81
+  type: question
+  question: 'Select the specific type of other intestinal helminthiases, not elsewhere classified:'
+  answers:
+  - text: Anisakiasis
+    code: anisakiasis
+    next: t_B81_0
+  - text: Intestinal capillariasis
+    code: intestinal_capillariasis
+    next: t_B81_1
+  - text: Trichostrongyliasis
+    code: trichostrongyliasis
+    next: t_B81_2
+  - text: Intestinal angiostrongyliasis
+    code: intestinal_angiostrongyliasis
+    next: t_B81_3
+  - text: Mixed intestinal helminthiases
+    code: mixed_intestinal_helminthiases
+    next: t_B81_4
+  - text: specified intestinal helminthiases
+    code: specified_intestinal_helminthi
+    next: t_B81_8
+- id: t_B81_0
+  type: terminal
+  code: B81.0
+  description: Anisakiasis
+- id: t_B81_1
+  type: terminal
+  code: B81.1
+  description: Intestinal capillariasis
+- id: t_B81_2
+  type: terminal
+  code: B81.2
+  description: Trichostrongyliasis
+- id: t_B81_3
+  type: terminal
+  code: B81.3
+  description: Intestinal angiostrongyliasis
+- id: t_B81_4
+  type: terminal
+  code: B81.4
+  description: Mixed intestinal helminthiases
+- id: t_B81_8
+  type: terminal
+  code: B81.8
+  description: Other specified intestinal helminthiases

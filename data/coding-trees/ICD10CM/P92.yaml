@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P92
+  title: Feeding problems of newborn
+  description: Guided coding for feeding problems of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P92
+nodes:
+- id: q_P92
+  type: question
+  question: 'Select the specific type of feeding problems of newborn:'
+  answers:
+  - text: Vomiting of newborn
+    code: vomiting_of_newborn
+    next: q_P92_0
+  - text: Regurgitation and rumination of newborn
+    code: regurgitation_and_rumination_o
+    next: t_P92_1
+  - text: Slow feeding of newborn
+    code: slow_feeding_of_newborn
+    next: t_P92_2
+  - text: Underfeeding of newborn
+    code: underfeeding_of_newborn
+    next: t_P92_3
+  - text: Overfeeding of newborn
+    code: overfeeding_of_newborn
+    next: t_P92_4
+  - text: Neonatal difficulty in feeding at breast
+    code: neonatal_difficulty_in_feeding
+    next: t_P92_5
+  - text: Failure to thrive in newborn
+    code: failure_to_thrive_in_newborn
+    next: t_P92_6
+  - text: Other feeding problems of newborn
+    code: other_feeding_problems_of_newb
+    next: t_P92_8
+  - text: problem of newborn, unspecified
+    code: problem_of_newborn_unspecified
+    next: t_P92_9
+- id: q_P92_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bilious vomiting of newborn
+    code: bilious_vomiting_of_newborn
+    next: t_P92_01
+  - text: Other vomiting of newborn
+    code: other_vomiting_of_newborn
+    next: t_P92_09
+- id: t_P92_01
+  type: terminal
+  code: P92.01
+  description: Bilious vomiting of newborn
+- id: t_P92_09
+  type: terminal
+  code: P92.09
+  description: Other vomiting of newborn
+- id: t_P92_1
+  type: terminal
+  code: P92.1
+  description: Regurgitation and rumination of newborn
+- id: t_P92_2
+  type: terminal
+  code: P92.2
+  description: Slow feeding of newborn
+- id: t_P92_3
+  type: terminal
+  code: P92.3
+  description: Underfeeding of newborn
+- id: t_P92_4
+  type: terminal
+  code: P92.4
+  description: Overfeeding of newborn
+- id: t_P92_5
+  type: terminal
+  code: P92.5
+  description: Neonatal difficulty in feeding at breast
+- id: t_P92_6
+  type: terminal
+  code: P92.6
+  description: Failure to thrive in newborn
+- id: t_P92_8
+  type: terminal
+  code: P92.8
+  description: Other feeding problems of newborn
+- id: t_P92_9
+  type: terminal
+  code: P92.9
+  description: Feeding problem of newborn, unspecified

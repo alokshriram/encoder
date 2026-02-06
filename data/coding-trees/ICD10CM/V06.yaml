@@ -1,0 +1,605 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V06
+  title: Pedestrian injured in collision with other nonmotor vehicle
+  description: Guided coding for pedestrian injured in collision with other nonmotor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V06
+nodes:
+- id: q_V06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in nontraffic accident
+    code: in_nontraffic_accident
+    next: q_V06_0
+  - text: in traffic accident
+    code: in_traffic_accident
+    next: q_V06_1
+  - text: unspecified whether traffic or nontraffic accident
+    code: unspecified_whether_traffic_or
+    next: q_V06_9
+- id: q_V06_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_00XD
+  - text: sequela
+    code: sequela
+    next: t_V06_00XS
+- id: q_V06_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_01XD
+  - text: sequela
+    code: sequela
+    next: t_V06_01XS
+- id: q_V06_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_02XD
+  - text: sequela
+    code: sequela
+    next: t_V06_02XS
+- id: q_V06_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_031D
+  - text: sequela
+    code: sequela
+    next: t_V06_031S
+- id: q_V06_038
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_038A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_038D
+  - text: sequela
+    code: sequela
+    next: t_V06_038S
+- id: q_V06_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with other nonmotor vehicle in nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V06_031
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle in nontraffic
+      accident
+    code: other_standing_micro_mobility_
+    next: q_V06_038
+- id: q_V06_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_09XD
+  - text: sequela
+    code: sequela
+    next: t_V06_09XS
+- id: q_V06_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with other nonmotor vehicle in nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V06_00
+  - text: on roller-skates injured in collision with other nonmotor vehicle in nontraffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V06_01
+  - text: on skateboard injured in collision with other nonmotor vehicle in nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V06_02
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle in nontraffic
+      accident
+    code: on_standing_micro_mobility_ped
+    next: q_V06_03
+  - text: with other conveyance injured in collision with other nonmotor vehicle in nontraffic accident
+    code: with_other_conveyance_injured_
+    next: q_V06_09
+- id: q_V06_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_10XD
+  - text: sequela
+    code: sequela
+    next: t_V06_10XS
+- id: q_V06_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_11XD
+  - text: sequela
+    code: sequela
+    next: t_V06_11XS
+- id: q_V06_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_12XD
+  - text: sequela
+    code: sequela
+    next: t_V06_12XS
+- id: q_V06_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_131D
+  - text: sequela
+    code: sequela
+    next: t_V06_131S
+- id: q_V06_138
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_138A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_138D
+  - text: sequela
+    code: sequela
+    next: t_V06_138S
+- id: q_V06_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with other nonmotor vehicle in traffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V06_131
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle in traffic
+      accident
+    code: other_standing_micro_mobility_
+    next: q_V06_138
+- id: q_V06_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_19XD
+  - text: sequela
+    code: sequela
+    next: t_V06_19XS
+- id: q_V06_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with other nonmotor vehicle in traffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V06_10
+  - text: on roller-skates injured in collision with other nonmotor vehicle in traffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V06_11
+  - text: on skateboard injured in collision with other nonmotor vehicle in traffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V06_12
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle in traffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V06_13
+  - text: with other conveyance injured in collision with other nonmotor vehicle in traffic accident
+    code: with_other_conveyance_injured_
+    next: q_V06_19
+- id: q_V06_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_90XD
+  - text: sequela
+    code: sequela
+    next: t_V06_90XS
+- id: q_V06_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_91XD
+  - text: sequela
+    code: sequela
+    next: t_V06_91XS
+- id: q_V06_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_92XD
+  - text: sequela
+    code: sequela
+    next: t_V06_92XS
+- id: q_V06_931
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_931A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_931D
+  - text: sequela
+    code: sequela
+    next: t_V06_931S
+- id: q_V06_938
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_938A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_938D
+  - text: sequela
+    code: sequela
+    next: t_V06_938S
+- id: q_V06_93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V06_931
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle, unspecified
+      whether traffic or nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V06_938
+- id: q_V06_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V06_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V06_99XD
+  - text: sequela
+    code: sequela
+    next: t_V06_99XS
+- id: q_V06_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V06_90
+  - text: on roller-skates injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V06_91
+  - text: on skateboard injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V06_92
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with other nonmotor vehicle, unspecified whether
+      traffic or nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V06_93
+  - text: with other conveyance injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+      accident
+    code: with_other_conveyance_injured_
+    next: q_V06_99
+- id: t_V06_00XA
+  type: terminal
+  code: V06.00XA
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V06_00XD
+  type: terminal
+  code: V06.00XD
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in nontraffic accident, subsequent encounter
+- id: t_V06_00XS
+  type: terminal
+  code: V06.00XS
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V06_01XA
+  type: terminal
+  code: V06.01XA
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V06_01XD
+  type: terminal
+  code: V06.01XD
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V06_01XS
+  type: terminal
+  code: V06.01XS
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V06_02XA
+  type: terminal
+  code: V06.02XA
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in nontraffic accident, initial encounter
+- id: t_V06_02XD
+  type: terminal
+  code: V06.02XD
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V06_02XS
+  type: terminal
+  code: V06.02XS
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V06_031A
+  type: terminal
+  code: V06.031A
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V06_031D
+  type: terminal
+  code: V06.031D
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V06_031S
+  type: terminal
+  code: V06.031S
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in nontraffic accident,
+    sequela
+- id: t_V06_038A
+  type: terminal
+  code: V06.038A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in nontraffic accident, initial encounter
+- id: t_V06_038D
+  type: terminal
+  code: V06.038D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in nontraffic accident, subsequent encounter
+- id: t_V06_038S
+  type: terminal
+  code: V06.038S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in nontraffic accident, sequela
+- id: t_V06_09XA
+  type: terminal
+  code: V06.09XA
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V06_09XD
+  type: terminal
+  code: V06.09XD
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V06_09XS
+  type: terminal
+  code: V06.09XS
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in nontraffic accident, sequela
+- id: t_V06_10XA
+  type: terminal
+  code: V06.10XA
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V06_10XD
+  type: terminal
+  code: V06.10XD
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V06_10XS
+  type: terminal
+  code: V06.10XS
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V06_11XA
+  type: terminal
+  code: V06.11XA
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V06_11XD
+  type: terminal
+  code: V06.11XD
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V06_11XS
+  type: terminal
+  code: V06.11XS
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V06_12XA
+  type: terminal
+  code: V06.12XA
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in traffic accident, initial encounter
+- id: t_V06_12XD
+  type: terminal
+  code: V06.12XD
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in traffic accident, subsequent encounter
+- id: t_V06_12XS
+  type: terminal
+  code: V06.12XS
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V06_131A
+  type: terminal
+  code: V06.131A
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in traffic accident,
+    initial encounter
+- id: t_V06_131D
+  type: terminal
+  code: V06.131D
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V06_131S
+  type: terminal
+  code: V06.131S
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle in traffic accident,
+    sequela
+- id: t_V06_138A
+  type: terminal
+  code: V06.138A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in traffic accident, initial encounter
+- id: t_V06_138D
+  type: terminal
+  code: V06.138D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in traffic accident, subsequent encounter
+- id: t_V06_138S
+  type: terminal
+  code: V06.138S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle in traffic accident, sequela
+- id: t_V06_19XA
+  type: terminal
+  code: V06.19XA
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in traffic accident, initial
+    encounter
+- id: t_V06_19XD
+  type: terminal
+  code: V06.19XD
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V06_19XS
+  type: terminal
+  code: V06.19XS
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle in traffic accident, sequela
+- id: t_V06_90XA
+  type: terminal
+  code: V06.90XA
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, initial encounter
+- id: t_V06_90XD
+  type: terminal
+  code: V06.90XD
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, subsequent encounter
+- id: t_V06_90XS
+  type: terminal
+  code: V06.90XS
+  description: Pedestrian on foot injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, sequela
+- id: t_V06_91XA
+  type: terminal
+  code: V06.91XA
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle, unspecified whether traffic or
+    nontraffic accident, initial encounter
+- id: t_V06_91XD
+  type: terminal
+  code: V06.91XD
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle, unspecified whether traffic or
+    nontraffic accident, subsequent encounter
+- id: t_V06_91XS
+  type: terminal
+  code: V06.91XS
+  description: Pedestrian on roller-skates injured in collision with other nonmotor vehicle, unspecified whether traffic or
+    nontraffic accident, sequela
+- id: t_V06_92XA
+  type: terminal
+  code: V06.92XA
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, initial encounter
+- id: t_V06_92XD
+  type: terminal
+  code: V06.92XD
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, subsequent encounter
+- id: t_V06_92XS
+  type: terminal
+  code: V06.92XS
+  description: Pedestrian on skateboard injured in collision with other nonmotor vehicle, unspecified whether traffic or nontraffic
+    accident, sequela
+- id: t_V06_931A
+  type: terminal
+  code: V06.931A
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle, unspecified whether
+    traffic or nontraffic accident, initial encounter
+- id: t_V06_931D
+  type: terminal
+  code: V06.931D
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle, unspecified whether
+    traffic or nontraffic accident, subsequent encounter
+- id: t_V06_931S
+  type: terminal
+  code: V06.931S
+  description: Pedestrian on standing electric scooter injured in collision with other nonmotor vehicle, unspecified whether
+    traffic or nontraffic accident, sequela
+- id: t_V06_938A
+  type: terminal
+  code: V06.938A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle, unspecified whether traffic or nontraffic accident, initial encounter
+- id: t_V06_938D
+  type: terminal
+  code: V06.938D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle, unspecified whether traffic or nontraffic accident, subsequent encounter
+- id: t_V06_938S
+  type: terminal
+  code: V06.938S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with other nonmotor
+    vehicle, unspecified whether traffic or nontraffic accident, sequela
+- id: t_V06_99XA
+  type: terminal
+  code: V06.99XA
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V06_99XD
+  type: terminal
+  code: V06.99XD
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V06_99XS
+  type: terminal
+  code: V06.99XS
+  description: Pedestrian with other conveyance injured in collision with other nonmotor vehicle, unspecified whether traffic
+    or nontraffic accident, sequela

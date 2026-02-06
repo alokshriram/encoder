@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z43
+  title: Encounter for attention to artificial openings
+  description: Guided coding for encounter for attention to artificial openings
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z43
+nodes:
+- id: q_Z43
+  type: question
+  question: 'Select the specific type of encounter for attention to artificial openings:'
+  answers:
+  - text: tracheostomy
+    code: tracheostomy
+    next: t_Z43_0
+  - text: gastrostomy
+    code: gastrostomy
+    next: t_Z43_1
+  - text: ileostomy
+    code: ileostomy
+    next: t_Z43_2
+  - text: colostomy
+    code: colostomy
+    next: t_Z43_3
+  - text: other artificial openings of digestive tract
+    code: other_artificial_openings_of_d
+    next: t_Z43_4
+  - text: cystostomy
+    code: cystostomy
+    next: t_Z43_5
+  - text: other artificial openings of urinary tract
+    code: other_artificial_openings_of_u
+    next: t_Z43_6
+  - text: vagina
+    code: vagina
+    next: t_Z43_7
+  - text: other artificial openings
+    code: other_artificial_openings
+    next: t_Z43_8
+  - text: unspecified artificial opening
+    code: unspecified_artificial_opening
+    next: t_Z43_9
+- id: t_Z43_0
+  type: terminal
+  code: Z43.0
+  description: Encounter for attention to tracheostomy
+- id: t_Z43_1
+  type: terminal
+  code: Z43.1
+  description: Encounter for attention to gastrostomy
+- id: t_Z43_2
+  type: terminal
+  code: Z43.2
+  description: Encounter for attention to ileostomy
+- id: t_Z43_3
+  type: terminal
+  code: Z43.3
+  description: Encounter for attention to colostomy
+- id: t_Z43_4
+  type: terminal
+  code: Z43.4
+  description: Encounter for attention to other artificial openings of digestive tract
+- id: t_Z43_5
+  type: terminal
+  code: Z43.5
+  description: Encounter for attention to cystostomy
+- id: t_Z43_6
+  type: terminal
+  code: Z43.6
+  description: Encounter for attention to other artificial openings of urinary tract
+- id: t_Z43_7
+  type: terminal
+  code: Z43.7
+  description: Encounter for attention to artificial vagina
+- id: t_Z43_8
+  type: terminal
+  code: Z43.8
+  description: Encounter for attention to other artificial openings
+- id: t_Z43_9
+  type: terminal
+  code: Z43.9
+  description: Encounter for attention to unspecified artificial opening

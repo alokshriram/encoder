@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q56
+  title: Indeterminate sex and pseudohermaphroditism
+  description: Guided coding for indeterminate sex and pseudohermaphroditism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q56
+nodes:
+- id: q_Q56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Hermaphroditism, not elsewhere classified
+    code: hermaphroditism_not_elsewhere_
+    next: t_Q56_0
+  - text: Male pseudohermaphroditism, not elsewhere classified
+    code: male_pseudohermaphroditism_not
+    next: t_Q56_1
+  - text: Female pseudohermaphroditism, not elsewhere classified
+    code: female_pseudohermaphroditism_n
+    next: t_Q56_2
+  - text: Pseudohermaphroditism, unspecified
+    code: pseudohermaphroditism_unspecif
+    next: t_Q56_3
+  - text: sex, unspecified
+    code: sex_unspecified
+    next: t_Q56_4
+- id: t_Q56_0
+  type: terminal
+  code: Q56.0
+  description: Hermaphroditism, not elsewhere classified
+- id: t_Q56_1
+  type: terminal
+  code: Q56.1
+  description: Male pseudohermaphroditism, not elsewhere classified
+- id: t_Q56_2
+  type: terminal
+  code: Q56.2
+  description: Female pseudohermaphroditism, not elsewhere classified
+- id: t_Q56_3
+  type: terminal
+  code: Q56.3
+  description: Pseudohermaphroditism, unspecified
+- id: t_Q56_4
+  type: terminal
+  code: Q56.4
+  description: Indeterminate sex, unspecified

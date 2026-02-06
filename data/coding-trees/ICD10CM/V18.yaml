@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V18
+  title: Pedal cycle rider injured in noncollision transport accident
+  description: Guided coding for pedal cycle rider injured in noncollision transport accident
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V18
+nodes:
+- id: q_V18
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in noncollision transport accident:'
+  answers:
+  - text: driver injured in noncollision transport accident in nontraffic accident
+    code: driver_injured_in_noncollision
+    next: q_V18_0
+  - text: passenger injured in noncollision transport accident in nontraffic accident
+    code: passenger_injured_in_noncollis
+    next: q_V18_1
+  - text: Unspecified pedal cyclist injured in noncollision transport accident in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V18_2
+  - text: Person boarding or alighting a pedal cycle injured in noncollision transport accident
+    code: person_boarding_or_alighting_a
+    next: q_V18_3
+  - text: driver injured in noncollision transport accident in traffic accident
+    code: driver_injured_in_noncollision_2
+    next: q_V18_4
+  - text: passenger injured in noncollision transport accident in traffic accident
+    code: passenger_injured_in_noncollis_2
+    next: q_V18_5
+  - text: Unspecified pedal cyclist injured in noncollision transport accident in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V18_9
+- id: q_V18_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_0XXS
+- id: q_V18_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_1XXS
+- id: q_V18_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_2XXS
+- id: q_V18_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_3XXS
+- id: q_V18_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_4XXS
+- id: q_V18_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_5XXS
+- id: q_V18_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V18_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V18_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V18_9XXS
+- id: t_V18_0XXA
+  type: terminal
+  code: V18.0XXA
+  description: Pedal cycle driver injured in noncollision transport accident in nontraffic accident, initial encounter
+- id: t_V18_0XXD
+  type: terminal
+  code: V18.0XXD
+  description: Pedal cycle driver injured in noncollision transport accident in nontraffic accident, subsequent encounter
+- id: t_V18_0XXS
+  type: terminal
+  code: V18.0XXS
+  description: Pedal cycle driver injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V18_1XXA
+  type: terminal
+  code: V18.1XXA
+  description: Pedal cycle passenger injured in noncollision transport accident in nontraffic accident, initial encounter
+- id: t_V18_1XXD
+  type: terminal
+  code: V18.1XXD
+  description: Pedal cycle passenger injured in noncollision transport accident in nontraffic accident, subsequent encounter
+- id: t_V18_1XXS
+  type: terminal
+  code: V18.1XXS
+  description: Pedal cycle passenger injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V18_2XXA
+  type: terminal
+  code: V18.2XXA
+  description: Unspecified pedal cyclist injured in noncollision transport accident in nontraffic accident, initial encounter
+- id: t_V18_2XXD
+  type: terminal
+  code: V18.2XXD
+  description: Unspecified pedal cyclist injured in noncollision transport accident in nontraffic accident, subsequent encounter
+- id: t_V18_2XXS
+  type: terminal
+  code: V18.2XXS
+  description: Unspecified pedal cyclist injured in noncollision transport accident in nontraffic accident, sequela
+- id: t_V18_3XXA
+  type: terminal
+  code: V18.3XXA
+  description: Person boarding or alighting a pedal cycle injured in noncollision transport accident, initial encounter
+- id: t_V18_3XXD
+  type: terminal
+  code: V18.3XXD
+  description: Person boarding or alighting a pedal cycle injured in noncollision transport accident, subsequent encounter
+- id: t_V18_3XXS
+  type: terminal
+  code: V18.3XXS
+  description: Person boarding or alighting a pedal cycle injured in noncollision transport accident, sequela
+- id: t_V18_4XXA
+  type: terminal
+  code: V18.4XXA
+  description: Pedal cycle driver injured in noncollision transport accident in traffic accident, initial encounter
+- id: t_V18_4XXD
+  type: terminal
+  code: V18.4XXD
+  description: Pedal cycle driver injured in noncollision transport accident in traffic accident, subsequent encounter
+- id: t_V18_4XXS
+  type: terminal
+  code: V18.4XXS
+  description: Pedal cycle driver injured in noncollision transport accident in traffic accident, sequela
+- id: t_V18_5XXA
+  type: terminal
+  code: V18.5XXA
+  description: Pedal cycle passenger injured in noncollision transport accident in traffic accident, initial encounter
+- id: t_V18_5XXD
+  type: terminal
+  code: V18.5XXD
+  description: Pedal cycle passenger injured in noncollision transport accident in traffic accident, subsequent encounter
+- id: t_V18_5XXS
+  type: terminal
+  code: V18.5XXS
+  description: Pedal cycle passenger injured in noncollision transport accident in traffic accident, sequela
+- id: t_V18_9XXA
+  type: terminal
+  code: V18.9XXA
+  description: Unspecified pedal cyclist injured in noncollision transport accident in traffic accident, initial encounter
+- id: t_V18_9XXD
+  type: terminal
+  code: V18.9XXD
+  description: Unspecified pedal cyclist injured in noncollision transport accident in traffic accident, subsequent encounter
+- id: t_V18_9XXS
+  type: terminal
+  code: V18.9XXS
+  description: Unspecified pedal cyclist injured in noncollision transport accident in traffic accident, sequela

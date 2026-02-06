@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X32
+  title: Exposure to sunlight
+  description: Guided coding for exposure to sunlight
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X32
+nodes:
+- id: q_X32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X32_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X32_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X32_XXXS
+- id: t_X32_XXXA
+  type: terminal
+  code: X32.XXXA
+  description: Exposure to sunlight, initial encounter
+- id: t_X32_XXXD
+  type: terminal
+  code: X32.XXXD
+  description: Exposure to sunlight, subsequent encounter
+- id: t_X32_XXXS
+  type: terminal
+  code: X32.XXXS
+  description: Exposure to sunlight, sequela

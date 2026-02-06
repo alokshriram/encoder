@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F94
+  title: Disorders of social functioning with onset specific to childhood and adolescence
+  description: Guided coding for disorders of social functioning with onset specific to childhood and adolescence
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F94
+nodes:
+- id: q_F94
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Selective mutism
+    code: selective_mutism
+    next: t_F94_0
+  - text: Reactive attachment disorder of childhood
+    code: reactive_attachment_disorder_o
+    next: t_F94_1
+  - text: Disinhibited attachment disorder of childhood
+    code: disinhibited_attachment_disord
+    next: t_F94_2
+  - text: Other childhood disorders of social functioning
+    code: other_childhood_disorders_of_s
+    next: t_F94_8
+  - text: Childhood disorder of social functioning, unspecified
+    code: childhood_disorder_of_social_f
+    next: t_F94_9
+- id: t_F94_0
+  type: terminal
+  code: F94.0
+  description: Selective mutism
+- id: t_F94_1
+  type: terminal
+  code: F94.1
+  description: Reactive attachment disorder of childhood
+- id: t_F94_2
+  type: terminal
+  code: F94.2
+  description: Disinhibited attachment disorder of childhood
+- id: t_F94_8
+  type: terminal
+  code: F94.8
+  description: Other childhood disorders of social functioning
+- id: t_F94_9
+  type: terminal
+  code: F94.9
+  description: Childhood disorder of social functioning, unspecified

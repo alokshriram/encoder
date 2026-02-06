@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z63
+  title: Other problems related to primary support group, including family circumstances
+  description: Guided coding for other problems related to primary support group, including family circumstances
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z63
+nodes:
+- id: q_Z63
+  type: question
+  question: 'Select the specific type of other problems related to primary support group, including family circumstances:'
+  answers:
+  - text: Problems in relationship with spouse or partner
+    code: problems_in_relationship_with_
+    next: t_Z63_0
+  - text: Problems in relationship with in-laws
+    code: problems_in_relationship_with__2
+    next: t_Z63_1
+  - text: Absence of family member
+    code: absence_of_family_member
+    next: q_Z63_3
+  - text: Disappearance and death of family member
+    code: disappearance_and_death_of_fam
+    next: t_Z63_4
+  - text: Disruption of family by separation and divorce
+    code: disruption_of_family_by_separa
+    next: t_Z63_5
+  - text: Dependent relative needing care at home
+    code: dependent_relative_needing_car
+    next: t_Z63_6
+  - text: stressful life events affecting family and household
+    code: stressful_life_events_affectin
+    next: q_Z63_7
+  - text: specified problems related to primary support group
+    code: specified_problems_related_to_
+    next: t_Z63_8
+  - text: Problem related to primary support group, unspecified
+    code: problem_related_to_primary_sup
+    next: t_Z63_9
+- id: q_Z63_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to military deployment
+    code: due_to_military_deployment
+    next: t_Z63_31
+  - text: Other absence of family member
+    code: other_absence_of_family_member
+    next: t_Z63_32
+- id: q_Z63_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Stress on family due to return of family member from military deployment
+    code: stress_on_family_due_to_return
+    next: t_Z63_71
+  - text: Alcoholism and drug addiction in family
+    code: alcoholism_and_drug_addiction_
+    next: t_Z63_72
+  - text: Other stressful life events affecting family and household
+    code: other_stressful_life_events_af
+    next: t_Z63_79
+- id: t_Z63_0
+  type: terminal
+  code: Z63.0
+  description: Problems in relationship with spouse or partner
+- id: t_Z63_1
+  type: terminal
+  code: Z63.1
+  description: Problems in relationship with in-laws
+- id: t_Z63_31
+  type: terminal
+  code: Z63.31
+  description: Absence of family member due to military deployment
+- id: t_Z63_32
+  type: terminal
+  code: Z63.32
+  description: Other absence of family member
+- id: t_Z63_4
+  type: terminal
+  code: Z63.4
+  description: Disappearance and death of family member
+- id: t_Z63_5
+  type: terminal
+  code: Z63.5
+  description: Disruption of family by separation and divorce
+- id: t_Z63_6
+  type: terminal
+  code: Z63.6
+  description: Dependent relative needing care at home
+- id: t_Z63_71
+  type: terminal
+  code: Z63.71
+  description: Stress on family due to return of family member from military deployment
+- id: t_Z63_72
+  type: terminal
+  code: Z63.72
+  description: Alcoholism and drug addiction in family
+- id: t_Z63_79
+  type: terminal
+  code: Z63.79
+  description: Other stressful life events affecting family and household
+- id: t_Z63_8
+  type: terminal
+  code: Z63.8
+  description: Other specified problems related to primary support group
+- id: t_Z63_9
+  type: terminal
+  code: Z63.9
+  description: Problem related to primary support group, unspecified

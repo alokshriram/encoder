@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G23
+  title: Other degenerative diseases of basal ganglia
+  description: Guided coding for other degenerative diseases of basal ganglia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G23
+nodes:
+- id: q_G23
+  type: question
+  question: 'Select the specific type of other degenerative diseases of basal ganglia:'
+  answers:
+  - text: Hallervorden-Spatz disease
+    code: hallervorden_spatz_disease
+    next: t_G23_0
+  - text: Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]
+    code: progressive_supranuclear_ophth
+    next: t_G23_1
+  - text: Striatonigral degeneration
+    code: striatonigral_degeneration
+    next: t_G23_2
+  - text: Hypomyelination with atrophy of the basal ganglia and cerebellum
+    code: hypomyelination_with_atrophy_o
+    next: t_G23_3
+  - text: specified degenerative diseases of basal ganglia
+    code: specified_degenerative_disease
+    next: t_G23_8
+  - text: Degenerative disease of basal ganglia, unspecified
+    code: degenerative_disease_of_basal_
+    next: t_G23_9
+- id: t_G23_0
+  type: terminal
+  code: G23.0
+  description: Hallervorden-Spatz disease
+- id: t_G23_1
+  type: terminal
+  code: G23.1
+  description: Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]
+- id: t_G23_2
+  type: terminal
+  code: G23.2
+  description: Striatonigral degeneration
+- id: t_G23_3
+  type: terminal
+  code: G23.3
+  description: Hypomyelination with atrophy of the basal ganglia and cerebellum
+- id: t_G23_8
+  type: terminal
+  code: G23.8
+  description: Other specified degenerative diseases of basal ganglia
+- id: t_G23_9
+  type: terminal
+  code: G23.9
+  description: Degenerative disease of basal ganglia, unspecified

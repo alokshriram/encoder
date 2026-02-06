@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R39
+  title: Other and unspecified symptoms and signs involving the genitourinary system
+  description: Guided coding for other and unspecified symptoms and signs involving the genitourinary system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R39
+nodes:
+- id: q_R39
+  type: question
+  question: 'Select the specific type of other and unspecified symptoms and signs involving the genitourinary system:'
+  answers:
+  - text: Extravasation of urine
+    code: extravasation_of_urine
+    next: t_R39_0
+  - text: difficulties with micturition
+    code: difficulties_with_micturition
+    next: q_R39_1
+  - text: Extrarenal uremia
+    code: extrarenal_uremia
+    next: t_R39_2
+  - text: symptoms and signs involving the genitourinary system
+    code: symptoms_and_signs_involving_t
+    next: q_R39_8
+  - text: Unspecified symptoms and signs involving the genitourinary system
+    code: unspecified_symptoms_and_signs
+    next: t_R39_9
+- id: q_R39_19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Need to immediately re-void
+    code: need_to_immediately_re_void
+    next: t_R39_191
+  - text: Position dependent micturition
+    code: position_dependent_micturition
+    next: t_R39_192
+  - text: Other difficulties with micturition
+    code: other_difficulties_with_mictur
+    next: t_R39_198
+- id: q_R39_1
+  type: question
+  question: 'Select the specific type of other difficulties with micturition:'
+  answers:
+  - text: Hesitancy of micturition
+    code: hesitancy_of_micturition
+    next: t_R39_11
+  - text: Poor urinary stream
+    code: poor_urinary_stream
+    next: t_R39_12
+  - text: Splitting of urinary stream
+    code: splitting_of_urinary_stream
+    next: t_R39_13
+  - text: Feeling of incomplete bladder emptying
+    code: feeling_of_incomplete_bladder_
+    next: t_R39_14
+  - text: Urgency of urination
+    code: urgency_of_urination
+    next: t_R39_15
+  - text: Straining to void
+    code: straining_to_void
+    next: t_R39_16
+  - text: Other difficulties with micturition
+    code: other_difficulties_with_mictur
+    next: q_R39_19
+- id: q_R39_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right side
+    code: right_side
+    next: t_R39_851
+  - text: left side
+    code: left_side
+    next: t_R39_852
+  - text: bilateral
+    code: bilateral
+    next: t_R39_853
+  - text: unspecified side
+    code: unspecified_side
+    next: t_R39_859
+- id: q_R39_8
+  type: question
+  question: 'Select the specific type of other symptoms and signs involving the genitourinary system:'
+  answers:
+  - text: Functional urinary incontinence
+    code: functional_urinary_incontinenc
+    next: t_R39_81
+  - text: Chronic bladder pain
+    code: chronic_bladder_pain
+    next: t_R39_82
+  - text: Unilateral non-palpable testicle
+    code: unilateral_non_palpable_testic
+    next: t_R39_83
+  - text: Bilateral non-palpable testicles
+    code: bilateral_non_palpable_testicl
+    next: t_R39_84
+  - text: Costovertebral (angle) tenderness
+    code: costovertebral_angle_tendernes
+    next: q_R39_85
+  - text: Other symptoms and signs involving the genitourinary system
+    code: other_symptoms_and_signs_invol
+    next: t_R39_89
+- id: t_R39_0
+  type: terminal
+  code: R39.0
+  description: Extravasation of urine
+- id: t_R39_11
+  type: terminal
+  code: R39.11
+  description: Hesitancy of micturition
+- id: t_R39_12
+  type: terminal
+  code: R39.12
+  description: Poor urinary stream
+- id: t_R39_13
+  type: terminal
+  code: R39.13
+  description: Splitting of urinary stream
+- id: t_R39_14
+  type: terminal
+  code: R39.14
+  description: Feeling of incomplete bladder emptying
+- id: t_R39_15
+  type: terminal
+  code: R39.15
+  description: Urgency of urination
+- id: t_R39_16
+  type: terminal
+  code: R39.16
+  description: Straining to void
+- id: t_R39_191
+  type: terminal
+  code: R39.191
+  description: Need to immediately re-void
+- id: t_R39_192
+  type: terminal
+  code: R39.192
+  description: Position dependent micturition
+- id: t_R39_198
+  type: terminal
+  code: R39.198
+  description: Other difficulties with micturition
+- id: t_R39_2
+  type: terminal
+  code: R39.2
+  description: Extrarenal uremia
+- id: t_R39_81
+  type: terminal
+  code: R39.81
+  description: Functional urinary incontinence
+- id: t_R39_82
+  type: terminal
+  code: R39.82
+  description: Chronic bladder pain
+- id: t_R39_83
+  type: terminal
+  code: R39.83
+  description: Unilateral non-palpable testicle
+- id: t_R39_84
+  type: terminal
+  code: R39.84
+  description: Bilateral non-palpable testicles
+- id: t_R39_851
+  type: terminal
+  code: R39.851
+  description: Costovertebral (angle) tenderness, right side
+- id: t_R39_852
+  type: terminal
+  code: R39.852
+  description: Costovertebral (angle) tenderness, left side
+- id: t_R39_853
+  type: terminal
+  code: R39.853
+  description: Costovertebral (angle) tenderness, bilateral
+- id: t_R39_859
+  type: terminal
+  code: R39.859
+  description: Costovertebral (angle) tenderness, unspecified side
+- id: t_R39_89
+  type: terminal
+  code: R39.89
+  description: Other symptoms and signs involving the genitourinary system
+- id: t_R39_9
+  type: terminal
+  code: R39.9
+  description: Unspecified symptoms and signs involving the genitourinary system

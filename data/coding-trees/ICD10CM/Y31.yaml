@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y31
+  title: Falling, lying or running before or into moving object, undetermined intent
+  description: Guided coding for falling, lying or running before or into moving object, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y31
+nodes:
+- id: q_Y31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y31_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y31_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y31_XXXS
+- id: t_Y31_XXXA
+  type: terminal
+  code: Y31.XXXA
+  description: Falling, lying or running before or into moving object, undetermined intent, initial encounter
+- id: t_Y31_XXXD
+  type: terminal
+  code: Y31.XXXD
+  description: Falling, lying or running before or into moving object, undetermined intent, subsequent encounter
+- id: t_Y31_XXXS
+  type: terminal
+  code: Y31.XXXS
+  description: Falling, lying or running before or into moving object, undetermined intent, sequela

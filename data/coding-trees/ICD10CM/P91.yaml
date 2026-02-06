@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P91
+  title: Other disturbances of cerebral status of newborn
+  description: Guided coding for other disturbances of cerebral status of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P91
+nodes:
+- id: q_P91
+  type: question
+  question: 'Select the specific type of other disturbances of cerebral status of newborn:'
+  answers:
+  - text: Neonatal cerebral ischemia
+    code: neonatal_cerebral_ischemia
+    next: t_P91_0
+  - text: Acquired periventricular cysts of newborn
+    code: acquired_periventricular_cysts
+    next: t_P91_1
+  - text: Neonatal cerebral leukomalacia
+    code: neonatal_cerebral_leukomalacia
+    next: t_P91_2
+  - text: Neonatal cerebral irritability
+    code: neonatal_cerebral_irritability
+    next: t_P91_3
+  - text: Neonatal cerebral depression
+    code: neonatal_cerebral_depression
+    next: t_P91_4
+  - text: Neonatal coma
+    code: neonatal_coma
+    next: t_P91_5
+  - text: Hypoxic ischemic encephalopathy [HIE]
+    code: hypoxic_ischemic_encephalopath
+    next: q_P91_6
+  - text: specified disturbances of cerebral status of newborn
+    code: specified_disturbances_of_cere
+    next: q_P91_8
+  - text: Disturbance of cerebral status of newborn, unspecified
+    code: disturbance_of_cerebral_status
+    next: t_P91_9
+- id: q_P91_6
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_P91_60
+  - text: Mild hypoxic ischemic encephalopathy [HIE]
+    code: mild_hypoxic_ischemic_encephal
+    next: t_P91_61
+  - text: Moderate hypoxic ischemic encephalopathy [HIE]
+    code: moderate_hypoxic_ischemic_ence
+    next: t_P91_62
+  - text: Severe hypoxic ischemic encephalopathy [HIE]
+    code: severe_hypoxic_ischemic_enceph
+    next: t_P91_63
+- id: q_P91_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in diseases classified elsewhere
+    code: in_diseases_classified_elsewhe
+    next: t_P91_811
+  - text: unspecified
+    code: unspecified
+    next: t_P91_819
+- id: q_P91_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right side of brain
+    code: right_side_of_brain
+    next: t_P91_821
+  - text: left side of brain
+    code: left_side_of_brain
+    next: t_P91_822
+  - text: bilateral
+    code: bilateral
+    next: t_P91_823
+  - text: unspecified side
+    code: unspecified_side
+    next: t_P91_829
+- id: q_P91_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Neonatal encephalopathy
+    code: neonatal_encephalopathy
+    next: q_P91_81
+  - text: Neonatal cerebral infarction
+    code: neonatal_cerebral_infarction
+    next: q_P91_82
+  - text: Other specified disturbances of cerebral status of newborn
+    code: other_specified_disturbances_o
+    next: t_P91_88
+- id: t_P91_0
+  type: terminal
+  code: P91.0
+  description: Neonatal cerebral ischemia
+- id: t_P91_1
+  type: terminal
+  code: P91.1
+  description: Acquired periventricular cysts of newborn
+- id: t_P91_2
+  type: terminal
+  code: P91.2
+  description: Neonatal cerebral leukomalacia
+- id: t_P91_3
+  type: terminal
+  code: P91.3
+  description: Neonatal cerebral irritability
+- id: t_P91_4
+  type: terminal
+  code: P91.4
+  description: Neonatal cerebral depression
+- id: t_P91_5
+  type: terminal
+  code: P91.5
+  description: Neonatal coma
+- id: t_P91_60
+  type: terminal
+  code: P91.60
+  description: Hypoxic ischemic encephalopathy [HIE], unspecified
+- id: t_P91_61
+  type: terminal
+  code: P91.61
+  description: Mild hypoxic ischemic encephalopathy [HIE]
+- id: t_P91_62
+  type: terminal
+  code: P91.62
+  description: Moderate hypoxic ischemic encephalopathy [HIE]
+- id: t_P91_63
+  type: terminal
+  code: P91.63
+  description: Severe hypoxic ischemic encephalopathy [HIE]
+- id: t_P91_811
+  type: terminal
+  code: P91.811
+  description: Neonatal encephalopathy in diseases classified elsewhere
+- id: t_P91_819
+  type: terminal
+  code: P91.819
+  description: Neonatal encephalopathy, unspecified
+- id: t_P91_821
+  type: terminal
+  code: P91.821
+  description: Neonatal cerebral infarction, right side of brain
+- id: t_P91_822
+  type: terminal
+  code: P91.822
+  description: Neonatal cerebral infarction, left side of brain
+- id: t_P91_823
+  type: terminal
+  code: P91.823
+  description: Neonatal cerebral infarction, bilateral
+- id: t_P91_829
+  type: terminal
+  code: P91.829
+  description: Neonatal cerebral infarction, unspecified side
+- id: t_P91_88
+  type: terminal
+  code: P91.88
+  description: Other specified disturbances of cerebral status of newborn
+- id: t_P91_9
+  type: terminal
+  code: P91.9
+  description: Disturbance of cerebral status of newborn, unspecified

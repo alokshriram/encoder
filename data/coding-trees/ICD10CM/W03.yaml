@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W03
+  title: Other fall on same level due to collision with another person
+  description: Guided coding for other fall on same level due to collision with another person
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W03
+nodes:
+- id: q_W03
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W03_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W03_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W03_XXXS
+- id: t_W03_XXXA
+  type: terminal
+  code: W03.XXXA
+  description: Other fall on same level due to collision with another person, initial encounter
+- id: t_W03_XXXD
+  type: terminal
+  code: W03.XXXD
+  description: Other fall on same level due to collision with another person, subsequent encounter
+- id: t_W03_XXXS
+  type: terminal
+  code: W03.XXXS
+  description: Other fall on same level due to collision with another person, sequela

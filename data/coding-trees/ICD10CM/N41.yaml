@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N41
+  title: Inflammatory diseases of prostate
+  description: Guided coding for inflammatory diseases of prostate
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N41
+nodes:
+- id: q_N41
+  type: question
+  question: 'Select the specific type of inflammatory diseases of prostate:'
+  answers:
+  - text: Acute prostatitis
+    code: acute_prostatitis
+    next: t_N41_0
+  - text: Chronic prostatitis
+    code: chronic_prostatitis
+    next: t_N41_1
+  - text: Abscess of prostate
+    code: abscess_of_prostate
+    next: t_N41_2
+  - text: Prostatocystitis
+    code: prostatocystitis
+    next: t_N41_3
+  - text: Granulomatous prostatitis
+    code: granulomatous_prostatitis
+    next: t_N41_4
+  - text: Other inflammatory diseases of prostate
+    code: other_inflammatory_diseases_of
+    next: t_N41_8
+  - text: disease of prostate, unspecified
+    code: disease_of_prostate_unspecifie
+    next: t_N41_9
+- id: t_N41_0
+  type: terminal
+  code: N41.0
+  description: Acute prostatitis
+- id: t_N41_1
+  type: terminal
+  code: N41.1
+  description: Chronic prostatitis
+- id: t_N41_2
+  type: terminal
+  code: N41.2
+  description: Abscess of prostate
+- id: t_N41_3
+  type: terminal
+  code: N41.3
+  description: Prostatocystitis
+- id: t_N41_4
+  type: terminal
+  code: N41.4
+  description: Granulomatous prostatitis
+- id: t_N41_8
+  type: terminal
+  code: N41.8
+  description: Other inflammatory diseases of prostate
+- id: t_N41_9
+  type: terminal
+  code: N41.9
+  description: Inflammatory disease of prostate, unspecified

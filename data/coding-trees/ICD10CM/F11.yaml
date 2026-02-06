@@ -1,0 +1,414 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F11
+  title: Opioid related disorders
+  description: Guided coding for opioid related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F11
+nodes:
+- id: q_F11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F11_1
+  - text: dependence
+    code: dependence
+    next: q_F11_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F11_9
+- id: q_F11_12
+  type: question
+  question: 'Select the specific type of opioid abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_120
+  - text: delirium
+    code: delirium
+    next: t_F11_121
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F11_122
+  - text: unspecified
+    code: unspecified
+    next: t_F11_129
+- id: q_F11_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F11_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F11_151
+  - text: unspecified
+    code: unspecified
+    next: t_F11_159
+- id: q_F11_18
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: opioid-induced sexual dysfunction
+    code: opioid_induced_sexual_dysfunct
+    next: t_F11_181
+  - text: opioid-induced sleep disorder
+    code: opioid_induced_sleep_disorder
+    next: t_F11_182
+  - text: Opioid abuse with other opioid-induced disorder
+    code: opioid_abuse_with_other_opioid
+    next: t_F11_188
+- id: q_F11_1
+  type: question
+  question: 'Select the specific type of opioid abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_10
+  - text: in remission
+    code: in_remission
+    next: t_F11_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F11_12
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F11_13
+  - text: with opioid-induced mood disorder
+    code: with_opioid_induced_mood_disor
+    next: t_F11_14
+  - text: with opioid-induced psychotic disorder
+    code: with_opioid_induced_psychotic_
+    next: q_F11_15
+  - text: with other opioid-induced disorder
+    code: with_other_opioid_induced_diso
+    next: q_F11_18
+  - text: with unspecified opioid-induced disorder
+    code: with_unspecified_opioid_induce
+    next: t_F11_19
+- id: q_F11_22
+  type: question
+  question: 'Select the specific type of opioid dependence with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_220
+  - text: delirium
+    code: delirium
+    next: t_F11_221
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F11_222
+  - text: unspecified
+    code: unspecified
+    next: t_F11_229
+- id: q_F11_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F11_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F11_251
+  - text: unspecified
+    code: unspecified
+    next: t_F11_259
+- id: q_F11_28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: opioid-induced sexual dysfunction
+    code: opioid_induced_sexual_dysfunct
+    next: t_F11_281
+  - text: opioid-induced sleep disorder
+    code: opioid_induced_sleep_disorder
+    next: t_F11_282
+  - text: Opioid dependence with other opioid-induced disorder
+    code: opioid_dependence_with_other_o
+    next: t_F11_288
+- id: q_F11_2
+  type: question
+  question: 'Select the specific type of opioid dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_20
+  - text: in remission
+    code: in_remission
+    next: t_F11_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F11_22
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F11_23
+  - text: with opioid-induced mood disorder
+    code: with_opioid_induced_mood_disor
+    next: t_F11_24
+  - text: with opioid-induced psychotic disorder
+    code: with_opioid_induced_psychotic_
+    next: q_F11_25
+  - text: with other opioid-induced disorder
+    code: with_other_opioid_induced_diso
+    next: q_F11_28
+  - text: with unspecified opioid-induced disorder
+    code: with_unspecified_opioid_induce
+    next: t_F11_29
+- id: q_F11_92
+  type: question
+  question: 'Select the specific type of opioid use, unspecified with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_920
+  - text: delirium
+    code: delirium
+    next: t_F11_921
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F11_922
+  - text: unspecified
+    code: unspecified
+    next: t_F11_929
+- id: q_F11_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F11_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F11_951
+  - text: unspecified
+    code: unspecified
+    next: t_F11_959
+- id: q_F11_98
+  type: question
+  question: 'Select the specific type of opioid use, unspecified with other specified opioid-induced disorder:'
+  answers:
+  - text: opioid-induced sexual dysfunction
+    code: opioid_induced_sexual_dysfunct
+    next: t_F11_981
+  - text: opioid-induced sleep disorder
+    code: opioid_induced_sleep_disorder
+    next: t_F11_982
+  - text: opioid-induced disorder
+    code: opioid_induced_disorder
+    next: t_F11_988
+- id: q_F11_9
+  type: question
+  question: 'Select the specific type of opioid use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F11_90
+  - text: in remission
+    code: in_remission
+    next: t_F11_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F11_92
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F11_93
+  - text: with opioid-induced mood disorder
+    code: with_opioid_induced_mood_disor
+    next: t_F11_94
+  - text: with opioid-induced psychotic disorder
+    code: with_opioid_induced_psychotic_
+    next: q_F11_95
+  - text: with other specified opioid-induced disorder
+    code: with_other_specified_opioid_in
+    next: q_F11_98
+  - text: with unspecified opioid-induced disorder
+    code: with_unspecified_opioid_induce
+    next: t_F11_99
+- id: t_F11_10
+  type: terminal
+  code: F11.10
+  description: Opioid abuse, uncomplicated
+- id: t_F11_11
+  type: terminal
+  code: F11.11
+  description: Opioid abuse, in remission
+- id: t_F11_120
+  type: terminal
+  code: F11.120
+  description: Opioid abuse with intoxication, uncomplicated
+- id: t_F11_121
+  type: terminal
+  code: F11.121
+  description: Opioid abuse with intoxication delirium
+- id: t_F11_122
+  type: terminal
+  code: F11.122
+  description: Opioid abuse with intoxication with perceptual disturbance
+- id: t_F11_129
+  type: terminal
+  code: F11.129
+  description: Opioid abuse with intoxication, unspecified
+- id: t_F11_13
+  type: terminal
+  code: F11.13
+  description: Opioid abuse with withdrawal
+- id: t_F11_14
+  type: terminal
+  code: F11.14
+  description: Opioid abuse with opioid-induced mood disorder
+- id: t_F11_150
+  type: terminal
+  code: F11.150
+  description: Opioid abuse with opioid-induced psychotic disorder with delusions
+- id: t_F11_151
+  type: terminal
+  code: F11.151
+  description: Opioid abuse with opioid-induced psychotic disorder with hallucinations
+- id: t_F11_159
+  type: terminal
+  code: F11.159
+  description: Opioid abuse with opioid-induced psychotic disorder, unspecified
+- id: t_F11_181
+  type: terminal
+  code: F11.181
+  description: Opioid abuse with opioid-induced sexual dysfunction
+- id: t_F11_182
+  type: terminal
+  code: F11.182
+  description: Opioid abuse with opioid-induced sleep disorder
+- id: t_F11_188
+  type: terminal
+  code: F11.188
+  description: Opioid abuse with other opioid-induced disorder
+- id: t_F11_19
+  type: terminal
+  code: F11.19
+  description: Opioid abuse with unspecified opioid-induced disorder
+- id: t_F11_20
+  type: terminal
+  code: F11.20
+  description: Opioid dependence, uncomplicated
+- id: t_F11_21
+  type: terminal
+  code: F11.21
+  description: Opioid dependence, in remission
+- id: t_F11_220
+  type: terminal
+  code: F11.220
+  description: Opioid dependence with intoxication, uncomplicated
+- id: t_F11_221
+  type: terminal
+  code: F11.221
+  description: Opioid dependence with intoxication delirium
+- id: t_F11_222
+  type: terminal
+  code: F11.222
+  description: Opioid dependence with intoxication with perceptual disturbance
+- id: t_F11_229
+  type: terminal
+  code: F11.229
+  description: Opioid dependence with intoxication, unspecified
+- id: t_F11_23
+  type: terminal
+  code: F11.23
+  description: Opioid dependence with withdrawal
+- id: t_F11_24
+  type: terminal
+  code: F11.24
+  description: Opioid dependence with opioid-induced mood disorder
+- id: t_F11_250
+  type: terminal
+  code: F11.250
+  description: Opioid dependence with opioid-induced psychotic disorder with delusions
+- id: t_F11_251
+  type: terminal
+  code: F11.251
+  description: Opioid dependence with opioid-induced psychotic disorder with hallucinations
+- id: t_F11_259
+  type: terminal
+  code: F11.259
+  description: Opioid dependence with opioid-induced psychotic disorder, unspecified
+- id: t_F11_281
+  type: terminal
+  code: F11.281
+  description: Opioid dependence with opioid-induced sexual dysfunction
+- id: t_F11_282
+  type: terminal
+  code: F11.282
+  description: Opioid dependence with opioid-induced sleep disorder
+- id: t_F11_288
+  type: terminal
+  code: F11.288
+  description: Opioid dependence with other opioid-induced disorder
+- id: t_F11_29
+  type: terminal
+  code: F11.29
+  description: Opioid dependence with unspecified opioid-induced disorder
+- id: t_F11_90
+  type: terminal
+  code: F11.90
+  description: Opioid use, unspecified, uncomplicated
+- id: t_F11_91
+  type: terminal
+  code: F11.91
+  description: Opioid use, unspecified, in remission
+- id: t_F11_920
+  type: terminal
+  code: F11.920
+  description: Opioid use, unspecified with intoxication, uncomplicated
+- id: t_F11_921
+  type: terminal
+  code: F11.921
+  description: Opioid use, unspecified with intoxication delirium
+- id: t_F11_922
+  type: terminal
+  code: F11.922
+  description: Opioid use, unspecified with intoxication with perceptual disturbance
+- id: t_F11_929
+  type: terminal
+  code: F11.929
+  description: Opioid use, unspecified with intoxication, unspecified
+- id: t_F11_93
+  type: terminal
+  code: F11.93
+  description: Opioid use, unspecified with withdrawal
+- id: t_F11_94
+  type: terminal
+  code: F11.94
+  description: Opioid use, unspecified with opioid-induced mood disorder
+- id: t_F11_950
+  type: terminal
+  code: F11.950
+  description: Opioid use, unspecified with opioid-induced psychotic disorder with delusions
+- id: t_F11_951
+  type: terminal
+  code: F11.951
+  description: Opioid use, unspecified with opioid-induced psychotic disorder with hallucinations
+- id: t_F11_959
+  type: terminal
+  code: F11.959
+  description: Opioid use, unspecified with opioid-induced psychotic disorder, unspecified
+- id: t_F11_981
+  type: terminal
+  code: F11.981
+  description: Opioid use, unspecified with opioid-induced sexual dysfunction
+- id: t_F11_982
+  type: terminal
+  code: F11.982
+  description: Opioid use, unspecified with opioid-induced sleep disorder
+- id: t_F11_988
+  type: terminal
+  code: F11.988
+  description: Opioid use, unspecified with other opioid-induced disorder
+- id: t_F11_99
+  type: terminal
+  code: F11.99
+  description: Opioid use, unspecified with unspecified opioid-induced disorder

@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W50
+  title: Accidental hit, strike, kick, twist, bite or scratch by another person
+  description: Guided coding for accidental hit, strike, kick, twist, bite or scratch by another person
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W50
+nodes:
+- id: q_W50
+  type: question
+  question: 'Select the specific type of accidental hit, strike, kick, twist, bite or scratch by another person:'
+  answers:
+  - text: hit or strike by another person
+    code: hit_or_strike_by_another_perso
+    next: q_W50_0
+  - text: kick by another person
+    code: kick_by_another_person
+    next: q_W50_1
+  - text: twist by another person
+    code: twist_by_another_person
+    next: q_W50_2
+  - text: bite by another person
+    code: bite_by_another_person
+    next: q_W50_3
+  - text: scratch by another person
+    code: scratch_by_another_person
+    next: q_W50_4
+- id: q_W50_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W50_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W50_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W50_0XXS
+- id: q_W50_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W50_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W50_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W50_1XXS
+- id: q_W50_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W50_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W50_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W50_2XXS
+- id: q_W50_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W50_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W50_3XXD
+  - text: sequela
+    code: sequela
+    next: t_W50_3XXS
+- id: q_W50_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W50_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W50_4XXD
+  - text: sequela
+    code: sequela
+    next: t_W50_4XXS
+- id: t_W50_0XXA
+  type: terminal
+  code: W50.0XXA
+  description: Accidental hit or strike by another person, initial encounter
+- id: t_W50_0XXD
+  type: terminal
+  code: W50.0XXD
+  description: Accidental hit or strike by another person, subsequent encounter
+- id: t_W50_0XXS
+  type: terminal
+  code: W50.0XXS
+  description: Accidental hit or strike by another person, sequela
+- id: t_W50_1XXA
+  type: terminal
+  code: W50.1XXA
+  description: Accidental kick by another person, initial encounter
+- id: t_W50_1XXD
+  type: terminal
+  code: W50.1XXD
+  description: Accidental kick by another person, subsequent encounter
+- id: t_W50_1XXS
+  type: terminal
+  code: W50.1XXS
+  description: Accidental kick by another person, sequela
+- id: t_W50_2XXA
+  type: terminal
+  code: W50.2XXA
+  description: Accidental twist by another person, initial encounter
+- id: t_W50_2XXD
+  type: terminal
+  code: W50.2XXD
+  description: Accidental twist by another person, subsequent encounter
+- id: t_W50_2XXS
+  type: terminal
+  code: W50.2XXS
+  description: Accidental twist by another person, sequela
+- id: t_W50_3XXA
+  type: terminal
+  code: W50.3XXA
+  description: Accidental bite by another person, initial encounter
+- id: t_W50_3XXD
+  type: terminal
+  code: W50.3XXD
+  description: Accidental bite by another person, subsequent encounter
+- id: t_W50_3XXS
+  type: terminal
+  code: W50.3XXS
+  description: Accidental bite by another person, sequela
+- id: t_W50_4XXA
+  type: terminal
+  code: W50.4XXA
+  description: Accidental scratch by another person, initial encounter
+- id: t_W50_4XXD
+  type: terminal
+  code: W50.4XXD
+  description: Accidental scratch by another person, subsequent encounter
+- id: t_W50_4XXS
+  type: terminal
+  code: W50.4XXS
+  description: Accidental scratch by another person, sequela

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D06
+  title: Carcinoma in situ of cervix uteri
+  description: Guided coding for carcinoma in situ of cervix uteri
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D06
+nodes:
+- id: q_D06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: endocervix
+    code: endocervix
+    next: t_D06_0
+  - text: exocervix
+    code: exocervix
+    next: t_D06_1
+  - text: other parts of cervix
+    code: other_parts_of_cervix
+    next: t_D06_7
+  - text: cervix, unspecified
+    code: cervix_unspecified
+    next: t_D06_9
+- id: t_D06_0
+  type: terminal
+  code: D06.0
+  description: Carcinoma in situ of endocervix
+- id: t_D06_1
+  type: terminal
+  code: D06.1
+  description: Carcinoma in situ of exocervix
+- id: t_D06_7
+  type: terminal
+  code: D06.7
+  description: Carcinoma in situ of other parts of cervix
+- id: t_D06_9
+  type: terminal
+  code: D06.9
+  description: Carcinoma in situ of cervix, unspecified

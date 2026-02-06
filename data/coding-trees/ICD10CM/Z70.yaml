@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z70
+  title: Counseling related to sexual attitude, behavior and orientation
+  description: Guided coding for counseling related to sexual attitude, behavior and orientation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z70
+nodes:
+- id: q_Z70
+  type: question
+  question: 'Select the specific type of counseling related to sexual attitude, behavior and orientation:'
+  answers:
+  - text: attitude
+    code: attitude
+    next: t_Z70_0
+  - text: patient's sexual behavior and orientation
+    code: patient_s_sexual_behavior_and_
+    next: t_Z70_1
+  - text: behavior and orientation of third party
+    code: behavior_and_orientation_of_th
+    next: t_Z70_2
+  - text: combined concerns regarding sexual attitude, behavior and orientation
+    code: combined_concerns_regarding_se
+    next: t_Z70_3
+  - text: Other sex counseling
+    code: other_sex_counseling
+    next: t_Z70_8
+  - text: Sex counseling, unspecified
+    code: sex_counseling_unspecified
+    next: t_Z70_9
+- id: t_Z70_0
+  type: terminal
+  code: Z70.0
+  description: Counseling related to sexual attitude
+- id: t_Z70_1
+  type: terminal
+  code: Z70.1
+  description: Counseling related to patient's sexual behavior and orientation
+- id: t_Z70_2
+  type: terminal
+  code: Z70.2
+  description: Counseling related to sexual behavior and orientation of third party
+- id: t_Z70_3
+  type: terminal
+  code: Z70.3
+  description: Counseling related to combined concerns regarding sexual attitude, behavior and orientation
+- id: t_Z70_8
+  type: terminal
+  code: Z70.8
+  description: Other sex counseling
+- id: t_Z70_9
+  type: terminal
+  code: Z70.9
+  description: Sex counseling, unspecified

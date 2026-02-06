@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q05
+  title: Spina bifida
+  description: Guided coding for spina bifida
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q05
+nodes:
+- id: q_Q05
+  type: question
+  question: 'Select the specific type of spina bifida:'
+  answers:
+  - text: Cervical spina bifida with hydrocephalus
+    code: cervical_spina_bifida_with_hyd
+    next: t_Q05_0
+  - text: Thoracic spina bifida with hydrocephalus
+    code: thoracic_spina_bifida_with_hyd
+    next: t_Q05_1
+  - text: Lumbar spina bifida with hydrocephalus
+    code: lumbar_spina_bifida_with_hydro
+    next: t_Q05_2
+  - text: Sacral spina bifida with hydrocephalus
+    code: sacral_spina_bifida_with_hydro
+    next: t_Q05_3
+  - text: Unspecified spina bifida with hydrocephalus
+    code: unspecified_spina_bifida_with_
+    next: t_Q05_4
+  - text: Cervical spina bifida without hydrocephalus
+    code: cervical_spina_bifida_without_
+    next: t_Q05_5
+  - text: Thoracic spina bifida without hydrocephalus
+    code: thoracic_spina_bifida_without_
+    next: t_Q05_6
+  - text: Lumbar spina bifida without hydrocephalus
+    code: lumbar_spina_bifida_without_hy
+    next: t_Q05_7
+  - text: Sacral spina bifida without hydrocephalus
+    code: sacral_spina_bifida_without_hy
+    next: t_Q05_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q05_9
+- id: t_Q05_0
+  type: terminal
+  code: Q05.0
+  description: Cervical spina bifida with hydrocephalus
+- id: t_Q05_1
+  type: terminal
+  code: Q05.1
+  description: Thoracic spina bifida with hydrocephalus
+- id: t_Q05_2
+  type: terminal
+  code: Q05.2
+  description: Lumbar spina bifida with hydrocephalus
+- id: t_Q05_3
+  type: terminal
+  code: Q05.3
+  description: Sacral spina bifida with hydrocephalus
+- id: t_Q05_4
+  type: terminal
+  code: Q05.4
+  description: Unspecified spina bifida with hydrocephalus
+- id: t_Q05_5
+  type: terminal
+  code: Q05.5
+  description: Cervical spina bifida without hydrocephalus
+- id: t_Q05_6
+  type: terminal
+  code: Q05.6
+  description: Thoracic spina bifida without hydrocephalus
+- id: t_Q05_7
+  type: terminal
+  code: Q05.7
+  description: Lumbar spina bifida without hydrocephalus
+- id: t_Q05_8
+  type: terminal
+  code: Q05.8
+  description: Sacral spina bifida without hydrocephalus
+- id: t_Q05_9
+  type: terminal
+  code: Q05.9
+  description: Spina bifida, unspecified

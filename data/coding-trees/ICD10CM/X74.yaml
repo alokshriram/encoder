@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X74
+  title: Intentional self-harm by other and unspecified firearm and gun discharge
+  description: Guided coding for intentional self-harm by other and unspecified firearm and gun discharge
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X74
+nodes:
+- id: q_X74
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: gas, air or spring-operated guns
+    code: gas_air_or_spring_operated_gun
+    next: q_X74_0
+  - text: firearm discharge
+    code: firearm_discharge
+    next: q_X74_8
+  - text: unspecified firearm discharge
+    code: unspecified_firearm_discharge
+    next: q_X74_9
+- id: q_X74_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X74_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X74_01XD
+  - text: sequela
+    code: sequela
+    next: t_X74_01XS
+- id: q_X74_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X74_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X74_02XD
+  - text: sequela
+    code: sequela
+    next: t_X74_02XS
+- id: q_X74_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X74_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X74_09XD
+  - text: sequela
+    code: sequela
+    next: t_X74_09XS
+- id: q_X74_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: airgun
+    code: airgun
+    next: q_X74_01
+  - text: paintball gun
+    code: paintball_gun
+    next: q_X74_02
+  - text: other gas, air or spring-operated gun
+    code: other_gas_air_or_spring_operat
+    next: q_X74_09
+- id: q_X74_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X74_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X74_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X74_8XXS
+- id: q_X74_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X74_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X74_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X74_9XXS
+- id: t_X74_01XA
+  type: terminal
+  code: X74.01XA
+  description: Intentional self-harm by airgun, initial encounter
+- id: t_X74_01XD
+  type: terminal
+  code: X74.01XD
+  description: Intentional self-harm by airgun, subsequent encounter
+- id: t_X74_01XS
+  type: terminal
+  code: X74.01XS
+  description: Intentional self-harm by airgun, sequela
+- id: t_X74_02XA
+  type: terminal
+  code: X74.02XA
+  description: Intentional self-harm by paintball gun, initial encounter
+- id: t_X74_02XD
+  type: terminal
+  code: X74.02XD
+  description: Intentional self-harm by paintball gun, subsequent encounter
+- id: t_X74_02XS
+  type: terminal
+  code: X74.02XS
+  description: Intentional self-harm by paintball gun, sequela
+- id: t_X74_09XA
+  type: terminal
+  code: X74.09XA
+  description: Intentional self-harm by other gas, air or spring-operated gun, initial encounter
+- id: t_X74_09XD
+  type: terminal
+  code: X74.09XD
+  description: Intentional self-harm by other gas, air or spring-operated gun, subsequent encounter
+- id: t_X74_09XS
+  type: terminal
+  code: X74.09XS
+  description: Intentional self-harm by other gas, air or spring-operated gun, sequela
+- id: t_X74_8XXA
+  type: terminal
+  code: X74.8XXA
+  description: Intentional self-harm by other firearm discharge, initial encounter
+- id: t_X74_8XXD
+  type: terminal
+  code: X74.8XXD
+  description: Intentional self-harm by other firearm discharge, subsequent encounter
+- id: t_X74_8XXS
+  type: terminal
+  code: X74.8XXS
+  description: Intentional self-harm by other firearm discharge, sequela
+- id: t_X74_9XXA
+  type: terminal
+  code: X74.9XXA
+  description: Intentional self-harm by unspecified firearm discharge, initial encounter
+- id: t_X74_9XXD
+  type: terminal
+  code: X74.9XXD
+  description: Intentional self-harm by unspecified firearm discharge, subsequent encounter
+- id: t_X74_9XXS
+  type: terminal
+  code: X74.9XXS
+  description: Intentional self-harm by unspecified firearm discharge, sequela

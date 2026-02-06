@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W90
+  title: Exposure to other nonionizing radiation
+  description: Guided coding for exposure to other nonionizing radiation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W90
+nodes:
+- id: q_W90
+  type: question
+  question: 'Select the specific type of exposure to other nonionizing radiation:'
+  answers:
+  - text: radiofrequency
+    code: radiofrequency
+    next: q_W90_0
+  - text: infrared radiation
+    code: infrared_radiation
+    next: q_W90_1
+  - text: laser radiation
+    code: laser_radiation
+    next: q_W90_2
+  - text: Exposure to other nonionizing radiation
+    code: exposure_to_other_nonionizing_
+    next: q_W90_8
+- id: q_W90_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W90_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W90_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W90_0XXS
+- id: q_W90_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W90_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W90_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W90_1XXS
+- id: q_W90_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W90_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W90_2XXD
+  - text: sequela
+    code: sequela
+    next: t_W90_2XXS
+- id: q_W90_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W90_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W90_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W90_8XXS
+- id: t_W90_0XXA
+  type: terminal
+  code: W90.0XXA
+  description: Exposure to radiofrequency, initial encounter
+- id: t_W90_0XXD
+  type: terminal
+  code: W90.0XXD
+  description: Exposure to radiofrequency, subsequent encounter
+- id: t_W90_0XXS
+  type: terminal
+  code: W90.0XXS
+  description: Exposure to radiofrequency, sequela
+- id: t_W90_1XXA
+  type: terminal
+  code: W90.1XXA
+  description: Exposure to infrared radiation, initial encounter
+- id: t_W90_1XXD
+  type: terminal
+  code: W90.1XXD
+  description: Exposure to infrared radiation, subsequent encounter
+- id: t_W90_1XXS
+  type: terminal
+  code: W90.1XXS
+  description: Exposure to infrared radiation, sequela
+- id: t_W90_2XXA
+  type: terminal
+  code: W90.2XXA
+  description: Exposure to laser radiation, initial encounter
+- id: t_W90_2XXD
+  type: terminal
+  code: W90.2XXD
+  description: Exposure to laser radiation, subsequent encounter
+- id: t_W90_2XXS
+  type: terminal
+  code: W90.2XXS
+  description: Exposure to laser radiation, sequela
+- id: t_W90_8XXA
+  type: terminal
+  code: W90.8XXA
+  description: Exposure to other nonionizing radiation, initial encounter
+- id: t_W90_8XXD
+  type: terminal
+  code: W90.8XXD
+  description: Exposure to other nonionizing radiation, subsequent encounter
+- id: t_W90_8XXS
+  type: terminal
+  code: W90.8XXS
+  description: Exposure to other nonionizing radiation, sequela

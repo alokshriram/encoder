@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q14
+  title: Congenital malformations of posterior segment of eye
+  description: Guided coding for congenital malformations of posterior segment of eye
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q14
+nodes:
+- id: q_Q14
+  type: question
+  question: 'Select the specific type of congenital malformations of posterior segment of eye:'
+  answers:
+  - text: malformation of vitreous humor
+    code: malformation_of_vitreous_humor
+    next: t_Q14_0
+  - text: malformation of retina
+    code: malformation_of_retina
+    next: t_Q14_1
+  - text: malformation of optic disc
+    code: malformation_of_optic_disc
+    next: t_Q14_2
+  - text: malformation of choroid
+    code: malformation_of_choroid
+    next: t_Q14_3
+  - text: Other congenital malformations of posterior segment of eye
+    code: other_congenital_malformations
+    next: t_Q14_8
+  - text: malformation of posterior segment of eye, unspecified
+    code: malformation_of_posterior_segm
+    next: t_Q14_9
+- id: t_Q14_0
+  type: terminal
+  code: Q14.0
+  description: Congenital malformation of vitreous humor
+- id: t_Q14_1
+  type: terminal
+  code: Q14.1
+  description: Congenital malformation of retina
+- id: t_Q14_2
+  type: terminal
+  code: Q14.2
+  description: Congenital malformation of optic disc
+- id: t_Q14_3
+  type: terminal
+  code: Q14.3
+  description: Congenital malformation of choroid
+- id: t_Q14_8
+  type: terminal
+  code: Q14.8
+  description: Other congenital malformations of posterior segment of eye
+- id: t_Q14_9
+  type: terminal
+  code: Q14.9
+  description: Congenital malformation of posterior segment of eye, unspecified

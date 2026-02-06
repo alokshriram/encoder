@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A23
+  title: Brucellosis
+  description: Guided coding for brucellosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A23
+nodes:
+- id: q_A23
+  type: question
+  question: 'Select the specific type of brucellosis:'
+  answers:
+  - text: due to Brucella melitensis
+    code: due_to_brucella_melitensis
+    next: t_A23_0
+  - text: due to Brucella abortus
+    code: due_to_brucella_abortus
+    next: t_A23_1
+  - text: due to Brucella suis
+    code: due_to_brucella_suis
+    next: t_A23_2
+  - text: due to Brucella canis
+    code: due_to_brucella_canis
+    next: t_A23_3
+  - text: Other brucellosis
+    code: other_brucellosis
+    next: t_A23_8
+  - text: unspecified
+    code: unspecified
+    next: t_A23_9
+- id: t_A23_0
+  type: terminal
+  code: A23.0
+  description: Brucellosis due to Brucella melitensis
+- id: t_A23_1
+  type: terminal
+  code: A23.1
+  description: Brucellosis due to Brucella abortus
+- id: t_A23_2
+  type: terminal
+  code: A23.2
+  description: Brucellosis due to Brucella suis
+- id: t_A23_3
+  type: terminal
+  code: A23.3
+  description: Brucellosis due to Brucella canis
+- id: t_A23_8
+  type: terminal
+  code: A23.8
+  description: Other brucellosis
+- id: t_A23_9
+  type: terminal
+  code: A23.9
+  description: Brucellosis, unspecified

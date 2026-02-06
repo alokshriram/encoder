@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I09
+  title: Other rheumatic heart diseases
+  description: Guided coding for other rheumatic heart diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I09
+nodes:
+- id: q_I09
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rheumatic myocarditis
+    code: rheumatic_myocarditis
+    next: t_I09_0
+  - text: Rheumatic diseases of endocardium, valve unspecified
+    code: rheumatic_diseases_of_endocard
+    next: t_I09_1
+  - text: Chronic rheumatic pericarditis
+    code: chronic_rheumatic_pericarditis
+    next: t_I09_2
+  - text: specified rheumatic heart diseases
+    code: specified_rheumatic_heart_dise
+    next: q_I09_8
+  - text: Rheumatic heart disease, unspecified
+    code: rheumatic_heart_disease_unspec
+    next: t_I09_9
+- id: q_I09_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Rheumatic heart failure
+    code: rheumatic_heart_failure
+    next: t_I09_81
+  - text: Other specified rheumatic heart diseases
+    code: other_specified_rheumatic_hear
+    next: t_I09_89
+- id: t_I09_0
+  type: terminal
+  code: I09.0
+  description: Rheumatic myocarditis
+- id: t_I09_1
+  type: terminal
+  code: I09.1
+  description: Rheumatic diseases of endocardium, valve unspecified
+- id: t_I09_2
+  type: terminal
+  code: I09.2
+  description: Chronic rheumatic pericarditis
+- id: t_I09_81
+  type: terminal
+  code: I09.81
+  description: Rheumatic heart failure
+- id: t_I09_89
+  type: terminal
+  code: I09.89
+  description: Other specified rheumatic heart diseases
+- id: t_I09_9
+  type: terminal
+  code: I09.9
+  description: Rheumatic heart disease, unspecified

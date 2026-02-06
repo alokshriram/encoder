@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M53
+  title: Other and unspecified dorsopathies, not elsewhere classified
+  description: Guided coding for other and unspecified dorsopathies, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M53
+nodes:
+- id: q_M53
+  type: question
+  question: 'Select the specific type of other and unspecified dorsopathies, not elsewhere classified:'
+  answers:
+  - text: Cervicocranial syndrome
+    code: cervicocranial_syndrome
+    next: t_M53_0
+  - text: Cervicobrachial syndrome
+    code: cervicobrachial_syndrome
+    next: t_M53_1
+  - text: Spinal instabilities
+    code: spinal_instabilities
+    next: q_M53_2X
+  - text: Sacrococcygeal disorders, not elsewhere classified
+    code: sacrococcygeal_disorders_not_e
+    next: t_M53_3
+  - text: specified dorsopathies
+    code: specified_dorsopathies
+    next: q_M53_8
+  - text: Dorsopathy, unspecified
+    code: dorsopathy_unspecified
+    next: t_M53_9
+- id: q_M53_2X
+  type: question
+  question: 'Select the specific type of spinal instabilities:'
+  answers:
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M53_2X1
+  - text: cervical region
+    code: cervical_region
+    next: t_M53_2X2
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M53_2X3
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M53_2X4
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M53_2X5
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M53_2X6
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M53_2X7
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M53_2X8
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M53_2X9
+- id: q_M53_8
+  type: question
+  question: 'Select the specific type of other specified dorsopathies:'
+  answers:
+  - text: site unspecified
+    code: site_unspecified
+    next: t_M53_80
+  - text: occipito-atlanto-axial region
+    code: occipito_atlanto_axial_region
+    next: t_M53_81
+  - text: cervical region
+    code: cervical_region
+    next: t_M53_82
+  - text: cervicothoracic region
+    code: cervicothoracic_region
+    next: t_M53_83
+  - text: thoracic region
+    code: thoracic_region
+    next: t_M53_84
+  - text: thoracolumbar region
+    code: thoracolumbar_region
+    next: t_M53_85
+  - text: lumbar region
+    code: lumbar_region
+    next: t_M53_86
+  - text: lumbosacral region
+    code: lumbosacral_region
+    next: t_M53_87
+  - text: sacral and sacrococcygeal region
+    code: sacral_and_sacrococcygeal_regi
+    next: t_M53_88
+- id: t_M53_0
+  type: terminal
+  code: M53.0
+  description: Cervicocranial syndrome
+- id: t_M53_1
+  type: terminal
+  code: M53.1
+  description: Cervicobrachial syndrome
+- id: t_M53_2X1
+  type: terminal
+  code: M53.2X1
+  description: Spinal instabilities, occipito-atlanto-axial region
+- id: t_M53_2X2
+  type: terminal
+  code: M53.2X2
+  description: Spinal instabilities, cervical region
+- id: t_M53_2X3
+  type: terminal
+  code: M53.2X3
+  description: Spinal instabilities, cervicothoracic region
+- id: t_M53_2X4
+  type: terminal
+  code: M53.2X4
+  description: Spinal instabilities, thoracic region
+- id: t_M53_2X5
+  type: terminal
+  code: M53.2X5
+  description: Spinal instabilities, thoracolumbar region
+- id: t_M53_2X6
+  type: terminal
+  code: M53.2X6
+  description: Spinal instabilities, lumbar region
+- id: t_M53_2X7
+  type: terminal
+  code: M53.2X7
+  description: Spinal instabilities, lumbosacral region
+- id: t_M53_2X8
+  type: terminal
+  code: M53.2X8
+  description: Spinal instabilities, sacral and sacrococcygeal region
+- id: t_M53_2X9
+  type: terminal
+  code: M53.2X9
+  description: Spinal instabilities, site unspecified
+- id: t_M53_3
+  type: terminal
+  code: M53.3
+  description: Sacrococcygeal disorders, not elsewhere classified
+- id: t_M53_80
+  type: terminal
+  code: M53.80
+  description: Other specified dorsopathies, site unspecified
+- id: t_M53_81
+  type: terminal
+  code: M53.81
+  description: Other specified dorsopathies, occipito-atlanto-axial region
+- id: t_M53_82
+  type: terminal
+  code: M53.82
+  description: Other specified dorsopathies, cervical region
+- id: t_M53_83
+  type: terminal
+  code: M53.83
+  description: Other specified dorsopathies, cervicothoracic region
+- id: t_M53_84
+  type: terminal
+  code: M53.84
+  description: Other specified dorsopathies, thoracic region
+- id: t_M53_85
+  type: terminal
+  code: M53.85
+  description: Other specified dorsopathies, thoracolumbar region
+- id: t_M53_86
+  type: terminal
+  code: M53.86
+  description: Other specified dorsopathies, lumbar region
+- id: t_M53_87
+  type: terminal
+  code: M53.87
+  description: Other specified dorsopathies, lumbosacral region
+- id: t_M53_88
+  type: terminal
+  code: M53.88
+  description: Other specified dorsopathies, sacral and sacrococcygeal region
+- id: t_M53_9
+  type: terminal
+  code: M53.9
+  description: Dorsopathy, unspecified

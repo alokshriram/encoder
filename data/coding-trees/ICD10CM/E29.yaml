@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E29
+  title: Testicular dysfunction
+  description: Guided coding for testicular dysfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E29
+nodes:
+- id: q_E29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hyperfunction
+    code: hyperfunction
+    next: t_E29_0
+  - text: hypofunction
+    code: hypofunction
+    next: t_E29_1
+  - text: Other testicular dysfunction
+    code: other_testicular_dysfunction
+    next: t_E29_8
+  - text: unspecified
+    code: unspecified
+    next: t_E29_9
+- id: t_E29_0
+  type: terminal
+  code: E29.0
+  description: Testicular hyperfunction
+- id: t_E29_1
+  type: terminal
+  code: E29.1
+  description: Testicular hypofunction
+- id: t_E29_8
+  type: terminal
+  code: E29.8
+  description: Other testicular dysfunction
+- id: t_E29_9
+  type: terminal
+  code: E29.9
+  description: Testicular dysfunction, unspecified

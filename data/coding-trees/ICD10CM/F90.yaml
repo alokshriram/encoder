@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F90
+  title: Attention-deficit hyperactivity disorders
+  description: Guided coding for attention-deficit hyperactivity disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F90
+nodes:
+- id: q_F90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder, predominantly inattentive type
+    code: disorder_predominantly_inatten
+    next: t_F90_0
+  - text: disorder, predominantly hyperactive type
+    code: disorder_predominantly_hyperac
+    next: t_F90_1
+  - text: disorder, combined type
+    code: disorder_combined_type
+    next: t_F90_2
+  - text: disorder, other type
+    code: disorder_other_type
+    next: t_F90_8
+  - text: disorder, unspecified type
+    code: disorder_unspecified_type
+    next: t_F90_9
+- id: t_F90_0
+  type: terminal
+  code: F90.0
+  description: Attention-deficit hyperactivity disorder, predominantly inattentive type
+- id: t_F90_1
+  type: terminal
+  code: F90.1
+  description: Attention-deficit hyperactivity disorder, predominantly hyperactive type
+- id: t_F90_2
+  type: terminal
+  code: F90.2
+  description: Attention-deficit hyperactivity disorder, combined type
+- id: t_F90_8
+  type: terminal
+  code: F90.8
+  description: Attention-deficit hyperactivity disorder, other type
+- id: t_F90_9
+  type: terminal
+  code: F90.9
+  description: Attention-deficit hyperactivity disorder, unspecified type

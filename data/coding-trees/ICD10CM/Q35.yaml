@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q35
+  title: Cleft palate
+  description: Guided coding for cleft palate
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q35
+nodes:
+- id: q_Q35
+  type: question
+  question: 'Select the specific type of cleft palate:'
+  answers:
+  - text: hard palate
+    code: hard_palate
+    next: t_Q35_1
+  - text: soft palate
+    code: soft_palate
+    next: t_Q35_3
+  - text: hard palate with cleft soft palate
+    code: hard_palate_with_cleft_soft_pa
+    next: t_Q35_5
+  - text: uvula
+    code: uvula
+    next: t_Q35_7
+  - text: unspecified
+    code: unspecified
+    next: t_Q35_9
+- id: t_Q35_1
+  type: terminal
+  code: Q35.1
+  description: Cleft hard palate
+- id: t_Q35_3
+  type: terminal
+  code: Q35.3
+  description: Cleft soft palate
+- id: t_Q35_5
+  type: terminal
+  code: Q35.5
+  description: Cleft hard palate with cleft soft palate
+- id: t_Q35_7
+  type: terminal
+  code: Q35.7
+  description: Cleft uvula
+- id: t_Q35_9
+  type: terminal
+  code: Q35.9
+  description: Cleft palate, unspecified

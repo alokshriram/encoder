@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B00
+  title: Herpesviral [herpes simplex] infections
+  description: Guided coding for herpesviral [herpes simplex] infections
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B00
+nodes:
+- id: q_B00
+  type: question
+  question: 'Select the specific type of herpesviral [herpes simplex] infections:'
+  answers:
+  - text: Eczema herpeticum
+    code: eczema_herpeticum
+    next: t_B00_0
+  - text: vesicular dermatitis
+    code: vesicular_dermatitis
+    next: t_B00_1
+  - text: gingivostomatitis and pharyngotonsillitis
+    code: gingivostomatitis_and_pharyngo
+    next: t_B00_2
+  - text: meningitis
+    code: meningitis
+    next: t_B00_3
+  - text: encephalitis
+    code: encephalitis
+    next: t_B00_4
+  - text: ocular disease
+    code: ocular_disease
+    next: q_B00_5
+  - text: Disseminated herpesviral disease
+    code: disseminated_herpesviral_disea
+    next: t_B00_7
+  - text: Other forms of herpesviral infections
+    code: other_forms_of_herpesviral_inf
+    next: q_B00_8
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_B00_9
+- id: q_B00_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B00_50
+  - text: iridocyclitis
+    code: iridocyclitis
+    next: t_B00_51
+  - text: keratitis
+    code: keratitis
+    next: t_B00_52
+  - text: conjunctivitis
+    code: conjunctivitis
+    next: t_B00_53
+  - text: Other herpesviral disease of eye
+    code: other_herpesviral_disease_of_e
+    next: t_B00_59
+- id: q_B00_8
+  type: question
+  question: 'Select the specific type of other forms of herpesviral infections:'
+  answers:
+  - text: Herpesviral hepatitis
+    code: herpesviral_hepatitis
+    next: t_B00_81
+  - text: Herpes simplex myelitis
+    code: herpes_simplex_myelitis
+    next: t_B00_82
+  - text: herpesviral infection
+    code: herpesviral_infection
+    next: t_B00_89
+- id: t_B00_0
+  type: terminal
+  code: B00.0
+  description: Eczema herpeticum
+- id: t_B00_1
+  type: terminal
+  code: B00.1
+  description: Herpesviral vesicular dermatitis
+- id: t_B00_2
+  type: terminal
+  code: B00.2
+  description: Herpesviral gingivostomatitis and pharyngotonsillitis
+- id: t_B00_3
+  type: terminal
+  code: B00.3
+  description: Herpesviral meningitis
+- id: t_B00_4
+  type: terminal
+  code: B00.4
+  description: Herpesviral encephalitis
+- id: t_B00_50
+  type: terminal
+  code: B00.50
+  description: Herpesviral ocular disease, unspecified
+- id: t_B00_51
+  type: terminal
+  code: B00.51
+  description: Herpesviral iridocyclitis
+- id: t_B00_52
+  type: terminal
+  code: B00.52
+  description: Herpesviral keratitis
+- id: t_B00_53
+  type: terminal
+  code: B00.53
+  description: Herpesviral conjunctivitis
+- id: t_B00_59
+  type: terminal
+  code: B00.59
+  description: Other herpesviral disease of eye
+- id: t_B00_7
+  type: terminal
+  code: B00.7
+  description: Disseminated herpesviral disease
+- id: t_B00_81
+  type: terminal
+  code: B00.81
+  description: Herpesviral hepatitis
+- id: t_B00_82
+  type: terminal
+  code: B00.82
+  description: Herpes simplex myelitis
+- id: t_B00_89
+  type: terminal
+  code: B00.89
+  description: Other herpesviral infection
+- id: t_B00_9
+  type: terminal
+  code: B00.9
+  description: Herpesviral infection, unspecified

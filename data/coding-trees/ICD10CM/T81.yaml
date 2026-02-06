@@ -1,0 +1,2396 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T81
+  title: Complications of procedures, not elsewhere classified
+  description: Guided coding for complications of procedures, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T81
+nodes:
+- id: q_T81
+  type: question
+  question: 'Select the specific type of complications of procedures, not elsewhere classified:'
+  answers:
+  - text: Postprocedural shock
+    code: postprocedural_shock
+    next: q_T81_1
+  - text: Disruption of wound, not elsewhere classified
+    code: disruption_of_wound_not_elsewh
+    next: q_T81_3
+  - text: Infection following a procedure
+    code: infection_following_a_procedur
+    next: q_T81_4
+  - text: foreign body accidentally left in body following procedure
+    code: foreign_body_accidentally_left
+    next: q_T81_5
+  - text: Acute reaction to foreign substance accidentally left during a procedure
+    code: acute_reaction_to_foreign_subs
+    next: q_T81_6
+  - text: Vascular complications following a procedure, not elsewhere classified
+    code: vascular_complications_followi
+    next: q_T81_7
+  - text: Other complications of procedures, not elsewhere classified
+    code: other_complications_of_procedu
+    next: q_T81_8
+  - text: Unspecified complication of procedure
+    code: unspecified_complication_of_pr
+    next: q_T81_9
+- id: q_T81_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_10XD
+  - text: sequela
+    code: sequela
+    next: t_T81_10XS
+- id: q_T81_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_11XD
+  - text: sequela
+    code: sequela
+    next: t_T81_11XS
+- id: q_T81_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_12XD
+  - text: sequela
+    code: sequela
+    next: t_T81_12XS
+- id: q_T81_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_19XD
+  - text: sequela
+    code: sequela
+    next: t_T81_19XS
+- id: q_T81_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T81_10
+  - text: cardiogenic shock
+    code: cardiogenic_shock
+    next: q_T81_11
+  - text: septic shock
+    code: septic_shock
+    next: q_T81_12
+  - text: Other postprocedural shock
+    code: other_postprocedural_shock
+    next: q_T81_19
+- id: q_T81_30
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_30XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_30XD
+  - text: sequela
+    code: sequela
+    next: t_T81_30XS
+- id: q_T81_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_31XD
+  - text: sequela
+    code: sequela
+    next: t_T81_31XS
+- id: q_T81_320
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_320A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_320D
+  - text: sequela
+    code: sequela
+    next: t_T81_320S
+- id: q_T81_321
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_321A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_321D
+  - text: sequela
+    code: sequela
+    next: t_T81_321S
+- id: q_T81_328
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_328A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_328D
+  - text: sequela
+    code: sequela
+    next: t_T81_328S
+- id: q_T81_329
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_329A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_329D
+  - text: sequela
+    code: sequela
+    next: t_T81_329S
+- id: q_T81_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: or dehiscence of gastrointestinal tract anastomosis, repair, or closure
+    code: or_dehiscence_of_gastrointesti
+    next: q_T81_320
+  - text: or dehiscence of closure of internal operation (surgical) wound of abdominal wall muscle or fascia
+    code: or_dehiscence_of_closure_of_in
+    next: q_T81_321
+  - text: or dehiscence of closure of other specified internal operation (surgical) wound
+    code: or_dehiscence_of_closure_of_ot
+    next: q_T81_328
+  - text: Deep disruption or dehiscence of operation wound, unspecified
+    code: deep_disruption_or_dehiscence_
+    next: q_T81_329
+- id: q_T81_33
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_33XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_33XD
+  - text: sequela
+    code: sequela
+    next: t_T81_33XS
+- id: q_T81_3
+  type: question
+  question: 'Select the specific type of disruption of wound, not elsewhere classified:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T81_30
+  - text: external operation (surgical) wound, not elsewhere classified
+    code: external_operation_surgical_wo
+    next: q_T81_31
+  - text: internal operation (surgical) wound, not elsewhere classified
+    code: internal_operation_surgical_wo
+    next: q_T81_32
+  - text: traumatic injury wound repair
+    code: traumatic_injury_wound_repair
+    next: q_T81_33
+- id: q_T81_40
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_40XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_40XD
+  - text: sequela
+    code: sequela
+    next: t_T81_40XS
+- id: q_T81_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_41XD
+  - text: sequela
+    code: sequela
+    next: t_T81_41XS
+- id: q_T81_42
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_42XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_42XD
+  - text: sequela
+    code: sequela
+    next: t_T81_42XS
+- id: q_T81_43
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_43XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_43XD
+  - text: sequela
+    code: sequela
+    next: t_T81_43XS
+- id: q_T81_44
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_44XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_44XD
+  - text: sequela
+    code: sequela
+    next: t_T81_44XS
+- id: q_T81_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_49XD
+  - text: sequela
+    code: sequela
+    next: t_T81_49XS
+- id: q_T81_4
+  type: question
+  question: 'Select the specific type of infection following a procedure:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T81_40
+  - text: superficial incisional surgical site
+    code: superficial_incisional_surgica
+    next: q_T81_41
+  - text: deep incisional surgical site
+    code: deep_incisional_surgical_site
+    next: q_T81_42
+  - text: organ and space surgical site
+    code: organ_and_space_surgical_site
+    next: q_T81_43
+  - text: Sepsis following a procedure
+    code: sepsis_following_a_procedure
+    next: q_T81_44
+  - text: other surgical site
+    code: other_surgical_site
+    next: q_T81_49
+- id: q_T81_500
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_500A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_500D
+  - text: sequela
+    code: sequela
+    next: t_T81_500S
+- id: q_T81_501
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_501A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_501D
+  - text: sequela
+    code: sequela
+    next: t_T81_501S
+- id: q_T81_502
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_502A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_502D
+  - text: sequela
+    code: sequela
+    next: t_T81_502S
+- id: q_T81_503
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_503A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_503D
+  - text: sequela
+    code: sequela
+    next: t_T81_503S
+- id: q_T81_504
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_504A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_504D
+  - text: sequela
+    code: sequela
+    next: t_T81_504S
+- id: q_T81_505
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_505A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_505D
+  - text: sequela
+    code: sequela
+    next: t_T81_505S
+- id: q_T81_506
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_506A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_506D
+  - text: sequela
+    code: sequela
+    next: t_T81_506S
+- id: q_T81_507
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_507A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_507D
+  - text: sequela
+    code: sequela
+    next: t_T81_507S
+- id: q_T81_508
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_508A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_508D
+  - text: sequela
+    code: sequela
+    next: t_T81_508S
+- id: q_T81_509
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_509A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_509D
+  - text: sequela
+    code: sequela
+    next: t_T81_509S
+- id: q_T81_50
+  type: question
+  question: 'Select the specific type of unspecified complication of foreign body accidentally left in body following procedure:'
+  answers:
+  - text: surgical operation
+    code: surgical_operation
+    next: q_T81_500
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: q_T81_501
+  - text: kidney dialysis
+    code: kidney_dialysis
+    next: q_T81_502
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: q_T81_503
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: q_T81_504
+  - text: heart catheterization
+    code: heart_catheterization
+    next: q_T81_505
+  - text: aspiration, puncture or other catheterization
+    code: aspiration_puncture_or_other_c
+    next: q_T81_506
+  - text: removal of catheter or packing
+    code: removal_of_catheter_or_packing
+    next: q_T81_507
+  - text: other procedure
+    code: other_procedure
+    next: q_T81_508
+  - text: unspecified procedure
+    code: unspecified_procedure
+    next: q_T81_509
+- id: q_T81_510
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_510A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_510D
+  - text: sequela
+    code: sequela
+    next: t_T81_510S
+- id: q_T81_511
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_511A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_511D
+  - text: sequela
+    code: sequela
+    next: t_T81_511S
+- id: q_T81_512
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_512A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_512D
+  - text: sequela
+    code: sequela
+    next: t_T81_512S
+- id: q_T81_513
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_513A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_513D
+  - text: sequela
+    code: sequela
+    next: t_T81_513S
+- id: q_T81_514
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_514A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_514D
+  - text: sequela
+    code: sequela
+    next: t_T81_514S
+- id: q_T81_515
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_515A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_515D
+  - text: sequela
+    code: sequela
+    next: t_T81_515S
+- id: q_T81_516
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_516A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_516D
+  - text: sequela
+    code: sequela
+    next: t_T81_516S
+- id: q_T81_517
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_517A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_517D
+  - text: sequela
+    code: sequela
+    next: t_T81_517S
+- id: q_T81_518
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_518A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_518D
+  - text: sequela
+    code: sequela
+    next: t_T81_518S
+- id: q_T81_519
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_519A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_519D
+  - text: sequela
+    code: sequela
+    next: t_T81_519S
+- id: q_T81_51
+  type: question
+  question: 'Select the specific type of adhesions due to foreign body accidentally left in body following procedure:'
+  answers:
+  - text: surgical operation
+    code: surgical_operation
+    next: q_T81_510
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: q_T81_511
+  - text: kidney dialysis
+    code: kidney_dialysis
+    next: q_T81_512
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: q_T81_513
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: q_T81_514
+  - text: heart catheterization
+    code: heart_catheterization
+    next: q_T81_515
+  - text: aspiration, puncture or other catheterization
+    code: aspiration_puncture_or_other_c
+    next: q_T81_516
+  - text: removal of catheter or packing
+    code: removal_of_catheter_or_packing
+    next: q_T81_517
+  - text: other procedure
+    code: other_procedure
+    next: q_T81_518
+  - text: unspecified procedure
+    code: unspecified_procedure
+    next: q_T81_519
+- id: q_T81_520
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_520A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_520D
+  - text: sequela
+    code: sequela
+    next: t_T81_520S
+- id: q_T81_521
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_521A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_521D
+  - text: sequela
+    code: sequela
+    next: t_T81_521S
+- id: q_T81_522
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_522A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_522D
+  - text: sequela
+    code: sequela
+    next: t_T81_522S
+- id: q_T81_523
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_523A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_523D
+  - text: sequela
+    code: sequela
+    next: t_T81_523S
+- id: q_T81_524
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_524A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_524D
+  - text: sequela
+    code: sequela
+    next: t_T81_524S
+- id: q_T81_525
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_525A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_525D
+  - text: sequela
+    code: sequela
+    next: t_T81_525S
+- id: q_T81_526
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_526A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_526D
+  - text: sequela
+    code: sequela
+    next: t_T81_526S
+- id: q_T81_527
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_527A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_527D
+  - text: sequela
+    code: sequela
+    next: t_T81_527S
+- id: q_T81_528
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_528A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_528D
+  - text: sequela
+    code: sequela
+    next: t_T81_528S
+- id: q_T81_529
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_529A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_529D
+  - text: sequela
+    code: sequela
+    next: t_T81_529S
+- id: q_T81_52
+  type: question
+  question: 'Select the specific type of obstruction due to foreign body accidentally left in body following procedure:'
+  answers:
+  - text: surgical operation
+    code: surgical_operation
+    next: q_T81_520
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: q_T81_521
+  - text: kidney dialysis
+    code: kidney_dialysis
+    next: q_T81_522
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: q_T81_523
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: q_T81_524
+  - text: heart catheterization
+    code: heart_catheterization
+    next: q_T81_525
+  - text: aspiration, puncture or other catheterization
+    code: aspiration_puncture_or_other_c
+    next: q_T81_526
+  - text: removal of catheter or packing
+    code: removal_of_catheter_or_packing
+    next: q_T81_527
+  - text: other procedure
+    code: other_procedure
+    next: q_T81_528
+  - text: unspecified procedure
+    code: unspecified_procedure
+    next: q_T81_529
+- id: q_T81_530
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_530A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_530D
+  - text: sequela
+    code: sequela
+    next: t_T81_530S
+- id: q_T81_531
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_531A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_531D
+  - text: sequela
+    code: sequela
+    next: t_T81_531S
+- id: q_T81_532
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_532A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_532D
+  - text: sequela
+    code: sequela
+    next: t_T81_532S
+- id: q_T81_533
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_533A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_533D
+  - text: sequela
+    code: sequela
+    next: t_T81_533S
+- id: q_T81_534
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_534A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_534D
+  - text: sequela
+    code: sequela
+    next: t_T81_534S
+- id: q_T81_535
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_535A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_535D
+  - text: sequela
+    code: sequela
+    next: t_T81_535S
+- id: q_T81_536
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_536A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_536D
+  - text: sequela
+    code: sequela
+    next: t_T81_536S
+- id: q_T81_537
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_537A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_537D
+  - text: sequela
+    code: sequela
+    next: t_T81_537S
+- id: q_T81_538
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_538A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_538D
+  - text: sequela
+    code: sequela
+    next: t_T81_538S
+- id: q_T81_539
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_539A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_539D
+  - text: sequela
+    code: sequela
+    next: t_T81_539S
+- id: q_T81_53
+  type: question
+  question: 'Select the specific type of perforation due to foreign body accidentally left in body following procedure:'
+  answers:
+  - text: surgical operation
+    code: surgical_operation
+    next: q_T81_530
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: q_T81_531
+  - text: kidney dialysis
+    code: kidney_dialysis
+    next: q_T81_532
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: q_T81_533
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: q_T81_534
+  - text: heart catheterization
+    code: heart_catheterization
+    next: q_T81_535
+  - text: aspiration, puncture or other catheterization
+    code: aspiration_puncture_or_other_c
+    next: q_T81_536
+  - text: removal of catheter or packing
+    code: removal_of_catheter_or_packing
+    next: q_T81_537
+  - text: other procedure
+    code: other_procedure
+    next: q_T81_538
+  - text: unspecified procedure
+    code: unspecified_procedure
+    next: q_T81_539
+- id: q_T81_590
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_590A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_590D
+  - text: sequela
+    code: sequela
+    next: t_T81_590S
+- id: q_T81_591
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_591A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_591D
+  - text: sequela
+    code: sequela
+    next: t_T81_591S
+- id: q_T81_592
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_592A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_592D
+  - text: sequela
+    code: sequela
+    next: t_T81_592S
+- id: q_T81_593
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_593A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_593D
+  - text: sequela
+    code: sequela
+    next: t_T81_593S
+- id: q_T81_594
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_594A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_594D
+  - text: sequela
+    code: sequela
+    next: t_T81_594S
+- id: q_T81_595
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_595A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_595D
+  - text: sequela
+    code: sequela
+    next: t_T81_595S
+- id: q_T81_596
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_596A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_596D
+  - text: sequela
+    code: sequela
+    next: t_T81_596S
+- id: q_T81_597
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_597A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_597D
+  - text: sequela
+    code: sequela
+    next: t_T81_597S
+- id: q_T81_598
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_598A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_598D
+  - text: sequela
+    code: sequela
+    next: t_T81_598S
+- id: q_T81_599
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_599A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_599D
+  - text: sequela
+    code: sequela
+    next: t_T81_599S
+- id: q_T81_59
+  type: question
+  question: 'Select the specific type of other complications of foreign body accidentally left in body following procedure:'
+  answers:
+  - text: surgical operation
+    code: surgical_operation
+    next: q_T81_590
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: q_T81_591
+  - text: kidney dialysis
+    code: kidney_dialysis
+    next: q_T81_592
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: q_T81_593
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: q_T81_594
+  - text: heart catheterization
+    code: heart_catheterization
+    next: q_T81_595
+  - text: aspiration, puncture or other catheterization
+    code: aspiration_puncture_or_other_c
+    next: q_T81_596
+  - text: removal of catheter or packing
+    code: removal_of_catheter_or_packing
+    next: q_T81_597
+  - text: other procedure
+    code: other_procedure
+    next: q_T81_598
+  - text: unspecified procedure
+    code: unspecified_procedure
+    next: q_T81_599
+- id: q_T81_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Unspecified complication of foreign body accidentally left in body following procedure
+    code: unspecified_complication_of_fo
+    next: q_T81_50
+  - text: Adhesions due to foreign body accidentally left in body following procedure
+    code: adhesions_due_to_foreign_body_
+    next: q_T81_51
+  - text: Obstruction due to foreign body accidentally left in body following procedure
+    code: obstruction_due_to_foreign_bod
+    next: q_T81_52
+  - text: Perforation due to foreign body accidentally left in body following procedure
+    code: perforation_due_to_foreign_bod
+    next: q_T81_53
+  - text: Other complications of foreign body accidentally left in body following procedure
+    code: other_complications_of_foreign
+    next: q_T81_59
+- id: q_T81_60
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_60XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_60XD
+  - text: sequela
+    code: sequela
+    next: t_T81_60XS
+- id: q_T81_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_61XD
+  - text: sequela
+    code: sequela
+    next: t_T81_61XS
+- id: q_T81_69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_69XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_69XD
+  - text: sequela
+    code: sequela
+    next: t_T81_69XS
+- id: q_T81_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Unspecified acute reaction to foreign substance accidentally left during a procedure
+    code: unspecified_acute_reaction_to_
+    next: q_T81_60
+  - text: Aseptic peritonitis due to foreign substance accidentally left during a procedure
+    code: aseptic_peritonitis_due_to_for
+    next: q_T81_61
+  - text: Other acute reaction to foreign substance accidentally left during a procedure
+    code: other_acute_reaction_to_foreig
+    next: q_T81_69
+- id: q_T81_710
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_710A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_710D
+  - text: sequela
+    code: sequela
+    next: t_T81_710S
+- id: q_T81_711
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_711A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_711D
+  - text: sequela
+    code: sequela
+    next: t_T81_711S
+- id: q_T81_718
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_718A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_718D
+  - text: sequela
+    code: sequela
+    next: t_T81_718S
+- id: q_T81_719
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_719A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_719D
+  - text: sequela
+    code: sequela
+    next: t_T81_719S
+- id: q_T81_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: mesenteric artery following a procedure, not elsewhere classified
+    code: mesenteric_artery_following_a_
+    next: q_T81_710
+  - text: renal artery following a procedure, not elsewhere classified
+    code: renal_artery_following_a_proce
+    next: q_T81_711
+  - text: other artery following a procedure, not elsewhere classified
+    code: other_artery_following_a_proce
+    next: q_T81_718
+  - text: unspecified artery following a procedure, not elsewhere classified
+    code: unspecified_artery_following_a
+    next: q_T81_719
+- id: q_T81_72
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_72XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_72XD
+  - text: sequela
+    code: sequela
+    next: t_T81_72XS
+- id: q_T81_7
+  type: question
+  question: 'Select the specific type of vascular complications following a procedure, not elsewhere classified:'
+  answers:
+  - text: Complication of artery following a procedure, not elsewhere classified
+    code: complication_of_artery_followi
+    next: q_T81_71
+  - text: Complication of vein following a procedure, not elsewhere classified
+    code: complication_of_vein_following
+    next: q_T81_72
+- id: q_T81_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_81XD
+  - text: sequela
+    code: sequela
+    next: t_T81_81XS
+- id: q_T81_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_82XD
+  - text: sequela
+    code: sequela
+    next: t_T81_82XS
+- id: q_T81_83
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_83XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_83XD
+  - text: sequela
+    code: sequela
+    next: t_T81_83XS
+- id: q_T81_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_89XD
+  - text: sequela
+    code: sequela
+    next: t_T81_89XS
+- id: q_T81_8
+  type: question
+  question: 'Select the specific type of other complications of procedures, not elsewhere classified:'
+  answers:
+  - text: Complication of inhalation therapy
+    code: complication_of_inhalation_the
+    next: q_T81_81
+  - text: Emphysema (subcutaneous) resulting from a procedure
+    code: emphysema_subcutaneous_resulti
+    next: q_T81_82
+  - text: Persistent postprocedural fistula
+    code: persistent_postprocedural_fist
+    next: q_T81_83
+  - text: Other complications of procedures, not elsewhere classified
+    code: other_complications_of_procedu
+    next: q_T81_89
+- id: q_T81_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T81_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T81_9XXD
+  - text: sequela
+    code: sequela
+    next: t_T81_9XXS
+- id: t_T81_10XA
+  type: terminal
+  code: T81.10XA
+  description: Postprocedural shock unspecified, initial encounter
+- id: t_T81_10XD
+  type: terminal
+  code: T81.10XD
+  description: Postprocedural shock unspecified, subsequent encounter
+- id: t_T81_10XS
+  type: terminal
+  code: T81.10XS
+  description: Postprocedural shock unspecified, sequela
+- id: t_T81_11XA
+  type: terminal
+  code: T81.11XA
+  description: Postprocedural cardiogenic shock, initial encounter
+- id: t_T81_11XD
+  type: terminal
+  code: T81.11XD
+  description: Postprocedural cardiogenic shock, subsequent encounter
+- id: t_T81_11XS
+  type: terminal
+  code: T81.11XS
+  description: Postprocedural cardiogenic shock, sequela
+- id: t_T81_12XA
+  type: terminal
+  code: T81.12XA
+  description: Postprocedural septic shock, initial encounter
+- id: t_T81_12XD
+  type: terminal
+  code: T81.12XD
+  description: Postprocedural septic shock, subsequent encounter
+- id: t_T81_12XS
+  type: terminal
+  code: T81.12XS
+  description: Postprocedural septic shock, sequela
+- id: t_T81_19XA
+  type: terminal
+  code: T81.19XA
+  description: Other postprocedural shock, initial encounter
+- id: t_T81_19XD
+  type: terminal
+  code: T81.19XD
+  description: Other postprocedural shock, subsequent encounter
+- id: t_T81_19XS
+  type: terminal
+  code: T81.19XS
+  description: Other postprocedural shock, sequela
+- id: t_T81_30XA
+  type: terminal
+  code: T81.30XA
+  description: Disruption of wound, unspecified, initial encounter
+- id: t_T81_30XD
+  type: terminal
+  code: T81.30XD
+  description: Disruption of wound, unspecified, subsequent encounter
+- id: t_T81_30XS
+  type: terminal
+  code: T81.30XS
+  description: Disruption of wound, unspecified, sequela
+- id: t_T81_31XA
+  type: terminal
+  code: T81.31XA
+  description: Disruption of external operation (surgical) wound, not elsewhere classified, initial encounter
+- id: t_T81_31XD
+  type: terminal
+  code: T81.31XD
+  description: Disruption of external operation (surgical) wound, not elsewhere classified, subsequent encounter
+- id: t_T81_31XS
+  type: terminal
+  code: T81.31XS
+  description: Disruption of external operation (surgical) wound, not elsewhere classified, sequela
+- id: t_T81_320A
+  type: terminal
+  code: T81.320A
+  description: Disruption or dehiscence of gastrointestinal tract anastomosis, repair, or closure, initial encounter
+- id: t_T81_320D
+  type: terminal
+  code: T81.320D
+  description: Disruption or dehiscence of gastrointestinal tract anastomosis, repair, or closure, subsequent encounter
+- id: t_T81_320S
+  type: terminal
+  code: T81.320S
+  description: Disruption or dehiscence of gastrointestinal tract anastomosis, repair, or closure, sequela
+- id: t_T81_321A
+  type: terminal
+  code: T81.321A
+  description: Disruption or dehiscence of closure of internal operation (surgical) wound of abdominal wall muscle or fascia,
+    initial encounter
+- id: t_T81_321D
+  type: terminal
+  code: T81.321D
+  description: Disruption or dehiscence of closure of internal operation (surgical) wound of abdominal wall muscle or fascia,
+    subsequent encounter
+- id: t_T81_321S
+  type: terminal
+  code: T81.321S
+  description: Disruption or dehiscence of closure of internal operation (surgical) wound of abdominal wall muscle or fascia,
+    sequela
+- id: t_T81_328A
+  type: terminal
+  code: T81.328A
+  description: Disruption or dehiscence of closure of other specified internal operation (surgical) wound, initial encounter
+- id: t_T81_328D
+  type: terminal
+  code: T81.328D
+  description: Disruption or dehiscence of closure of other specified internal operation (surgical) wound, subsequent encounter
+- id: t_T81_328S
+  type: terminal
+  code: T81.328S
+  description: Disruption or dehiscence of closure of other specified internal operation (surgical) wound, sequela
+- id: t_T81_329A
+  type: terminal
+  code: T81.329A
+  description: Deep disruption or dehiscence of operation wound, unspecified, initial encounter
+- id: t_T81_329D
+  type: terminal
+  code: T81.329D
+  description: Deep disruption or dehiscence of operation wound, unspecified, subsequent encounter
+- id: t_T81_329S
+  type: terminal
+  code: T81.329S
+  description: Deep disruption or dehiscence of operation wound, unspecified, sequela
+- id: t_T81_33XA
+  type: terminal
+  code: T81.33XA
+  description: Disruption of traumatic injury wound repair, initial encounter
+- id: t_T81_33XD
+  type: terminal
+  code: T81.33XD
+  description: Disruption of traumatic injury wound repair, subsequent encounter
+- id: t_T81_33XS
+  type: terminal
+  code: T81.33XS
+  description: Disruption of traumatic injury wound repair, sequela
+- id: t_T81_40XA
+  type: terminal
+  code: T81.40XA
+  description: Infection following a procedure, unspecified, initial encounter
+- id: t_T81_40XD
+  type: terminal
+  code: T81.40XD
+  description: Infection following a procedure, unspecified, subsequent encounter
+- id: t_T81_40XS
+  type: terminal
+  code: T81.40XS
+  description: Infection following a procedure, unspecified, sequela
+- id: t_T81_41XA
+  type: terminal
+  code: T81.41XA
+  description: Infection following a procedure, superficial incisional surgical site, initial encounter
+- id: t_T81_41XD
+  type: terminal
+  code: T81.41XD
+  description: Infection following a procedure, superficial incisional surgical site, subsequent encounter
+- id: t_T81_41XS
+  type: terminal
+  code: T81.41XS
+  description: Infection following a procedure, superficial incisional surgical site, sequela
+- id: t_T81_42XA
+  type: terminal
+  code: T81.42XA
+  description: Infection following a procedure, deep incisional surgical site, initial encounter
+- id: t_T81_42XD
+  type: terminal
+  code: T81.42XD
+  description: Infection following a procedure, deep incisional surgical site, subsequent encounter
+- id: t_T81_42XS
+  type: terminal
+  code: T81.42XS
+  description: Infection following a procedure, deep incisional surgical site, sequela
+- id: t_T81_43XA
+  type: terminal
+  code: T81.43XA
+  description: Infection following a procedure, organ and space surgical site, initial encounter
+- id: t_T81_43XD
+  type: terminal
+  code: T81.43XD
+  description: Infection following a procedure, organ and space surgical site, subsequent encounter
+- id: t_T81_43XS
+  type: terminal
+  code: T81.43XS
+  description: Infection following a procedure, organ and space surgical site, sequela
+- id: t_T81_44XA
+  type: terminal
+  code: T81.44XA
+  description: Sepsis following a procedure, initial encounter
+- id: t_T81_44XD
+  type: terminal
+  code: T81.44XD
+  description: Sepsis following a procedure, subsequent encounter
+- id: t_T81_44XS
+  type: terminal
+  code: T81.44XS
+  description: Sepsis following a procedure, sequela
+- id: t_T81_49XA
+  type: terminal
+  code: T81.49XA
+  description: Infection following a procedure, other surgical site, initial encounter
+- id: t_T81_49XD
+  type: terminal
+  code: T81.49XD
+  description: Infection following a procedure, other surgical site, subsequent encounter
+- id: t_T81_49XS
+  type: terminal
+  code: T81.49XS
+  description: Infection following a procedure, other surgical site, sequela
+- id: t_T81_500A
+  type: terminal
+  code: T81.500A
+  description: Unspecified complication of foreign body accidentally left in body following surgical operation, initial encounter
+- id: t_T81_500D
+  type: terminal
+  code: T81.500D
+  description: Unspecified complication of foreign body accidentally left in body following surgical operation, subsequent
+    encounter
+- id: t_T81_500S
+  type: terminal
+  code: T81.500S
+  description: Unspecified complication of foreign body accidentally left in body following surgical operation, sequela
+- id: t_T81_501A
+  type: terminal
+  code: T81.501A
+  description: Unspecified complication of foreign body accidentally left in body following infusion or transfusion, initial
+    encounter
+- id: t_T81_501D
+  type: terminal
+  code: T81.501D
+  description: Unspecified complication of foreign body accidentally left in body following infusion or transfusion, subsequent
+    encounter
+- id: t_T81_501S
+  type: terminal
+  code: T81.501S
+  description: Unspecified complication of foreign body accidentally left in body following infusion or transfusion, sequela
+- id: t_T81_502A
+  type: terminal
+  code: T81.502A
+  description: Unspecified complication of foreign body accidentally left in body following kidney dialysis, initial encounter
+- id: t_T81_502D
+  type: terminal
+  code: T81.502D
+  description: Unspecified complication of foreign body accidentally left in body following kidney dialysis, subsequent encounter
+- id: t_T81_502S
+  type: terminal
+  code: T81.502S
+  description: Unspecified complication of foreign body accidentally left in body following kidney dialysis, sequela
+- id: t_T81_503A
+  type: terminal
+  code: T81.503A
+  description: Unspecified complication of foreign body accidentally left in body following injection or immunization, initial
+    encounter
+- id: t_T81_503D
+  type: terminal
+  code: T81.503D
+  description: Unspecified complication of foreign body accidentally left in body following injection or immunization, subsequent
+    encounter
+- id: t_T81_503S
+  type: terminal
+  code: T81.503S
+  description: Unspecified complication of foreign body accidentally left in body following injection or immunization, sequela
+- id: t_T81_504A
+  type: terminal
+  code: T81.504A
+  description: Unspecified complication of foreign body accidentally left in body following endoscopic examination, initial
+    encounter
+- id: t_T81_504D
+  type: terminal
+  code: T81.504D
+  description: Unspecified complication of foreign body accidentally left in body following endoscopic examination, subsequent
+    encounter
+- id: t_T81_504S
+  type: terminal
+  code: T81.504S
+  description: Unspecified complication of foreign body accidentally left in body following endoscopic examination, sequela
+- id: t_T81_505A
+  type: terminal
+  code: T81.505A
+  description: Unspecified complication of foreign body accidentally left in body following heart catheterization, initial
+    encounter
+- id: t_T81_505D
+  type: terminal
+  code: T81.505D
+  description: Unspecified complication of foreign body accidentally left in body following heart catheterization, subsequent
+    encounter
+- id: t_T81_505S
+  type: terminal
+  code: T81.505S
+  description: Unspecified complication of foreign body accidentally left in body following heart catheterization, sequela
+- id: t_T81_506A
+  type: terminal
+  code: T81.506A
+  description: Unspecified complication of foreign body accidentally left in body following aspiration, puncture or other
+    catheterization, initial encounter
+- id: t_T81_506D
+  type: terminal
+  code: T81.506D
+  description: Unspecified complication of foreign body accidentally left in body following aspiration, puncture or other
+    catheterization, subsequent encounter
+- id: t_T81_506S
+  type: terminal
+  code: T81.506S
+  description: Unspecified complication of foreign body accidentally left in body following aspiration, puncture or other
+    catheterization, sequela
+- id: t_T81_507A
+  type: terminal
+  code: T81.507A
+  description: Unspecified complication of foreign body accidentally left in body following removal of catheter or packing,
+    initial encounter
+- id: t_T81_507D
+  type: terminal
+  code: T81.507D
+  description: Unspecified complication of foreign body accidentally left in body following removal of catheter or packing,
+    subsequent encounter
+- id: t_T81_507S
+  type: terminal
+  code: T81.507S
+  description: Unspecified complication of foreign body accidentally left in body following removal of catheter or packing,
+    sequela
+- id: t_T81_508A
+  type: terminal
+  code: T81.508A
+  description: Unspecified complication of foreign body accidentally left in body following other procedure, initial encounter
+- id: t_T81_508D
+  type: terminal
+  code: T81.508D
+  description: Unspecified complication of foreign body accidentally left in body following other procedure, subsequent encounter
+- id: t_T81_508S
+  type: terminal
+  code: T81.508S
+  description: Unspecified complication of foreign body accidentally left in body following other procedure, sequela
+- id: t_T81_509A
+  type: terminal
+  code: T81.509A
+  description: Unspecified complication of foreign body accidentally left in body following unspecified procedure, initial
+    encounter
+- id: t_T81_509D
+  type: terminal
+  code: T81.509D
+  description: Unspecified complication of foreign body accidentally left in body following unspecified procedure, subsequent
+    encounter
+- id: t_T81_509S
+  type: terminal
+  code: T81.509S
+  description: Unspecified complication of foreign body accidentally left in body following unspecified procedure, sequela
+- id: t_T81_510A
+  type: terminal
+  code: T81.510A
+  description: Adhesions due to foreign body accidentally left in body following surgical operation, initial encounter
+- id: t_T81_510D
+  type: terminal
+  code: T81.510D
+  description: Adhesions due to foreign body accidentally left in body following surgical operation, subsequent encounter
+- id: t_T81_510S
+  type: terminal
+  code: T81.510S
+  description: Adhesions due to foreign body accidentally left in body following surgical operation, sequela
+- id: t_T81_511A
+  type: terminal
+  code: T81.511A
+  description: Adhesions due to foreign body accidentally left in body following infusion or transfusion, initial encounter
+- id: t_T81_511D
+  type: terminal
+  code: T81.511D
+  description: Adhesions due to foreign body accidentally left in body following infusion or transfusion, subsequent encounter
+- id: t_T81_511S
+  type: terminal
+  code: T81.511S
+  description: Adhesions due to foreign body accidentally left in body following infusion or transfusion, sequela
+- id: t_T81_512A
+  type: terminal
+  code: T81.512A
+  description: Adhesions due to foreign body accidentally left in body following kidney dialysis, initial encounter
+- id: t_T81_512D
+  type: terminal
+  code: T81.512D
+  description: Adhesions due to foreign body accidentally left in body following kidney dialysis, subsequent encounter
+- id: t_T81_512S
+  type: terminal
+  code: T81.512S
+  description: Adhesions due to foreign body accidentally left in body following kidney dialysis, sequela
+- id: t_T81_513A
+  type: terminal
+  code: T81.513A
+  description: Adhesions due to foreign body accidentally left in body following injection or immunization, initial encounter
+- id: t_T81_513D
+  type: terminal
+  code: T81.513D
+  description: Adhesions due to foreign body accidentally left in body following injection or immunization, subsequent encounter
+- id: t_T81_513S
+  type: terminal
+  code: T81.513S
+  description: Adhesions due to foreign body accidentally left in body following injection or immunization, sequela
+- id: t_T81_514A
+  type: terminal
+  code: T81.514A
+  description: Adhesions due to foreign body accidentally left in body following endoscopic examination, initial encounter
+- id: t_T81_514D
+  type: terminal
+  code: T81.514D
+  description: Adhesions due to foreign body accidentally left in body following endoscopic examination, subsequent encounter
+- id: t_T81_514S
+  type: terminal
+  code: T81.514S
+  description: Adhesions due to foreign body accidentally left in body following endoscopic examination, sequela
+- id: t_T81_515A
+  type: terminal
+  code: T81.515A
+  description: Adhesions due to foreign body accidentally left in body following heart catheterization, initial encounter
+- id: t_T81_515D
+  type: terminal
+  code: T81.515D
+  description: Adhesions due to foreign body accidentally left in body following heart catheterization, subsequent encounter
+- id: t_T81_515S
+  type: terminal
+  code: T81.515S
+  description: Adhesions due to foreign body accidentally left in body following heart catheterization, sequela
+- id: t_T81_516A
+  type: terminal
+  code: T81.516A
+  description: Adhesions due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    initial encounter
+- id: t_T81_516D
+  type: terminal
+  code: T81.516D
+  description: Adhesions due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    subsequent encounter
+- id: t_T81_516S
+  type: terminal
+  code: T81.516S
+  description: Adhesions due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    sequela
+- id: t_T81_517A
+  type: terminal
+  code: T81.517A
+  description: Adhesions due to foreign body accidentally left in body following removal of catheter or packing, initial encounter
+- id: t_T81_517D
+  type: terminal
+  code: T81.517D
+  description: Adhesions due to foreign body accidentally left in body following removal of catheter or packing, subsequent
+    encounter
+- id: t_T81_517S
+  type: terminal
+  code: T81.517S
+  description: Adhesions due to foreign body accidentally left in body following removal of catheter or packing, sequela
+- id: t_T81_518A
+  type: terminal
+  code: T81.518A
+  description: Adhesions due to foreign body accidentally left in body following other procedure, initial encounter
+- id: t_T81_518D
+  type: terminal
+  code: T81.518D
+  description: Adhesions due to foreign body accidentally left in body following other procedure, subsequent encounter
+- id: t_T81_518S
+  type: terminal
+  code: T81.518S
+  description: Adhesions due to foreign body accidentally left in body following other procedure, sequela
+- id: t_T81_519A
+  type: terminal
+  code: T81.519A
+  description: Adhesions due to foreign body accidentally left in body following unspecified procedure, initial encounter
+- id: t_T81_519D
+  type: terminal
+  code: T81.519D
+  description: Adhesions due to foreign body accidentally left in body following unspecified procedure, subsequent encounter
+- id: t_T81_519S
+  type: terminal
+  code: T81.519S
+  description: Adhesions due to foreign body accidentally left in body following unspecified procedure, sequela
+- id: t_T81_520A
+  type: terminal
+  code: T81.520A
+  description: Obstruction due to foreign body accidentally left in body following surgical operation, initial encounter
+- id: t_T81_520D
+  type: terminal
+  code: T81.520D
+  description: Obstruction due to foreign body accidentally left in body following surgical operation, subsequent encounter
+- id: t_T81_520S
+  type: terminal
+  code: T81.520S
+  description: Obstruction due to foreign body accidentally left in body following surgical operation, sequela
+- id: t_T81_521A
+  type: terminal
+  code: T81.521A
+  description: Obstruction due to foreign body accidentally left in body following infusion or transfusion, initial encounter
+- id: t_T81_521D
+  type: terminal
+  code: T81.521D
+  description: Obstruction due to foreign body accidentally left in body following infusion or transfusion, subsequent encounter
+- id: t_T81_521S
+  type: terminal
+  code: T81.521S
+  description: Obstruction due to foreign body accidentally left in body following infusion or transfusion, sequela
+- id: t_T81_522A
+  type: terminal
+  code: T81.522A
+  description: Obstruction due to foreign body accidentally left in body following kidney dialysis, initial encounter
+- id: t_T81_522D
+  type: terminal
+  code: T81.522D
+  description: Obstruction due to foreign body accidentally left in body following kidney dialysis, subsequent encounter
+- id: t_T81_522S
+  type: terminal
+  code: T81.522S
+  description: Obstruction due to foreign body accidentally left in body following kidney dialysis, sequela
+- id: t_T81_523A
+  type: terminal
+  code: T81.523A
+  description: Obstruction due to foreign body accidentally left in body following injection or immunization, initial encounter
+- id: t_T81_523D
+  type: terminal
+  code: T81.523D
+  description: Obstruction due to foreign body accidentally left in body following injection or immunization, subsequent encounter
+- id: t_T81_523S
+  type: terminal
+  code: T81.523S
+  description: Obstruction due to foreign body accidentally left in body following injection or immunization, sequela
+- id: t_T81_524A
+  type: terminal
+  code: T81.524A
+  description: Obstruction due to foreign body accidentally left in body following endoscopic examination, initial encounter
+- id: t_T81_524D
+  type: terminal
+  code: T81.524D
+  description: Obstruction due to foreign body accidentally left in body following endoscopic examination, subsequent encounter
+- id: t_T81_524S
+  type: terminal
+  code: T81.524S
+  description: Obstruction due to foreign body accidentally left in body following endoscopic examination, sequela
+- id: t_T81_525A
+  type: terminal
+  code: T81.525A
+  description: Obstruction due to foreign body accidentally left in body following heart catheterization, initial encounter
+- id: t_T81_525D
+  type: terminal
+  code: T81.525D
+  description: Obstruction due to foreign body accidentally left in body following heart catheterization, subsequent encounter
+- id: t_T81_525S
+  type: terminal
+  code: T81.525S
+  description: Obstruction due to foreign body accidentally left in body following heart catheterization, sequela
+- id: t_T81_526A
+  type: terminal
+  code: T81.526A
+  description: Obstruction due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    initial encounter
+- id: t_T81_526D
+  type: terminal
+  code: T81.526D
+  description: Obstruction due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    subsequent encounter
+- id: t_T81_526S
+  type: terminal
+  code: T81.526S
+  description: Obstruction due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    sequela
+- id: t_T81_527A
+  type: terminal
+  code: T81.527A
+  description: Obstruction due to foreign body accidentally left in body following removal of catheter or packing, initial
+    encounter
+- id: t_T81_527D
+  type: terminal
+  code: T81.527D
+  description: Obstruction due to foreign body accidentally left in body following removal of catheter or packing, subsequent
+    encounter
+- id: t_T81_527S
+  type: terminal
+  code: T81.527S
+  description: Obstruction due to foreign body accidentally left in body following removal of catheter or packing, sequela
+- id: t_T81_528A
+  type: terminal
+  code: T81.528A
+  description: Obstruction due to foreign body accidentally left in body following other procedure, initial encounter
+- id: t_T81_528D
+  type: terminal
+  code: T81.528D
+  description: Obstruction due to foreign body accidentally left in body following other procedure, subsequent encounter
+- id: t_T81_528S
+  type: terminal
+  code: T81.528S
+  description: Obstruction due to foreign body accidentally left in body following other procedure, sequela
+- id: t_T81_529A
+  type: terminal
+  code: T81.529A
+  description: Obstruction due to foreign body accidentally left in body following unspecified procedure, initial encounter
+- id: t_T81_529D
+  type: terminal
+  code: T81.529D
+  description: Obstruction due to foreign body accidentally left in body following unspecified procedure, subsequent encounter
+- id: t_T81_529S
+  type: terminal
+  code: T81.529S
+  description: Obstruction due to foreign body accidentally left in body following unspecified procedure, sequela
+- id: t_T81_530A
+  type: terminal
+  code: T81.530A
+  description: Perforation due to foreign body accidentally left in body following surgical operation, initial encounter
+- id: t_T81_530D
+  type: terminal
+  code: T81.530D
+  description: Perforation due to foreign body accidentally left in body following surgical operation, subsequent encounter
+- id: t_T81_530S
+  type: terminal
+  code: T81.530S
+  description: Perforation due to foreign body accidentally left in body following surgical operation, sequela
+- id: t_T81_531A
+  type: terminal
+  code: T81.531A
+  description: Perforation due to foreign body accidentally left in body following infusion or transfusion, initial encounter
+- id: t_T81_531D
+  type: terminal
+  code: T81.531D
+  description: Perforation due to foreign body accidentally left in body following infusion or transfusion, subsequent encounter
+- id: t_T81_531S
+  type: terminal
+  code: T81.531S
+  description: Perforation due to foreign body accidentally left in body following infusion or transfusion, sequela
+- id: t_T81_532A
+  type: terminal
+  code: T81.532A
+  description: Perforation due to foreign body accidentally left in body following kidney dialysis, initial encounter
+- id: t_T81_532D
+  type: terminal
+  code: T81.532D
+  description: Perforation due to foreign body accidentally left in body following kidney dialysis, subsequent encounter
+- id: t_T81_532S
+  type: terminal
+  code: T81.532S
+  description: Perforation due to foreign body accidentally left in body following kidney dialysis, sequela
+- id: t_T81_533A
+  type: terminal
+  code: T81.533A
+  description: Perforation due to foreign body accidentally left in body following injection or immunization, initial encounter
+- id: t_T81_533D
+  type: terminal
+  code: T81.533D
+  description: Perforation due to foreign body accidentally left in body following injection or immunization, subsequent encounter
+- id: t_T81_533S
+  type: terminal
+  code: T81.533S
+  description: Perforation due to foreign body accidentally left in body following injection or immunization, sequela
+- id: t_T81_534A
+  type: terminal
+  code: T81.534A
+  description: Perforation due to foreign body accidentally left in body following endoscopic examination, initial encounter
+- id: t_T81_534D
+  type: terminal
+  code: T81.534D
+  description: Perforation due to foreign body accidentally left in body following endoscopic examination, subsequent encounter
+- id: t_T81_534S
+  type: terminal
+  code: T81.534S
+  description: Perforation due to foreign body accidentally left in body following endoscopic examination, sequela
+- id: t_T81_535A
+  type: terminal
+  code: T81.535A
+  description: Perforation due to foreign body accidentally left in body following heart catheterization, initial encounter
+- id: t_T81_535D
+  type: terminal
+  code: T81.535D
+  description: Perforation due to foreign body accidentally left in body following heart catheterization, subsequent encounter
+- id: t_T81_535S
+  type: terminal
+  code: T81.535S
+  description: Perforation due to foreign body accidentally left in body following heart catheterization, sequela
+- id: t_T81_536A
+  type: terminal
+  code: T81.536A
+  description: Perforation due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    initial encounter
+- id: t_T81_536D
+  type: terminal
+  code: T81.536D
+  description: Perforation due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    subsequent encounter
+- id: t_T81_536S
+  type: terminal
+  code: T81.536S
+  description: Perforation due to foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    sequela
+- id: t_T81_537A
+  type: terminal
+  code: T81.537A
+  description: Perforation due to foreign body accidentally left in body following removal of catheter or packing, initial
+    encounter
+- id: t_T81_537D
+  type: terminal
+  code: T81.537D
+  description: Perforation due to foreign body accidentally left in body following removal of catheter or packing, subsequent
+    encounter
+- id: t_T81_537S
+  type: terminal
+  code: T81.537S
+  description: Perforation due to foreign body accidentally left in body following removal of catheter or packing, sequela
+- id: t_T81_538A
+  type: terminal
+  code: T81.538A
+  description: Perforation due to foreign body accidentally left in body following other procedure, initial encounter
+- id: t_T81_538D
+  type: terminal
+  code: T81.538D
+  description: Perforation due to foreign body accidentally left in body following other procedure, subsequent encounter
+- id: t_T81_538S
+  type: terminal
+  code: T81.538S
+  description: Perforation due to foreign body accidentally left in body following other procedure, sequela
+- id: t_T81_539A
+  type: terminal
+  code: T81.539A
+  description: Perforation due to foreign body accidentally left in body following unspecified procedure, initial encounter
+- id: t_T81_539D
+  type: terminal
+  code: T81.539D
+  description: Perforation due to foreign body accidentally left in body following unspecified procedure, subsequent encounter
+- id: t_T81_539S
+  type: terminal
+  code: T81.539S
+  description: Perforation due to foreign body accidentally left in body following unspecified procedure, sequela
+- id: t_T81_590A
+  type: terminal
+  code: T81.590A
+  description: Other complications of foreign body accidentally left in body following surgical operation, initial encounter
+- id: t_T81_590D
+  type: terminal
+  code: T81.590D
+  description: Other complications of foreign body accidentally left in body following surgical operation, subsequent encounter
+- id: t_T81_590S
+  type: terminal
+  code: T81.590S
+  description: Other complications of foreign body accidentally left in body following surgical operation, sequela
+- id: t_T81_591A
+  type: terminal
+  code: T81.591A
+  description: Other complications of foreign body accidentally left in body following infusion or transfusion, initial encounter
+- id: t_T81_591D
+  type: terminal
+  code: T81.591D
+  description: Other complications of foreign body accidentally left in body following infusion or transfusion, subsequent
+    encounter
+- id: t_T81_591S
+  type: terminal
+  code: T81.591S
+  description: Other complications of foreign body accidentally left in body following infusion or transfusion, sequela
+- id: t_T81_592A
+  type: terminal
+  code: T81.592A
+  description: Other complications of foreign body accidentally left in body following kidney dialysis, initial encounter
+- id: t_T81_592D
+  type: terminal
+  code: T81.592D
+  description: Other complications of foreign body accidentally left in body following kidney dialysis, subsequent encounter
+- id: t_T81_592S
+  type: terminal
+  code: T81.592S
+  description: Other complications of foreign body accidentally left in body following kidney dialysis, sequela
+- id: t_T81_593A
+  type: terminal
+  code: T81.593A
+  description: Other complications of foreign body accidentally left in body following injection or immunization, initial
+    encounter
+- id: t_T81_593D
+  type: terminal
+  code: T81.593D
+  description: Other complications of foreign body accidentally left in body following injection or immunization, subsequent
+    encounter
+- id: t_T81_593S
+  type: terminal
+  code: T81.593S
+  description: Other complications of foreign body accidentally left in body following injection or immunization, sequela
+- id: t_T81_594A
+  type: terminal
+  code: T81.594A
+  description: Other complications of foreign body accidentally left in body following endoscopic examination, initial encounter
+- id: t_T81_594D
+  type: terminal
+  code: T81.594D
+  description: Other complications of foreign body accidentally left in body following endoscopic examination, subsequent
+    encounter
+- id: t_T81_594S
+  type: terminal
+  code: T81.594S
+  description: Other complications of foreign body accidentally left in body following endoscopic examination, sequela
+- id: t_T81_595A
+  type: terminal
+  code: T81.595A
+  description: Other complications of foreign body accidentally left in body following heart catheterization, initial encounter
+- id: t_T81_595D
+  type: terminal
+  code: T81.595D
+  description: Other complications of foreign body accidentally left in body following heart catheterization, subsequent encounter
+- id: t_T81_595S
+  type: terminal
+  code: T81.595S
+  description: Other complications of foreign body accidentally left in body following heart catheterization, sequela
+- id: t_T81_596A
+  type: terminal
+  code: T81.596A
+  description: Other complications of foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    initial encounter
+- id: t_T81_596D
+  type: terminal
+  code: T81.596D
+  description: Other complications of foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    subsequent encounter
+- id: t_T81_596S
+  type: terminal
+  code: T81.596S
+  description: Other complications of foreign body accidentally left in body following aspiration, puncture or other catheterization,
+    sequela
+- id: t_T81_597A
+  type: terminal
+  code: T81.597A
+  description: Other complications of foreign body accidentally left in body following removal of catheter or packing, initial
+    encounter
+- id: t_T81_597D
+  type: terminal
+  code: T81.597D
+  description: Other complications of foreign body accidentally left in body following removal of catheter or packing, subsequent
+    encounter
+- id: t_T81_597S
+  type: terminal
+  code: T81.597S
+  description: Other complications of foreign body accidentally left in body following removal of catheter or packing, sequela
+- id: t_T81_598A
+  type: terminal
+  code: T81.598A
+  description: Other complications of foreign body accidentally left in body following other procedure, initial encounter
+- id: t_T81_598D
+  type: terminal
+  code: T81.598D
+  description: Other complications of foreign body accidentally left in body following other procedure, subsequent encounter
+- id: t_T81_598S
+  type: terminal
+  code: T81.598S
+  description: Other complications of foreign body accidentally left in body following other procedure, sequela
+- id: t_T81_599A
+  type: terminal
+  code: T81.599A
+  description: Other complications of foreign body accidentally left in body following unspecified procedure, initial encounter
+- id: t_T81_599D
+  type: terminal
+  code: T81.599D
+  description: Other complications of foreign body accidentally left in body following unspecified procedure, subsequent encounter
+- id: t_T81_599S
+  type: terminal
+  code: T81.599S
+  description: Other complications of foreign body accidentally left in body following unspecified procedure, sequela
+- id: t_T81_60XA
+  type: terminal
+  code: T81.60XA
+  description: Unspecified acute reaction to foreign substance accidentally left during a procedure, initial encounter
+- id: t_T81_60XD
+  type: terminal
+  code: T81.60XD
+  description: Unspecified acute reaction to foreign substance accidentally left during a procedure, subsequent encounter
+- id: t_T81_60XS
+  type: terminal
+  code: T81.60XS
+  description: Unspecified acute reaction to foreign substance accidentally left during a procedure, sequela
+- id: t_T81_61XA
+  type: terminal
+  code: T81.61XA
+  description: Aseptic peritonitis due to foreign substance accidentally left during a procedure, initial encounter
+- id: t_T81_61XD
+  type: terminal
+  code: T81.61XD
+  description: Aseptic peritonitis due to foreign substance accidentally left during a procedure, subsequent encounter
+- id: t_T81_61XS
+  type: terminal
+  code: T81.61XS
+  description: Aseptic peritonitis due to foreign substance accidentally left during a procedure, sequela
+- id: t_T81_69XA
+  type: terminal
+  code: T81.69XA
+  description: Other acute reaction to foreign substance accidentally left during a procedure, initial encounter
+- id: t_T81_69XD
+  type: terminal
+  code: T81.69XD
+  description: Other acute reaction to foreign substance accidentally left during a procedure, subsequent encounter
+- id: t_T81_69XS
+  type: terminal
+  code: T81.69XS
+  description: Other acute reaction to foreign substance accidentally left during a procedure, sequela
+- id: t_T81_710A
+  type: terminal
+  code: T81.710A
+  description: Complication of mesenteric artery following a procedure, not elsewhere classified, initial encounter
+- id: t_T81_710D
+  type: terminal
+  code: T81.710D
+  description: Complication of mesenteric artery following a procedure, not elsewhere classified, subsequent encounter
+- id: t_T81_710S
+  type: terminal
+  code: T81.710S
+  description: Complication of mesenteric artery following a procedure, not elsewhere classified, sequela
+- id: t_T81_711A
+  type: terminal
+  code: T81.711A
+  description: Complication of renal artery following a procedure, not elsewhere classified, initial encounter
+- id: t_T81_711D
+  type: terminal
+  code: T81.711D
+  description: Complication of renal artery following a procedure, not elsewhere classified, subsequent encounter
+- id: t_T81_711S
+  type: terminal
+  code: T81.711S
+  description: Complication of renal artery following a procedure, not elsewhere classified, sequela
+- id: t_T81_718A
+  type: terminal
+  code: T81.718A
+  description: Complication of other artery following a procedure, not elsewhere classified, initial encounter
+- id: t_T81_718D
+  type: terminal
+  code: T81.718D
+  description: Complication of other artery following a procedure, not elsewhere classified, subsequent encounter
+- id: t_T81_718S
+  type: terminal
+  code: T81.718S
+  description: Complication of other artery following a procedure, not elsewhere classified, sequela
+- id: t_T81_719A
+  type: terminal
+  code: T81.719A
+  description: Complication of unspecified artery following a procedure, not elsewhere classified, initial encounter
+- id: t_T81_719D
+  type: terminal
+  code: T81.719D
+  description: Complication of unspecified artery following a procedure, not elsewhere classified, subsequent encounter
+- id: t_T81_719S
+  type: terminal
+  code: T81.719S
+  description: Complication of unspecified artery following a procedure, not elsewhere classified, sequela
+- id: t_T81_72XA
+  type: terminal
+  code: T81.72XA
+  description: Complication of vein following a procedure, not elsewhere classified, initial encounter
+- id: t_T81_72XD
+  type: terminal
+  code: T81.72XD
+  description: Complication of vein following a procedure, not elsewhere classified, subsequent encounter
+- id: t_T81_72XS
+  type: terminal
+  code: T81.72XS
+  description: Complication of vein following a procedure, not elsewhere classified, sequela
+- id: t_T81_81XA
+  type: terminal
+  code: T81.81XA
+  description: Complication of inhalation therapy, initial encounter
+- id: t_T81_81XD
+  type: terminal
+  code: T81.81XD
+  description: Complication of inhalation therapy, subsequent encounter
+- id: t_T81_81XS
+  type: terminal
+  code: T81.81XS
+  description: Complication of inhalation therapy, sequela
+- id: t_T81_82XA
+  type: terminal
+  code: T81.82XA
+  description: Emphysema (subcutaneous) resulting from a procedure, initial encounter
+- id: t_T81_82XD
+  type: terminal
+  code: T81.82XD
+  description: Emphysema (subcutaneous) resulting from a procedure, subsequent encounter
+- id: t_T81_82XS
+  type: terminal
+  code: T81.82XS
+  description: Emphysema (subcutaneous) resulting from a procedure, sequela
+- id: t_T81_83XA
+  type: terminal
+  code: T81.83XA
+  description: Persistent postprocedural fistula, initial encounter
+- id: t_T81_83XD
+  type: terminal
+  code: T81.83XD
+  description: Persistent postprocedural fistula, subsequent encounter
+- id: t_T81_83XS
+  type: terminal
+  code: T81.83XS
+  description: Persistent postprocedural fistula, sequela
+- id: t_T81_89XA
+  type: terminal
+  code: T81.89XA
+  description: Other complications of procedures, not elsewhere classified, initial encounter
+- id: t_T81_89XD
+  type: terminal
+  code: T81.89XD
+  description: Other complications of procedures, not elsewhere classified, subsequent encounter
+- id: t_T81_89XS
+  type: terminal
+  code: T81.89XS
+  description: Other complications of procedures, not elsewhere classified, sequela
+- id: t_T81_9XXA
+  type: terminal
+  code: T81.9XXA
+  description: Unspecified complication of procedure, initial encounter
+- id: t_T81_9XXD
+  type: terminal
+  code: T81.9XXD
+  description: Unspecified complication of procedure, subsequent encounter
+- id: t_T81_9XXS
+  type: terminal
+  code: T81.9XXS
+  description: Unspecified complication of procedure, sequela

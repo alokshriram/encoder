@@ -1,0 +1,1023 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M60
+  title: Myositis
+  description: Guided coding for myositis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M60
+nodes:
+- id: q_M60
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Infective myositis
+    code: infective_myositis
+    next: q_M60_0
+  - text: Interstitial myositis
+    code: interstitial_myositis
+    next: q_M60_1
+  - text: Foreign body granuloma of soft tissue, not elsewhere classified
+    code: foreign_body_granuloma_of_soft
+    next: q_M60_2
+  - text: Other myositis
+    code: other_myositis
+    next: q_M60_8
+  - text: unspecified
+    code: unspecified
+    next: t_M60_9
+- id: q_M60_00
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right arm
+    code: right_arm
+    next: t_M60_000
+  - text: left arm
+    code: left_arm
+    next: t_M60_001
+  - text: arm
+    code: arm
+    next: t_M60_002
+  - text: right leg
+    code: right_leg
+    next: t_M60_003
+  - text: left leg
+    code: left_leg
+    next: t_M60_004
+  - text: leg
+    code: leg
+    next: t_M60_005
+  - text: Infective myositis, unspecified site
+    code: infective_myositis_unspecified
+    next: t_M60_009
+- id: q_M60_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M60_011
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M60_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M60_019
+- id: q_M60_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M60_021
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M60_022
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M60_029
+- id: q_M60_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M60_031
+  - text: left forearm
+    code: left_forearm
+    next: t_M60_032
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M60_039
+- id: q_M60_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M60_041
+  - text: left hand
+    code: left_hand
+    next: t_M60_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M60_043
+  - text: right finger(s)
+    code: right_finger_s
+    next: t_M60_044
+  - text: left finger(s)
+    code: left_finger_s
+    next: t_M60_045
+  - text: unspecified finger(s)
+    code: unspecified_finger_s
+    next: t_M60_046
+- id: q_M60_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M60_051
+  - text: left thigh
+    code: left_thigh
+    next: t_M60_052
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M60_059
+- id: q_M60_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M60_061
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M60_062
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M60_069
+- id: q_M60_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle
+    code: right_ankle
+    next: t_M60_070
+  - text: left ankle
+    code: left_ankle
+    next: t_M60_071
+  - text: unspecified ankle
+    code: unspecified_ankle
+    next: t_M60_072
+  - text: right foot
+    code: right_foot
+    next: t_M60_073
+  - text: left foot
+    code: left_foot
+    next: t_M60_074
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M60_075
+  - text: right toe(s)
+    code: right_toe_s
+    next: t_M60_076
+  - text: left toe(s)
+    code: left_toe_s
+    next: t_M60_077
+  - text: unspecified toe(s)
+    code: unspecified_toe_s
+    next: t_M60_078
+- id: q_M60_0
+  type: question
+  question: 'Select the specific type of infective myositis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M60_00
+  - text: shoulder
+    code: shoulder
+    next: q_M60_01
+  - text: upper arm
+    code: upper_arm
+    next: q_M60_02
+  - text: forearm
+    code: forearm
+    next: q_M60_03
+  - text: hand and fingers
+    code: hand_and_fingers
+    next: q_M60_04
+  - text: thigh
+    code: thigh
+    next: q_M60_05
+  - text: lower leg
+    code: lower_leg
+    next: q_M60_06
+  - text: ankle, foot and toes
+    code: ankle_foot_and_toes
+    next: q_M60_07
+  - text: other site
+    code: other_site
+    next: t_M60_08
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M60_09
+- id: q_M60_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M60_111
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M60_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M60_119
+- id: q_M60_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M60_121
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M60_122
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M60_129
+- id: q_M60_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M60_131
+  - text: left forearm
+    code: left_forearm
+    next: t_M60_132
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M60_139
+- id: q_M60_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M60_141
+  - text: left hand
+    code: left_hand
+    next: t_M60_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M60_149
+- id: q_M60_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M60_151
+  - text: left thigh
+    code: left_thigh
+    next: t_M60_152
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M60_159
+- id: q_M60_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M60_161
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M60_162
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M60_169
+- id: q_M60_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M60_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M60_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M60_179
+- id: q_M60_1
+  type: question
+  question: 'Select the specific type of interstitial myositis:'
+  answers:
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_M60_10
+  - text: shoulder
+    code: shoulder
+    next: q_M60_11
+  - text: upper arm
+    code: upper_arm
+    next: q_M60_12
+  - text: forearm
+    code: forearm
+    next: q_M60_13
+  - text: hand
+    code: hand
+    next: q_M60_14
+  - text: thigh
+    code: thigh
+    next: q_M60_15
+  - text: lower leg
+    code: lower_leg
+    next: q_M60_16
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M60_17
+  - text: other site
+    code: other_site
+    next: t_M60_18
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M60_19
+- id: q_M60_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: t_M60_211
+  - text: left shoulder
+    code: left_shoulder
+    next: t_M60_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: t_M60_219
+- id: q_M60_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M60_221
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M60_222
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M60_229
+- id: q_M60_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M60_231
+  - text: left forearm
+    code: left_forearm
+    next: t_M60_232
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M60_239
+- id: q_M60_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M60_241
+  - text: left hand
+    code: left_hand
+    next: t_M60_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M60_249
+- id: q_M60_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M60_251
+  - text: left thigh
+    code: left_thigh
+    next: t_M60_252
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M60_259
+- id: q_M60_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M60_261
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M60_262
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M60_269
+- id: q_M60_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M60_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M60_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M60_279
+- id: q_M60_2
+  type: question
+  question: 'Select the specific type of foreign body granuloma of soft tissue, not elsewhere classified:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M60_20
+  - text: shoulder
+    code: shoulder
+    next: q_M60_21
+  - text: upper arm
+    code: upper_arm
+    next: q_M60_22
+  - text: forearm
+    code: forearm
+    next: q_M60_23
+  - text: hand
+    code: hand
+    next: q_M60_24
+  - text: thigh
+    code: thigh
+    next: q_M60_25
+  - text: lower leg
+    code: lower_leg
+    next: q_M60_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M60_27
+  - text: other site
+    code: other_site
+    next: t_M60_28
+- id: q_M60_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: myositis, right shoulder
+    code: myositis_right_shoulder
+    next: t_M60_811
+  - text: myositis, left shoulder
+    code: myositis_left_shoulder
+    next: t_M60_812
+  - text: myositis, unspecified shoulder
+    code: myositis_unspecified_shoulder
+    next: t_M60_819
+- id: q_M60_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper arm
+    code: right_upper_arm
+    next: t_M60_821
+  - text: left upper arm
+    code: left_upper_arm
+    next: t_M60_822
+  - text: unspecified upper arm
+    code: unspecified_upper_arm
+    next: t_M60_829
+- id: q_M60_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right forearm
+    code: right_forearm
+    next: t_M60_831
+  - text: left forearm
+    code: left_forearm
+    next: t_M60_832
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: t_M60_839
+- id: q_M60_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M60_841
+  - text: left hand
+    code: left_hand
+    next: t_M60_842
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M60_849
+- id: q_M60_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right thigh
+    code: right_thigh
+    next: t_M60_851
+  - text: left thigh
+    code: left_thigh
+    next: t_M60_852
+  - text: unspecified thigh
+    code: unspecified_thigh
+    next: t_M60_859
+- id: q_M60_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower leg
+    code: right_lower_leg
+    next: t_M60_861
+  - text: left lower leg
+    code: left_lower_leg
+    next: t_M60_862
+  - text: unspecified lower leg
+    code: unspecified_lower_leg
+    next: t_M60_869
+- id: q_M60_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: t_M60_871
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: t_M60_872
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: t_M60_879
+- id: q_M60_8
+  type: question
+  question: 'Select the specific type of other myositis:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: t_M60_80
+  - text: shoulder
+    code: shoulder
+    next: q_M60_81
+  - text: upper arm
+    code: upper_arm
+    next: q_M60_82
+  - text: forearm
+    code: forearm
+    next: q_M60_83
+  - text: hand
+    code: hand
+    next: q_M60_84
+  - text: thigh
+    code: thigh
+    next: q_M60_85
+  - text: lower leg
+    code: lower_leg
+    next: q_M60_86
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M60_87
+  - text: other site
+    code: other_site
+    next: t_M60_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M60_89
+- id: t_M60_000
+  type: terminal
+  code: M60.000
+  description: Infective myositis, unspecified right arm
+- id: t_M60_001
+  type: terminal
+  code: M60.001
+  description: Infective myositis, unspecified left arm
+- id: t_M60_002
+  type: terminal
+  code: M60.002
+  description: Infective myositis, unspecified arm
+- id: t_M60_003
+  type: terminal
+  code: M60.003
+  description: Infective myositis, unspecified right leg
+- id: t_M60_004
+  type: terminal
+  code: M60.004
+  description: Infective myositis, unspecified left leg
+- id: t_M60_005
+  type: terminal
+  code: M60.005
+  description: Infective myositis, unspecified leg
+- id: t_M60_009
+  type: terminal
+  code: M60.009
+  description: Infective myositis, unspecified site
+- id: t_M60_011
+  type: terminal
+  code: M60.011
+  description: Infective myositis, right shoulder
+- id: t_M60_012
+  type: terminal
+  code: M60.012
+  description: Infective myositis, left shoulder
+- id: t_M60_019
+  type: terminal
+  code: M60.019
+  description: Infective myositis, unspecified shoulder
+- id: t_M60_021
+  type: terminal
+  code: M60.021
+  description: Infective myositis, right upper arm
+- id: t_M60_022
+  type: terminal
+  code: M60.022
+  description: Infective myositis, left upper arm
+- id: t_M60_029
+  type: terminal
+  code: M60.029
+  description: Infective myositis, unspecified upper arm
+- id: t_M60_031
+  type: terminal
+  code: M60.031
+  description: Infective myositis, right forearm
+- id: t_M60_032
+  type: terminal
+  code: M60.032
+  description: Infective myositis, left forearm
+- id: t_M60_039
+  type: terminal
+  code: M60.039
+  description: Infective myositis, unspecified forearm
+- id: t_M60_041
+  type: terminal
+  code: M60.041
+  description: Infective myositis, right hand
+- id: t_M60_042
+  type: terminal
+  code: M60.042
+  description: Infective myositis, left hand
+- id: t_M60_043
+  type: terminal
+  code: M60.043
+  description: Infective myositis, unspecified hand
+- id: t_M60_044
+  type: terminal
+  code: M60.044
+  description: Infective myositis, right finger(s)
+- id: t_M60_045
+  type: terminal
+  code: M60.045
+  description: Infective myositis, left finger(s)
+- id: t_M60_046
+  type: terminal
+  code: M60.046
+  description: Infective myositis, unspecified finger(s)
+- id: t_M60_051
+  type: terminal
+  code: M60.051
+  description: Infective myositis, right thigh
+- id: t_M60_052
+  type: terminal
+  code: M60.052
+  description: Infective myositis, left thigh
+- id: t_M60_059
+  type: terminal
+  code: M60.059
+  description: Infective myositis, unspecified thigh
+- id: t_M60_061
+  type: terminal
+  code: M60.061
+  description: Infective myositis, right lower leg
+- id: t_M60_062
+  type: terminal
+  code: M60.062
+  description: Infective myositis, left lower leg
+- id: t_M60_069
+  type: terminal
+  code: M60.069
+  description: Infective myositis, unspecified lower leg
+- id: t_M60_070
+  type: terminal
+  code: M60.070
+  description: Infective myositis, right ankle
+- id: t_M60_071
+  type: terminal
+  code: M60.071
+  description: Infective myositis, left ankle
+- id: t_M60_072
+  type: terminal
+  code: M60.072
+  description: Infective myositis, unspecified ankle
+- id: t_M60_073
+  type: terminal
+  code: M60.073
+  description: Infective myositis, right foot
+- id: t_M60_074
+  type: terminal
+  code: M60.074
+  description: Infective myositis, left foot
+- id: t_M60_075
+  type: terminal
+  code: M60.075
+  description: Infective myositis, unspecified foot
+- id: t_M60_076
+  type: terminal
+  code: M60.076
+  description: Infective myositis, right toe(s)
+- id: t_M60_077
+  type: terminal
+  code: M60.077
+  description: Infective myositis, left toe(s)
+- id: t_M60_078
+  type: terminal
+  code: M60.078
+  description: Infective myositis, unspecified toe(s)
+- id: t_M60_08
+  type: terminal
+  code: M60.08
+  description: Infective myositis, other site
+- id: t_M60_09
+  type: terminal
+  code: M60.09
+  description: Infective myositis, multiple sites
+- id: t_M60_10
+  type: terminal
+  code: M60.10
+  description: Interstitial myositis of unspecified site
+- id: t_M60_111
+  type: terminal
+  code: M60.111
+  description: Interstitial myositis, right shoulder
+- id: t_M60_112
+  type: terminal
+  code: M60.112
+  description: Interstitial myositis, left shoulder
+- id: t_M60_119
+  type: terminal
+  code: M60.119
+  description: Interstitial myositis, unspecified shoulder
+- id: t_M60_121
+  type: terminal
+  code: M60.121
+  description: Interstitial myositis, right upper arm
+- id: t_M60_122
+  type: terminal
+  code: M60.122
+  description: Interstitial myositis, left upper arm
+- id: t_M60_129
+  type: terminal
+  code: M60.129
+  description: Interstitial myositis, unspecified upper arm
+- id: t_M60_131
+  type: terminal
+  code: M60.131
+  description: Interstitial myositis, right forearm
+- id: t_M60_132
+  type: terminal
+  code: M60.132
+  description: Interstitial myositis, left forearm
+- id: t_M60_139
+  type: terminal
+  code: M60.139
+  description: Interstitial myositis, unspecified forearm
+- id: t_M60_141
+  type: terminal
+  code: M60.141
+  description: Interstitial myositis, right hand
+- id: t_M60_142
+  type: terminal
+  code: M60.142
+  description: Interstitial myositis, left hand
+- id: t_M60_149
+  type: terminal
+  code: M60.149
+  description: Interstitial myositis, unspecified hand
+- id: t_M60_151
+  type: terminal
+  code: M60.151
+  description: Interstitial myositis, right thigh
+- id: t_M60_152
+  type: terminal
+  code: M60.152
+  description: Interstitial myositis, left thigh
+- id: t_M60_159
+  type: terminal
+  code: M60.159
+  description: Interstitial myositis, unspecified thigh
+- id: t_M60_161
+  type: terminal
+  code: M60.161
+  description: Interstitial myositis, right lower leg
+- id: t_M60_162
+  type: terminal
+  code: M60.162
+  description: Interstitial myositis, left lower leg
+- id: t_M60_169
+  type: terminal
+  code: M60.169
+  description: Interstitial myositis, unspecified lower leg
+- id: t_M60_171
+  type: terminal
+  code: M60.171
+  description: Interstitial myositis, right ankle and foot
+- id: t_M60_172
+  type: terminal
+  code: M60.172
+  description: Interstitial myositis, left ankle and foot
+- id: t_M60_179
+  type: terminal
+  code: M60.179
+  description: Interstitial myositis, unspecified ankle and foot
+- id: t_M60_18
+  type: terminal
+  code: M60.18
+  description: Interstitial myositis, other site
+- id: t_M60_19
+  type: terminal
+  code: M60.19
+  description: Interstitial myositis, multiple sites
+- id: t_M60_20
+  type: terminal
+  code: M60.20
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified site
+- id: t_M60_211
+  type: terminal
+  code: M60.211
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right shoulder
+- id: t_M60_212
+  type: terminal
+  code: M60.212
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left shoulder
+- id: t_M60_219
+  type: terminal
+  code: M60.219
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified shoulder
+- id: t_M60_221
+  type: terminal
+  code: M60.221
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right upper arm
+- id: t_M60_222
+  type: terminal
+  code: M60.222
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left upper arm
+- id: t_M60_229
+  type: terminal
+  code: M60.229
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified upper arm
+- id: t_M60_231
+  type: terminal
+  code: M60.231
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right forearm
+- id: t_M60_232
+  type: terminal
+  code: M60.232
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left forearm
+- id: t_M60_239
+  type: terminal
+  code: M60.239
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified forearm
+- id: t_M60_241
+  type: terminal
+  code: M60.241
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right hand
+- id: t_M60_242
+  type: terminal
+  code: M60.242
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left hand
+- id: t_M60_249
+  type: terminal
+  code: M60.249
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified hand
+- id: t_M60_251
+  type: terminal
+  code: M60.251
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right thigh
+- id: t_M60_252
+  type: terminal
+  code: M60.252
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left thigh
+- id: t_M60_259
+  type: terminal
+  code: M60.259
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified thigh
+- id: t_M60_261
+  type: terminal
+  code: M60.261
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right lower leg
+- id: t_M60_262
+  type: terminal
+  code: M60.262
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left lower leg
+- id: t_M60_269
+  type: terminal
+  code: M60.269
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified lower leg
+- id: t_M60_271
+  type: terminal
+  code: M60.271
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, right ankle and foot
+- id: t_M60_272
+  type: terminal
+  code: M60.272
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, left ankle and foot
+- id: t_M60_279
+  type: terminal
+  code: M60.279
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, unspecified ankle and foot
+- id: t_M60_28
+  type: terminal
+  code: M60.28
+  description: Foreign body granuloma of soft tissue, not elsewhere classified, other site
+- id: t_M60_80
+  type: terminal
+  code: M60.80
+  description: Other myositis, unspecified site
+- id: t_M60_811
+  type: terminal
+  code: M60.811
+  description: Other myositis, right shoulder
+- id: t_M60_812
+  type: terminal
+  code: M60.812
+  description: Other myositis, left shoulder
+- id: t_M60_819
+  type: terminal
+  code: M60.819
+  description: Other myositis, unspecified shoulder
+- id: t_M60_821
+  type: terminal
+  code: M60.821
+  description: Other myositis, right upper arm
+- id: t_M60_822
+  type: terminal
+  code: M60.822
+  description: Other myositis, left upper arm
+- id: t_M60_829
+  type: terminal
+  code: M60.829
+  description: Other myositis, unspecified upper arm
+- id: t_M60_831
+  type: terminal
+  code: M60.831
+  description: Other myositis, right forearm
+- id: t_M60_832
+  type: terminal
+  code: M60.832
+  description: Other myositis, left forearm
+- id: t_M60_839
+  type: terminal
+  code: M60.839
+  description: Other myositis, unspecified forearm
+- id: t_M60_841
+  type: terminal
+  code: M60.841
+  description: Other myositis, right hand
+- id: t_M60_842
+  type: terminal
+  code: M60.842
+  description: Other myositis, left hand
+- id: t_M60_849
+  type: terminal
+  code: M60.849
+  description: Other myositis, unspecified hand
+- id: t_M60_851
+  type: terminal
+  code: M60.851
+  description: Other myositis, right thigh
+- id: t_M60_852
+  type: terminal
+  code: M60.852
+  description: Other myositis, left thigh
+- id: t_M60_859
+  type: terminal
+  code: M60.859
+  description: Other myositis, unspecified thigh
+- id: t_M60_861
+  type: terminal
+  code: M60.861
+  description: Other myositis, right lower leg
+- id: t_M60_862
+  type: terminal
+  code: M60.862
+  description: Other myositis, left lower leg
+- id: t_M60_869
+  type: terminal
+  code: M60.869
+  description: Other myositis, unspecified lower leg
+- id: t_M60_871
+  type: terminal
+  code: M60.871
+  description: Other myositis, right ankle and foot
+- id: t_M60_872
+  type: terminal
+  code: M60.872
+  description: Other myositis, left ankle and foot
+- id: t_M60_879
+  type: terminal
+  code: M60.879
+  description: Other myositis, unspecified ankle and foot
+- id: t_M60_88
+  type: terminal
+  code: M60.88
+  description: Other myositis, other site
+- id: t_M60_89
+  type: terminal
+  code: M60.89
+  description: Other myositis, multiple sites
+- id: t_M60_9
+  type: terminal
+  code: M60.9
+  description: Myositis, unspecified

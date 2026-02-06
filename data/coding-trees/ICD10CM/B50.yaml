@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B50
+  title: Plasmodium falciparum malaria
+  description: Guided coding for plasmodium falciparum malaria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B50
+nodes:
+- id: q_B50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with cerebral complications
+    code: with_cerebral_complications
+    next: t_B50_0
+  - text: Other severe and complicated Plasmodium falciparum malaria
+    code: other_severe_and_complicated_p
+    next: t_B50_8
+  - text: unspecified
+    code: unspecified
+    next: t_B50_9
+- id: t_B50_0
+  type: terminal
+  code: B50.0
+  description: Plasmodium falciparum malaria with cerebral complications
+- id: t_B50_8
+  type: terminal
+  code: B50.8
+  description: Other severe and complicated Plasmodium falciparum malaria
+- id: t_B50_9
+  type: terminal
+  code: B50.9
+  description: Plasmodium falciparum malaria, unspecified

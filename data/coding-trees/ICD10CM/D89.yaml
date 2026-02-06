@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D89
+  title: Other disorders involving the immune mechanism, not elsewhere classified
+  description: Guided coding for other disorders involving the immune mechanism, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D89
+nodes:
+- id: q_D89
+  type: question
+  question: 'Select the specific type of other disorders involving the immune mechanism, not elsewhere classified:'
+  answers:
+  - text: Polyclonal hypergammaglobulinemia
+    code: polyclonal_hypergammaglobuline
+    next: t_D89_0
+  - text: Cryoglobulinemia
+    code: cryoglobulinemia
+    next: t_D89_1
+  - text: Hypergammaglobulinemia, unspecified
+    code: hypergammaglobulinemia_unspeci
+    next: t_D89_2
+  - text: Immune reconstitution syndrome
+    code: immune_reconstitution_syndrome
+    next: t_D89_3
+  - text: Mast cell activation syndrome and related disorders
+    code: mast_cell_activation_syndrome_
+    next: q_D89_4
+  - text: specified disorders involving the immune mechanism, not elsewhere classified
+    code: specified_disorders_involving_
+    next: q_D89_8
+  - text: Disorder involving the immune mechanism, unspecified
+    code: disorder_involving_the_immune_
+    next: t_D89_9
+- id: q_D89_4
+  type: question
+  question: 'Select the specific type of mast cell activation syndrome and related disorders:'
+  answers:
+  - text: activation, unspecified
+    code: activation_unspecified
+    next: t_D89_40
+  - text: Monoclonal mast cell activation syndrome
+    code: monoclonal_mast_cell_activatio
+    next: t_D89_41
+  - text: Idiopathic mast cell activation syndrome
+    code: idiopathic_mast_cell_activatio
+    next: t_D89_42
+  - text: Secondary mast cell activation
+    code: secondary_mast_cell_activation
+    next: t_D89_43
+  - text: Hereditary alpha tryptasemia
+    code: hereditary_alpha_tryptasemia
+    next: t_D89_44
+  - text: Other mast cell activation disorder
+    code: other_mast_cell_activation_dis
+    next: t_D89_49
+- id: q_D89_81
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute graft-versus-host disease
+    code: acute_graft_versus_host_diseas
+    next: t_D89_810
+  - text: Chronic graft-versus-host disease
+    code: chronic_graft_versus_host_dise
+    next: t_D89_811
+  - text: Acute on chronic graft-versus-host disease
+    code: acute_on_chronic_graft_versus_
+    next: t_D89_812
+  - text: unspecified
+    code: unspecified
+    next: t_D89_813
+- id: q_D89_83
+  type: question
+  question: 'Select the specific type of cytokine release syndrome:'
+  answers:
+  - text: grade 1
+    code: grade_1
+    next: t_D89_831
+  - text: grade 2
+    code: grade_2
+    next: t_D89_832
+  - text: grade 3
+    code: grade_3
+    next: t_D89_833
+  - text: grade 4
+    code: grade_4
+    next: t_D89_834
+  - text: grade 5
+    code: grade_5
+    next: t_D89_835
+  - text: grade unspecified
+    code: grade_unspecified
+    next: t_D89_839
+- id: q_D89_8
+  type: question
+  question: 'Select the specific type of other specified disorders involving the immune mechanism, not elsewhere classified:'
+  answers:
+  - text: Graft-versus-host disease
+    code: graft_versus_host_disease
+    next: q_D89_81
+  - text: Autoimmune lymphoproliferative syndrome [ALPS]
+    code: autoimmune_lymphoproliferative
+    next: t_D89_82
+  - text: Cytokine release syndrome
+    code: cytokine_release_syndrome
+    next: q_D89_83
+  - text: IgG4-related disease
+    code: igg4_related_disease
+    next: t_D89_84
+  - text: Other specified disorders involving the immune mechanism, not elsewhere classified
+    code: other_specified_disorders_invo
+    next: t_D89_89
+- id: t_D89_0
+  type: terminal
+  code: D89.0
+  description: Polyclonal hypergammaglobulinemia
+- id: t_D89_1
+  type: terminal
+  code: D89.1
+  description: Cryoglobulinemia
+- id: t_D89_2
+  type: terminal
+  code: D89.2
+  description: Hypergammaglobulinemia, unspecified
+- id: t_D89_3
+  type: terminal
+  code: D89.3
+  description: Immune reconstitution syndrome
+- id: t_D89_40
+  type: terminal
+  code: D89.40
+  description: Mast cell activation, unspecified
+- id: t_D89_41
+  type: terminal
+  code: D89.41
+  description: Monoclonal mast cell activation syndrome
+- id: t_D89_42
+  type: terminal
+  code: D89.42
+  description: Idiopathic mast cell activation syndrome
+- id: t_D89_43
+  type: terminal
+  code: D89.43
+  description: Secondary mast cell activation
+- id: t_D89_44
+  type: terminal
+  code: D89.44
+  description: Hereditary alpha tryptasemia
+- id: t_D89_49
+  type: terminal
+  code: D89.49
+  description: Other mast cell activation disorder
+- id: t_D89_810
+  type: terminal
+  code: D89.810
+  description: Acute graft-versus-host disease
+- id: t_D89_811
+  type: terminal
+  code: D89.811
+  description: Chronic graft-versus-host disease
+- id: t_D89_812
+  type: terminal
+  code: D89.812
+  description: Acute on chronic graft-versus-host disease
+- id: t_D89_813
+  type: terminal
+  code: D89.813
+  description: Graft-versus-host disease, unspecified
+- id: t_D89_82
+  type: terminal
+  code: D89.82
+  description: Autoimmune lymphoproliferative syndrome [ALPS]
+- id: t_D89_831
+  type: terminal
+  code: D89.831
+  description: Cytokine release syndrome, grade 1
+- id: t_D89_832
+  type: terminal
+  code: D89.832
+  description: Cytokine release syndrome, grade 2
+- id: t_D89_833
+  type: terminal
+  code: D89.833
+  description: Cytokine release syndrome, grade 3
+- id: t_D89_834
+  type: terminal
+  code: D89.834
+  description: Cytokine release syndrome, grade 4
+- id: t_D89_835
+  type: terminal
+  code: D89.835
+  description: Cytokine release syndrome, grade 5
+- id: t_D89_839
+  type: terminal
+  code: D89.839
+  description: Cytokine release syndrome, grade unspecified
+- id: t_D89_84
+  type: terminal
+  code: D89.84
+  description: IgG4-related disease
+- id: t_D89_89
+  type: terminal
+  code: D89.89
+  description: Other specified disorders involving the immune mechanism, not elsewhere classified
+- id: t_D89_9
+  type: terminal
+  code: D89.9
+  description: Disorder involving the immune mechanism, unspecified

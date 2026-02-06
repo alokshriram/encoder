@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R11
+  title: Nausea and vomiting
+  description: Guided coding for nausea and vomiting
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R11
+nodes:
+- id: q_R11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nausea
+    code: nausea
+    next: t_R11_0
+  - text: Vomiting
+    code: vomiting
+    next: q_R11_1
+  - text: with vomiting, unspecified
+    code: with_vomiting_unspecified
+    next: t_R11_2
+- id: q_R11_1
+  type: question
+  question: 'Select the specific type of vomiting:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_R11_10
+  - text: without nausea
+    code: without_nausea
+    next: t_R11_11
+  - text: Projectile vomiting
+    code: projectile_vomiting
+    next: t_R11_12
+  - text: of fecal matter
+    code: of_fecal_matter
+    next: t_R11_13
+  - text: Bilious vomiting
+    code: bilious_vomiting
+    next: t_R11_14
+  - text: Cyclical vomiting syndrome unrelated to migraine
+    code: cyclical_vomiting_syndrome_unr
+    next: t_R11_15
+  - text: Cannabis hyperemesis syndrome
+    code: cannabis_hyperemesis_syndrome
+    next: t_R11_16
+- id: t_R11_0
+  type: terminal
+  code: R11.0
+  description: Nausea
+- id: t_R11_10
+  type: terminal
+  code: R11.10
+  description: Vomiting, unspecified
+- id: t_R11_11
+  type: terminal
+  code: R11.11
+  description: Vomiting without nausea
+- id: t_R11_12
+  type: terminal
+  code: R11.12
+  description: Projectile vomiting
+- id: t_R11_13
+  type: terminal
+  code: R11.13
+  description: Vomiting of fecal matter
+- id: t_R11_14
+  type: terminal
+  code: R11.14
+  description: Bilious vomiting
+- id: t_R11_15
+  type: terminal
+  code: R11.15
+  description: Cyclical vomiting syndrome unrelated to migraine
+- id: t_R11_16
+  type: terminal
+  code: R11.16
+  description: Cannabis hyperemesis syndrome
+- id: t_R11_2
+  type: terminal
+  code: R11.2
+  description: Nausea with vomiting, unspecified

@@ -1,0 +1,359 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z86
+  title: Personal history of certain other diseases
+  description: Guided coding for personal history of certain other diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z86
+nodes:
+- id: q_Z86
+  type: question
+  question: 'Select the specific type of personal history of certain other diseases:'
+  answers:
+  - text: in-situ and benign neoplasms and neoplasms of uncertain behavior
+    code: in_situ_and_benign_neoplasms_a
+    next: q_Z86_0
+  - text: infectious and parasitic diseases
+    code: infectious_and_parasitic_disea
+    next: q_Z86_1
+  - text: diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+    code: diseases_of_the_blood_and_bloo
+    next: t_Z86_2
+  - text: endocrine, nutritional and metabolic diseases
+    code: endocrine_nutritional_and_meta
+    next: q_Z86_3
+  - text: mental and behavioral disorders
+    code: mental_and_behavioral_disorder
+    next: q_Z86_5
+  - text: diseases of the nervous system and sense organs
+    code: diseases_of_the_nervous_system
+    next: q_Z86_6
+  - text: diseases of the circulatory system
+    code: diseases_of_the_circulatory_sy
+    next: q_Z86_7
+- id: q_Z86_00
+  type: question
+  question: 'Select the specific type of personal history of in-situ neoplasm:'
+  answers:
+  - text: of breast
+    code: of_breast
+    next: t_Z86_000
+  - text: of cervix uteri
+    code: of_cervix_uteri
+    next: t_Z86_001
+  - text: of other and unspecified genital organs
+    code: of_other_and_unspecified_genit
+    next: t_Z86_002
+  - text: of oral cavity, esophagus and stomach
+    code: of_oral_cavity_esophagus_and_s
+    next: t_Z86_003
+  - text: of other and unspecified digestive organs
+    code: of_other_and_unspecified_diges
+    next: t_Z86_004
+  - text: of middle ear and respiratory system
+    code: of_middle_ear_and_respiratory_
+    next: t_Z86_005
+  - text: melanoma in-situ
+    code: melanoma_in_situ
+    next: t_Z86_006
+  - text: of skin
+    code: of_skin
+    next: t_Z86_007
+  - text: of other site
+    code: of_other_site
+    next: t_Z86_008
+  - text: of the fallopian tube(s)
+    code: of_the_fallopian_tube_s
+    next: t_Z86_00A
+- id: q_Z86_010
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Z86_0100
+  - text: adenomatous and serrated colon polyps
+    code: adenomatous_and_serrated_colon
+    next: t_Z86_0101
+  - text: hyperplastic colon polyps
+    code: hyperplastic_colon_polyps
+    next: t_Z86_0102
+  - text: other colon polyps
+    code: other_colon_polyps
+    next: t_Z86_0109
+- id: q_Z86_01
+  type: question
+  question: 'Select the specific type of personal history of benign neoplasm:'
+  answers:
+  - text: colon polyps
+    code: colon_polyps
+    next: q_Z86_010
+  - text: of the brain
+    code: of_the_brain
+    next: t_Z86_011
+  - text: carcinoid tumor
+    code: carcinoid_tumor
+    next: t_Z86_012
+  - text: other benign neoplasm
+    code: other_benign_neoplasm
+    next: t_Z86_018
+- id: q_Z86_0
+  type: question
+  question: 'Select the specific type of personal history of in-situ and benign neoplasms and neoplasms of uncertain behavior:'
+  answers:
+  - text: neoplasm
+    code: neoplasm
+    next: q_Z86_00
+  - text: benign neoplasm
+    code: benign_neoplasm
+    next: q_Z86_01
+  - text: neoplasm of uncertain behavior
+    code: neoplasm_of_uncertain_behavior
+    next: t_Z86_03
+- id: q_Z86_1
+  type: question
+  question: 'Select the specific type of personal history of infectious and parasitic diseases:'
+  answers:
+  - text: tuberculosis
+    code: tuberculosis
+    next: t_Z86_11
+  - text: poliomyelitis
+    code: poliomyelitis
+    next: t_Z86_12
+  - text: malaria
+    code: malaria
+    next: t_Z86_13
+  - text: Methicillin resistant Staphylococcus aureus infection
+    code: methicillin_resistant_staphylo
+    next: t_Z86_14
+  - text: latent tuberculosis infection
+    code: latent_tuberculosis_infection
+    next: t_Z86_15
+  - text: COVID-19
+    code: covid_19
+    next: t_Z86_16
+  - text: other infectious and parasitic diseases
+    code: other_infectious_and_parasitic
+    next: t_Z86_19
+- id: q_Z86_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: diabetic foot ulcer
+    code: diabetic_foot_ulcer
+    next: t_Z86_31
+  - text: gestational diabetes
+    code: gestational_diabetes
+    next: t_Z86_32
+  - text: other endocrine, nutritional and metabolic disease
+    code: other_endocrine_nutritional_an
+    next: t_Z86_39
+- id: q_Z86_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: combat and operational stress reaction
+    code: combat_and_operational_stress_
+    next: t_Z86_51
+  - text: other mental and behavioral disorders
+    code: other_mental_and_behavioral_di
+    next: t_Z86_59
+- id: q_Z86_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infections of the central nervous system
+    code: infections_of_the_central_nerv
+    next: t_Z86_61
+  - text: other diseases of the nervous system and sense organs
+    code: other_diseases_of_the_nervous_
+    next: t_Z86_69
+- id: q_Z86_71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pulmonary embolism
+    code: pulmonary_embolism
+    next: t_Z86_711
+  - text: other venous thrombosis and embolism
+    code: other_venous_thrombosis_and_em
+    next: t_Z86_718
+- id: q_Z86_7
+  type: question
+  question: 'Select the specific type of personal history of diseases of the circulatory system:'
+  answers:
+  - text: venous thrombosis and embolism
+    code: venous_thrombosis_and_embolism
+    next: q_Z86_71
+  - text: thrombophlebitis
+    code: thrombophlebitis
+    next: t_Z86_72
+  - text: transient ischemic attack (TIA), and cerebral infarction without residual deficits
+    code: transient_ischemic_attack_tia_
+    next: t_Z86_73
+  - text: sudden cardiac arrest
+    code: sudden_cardiac_arrest
+    next: t_Z86_74
+  - text: other diseases of the circulatory system
+    code: other_diseases_of_the_circulat
+    next: t_Z86_79
+- id: t_Z86_000
+  type: terminal
+  code: Z86.000
+  description: Personal history of in-situ neoplasm of breast
+- id: t_Z86_001
+  type: terminal
+  code: Z86.001
+  description: Personal history of in-situ neoplasm of cervix uteri
+- id: t_Z86_002
+  type: terminal
+  code: Z86.002
+  description: Personal history of in-situ neoplasm of other and unspecified genital organs
+- id: t_Z86_003
+  type: terminal
+  code: Z86.003
+  description: Personal history of in-situ neoplasm of oral cavity, esophagus and stomach
+- id: t_Z86_004
+  type: terminal
+  code: Z86.004
+  description: Personal history of in-situ neoplasm of other and unspecified digestive organs
+- id: t_Z86_005
+  type: terminal
+  code: Z86.005
+  description: Personal history of in-situ neoplasm of middle ear and respiratory system
+- id: t_Z86_006
+  type: terminal
+  code: Z86.006
+  description: Personal history of melanoma in-situ
+- id: t_Z86_007
+  type: terminal
+  code: Z86.007
+  description: Personal history of in-situ neoplasm of skin
+- id: t_Z86_008
+  type: terminal
+  code: Z86.008
+  description: Personal history of in-situ neoplasm of other site
+- id: t_Z86_00A
+  type: terminal
+  code: Z86.00A
+  description: Personal history of in-situ neoplasm of the fallopian tube(s)
+- id: t_Z86_0100
+  type: terminal
+  code: Z86.0100
+  description: Personal history of colon polyps, unspecified
+- id: t_Z86_0101
+  type: terminal
+  code: Z86.0101
+  description: Personal history of adenomatous and serrated colon polyps
+- id: t_Z86_0102
+  type: terminal
+  code: Z86.0102
+  description: Personal history of hyperplastic colon polyps
+- id: t_Z86_0109
+  type: terminal
+  code: Z86.0109
+  description: Personal history of other colon polyps
+- id: t_Z86_011
+  type: terminal
+  code: Z86.011
+  description: Personal history of benign neoplasm of the brain
+- id: t_Z86_012
+  type: terminal
+  code: Z86.012
+  description: Personal history of benign carcinoid tumor
+- id: t_Z86_018
+  type: terminal
+  code: Z86.018
+  description: Personal history of other benign neoplasm
+- id: t_Z86_03
+  type: terminal
+  code: Z86.03
+  description: Personal history of neoplasm of uncertain behavior
+- id: t_Z86_11
+  type: terminal
+  code: Z86.11
+  description: Personal history of tuberculosis
+- id: t_Z86_12
+  type: terminal
+  code: Z86.12
+  description: Personal history of poliomyelitis
+- id: t_Z86_13
+  type: terminal
+  code: Z86.13
+  description: Personal history of malaria
+- id: t_Z86_14
+  type: terminal
+  code: Z86.14
+  description: Personal history of Methicillin resistant Staphylococcus aureus infection
+- id: t_Z86_15
+  type: terminal
+  code: Z86.15
+  description: Personal history of latent tuberculosis infection
+- id: t_Z86_16
+  type: terminal
+  code: Z86.16
+  description: Personal history of COVID-19
+- id: t_Z86_19
+  type: terminal
+  code: Z86.19
+  description: Personal history of other infectious and parasitic diseases
+- id: t_Z86_2
+  type: terminal
+  code: Z86.2
+  description: Personal history of diseases of the blood and blood-forming organs and certain disorders involving the immune
+    mechanism
+- id: t_Z86_31
+  type: terminal
+  code: Z86.31
+  description: Personal history of diabetic foot ulcer
+- id: t_Z86_32
+  type: terminal
+  code: Z86.32
+  description: Personal history of gestational diabetes
+- id: t_Z86_39
+  type: terminal
+  code: Z86.39
+  description: Personal history of other endocrine, nutritional and metabolic disease
+- id: t_Z86_51
+  type: terminal
+  code: Z86.51
+  description: Personal history of combat and operational stress reaction
+- id: t_Z86_59
+  type: terminal
+  code: Z86.59
+  description: Personal history of other mental and behavioral disorders
+- id: t_Z86_61
+  type: terminal
+  code: Z86.61
+  description: Personal history of infections of the central nervous system
+- id: t_Z86_69
+  type: terminal
+  code: Z86.69
+  description: Personal history of other diseases of the nervous system and sense organs
+- id: t_Z86_711
+  type: terminal
+  code: Z86.711
+  description: Personal history of pulmonary embolism
+- id: t_Z86_718
+  type: terminal
+  code: Z86.718
+  description: Personal history of other venous thrombosis and embolism
+- id: t_Z86_72
+  type: terminal
+  code: Z86.72
+  description: Personal history of thrombophlebitis
+- id: t_Z86_73
+  type: terminal
+  code: Z86.73
+  description: Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits
+- id: t_Z86_74
+  type: terminal
+  code: Z86.74
+  description: Personal history of sudden cardiac arrest
+- id: t_Z86_79
+  type: terminal
+  code: Z86.79
+  description: Personal history of other diseases of the circulatory system

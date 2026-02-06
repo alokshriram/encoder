@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X00
+  title: Exposure to uncontrolled fire in building or structure
+  description: Guided coding for exposure to uncontrolled fire in building or structure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X00
+nodes:
+- id: q_X00
+  type: question
+  question: 'Select the specific type of exposure to uncontrolled fire in building or structure:'
+  answers:
+  - text: flames in uncontrolled fire in building or structure
+    code: flames_in_uncontrolled_fire_in
+    next: q_X00_0
+  - text: smoke in uncontrolled fire in building or structure
+    code: smoke_in_uncontrolled_fire_in_
+    next: q_X00_1
+  - text: Injury due to collapse of burning building or structure in uncontrolled fire
+    code: injury_due_to_collapse_of_burn
+    next: q_X00_2
+  - text: Fall from burning building or structure in uncontrolled fire
+    code: fall_from_burning_building_or_
+    next: q_X00_3
+  - text: Hit by object from burning building or structure in uncontrolled fire
+    code: hit_by_object_from_burning_bui
+    next: q_X00_4
+  - text: Jump from burning building or structure in uncontrolled fire
+    code: jump_from_burning_building_or_
+    next: q_X00_5
+  - text: Other exposure to uncontrolled fire in building or structure
+    code: other_exposure_to_uncontrolled
+    next: q_X00_8
+- id: q_X00_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_0XXS
+- id: q_X00_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_1XXS
+- id: q_X00_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_2XXS
+- id: q_X00_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_3XXS
+- id: q_X00_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_4XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_4XXS
+- id: q_X00_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_5XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_5XXS
+- id: q_X00_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X00_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X00_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X00_8XXS
+- id: t_X00_0XXA
+  type: terminal
+  code: X00.0XXA
+  description: Exposure to flames in uncontrolled fire in building or structure, initial encounter
+- id: t_X00_0XXD
+  type: terminal
+  code: X00.0XXD
+  description: Exposure to flames in uncontrolled fire in building or structure, subsequent encounter
+- id: t_X00_0XXS
+  type: terminal
+  code: X00.0XXS
+  description: Exposure to flames in uncontrolled fire in building or structure, sequela
+- id: t_X00_1XXA
+  type: terminal
+  code: X00.1XXA
+  description: Exposure to smoke in uncontrolled fire in building or structure, initial encounter
+- id: t_X00_1XXD
+  type: terminal
+  code: X00.1XXD
+  description: Exposure to smoke in uncontrolled fire in building or structure, subsequent encounter
+- id: t_X00_1XXS
+  type: terminal
+  code: X00.1XXS
+  description: Exposure to smoke in uncontrolled fire in building or structure, sequela
+- id: t_X00_2XXA
+  type: terminal
+  code: X00.2XXA
+  description: Injury due to collapse of burning building or structure in uncontrolled fire, initial encounter
+- id: t_X00_2XXD
+  type: terminal
+  code: X00.2XXD
+  description: Injury due to collapse of burning building or structure in uncontrolled fire, subsequent encounter
+- id: t_X00_2XXS
+  type: terminal
+  code: X00.2XXS
+  description: Injury due to collapse of burning building or structure in uncontrolled fire, sequela
+- id: t_X00_3XXA
+  type: terminal
+  code: X00.3XXA
+  description: Fall from burning building or structure in uncontrolled fire, initial encounter
+- id: t_X00_3XXD
+  type: terminal
+  code: X00.3XXD
+  description: Fall from burning building or structure in uncontrolled fire, subsequent encounter
+- id: t_X00_3XXS
+  type: terminal
+  code: X00.3XXS
+  description: Fall from burning building or structure in uncontrolled fire, sequela
+- id: t_X00_4XXA
+  type: terminal
+  code: X00.4XXA
+  description: Hit by object from burning building or structure in uncontrolled fire, initial encounter
+- id: t_X00_4XXD
+  type: terminal
+  code: X00.4XXD
+  description: Hit by object from burning building or structure in uncontrolled fire, subsequent encounter
+- id: t_X00_4XXS
+  type: terminal
+  code: X00.4XXS
+  description: Hit by object from burning building or structure in uncontrolled fire, sequela
+- id: t_X00_5XXA
+  type: terminal
+  code: X00.5XXA
+  description: Jump from burning building or structure in uncontrolled fire, initial encounter
+- id: t_X00_5XXD
+  type: terminal
+  code: X00.5XXD
+  description: Jump from burning building or structure in uncontrolled fire, subsequent encounter
+- id: t_X00_5XXS
+  type: terminal
+  code: X00.5XXS
+  description: Jump from burning building or structure in uncontrolled fire, sequela
+- id: t_X00_8XXA
+  type: terminal
+  code: X00.8XXA
+  description: Other exposure to uncontrolled fire in building or structure, initial encounter
+- id: t_X00_8XXD
+  type: terminal
+  code: X00.8XXD
+  description: Other exposure to uncontrolled fire in building or structure, subsequent encounter
+- id: t_X00_8XXS
+  type: terminal
+  code: X00.8XXS
+  description: Other exposure to uncontrolled fire in building or structure, sequela

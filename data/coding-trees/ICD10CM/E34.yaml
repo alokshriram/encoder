@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E34
+  title: Other endocrine disorders
+  description: Guided coding for other endocrine disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E34
+nodes:
+- id: q_E34
+  type: question
+  question: 'Select the specific type of other endocrine disorders:'
+  answers:
+  - text: Carcinoid syndrome
+    code: carcinoid_syndrome
+    next: q_E34_0
+  - text: hypersecretion of intestinal hormones
+    code: hypersecretion_of_intestinal_h
+    next: t_E34_1
+  - text: Ectopic hormone secretion, not elsewhere classified
+    code: ectopic_hormone_secretion_not_
+    next: t_E34_2
+  - text: Short stature due to endocrine disorder
+    code: short_stature_due_to_endocrine
+    next: q_E34_3
+  - text: Constitutional tall stature
+    code: constitutional_tall_stature
+    next: t_E34_4
+  - text: Androgen insensitivity syndrome
+    code: androgen_insensitivity_syndrom
+    next: q_E34_5
+  - text: specified endocrine disorders
+    code: specified_endocrine_disorders
+    next: t_E34_8
+  - text: Endocrine disorder, unspecified
+    code: endocrine_disorder_unspecified
+    next: t_E34_9
+- id: q_E34_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E34_00
+  - text: heart syndrome
+    code: heart_syndrome
+    next: t_E34_01
+  - text: Other carcinoid syndrome
+    code: other_carcinoid_syndrome
+    next: t_E34_09
+- id: q_E34_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Primary insulin-like growth factor-1 (IGF-1) deficiency
+    code: primary_insulin_like_growth_fa
+    next: t_E34_321
+  - text: Insulin-like growth factor-1 (IGF-1) resistance
+    code: insulin_like_growth_factor_1_i
+    next: t_E34_322
+  - text: Other genetic causes of short stature
+    code: other_genetic_causes_of_short_
+    next: t_E34_328
+  - text: Unspecified genetic causes of short stature
+    code: unspecified_genetic_causes_of_
+    next: t_E34_329
+- id: q_E34_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E34_30
+  - text: Constitutional short stature
+    code: constitutional_short_stature
+    next: t_E34_31
+  - text: Genetic causes of short stature
+    code: genetic_causes_of_short_statur
+    next: q_E34_32
+  - text: Other short stature due to endocrine disorder
+    code: other_short_stature_due_to_end
+    next: t_E34_39
+- id: q_E34_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E34_50
+  - text: Complete androgen insensitivity syndrome
+    code: complete_androgen_insensitivit
+    next: t_E34_51
+  - text: Partial androgen insensitivity syndrome
+    code: partial_androgen_insensitivity
+    next: t_E34_52
+- id: t_E34_00
+  type: terminal
+  code: E34.00
+  description: Carcinoid syndrome, unspecified
+- id: t_E34_01
+  type: terminal
+  code: E34.01
+  description: Carcinoid heart syndrome
+- id: t_E34_09
+  type: terminal
+  code: E34.09
+  description: Other carcinoid syndrome
+- id: t_E34_1
+  type: terminal
+  code: E34.1
+  description: Other hypersecretion of intestinal hormones
+- id: t_E34_2
+  type: terminal
+  code: E34.2
+  description: Ectopic hormone secretion, not elsewhere classified
+- id: t_E34_30
+  type: terminal
+  code: E34.30
+  description: Short stature due to endocrine disorder, unspecified
+- id: t_E34_31
+  type: terminal
+  code: E34.31
+  description: Constitutional short stature
+- id: t_E34_321
+  type: terminal
+  code: E34.321
+  description: Primary insulin-like growth factor-1 (IGF-1) deficiency
+- id: t_E34_322
+  type: terminal
+  code: E34.322
+  description: Insulin-like growth factor-1 (IGF-1) resistance
+- id: t_E34_328
+  type: terminal
+  code: E34.328
+  description: Other genetic causes of short stature
+- id: t_E34_329
+  type: terminal
+  code: E34.329
+  description: Unspecified genetic causes of short stature
+- id: t_E34_39
+  type: terminal
+  code: E34.39
+  description: Other short stature due to endocrine disorder
+- id: t_E34_4
+  type: terminal
+  code: E34.4
+  description: Constitutional tall stature
+- id: t_E34_50
+  type: terminal
+  code: E34.50
+  description: Androgen insensitivity syndrome, unspecified
+- id: t_E34_51
+  type: terminal
+  code: E34.51
+  description: Complete androgen insensitivity syndrome
+- id: t_E34_52
+  type: terminal
+  code: E34.52
+  description: Partial androgen insensitivity syndrome
+- id: t_E34_8
+  type: terminal
+  code: E34.8
+  description: Other specified endocrine disorders
+- id: t_E34_9
+  type: terminal
+  code: E34.9
+  description: Endocrine disorder, unspecified

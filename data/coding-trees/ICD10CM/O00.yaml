@@ -1,0 +1,204 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O00
+  title: Ectopic pregnancy
+  description: Guided coding for ectopic pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O00
+nodes:
+- id: q_O00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Abdominal pregnancy
+    code: abdominal_pregnancy
+    next: q_O00_0
+  - text: Tubal pregnancy
+    code: tubal_pregnancy
+    next: q_O00_1
+  - text: Ovarian pregnancy
+    code: ovarian_pregnancy
+    next: q_O00_2
+  - text: Other ectopic pregnancy
+    code: other_ectopic_pregnancy
+    next: q_O00_8
+  - text: unspecified
+    code: unspecified
+    next: q_O00_9
+- id: q_O00_0
+  type: question
+  question: 'Select the specific type of abdominal pregnancy:'
+  answers:
+  - text: without intrauterine pregnancy
+    code: without_intrauterine_pregnancy
+    next: t_O00_00
+  - text: with intrauterine pregnancy
+    code: with_intrauterine_pregnancy
+    next: t_O00_01
+- id: q_O00_10
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right tubal pregnancy without intrauterine pregnancy
+    code: right_tubal_pregnancy_without_
+    next: t_O00_101
+  - text: Left tubal pregnancy without intrauterine pregnancy
+    code: left_tubal_pregnancy_without_i
+    next: t_O00_102
+  - text: Unspecified tubal pregnancy without intrauterine pregnancy
+    code: unspecified_tubal_pregnancy_wi
+    next: t_O00_109
+- id: q_O00_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right tubal pregnancy with intrauterine pregnancy
+    code: right_tubal_pregnancy_with_int
+    next: t_O00_111
+  - text: Left tubal pregnancy with intrauterine pregnancy
+    code: left_tubal_pregnancy_with_intr
+    next: t_O00_112
+  - text: Unspecified tubal pregnancy with intrauterine pregnancy
+    code: unspecified_tubal_pregnancy_wi
+    next: t_O00_119
+- id: q_O00_1
+  type: question
+  question: 'Select the specific type of tubal pregnancy:'
+  answers:
+  - text: without intrauterine pregnancy
+    code: without_intrauterine_pregnancy
+    next: q_O00_10
+  - text: with intrauterine pregnancy
+    code: with_intrauterine_pregnancy
+    next: q_O00_11
+- id: q_O00_20
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right ovarian pregnancy without intrauterine pregnancy
+    code: right_ovarian_pregnancy_withou
+    next: t_O00_201
+  - text: Left ovarian pregnancy without intrauterine pregnancy
+    code: left_ovarian_pregnancy_without
+    next: t_O00_202
+  - text: Unspecified ovarian pregnancy without intrauterine pregnancy
+    code: unspecified_ovarian_pregnancy_
+    next: t_O00_209
+- id: q_O00_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right ovarian pregnancy with intrauterine pregnancy
+    code: right_ovarian_pregnancy_with_i
+    next: t_O00_211
+  - text: Left ovarian pregnancy with intrauterine pregnancy
+    code: left_ovarian_pregnancy_with_in
+    next: t_O00_212
+  - text: Unspecified ovarian pregnancy with intrauterine pregnancy
+    code: unspecified_ovarian_pregnancy_
+    next: t_O00_219
+- id: q_O00_2
+  type: question
+  question: 'Select the specific type of ovarian pregnancy:'
+  answers:
+  - text: without intrauterine pregnancy
+    code: without_intrauterine_pregnancy
+    next: q_O00_20
+  - text: with intrauterine pregnancy
+    code: with_intrauterine_pregnancy
+    next: q_O00_21
+- id: q_O00_8
+  type: question
+  question: 'Select the specific type of other ectopic pregnancy:'
+  answers:
+  - text: without intrauterine pregnancy
+    code: without_intrauterine_pregnancy
+    next: t_O00_80
+  - text: with intrauterine pregnancy
+    code: with_intrauterine_pregnancy
+    next: t_O00_81
+- id: q_O00_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified ectopic pregnancy without intrauterine pregnancy
+    code: unspecified_ectopic_pregnancy_
+    next: t_O00_90
+  - text: Unspecified ectopic pregnancy with intrauterine pregnancy
+    code: unspecified_ectopic_pregnancy__2
+    next: t_O00_91
+- id: t_O00_00
+  type: terminal
+  code: O00.00
+  description: Abdominal pregnancy without intrauterine pregnancy
+- id: t_O00_01
+  type: terminal
+  code: O00.01
+  description: Abdominal pregnancy with intrauterine pregnancy
+- id: t_O00_101
+  type: terminal
+  code: O00.101
+  description: Right tubal pregnancy without intrauterine pregnancy
+- id: t_O00_102
+  type: terminal
+  code: O00.102
+  description: Left tubal pregnancy without intrauterine pregnancy
+- id: t_O00_109
+  type: terminal
+  code: O00.109
+  description: Unspecified tubal pregnancy without intrauterine pregnancy
+- id: t_O00_111
+  type: terminal
+  code: O00.111
+  description: Right tubal pregnancy with intrauterine pregnancy
+- id: t_O00_112
+  type: terminal
+  code: O00.112
+  description: Left tubal pregnancy with intrauterine pregnancy
+- id: t_O00_119
+  type: terminal
+  code: O00.119
+  description: Unspecified tubal pregnancy with intrauterine pregnancy
+- id: t_O00_201
+  type: terminal
+  code: O00.201
+  description: Right ovarian pregnancy without intrauterine pregnancy
+- id: t_O00_202
+  type: terminal
+  code: O00.202
+  description: Left ovarian pregnancy without intrauterine pregnancy
+- id: t_O00_209
+  type: terminal
+  code: O00.209
+  description: Unspecified ovarian pregnancy without intrauterine pregnancy
+- id: t_O00_211
+  type: terminal
+  code: O00.211
+  description: Right ovarian pregnancy with intrauterine pregnancy
+- id: t_O00_212
+  type: terminal
+  code: O00.212
+  description: Left ovarian pregnancy with intrauterine pregnancy
+- id: t_O00_219
+  type: terminal
+  code: O00.219
+  description: Unspecified ovarian pregnancy with intrauterine pregnancy
+- id: t_O00_80
+  type: terminal
+  code: O00.80
+  description: Other ectopic pregnancy without intrauterine pregnancy
+- id: t_O00_81
+  type: terminal
+  code: O00.81
+  description: Other ectopic pregnancy with intrauterine pregnancy
+- id: t_O00_90
+  type: terminal
+  code: O00.90
+  description: Unspecified ectopic pregnancy without intrauterine pregnancy
+- id: t_O00_91
+  type: terminal
+  code: O00.91
+  description: Unspecified ectopic pregnancy with intrauterine pregnancy

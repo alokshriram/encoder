@@ -1,0 +1,253 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T55
+  title: Toxic effect of soaps and detergents
+  description: Guided coding for toxic effect of soaps and detergents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T55
+nodes:
+- id: q_T55
+  type: question
+  question: 'Select the specific type of toxic effect of soaps and detergents:'
+  answers:
+  - text: Toxic effect of soaps
+    code: toxic_effect_of_soaps
+    next: q_T55_0X
+  - text: detergents
+    code: detergents
+    next: q_T55_1X
+- id: q_T55_0X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_0X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_0X1D
+  - text: sequela
+    code: sequela
+    next: t_T55_0X1S
+- id: q_T55_0X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_0X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_0X2D
+  - text: sequela
+    code: sequela
+    next: t_T55_0X2S
+- id: q_T55_0X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_0X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_0X3D
+  - text: sequela
+    code: sequela
+    next: t_T55_0X3S
+- id: q_T55_0X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_0X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_0X4D
+  - text: sequela
+    code: sequela
+    next: t_T55_0X4S
+- id: q_T55_0X
+  type: question
+  question: 'Select the specific type of toxic effect of soaps:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T55_0X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T55_0X2
+  - text: assault
+    code: assault
+    next: q_T55_0X3
+  - text: undetermined
+    code: undetermined
+    next: q_T55_0X4
+- id: q_T55_1X1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_1X1A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_1X1D
+  - text: sequela
+    code: sequela
+    next: t_T55_1X1S
+- id: q_T55_1X2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_1X2A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_1X2D
+  - text: sequela
+    code: sequela
+    next: t_T55_1X2S
+- id: q_T55_1X3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_1X3A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_1X3D
+  - text: sequela
+    code: sequela
+    next: t_T55_1X3S
+- id: q_T55_1X4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T55_1X4A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T55_1X4D
+  - text: sequela
+    code: sequela
+    next: t_T55_1X4S
+- id: q_T55_1X
+  type: question
+  question: 'Select the specific type of toxic effect of detergents:'
+  answers:
+  - text: accidental (unintentional)
+    code: accidental_unintentional
+    next: q_T55_1X1
+  - text: intentional self-harm
+    code: intentional_self_harm
+    next: q_T55_1X2
+  - text: assault
+    code: assault
+    next: q_T55_1X3
+  - text: undetermined
+    code: undetermined
+    next: q_T55_1X4
+- id: t_T55_0X1A
+  type: terminal
+  code: T55.0X1A
+  description: Toxic effect of soaps, accidental (unintentional), initial encounter
+- id: t_T55_0X1D
+  type: terminal
+  code: T55.0X1D
+  description: Toxic effect of soaps, accidental (unintentional), subsequent encounter
+- id: t_T55_0X1S
+  type: terminal
+  code: T55.0X1S
+  description: Toxic effect of soaps, accidental (unintentional), sequela
+- id: t_T55_0X2A
+  type: terminal
+  code: T55.0X2A
+  description: Toxic effect of soaps, intentional self-harm, initial encounter
+- id: t_T55_0X2D
+  type: terminal
+  code: T55.0X2D
+  description: Toxic effect of soaps, intentional self-harm, subsequent encounter
+- id: t_T55_0X2S
+  type: terminal
+  code: T55.0X2S
+  description: Toxic effect of soaps, intentional self-harm, sequela
+- id: t_T55_0X3A
+  type: terminal
+  code: T55.0X3A
+  description: Toxic effect of soaps, assault, initial encounter
+- id: t_T55_0X3D
+  type: terminal
+  code: T55.0X3D
+  description: Toxic effect of soaps, assault, subsequent encounter
+- id: t_T55_0X3S
+  type: terminal
+  code: T55.0X3S
+  description: Toxic effect of soaps, assault, sequela
+- id: t_T55_0X4A
+  type: terminal
+  code: T55.0X4A
+  description: Toxic effect of soaps, undetermined, initial encounter
+- id: t_T55_0X4D
+  type: terminal
+  code: T55.0X4D
+  description: Toxic effect of soaps, undetermined, subsequent encounter
+- id: t_T55_0X4S
+  type: terminal
+  code: T55.0X4S
+  description: Toxic effect of soaps, undetermined, sequela
+- id: t_T55_1X1A
+  type: terminal
+  code: T55.1X1A
+  description: Toxic effect of detergents, accidental (unintentional), initial encounter
+- id: t_T55_1X1D
+  type: terminal
+  code: T55.1X1D
+  description: Toxic effect of detergents, accidental (unintentional), subsequent encounter
+- id: t_T55_1X1S
+  type: terminal
+  code: T55.1X1S
+  description: Toxic effect of detergents, accidental (unintentional), sequela
+- id: t_T55_1X2A
+  type: terminal
+  code: T55.1X2A
+  description: Toxic effect of detergents, intentional self-harm, initial encounter
+- id: t_T55_1X2D
+  type: terminal
+  code: T55.1X2D
+  description: Toxic effect of detergents, intentional self-harm, subsequent encounter
+- id: t_T55_1X2S
+  type: terminal
+  code: T55.1X2S
+  description: Toxic effect of detergents, intentional self-harm, sequela
+- id: t_T55_1X3A
+  type: terminal
+  code: T55.1X3A
+  description: Toxic effect of detergents, assault, initial encounter
+- id: t_T55_1X3D
+  type: terminal
+  code: T55.1X3D
+  description: Toxic effect of detergents, assault, subsequent encounter
+- id: t_T55_1X3S
+  type: terminal
+  code: T55.1X3S
+  description: Toxic effect of detergents, assault, sequela
+- id: t_T55_1X4A
+  type: terminal
+  code: T55.1X4A
+  description: Toxic effect of detergents, undetermined, initial encounter
+- id: t_T55_1X4D
+  type: terminal
+  code: T55.1X4D
+  description: Toxic effect of detergents, undetermined, subsequent encounter
+- id: t_T55_1X4S
+  type: terminal
+  code: T55.1X4S
+  description: Toxic effect of detergents, undetermined, sequela

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L30
+  title: Other and unspecified dermatitis
+  description: Guided coding for other and unspecified dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L30
+nodes:
+- id: q_L30
+  type: question
+  question: 'Select the specific type of other and unspecified dermatitis:'
+  answers:
+  - text: Nummular dermatitis
+    code: nummular_dermatitis
+    next: t_L30_0
+  - text: Dyshidrosis [pompholyx]
+    code: dyshidrosis_pompholyx
+    next: t_L30_1
+  - text: Cutaneous autosensitization
+    code: cutaneous_autosensitization
+    next: t_L30_2
+  - text: Infective dermatitis
+    code: infective_dermatitis
+    next: t_L30_3
+  - text: Erythema intertrigo
+    code: erythema_intertrigo
+    next: t_L30_4
+  - text: Pityriasis alba
+    code: pityriasis_alba
+    next: t_L30_5
+  - text: specified dermatitis
+    code: specified_dermatitis
+    next: t_L30_8
+  - text: Dermatitis, unspecified
+    code: dermatitis_unspecified
+    next: t_L30_9
+- id: t_L30_0
+  type: terminal
+  code: L30.0
+  description: Nummular dermatitis
+- id: t_L30_1
+  type: terminal
+  code: L30.1
+  description: Dyshidrosis [pompholyx]
+- id: t_L30_2
+  type: terminal
+  code: L30.2
+  description: Cutaneous autosensitization
+- id: t_L30_3
+  type: terminal
+  code: L30.3
+  description: Infective dermatitis
+- id: t_L30_4
+  type: terminal
+  code: L30.4
+  description: Erythema intertrigo
+- id: t_L30_5
+  type: terminal
+  code: L30.5
+  description: Pityriasis alba
+- id: t_L30_8
+  type: terminal
+  code: L30.8
+  description: Other specified dermatitis
+- id: t_L30_9
+  type: terminal
+  code: L30.9
+  description: Dermatitis, unspecified

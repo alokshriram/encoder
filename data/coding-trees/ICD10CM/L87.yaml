@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L87
+  title: Transepidermal elimination disorders
+  description: Guided coding for transepidermal elimination disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L87
+nodes:
+- id: q_L87
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Keratosis follicularis et parafollicularis in cutem penetrans
+    code: keratosis_follicularis_et_para
+    next: t_L87_0
+  - text: Reactive perforating collagenosis
+    code: reactive_perforating_collageno
+    next: t_L87_1
+  - text: Elastosis perforans serpiginosa
+    code: elastosis_perforans_serpiginos
+    next: t_L87_2
+  - text: Other transepidermal elimination disorders
+    code: other_transepidermal_eliminati
+    next: t_L87_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_L87_9
+- id: t_L87_0
+  type: terminal
+  code: L87.0
+  description: Keratosis follicularis et parafollicularis in cutem penetrans
+- id: t_L87_1
+  type: terminal
+  code: L87.1
+  description: Reactive perforating collagenosis
+- id: t_L87_2
+  type: terminal
+  code: L87.2
+  description: Elastosis perforans serpiginosa
+- id: t_L87_8
+  type: terminal
+  code: L87.8
+  description: Other transepidermal elimination disorders
+- id: t_L87_9
+  type: terminal
+  code: L87.9
+  description: Transepidermal elimination disorder, unspecified

@@ -1,0 +1,280 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W01
+  title: Fall on same level from slipping, tripping and stumbling
+  description: Guided coding for fall on same level from slipping, tripping and stumbling
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W01
+nodes:
+- id: q_W01
+  type: question
+  question: 'Select the specific type of fall on same level from slipping, tripping and stumbling:'
+  answers:
+  - text: without subsequent striking against object
+    code: without_subsequent_striking_ag
+    next: q_W01_0
+  - text: with subsequent striking against object
+    code: with_subsequent_striking_again
+    next: q_W01_1
+- id: q_W01_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W01_0XXS
+- id: q_W01_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_10XD
+  - text: sequela
+    code: sequela
+    next: t_W01_10XS
+- id: q_W01_110
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_110A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_110D
+  - text: sequela
+    code: sequela
+    next: t_W01_110S
+- id: q_W01_111
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_111A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_111D
+  - text: sequela
+    code: sequela
+    next: t_W01_111S
+- id: q_W01_118
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_118A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_118D
+  - text: sequela
+    code: sequela
+    next: t_W01_118S
+- id: q_W01_119
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_119A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_119D
+  - text: sequela
+    code: sequela
+    next: t_W01_119S
+- id: q_W01_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: glass
+    code: glass
+    next: q_W01_110
+  - text: power tool or machine
+    code: power_tool_or_machine
+    next: q_W01_111
+  - text: other sharp object
+    code: other_sharp_object
+    next: q_W01_118
+  - text: unspecified sharp object
+    code: unspecified_sharp_object
+    next: q_W01_119
+- id: q_W01_190
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_190A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_190D
+  - text: sequela
+    code: sequela
+    next: t_W01_190S
+- id: q_W01_198
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W01_198A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W01_198D
+  - text: sequela
+    code: sequela
+    next: t_W01_198S
+- id: q_W01_19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: furniture
+    code: furniture
+    next: q_W01_190
+  - text: Fall on same level from slipping, tripping and stumbling with subsequent striking against other object
+    code: fall_on_same_level_from_slippi
+    next: q_W01_198
+- id: q_W01_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified object
+    code: unspecified_object
+    next: q_W01_10
+  - text: sharp object
+    code: sharp_object
+    next: q_W01_11
+  - text: other object
+    code: other_object
+    next: q_W01_19
+- id: t_W01_0XXA
+  type: terminal
+  code: W01.0XXA
+  description: Fall on same level from slipping, tripping and stumbling without subsequent striking against object, initial
+    encounter
+- id: t_W01_0XXD
+  type: terminal
+  code: W01.0XXD
+  description: Fall on same level from slipping, tripping and stumbling without subsequent striking against object, subsequent
+    encounter
+- id: t_W01_0XXS
+  type: terminal
+  code: W01.0XXS
+  description: Fall on same level from slipping, tripping and stumbling without subsequent striking against object, sequela
+- id: t_W01_10XA
+  type: terminal
+  code: W01.10XA
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object,
+    initial encounter
+- id: t_W01_10XD
+  type: terminal
+  code: W01.10XD
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object,
+    subsequent encounter
+- id: t_W01_10XS
+  type: terminal
+  code: W01.10XS
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object,
+    sequela
+- id: t_W01_110A
+  type: terminal
+  code: W01.110A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, initial
+    encounter
+- id: t_W01_110D
+  type: terminal
+  code: W01.110D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, subsequent
+    encounter
+- id: t_W01_110S
+  type: terminal
+  code: W01.110S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, sequela
+- id: t_W01_111A
+  type: terminal
+  code: W01.111A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine,
+    initial encounter
+- id: t_W01_111D
+  type: terminal
+  code: W01.111D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine,
+    subsequent encounter
+- id: t_W01_111S
+  type: terminal
+  code: W01.111S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine,
+    sequela
+- id: t_W01_118A
+  type: terminal
+  code: W01.118A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object,
+    initial encounter
+- id: t_W01_118D
+  type: terminal
+  code: W01.118D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object,
+    subsequent encounter
+- id: t_W01_118S
+  type: terminal
+  code: W01.118S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object,
+    sequela
+- id: t_W01_119A
+  type: terminal
+  code: W01.119A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp
+    object, initial encounter
+- id: t_W01_119D
+  type: terminal
+  code: W01.119D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp
+    object, subsequent encounter
+- id: t_W01_119S
+  type: terminal
+  code: W01.119S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp
+    object, sequela
+- id: t_W01_190A
+  type: terminal
+  code: W01.190A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, initial
+    encounter
+- id: t_W01_190D
+  type: terminal
+  code: W01.190D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, subsequent
+    encounter
+- id: t_W01_190S
+  type: terminal
+  code: W01.190S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, sequela
+- id: t_W01_198A
+  type: terminal
+  code: W01.198A
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, initial
+    encounter
+- id: t_W01_198D
+  type: terminal
+  code: W01.198D
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, subsequent
+    encounter
+- id: t_W01_198S
+  type: terminal
+  code: W01.198S
+  description: Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, sequela

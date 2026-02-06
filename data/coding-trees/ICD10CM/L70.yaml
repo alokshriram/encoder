@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L70
+  title: Acne
+  description: Guided coding for acne
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L70
+nodes:
+- id: q_L70
+  type: question
+  question: 'Select the specific type of acne:'
+  answers:
+  - text: vulgaris
+    code: vulgaris
+    next: t_L70_0
+  - text: conglobata
+    code: conglobata
+    next: t_L70_1
+  - text: varioliformis
+    code: varioliformis
+    next: t_L70_2
+  - text: tropica
+    code: tropica
+    next: t_L70_3
+  - text: Infantile acne
+    code: infantile_acne
+    next: t_L70_4
+  - text: excoriee
+    code: excoriee
+    next: t_L70_5
+  - text: Other acne
+    code: other_acne
+    next: t_L70_8
+  - text: unspecified
+    code: unspecified
+    next: t_L70_9
+- id: t_L70_0
+  type: terminal
+  code: L70.0
+  description: Acne vulgaris
+- id: t_L70_1
+  type: terminal
+  code: L70.1
+  description: Acne conglobata
+- id: t_L70_2
+  type: terminal
+  code: L70.2
+  description: Acne varioliformis
+- id: t_L70_3
+  type: terminal
+  code: L70.3
+  description: Acne tropica
+- id: t_L70_4
+  type: terminal
+  code: L70.4
+  description: Infantile acne
+- id: t_L70_5
+  type: terminal
+  code: L70.5
+  description: Acne excoriee
+- id: t_L70_8
+  type: terminal
+  code: L70.8
+  description: Other acne
+- id: t_L70_9
+  type: terminal
+  code: L70.9
+  description: Acne, unspecified

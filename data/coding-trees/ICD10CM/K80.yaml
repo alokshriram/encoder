@@ -1,0 +1,358 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K80
+  title: Cholelithiasis
+  description: Guided coding for cholelithiasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K80
+nodes:
+- id: q_K80
+  type: question
+  question: 'Select the specific type of cholelithiasis:'
+  answers:
+  - text: Calculus of gallbladder with acute cholecystitis
+    code: calculus_of_gallbladder_with_a
+    next: q_K80_0
+  - text: Calculus of gallbladder with other cholecystitis
+    code: calculus_of_gallbladder_with_o
+    next: q_K80_1
+  - text: Calculus of gallbladder without cholecystitis
+    code: calculus_of_gallbladder_withou
+    next: q_K80_2
+  - text: Calculus of bile duct with cholangitis
+    code: calculus_of_bile_duct_with_cho
+    next: q_K80_3
+  - text: Calculus of bile duct with cholecystitis
+    code: calculus_of_bile_duct_with_cho_2
+    next: q_K80_4
+  - text: Calculus of bile duct without cholangitis or cholecystitis
+    code: calculus_of_bile_duct_without_
+    next: q_K80_5
+  - text: Calculus of gallbladder and bile duct with cholecystitis
+    code: calculus_of_gallbladder_and_bi
+    next: q_K80_6
+  - text: Calculus of gallbladder and bile duct without cholecystitis
+    code: calculus_of_gallbladder_and_bi_2
+    next: q_K80_7
+  - text: Other cholelithiasis
+    code: other_cholelithiasis
+    next: q_K80_8
+- id: q_K80_0
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_00
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_01
+- id: q_K80_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: chronic cholecystitis without obstruction
+    code: chronic_cholecystitis_without_
+    next: t_K80_10
+  - text: chronic cholecystitis with obstruction
+    code: chronic_cholecystitis_with_obs
+    next: t_K80_11
+  - text: acute and chronic cholecystitis without obstruction
+    code: acute_and_chronic_cholecystiti
+    next: t_K80_12
+  - text: acute and chronic cholecystitis with obstruction
+    code: acute_and_chronic_cholecystiti_2
+    next: t_K80_13
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_18
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_19
+- id: q_K80_2
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_20
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_21
+- id: q_K80_3
+  type: question
+  question: Are complications present?
+  answers:
+  - text: unspecified, without obstruction
+    code: unspecified_without_obstructio
+    next: t_K80_30
+  - text: unspecified, with obstruction
+    code: unspecified_with_obstruction
+    next: t_K80_31
+  - text: acute cholangitis without obstruction
+    code: acute_cholangitis_without_obst
+    next: t_K80_32
+  - text: acute cholangitis with obstruction
+    code: acute_cholangitis_with_obstruc
+    next: t_K80_33
+  - text: chronic cholangitis without obstruction
+    code: chronic_cholangitis_without_ob
+    next: t_K80_34
+  - text: chronic cholangitis with obstruction
+    code: chronic_cholangitis_with_obstr
+    next: t_K80_35
+  - text: acute and chronic cholangitis without obstruction
+    code: acute_and_chronic_cholangitis_
+    next: t_K80_36
+  - text: acute and chronic cholangitis with obstruction
+    code: acute_and_chronic_cholangitis__2
+    next: t_K80_37
+- id: q_K80_4
+  type: question
+  question: Are complications present?
+  answers:
+  - text: unspecified, without obstruction
+    code: unspecified_without_obstructio
+    next: t_K80_40
+  - text: unspecified, with obstruction
+    code: unspecified_with_obstruction
+    next: t_K80_41
+  - text: acute cholecystitis without obstruction
+    code: acute_cholecystitis_without_ob
+    next: t_K80_42
+  - text: acute cholecystitis with obstruction
+    code: acute_cholecystitis_with_obstr
+    next: t_K80_43
+  - text: chronic cholecystitis without obstruction
+    code: chronic_cholecystitis_without_
+    next: t_K80_44
+  - text: chronic cholecystitis with obstruction
+    code: chronic_cholecystitis_with_obs
+    next: t_K80_45
+  - text: acute and chronic cholecystitis without obstruction
+    code: acute_and_chronic_cholecystiti
+    next: t_K80_46
+  - text: acute and chronic cholecystitis with obstruction
+    code: acute_and_chronic_cholecystiti_2
+    next: t_K80_47
+- id: q_K80_5
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_50
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_51
+- id: q_K80_6
+  type: question
+  question: Are complications present?
+  answers:
+  - text: unspecified, without obstruction
+    code: unspecified_without_obstructio
+    next: t_K80_60
+  - text: unspecified, with obstruction
+    code: unspecified_with_obstruction
+    next: t_K80_61
+  - text: acute cholecystitis without obstruction
+    code: acute_cholecystitis_without_ob
+    next: t_K80_62
+  - text: acute cholecystitis with obstruction
+    code: acute_cholecystitis_with_obstr
+    next: t_K80_63
+  - text: chronic cholecystitis without obstruction
+    code: chronic_cholecystitis_without_
+    next: t_K80_64
+  - text: chronic cholecystitis with obstruction
+    code: chronic_cholecystitis_with_obs
+    next: t_K80_65
+  - text: acute and chronic cholecystitis without obstruction
+    code: acute_and_chronic_cholecystiti
+    next: t_K80_66
+  - text: acute and chronic cholecystitis with obstruction
+    code: acute_and_chronic_cholecystiti_2
+    next: t_K80_67
+- id: q_K80_7
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_70
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_71
+- id: q_K80_8
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_K80_80
+  - text: with obstruction
+    code: with_obstruction
+    next: t_K80_81
+- id: t_K80_00
+  type: terminal
+  code: K80.00
+  description: Calculus of gallbladder with acute cholecystitis without obstruction
+- id: t_K80_01
+  type: terminal
+  code: K80.01
+  description: Calculus of gallbladder with acute cholecystitis with obstruction
+- id: t_K80_10
+  type: terminal
+  code: K80.10
+  description: Calculus of gallbladder with chronic cholecystitis without obstruction
+- id: t_K80_11
+  type: terminal
+  code: K80.11
+  description: Calculus of gallbladder with chronic cholecystitis with obstruction
+- id: t_K80_12
+  type: terminal
+  code: K80.12
+  description: Calculus of gallbladder with acute and chronic cholecystitis without obstruction
+- id: t_K80_13
+  type: terminal
+  code: K80.13
+  description: Calculus of gallbladder with acute and chronic cholecystitis with obstruction
+- id: t_K80_18
+  type: terminal
+  code: K80.18
+  description: Calculus of gallbladder with other cholecystitis without obstruction
+- id: t_K80_19
+  type: terminal
+  code: K80.19
+  description: Calculus of gallbladder with other cholecystitis with obstruction
+- id: t_K80_20
+  type: terminal
+  code: K80.20
+  description: Calculus of gallbladder without cholecystitis without obstruction
+- id: t_K80_21
+  type: terminal
+  code: K80.21
+  description: Calculus of gallbladder without cholecystitis with obstruction
+- id: t_K80_30
+  type: terminal
+  code: K80.30
+  description: Calculus of bile duct with cholangitis, unspecified, without obstruction
+- id: t_K80_31
+  type: terminal
+  code: K80.31
+  description: Calculus of bile duct with cholangitis, unspecified, with obstruction
+- id: t_K80_32
+  type: terminal
+  code: K80.32
+  description: Calculus of bile duct with acute cholangitis without obstruction
+- id: t_K80_33
+  type: terminal
+  code: K80.33
+  description: Calculus of bile duct with acute cholangitis with obstruction
+- id: t_K80_34
+  type: terminal
+  code: K80.34
+  description: Calculus of bile duct with chronic cholangitis without obstruction
+- id: t_K80_35
+  type: terminal
+  code: K80.35
+  description: Calculus of bile duct with chronic cholangitis with obstruction
+- id: t_K80_36
+  type: terminal
+  code: K80.36
+  description: Calculus of bile duct with acute and chronic cholangitis without obstruction
+- id: t_K80_37
+  type: terminal
+  code: K80.37
+  description: Calculus of bile duct with acute and chronic cholangitis with obstruction
+- id: t_K80_40
+  type: terminal
+  code: K80.40
+  description: Calculus of bile duct with cholecystitis, unspecified, without obstruction
+- id: t_K80_41
+  type: terminal
+  code: K80.41
+  description: Calculus of bile duct with cholecystitis, unspecified, with obstruction
+- id: t_K80_42
+  type: terminal
+  code: K80.42
+  description: Calculus of bile duct with acute cholecystitis without obstruction
+- id: t_K80_43
+  type: terminal
+  code: K80.43
+  description: Calculus of bile duct with acute cholecystitis with obstruction
+- id: t_K80_44
+  type: terminal
+  code: K80.44
+  description: Calculus of bile duct with chronic cholecystitis without obstruction
+- id: t_K80_45
+  type: terminal
+  code: K80.45
+  description: Calculus of bile duct with chronic cholecystitis with obstruction
+- id: t_K80_46
+  type: terminal
+  code: K80.46
+  description: Calculus of bile duct with acute and chronic cholecystitis without obstruction
+- id: t_K80_47
+  type: terminal
+  code: K80.47
+  description: Calculus of bile duct with acute and chronic cholecystitis with obstruction
+- id: t_K80_50
+  type: terminal
+  code: K80.50
+  description: Calculus of bile duct without cholangitis or cholecystitis without obstruction
+- id: t_K80_51
+  type: terminal
+  code: K80.51
+  description: Calculus of bile duct without cholangitis or cholecystitis with obstruction
+- id: t_K80_60
+  type: terminal
+  code: K80.60
+  description: Calculus of gallbladder and bile duct with cholecystitis, unspecified, without obstruction
+- id: t_K80_61
+  type: terminal
+  code: K80.61
+  description: Calculus of gallbladder and bile duct with cholecystitis, unspecified, with obstruction
+- id: t_K80_62
+  type: terminal
+  code: K80.62
+  description: Calculus of gallbladder and bile duct with acute cholecystitis without obstruction
+- id: t_K80_63
+  type: terminal
+  code: K80.63
+  description: Calculus of gallbladder and bile duct with acute cholecystitis with obstruction
+- id: t_K80_64
+  type: terminal
+  code: K80.64
+  description: Calculus of gallbladder and bile duct with chronic cholecystitis without obstruction
+- id: t_K80_65
+  type: terminal
+  code: K80.65
+  description: Calculus of gallbladder and bile duct with chronic cholecystitis with obstruction
+- id: t_K80_66
+  type: terminal
+  code: K80.66
+  description: Calculus of gallbladder and bile duct with acute and chronic cholecystitis without obstruction
+- id: t_K80_67
+  type: terminal
+  code: K80.67
+  description: Calculus of gallbladder and bile duct with acute and chronic cholecystitis with obstruction
+- id: t_K80_70
+  type: terminal
+  code: K80.70
+  description: Calculus of gallbladder and bile duct without cholecystitis without obstruction
+- id: t_K80_71
+  type: terminal
+  code: K80.71
+  description: Calculus of gallbladder and bile duct without cholecystitis with obstruction
+- id: t_K80_80
+  type: terminal
+  code: K80.80
+  description: Other cholelithiasis without obstruction
+- id: t_K80_81
+  type: terminal
+  code: K80.81
+  description: Other cholelithiasis with obstruction

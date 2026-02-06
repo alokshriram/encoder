@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N46
+  title: Male infertility
+  description: Guided coding for male infertility
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N46
+nodes:
+- id: q_N46
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Azoospermia
+    code: azoospermia
+    next: q_N46_0
+  - text: Oligospermia
+    code: oligospermia
+    next: q_N46_1
+  - text: Other male infertility
+    code: other_male_infertility
+    next: t_N46_8
+  - text: unspecified
+    code: unspecified
+    next: t_N46_9
+- id: q_N46_02
+  type: question
+  question: 'Select the specific type of azoospermia due to extratesticular causes:'
+  answers:
+  - text: drug therapy
+    code: drug_therapy
+    next: t_N46_021
+  - text: infection
+    code: infection
+    next: t_N46_022
+  - text: obstruction of efferent ducts
+    code: obstruction_of_efferent_ducts
+    next: t_N46_023
+  - text: radiation
+    code: radiation
+    next: t_N46_024
+  - text: systemic disease
+    code: systemic_disease
+    next: t_N46_025
+  - text: other extratesticular causes
+    code: other_extratesticular_causes
+    next: t_N46_029
+- id: q_N46_0
+  type: question
+  question: 'Select the specific type of azoospermia:'
+  answers:
+  - text: Organic azoospermia
+    code: organic_azoospermia
+    next: t_N46_01
+  - text: due to extratesticular causes
+    code: due_to_extratesticular_causes
+    next: q_N46_02
+- id: q_N46_12
+  type: question
+  question: 'Select the specific type of oligospermia due to extratesticular causes:'
+  answers:
+  - text: drug therapy
+    code: drug_therapy
+    next: t_N46_121
+  - text: infection
+    code: infection
+    next: t_N46_122
+  - text: obstruction of efferent ducts
+    code: obstruction_of_efferent_ducts
+    next: t_N46_123
+  - text: radiation
+    code: radiation
+    next: t_N46_124
+  - text: systemic disease
+    code: systemic_disease
+    next: t_N46_125
+  - text: other extratesticular causes
+    code: other_extratesticular_causes
+    next: t_N46_129
+- id: q_N46_1
+  type: question
+  question: 'Select the specific type of oligospermia:'
+  answers:
+  - text: Organic oligospermia
+    code: organic_oligospermia
+    next: t_N46_11
+  - text: due to extratesticular causes
+    code: due_to_extratesticular_causes
+    next: q_N46_12
+- id: t_N46_01
+  type: terminal
+  code: N46.01
+  description: Organic azoospermia
+- id: t_N46_021
+  type: terminal
+  code: N46.021
+  description: Azoospermia due to drug therapy
+- id: t_N46_022
+  type: terminal
+  code: N46.022
+  description: Azoospermia due to infection
+- id: t_N46_023
+  type: terminal
+  code: N46.023
+  description: Azoospermia due to obstruction of efferent ducts
+- id: t_N46_024
+  type: terminal
+  code: N46.024
+  description: Azoospermia due to radiation
+- id: t_N46_025
+  type: terminal
+  code: N46.025
+  description: Azoospermia due to systemic disease
+- id: t_N46_029
+  type: terminal
+  code: N46.029
+  description: Azoospermia due to other extratesticular causes
+- id: t_N46_11
+  type: terminal
+  code: N46.11
+  description: Organic oligospermia
+- id: t_N46_121
+  type: terminal
+  code: N46.121
+  description: Oligospermia due to drug therapy
+- id: t_N46_122
+  type: terminal
+  code: N46.122
+  description: Oligospermia due to infection
+- id: t_N46_123
+  type: terminal
+  code: N46.123
+  description: Oligospermia due to obstruction of efferent ducts
+- id: t_N46_124
+  type: terminal
+  code: N46.124
+  description: Oligospermia due to radiation
+- id: t_N46_125
+  type: terminal
+  code: N46.125
+  description: Oligospermia due to systemic disease
+- id: t_N46_129
+  type: terminal
+  code: N46.129
+  description: Oligospermia due to other extratesticular causes
+- id: t_N46_8
+  type: terminal
+  code: N46.8
+  description: Other male infertility
+- id: t_N46_9
+  type: terminal
+  code: N46.9
+  description: Male infertility, unspecified

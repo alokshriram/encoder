@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D50
+  title: Iron deficiency anemia
+  description: Guided coding for iron deficiency anemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D50
+nodes:
+- id: q_D50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: secondary to blood loss (chronic)
+    code: secondary_to_blood_loss_chroni
+    next: t_D50_0
+  - text: Sideropenic dysphagia
+    code: sideropenic_dysphagia
+    next: t_D50_1
+  - text: Other iron deficiency anemias
+    code: other_iron_deficiency_anemias
+    next: t_D50_8
+  - text: unspecified
+    code: unspecified
+    next: t_D50_9
+- id: t_D50_0
+  type: terminal
+  code: D50.0
+  description: Iron deficiency anemia secondary to blood loss (chronic)
+- id: t_D50_1
+  type: terminal
+  code: D50.1
+  description: Sideropenic dysphagia
+- id: t_D50_8
+  type: terminal
+  code: D50.8
+  description: Other iron deficiency anemias
+- id: t_D50_9
+  type: terminal
+  code: D50.9
+  description: Iron deficiency anemia, unspecified

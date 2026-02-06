@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B77
+  title: Ascariasis
+  description: Guided coding for ascariasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B77
+nodes:
+- id: q_B77
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with intestinal complications
+    code: with_intestinal_complications
+    next: t_B77_0
+  - text: with other complications
+    code: with_other_complications
+    next: q_B77_8
+  - text: unspecified
+    code: unspecified
+    next: t_B77_9
+- id: q_B77_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pneumonia
+    code: pneumonia
+    next: t_B77_81
+  - text: Ascariasis with other complications
+    code: ascariasis_with_other_complica
+    next: t_B77_89
+- id: t_B77_0
+  type: terminal
+  code: B77.0
+  description: Ascariasis with intestinal complications
+- id: t_B77_81
+  type: terminal
+  code: B77.81
+  description: Ascariasis pneumonia
+- id: t_B77_89
+  type: terminal
+  code: B77.89
+  description: Ascariasis with other complications
+- id: t_B77_9
+  type: terminal
+  code: B77.9
+  description: Ascariasis, unspecified

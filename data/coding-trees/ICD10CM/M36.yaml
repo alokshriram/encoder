@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M36
+  title: Systemic disorders of connective tissue in diseases classified elsewhere
+  description: Guided coding for systemic disorders of connective tissue in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M36
+nodes:
+- id: q_M36
+  type: question
+  question: 'Select the specific type of systemic disorders of connective tissue in diseases classified elsewhere:'
+  answers:
+  - text: Dermato(poly)myositis in neoplastic disease
+    code: dermato_poly_myositis_in_neopl
+    next: t_M36_0
+  - text: Arthropathy in neoplastic disease
+    code: arthropathy_in_neoplastic_dise
+    next: t_M36_1
+  - text: Hemophilic arthropathy
+    code: hemophilic_arthropathy
+    next: t_M36_2
+  - text: Arthropathy in other blood disorders
+    code: arthropathy_in_other_blood_dis
+    next: t_M36_3
+  - text: Arthropathy in hypersensitivity reactions classified elsewhere
+    code: arthropathy_in_hypersensitivit
+    next: t_M36_4
+  - text: other diseases classified elsewhere
+    code: other_diseases_classified_else
+    next: t_M36_8
+- id: t_M36_0
+  type: terminal
+  code: M36.0
+  description: Dermato(poly)myositis in neoplastic disease
+- id: t_M36_1
+  type: terminal
+  code: M36.1
+  description: Arthropathy in neoplastic disease
+- id: t_M36_2
+  type: terminal
+  code: M36.2
+  description: Hemophilic arthropathy
+- id: t_M36_3
+  type: terminal
+  code: M36.3
+  description: Arthropathy in other blood disorders
+- id: t_M36_4
+  type: terminal
+  code: M36.4
+  description: Arthropathy in hypersensitivity reactions classified elsewhere
+- id: t_M36_8
+  type: terminal
+  code: M36.8
+  description: Systemic disorders of connective tissue in other diseases classified elsewhere

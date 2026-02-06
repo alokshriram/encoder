@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B48
+  title: Other mycoses, not elsewhere classified
+  description: Guided coding for other mycoses, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B48
+nodes:
+- id: q_B48
+  type: question
+  question: 'Select the specific type of other mycoses, not elsewhere classified:'
+  answers:
+  - text: Lobomycosis
+    code: lobomycosis
+    next: t_B48_0
+  - text: Rhinosporidiosis
+    code: rhinosporidiosis
+    next: t_B48_1
+  - text: Allescheriasis
+    code: allescheriasis
+    next: t_B48_2
+  - text: Geotrichosis
+    code: geotrichosis
+    next: t_B48_3
+  - text: Penicillosis
+    code: penicillosis
+    next: t_B48_4
+  - text: specified mycoses
+    code: specified_mycoses
+    next: t_B48_8
+- id: t_B48_0
+  type: terminal
+  code: B48.0
+  description: Lobomycosis
+- id: t_B48_1
+  type: terminal
+  code: B48.1
+  description: Rhinosporidiosis
+- id: t_B48_2
+  type: terminal
+  code: B48.2
+  description: Allescheriasis
+- id: t_B48_3
+  type: terminal
+  code: B48.3
+  description: Geotrichosis
+- id: t_B48_4
+  type: terminal
+  code: B48.4
+  description: Penicillosis
+- id: t_B48_8
+  type: terminal
+  code: B48.8
+  description: Other specified mycoses

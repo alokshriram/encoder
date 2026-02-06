@@ -1,0 +1,365 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R10
+  title: Abdominal and pelvic pain
+  description: Guided coding for abdominal and pelvic pain
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R10
+nodes:
+- id: q_R10
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute abdomen
+    code: acute_abdomen
+    next: t_R10_0
+  - text: Pain localized to upper abdomen
+    code: pain_localized_to_upper_abdome
+    next: q_R10_1
+  - text: Pelvic and perineal pain
+    code: pelvic_and_perineal_pain
+    next: q_R10_2
+  - text: Pain localized to other parts of lower abdomen
+    code: pain_localized_to_other_parts_
+    next: q_R10_3
+  - text: Other abdominal pain
+    code: other_abdominal_pain
+    next: q_R10_8
+  - text: Unspecified abdominal pain
+    code: unspecified_abdominal_pain
+    next: t_R10_9
+  - text: Pain localized to flank
+    code: pain_localized_to_flank
+    next: q_R10_A
+- id: q_R10_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Upper abdominal pain, unspecified
+    code: upper_abdominal_pain_unspecifi
+    next: t_R10_10
+  - text: Right upper quadrant pain
+    code: right_upper_quadrant_pain
+    next: t_R10_11
+  - text: Left upper quadrant pain
+    code: left_upper_quadrant_pain
+    next: t_R10_12
+  - text: Epigastric pain
+    code: epigastric_pain
+    next: t_R10_13
+- id: q_R10_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified side
+    code: unspecified_side
+    next: t_R10_20
+  - text: right side
+    code: right_side
+    next: t_R10_21
+  - text: left side
+    code: left_side
+    next: t_R10_22
+  - text: bilateral
+    code: bilateral
+    next: t_R10_23
+  - text: Suprapubic pain
+    code: suprapubic_pain
+    next: t_R10_24
+- id: q_R10_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Lower abdominal pain, unspecified
+    code: lower_abdominal_pain_unspecifi
+    next: t_R10_30
+  - text: Right lower quadrant pain
+    code: right_lower_quadrant_pain
+    next: t_R10_31
+  - text: Left lower quadrant pain
+    code: left_lower_quadrant_pain
+    next: t_R10_32
+  - text: Periumbilical pain
+    code: periumbilical_pain
+    next: t_R10_33
+- id: q_R10_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right upper quadrant abdominal tenderness
+    code: right_upper_quadrant_abdominal
+    next: t_R10_811
+  - text: Left upper quadrant abdominal tenderness
+    code: left_upper_quadrant_abdominal_
+    next: t_R10_812
+  - text: Right lower quadrant abdominal tenderness
+    code: right_lower_quadrant_abdominal
+    next: t_R10_813
+  - text: Left lower quadrant abdominal tenderness
+    code: left_lower_quadrant_abdominal_
+    next: t_R10_814
+  - text: Periumbilic abdominal tenderness
+    code: periumbilic_abdominal_tenderne
+    next: t_R10_815
+  - text: Epigastric abdominal tenderness
+    code: epigastric_abdominal_tendernes
+    next: t_R10_816
+  - text: Generalized abdominal tenderness
+    code: generalized_abdominal_tenderne
+    next: t_R10_817
+  - text: unspecified site
+    code: unspecified_site
+    next: t_R10_819
+- id: q_R10_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right upper quadrant rebound abdominal tenderness
+    code: right_upper_quadrant_rebound_a
+    next: t_R10_821
+  - text: Left upper quadrant rebound abdominal tenderness
+    code: left_upper_quadrant_rebound_ab
+    next: t_R10_822
+  - text: Right lower quadrant rebound abdominal tenderness
+    code: right_lower_quadrant_rebound_a
+    next: t_R10_823
+  - text: Left lower quadrant rebound abdominal tenderness
+    code: left_lower_quadrant_rebound_ab
+    next: t_R10_824
+  - text: Periumbilic rebound abdominal tenderness
+    code: periumbilic_rebound_abdominal_
+    next: t_R10_825
+  - text: Epigastric rebound abdominal tenderness
+    code: epigastric_rebound_abdominal_t
+    next: t_R10_826
+  - text: Generalized rebound abdominal tenderness
+    code: generalized_rebound_abdominal_
+    next: t_R10_827
+  - text: unspecified site
+    code: unspecified_site
+    next: t_R10_829
+- id: q_R10_8A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Right flank tenderness
+    code: right_flank_tenderness
+    next: t_R10_8A1
+  - text: Left flank tenderness
+    code: left_flank_tenderness
+    next: t_R10_8A2
+  - text: Suprapubic tenderness
+    code: suprapubic_tenderness
+    next: t_R10_8A3
+  - text: unspecified
+    code: unspecified
+    next: t_R10_8A9
+- id: q_R10_8
+  type: question
+  question: 'Select the specific type of other abdominal pain:'
+  answers:
+  - text: Abdominal tenderness
+    code: abdominal_tenderness
+    next: q_R10_81
+  - text: Rebound abdominal tenderness
+    code: rebound_abdominal_tenderness
+    next: q_R10_82
+  - text: Colic
+    code: colic
+    next: t_R10_83
+  - text: Generalized abdominal pain
+    code: generalized_abdominal_pain
+    next: t_R10_84
+  - text: Abdominal pain of multiple sites
+    code: abdominal_pain_of_multiple_sit
+    next: t_R10_85
+  - text: Flank tenderness
+    code: flank_tenderness
+    next: q_R10_8A
+- id: q_R10_A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Flank pain, unspecified side
+    code: flank_pain_unspecified_side
+    next: t_R10_A0
+  - text: Flank pain, right side
+    code: flank_pain_right_side
+    next: t_R10_A1
+  - text: Flank pain, left side
+    code: flank_pain_left_side
+    next: t_R10_A2
+  - text: Flank pain, bilateral
+    code: flank_pain_bilateral
+    next: t_R10_A3
+- id: t_R10_0
+  type: terminal
+  code: R10.0
+  description: Acute abdomen
+- id: t_R10_10
+  type: terminal
+  code: R10.10
+  description: Upper abdominal pain, unspecified
+- id: t_R10_11
+  type: terminal
+  code: R10.11
+  description: Right upper quadrant pain
+- id: t_R10_12
+  type: terminal
+  code: R10.12
+  description: Left upper quadrant pain
+- id: t_R10_13
+  type: terminal
+  code: R10.13
+  description: Epigastric pain
+- id: t_R10_20
+  type: terminal
+  code: R10.20
+  description: Pelvic and perineal pain unspecified side
+- id: t_R10_21
+  type: terminal
+  code: R10.21
+  description: Pelvic and perineal pain right side
+- id: t_R10_22
+  type: terminal
+  code: R10.22
+  description: Pelvic and perineal pain left side
+- id: t_R10_23
+  type: terminal
+  code: R10.23
+  description: Pelvic and perineal pain bilateral
+- id: t_R10_24
+  type: terminal
+  code: R10.24
+  description: Suprapubic pain
+- id: t_R10_30
+  type: terminal
+  code: R10.30
+  description: Lower abdominal pain, unspecified
+- id: t_R10_31
+  type: terminal
+  code: R10.31
+  description: Right lower quadrant pain
+- id: t_R10_32
+  type: terminal
+  code: R10.32
+  description: Left lower quadrant pain
+- id: t_R10_33
+  type: terminal
+  code: R10.33
+  description: Periumbilical pain
+- id: t_R10_811
+  type: terminal
+  code: R10.811
+  description: Right upper quadrant abdominal tenderness
+- id: t_R10_812
+  type: terminal
+  code: R10.812
+  description: Left upper quadrant abdominal tenderness
+- id: t_R10_813
+  type: terminal
+  code: R10.813
+  description: Right lower quadrant abdominal tenderness
+- id: t_R10_814
+  type: terminal
+  code: R10.814
+  description: Left lower quadrant abdominal tenderness
+- id: t_R10_815
+  type: terminal
+  code: R10.815
+  description: Periumbilic abdominal tenderness
+- id: t_R10_816
+  type: terminal
+  code: R10.816
+  description: Epigastric abdominal tenderness
+- id: t_R10_817
+  type: terminal
+  code: R10.817
+  description: Generalized abdominal tenderness
+- id: t_R10_819
+  type: terminal
+  code: R10.819
+  description: Abdominal tenderness, unspecified site
+- id: t_R10_821
+  type: terminal
+  code: R10.821
+  description: Right upper quadrant rebound abdominal tenderness
+- id: t_R10_822
+  type: terminal
+  code: R10.822
+  description: Left upper quadrant rebound abdominal tenderness
+- id: t_R10_823
+  type: terminal
+  code: R10.823
+  description: Right lower quadrant rebound abdominal tenderness
+- id: t_R10_824
+  type: terminal
+  code: R10.824
+  description: Left lower quadrant rebound abdominal tenderness
+- id: t_R10_825
+  type: terminal
+  code: R10.825
+  description: Periumbilic rebound abdominal tenderness
+- id: t_R10_826
+  type: terminal
+  code: R10.826
+  description: Epigastric rebound abdominal tenderness
+- id: t_R10_827
+  type: terminal
+  code: R10.827
+  description: Generalized rebound abdominal tenderness
+- id: t_R10_829
+  type: terminal
+  code: R10.829
+  description: Rebound abdominal tenderness, unspecified site
+- id: t_R10_83
+  type: terminal
+  code: R10.83
+  description: Colic
+- id: t_R10_84
+  type: terminal
+  code: R10.84
+  description: Generalized abdominal pain
+- id: t_R10_85
+  type: terminal
+  code: R10.85
+  description: Abdominal pain of multiple sites
+- id: t_R10_8A1
+  type: terminal
+  code: R10.8A1
+  description: Right flank tenderness
+- id: t_R10_8A2
+  type: terminal
+  code: R10.8A2
+  description: Left flank tenderness
+- id: t_R10_8A3
+  type: terminal
+  code: R10.8A3
+  description: Suprapubic tenderness
+- id: t_R10_8A9
+  type: terminal
+  code: R10.8A9
+  description: Flank tenderness, unspecified
+- id: t_R10_9
+  type: terminal
+  code: R10.9
+  description: Unspecified abdominal pain
+- id: t_R10_A0
+  type: terminal
+  code: R10.A0
+  description: Flank pain, unspecified side
+- id: t_R10_A1
+  type: terminal
+  code: R10.A1
+  description: Flank pain, right side
+- id: t_R10_A2
+  type: terminal
+  code: R10.A2
+  description: Flank pain, left side
+- id: t_R10_A3
+  type: terminal
+  code: R10.A3
+  description: Flank pain, bilateral

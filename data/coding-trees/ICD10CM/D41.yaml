@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D41
+  title: Neoplasm of uncertain behavior of urinary organs
+  description: Guided coding for neoplasm of uncertain behavior of urinary organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D41
+nodes:
+- id: q_D41
+  type: question
+  question: 'Select the specific type of neoplasm of uncertain behavior of urinary organs:'
+  answers:
+  - text: kidney
+    code: kidney
+    next: q_D41_0
+  - text: renal pelvis
+    code: renal_pelvis
+    next: q_D41_1
+  - text: ureter
+    code: ureter
+    next: q_D41_2
+  - text: urethra
+    code: urethra
+    next: t_D41_3
+  - text: bladder
+    code: bladder
+    next: t_D41_4
+  - text: other specified urinary organs
+    code: other_specified_urinary_organs
+    next: t_D41_8
+  - text: unspecified urinary organ
+    code: unspecified_urinary_organ
+    next: t_D41_9
+- id: q_D41_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified kidney
+    code: unspecified_kidney
+    next: t_D41_00
+  - text: right kidney
+    code: right_kidney
+    next: t_D41_01
+  - text: left kidney
+    code: left_kidney
+    next: t_D41_02
+- id: q_D41_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified renal pelvis
+    code: unspecified_renal_pelvis
+    next: t_D41_10
+  - text: right renal pelvis
+    code: right_renal_pelvis
+    next: t_D41_11
+  - text: left renal pelvis
+    code: left_renal_pelvis
+    next: t_D41_12
+- id: q_D41_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ureter
+    code: unspecified_ureter
+    next: t_D41_20
+  - text: right ureter
+    code: right_ureter
+    next: t_D41_21
+  - text: left ureter
+    code: left_ureter
+    next: t_D41_22
+- id: t_D41_00
+  type: terminal
+  code: D41.00
+  description: Neoplasm of uncertain behavior of unspecified kidney
+- id: t_D41_01
+  type: terminal
+  code: D41.01
+  description: Neoplasm of uncertain behavior of right kidney
+- id: t_D41_02
+  type: terminal
+  code: D41.02
+  description: Neoplasm of uncertain behavior of left kidney
+- id: t_D41_10
+  type: terminal
+  code: D41.10
+  description: Neoplasm of uncertain behavior of unspecified renal pelvis
+- id: t_D41_11
+  type: terminal
+  code: D41.11
+  description: Neoplasm of uncertain behavior of right renal pelvis
+- id: t_D41_12
+  type: terminal
+  code: D41.12
+  description: Neoplasm of uncertain behavior of left renal pelvis
+- id: t_D41_20
+  type: terminal
+  code: D41.20
+  description: Neoplasm of uncertain behavior of unspecified ureter
+- id: t_D41_21
+  type: terminal
+  code: D41.21
+  description: Neoplasm of uncertain behavior of right ureter
+- id: t_D41_22
+  type: terminal
+  code: D41.22
+  description: Neoplasm of uncertain behavior of left ureter
+- id: t_D41_3
+  type: terminal
+  code: D41.3
+  description: Neoplasm of uncertain behavior of urethra
+- id: t_D41_4
+  type: terminal
+  code: D41.4
+  description: Neoplasm of uncertain behavior of bladder
+- id: t_D41_8
+  type: terminal
+  code: D41.8
+  description: Neoplasm of uncertain behavior of other specified urinary organs
+- id: t_D41_9
+  type: terminal
+  code: D41.9
+  description: Neoplasm of uncertain behavior of unspecified urinary organ

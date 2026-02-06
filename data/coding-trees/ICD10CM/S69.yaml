@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S69
+  title: Other and unspecified injuries of wrist, hand and finger(s)
+  description: Guided coding for other and unspecified injuries of wrist, hand and finger(s)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S69
+nodes:
+- id: q_S69
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: specified injuries of wrist, hand and finger(s)
+    code: specified_injuries_of_wrist_ha
+    next: q_S69_8
+  - text: Unspecified injury of wrist, hand and finger(s)
+    code: unspecified_injury_of_wrist_ha
+    next: q_S69_9
+- id: q_S69_80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_80XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_80XD
+  - text: sequela
+    code: sequela
+    next: t_S69_80XS
+- id: q_S69_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_81XD
+  - text: sequela
+    code: sequela
+    next: t_S69_81XS
+- id: q_S69_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_82XD
+  - text: sequela
+    code: sequela
+    next: t_S69_82XS
+- id: q_S69_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified wrist, hand and finger(s)
+    code: unspecified_wrist_hand_and_fin
+    next: q_S69_80
+  - text: right wrist, hand and finger(s)
+    code: right_wrist_hand_and_finger_s
+    next: q_S69_81
+  - text: left wrist, hand and finger(s)
+    code: left_wrist_hand_and_finger_s
+    next: q_S69_82
+- id: q_S69_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_90XD
+  - text: sequela
+    code: sequela
+    next: t_S69_90XS
+- id: q_S69_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_91XD
+  - text: sequela
+    code: sequela
+    next: t_S69_91XS
+- id: q_S69_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S69_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S69_92XD
+  - text: sequela
+    code: sequela
+    next: t_S69_92XS
+- id: q_S69_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified wrist, hand and finger(s)
+    code: unspecified_wrist_hand_and_fin
+    next: q_S69_90
+  - text: right wrist, hand and finger(s)
+    code: right_wrist_hand_and_finger_s
+    next: q_S69_91
+  - text: left wrist, hand and finger(s)
+    code: left_wrist_hand_and_finger_s
+    next: q_S69_92
+- id: t_S69_80XA
+  type: terminal
+  code: S69.80XA
+  description: Other specified injuries of unspecified wrist, hand and finger(s), initial encounter
+- id: t_S69_80XD
+  type: terminal
+  code: S69.80XD
+  description: Other specified injuries of unspecified wrist, hand and finger(s), subsequent encounter
+- id: t_S69_80XS
+  type: terminal
+  code: S69.80XS
+  description: Other specified injuries of unspecified wrist, hand and finger(s), sequela
+- id: t_S69_81XA
+  type: terminal
+  code: S69.81XA
+  description: Other specified injuries of right wrist, hand and finger(s), initial encounter
+- id: t_S69_81XD
+  type: terminal
+  code: S69.81XD
+  description: Other specified injuries of right wrist, hand and finger(s), subsequent encounter
+- id: t_S69_81XS
+  type: terminal
+  code: S69.81XS
+  description: Other specified injuries of right wrist, hand and finger(s), sequela
+- id: t_S69_82XA
+  type: terminal
+  code: S69.82XA
+  description: Other specified injuries of left wrist, hand and finger(s), initial encounter
+- id: t_S69_82XD
+  type: terminal
+  code: S69.82XD
+  description: Other specified injuries of left wrist, hand and finger(s), subsequent encounter
+- id: t_S69_82XS
+  type: terminal
+  code: S69.82XS
+  description: Other specified injuries of left wrist, hand and finger(s), sequela
+- id: t_S69_90XA
+  type: terminal
+  code: S69.90XA
+  description: Unspecified injury of unspecified wrist, hand and finger(s), initial encounter
+- id: t_S69_90XD
+  type: terminal
+  code: S69.90XD
+  description: Unspecified injury of unspecified wrist, hand and finger(s), subsequent encounter
+- id: t_S69_90XS
+  type: terminal
+  code: S69.90XS
+  description: Unspecified injury of unspecified wrist, hand and finger(s), sequela
+- id: t_S69_91XA
+  type: terminal
+  code: S69.91XA
+  description: Unspecified injury of right wrist, hand and finger(s), initial encounter
+- id: t_S69_91XD
+  type: terminal
+  code: S69.91XD
+  description: Unspecified injury of right wrist, hand and finger(s), subsequent encounter
+- id: t_S69_91XS
+  type: terminal
+  code: S69.91XS
+  description: Unspecified injury of right wrist, hand and finger(s), sequela
+- id: t_S69_92XA
+  type: terminal
+  code: S69.92XA
+  description: Unspecified injury of left wrist, hand and finger(s), initial encounter
+- id: t_S69_92XD
+  type: terminal
+  code: S69.92XD
+  description: Unspecified injury of left wrist, hand and finger(s), subsequent encounter
+- id: t_S69_92XS
+  type: terminal
+  code: S69.92XS
+  description: Unspecified injury of left wrist, hand and finger(s), sequela

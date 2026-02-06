@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E76
+  title: Disorders of glycosaminoglycan metabolism
+  description: Guided coding for disorders of glycosaminoglycan metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E76
+nodes:
+- id: q_E76
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mucopolysaccharidosis, type I
+    code: mucopolysaccharidosis_type_i
+    next: q_E76_0
+  - text: Mucopolysaccharidosis, type II
+    code: mucopolysaccharidosis_type_ii
+    next: t_E76_1
+  - text: Other mucopolysaccharidoses
+    code: other_mucopolysaccharidoses
+    next: q_E76_2
+  - text: Mucopolysaccharidosis, unspecified
+    code: mucopolysaccharidosis_unspecif
+    next: t_E76_3
+  - text: Other disorders of glucosaminoglycan metabolism
+    code: other_disorders_of_glucosamino
+    next: t_E76_8
+  - text: Glucosaminoglycan metabolism disorder, unspecified
+    code: glucosaminoglycan_metabolism_d
+    next: t_E76_9
+- id: q_E76_0
+  type: question
+  question: 'Select the specific type of mucopolysaccharidosis, type i:'
+  answers:
+  - text: Hurler's syndrome
+    code: hurler_s_syndrome
+    next: t_E76_01
+  - text: Hurler-Scheie syndrome
+    code: hurler_scheie_syndrome
+    next: t_E76_02
+  - text: Scheie's syndrome
+    code: scheie_s_syndrome
+    next: t_E76_03
+- id: q_E76_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: A mucopolysaccharidoses
+    code: a_mucopolysaccharidoses
+    next: t_E76_210
+  - text: B mucopolysaccharidoses
+    code: b_mucopolysaccharidoses
+    next: t_E76_211
+  - text: unspecified
+    code: unspecified
+    next: t_E76_219
+- id: q_E76_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Morquio mucopolysaccharidoses
+    code: morquio_mucopolysaccharidoses
+    next: q_E76_21
+  - text: Sanfilippo mucopolysaccharidoses
+    code: sanfilippo_mucopolysaccharidos
+    next: t_E76_22
+  - text: Other mucopolysaccharidoses
+    code: other_mucopolysaccharidoses
+    next: t_E76_29
+- id: t_E76_01
+  type: terminal
+  code: E76.01
+  description: Hurler's syndrome
+- id: t_E76_02
+  type: terminal
+  code: E76.02
+  description: Hurler-Scheie syndrome
+- id: t_E76_03
+  type: terminal
+  code: E76.03
+  description: Scheie's syndrome
+- id: t_E76_1
+  type: terminal
+  code: E76.1
+  description: Mucopolysaccharidosis, type II
+- id: t_E76_210
+  type: terminal
+  code: E76.210
+  description: Morquio A mucopolysaccharidoses
+- id: t_E76_211
+  type: terminal
+  code: E76.211
+  description: Morquio B mucopolysaccharidoses
+- id: t_E76_219
+  type: terminal
+  code: E76.219
+  description: Morquio mucopolysaccharidoses, unspecified
+- id: t_E76_22
+  type: terminal
+  code: E76.22
+  description: Sanfilippo mucopolysaccharidoses
+- id: t_E76_29
+  type: terminal
+  code: E76.29
+  description: Other mucopolysaccharidoses
+- id: t_E76_3
+  type: terminal
+  code: E76.3
+  description: Mucopolysaccharidosis, unspecified
+- id: t_E76_8
+  type: terminal
+  code: E76.8
+  description: Other disorders of glucosaminoglycan metabolism
+- id: t_E76_9
+  type: terminal
+  code: E76.9
+  description: Glucosaminoglycan metabolism disorder, unspecified

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A37
+  title: Whooping cough
+  description: Guided coding for whooping cough
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A37
+nodes:
+- id: q_A37
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to Bordetella pertussis
+    code: due_to_bordetella_pertussis
+    next: q_A37_0
+  - text: due to Bordetella parapertussis
+    code: due_to_bordetella_parapertussi
+    next: q_A37_1
+  - text: due to other Bordetella species
+    code: due_to_other_bordetella_specie
+    next: q_A37_8
+  - text: unspecified species
+    code: unspecified_species
+    next: q_A37_9
+- id: q_A37_0
+  type: question
+  question: 'Select the specific type of whooping cough due to bordetella pertussis:'
+  answers:
+  - text: without pneumonia
+    code: without_pneumonia
+    next: t_A37_00
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_A37_01
+- id: q_A37_1
+  type: question
+  question: 'Select the specific type of whooping cough due to bordetella parapertussis:'
+  answers:
+  - text: without pneumonia
+    code: without_pneumonia
+    next: t_A37_10
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_A37_11
+- id: q_A37_8
+  type: question
+  question: 'Select the specific type of whooping cough due to other bordetella species:'
+  answers:
+  - text: without pneumonia
+    code: without_pneumonia
+    next: t_A37_80
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_A37_81
+- id: q_A37_9
+  type: question
+  question: 'Select the specific type of whooping cough, unspecified species:'
+  answers:
+  - text: without pneumonia
+    code: without_pneumonia
+    next: t_A37_90
+  - text: with pneumonia
+    code: with_pneumonia
+    next: t_A37_91
+- id: t_A37_00
+  type: terminal
+  code: A37.00
+  description: Whooping cough due to Bordetella pertussis without pneumonia
+- id: t_A37_01
+  type: terminal
+  code: A37.01
+  description: Whooping cough due to Bordetella pertussis with pneumonia
+- id: t_A37_10
+  type: terminal
+  code: A37.10
+  description: Whooping cough due to Bordetella parapertussis without pneumonia
+- id: t_A37_11
+  type: terminal
+  code: A37.11
+  description: Whooping cough due to Bordetella parapertussis with pneumonia
+- id: t_A37_80
+  type: terminal
+  code: A37.80
+  description: Whooping cough due to other Bordetella species without pneumonia
+- id: t_A37_81
+  type: terminal
+  code: A37.81
+  description: Whooping cough due to other Bordetella species with pneumonia
+- id: t_A37_90
+  type: terminal
+  code: A37.90
+  description: Whooping cough, unspecified species without pneumonia
+- id: t_A37_91
+  type: terminal
+  code: A37.91
+  description: Whooping cough, unspecified species with pneumonia

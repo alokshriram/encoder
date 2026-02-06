@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X31
+  title: Exposure to excessive natural cold
+  description: Guided coding for exposure to excessive natural cold
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X31
+nodes:
+- id: q_X31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X31_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X31_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X31_XXXS
+- id: t_X31_XXXA
+  type: terminal
+  code: X31.XXXA
+  description: Exposure to excessive natural cold, initial encounter
+- id: t_X31_XXXD
+  type: terminal
+  code: X31.XXXD
+  description: Exposure to excessive natural cold, subsequent encounter
+- id: t_X31_XXXS
+  type: terminal
+  code: X31.XXXS
+  description: Exposure to excessive natural cold, sequela

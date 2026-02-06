@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q61
+  title: Cystic kidney disease
+  description: Guided coding for cystic kidney disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q61
+nodes:
+- id: q_Q61
+  type: question
+  question: 'Select the specific type of cystic kidney disease:'
+  answers:
+  - text: Congenital renal cyst
+    code: congenital_renal_cyst
+    next: q_Q61_0
+  - text: Polycystic kidney, infantile type
+    code: polycystic_kidney_infantile_ty
+    next: q_Q61_1
+  - text: Polycystic kidney, adult type
+    code: polycystic_kidney_adult_type
+    next: t_Q61_2
+  - text: Polycystic kidney, unspecified
+    code: polycystic_kidney_unspecified
+    next: t_Q61_3
+  - text: Renal dysplasia
+    code: renal_dysplasia
+    next: t_Q61_4
+  - text: Medullary cystic kidney
+    code: medullary_cystic_kidney
+    next: t_Q61_5
+  - text: Other cystic kidney diseases
+    code: other_cystic_kidney_diseases
+    next: t_Q61_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q61_9
+- id: q_Q61_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q61_00
+  - text: single renal cyst
+    code: single_renal_cyst
+    next: t_Q61_01
+  - text: multiple renal cysts
+    code: multiple_renal_cysts
+    next: t_Q61_02
+- id: q_Q61_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cystic dilatation of collecting ducts
+    code: cystic_dilatation_of_collectin
+    next: t_Q61_11
+  - text: Other polycystic kidney, infantile type
+    code: other_polycystic_kidney_infant
+    next: t_Q61_19
+- id: t_Q61_00
+  type: terminal
+  code: Q61.00
+  description: Congenital renal cyst, unspecified
+- id: t_Q61_01
+  type: terminal
+  code: Q61.01
+  description: Congenital single renal cyst
+- id: t_Q61_02
+  type: terminal
+  code: Q61.02
+  description: Congenital multiple renal cysts
+- id: t_Q61_11
+  type: terminal
+  code: Q61.11
+  description: Cystic dilatation of collecting ducts
+- id: t_Q61_19
+  type: terminal
+  code: Q61.19
+  description: Other polycystic kidney, infantile type
+- id: t_Q61_2
+  type: terminal
+  code: Q61.2
+  description: Polycystic kidney, adult type
+- id: t_Q61_3
+  type: terminal
+  code: Q61.3
+  description: Polycystic kidney, unspecified
+- id: t_Q61_4
+  type: terminal
+  code: Q61.4
+  description: Renal dysplasia
+- id: t_Q61_5
+  type: terminal
+  code: Q61.5
+  description: Medullary cystic kidney
+- id: t_Q61_8
+  type: terminal
+  code: Q61.8
+  description: Other cystic kidney diseases
+- id: t_Q61_9
+  type: terminal
+  code: Q61.9
+  description: Cystic kidney disease, unspecified

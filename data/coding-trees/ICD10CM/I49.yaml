@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I49
+  title: Other cardiac arrhythmias
+  description: Guided coding for other cardiac arrhythmias
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I49
+nodes:
+- id: q_I49
+  type: question
+  question: 'Select the specific type of other cardiac arrhythmias:'
+  answers:
+  - text: Ventricular fibrillation and flutter
+    code: ventricular_fibrillation_and_f
+    next: q_I49_0
+  - text: Atrial premature depolarization
+    code: atrial_premature_depolarizatio
+    next: t_I49_1
+  - text: Junctional premature depolarization
+    code: junctional_premature_depolariz
+    next: t_I49_2
+  - text: Ventricular premature depolarization
+    code: ventricular_premature_depolari
+    next: t_I49_3
+  - text: and unspecified premature depolarization
+    code: and_unspecified_premature_depo
+    next: q_I49_4
+  - text: Sick sinus syndrome
+    code: sick_sinus_syndrome
+    next: t_I49_5
+  - text: specified cardiac arrhythmias
+    code: specified_cardiac_arrhythmias
+    next: t_I49_8
+  - text: Cardiac arrhythmia, unspecified
+    code: cardiac_arrhythmia_unspecified
+    next: t_I49_9
+- id: q_I49_0
+  type: question
+  question: 'Select the specific type of ventricular fibrillation and flutter:'
+  answers:
+  - text: Ventricular fibrillation
+    code: ventricular_fibrillation
+    next: t_I49_01
+  - text: flutter
+    code: flutter
+    next: t_I49_02
+- id: q_I49_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified premature depolarization
+    code: unspecified_premature_depolari
+    next: t_I49_40
+  - text: premature depolarization
+    code: premature_depolarization
+    next: t_I49_49
+- id: t_I49_01
+  type: terminal
+  code: I49.01
+  description: Ventricular fibrillation
+- id: t_I49_02
+  type: terminal
+  code: I49.02
+  description: Ventricular flutter
+- id: t_I49_1
+  type: terminal
+  code: I49.1
+  description: Atrial premature depolarization
+- id: t_I49_2
+  type: terminal
+  code: I49.2
+  description: Junctional premature depolarization
+- id: t_I49_3
+  type: terminal
+  code: I49.3
+  description: Ventricular premature depolarization
+- id: t_I49_40
+  type: terminal
+  code: I49.40
+  description: Unspecified premature depolarization
+- id: t_I49_49
+  type: terminal
+  code: I49.49
+  description: Other premature depolarization
+- id: t_I49_5
+  type: terminal
+  code: I49.5
+  description: Sick sinus syndrome
+- id: t_I49_8
+  type: terminal
+  code: I49.8
+  description: Other specified cardiac arrhythmias
+- id: t_I49_9
+  type: terminal
+  code: I49.9
+  description: Cardiac arrhythmia, unspecified

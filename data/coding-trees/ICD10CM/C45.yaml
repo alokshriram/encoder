@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C45
+  title: Mesothelioma
+  description: Guided coding for mesothelioma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C45
+nodes:
+- id: q_C45
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of pleura
+    code: of_pleura
+    next: t_C45_0
+  - text: of peritoneum
+    code: of_peritoneum
+    next: t_C45_1
+  - text: of pericardium
+    code: of_pericardium
+    next: t_C45_2
+  - text: of other sites
+    code: of_other_sites
+    next: t_C45_7
+  - text: unspecified
+    code: unspecified
+    next: t_C45_9
+- id: t_C45_0
+  type: terminal
+  code: C45.0
+  description: Mesothelioma of pleura
+- id: t_C45_1
+  type: terminal
+  code: C45.1
+  description: Mesothelioma of peritoneum
+- id: t_C45_2
+  type: terminal
+  code: C45.2
+  description: Mesothelioma of pericardium
+- id: t_C45_7
+  type: terminal
+  code: C45.7
+  description: Mesothelioma of other sites
+- id: t_C45_9
+  type: terminal
+  code: C45.9
+  description: Mesothelioma, unspecified

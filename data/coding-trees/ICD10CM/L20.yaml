@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L20
+  title: Atopic dermatitis
+  description: Guided coding for atopic dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L20
+nodes:
+- id: q_L20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Besnier's prurigo
+    code: besnier_s_prurigo
+    next: t_L20_0
+  - text: Other atopic dermatitis
+    code: other_atopic_dermatitis
+    next: q_L20_8
+  - text: unspecified
+    code: unspecified
+    next: t_L20_9
+- id: q_L20_8
+  type: question
+  question: 'Select the specific type of other atopic dermatitis:'
+  answers:
+  - text: Atopic neurodermatitis
+    code: atopic_neurodermatitis
+    next: t_L20_81
+  - text: Flexural eczema
+    code: flexural_eczema
+    next: t_L20_82
+  - text: Infantile (acute) (chronic) eczema
+    code: infantile_acute_chronic_eczema
+    next: t_L20_83
+  - text: Intrinsic (allergic) eczema
+    code: intrinsic_allergic_eczema
+    next: t_L20_84
+  - text: Other atopic dermatitis
+    code: other_atopic_dermatitis
+    next: t_L20_89
+- id: t_L20_0
+  type: terminal
+  code: L20.0
+  description: Besnier's prurigo
+- id: t_L20_81
+  type: terminal
+  code: L20.81
+  description: Atopic neurodermatitis
+- id: t_L20_82
+  type: terminal
+  code: L20.82
+  description: Flexural eczema
+- id: t_L20_83
+  type: terminal
+  code: L20.83
+  description: Infantile (acute) (chronic) eczema
+- id: t_L20_84
+  type: terminal
+  code: L20.84
+  description: Intrinsic (allergic) eczema
+- id: t_L20_89
+  type: terminal
+  code: L20.89
+  description: Other atopic dermatitis
+- id: t_L20_9
+  type: terminal
+  code: L20.9
+  description: Atopic dermatitis, unspecified

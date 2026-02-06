@@ -1,0 +1,260 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S28
+  title: Crushing injury of thorax, and traumatic amputation of part of thorax
+  description: Guided coding for crushing injury of thorax, and traumatic amputation of part of thorax
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S28
+nodes:
+- id: q_S28
+  type: question
+  question: 'Select the specific type of crushing injury of thorax, and traumatic amputation of part of thorax:'
+  answers:
+  - text: Crushed chest
+    code: crushed_chest
+    next: q_S28_0
+  - text: Traumatic amputation (partial) of part of thorax, except breast
+    code: traumatic_amputation_partial_o
+    next: q_S28_1
+  - text: Traumatic amputation of breast
+    code: traumatic_amputation_of_breast
+    next: q_S28_2
+- id: q_S28_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S28_0XXS
+- id: q_S28_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_1XXD
+  - text: sequela
+    code: sequela
+    next: t_S28_1XXS
+- id: q_S28_211
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_211A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_211D
+  - text: sequela
+    code: sequela
+    next: t_S28_211S
+- id: q_S28_212
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_212A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_212D
+  - text: sequela
+    code: sequela
+    next: t_S28_212S
+- id: q_S28_219
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_219A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_219D
+  - text: sequela
+    code: sequela
+    next: t_S28_219S
+- id: q_S28_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: q_S28_211
+  - text: left breast
+    code: left_breast
+    next: q_S28_212
+  - text: unspecified breast
+    code: unspecified_breast
+    next: q_S28_219
+- id: q_S28_221
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_221A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_221D
+  - text: sequela
+    code: sequela
+    next: t_S28_221S
+- id: q_S28_222
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_222A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_222D
+  - text: sequela
+    code: sequela
+    next: t_S28_222S
+- id: q_S28_229
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S28_229A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S28_229D
+  - text: sequela
+    code: sequela
+    next: t_S28_229S
+- id: q_S28_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right breast
+    code: right_breast
+    next: q_S28_221
+  - text: left breast
+    code: left_breast
+    next: q_S28_222
+  - text: unspecified breast
+    code: unspecified_breast
+    next: q_S28_229
+- id: q_S28_2
+  type: question
+  question: 'Select the specific type of traumatic amputation of breast:'
+  answers:
+  - text: Complete traumatic amputation of breast
+    code: complete_traumatic_amputation_
+    next: q_S28_21
+  - text: Partial traumatic amputation of breast
+    code: partial_traumatic_amputation_o
+    next: q_S28_22
+- id: t_S28_0XXA
+  type: terminal
+  code: S28.0XXA
+  description: Crushed chest, initial encounter
+- id: t_S28_0XXD
+  type: terminal
+  code: S28.0XXD
+  description: Crushed chest, subsequent encounter
+- id: t_S28_0XXS
+  type: terminal
+  code: S28.0XXS
+  description: Crushed chest, sequela
+- id: t_S28_1XXA
+  type: terminal
+  code: S28.1XXA
+  description: Traumatic amputation (partial) of part of thorax, except breast, initial encounter
+- id: t_S28_1XXD
+  type: terminal
+  code: S28.1XXD
+  description: Traumatic amputation (partial) of part of thorax, except breast, subsequent encounter
+- id: t_S28_1XXS
+  type: terminal
+  code: S28.1XXS
+  description: Traumatic amputation (partial) of part of thorax, except breast, sequela
+- id: t_S28_211A
+  type: terminal
+  code: S28.211A
+  description: Complete traumatic amputation of right breast, initial encounter
+- id: t_S28_211D
+  type: terminal
+  code: S28.211D
+  description: Complete traumatic amputation of right breast, subsequent encounter
+- id: t_S28_211S
+  type: terminal
+  code: S28.211S
+  description: Complete traumatic amputation of right breast, sequela
+- id: t_S28_212A
+  type: terminal
+  code: S28.212A
+  description: Complete traumatic amputation of left breast, initial encounter
+- id: t_S28_212D
+  type: terminal
+  code: S28.212D
+  description: Complete traumatic amputation of left breast, subsequent encounter
+- id: t_S28_212S
+  type: terminal
+  code: S28.212S
+  description: Complete traumatic amputation of left breast, sequela
+- id: t_S28_219A
+  type: terminal
+  code: S28.219A
+  description: Complete traumatic amputation of unspecified breast, initial encounter
+- id: t_S28_219D
+  type: terminal
+  code: S28.219D
+  description: Complete traumatic amputation of unspecified breast, subsequent encounter
+- id: t_S28_219S
+  type: terminal
+  code: S28.219S
+  description: Complete traumatic amputation of unspecified breast, sequela
+- id: t_S28_221A
+  type: terminal
+  code: S28.221A
+  description: Partial traumatic amputation of right breast, initial encounter
+- id: t_S28_221D
+  type: terminal
+  code: S28.221D
+  description: Partial traumatic amputation of right breast, subsequent encounter
+- id: t_S28_221S
+  type: terminal
+  code: S28.221S
+  description: Partial traumatic amputation of right breast, sequela
+- id: t_S28_222A
+  type: terminal
+  code: S28.222A
+  description: Partial traumatic amputation of left breast, initial encounter
+- id: t_S28_222D
+  type: terminal
+  code: S28.222D
+  description: Partial traumatic amputation of left breast, subsequent encounter
+- id: t_S28_222S
+  type: terminal
+  code: S28.222S
+  description: Partial traumatic amputation of left breast, sequela
+- id: t_S28_229A
+  type: terminal
+  code: S28.229A
+  description: Partial traumatic amputation of unspecified breast, initial encounter
+- id: t_S28_229D
+  type: terminal
+  code: S28.229D
+  description: Partial traumatic amputation of unspecified breast, subsequent encounter
+- id: t_S28_229S
+  type: terminal
+  code: S28.229S
+  description: Partial traumatic amputation of unspecified breast, sequela

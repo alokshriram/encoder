@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M35
+  title: Other systemic involvement of connective tissue
+  description: Guided coding for other systemic involvement of connective tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M35
+nodes:
+- id: q_M35
+  type: question
+  question: 'Select the specific type of other systemic involvement of connective tissue:'
+  answers:
+  - text: Sjogren syndrome
+    code: sjogren_syndrome
+    next: q_M35_0
+  - text: overlap syndromes
+    code: overlap_syndromes
+    next: t_M35_1
+  - text: Behcet's disease
+    code: behcet_s_disease
+    next: t_M35_2
+  - text: Polymyalgia rheumatica
+    code: polymyalgia_rheumatica
+    next: t_M35_3
+  - text: Diffuse (eosinophilic) fasciitis
+    code: diffuse_eosinophilic_fasciitis
+    next: t_M35_4
+  - text: Multifocal fibrosclerosis
+    code: multifocal_fibrosclerosis
+    next: t_M35_5
+  - text: Relapsing panniculitis [Weber-Christian]
+    code: relapsing_panniculitis_weber_c
+    next: t_M35_6
+  - text: Hypermobility syndrome
+    code: hypermobility_syndrome
+    next: t_M35_7
+  - text: specified systemic involvement of connective tissue
+    code: specified_systemic_involvement
+    next: q_M35_8
+  - text: Systemic involvement of connective tissue, unspecified
+    code: systemic_involvement_of_connec
+    next: t_M35_9
+- id: q_M35_0
+  type: question
+  question: 'Select the specific type of sjogren syndrome:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_M35_00
+  - text: with keratoconjunctivitis
+    code: with_keratoconjunctivitis
+    next: t_M35_01
+  - text: with lung involvement
+    code: with_lung_involvement
+    next: t_M35_02
+  - text: with myopathy
+    code: with_myopathy
+    next: t_M35_03
+  - text: with tubulo-interstitial nephropathy
+    code: with_tubulo_interstitial_nephr
+    next: t_M35_04
+  - text: with inflammatory arthritis
+    code: with_inflammatory_arthritis
+    next: t_M35_05
+  - text: with peripheral nervous system involvement
+    code: with_peripheral_nervous_system
+    next: t_M35_06
+  - text: with central nervous system involvement
+    code: with_central_nervous_system_in
+    next: t_M35_07
+  - text: with gastrointestinal involvement
+    code: with_gastrointestinal_involvem
+    next: t_M35_08
+  - text: with other organ involvement
+    code: with_other_organ_involvement
+    next: t_M35_09
+  - text: with glomerular disease
+    code: with_glomerular_disease
+    next: t_M35_0A
+  - text: with vasculitis
+    code: with_vasculitis
+    next: t_M35_0B
+  - text: with dental involvement
+    code: with_dental_involvement
+    next: t_M35_0C
+- id: q_M35_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Multisystem inflammatory syndrome
+    code: multisystem_inflammatory_syndr
+    next: t_M35_81
+  - text: Other specified systemic involvement of connective tissue
+    code: other_specified_systemic_invol
+    next: t_M35_89
+- id: t_M35_00
+  type: terminal
+  code: M35.00
+  description: Sjogren syndrome, unspecified
+- id: t_M35_01
+  type: terminal
+  code: M35.01
+  description: Sjogren syndrome with keratoconjunctivitis
+- id: t_M35_02
+  type: terminal
+  code: M35.02
+  description: Sjogren syndrome with lung involvement
+- id: t_M35_03
+  type: terminal
+  code: M35.03
+  description: Sjogren syndrome with myopathy
+- id: t_M35_04
+  type: terminal
+  code: M35.04
+  description: Sjogren syndrome with tubulo-interstitial nephropathy
+- id: t_M35_05
+  type: terminal
+  code: M35.05
+  description: Sjogren syndrome with inflammatory arthritis
+- id: t_M35_06
+  type: terminal
+  code: M35.06
+  description: Sjogren syndrome with peripheral nervous system involvement
+- id: t_M35_07
+  type: terminal
+  code: M35.07
+  description: Sjogren syndrome with central nervous system involvement
+- id: t_M35_08
+  type: terminal
+  code: M35.08
+  description: Sjogren syndrome with gastrointestinal involvement
+- id: t_M35_09
+  type: terminal
+  code: M35.09
+  description: Sjogren syndrome with other organ involvement
+- id: t_M35_0A
+  type: terminal
+  code: M35.0A
+  description: Sjogren syndrome with glomerular disease
+- id: t_M35_0B
+  type: terminal
+  code: M35.0B
+  description: Sjogren syndrome with vasculitis
+- id: t_M35_0C
+  type: terminal
+  code: M35.0C
+  description: Sjogren syndrome with dental involvement
+- id: t_M35_1
+  type: terminal
+  code: M35.1
+  description: Other overlap syndromes
+- id: t_M35_2
+  type: terminal
+  code: M35.2
+  description: Behcet's disease
+- id: t_M35_3
+  type: terminal
+  code: M35.3
+  description: Polymyalgia rheumatica
+- id: t_M35_4
+  type: terminal
+  code: M35.4
+  description: Diffuse (eosinophilic) fasciitis
+- id: t_M35_5
+  type: terminal
+  code: M35.5
+  description: Multifocal fibrosclerosis
+- id: t_M35_6
+  type: terminal
+  code: M35.6
+  description: Relapsing panniculitis [Weber-Christian]
+- id: t_M35_7
+  type: terminal
+  code: M35.7
+  description: Hypermobility syndrome
+- id: t_M35_81
+  type: terminal
+  code: M35.81
+  description: Multisystem inflammatory syndrome
+- id: t_M35_89
+  type: terminal
+  code: M35.89
+  description: Other specified systemic involvement of connective tissue
+- id: t_M35_9
+  type: terminal
+  code: M35.9
+  description: Systemic involvement of connective tissue, unspecified

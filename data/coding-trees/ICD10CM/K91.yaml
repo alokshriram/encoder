@@ -1,0 +1,236 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K91
+  title: Intraoperative and postprocedural complications and disorders of digestive system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of digestive system, not elsewhere
+    classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K91
+nodes:
+- id: q_K91
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of digestive system,
+    not elsewhere classified:'
+  answers:
+  - text: Vomiting following gastrointestinal surgery
+    code: vomiting_following_gastrointes
+    next: t_K91_0
+  - text: Postgastric surgery syndromes
+    code: postgastric_surgery_syndromes
+    next: t_K91_1
+  - text: Postsurgical malabsorption, not elsewhere classified
+    code: postsurgical_malabsorption_not
+    next: t_K91_2
+  - text: Postprocedural intestinal obstruction
+    code: postprocedural_intestinal_obst
+    next: q_K91_3
+  - text: Postcholecystectomy syndrome
+    code: postcholecystectomy_syndrome
+    next: t_K91_5
+  - text: hemorrhage and hematoma of a digestive system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_a_d
+    next: q_K91_6
+  - text: Accidental puncture and laceration of a digestive system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_K91_7
+  - text: Other intraoperative and postprocedural complications and disorders of digestive system
+    code: other_intraoperative_and_postp
+    next: q_K91_8
+- id: q_K91_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified as to partial versus complete
+    code: unspecified_as_to_partial_vers
+    next: t_K91_30
+  - text: partial intestinal obstruction
+    code: partial_intestinal_obstruction
+    next: t_K91_31
+  - text: complete intestinal obstruction
+    code: complete_intestinal_obstructio
+    next: t_K91_32
+- id: q_K91_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: digestive system procedure
+    code: digestive_system_procedure
+    next: t_K91_61
+  - text: other procedure
+    code: other_procedure
+    next: t_K91_62
+- id: q_K91_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: digestive system procedure
+    code: digestive_system_procedure
+    next: t_K91_71
+  - text: other procedure
+    code: other_procedure
+    next: t_K91_72
+- id: q_K91_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: digestive system procedure
+    code: digestive_system_procedure
+    next: t_K91_840
+  - text: other procedure
+    code: other_procedure
+    next: t_K91_841
+- id: q_K91_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pouchitis
+    code: pouchitis
+    next: t_K91_850
+  - text: Other complications of intestinal pouch
+    code: other_complications_of_intesti
+    next: t_K91_858
+- id: q_K91_87
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of a digestive system organ or structure following a digestive system procedure
+    code: of_a_digestive_system_organ_or
+    next: t_K91_870
+  - text: of a digestive system organ or structure following other procedure
+    code: of_a_digestive_system_organ_or_2
+    next: t_K91_871
+  - text: seroma of a digestive system organ or structure following a digestive system procedure
+    code: seroma_of_a_digestive_system_o
+    next: t_K91_872
+  - text: seroma of a digestive system organ or structure following other procedure
+    code: seroma_of_a_digestive_system_o_2
+    next: t_K91_873
+- id: q_K91_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of digestive
+    system:'
+  answers:
+  - text: complications of digestive system
+    code: complications_of_digestive_sys
+    next: t_K91_81
+  - text: Postprocedural hepatic failure
+    code: postprocedural_hepatic_failure
+    next: t_K91_82
+  - text: Postprocedural hepatorenal syndrome
+    code: postprocedural_hepatorenal_syn
+    next: t_K91_83
+  - text: Postprocedural hemorrhage of a digestive system organ or structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_K91_84
+  - text: Complications of intestinal pouch
+    code: complications_of_intestinal_po
+    next: q_K91_85
+  - text: Retained cholelithiasis following cholecystectomy
+    code: retained_cholelithiasis_follow
+    next: t_K91_86
+  - text: Postprocedural hematoma and seroma of a digestive system organ or structure following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_K91_87
+  - text: postprocedural complications and disorders of digestive system
+    code: postprocedural_complications_a
+    next: t_K91_89
+- id: t_K91_0
+  type: terminal
+  code: K91.0
+  description: Vomiting following gastrointestinal surgery
+- id: t_K91_1
+  type: terminal
+  code: K91.1
+  description: Postgastric surgery syndromes
+- id: t_K91_2
+  type: terminal
+  code: K91.2
+  description: Postsurgical malabsorption, not elsewhere classified
+- id: t_K91_30
+  type: terminal
+  code: K91.30
+  description: Postprocedural intestinal obstruction, unspecified as to partial versus complete
+- id: t_K91_31
+  type: terminal
+  code: K91.31
+  description: Postprocedural partial intestinal obstruction
+- id: t_K91_32
+  type: terminal
+  code: K91.32
+  description: Postprocedural complete intestinal obstruction
+- id: t_K91_5
+  type: terminal
+  code: K91.5
+  description: Postcholecystectomy syndrome
+- id: t_K91_61
+  type: terminal
+  code: K91.61
+  description: Intraoperative hemorrhage and hematoma of a digestive system organ or structure complicating a digestive system
+    procedure
+- id: t_K91_62
+  type: terminal
+  code: K91.62
+  description: Intraoperative hemorrhage and hematoma of a digestive system organ or structure complicating other procedure
+- id: t_K91_71
+  type: terminal
+  code: K91.71
+  description: Accidental puncture and laceration of a digestive system organ or structure during a digestive system procedure
+- id: t_K91_72
+  type: terminal
+  code: K91.72
+  description: Accidental puncture and laceration of a digestive system organ or structure during other procedure
+- id: t_K91_81
+  type: terminal
+  code: K91.81
+  description: Other intraoperative complications of digestive system
+- id: t_K91_82
+  type: terminal
+  code: K91.82
+  description: Postprocedural hepatic failure
+- id: t_K91_83
+  type: terminal
+  code: K91.83
+  description: Postprocedural hepatorenal syndrome
+- id: t_K91_840
+  type: terminal
+  code: K91.840
+  description: Postprocedural hemorrhage of a digestive system organ or structure following a digestive system procedure
+- id: t_K91_841
+  type: terminal
+  code: K91.841
+  description: Postprocedural hemorrhage of a digestive system organ or structure following other procedure
+- id: t_K91_850
+  type: terminal
+  code: K91.850
+  description: Pouchitis
+- id: t_K91_858
+  type: terminal
+  code: K91.858
+  description: Other complications of intestinal pouch
+- id: t_K91_86
+  type: terminal
+  code: K91.86
+  description: Retained cholelithiasis following cholecystectomy
+- id: t_K91_870
+  type: terminal
+  code: K91.870
+  description: Postprocedural hematoma of a digestive system organ or structure following a digestive system procedure
+- id: t_K91_871
+  type: terminal
+  code: K91.871
+  description: Postprocedural hematoma of a digestive system organ or structure following other procedure
+- id: t_K91_872
+  type: terminal
+  code: K91.872
+  description: Postprocedural seroma of a digestive system organ or structure following a digestive system procedure
+- id: t_K91_873
+  type: terminal
+  code: K91.873
+  description: Postprocedural seroma of a digestive system organ or structure following other procedure
+- id: t_K91_89
+  type: terminal
+  code: K91.89
+  description: Other postprocedural complications and disorders of digestive system

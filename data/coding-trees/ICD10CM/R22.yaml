@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R22
+  title: Localized swelling, mass and lump of skin and subcutaneous tissue
+  description: Guided coding for localized swelling, mass and lump of skin and subcutaneous tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R22
+nodes:
+- id: q_R22
+  type: question
+  question: 'Select the specific type of localized swelling, mass and lump of skin and subcutaneous tissue:'
+  answers:
+  - text: lump, head
+    code: lump_head
+    next: t_R22_0
+  - text: lump, neck
+    code: lump_neck
+    next: t_R22_1
+  - text: lump, trunk
+    code: lump_trunk
+    next: t_R22_2
+  - text: lump, upper limb
+    code: lump_upper_limb
+    next: q_R22_3
+  - text: lump, lower limb
+    code: lump_lower_limb
+    next: q_R22_4
+  - text: lump, unspecified
+    code: lump_unspecified
+    next: t_R22_9
+- id: q_R22_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified upper limb
+    code: unspecified_upper_limb
+    next: t_R22_30
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_R22_31
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_R22_32
+  - text: bilateral
+    code: bilateral
+    next: t_R22_33
+- id: q_R22_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower limb
+    code: unspecified_lower_limb
+    next: t_R22_40
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_R22_41
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_R22_42
+  - text: bilateral
+    code: bilateral
+    next: t_R22_43
+- id: t_R22_0
+  type: terminal
+  code: R22.0
+  description: Localized swelling, mass and lump, head
+- id: t_R22_1
+  type: terminal
+  code: R22.1
+  description: Localized swelling, mass and lump, neck
+- id: t_R22_2
+  type: terminal
+  code: R22.2
+  description: Localized swelling, mass and lump, trunk
+- id: t_R22_30
+  type: terminal
+  code: R22.30
+  description: Localized swelling, mass and lump, unspecified upper limb
+- id: t_R22_31
+  type: terminal
+  code: R22.31
+  description: Localized swelling, mass and lump, right upper limb
+- id: t_R22_32
+  type: terminal
+  code: R22.32
+  description: Localized swelling, mass and lump, left upper limb
+- id: t_R22_33
+  type: terminal
+  code: R22.33
+  description: Localized swelling, mass and lump, upper limb, bilateral
+- id: t_R22_40
+  type: terminal
+  code: R22.40
+  description: Localized swelling, mass and lump, unspecified lower limb
+- id: t_R22_41
+  type: terminal
+  code: R22.41
+  description: Localized swelling, mass and lump, right lower limb
+- id: t_R22_42
+  type: terminal
+  code: R22.42
+  description: Localized swelling, mass and lump, left lower limb
+- id: t_R22_43
+  type: terminal
+  code: R22.43
+  description: Localized swelling, mass and lump, lower limb, bilateral
+- id: t_R22_9
+  type: terminal
+  code: R22.9
+  description: Localized swelling, mass and lump, unspecified

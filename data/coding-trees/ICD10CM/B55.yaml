@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B55
+  title: Leishmaniasis
+  description: Guided coding for leishmaniasis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B55
+nodes:
+- id: q_B55
+  type: question
+  question: 'Select the specific type of leishmaniasis:'
+  answers:
+  - text: Visceral leishmaniasis
+    code: visceral_leishmaniasis
+    next: t_B55_0
+  - text: Cutaneous leishmaniasis
+    code: cutaneous_leishmaniasis
+    next: t_B55_1
+  - text: Mucocutaneous leishmaniasis
+    code: mucocutaneous_leishmaniasis
+    next: t_B55_2
+  - text: unspecified
+    code: unspecified
+    next: t_B55_9
+- id: t_B55_0
+  type: terminal
+  code: B55.0
+  description: Visceral leishmaniasis
+- id: t_B55_1
+  type: terminal
+  code: B55.1
+  description: Cutaneous leishmaniasis
+- id: t_B55_2
+  type: terminal
+  code: B55.2
+  description: Mucocutaneous leishmaniasis
+- id: t_B55_9
+  type: terminal
+  code: B55.9
+  description: Leishmaniasis, unspecified

@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z22
+  title: Carrier of infectious disease
+  description: Guided coding for carrier of infectious disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z22
+nodes:
+- id: q_Z22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: typhoid
+    code: typhoid
+    next: t_Z22_0
+  - text: other intestinal infectious diseases
+    code: other_intestinal_infectious_di
+    next: t_Z22_1
+  - text: diphtheria
+    code: diphtheria
+    next: t_Z22_2
+  - text: other specified bacterial diseases
+    code: other_specified_bacterial_dise
+    next: q_Z22_3
+  - text: infections with a predominantly sexual mode of transmission
+    code: infections_with_a_predominantl
+    next: t_Z22_4
+  - text: human T-lymphotropic virus type-1 [HTLV-1] infection
+    code: human_t_lymphotropic_virus_typ
+    next: t_Z22_6
+  - text: Latent tuberculosis
+    code: latent_tuberculosis
+    next: t_Z22_7
+  - text: other infectious diseases
+    code: other_infectious_diseases
+    next: t_Z22_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z22_9
+- id: q_Z22_32
+  type: question
+  question: 'Select the specific type of carrier of bacterial disease due to staphylococci:'
+  answers:
+  - text: or suspected carrier of Methicillin susceptible Staphylococcus aureus
+    code: or_suspected_carrier_of_methic
+    next: t_Z22_321
+  - text: or suspected carrier of Methicillin resistant Staphylococcus aureus
+    code: or_suspected_carrier_of_methic_2
+    next: t_Z22_322
+- id: q_Z22_33
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Group B streptococcus
+    code: group_b_streptococcus
+    next: t_Z22_330
+  - text: other streptococcus
+    code: other_streptococcus
+    next: t_Z22_338
+- id: q_Z22_34
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carbapenem-resistant Acinetobacter baumannii
+    code: carbapenem_resistant_acinetoba
+    next: t_Z22_340
+  - text: carbapenem-sensitive Acinetobacter baumannii
+    code: carbapenem_sensitive_acinetoba
+    next: t_Z22_341
+  - text: unspecified
+    code: unspecified
+    next: t_Z22_349
+- id: q_Z22_35
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: carbapenem-resistant Enterobacterales
+    code: carbapenem_resistant_enterobac
+    next: t_Z22_350
+  - text: other Enterobacterales
+    code: other_enterobacterales
+    next: t_Z22_358
+  - text: unspecified
+    code: unspecified
+    next: t_Z22_359
+- id: q_Z22_3
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: bacterial disease due to meningococci
+    code: bacterial_disease_due_to_menin
+    next: t_Z22_31
+  - text: bacterial disease due to staphylococci
+    code: bacterial_disease_due_to_staph
+    next: q_Z22_32
+  - text: bacterial disease due to streptococci
+    code: bacterial_disease_due_to_strep
+    next: q_Z22_33
+  - text: Acinetobacter baumannii
+    code: acinetobacter_baumannii
+    next: q_Z22_34
+  - text: Enterobacterales
+    code: enterobacterales
+    next: q_Z22_35
+  - text: Carrier of other specified bacterial diseases
+    code: carrier_of_other_specified_bac
+    next: t_Z22_39
+- id: t_Z22_0
+  type: terminal
+  code: Z22.0
+  description: Carrier of typhoid
+- id: t_Z22_1
+  type: terminal
+  code: Z22.1
+  description: Carrier of other intestinal infectious diseases
+- id: t_Z22_2
+  type: terminal
+  code: Z22.2
+  description: Carrier of diphtheria
+- id: t_Z22_31
+  type: terminal
+  code: Z22.31
+  description: Carrier of bacterial disease due to meningococci
+- id: t_Z22_321
+  type: terminal
+  code: Z22.321
+  description: Carrier or suspected carrier of Methicillin susceptible Staphylococcus aureus
+- id: t_Z22_322
+  type: terminal
+  code: Z22.322
+  description: Carrier or suspected carrier of Methicillin resistant Staphylococcus aureus
+- id: t_Z22_330
+  type: terminal
+  code: Z22.330
+  description: Carrier of Group B streptococcus
+- id: t_Z22_338
+  type: terminal
+  code: Z22.338
+  description: Carrier of other streptococcus
+- id: t_Z22_340
+  type: terminal
+  code: Z22.340
+  description: Carrier of carbapenem-resistant Acinetobacter baumannii
+- id: t_Z22_341
+  type: terminal
+  code: Z22.341
+  description: Carrier of carbapenem-sensitive Acinetobacter baumannii
+- id: t_Z22_349
+  type: terminal
+  code: Z22.349
+  description: Carrier of Acinetobacter baumannii, unspecified
+- id: t_Z22_350
+  type: terminal
+  code: Z22.350
+  description: Carrier of carbapenem-resistant Enterobacterales
+- id: t_Z22_358
+  type: terminal
+  code: Z22.358
+  description: Carrier of other Enterobacterales
+- id: t_Z22_359
+  type: terminal
+  code: Z22.359
+  description: Carrier of Enterobacterales, unspecified
+- id: t_Z22_39
+  type: terminal
+  code: Z22.39
+  description: Carrier of other specified bacterial diseases
+- id: t_Z22_4
+  type: terminal
+  code: Z22.4
+  description: Carrier of infections with a predominantly sexual mode of transmission
+- id: t_Z22_6
+  type: terminal
+  code: Z22.6
+  description: Carrier of human T-lymphotropic virus type-1 [HTLV-1] infection
+- id: t_Z22_7
+  type: terminal
+  code: Z22.7
+  description: Latent tuberculosis
+- id: t_Z22_8
+  type: terminal
+  code: Z22.8
+  description: Carrier of other infectious diseases
+- id: t_Z22_9
+  type: terminal
+  code: Z22.9
+  description: Carrier of infectious disease, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q32
+  title: Congenital malformations of trachea and bronchus
+  description: Guided coding for congenital malformations of trachea and bronchus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q32
+nodes:
+- id: q_Q32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: tracheomalacia
+    code: tracheomalacia
+    next: t_Q32_0
+  - text: Other congenital malformations of trachea
+    code: other_congenital_malformations
+    next: t_Q32_1
+  - text: bronchomalacia
+    code: bronchomalacia
+    next: t_Q32_2
+  - text: stenosis of bronchus
+    code: stenosis_of_bronchus
+    next: t_Q32_3
+  - text: Other congenital malformations of bronchus
+    code: other_congenital_malformations_2
+    next: t_Q32_4
+- id: t_Q32_0
+  type: terminal
+  code: Q32.0
+  description: Congenital tracheomalacia
+- id: t_Q32_1
+  type: terminal
+  code: Q32.1
+  description: Other congenital malformations of trachea
+- id: t_Q32_2
+  type: terminal
+  code: Q32.2
+  description: Congenital bronchomalacia
+- id: t_Q32_3
+  type: terminal
+  code: Q32.3
+  description: Congenital stenosis of bronchus
+- id: t_Q32_4
+  type: terminal
+  code: Q32.4
+  description: Other congenital malformations of bronchus

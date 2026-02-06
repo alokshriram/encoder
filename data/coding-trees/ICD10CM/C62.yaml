@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C62
+  title: Malignant neoplasm of testis
+  description: Guided coding for malignant neoplasm of testis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C62
+nodes:
+- id: q_C62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: undescended testis
+    code: undescended_testis
+    next: q_C62_0
+  - text: descended testis
+    code: descended_testis
+    next: q_C62_1
+  - text: unspecified whether descended or undescended
+    code: unspecified_whether_descended_
+    next: q_C62_9
+- id: q_C62_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified undescended testis
+    code: unspecified_undescended_testis
+    next: t_C62_00
+  - text: right testis
+    code: right_testis
+    next: t_C62_01
+  - text: left testis
+    code: left_testis
+    next: t_C62_02
+- id: q_C62_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified descended testis
+    code: unspecified_descended_testis
+    next: t_C62_10
+  - text: right testis
+    code: right_testis
+    next: t_C62_11
+  - text: left testis
+    code: left_testis
+    next: t_C62_12
+- id: q_C62_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified testis, unspecified whether descended or undescended
+    code: unspecified_testis_unspecified
+    next: t_C62_90
+  - text: right testis, unspecified whether descended or undescended
+    code: right_testis_unspecified_wheth
+    next: t_C62_91
+  - text: left testis, unspecified whether descended or undescended
+    code: left_testis_unspecified_whethe
+    next: t_C62_92
+- id: t_C62_00
+  type: terminal
+  code: C62.00
+  description: Malignant neoplasm of unspecified undescended testis
+- id: t_C62_01
+  type: terminal
+  code: C62.01
+  description: Malignant neoplasm of undescended right testis
+- id: t_C62_02
+  type: terminal
+  code: C62.02
+  description: Malignant neoplasm of undescended left testis
+- id: t_C62_10
+  type: terminal
+  code: C62.10
+  description: Malignant neoplasm of unspecified descended testis
+- id: t_C62_11
+  type: terminal
+  code: C62.11
+  description: Malignant neoplasm of descended right testis
+- id: t_C62_12
+  type: terminal
+  code: C62.12
+  description: Malignant neoplasm of descended left testis
+- id: t_C62_90
+  type: terminal
+  code: C62.90
+  description: Malignant neoplasm of unspecified testis, unspecified whether descended or undescended
+- id: t_C62_91
+  type: terminal
+  code: C62.91
+  description: Malignant neoplasm of right testis, unspecified whether descended or undescended
+- id: t_C62_92
+  type: terminal
+  code: C62.92
+  description: Malignant neoplasm of left testis, unspecified whether descended or undescended

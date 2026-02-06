@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q91
+  title: Trisomy 18 and Trisomy 13
+  description: Guided coding for trisomy 18 and trisomy 13
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q91
+nodes:
+- id: q_Q91
+  type: question
+  question: 'Select the specific type of trisomy 18 and trisomy 13:'
+  answers:
+  - text: 18, nonmosaicism (meiotic nondisjunction)
+    code: 18_nonmosaicism_meiotic_nondis
+    next: t_Q91_0
+  - text: 18, mosaicism (mitotic nondisjunction)
+    code: 18_mosaicism_mitotic_nondisjun
+    next: t_Q91_1
+  - text: 18, translocation
+    code: 18_translocation
+    next: t_Q91_2
+  - text: 18, unspecified
+    code: 18_unspecified
+    next: t_Q91_3
+  - text: 13, nonmosaicism (meiotic nondisjunction)
+    code: 13_nonmosaicism_meiotic_nondis
+    next: t_Q91_4
+  - text: 13, mosaicism (mitotic nondisjunction)
+    code: 13_mosaicism_mitotic_nondisjun
+    next: t_Q91_5
+  - text: 13, translocation
+    code: 13_translocation
+    next: t_Q91_6
+  - text: 13, unspecified
+    code: 13_unspecified
+    next: t_Q91_7
+- id: t_Q91_0
+  type: terminal
+  code: Q91.0
+  description: Trisomy 18, nonmosaicism (meiotic nondisjunction)
+- id: t_Q91_1
+  type: terminal
+  code: Q91.1
+  description: Trisomy 18, mosaicism (mitotic nondisjunction)
+- id: t_Q91_2
+  type: terminal
+  code: Q91.2
+  description: Trisomy 18, translocation
+- id: t_Q91_3
+  type: terminal
+  code: Q91.3
+  description: Trisomy 18, unspecified
+- id: t_Q91_4
+  type: terminal
+  code: Q91.4
+  description: Trisomy 13, nonmosaicism (meiotic nondisjunction)
+- id: t_Q91_5
+  type: terminal
+  code: Q91.5
+  description: Trisomy 13, mosaicism (mitotic nondisjunction)
+- id: t_Q91_6
+  type: terminal
+  code: Q91.6
+  description: Trisomy 13, translocation
+- id: t_Q91_7
+  type: terminal
+  code: Q91.7
+  description: Trisomy 13, unspecified

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J04
+  title: Acute laryngitis and tracheitis
+  description: Guided coding for acute laryngitis and tracheitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J04
+nodes:
+- id: q_J04
+  type: question
+  question: 'Select the specific type of acute laryngitis and tracheitis:'
+  answers:
+  - text: Acute laryngitis
+    code: acute_laryngitis
+    next: t_J04_0
+  - text: tracheitis
+    code: tracheitis
+    next: q_J04_1
+  - text: laryngotracheitis
+    code: laryngotracheitis
+    next: t_J04_2
+  - text: Supraglottitis, unspecified
+    code: supraglottitis_unspecified
+    next: q_J04_3
+- id: q_J04_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_J04_10
+  - text: with obstruction
+    code: with_obstruction
+    next: t_J04_11
+- id: q_J04_3
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without obstruction
+    code: without_obstruction
+    next: t_J04_30
+  - text: with obstruction
+    code: with_obstruction
+    next: t_J04_31
+- id: t_J04_0
+  type: terminal
+  code: J04.0
+  description: Acute laryngitis
+- id: t_J04_10
+  type: terminal
+  code: J04.10
+  description: Acute tracheitis without obstruction
+- id: t_J04_11
+  type: terminal
+  code: J04.11
+  description: Acute tracheitis with obstruction
+- id: t_J04_2
+  type: terminal
+  code: J04.2
+  description: Acute laryngotracheitis
+- id: t_J04_30
+  type: terminal
+  code: J04.30
+  description: Supraglottitis, unspecified, without obstruction
+- id: t_J04_31
+  type: terminal
+  code: J04.31
+  description: Supraglottitis, unspecified, with obstruction

@@ -1,0 +1,1177 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T80
+  title: Complications following infusion, transfusion and therapeutic injection
+  description: Guided coding for complications following infusion, transfusion and therapeutic injection
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T80
+nodes:
+- id: q_T80
+  type: question
+  question: 'Select the specific type of complications following infusion, transfusion and therapeutic injection:'
+  answers:
+  - text: Air embolism following infusion, transfusion and therapeutic injection
+    code: air_embolism_following_infusio
+    next: q_T80_0
+  - text: Vascular complications following infusion, transfusion and therapeutic injection
+    code: vascular_complications_followi
+    next: q_T80_1
+  - text: Infections following infusion, transfusion and therapeutic injection
+    code: infections_following_infusion_
+    next: q_T80_2
+  - text: ABO incompatibility reaction due to transfusion of blood or blood products
+    code: abo_incompatibility_reaction_d
+    next: q_T80_3
+  - text: Rh incompatibility reaction due to transfusion of blood or blood products
+    code: rh_incompatibility_reaction_du
+    next: q_T80_4
+  - text: Anaphylactic reaction due to serum
+    code: anaphylactic_reaction_due_to_s
+    next: q_T80_5
+  - text: Other serum reactions
+    code: other_serum_reactions
+    next: q_T80_6
+  - text: Other complications following infusion, transfusion and therapeutic injection
+    code: other_complications_following_
+    next: q_T80_8
+  - text: Unspecified complication following infusion, transfusion and therapeutic injection
+    code: unspecified_complication_follo
+    next: q_T80_9
+  - text: Non-ABO incompatibility reaction due to transfusion of blood or blood products
+    code: non_abo_incompatibility_reacti
+    next: q_T80_A
+- id: q_T80_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_0XXD
+  - text: sequela
+    code: sequela
+    next: t_T80_0XXS
+- id: q_T80_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T80_1XXS
+- id: q_T80_211
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_211A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_211D
+  - text: sequela
+    code: sequela
+    next: t_T80_211S
+- id: q_T80_212
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_212A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_212D
+  - text: sequela
+    code: sequela
+    next: t_T80_212S
+- id: q_T80_218
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_218A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_218D
+  - text: sequela
+    code: sequela
+    next: t_T80_218S
+- id: q_T80_219
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_219A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_219D
+  - text: sequela
+    code: sequela
+    next: t_T80_219S
+- id: q_T80_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bloodstream infection due to central venous catheter
+    code: bloodstream_infection_due_to_c
+    next: q_T80_211
+  - text: Local infection due to central venous catheter
+    code: local_infection_due_to_central
+    next: q_T80_212
+  - text: Other infection due to central venous catheter
+    code: other_infection_due_to_central
+    next: q_T80_218
+  - text: Unspecified infection due to central venous catheter
+    code: unspecified_infection_due_to_c
+    next: q_T80_219
+- id: q_T80_22
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_22XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_22XD
+  - text: sequela
+    code: sequela
+    next: t_T80_22XS
+- id: q_T80_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_29XD
+  - text: sequela
+    code: sequela
+    next: t_T80_29XS
+- id: q_T80_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Infection due to central venous catheter
+    code: infection_due_to_central_venou
+    next: q_T80_21
+  - text: Acute infection following transfusion, infusion, or injection of blood and blood products
+    code: acute_infection_following_tran
+    next: q_T80_22
+  - text: Infection following other infusion, transfusion and therapeutic injection
+    code: infection_following_other_infu
+    next: q_T80_29
+- id: q_T80_30
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_30XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_30XD
+  - text: sequela
+    code: sequela
+    next: t_T80_30XS
+- id: q_T80_310
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_310A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_310D
+  - text: sequela
+    code: sequela
+    next: t_T80_310S
+- id: q_T80_311
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_311A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_311D
+  - text: sequela
+    code: sequela
+    next: t_T80_311S
+- id: q_T80_319
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_319A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_319D
+  - text: sequela
+    code: sequela
+    next: t_T80_319S
+- id: q_T80_31
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: acute hemolytic transfusion reaction
+    code: acute_hemolytic_transfusion_re
+    next: q_T80_310
+  - text: delayed hemolytic transfusion reaction
+    code: delayed_hemolytic_transfusion_
+    next: q_T80_311
+  - text: unspecified
+    code: unspecified
+    next: q_T80_319
+- id: q_T80_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_39XD
+  - text: sequela
+    code: sequela
+    next: t_T80_39XS
+- id: q_T80_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T80_30
+  - text: with hemolytic transfusion reaction
+    code: with_hemolytic_transfusion_rea
+    next: q_T80_31
+  - text: Other ABO incompatibility reaction due to transfusion of blood or blood products
+    code: other_abo_incompatibility_reac
+    next: q_T80_39
+- id: q_T80_40
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_40XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_40XD
+  - text: sequela
+    code: sequela
+    next: t_T80_40XS
+- id: q_T80_410
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_410A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_410D
+  - text: sequela
+    code: sequela
+    next: t_T80_410S
+- id: q_T80_411
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_411A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_411D
+  - text: sequela
+    code: sequela
+    next: t_T80_411S
+- id: q_T80_419
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_419A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_419D
+  - text: sequela
+    code: sequela
+    next: t_T80_419S
+- id: q_T80_41
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: acute hemolytic transfusion reaction
+    code: acute_hemolytic_transfusion_re
+    next: q_T80_410
+  - text: delayed hemolytic transfusion reaction
+    code: delayed_hemolytic_transfusion_
+    next: q_T80_411
+  - text: unspecified
+    code: unspecified
+    next: q_T80_419
+- id: q_T80_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_49XD
+  - text: sequela
+    code: sequela
+    next: t_T80_49XS
+- id: q_T80_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T80_40
+  - text: with hemolytic transfusion reaction
+    code: with_hemolytic_transfusion_rea
+    next: q_T80_41
+  - text: Other Rh incompatibility reaction due to transfusion of blood or blood products
+    code: other_rh_incompatibility_react
+    next: q_T80_49
+- id: q_T80_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_51XD
+  - text: sequela
+    code: sequela
+    next: t_T80_51XS
+- id: q_T80_52
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_52XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_52XD
+  - text: sequela
+    code: sequela
+    next: t_T80_52XS
+- id: q_T80_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_59XD
+  - text: sequela
+    code: sequela
+    next: t_T80_59XS
+- id: q_T80_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: administration of blood and blood products
+    code: administration_of_blood_and_bl
+    next: q_T80_51
+  - text: vaccination
+    code: vaccination
+    next: q_T80_52
+  - text: other serum
+    code: other_serum
+    next: q_T80_59
+- id: q_T80_61
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_61XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_61XD
+  - text: sequela
+    code: sequela
+    next: t_T80_61XS
+- id: q_T80_62
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_62XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_62XD
+  - text: sequela
+    code: sequela
+    next: t_T80_62XS
+- id: q_T80_69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_69XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_69XD
+  - text: sequela
+    code: sequela
+    next: t_T80_69XS
+- id: q_T80_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: reaction due to administration of blood and blood products
+    code: reaction_due_to_administration
+    next: q_T80_61
+  - text: reaction due to vaccination
+    code: reaction_due_to_vaccination
+    next: q_T80_62
+  - text: reaction due to other serum
+    code: reaction_due_to_other_serum
+    next: q_T80_69
+- id: q_T80_810
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_810A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_810D
+  - text: sequela
+    code: sequela
+    next: t_T80_810S
+- id: q_T80_818
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_818A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_818D
+  - text: sequela
+    code: sequela
+    next: t_T80_818S
+- id: q_T80_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: antineoplastic chemotherapy
+    code: antineoplastic_chemotherapy
+    next: q_T80_810
+  - text: other vesicant agent
+    code: other_vesicant_agent
+    next: q_T80_818
+- id: q_T80_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_82XD
+  - text: sequela
+    code: sequela
+    next: t_T80_82XS
+- id: q_T80_89
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_89XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_89XD
+  - text: sequela
+    code: sequela
+    next: t_T80_89XS
+- id: q_T80_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Extravasation of vesicant agent
+    code: extravasation_of_vesicant_agen
+    next: q_T80_81
+  - text: Complication of immune effector cellular therapy
+    code: complication_of_immune_effecto
+    next: q_T80_82
+  - text: Other complications following infusion, transfusion and therapeutic injection
+    code: other_complications_following_
+    next: q_T80_89
+- id: q_T80_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_90XD
+  - text: sequela
+    code: sequela
+    next: t_T80_90XS
+- id: q_T80_910
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_910A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_910D
+  - text: sequela
+    code: sequela
+    next: t_T80_910S
+- id: q_T80_911
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_911A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_911D
+  - text: sequela
+    code: sequela
+    next: t_T80_911S
+- id: q_T80_919
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_919A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_919D
+  - text: sequela
+    code: sequela
+    next: t_T80_919S
+- id: q_T80_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute hemolytic transfusion reaction, unspecified incompatibility
+    code: acute_hemolytic_transfusion_re
+    next: q_T80_910
+  - text: Delayed hemolytic transfusion reaction, unspecified incompatibility
+    code: delayed_hemolytic_transfusion_
+    next: q_T80_911
+  - text: unspecified as acute or delayed
+    code: unspecified_as_acute_or_delaye
+    next: q_T80_919
+- id: q_T80_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_92XD
+  - text: sequela
+    code: sequela
+    next: t_T80_92XS
+- id: q_T80_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: infusion and therapeutic injection
+    code: infusion_and_therapeutic_injec
+    next: q_T80_90
+  - text: Hemolytic transfusion reaction, unspecified incompatibility
+    code: hemolytic_transfusion_reaction
+    next: q_T80_91
+  - text: transfusion reaction
+    code: transfusion_reaction
+    next: q_T80_92
+- id: q_T80_A0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_A0XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_A0XD
+  - text: sequela
+    code: sequela
+    next: t_T80_A0XS
+- id: q_T80_A10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_A10A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_A10D
+  - text: sequela
+    code: sequela
+    next: t_T80_A10S
+- id: q_T80_A11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_A11A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_A11D
+  - text: sequela
+    code: sequela
+    next: t_T80_A11S
+- id: q_T80_A19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_A19A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_A19D
+  - text: sequela
+    code: sequela
+    next: t_T80_A19S
+- id: q_T80_A1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: acute hemolytic transfusion reaction
+    code: acute_hemolytic_transfusion_re
+    next: q_T80_A10
+  - text: delayed hemolytic transfusion reaction
+    code: delayed_hemolytic_transfusion_
+    next: q_T80_A11
+  - text: unspecified
+    code: unspecified
+    next: q_T80_A19
+- id: q_T80_A9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T80_A9XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T80_A9XD
+  - text: sequela
+    code: sequela
+    next: t_T80_A9XS
+- id: q_T80_A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: q_T80_A0
+  - text: with hemolytic transfusion reaction
+    code: with_hemolytic_transfusion_rea
+    next: q_T80_A1
+  - text: Other non-ABO incompatibility reaction due to transfusion of blood or blood products
+    code: other_non_abo_incompatibility_
+    next: q_T80_A9
+- id: t_T80_0XXA
+  type: terminal
+  code: T80.0XXA
+  description: Air embolism following infusion, transfusion and therapeutic injection, initial encounter
+- id: t_T80_0XXD
+  type: terminal
+  code: T80.0XXD
+  description: Air embolism following infusion, transfusion and therapeutic injection, subsequent encounter
+- id: t_T80_0XXS
+  type: terminal
+  code: T80.0XXS
+  description: Air embolism following infusion, transfusion and therapeutic injection, sequela
+- id: t_T80_1XXA
+  type: terminal
+  code: T80.1XXA
+  description: Vascular complications following infusion, transfusion and therapeutic injection, initial encounter
+- id: t_T80_1XXD
+  type: terminal
+  code: T80.1XXD
+  description: Vascular complications following infusion, transfusion and therapeutic injection, subsequent encounter
+- id: t_T80_1XXS
+  type: terminal
+  code: T80.1XXS
+  description: Vascular complications following infusion, transfusion and therapeutic injection, sequela
+- id: t_T80_211A
+  type: terminal
+  code: T80.211A
+  description: Bloodstream infection due to central venous catheter, initial encounter
+- id: t_T80_211D
+  type: terminal
+  code: T80.211D
+  description: Bloodstream infection due to central venous catheter, subsequent encounter
+- id: t_T80_211S
+  type: terminal
+  code: T80.211S
+  description: Bloodstream infection due to central venous catheter, sequela
+- id: t_T80_212A
+  type: terminal
+  code: T80.212A
+  description: Local infection due to central venous catheter, initial encounter
+- id: t_T80_212D
+  type: terminal
+  code: T80.212D
+  description: Local infection due to central venous catheter, subsequent encounter
+- id: t_T80_212S
+  type: terminal
+  code: T80.212S
+  description: Local infection due to central venous catheter, sequela
+- id: t_T80_218A
+  type: terminal
+  code: T80.218A
+  description: Other infection due to central venous catheter, initial encounter
+- id: t_T80_218D
+  type: terminal
+  code: T80.218D
+  description: Other infection due to central venous catheter, subsequent encounter
+- id: t_T80_218S
+  type: terminal
+  code: T80.218S
+  description: Other infection due to central venous catheter, sequela
+- id: t_T80_219A
+  type: terminal
+  code: T80.219A
+  description: Unspecified infection due to central venous catheter, initial encounter
+- id: t_T80_219D
+  type: terminal
+  code: T80.219D
+  description: Unspecified infection due to central venous catheter, subsequent encounter
+- id: t_T80_219S
+  type: terminal
+  code: T80.219S
+  description: Unspecified infection due to central venous catheter, sequela
+- id: t_T80_22XA
+  type: terminal
+  code: T80.22XA
+  description: Acute infection following transfusion, infusion, or injection of blood and blood products, initial encounter
+- id: t_T80_22XD
+  type: terminal
+  code: T80.22XD
+  description: Acute infection following transfusion, infusion, or injection of blood and blood products, subsequent encounter
+- id: t_T80_22XS
+  type: terminal
+  code: T80.22XS
+  description: Acute infection following transfusion, infusion, or injection of blood and blood products, sequela
+- id: t_T80_29XA
+  type: terminal
+  code: T80.29XA
+  description: Infection following other infusion, transfusion and therapeutic injection, initial encounter
+- id: t_T80_29XD
+  type: terminal
+  code: T80.29XD
+  description: Infection following other infusion, transfusion and therapeutic injection, subsequent encounter
+- id: t_T80_29XS
+  type: terminal
+  code: T80.29XS
+  description: Infection following other infusion, transfusion and therapeutic injection, sequela
+- id: t_T80_30XA
+  type: terminal
+  code: T80.30XA
+  description: ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, initial encounter
+- id: t_T80_30XD
+  type: terminal
+  code: T80.30XD
+  description: ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, subsequent encounter
+- id: t_T80_30XS
+  type: terminal
+  code: T80.30XS
+  description: ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, sequela
+- id: t_T80_310A
+  type: terminal
+  code: T80.310A
+  description: ABO incompatibility with acute hemolytic transfusion reaction, initial encounter
+- id: t_T80_310D
+  type: terminal
+  code: T80.310D
+  description: ABO incompatibility with acute hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_310S
+  type: terminal
+  code: T80.310S
+  description: ABO incompatibility with acute hemolytic transfusion reaction, sequela
+- id: t_T80_311A
+  type: terminal
+  code: T80.311A
+  description: ABO incompatibility with delayed hemolytic transfusion reaction, initial encounter
+- id: t_T80_311D
+  type: terminal
+  code: T80.311D
+  description: ABO incompatibility with delayed hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_311S
+  type: terminal
+  code: T80.311S
+  description: ABO incompatibility with delayed hemolytic transfusion reaction, sequela
+- id: t_T80_319A
+  type: terminal
+  code: T80.319A
+  description: ABO incompatibility with hemolytic transfusion reaction, unspecified, initial encounter
+- id: t_T80_319D
+  type: terminal
+  code: T80.319D
+  description: ABO incompatibility with hemolytic transfusion reaction, unspecified, subsequent encounter
+- id: t_T80_319S
+  type: terminal
+  code: T80.319S
+  description: ABO incompatibility with hemolytic transfusion reaction, unspecified, sequela
+- id: t_T80_39XA
+  type: terminal
+  code: T80.39XA
+  description: Other ABO incompatibility reaction due to transfusion of blood or blood products, initial encounter
+- id: t_T80_39XD
+  type: terminal
+  code: T80.39XD
+  description: Other ABO incompatibility reaction due to transfusion of blood or blood products, subsequent encounter
+- id: t_T80_39XS
+  type: terminal
+  code: T80.39XS
+  description: Other ABO incompatibility reaction due to transfusion of blood or blood products, sequela
+- id: t_T80_40XA
+  type: terminal
+  code: T80.40XA
+  description: Rh incompatibility reaction due to transfusion of blood or blood products, unspecified, initial encounter
+- id: t_T80_40XD
+  type: terminal
+  code: T80.40XD
+  description: Rh incompatibility reaction due to transfusion of blood or blood products, unspecified, subsequent encounter
+- id: t_T80_40XS
+  type: terminal
+  code: T80.40XS
+  description: Rh incompatibility reaction due to transfusion of blood or blood products, unspecified, sequela
+- id: t_T80_410A
+  type: terminal
+  code: T80.410A
+  description: Rh incompatibility with acute hemolytic transfusion reaction, initial encounter
+- id: t_T80_410D
+  type: terminal
+  code: T80.410D
+  description: Rh incompatibility with acute hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_410S
+  type: terminal
+  code: T80.410S
+  description: Rh incompatibility with acute hemolytic transfusion reaction, sequela
+- id: t_T80_411A
+  type: terminal
+  code: T80.411A
+  description: Rh incompatibility with delayed hemolytic transfusion reaction, initial encounter
+- id: t_T80_411D
+  type: terminal
+  code: T80.411D
+  description: Rh incompatibility with delayed hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_411S
+  type: terminal
+  code: T80.411S
+  description: Rh incompatibility with delayed hemolytic transfusion reaction, sequela
+- id: t_T80_419A
+  type: terminal
+  code: T80.419A
+  description: Rh incompatibility with hemolytic transfusion reaction, unspecified, initial encounter
+- id: t_T80_419D
+  type: terminal
+  code: T80.419D
+  description: Rh incompatibility with hemolytic transfusion reaction, unspecified, subsequent encounter
+- id: t_T80_419S
+  type: terminal
+  code: T80.419S
+  description: Rh incompatibility with hemolytic transfusion reaction, unspecified, sequela
+- id: t_T80_49XA
+  type: terminal
+  code: T80.49XA
+  description: Other Rh incompatibility reaction due to transfusion of blood or blood products, initial encounter
+- id: t_T80_49XD
+  type: terminal
+  code: T80.49XD
+  description: Other Rh incompatibility reaction due to transfusion of blood or blood products, subsequent encounter
+- id: t_T80_49XS
+  type: terminal
+  code: T80.49XS
+  description: Other Rh incompatibility reaction due to transfusion of blood or blood products, sequela
+- id: t_T80_51XA
+  type: terminal
+  code: T80.51XA
+  description: Anaphylactic reaction due to administration of blood and blood products, initial encounter
+- id: t_T80_51XD
+  type: terminal
+  code: T80.51XD
+  description: Anaphylactic reaction due to administration of blood and blood products, subsequent encounter
+- id: t_T80_51XS
+  type: terminal
+  code: T80.51XS
+  description: Anaphylactic reaction due to administration of blood and blood products, sequela
+- id: t_T80_52XA
+  type: terminal
+  code: T80.52XA
+  description: Anaphylactic reaction due to vaccination, initial encounter
+- id: t_T80_52XD
+  type: terminal
+  code: T80.52XD
+  description: Anaphylactic reaction due to vaccination, subsequent encounter
+- id: t_T80_52XS
+  type: terminal
+  code: T80.52XS
+  description: Anaphylactic reaction due to vaccination, sequela
+- id: t_T80_59XA
+  type: terminal
+  code: T80.59XA
+  description: Anaphylactic reaction due to other serum, initial encounter
+- id: t_T80_59XD
+  type: terminal
+  code: T80.59XD
+  description: Anaphylactic reaction due to other serum, subsequent encounter
+- id: t_T80_59XS
+  type: terminal
+  code: T80.59XS
+  description: Anaphylactic reaction due to other serum, sequela
+- id: t_T80_61XA
+  type: terminal
+  code: T80.61XA
+  description: Other serum reaction due to administration of blood and blood products, initial encounter
+- id: t_T80_61XD
+  type: terminal
+  code: T80.61XD
+  description: Other serum reaction due to administration of blood and blood products, subsequent encounter
+- id: t_T80_61XS
+  type: terminal
+  code: T80.61XS
+  description: Other serum reaction due to administration of blood and blood products, sequela
+- id: t_T80_62XA
+  type: terminal
+  code: T80.62XA
+  description: Other serum reaction due to vaccination, initial encounter
+- id: t_T80_62XD
+  type: terminal
+  code: T80.62XD
+  description: Other serum reaction due to vaccination, subsequent encounter
+- id: t_T80_62XS
+  type: terminal
+  code: T80.62XS
+  description: Other serum reaction due to vaccination, sequela
+- id: t_T80_69XA
+  type: terminal
+  code: T80.69XA
+  description: Other serum reaction due to other serum, initial encounter
+- id: t_T80_69XD
+  type: terminal
+  code: T80.69XD
+  description: Other serum reaction due to other serum, subsequent encounter
+- id: t_T80_69XS
+  type: terminal
+  code: T80.69XS
+  description: Other serum reaction due to other serum, sequela
+- id: t_T80_810A
+  type: terminal
+  code: T80.810A
+  description: Extravasation of vesicant antineoplastic chemotherapy, initial encounter
+- id: t_T80_810D
+  type: terminal
+  code: T80.810D
+  description: Extravasation of vesicant antineoplastic chemotherapy, subsequent encounter
+- id: t_T80_810S
+  type: terminal
+  code: T80.810S
+  description: Extravasation of vesicant antineoplastic chemotherapy, sequela
+- id: t_T80_818A
+  type: terminal
+  code: T80.818A
+  description: Extravasation of other vesicant agent, initial encounter
+- id: t_T80_818D
+  type: terminal
+  code: T80.818D
+  description: Extravasation of other vesicant agent, subsequent encounter
+- id: t_T80_818S
+  type: terminal
+  code: T80.818S
+  description: Extravasation of other vesicant agent, sequela
+- id: t_T80_82XA
+  type: terminal
+  code: T80.82XA
+  description: Complication of immune effector cellular therapy, initial encounter
+- id: t_T80_82XD
+  type: terminal
+  code: T80.82XD
+  description: Complication of immune effector cellular therapy, subsequent encounter
+- id: t_T80_82XS
+  type: terminal
+  code: T80.82XS
+  description: Complication of immune effector cellular therapy, sequela
+- id: t_T80_89XA
+  type: terminal
+  code: T80.89XA
+  description: Other complications following infusion, transfusion and therapeutic injection, initial encounter
+- id: t_T80_89XD
+  type: terminal
+  code: T80.89XD
+  description: Other complications following infusion, transfusion and therapeutic injection, subsequent encounter
+- id: t_T80_89XS
+  type: terminal
+  code: T80.89XS
+  description: Other complications following infusion, transfusion and therapeutic injection, sequela
+- id: t_T80_90XA
+  type: terminal
+  code: T80.90XA
+  description: Unspecified complication following infusion and therapeutic injection, initial encounter
+- id: t_T80_90XD
+  type: terminal
+  code: T80.90XD
+  description: Unspecified complication following infusion and therapeutic injection, subsequent encounter
+- id: t_T80_90XS
+  type: terminal
+  code: T80.90XS
+  description: Unspecified complication following infusion and therapeutic injection, sequela
+- id: t_T80_910A
+  type: terminal
+  code: T80.910A
+  description: Acute hemolytic transfusion reaction, unspecified incompatibility, initial encounter
+- id: t_T80_910D
+  type: terminal
+  code: T80.910D
+  description: Acute hemolytic transfusion reaction, unspecified incompatibility, subsequent encounter
+- id: t_T80_910S
+  type: terminal
+  code: T80.910S
+  description: Acute hemolytic transfusion reaction, unspecified incompatibility, sequela
+- id: t_T80_911A
+  type: terminal
+  code: T80.911A
+  description: Delayed hemolytic transfusion reaction, unspecified incompatibility, initial encounter
+- id: t_T80_911D
+  type: terminal
+  code: T80.911D
+  description: Delayed hemolytic transfusion reaction, unspecified incompatibility, subsequent encounter
+- id: t_T80_911S
+  type: terminal
+  code: T80.911S
+  description: Delayed hemolytic transfusion reaction, unspecified incompatibility, sequela
+- id: t_T80_919A
+  type: terminal
+  code: T80.919A
+  description: Hemolytic transfusion reaction, unspecified incompatibility, unspecified as acute or delayed, initial encounter
+- id: t_T80_919D
+  type: terminal
+  code: T80.919D
+  description: Hemolytic transfusion reaction, unspecified incompatibility, unspecified as acute or delayed, subsequent encounter
+- id: t_T80_919S
+  type: terminal
+  code: T80.919S
+  description: Hemolytic transfusion reaction, unspecified incompatibility, unspecified as acute or delayed, sequela
+- id: t_T80_92XA
+  type: terminal
+  code: T80.92XA
+  description: Unspecified transfusion reaction, initial encounter
+- id: t_T80_92XD
+  type: terminal
+  code: T80.92XD
+  description: Unspecified transfusion reaction, subsequent encounter
+- id: t_T80_92XS
+  type: terminal
+  code: T80.92XS
+  description: Unspecified transfusion reaction, sequela
+- id: t_T80_A0XA
+  type: terminal
+  code: T80.A0XA
+  description: Non-ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, initial encounter
+- id: t_T80_A0XD
+  type: terminal
+  code: T80.A0XD
+  description: Non-ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, subsequent encounter
+- id: t_T80_A0XS
+  type: terminal
+  code: T80.A0XS
+  description: Non-ABO incompatibility reaction due to transfusion of blood or blood products, unspecified, sequela
+- id: t_T80_A10A
+  type: terminal
+  code: T80.A10A
+  description: Non-ABO incompatibility with acute hemolytic transfusion reaction, initial encounter
+- id: t_T80_A10D
+  type: terminal
+  code: T80.A10D
+  description: Non-ABO incompatibility with acute hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_A10S
+  type: terminal
+  code: T80.A10S
+  description: Non-ABO incompatibility with acute hemolytic transfusion reaction, sequela
+- id: t_T80_A11A
+  type: terminal
+  code: T80.A11A
+  description: Non-ABO incompatibility with delayed hemolytic transfusion reaction, initial encounter
+- id: t_T80_A11D
+  type: terminal
+  code: T80.A11D
+  description: Non-ABO incompatibility with delayed hemolytic transfusion reaction, subsequent encounter
+- id: t_T80_A11S
+  type: terminal
+  code: T80.A11S
+  description: Non-ABO incompatibility with delayed hemolytic transfusion reaction, sequela
+- id: t_T80_A19A
+  type: terminal
+  code: T80.A19A
+  description: Non-ABO incompatibility with hemolytic transfusion reaction, unspecified, initial encounter
+- id: t_T80_A19D
+  type: terminal
+  code: T80.A19D
+  description: Non-ABO incompatibility with hemolytic transfusion reaction, unspecified, subsequent encounter
+- id: t_T80_A19S
+  type: terminal
+  code: T80.A19S
+  description: Non-ABO incompatibility with hemolytic transfusion reaction, unspecified, sequela
+- id: t_T80_A9XA
+  type: terminal
+  code: T80.A9XA
+  description: Other non-ABO incompatibility reaction due to transfusion of blood or blood products, initial encounter
+- id: t_T80_A9XD
+  type: terminal
+  code: T80.A9XD
+  description: Other non-ABO incompatibility reaction due to transfusion of blood or blood products, subsequent encounter
+- id: t_T80_A9XS
+  type: terminal
+  code: T80.A9XS
+  description: Other non-ABO incompatibility reaction due to transfusion of blood or blood products, sequela

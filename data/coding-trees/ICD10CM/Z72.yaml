@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z72
+  title: Problems related to lifestyle
+  description: Guided coding for problems related to lifestyle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z72
+nodes:
+- id: q_Z72
+  type: question
+  question: 'Select the specific type of problems related to lifestyle:'
+  answers:
+  - text: Tobacco use
+    code: tobacco_use
+    next: t_Z72_0
+  - text: Lack of physical exercise
+    code: lack_of_physical_exercise
+    next: t_Z72_3
+  - text: Inappropriate diet and eating habits
+    code: inappropriate_diet_and_eating_
+    next: t_Z72_4
+  - text: High risk sexual behavior
+    code: high_risk_sexual_behavior
+    next: q_Z72_5
+  - text: Gambling and betting
+    code: gambling_and_betting
+    next: t_Z72_6
+  - text: Other problems related to lifestyle
+    code: other_problems_related_to_life
+    next: q_Z72_8
+  - text: Problem related to lifestyle, unspecified
+    code: problem_related_to_lifestyle_u
+    next: t_Z72_9
+- id: q_Z72_5
+  type: question
+  question: 'Select the specific type of high risk sexual behavior:'
+  answers:
+  - text: heterosexual behavior
+    code: heterosexual_behavior
+    next: t_Z72_51
+  - text: homosexual behavior
+    code: homosexual_behavior
+    next: t_Z72_52
+  - text: bisexual behavior
+    code: bisexual_behavior
+    next: t_Z72_53
+- id: q_Z72_81
+  type: question
+  question: 'Select the specific type of antisocial behavior:'
+  answers:
+  - text: Child and adolescent antisocial behavior
+    code: child_and_adolescent_antisocia
+    next: t_Z72_810
+  - text: Adult antisocial behavior
+    code: adult_antisocial_behavior
+    next: t_Z72_811
+- id: q_Z72_82
+  type: question
+  question: 'Select the specific type of problems related to sleep:'
+  answers:
+  - text: Sleep deprivation
+    code: sleep_deprivation
+    next: t_Z72_820
+  - text: Inadequate sleep hygiene
+    code: inadequate_sleep_hygiene
+    next: t_Z72_821
+  - text: Risk of suffocation (smothering) under another while sleeping
+    code: risk_of_suffocation_smothering
+    next: t_Z72_823
+- id: q_Z72_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Antisocial behavior
+    code: antisocial_behavior
+    next: q_Z72_81
+  - text: Problems related to sleep
+    code: problems_related_to_sleep
+    next: q_Z72_82
+  - text: Other problems related to lifestyle
+    code: other_problems_related_to_life
+    next: t_Z72_89
+- id: t_Z72_0
+  type: terminal
+  code: Z72.0
+  description: Tobacco use
+- id: t_Z72_3
+  type: terminal
+  code: Z72.3
+  description: Lack of physical exercise
+- id: t_Z72_4
+  type: terminal
+  code: Z72.4
+  description: Inappropriate diet and eating habits
+- id: t_Z72_51
+  type: terminal
+  code: Z72.51
+  description: High risk heterosexual behavior
+- id: t_Z72_52
+  type: terminal
+  code: Z72.52
+  description: High risk homosexual behavior
+- id: t_Z72_53
+  type: terminal
+  code: Z72.53
+  description: High risk bisexual behavior
+- id: t_Z72_6
+  type: terminal
+  code: Z72.6
+  description: Gambling and betting
+- id: t_Z72_810
+  type: terminal
+  code: Z72.810
+  description: Child and adolescent antisocial behavior
+- id: t_Z72_811
+  type: terminal
+  code: Z72.811
+  description: Adult antisocial behavior
+- id: t_Z72_820
+  type: terminal
+  code: Z72.820
+  description: Sleep deprivation
+- id: t_Z72_821
+  type: terminal
+  code: Z72.821
+  description: Inadequate sleep hygiene
+- id: t_Z72_823
+  type: terminal
+  code: Z72.823
+  description: Risk of suffocation (smothering) under another while sleeping
+- id: t_Z72_89
+  type: terminal
+  code: Z72.89
+  description: Other problems related to lifestyle
+- id: t_Z72_9
+  type: terminal
+  code: Z72.9
+  description: Problem related to lifestyle, unspecified

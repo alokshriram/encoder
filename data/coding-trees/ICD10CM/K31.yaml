@@ -1,0 +1,225 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K31
+  title: Other diseases of stomach and duodenum
+  description: Guided coding for other diseases of stomach and duodenum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K31
+nodes:
+- id: q_K31
+  type: question
+  question: 'Select the specific type of other diseases of stomach and duodenum:'
+  answers:
+  - text: Acute dilatation of stomach
+    code: acute_dilatation_of_stomach
+    next: t_K31_0
+  - text: Adult hypertrophic pyloric stenosis
+    code: adult_hypertrophic_pyloric_ste
+    next: t_K31_1
+  - text: Hourglass stricture and stenosis of stomach
+    code: hourglass_stricture_and_stenos
+    next: t_K31_2
+  - text: Pylorospasm, not elsewhere classified
+    code: pylorospasm_not_elsewhere_clas
+    next: t_K31_3
+  - text: Gastric diverticulum
+    code: gastric_diverticulum
+    next: t_K31_4
+  - text: Obstruction of duodenum
+    code: obstruction_of_duodenum
+    next: t_K31_5
+  - text: Fistula of stomach and duodenum
+    code: fistula_of_stomach_and_duodenu
+    next: t_K31_6
+  - text: Polyp of stomach and duodenum
+    code: polyp_of_stomach_and_duodenum
+    next: t_K31_7
+  - text: specified diseases of stomach and duodenum
+    code: specified_diseases_of_stomach_
+    next: q_K31_8
+  - text: Disease of stomach and duodenum, unspecified
+    code: disease_of_stomach_and_duodenu
+    next: t_K31_9
+  - text: Gastric intestinal metaplasia
+    code: gastric_intestinal_metaplasia
+    next: q_K31_A
+- id: q_K31_81
+  type: question
+  question: 'Select the specific type of angiodysplasia of stomach and duodenum:'
+  answers:
+  - text: with bleeding
+    code: with_bleeding
+    next: t_K31_811
+  - text: without bleeding
+    code: without_bleeding
+    next: t_K31_819
+- id: q_K31_8
+  type: question
+  question: 'Select the specific type of other specified diseases of stomach and duodenum:'
+  answers:
+  - text: Angiodysplasia of stomach and duodenum
+    code: angiodysplasia_of_stomach_and_
+    next: q_K31_81
+  - text: Dieulafoy lesion (hemorrhagic) of stomach and duodenum
+    code: dieulafoy_lesion_hemorrhagic_o
+    next: t_K31_82
+  - text: Achlorhydria
+    code: achlorhydria
+    next: t_K31_83
+  - text: Gastroparesis
+    code: gastroparesis
+    next: t_K31_84
+  - text: diseases of stomach and duodenum
+    code: diseases_of_stomach_and_duoden
+    next: t_K31_89
+- id: q_K31_A1
+  type: question
+  question: 'Select the specific type of gastric intestinal metaplasia without dysplasia:'
+  answers:
+  - text: involving the antrum
+    code: involving_the_antrum
+    next: t_K31_A11
+  - text: involving the body (corpus)
+    code: involving_the_body_corpus
+    next: t_K31_A12
+  - text: involving the fundus
+    code: involving_the_fundus
+    next: t_K31_A13
+  - text: involving the cardia
+    code: involving_the_cardia
+    next: t_K31_A14
+  - text: involving multiple sites
+    code: involving_multiple_sites
+    next: t_K31_A15
+  - text: unspecified site
+    code: unspecified_site
+    next: t_K31_A19
+- id: q_K31_A2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: low grade dysplasia
+    code: low_grade_dysplasia
+    next: t_K31_A21
+  - text: high grade dysplasia
+    code: high_grade_dysplasia
+    next: t_K31_A22
+  - text: unspecified
+    code: unspecified
+    next: t_K31_A29
+- id: q_K31_A
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K31_A0
+  - text: without dysplasia
+    code: without_dysplasia
+    next: q_K31_A1
+  - text: with dysplasia
+    code: with_dysplasia
+    next: q_K31_A2
+- id: t_K31_0
+  type: terminal
+  code: K31.0
+  description: Acute dilatation of stomach
+- id: t_K31_1
+  type: terminal
+  code: K31.1
+  description: Adult hypertrophic pyloric stenosis
+- id: t_K31_2
+  type: terminal
+  code: K31.2
+  description: Hourglass stricture and stenosis of stomach
+- id: t_K31_3
+  type: terminal
+  code: K31.3
+  description: Pylorospasm, not elsewhere classified
+- id: t_K31_4
+  type: terminal
+  code: K31.4
+  description: Gastric diverticulum
+- id: t_K31_5
+  type: terminal
+  code: K31.5
+  description: Obstruction of duodenum
+- id: t_K31_6
+  type: terminal
+  code: K31.6
+  description: Fistula of stomach and duodenum
+- id: t_K31_7
+  type: terminal
+  code: K31.7
+  description: Polyp of stomach and duodenum
+- id: t_K31_811
+  type: terminal
+  code: K31.811
+  description: Angiodysplasia of stomach and duodenum with bleeding
+- id: t_K31_819
+  type: terminal
+  code: K31.819
+  description: Angiodysplasia of stomach and duodenum without bleeding
+- id: t_K31_82
+  type: terminal
+  code: K31.82
+  description: Dieulafoy lesion (hemorrhagic) of stomach and duodenum
+- id: t_K31_83
+  type: terminal
+  code: K31.83
+  description: Achlorhydria
+- id: t_K31_84
+  type: terminal
+  code: K31.84
+  description: Gastroparesis
+- id: t_K31_89
+  type: terminal
+  code: K31.89
+  description: Other diseases of stomach and duodenum
+- id: t_K31_9
+  type: terminal
+  code: K31.9
+  description: Disease of stomach and duodenum, unspecified
+- id: t_K31_A0
+  type: terminal
+  code: K31.A0
+  description: Gastric intestinal metaplasia, unspecified
+- id: t_K31_A11
+  type: terminal
+  code: K31.A11
+  description: Gastric intestinal metaplasia without dysplasia, involving the antrum
+- id: t_K31_A12
+  type: terminal
+  code: K31.A12
+  description: Gastric intestinal metaplasia without dysplasia, involving the body (corpus)
+- id: t_K31_A13
+  type: terminal
+  code: K31.A13
+  description: Gastric intestinal metaplasia without dysplasia, involving the fundus
+- id: t_K31_A14
+  type: terminal
+  code: K31.A14
+  description: Gastric intestinal metaplasia without dysplasia, involving the cardia
+- id: t_K31_A15
+  type: terminal
+  code: K31.A15
+  description: Gastric intestinal metaplasia without dysplasia, involving multiple sites
+- id: t_K31_A19
+  type: terminal
+  code: K31.A19
+  description: Gastric intestinal metaplasia without dysplasia, unspecified site
+- id: t_K31_A21
+  type: terminal
+  code: K31.A21
+  description: Gastric intestinal metaplasia with low grade dysplasia
+- id: t_K31_A22
+  type: terminal
+  code: K31.A22
+  description: Gastric intestinal metaplasia with high grade dysplasia
+- id: t_K31_A29
+  type: terminal
+  code: K31.A29
+  description: Gastric intestinal metaplasia with dysplasia, unspecified

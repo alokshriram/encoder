@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G21
+  title: Secondary parkinsonism
+  description: Guided coding for secondary parkinsonism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G21
+nodes:
+- id: q_G21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Malignant neuroleptic syndrome
+    code: malignant_neuroleptic_syndrome
+    next: t_G21_0
+  - text: Other drug-induced secondary parkinsonism
+    code: other_drug_induced_secondary_p
+    next: q_G21_1
+  - text: due to other external agents
+    code: due_to_other_external_agents
+    next: t_G21_2
+  - text: Postencephalitic parkinsonism
+    code: postencephalitic_parkinsonism
+    next: t_G21_3
+  - text: Vascular parkinsonism
+    code: vascular_parkinsonism
+    next: t_G21_4
+  - text: Other secondary parkinsonism
+    code: other_secondary_parkinsonism
+    next: t_G21_8
+  - text: unspecified
+    code: unspecified
+    next: t_G21_9
+- id: q_G21_1
+  type: question
+  question: 'Select the specific type of other drug-induced secondary parkinsonism:'
+  answers:
+  - text: Neuroleptic induced parkinsonism
+    code: neuroleptic_induced_parkinsoni
+    next: t_G21_11
+  - text: drug induced secondary parkinsonism
+    code: drug_induced_secondary_parkins
+    next: t_G21_19
+- id: t_G21_0
+  type: terminal
+  code: G21.0
+  description: Malignant neuroleptic syndrome
+- id: t_G21_11
+  type: terminal
+  code: G21.11
+  description: Neuroleptic induced parkinsonism
+- id: t_G21_19
+  type: terminal
+  code: G21.19
+  description: Other drug induced secondary parkinsonism
+- id: t_G21_2
+  type: terminal
+  code: G21.2
+  description: Secondary parkinsonism due to other external agents
+- id: t_G21_3
+  type: terminal
+  code: G21.3
+  description: Postencephalitic parkinsonism
+- id: t_G21_4
+  type: terminal
+  code: G21.4
+  description: Vascular parkinsonism
+- id: t_G21_8
+  type: terminal
+  code: G21.8
+  description: Other secondary parkinsonism
+- id: t_G21_9
+  type: terminal
+  code: G21.9
+  description: Secondary parkinsonism, unspecified

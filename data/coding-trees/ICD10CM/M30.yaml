@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M30
+  title: Polyarteritis nodosa and related conditions
+  description: Guided coding for polyarteritis nodosa and related conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M30
+nodes:
+- id: q_M30
+  type: question
+  question: 'Select the specific type of polyarteritis nodosa and related conditions:'
+  answers:
+  - text: Polyarteritis nodosa
+    code: polyarteritis_nodosa
+    next: t_M30_0
+  - text: with lung involvement [Churg-Strauss]
+    code: with_lung_involvement_churg_st
+    next: t_M30_1
+  - text: Juvenile polyarteritis
+    code: juvenile_polyarteritis
+    next: t_M30_2
+  - text: Mucocutaneous lymph node syndrome [Kawasaki]
+    code: mucocutaneous_lymph_node_syndr
+    next: t_M30_3
+  - text: Other conditions related to polyarteritis nodosa
+    code: other_conditions_related_to_po
+    next: t_M30_8
+- id: t_M30_0
+  type: terminal
+  code: M30.0
+  description: Polyarteritis nodosa
+- id: t_M30_1
+  type: terminal
+  code: M30.1
+  description: Polyarteritis with lung involvement [Churg-Strauss]
+- id: t_M30_2
+  type: terminal
+  code: M30.2
+  description: Juvenile polyarteritis
+- id: t_M30_3
+  type: terminal
+  code: M30.3
+  description: Mucocutaneous lymph node syndrome [Kawasaki]
+- id: t_M30_8
+  type: terminal
+  code: M30.8
+  description: Other conditions related to polyarteritis nodosa

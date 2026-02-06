@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T70
+  title: Effects of air pressure and water pressure
+  description: Guided coding for effects of air pressure and water pressure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T70
+nodes:
+- id: q_T70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Otitic barotrauma
+    code: otitic_barotrauma
+    next: q_T70_0
+  - text: Sinus barotrauma
+    code: sinus_barotrauma
+    next: q_T70_1
+  - text: Other and unspecified effects of high altitude
+    code: other_and_unspecified_effects_
+    next: q_T70_2
+  - text: Caisson disease [decompression sickness]
+    code: caisson_disease_decompression_
+    next: q_T70_3
+  - text: high-pressure fluids
+    code: high_pressure_fluids
+    next: q_T70_4
+  - text: Other effects of air pressure and water pressure
+    code: other_effects_of_air_pressure_
+    next: q_T70_8
+  - text: Effect of air pressure and water pressure, unspecified
+    code: effect_of_air_pressure_and_wat
+    next: q_T70_9
+- id: q_T70_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_0XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_0XXS
+- id: q_T70_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_1XXS
+- id: q_T70_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_20XD
+  - text: sequela
+    code: sequela
+    next: t_T70_20XS
+- id: q_T70_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_29XD
+  - text: sequela
+    code: sequela
+    next: t_T70_29XS
+- id: q_T70_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified effects of high altitude
+    code: unspecified_effects_of_high_al
+    next: q_T70_20
+  - text: effects of high altitude
+    code: effects_of_high_altitude
+    next: q_T70_29
+- id: q_T70_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_3XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_3XXS
+- id: q_T70_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_4XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_4XXS
+- id: q_T70_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_8XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_8XXS
+- id: q_T70_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T70_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T70_9XXD
+  - text: sequela
+    code: sequela
+    next: t_T70_9XXS
+- id: t_T70_0XXA
+  type: terminal
+  code: T70.0XXA
+  description: Otitic barotrauma, initial encounter
+- id: t_T70_0XXD
+  type: terminal
+  code: T70.0XXD
+  description: Otitic barotrauma, subsequent encounter
+- id: t_T70_0XXS
+  type: terminal
+  code: T70.0XXS
+  description: Otitic barotrauma, sequela
+- id: t_T70_1XXA
+  type: terminal
+  code: T70.1XXA
+  description: Sinus barotrauma, initial encounter
+- id: t_T70_1XXD
+  type: terminal
+  code: T70.1XXD
+  description: Sinus barotrauma, subsequent encounter
+- id: t_T70_1XXS
+  type: terminal
+  code: T70.1XXS
+  description: Sinus barotrauma, sequela
+- id: t_T70_20XA
+  type: terminal
+  code: T70.20XA
+  description: Unspecified effects of high altitude, initial encounter
+- id: t_T70_20XD
+  type: terminal
+  code: T70.20XD
+  description: Unspecified effects of high altitude, subsequent encounter
+- id: t_T70_20XS
+  type: terminal
+  code: T70.20XS
+  description: Unspecified effects of high altitude, sequela
+- id: t_T70_29XA
+  type: terminal
+  code: T70.29XA
+  description: Other effects of high altitude, initial encounter
+- id: t_T70_29XD
+  type: terminal
+  code: T70.29XD
+  description: Other effects of high altitude, subsequent encounter
+- id: t_T70_29XS
+  type: terminal
+  code: T70.29XS
+  description: Other effects of high altitude, sequela
+- id: t_T70_3XXA
+  type: terminal
+  code: T70.3XXA
+  description: Caisson disease [decompression sickness], initial encounter
+- id: t_T70_3XXD
+  type: terminal
+  code: T70.3XXD
+  description: Caisson disease [decompression sickness], subsequent encounter
+- id: t_T70_3XXS
+  type: terminal
+  code: T70.3XXS
+  description: Caisson disease [decompression sickness], sequela
+- id: t_T70_4XXA
+  type: terminal
+  code: T70.4XXA
+  description: Effects of high-pressure fluids, initial encounter
+- id: t_T70_4XXD
+  type: terminal
+  code: T70.4XXD
+  description: Effects of high-pressure fluids, subsequent encounter
+- id: t_T70_4XXS
+  type: terminal
+  code: T70.4XXS
+  description: Effects of high-pressure fluids, sequela
+- id: t_T70_8XXA
+  type: terminal
+  code: T70.8XXA
+  description: Other effects of air pressure and water pressure, initial encounter
+- id: t_T70_8XXD
+  type: terminal
+  code: T70.8XXD
+  description: Other effects of air pressure and water pressure, subsequent encounter
+- id: t_T70_8XXS
+  type: terminal
+  code: T70.8XXS
+  description: Other effects of air pressure and water pressure, sequela
+- id: t_T70_9XXA
+  type: terminal
+  code: T70.9XXA
+  description: Effect of air pressure and water pressure, unspecified, initial encounter
+- id: t_T70_9XXD
+  type: terminal
+  code: T70.9XXD
+  description: Effect of air pressure and water pressure, unspecified, subsequent encounter
+- id: t_T70_9XXS
+  type: terminal
+  code: T70.9XXS
+  description: Effect of air pressure and water pressure, unspecified, sequela

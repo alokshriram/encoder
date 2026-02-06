@@ -1,0 +1,226 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V15
+  title: Pedal cycle rider injured in collision with railway train or railway vehicle
+  description: Guided coding for pedal cycle rider injured in collision with railway train or railway vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V15
+nodes:
+- id: q_V15
+  type: question
+  question: 'Select the specific type of pedal cycle rider injured in collision with railway train or railway vehicle:'
+  answers:
+  - text: driver injured in collision with railway train or railway vehicle in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V15_0
+  - text: passenger injured in collision with railway train or railway vehicle in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V15_1
+  - text: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V15_2
+  - text: Person boarding or alighting a pedal cycle injured in collision with railway train or railway vehicle
+    code: person_boarding_or_alighting_a
+    next: q_V15_3
+  - text: driver injured in collision with railway train or railway vehicle in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V15_4
+  - text: passenger injured in collision with railway train or railway vehicle in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V15_5
+  - text: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V15_9
+- id: q_V15_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_0XXS
+- id: q_V15_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_1XXS
+- id: q_V15_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_2XXS
+- id: q_V15_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_3XXS
+- id: q_V15_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_4XXS
+- id: q_V15_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_5XXS
+- id: q_V15_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V15_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V15_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V15_9XXS
+- id: t_V15_0XXA
+  type: terminal
+  code: V15.0XXA
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in nontraffic accident, initial
+    encounter
+- id: t_V15_0XXD
+  type: terminal
+  code: V15.0XXD
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V15_0XXS
+  type: terminal
+  code: V15.0XXS
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V15_1XXA
+  type: terminal
+  code: V15.1XXA
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in nontraffic accident, initial
+    encounter
+- id: t_V15_1XXD
+  type: terminal
+  code: V15.1XXD
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V15_1XXS
+  type: terminal
+  code: V15.1XXS
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in nontraffic accident, sequela
+- id: t_V15_2XXA
+  type: terminal
+  code: V15.2XXA
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in nontraffic accident,
+    initial encounter
+- id: t_V15_2XXD
+  type: terminal
+  code: V15.2XXD
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V15_2XXS
+  type: terminal
+  code: V15.2XXS
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in nontraffic accident,
+    sequela
+- id: t_V15_3XXA
+  type: terminal
+  code: V15.3XXA
+  description: Person boarding or alighting a pedal cycle injured in collision with railway train or railway vehicle, initial
+    encounter
+- id: t_V15_3XXD
+  type: terminal
+  code: V15.3XXD
+  description: Person boarding or alighting a pedal cycle injured in collision with railway train or railway vehicle, subsequent
+    encounter
+- id: t_V15_3XXS
+  type: terminal
+  code: V15.3XXS
+  description: Person boarding or alighting a pedal cycle injured in collision with railway train or railway vehicle, sequela
+- id: t_V15_4XXA
+  type: terminal
+  code: V15.4XXA
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V15_4XXD
+  type: terminal
+  code: V15.4XXD
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V15_4XXS
+  type: terminal
+  code: V15.4XXS
+  description: Pedal cycle driver injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V15_5XXA
+  type: terminal
+  code: V15.5XXA
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V15_5XXD
+  type: terminal
+  code: V15.5XXD
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V15_5XXS
+  type: terminal
+  code: V15.5XXS
+  description: Pedal cycle passenger injured in collision with railway train or railway vehicle in traffic accident, sequela
+- id: t_V15_9XXA
+  type: terminal
+  code: V15.9XXA
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in traffic accident, initial
+    encounter
+- id: t_V15_9XXD
+  type: terminal
+  code: V15.9XXD
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in traffic accident, subsequent
+    encounter
+- id: t_V15_9XXS
+  type: terminal
+  code: V15.9XXS
+  description: Unspecified pedal cyclist injured in collision with railway train or railway vehicle in traffic accident, sequela

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W32
+  title: Accidental handgun discharge and malfunction
+  description: Guided coding for accidental handgun discharge and malfunction
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W32
+nodes:
+- id: q_W32
+  type: question
+  question: 'Select the specific type of accidental handgun discharge and malfunction:'
+  answers:
+  - text: Accidental handgun discharge
+    code: accidental_handgun_discharge
+    next: q_W32_0
+  - text: malfunction
+    code: malfunction
+    next: q_W32_1
+- id: q_W32_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W32_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W32_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W32_0XXS
+- id: q_W32_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W32_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W32_1XXD
+  - text: sequela
+    code: sequela
+    next: t_W32_1XXS
+- id: t_W32_0XXA
+  type: terminal
+  code: W32.0XXA
+  description: Accidental handgun discharge, initial encounter
+- id: t_W32_0XXD
+  type: terminal
+  code: W32.0XXD
+  description: Accidental handgun discharge, subsequent encounter
+- id: t_W32_0XXS
+  type: terminal
+  code: W32.0XXS
+  description: Accidental handgun discharge, sequela
+- id: t_W32_1XXA
+  type: terminal
+  code: W32.1XXA
+  description: Accidental handgun malfunction, initial encounter
+- id: t_W32_1XXD
+  type: terminal
+  code: W32.1XXD
+  description: Accidental handgun malfunction, subsequent encounter
+- id: t_W32_1XXS
+  type: terminal
+  code: W32.1XXS
+  description: Accidental handgun malfunction, sequela

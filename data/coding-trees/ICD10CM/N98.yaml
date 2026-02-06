@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N98
+  title: Complications associated with artificial fertilization
+  description: Guided coding for complications associated with artificial fertilization
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N98
+nodes:
+- id: q_N98
+  type: question
+  question: 'Select the specific type of complications associated with artificial fertilization:'
+  answers:
+  - text: Infection associated with artificial insemination
+    code: infection_associated_with_arti
+    next: t_N98_0
+  - text: Hyperstimulation of ovaries
+    code: hyperstimulation_of_ovaries
+    next: t_N98_1
+  - text: of attempted introduction of fertilized ovum following in vitro fertilization
+    code: of_attempted_introduction_of_f
+    next: t_N98_2
+  - text: of attempted introduction of embryo in embryo transfer
+    code: of_attempted_introduction_of_e
+    next: t_N98_3
+  - text: Other complications associated with artificial fertilization
+    code: other_complications_associated
+    next: t_N98_8
+  - text: Complication associated with artificial fertilization, unspecified
+    code: complication_associated_with_a
+    next: t_N98_9
+- id: t_N98_0
+  type: terminal
+  code: N98.0
+  description: Infection associated with artificial insemination
+- id: t_N98_1
+  type: terminal
+  code: N98.1
+  description: Hyperstimulation of ovaries
+- id: t_N98_2
+  type: terminal
+  code: N98.2
+  description: Complications of attempted introduction of fertilized ovum following in vitro fertilization
+- id: t_N98_3
+  type: terminal
+  code: N98.3
+  description: Complications of attempted introduction of embryo in embryo transfer
+- id: t_N98_8
+  type: terminal
+  code: N98.8
+  description: Other complications associated with artificial fertilization
+- id: t_N98_9
+  type: terminal
+  code: N98.9
+  description: Complication associated with artificial fertilization, unspecified

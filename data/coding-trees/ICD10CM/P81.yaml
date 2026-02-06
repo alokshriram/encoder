@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P81
+  title: Other disturbances of temperature regulation of newborn
+  description: Guided coding for other disturbances of temperature regulation of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P81
+nodes:
+- id: q_P81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Environmental hyperthermia of newborn
+    code: environmental_hyperthermia_of_
+    next: t_P81_0
+  - text: specified disturbances of temperature regulation of newborn
+    code: specified_disturbances_of_temp
+    next: t_P81_8
+  - text: Disturbance of temperature regulation of newborn, unspecified
+    code: disturbance_of_temperature_reg
+    next: t_P81_9
+- id: t_P81_0
+  type: terminal
+  code: P81.0
+  description: Environmental hyperthermia of newborn
+- id: t_P81_8
+  type: terminal
+  code: P81.8
+  description: Other specified disturbances of temperature regulation of newborn
+- id: t_P81_9
+  type: terminal
+  code: P81.9
+  description: Disturbance of temperature regulation of newborn, unspecified

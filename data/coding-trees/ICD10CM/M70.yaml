@@ -1,0 +1,722 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M70
+  title: Soft tissue disorders related to use, overuse and pressure
+  description: Guided coding for soft tissue disorders related to use, overuse and pressure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M70
+nodes:
+- id: q_M70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Crepitant synovitis (acute) (chronic) of hand and wrist
+    code: crepitant_synovitis_acute_chro
+    next: q_M70_0
+  - text: Bursitis of hand
+    code: bursitis_of_hand
+    next: q_M70_1
+  - text: Olecranon bursitis
+    code: olecranon_bursitis
+    next: q_M70_2
+  - text: Other bursitis of elbow
+    code: other_bursitis_of_elbow
+    next: q_M70_3
+  - text: Prepatellar bursitis
+    code: prepatellar_bursitis
+    next: q_M70_4
+  - text: Other bursitis of knee
+    code: other_bursitis_of_knee
+    next: q_M70_5
+  - text: Trochanteric bursitis
+    code: trochanteric_bursitis
+    next: q_M70_6
+  - text: Other bursitis of hip
+    code: other_bursitis_of_hip
+    next: q_M70_7
+  - text: Other soft tissue disorders related to use, overuse and pressure
+    code: other_soft_tissue_disorders_re
+    next: q_M70_8
+  - text: Unspecified soft tissue disorder related to use, overuse and pressure
+    code: unspecified_soft_tissue_disord
+    next: q_M70_9
+- id: q_M70_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: t_M70_031
+  - text: left wrist
+    code: left_wrist
+    next: t_M70_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: t_M70_039
+- id: q_M70_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: t_M70_041
+  - text: left hand
+    code: left_hand
+    next: t_M70_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: t_M70_049
+- id: q_M70_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: (chronic), wrist
+    code: chronic_wrist
+    next: q_M70_03
+  - text: (chronic), hand
+    code: chronic_hand
+    next: q_M70_04
+- id: q_M70_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Bursitis, unspecified hand
+    code: bursitis_unspecified_hand
+    next: t_M70_10
+  - text: Bursitis, right hand
+    code: bursitis_right_hand
+    next: t_M70_11
+  - text: Bursitis, left hand
+    code: bursitis_left_hand
+    next: t_M70_12
+- id: q_M70_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M70_20
+  - text: right elbow
+    code: right_elbow
+    next: t_M70_21
+  - text: left elbow
+    code: left_elbow
+    next: t_M70_22
+- id: q_M70_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M70_30
+  - text: right elbow
+    code: right_elbow
+    next: t_M70_31
+  - text: left elbow
+    code: left_elbow
+    next: t_M70_32
+- id: q_M70_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M70_40
+  - text: right knee
+    code: right_knee
+    next: t_M70_41
+  - text: left knee
+    code: left_knee
+    next: t_M70_42
+- id: q_M70_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified knee
+    code: unspecified_knee
+    next: t_M70_50
+  - text: right knee
+    code: right_knee
+    next: t_M70_51
+  - text: left knee
+    code: left_knee
+    next: t_M70_52
+- id: q_M70_6
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M70_60
+  - text: right hip
+    code: right_hip
+    next: t_M70_61
+  - text: left hip
+    code: left_hip
+    next: t_M70_62
+- id: q_M70_7
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M70_70
+  - text: right hip
+    code: right_hip
+    next: t_M70_71
+  - text: left hip
+    code: left_hip
+    next: t_M70_72
+- id: q_M70_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right shoulder
+    code: pressure_right_shoulder
+    next: t_M70_811
+  - text: pressure, left shoulder
+    code: pressure_left_shoulder
+    next: t_M70_812
+  - text: pressure, unspecified shoulder
+    code: pressure_unspecified_shoulder
+    next: t_M70_819
+- id: q_M70_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right upper arm
+    code: pressure_right_upper_arm
+    next: t_M70_821
+  - text: pressure, left upper arm
+    code: pressure_left_upper_arm
+    next: t_M70_822
+  - text: pressure, unspecified upper arms
+    code: pressure_unspecified_upper_arm
+    next: t_M70_829
+- id: q_M70_83
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right forearm
+    code: pressure_right_forearm
+    next: t_M70_831
+  - text: pressure, left forearm
+    code: pressure_left_forearm
+    next: t_M70_832
+  - text: pressure, unspecified forearm
+    code: pressure_unspecified_forearm
+    next: t_M70_839
+- id: q_M70_84
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right hand
+    code: pressure_right_hand
+    next: t_M70_841
+  - text: pressure, left hand
+    code: pressure_left_hand
+    next: t_M70_842
+  - text: pressure, unspecified hand
+    code: pressure_unspecified_hand
+    next: t_M70_849
+- id: q_M70_85
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right thigh
+    code: pressure_right_thigh
+    next: t_M70_851
+  - text: pressure, left thigh
+    code: pressure_left_thigh
+    next: t_M70_852
+  - text: pressure, unspecified thigh
+    code: pressure_unspecified_thigh
+    next: t_M70_859
+- id: q_M70_86
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right lower leg
+    code: pressure_right_lower_leg
+    next: t_M70_861
+  - text: pressure, left lower leg
+    code: pressure_left_lower_leg
+    next: t_M70_862
+  - text: pressure, unspecified leg
+    code: pressure_unspecified_leg
+    next: t_M70_869
+- id: q_M70_87
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right ankle and foot
+    code: pressure_right_ankle_and_foot
+    next: t_M70_871
+  - text: pressure, left ankle and foot
+    code: pressure_left_ankle_and_foot
+    next: t_M70_872
+  - text: pressure, unspecified ankle and foot
+    code: pressure_unspecified_ankle_and
+    next: t_M70_879
+- id: q_M70_8
+  type: question
+  question: 'Select the specific type of other soft tissue disorders related to use, overuse and pressure:'
+  answers:
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_M70_80
+  - text: of shoulder
+    code: of_shoulder
+    next: q_M70_81
+  - text: of upper arm
+    code: of_upper_arm
+    next: q_M70_82
+  - text: of forearm
+    code: of_forearm
+    next: q_M70_83
+  - text: of hand
+    code: of_hand
+    next: q_M70_84
+  - text: of thigh
+    code: of_thigh
+    next: q_M70_85
+  - text: lower leg
+    code: lower_leg
+    next: q_M70_86
+  - text: of ankle and foot
+    code: of_ankle_and_foot
+    next: q_M70_87
+  - text: other site
+    code: other_site
+    next: t_M70_88
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M70_89
+- id: q_M70_91
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right shoulder
+    code: pressure_right_shoulder
+    next: t_M70_911
+  - text: pressure, left shoulder
+    code: pressure_left_shoulder
+    next: t_M70_912
+  - text: pressure, unspecified shoulder
+    code: pressure_unspecified_shoulder
+    next: t_M70_919
+- id: q_M70_92
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right upper arm
+    code: pressure_right_upper_arm
+    next: t_M70_921
+  - text: pressure, left upper arm
+    code: pressure_left_upper_arm
+    next: t_M70_922
+  - text: pressure, unspecified upper arm
+    code: pressure_unspecified_upper_arm
+    next: t_M70_929
+- id: q_M70_93
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right forearm
+    code: pressure_right_forearm
+    next: t_M70_931
+  - text: pressure, left forearm
+    code: pressure_left_forearm
+    next: t_M70_932
+  - text: pressure, unspecified forearm
+    code: pressure_unspecified_forearm
+    next: t_M70_939
+- id: q_M70_94
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right hand
+    code: pressure_right_hand
+    next: t_M70_941
+  - text: pressure, left hand
+    code: pressure_left_hand
+    next: t_M70_942
+  - text: pressure, unspecified hand
+    code: pressure_unspecified_hand
+    next: t_M70_949
+- id: q_M70_95
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right thigh
+    code: pressure_right_thigh
+    next: t_M70_951
+  - text: pressure, left thigh
+    code: pressure_left_thigh
+    next: t_M70_952
+  - text: pressure, unspecified thigh
+    code: pressure_unspecified_thigh
+    next: t_M70_959
+- id: q_M70_96
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right lower leg
+    code: pressure_right_lower_leg
+    next: t_M70_961
+  - text: pressure, left lower leg
+    code: pressure_left_lower_leg
+    next: t_M70_962
+  - text: pressure, unspecified lower leg
+    code: pressure_unspecified_lower_leg
+    next: t_M70_969
+- id: q_M70_97
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: pressure, right ankle and foot
+    code: pressure_right_ankle_and_foot
+    next: t_M70_971
+  - text: pressure, left ankle and foot
+    code: pressure_left_ankle_and_foot
+    next: t_M70_972
+  - text: pressure, unspecified ankle and foot
+    code: pressure_unspecified_ankle_and
+    next: t_M70_979
+- id: q_M70_9
+  type: question
+  question: 'Select the specific type of unspecified soft tissue disorder related to use, overuse and pressure:'
+  answers:
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_M70_90
+  - text: of shoulder
+    code: of_shoulder
+    next: q_M70_91
+  - text: of upper arm
+    code: of_upper_arm
+    next: q_M70_92
+  - text: of forearm
+    code: of_forearm
+    next: q_M70_93
+  - text: of hand
+    code: of_hand
+    next: q_M70_94
+  - text: of thigh
+    code: of_thigh
+    next: q_M70_95
+  - text: lower leg
+    code: lower_leg
+    next: q_M70_96
+  - text: of ankle and foot
+    code: of_ankle_and_foot
+    next: q_M70_97
+  - text: other
+    code: other
+    next: t_M70_98
+  - text: multiple sites
+    code: multiple_sites
+    next: t_M70_99
+- id: t_M70_031
+  type: terminal
+  code: M70.031
+  description: Crepitant synovitis (acute) (chronic), right wrist
+- id: t_M70_032
+  type: terminal
+  code: M70.032
+  description: Crepitant synovitis (acute) (chronic), left wrist
+- id: t_M70_039
+  type: terminal
+  code: M70.039
+  description: Crepitant synovitis (acute) (chronic), unspecified wrist
+- id: t_M70_041
+  type: terminal
+  code: M70.041
+  description: Crepitant synovitis (acute) (chronic), right hand
+- id: t_M70_042
+  type: terminal
+  code: M70.042
+  description: Crepitant synovitis (acute) (chronic), left hand
+- id: t_M70_049
+  type: terminal
+  code: M70.049
+  description: Crepitant synovitis (acute) (chronic), unspecified hand
+- id: t_M70_10
+  type: terminal
+  code: M70.10
+  description: Bursitis, unspecified hand
+- id: t_M70_11
+  type: terminal
+  code: M70.11
+  description: Bursitis, right hand
+- id: t_M70_12
+  type: terminal
+  code: M70.12
+  description: Bursitis, left hand
+- id: t_M70_20
+  type: terminal
+  code: M70.20
+  description: Olecranon bursitis, unspecified elbow
+- id: t_M70_21
+  type: terminal
+  code: M70.21
+  description: Olecranon bursitis, right elbow
+- id: t_M70_22
+  type: terminal
+  code: M70.22
+  description: Olecranon bursitis, left elbow
+- id: t_M70_30
+  type: terminal
+  code: M70.30
+  description: Other bursitis of elbow, unspecified elbow
+- id: t_M70_31
+  type: terminal
+  code: M70.31
+  description: Other bursitis of elbow, right elbow
+- id: t_M70_32
+  type: terminal
+  code: M70.32
+  description: Other bursitis of elbow, left elbow
+- id: t_M70_40
+  type: terminal
+  code: M70.40
+  description: Prepatellar bursitis, unspecified knee
+- id: t_M70_41
+  type: terminal
+  code: M70.41
+  description: Prepatellar bursitis, right knee
+- id: t_M70_42
+  type: terminal
+  code: M70.42
+  description: Prepatellar bursitis, left knee
+- id: t_M70_50
+  type: terminal
+  code: M70.50
+  description: Other bursitis of knee, unspecified knee
+- id: t_M70_51
+  type: terminal
+  code: M70.51
+  description: Other bursitis of knee, right knee
+- id: t_M70_52
+  type: terminal
+  code: M70.52
+  description: Other bursitis of knee, left knee
+- id: t_M70_60
+  type: terminal
+  code: M70.60
+  description: Trochanteric bursitis, unspecified hip
+- id: t_M70_61
+  type: terminal
+  code: M70.61
+  description: Trochanteric bursitis, right hip
+- id: t_M70_62
+  type: terminal
+  code: M70.62
+  description: Trochanteric bursitis, left hip
+- id: t_M70_70
+  type: terminal
+  code: M70.70
+  description: Other bursitis of hip, unspecified hip
+- id: t_M70_71
+  type: terminal
+  code: M70.71
+  description: Other bursitis of hip, right hip
+- id: t_M70_72
+  type: terminal
+  code: M70.72
+  description: Other bursitis of hip, left hip
+- id: t_M70_80
+  type: terminal
+  code: M70.80
+  description: Other soft tissue disorders related to use, overuse and pressure of unspecified site
+- id: t_M70_811
+  type: terminal
+  code: M70.811
+  description: Other soft tissue disorders related to use, overuse and pressure, right shoulder
+- id: t_M70_812
+  type: terminal
+  code: M70.812
+  description: Other soft tissue disorders related to use, overuse and pressure, left shoulder
+- id: t_M70_819
+  type: terminal
+  code: M70.819
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified shoulder
+- id: t_M70_821
+  type: terminal
+  code: M70.821
+  description: Other soft tissue disorders related to use, overuse and pressure, right upper arm
+- id: t_M70_822
+  type: terminal
+  code: M70.822
+  description: Other soft tissue disorders related to use, overuse and pressure, left upper arm
+- id: t_M70_829
+  type: terminal
+  code: M70.829
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified upper arms
+- id: t_M70_831
+  type: terminal
+  code: M70.831
+  description: Other soft tissue disorders related to use, overuse and pressure, right forearm
+- id: t_M70_832
+  type: terminal
+  code: M70.832
+  description: Other soft tissue disorders related to use, overuse and pressure, left forearm
+- id: t_M70_839
+  type: terminal
+  code: M70.839
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified forearm
+- id: t_M70_841
+  type: terminal
+  code: M70.841
+  description: Other soft tissue disorders related to use, overuse and pressure, right hand
+- id: t_M70_842
+  type: terminal
+  code: M70.842
+  description: Other soft tissue disorders related to use, overuse and pressure, left hand
+- id: t_M70_849
+  type: terminal
+  code: M70.849
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified hand
+- id: t_M70_851
+  type: terminal
+  code: M70.851
+  description: Other soft tissue disorders related to use, overuse and pressure, right thigh
+- id: t_M70_852
+  type: terminal
+  code: M70.852
+  description: Other soft tissue disorders related to use, overuse and pressure, left thigh
+- id: t_M70_859
+  type: terminal
+  code: M70.859
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified thigh
+- id: t_M70_861
+  type: terminal
+  code: M70.861
+  description: Other soft tissue disorders related to use, overuse and pressure, right lower leg
+- id: t_M70_862
+  type: terminal
+  code: M70.862
+  description: Other soft tissue disorders related to use, overuse and pressure, left lower leg
+- id: t_M70_869
+  type: terminal
+  code: M70.869
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified leg
+- id: t_M70_871
+  type: terminal
+  code: M70.871
+  description: Other soft tissue disorders related to use, overuse and pressure, right ankle and foot
+- id: t_M70_872
+  type: terminal
+  code: M70.872
+  description: Other soft tissue disorders related to use, overuse and pressure, left ankle and foot
+- id: t_M70_879
+  type: terminal
+  code: M70.879
+  description: Other soft tissue disorders related to use, overuse and pressure, unspecified ankle and foot
+- id: t_M70_88
+  type: terminal
+  code: M70.88
+  description: Other soft tissue disorders related to use, overuse and pressure other site
+- id: t_M70_89
+  type: terminal
+  code: M70.89
+  description: Other soft tissue disorders related to use, overuse and pressure multiple sites
+- id: t_M70_90
+  type: terminal
+  code: M70.90
+  description: Unspecified soft tissue disorder related to use, overuse and pressure of unspecified site
+- id: t_M70_911
+  type: terminal
+  code: M70.911
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right shoulder
+- id: t_M70_912
+  type: terminal
+  code: M70.912
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left shoulder
+- id: t_M70_919
+  type: terminal
+  code: M70.919
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified shoulder
+- id: t_M70_921
+  type: terminal
+  code: M70.921
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right upper arm
+- id: t_M70_922
+  type: terminal
+  code: M70.922
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left upper arm
+- id: t_M70_929
+  type: terminal
+  code: M70.929
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified upper arm
+- id: t_M70_931
+  type: terminal
+  code: M70.931
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right forearm
+- id: t_M70_932
+  type: terminal
+  code: M70.932
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left forearm
+- id: t_M70_939
+  type: terminal
+  code: M70.939
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified forearm
+- id: t_M70_941
+  type: terminal
+  code: M70.941
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right hand
+- id: t_M70_942
+  type: terminal
+  code: M70.942
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left hand
+- id: t_M70_949
+  type: terminal
+  code: M70.949
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified hand
+- id: t_M70_951
+  type: terminal
+  code: M70.951
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right thigh
+- id: t_M70_952
+  type: terminal
+  code: M70.952
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left thigh
+- id: t_M70_959
+  type: terminal
+  code: M70.959
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified thigh
+- id: t_M70_961
+  type: terminal
+  code: M70.961
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right lower leg
+- id: t_M70_962
+  type: terminal
+  code: M70.962
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left lower leg
+- id: t_M70_969
+  type: terminal
+  code: M70.969
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified lower leg
+- id: t_M70_971
+  type: terminal
+  code: M70.971
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, right ankle and foot
+- id: t_M70_972
+  type: terminal
+  code: M70.972
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, left ankle and foot
+- id: t_M70_979
+  type: terminal
+  code: M70.979
+  description: Unspecified soft tissue disorder related to use, overuse and pressure, unspecified ankle and foot
+- id: t_M70_98
+  type: terminal
+  code: M70.98
+  description: Unspecified soft tissue disorder related to use, overuse and pressure other
+- id: t_M70_99
+  type: terminal
+  code: M70.99
+  description: Unspecified soft tissue disorder related to use, overuse and pressure multiple sites

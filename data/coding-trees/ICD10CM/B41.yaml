@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B41
+  title: Paracoccidioidomycosis
+  description: Guided coding for paracoccidioidomycosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B41
+nodes:
+- id: q_B41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pulmonary paracoccidioidomycosis
+    code: pulmonary_paracoccidioidomycos
+    next: t_B41_0
+  - text: Disseminated paracoccidioidomycosis
+    code: disseminated_paracoccidioidomy
+    next: t_B41_7
+  - text: Other forms of paracoccidioidomycosis
+    code: other_forms_of_paracoccidioido
+    next: t_B41_8
+  - text: unspecified
+    code: unspecified
+    next: t_B41_9
+- id: t_B41_0
+  type: terminal
+  code: B41.0
+  description: Pulmonary paracoccidioidomycosis
+- id: t_B41_7
+  type: terminal
+  code: B41.7
+  description: Disseminated paracoccidioidomycosis
+- id: t_B41_8
+  type: terminal
+  code: B41.8
+  description: Other forms of paracoccidioidomycosis
+- id: t_B41_9
+  type: terminal
+  code: B41.9
+  description: Paracoccidioidomycosis, unspecified

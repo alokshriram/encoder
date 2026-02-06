@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A21
+  title: Tularemia
+  description: Guided coding for tularemia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A21
+nodes:
+- id: q_A21
+  type: question
+  question: 'Select the specific type of tularemia:'
+  answers:
+  - text: Ulceroglandular tularemia
+    code: ulceroglandular_tularemia
+    next: t_A21_0
+  - text: Oculoglandular tularemia
+    code: oculoglandular_tularemia
+    next: t_A21_1
+  - text: Pulmonary tularemia
+    code: pulmonary_tularemia
+    next: t_A21_2
+  - text: Gastrointestinal tularemia
+    code: gastrointestinal_tularemia
+    next: t_A21_3
+  - text: Generalized tularemia
+    code: generalized_tularemia
+    next: t_A21_7
+  - text: Other forms of tularemia
+    code: other_forms_of_tularemia
+    next: t_A21_8
+  - text: unspecified
+    code: unspecified
+    next: t_A21_9
+- id: t_A21_0
+  type: terminal
+  code: A21.0
+  description: Ulceroglandular tularemia
+- id: t_A21_1
+  type: terminal
+  code: A21.1
+  description: Oculoglandular tularemia
+- id: t_A21_2
+  type: terminal
+  code: A21.2
+  description: Pulmonary tularemia
+- id: t_A21_3
+  type: terminal
+  code: A21.3
+  description: Gastrointestinal tularemia
+- id: t_A21_7
+  type: terminal
+  code: A21.7
+  description: Generalized tularemia
+- id: t_A21_8
+  type: terminal
+  code: A21.8
+  description: Other forms of tularemia
+- id: t_A21_9
+  type: terminal
+  code: A21.9
+  description: Tularemia, unspecified

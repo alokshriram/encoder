@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R71
+  title: Abnormality of red blood cells
+  description: Guided coding for abnormality of red blood cells
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R71
+nodes:
+- id: q_R71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Precipitous drop in hematocrit
+    code: precipitous_drop_in_hematocrit
+    next: t_R71_0
+  - text: Other abnormality of red blood cells
+    code: other_abnormality_of_red_blood
+    next: t_R71_8
+- id: t_R71_0
+  type: terminal
+  code: R71.0
+  description: Precipitous drop in hematocrit
+- id: t_R71_8
+  type: terminal
+  code: R71.8
+  description: Other abnormality of red blood cells

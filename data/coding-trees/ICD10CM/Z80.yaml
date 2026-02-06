@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z80
+  title: Family history of primary malignant neoplasm
+  description: Guided coding for family history of primary malignant neoplasm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z80
+nodes:
+- id: q_Z80
+  type: question
+  question: 'Select the specific type of family history of primary malignant neoplasm:'
+  answers:
+  - text: malignant neoplasm of digestive organs
+    code: malignant_neoplasm_of_digestiv
+    next: t_Z80_0
+  - text: malignant neoplasm of trachea, bronchus and lung
+    code: malignant_neoplasm_of_trachea_
+    next: t_Z80_1
+  - text: malignant neoplasm of other respiratory and intrathoracic organs
+    code: malignant_neoplasm_of_other_re
+    next: t_Z80_2
+  - text: malignant neoplasm of breast
+    code: malignant_neoplasm_of_breast
+    next: t_Z80_3
+  - text: malignant neoplasm of genital organs
+    code: malignant_neoplasm_of_genital_
+    next: q_Z80_4
+  - text: malignant neoplasm of urinary tract
+    code: malignant_neoplasm_of_urinary_
+    next: q_Z80_5
+  - text: leukemia
+    code: leukemia
+    next: t_Z80_6
+  - text: other malignant neoplasms of lymphoid, hematopoietic and related tissues
+    code: other_malignant_neoplasms_of_l
+    next: t_Z80_7
+  - text: malignant neoplasm of other organs or systems
+    code: malignant_neoplasm_of_other_or
+    next: t_Z80_8
+  - text: malignant neoplasm, unspecified
+    code: malignant_neoplasm_unspecified
+    next: t_Z80_9
+- id: q_Z80_4
+  type: question
+  question: 'Select the specific type of family history of malignant neoplasm of genital organs:'
+  answers:
+  - text: ovary
+    code: ovary
+    next: t_Z80_41
+  - text: prostate
+    code: prostate
+    next: t_Z80_42
+  - text: testis
+    code: testis
+    next: t_Z80_43
+  - text: fallopian tube(s)
+    code: fallopian_tube_s
+    next: t_Z80_44
+  - text: other genital organs
+    code: other_genital_organs
+    next: t_Z80_49
+- id: q_Z80_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: kidney
+    code: kidney
+    next: t_Z80_51
+  - text: bladder
+    code: bladder
+    next: t_Z80_52
+  - text: other urinary tract organ
+    code: other_urinary_tract_organ
+    next: t_Z80_59
+- id: t_Z80_0
+  type: terminal
+  code: Z80.0
+  description: Family history of malignant neoplasm of digestive organs
+- id: t_Z80_1
+  type: terminal
+  code: Z80.1
+  description: Family history of malignant neoplasm of trachea, bronchus and lung
+- id: t_Z80_2
+  type: terminal
+  code: Z80.2
+  description: Family history of malignant neoplasm of other respiratory and intrathoracic organs
+- id: t_Z80_3
+  type: terminal
+  code: Z80.3
+  description: Family history of malignant neoplasm of breast
+- id: t_Z80_41
+  type: terminal
+  code: Z80.41
+  description: Family history of malignant neoplasm of ovary
+- id: t_Z80_42
+  type: terminal
+  code: Z80.42
+  description: Family history of malignant neoplasm of prostate
+- id: t_Z80_43
+  type: terminal
+  code: Z80.43
+  description: Family history of malignant neoplasm of testis
+- id: t_Z80_44
+  type: terminal
+  code: Z80.44
+  description: Family history of malignant neoplasm of fallopian tube(s)
+- id: t_Z80_49
+  type: terminal
+  code: Z80.49
+  description: Family history of malignant neoplasm of other genital organs
+- id: t_Z80_51
+  type: terminal
+  code: Z80.51
+  description: Family history of malignant neoplasm of kidney
+- id: t_Z80_52
+  type: terminal
+  code: Z80.52
+  description: Family history of malignant neoplasm of bladder
+- id: t_Z80_59
+  type: terminal
+  code: Z80.59
+  description: Family history of malignant neoplasm of other urinary tract organ
+- id: t_Z80_6
+  type: terminal
+  code: Z80.6
+  description: Family history of leukemia
+- id: t_Z80_7
+  type: terminal
+  code: Z80.7
+  description: Family history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+- id: t_Z80_8
+  type: terminal
+  code: Z80.8
+  description: Family history of malignant neoplasm of other organs or systems
+- id: t_Z80_9
+  type: terminal
+  code: Z80.9
+  description: Family history of malignant neoplasm, unspecified

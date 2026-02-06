@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K74
+  title: Fibrosis and cirrhosis of liver
+  description: Guided coding for fibrosis and cirrhosis of liver
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K74
+nodes:
+- id: q_K74
+  type: question
+  question: 'Select the specific type of fibrosis and cirrhosis of liver:'
+  answers:
+  - text: Hepatic fibrosis
+    code: hepatic_fibrosis
+    next: q_K74_0
+  - text: Hepatic sclerosis
+    code: hepatic_sclerosis
+    next: t_K74_1
+  - text: Hepatic fibrosis with hepatic sclerosis
+    code: hepatic_fibrosis_with_hepatic_
+    next: t_K74_2
+  - text: Primary biliary cirrhosis
+    code: primary_biliary_cirrhosis
+    next: t_K74_3
+  - text: Secondary biliary cirrhosis
+    code: secondary_biliary_cirrhosis
+    next: t_K74_4
+  - text: Biliary cirrhosis, unspecified
+    code: biliary_cirrhosis_unspecified
+    next: t_K74_5
+  - text: Other and unspecified cirrhosis of liver
+    code: other_and_unspecified_cirrhosi
+    next: q_K74_6
+- id: q_K74_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K74_00
+  - text: early fibrosis
+    code: early_fibrosis
+    next: t_K74_01
+  - text: advanced fibrosis
+    code: advanced_fibrosis
+    next: t_K74_02
+- id: q_K74_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified cirrhosis of liver
+    code: unspecified_cirrhosis_of_liver
+    next: t_K74_60
+  - text: cirrhosis of liver
+    code: cirrhosis_of_liver
+    next: t_K74_69
+- id: t_K74_00
+  type: terminal
+  code: K74.00
+  description: Hepatic fibrosis, unspecified
+- id: t_K74_01
+  type: terminal
+  code: K74.01
+  description: Hepatic fibrosis, early fibrosis
+- id: t_K74_02
+  type: terminal
+  code: K74.02
+  description: Hepatic fibrosis, advanced fibrosis
+- id: t_K74_1
+  type: terminal
+  code: K74.1
+  description: Hepatic sclerosis
+- id: t_K74_2
+  type: terminal
+  code: K74.2
+  description: Hepatic fibrosis with hepatic sclerosis
+- id: t_K74_3
+  type: terminal
+  code: K74.3
+  description: Primary biliary cirrhosis
+- id: t_K74_4
+  type: terminal
+  code: K74.4
+  description: Secondary biliary cirrhosis
+- id: t_K74_5
+  type: terminal
+  code: K74.5
+  description: Biliary cirrhosis, unspecified
+- id: t_K74_60
+  type: terminal
+  code: K74.60
+  description: Unspecified cirrhosis of liver
+- id: t_K74_69
+  type: terminal
+  code: K74.69
+  description: Other cirrhosis of liver

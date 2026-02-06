@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L65
+  title: Other nonscarring hair loss
+  description: Guided coding for other nonscarring hair loss
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L65
+nodes:
+- id: q_L65
+  type: question
+  question: 'Select the specific type of other nonscarring hair loss:'
+  answers:
+  - text: Telogen effluvium
+    code: telogen_effluvium
+    next: t_L65_0
+  - text: Anagen effluvium
+    code: anagen_effluvium
+    next: t_L65_1
+  - text: Alopecia mucinosa
+    code: alopecia_mucinosa
+    next: t_L65_2
+  - text: specified nonscarring hair loss
+    code: specified_nonscarring_hair_los
+    next: t_L65_8
+  - text: Nonscarring hair loss, unspecified
+    code: nonscarring_hair_loss_unspecif
+    next: t_L65_9
+- id: t_L65_0
+  type: terminal
+  code: L65.0
+  description: Telogen effluvium
+- id: t_L65_1
+  type: terminal
+  code: L65.1
+  description: Anagen effluvium
+- id: t_L65_2
+  type: terminal
+  code: L65.2
+  description: Alopecia mucinosa
+- id: t_L65_8
+  type: terminal
+  code: L65.8
+  description: Other specified nonscarring hair loss
+- id: t_L65_9
+  type: terminal
+  code: L65.9
+  description: Nonscarring hair loss, unspecified

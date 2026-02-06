@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E80
+  title: Disorders of porphyrin and bilirubin metabolism
+  description: Guided coding for disorders of porphyrin and bilirubin metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E80
+nodes:
+- id: q_E80
+  type: question
+  question: 'Select the specific type of disorders of porphyrin and bilirubin metabolism:'
+  answers:
+  - text: Hereditary erythropoietic porphyria
+    code: hereditary_erythropoietic_porp
+    next: t_E80_0
+  - text: Porphyria cutanea tarda
+    code: porphyria_cutanea_tarda
+    next: t_E80_1
+  - text: Other and unspecified porphyria
+    code: other_and_unspecified_porphyri
+    next: q_E80_2
+  - text: Defects of catalase and peroxidase
+    code: defects_of_catalase_and_peroxi
+    next: t_E80_3
+  - text: Gilbert syndrome
+    code: gilbert_syndrome
+    next: t_E80_4
+  - text: Crigler-Najjar syndrome
+    code: crigler_najjar_syndrome
+    next: t_E80_5
+  - text: Other disorders of bilirubin metabolism
+    code: other_disorders_of_bilirubin_m
+    next: t_E80_6
+  - text: Disorder of bilirubin metabolism, unspecified
+    code: disorder_of_bilirubin_metaboli
+    next: t_E80_7
+- id: q_E80_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified porphyria
+    code: unspecified_porphyria
+    next: t_E80_20
+  - text: Acute intermittent (hepatic) porphyria
+    code: acute_intermittent_hepatic_por
+    next: t_E80_21
+  - text: porphyria
+    code: porphyria
+    next: t_E80_29
+- id: t_E80_0
+  type: terminal
+  code: E80.0
+  description: Hereditary erythropoietic porphyria
+- id: t_E80_1
+  type: terminal
+  code: E80.1
+  description: Porphyria cutanea tarda
+- id: t_E80_20
+  type: terminal
+  code: E80.20
+  description: Unspecified porphyria
+- id: t_E80_21
+  type: terminal
+  code: E80.21
+  description: Acute intermittent (hepatic) porphyria
+- id: t_E80_29
+  type: terminal
+  code: E80.29
+  description: Other porphyria
+- id: t_E80_3
+  type: terminal
+  code: E80.3
+  description: Defects of catalase and peroxidase
+- id: t_E80_4
+  type: terminal
+  code: E80.4
+  description: Gilbert syndrome
+- id: t_E80_5
+  type: terminal
+  code: E80.5
+  description: Crigler-Najjar syndrome
+- id: t_E80_6
+  type: terminal
+  code: E80.6
+  description: Other disorders of bilirubin metabolism
+- id: t_E80_7
+  type: terminal
+  code: E80.7
+  description: Disorder of bilirubin metabolism, unspecified

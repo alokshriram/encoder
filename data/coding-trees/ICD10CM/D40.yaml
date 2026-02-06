@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D40
+  title: Neoplasm of uncertain behavior of male genital organs
+  description: Guided coding for neoplasm of uncertain behavior of male genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D40
+nodes:
+- id: q_D40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: prostate
+    code: prostate
+    next: t_D40_0
+  - text: testis
+    code: testis
+    next: q_D40_1
+  - text: other specified male genital organs
+    code: other_specified_male_genital_o
+    next: t_D40_8
+  - text: organ, unspecified
+    code: organ_unspecified
+    next: t_D40_9
+- id: q_D40_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified testis
+    code: unspecified_testis
+    next: t_D40_10
+  - text: right testis
+    code: right_testis
+    next: t_D40_11
+  - text: left testis
+    code: left_testis
+    next: t_D40_12
+- id: t_D40_0
+  type: terminal
+  code: D40.0
+  description: Neoplasm of uncertain behavior of prostate
+- id: t_D40_10
+  type: terminal
+  code: D40.10
+  description: Neoplasm of uncertain behavior of unspecified testis
+- id: t_D40_11
+  type: terminal
+  code: D40.11
+  description: Neoplasm of uncertain behavior of right testis
+- id: t_D40_12
+  type: terminal
+  code: D40.12
+  description: Neoplasm of uncertain behavior of left testis
+- id: t_D40_8
+  type: terminal
+  code: D40.8
+  description: Neoplasm of uncertain behavior of other specified male genital organs
+- id: t_D40_9
+  type: terminal
+  code: D40.9
+  description: Neoplasm of uncertain behavior of male genital organ, unspecified

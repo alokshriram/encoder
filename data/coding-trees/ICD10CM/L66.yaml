@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L66
+  title: Cicatricial alopecia [scarring hair loss]
+  description: Guided coding for cicatricial alopecia [scarring hair loss]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L66
+nodes:
+- id: q_L66
+  type: question
+  question: 'Select the specific type of cicatricial alopecia [scarring hair loss]:'
+  answers:
+  - text: Pseudopelade
+    code: pseudopelade
+    next: t_L66_0
+  - text: Lichen planopilaris
+    code: lichen_planopilaris
+    next: q_L66_1
+  - text: Folliculitis decalvans
+    code: folliculitis_decalvans
+    next: t_L66_2
+  - text: Perifolliculitis capitis abscedens
+    code: perifolliculitis_capitis_absce
+    next: t_L66_3
+  - text: Folliculitis ulerythematosa reticulata
+    code: folliculitis_ulerythematosa_re
+    next: t_L66_4
+  - text: Other cicatricial alopecia
+    code: other_cicatricial_alopecia
+    next: q_L66_8
+  - text: alopecia, unspecified
+    code: alopecia_unspecified
+    next: t_L66_9
+- id: q_L66_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L66_10
+  - text: Classic lichen planopilaris
+    code: classic_lichen_planopilaris
+    next: t_L66_11
+  - text: Frontal fibrosing alopecia
+    code: frontal_fibrosing_alopecia
+    next: t_L66_12
+  - text: Other lichen planopilaris
+    code: other_lichen_planopilaris
+    next: t_L66_19
+- id: q_L66_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Central centrifugal cicatricial alopecia
+    code: central_centrifugal_cicatricia
+    next: t_L66_81
+  - text: Other cicatricial alopecia
+    code: other_cicatricial_alopecia
+    next: t_L66_89
+- id: t_L66_0
+  type: terminal
+  code: L66.0
+  description: Pseudopelade
+- id: t_L66_10
+  type: terminal
+  code: L66.10
+  description: Lichen planopilaris, unspecified
+- id: t_L66_11
+  type: terminal
+  code: L66.11
+  description: Classic lichen planopilaris
+- id: t_L66_12
+  type: terminal
+  code: L66.12
+  description: Frontal fibrosing alopecia
+- id: t_L66_19
+  type: terminal
+  code: L66.19
+  description: Other lichen planopilaris
+- id: t_L66_2
+  type: terminal
+  code: L66.2
+  description: Folliculitis decalvans
+- id: t_L66_3
+  type: terminal
+  code: L66.3
+  description: Perifolliculitis capitis abscedens
+- id: t_L66_4
+  type: terminal
+  code: L66.4
+  description: Folliculitis ulerythematosa reticulata
+- id: t_L66_81
+  type: terminal
+  code: L66.81
+  description: Central centrifugal cicatricial alopecia
+- id: t_L66_89
+  type: terminal
+  code: L66.89
+  description: Other cicatricial alopecia
+- id: t_L66_9
+  type: terminal
+  code: L66.9
+  description: Cicatricial alopecia, unspecified

@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I72
+  title: Other aneurysm
+  description: Guided coding for other aneurysm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I72
+nodes:
+- id: q_I72
+  type: question
+  question: 'Select the specific type of other aneurysm:'
+  answers:
+  - text: Aneurysm of carotid artery
+    code: aneurysm_of_carotid_artery
+    next: t_I72_0
+  - text: Aneurysm of artery of upper extremity
+    code: aneurysm_of_artery_of_upper_ex
+    next: t_I72_1
+  - text: Aneurysm of renal artery
+    code: aneurysm_of_renal_artery
+    next: t_I72_2
+  - text: Aneurysm of iliac artery
+    code: aneurysm_of_iliac_artery
+    next: t_I72_3
+  - text: Aneurysm of artery of lower extremity
+    code: aneurysm_of_artery_of_lower_ex
+    next: t_I72_4
+  - text: Aneurysm of other precerebral arteries
+    code: aneurysm_of_other_precerebral_
+    next: t_I72_5
+  - text: Aneurysm of vertebral artery
+    code: aneurysm_of_vertebral_artery
+    next: t_I72_6
+  - text: Aneurysm of other specified arteries
+    code: aneurysm_of_other_specified_ar
+    next: t_I72_8
+  - text: Aneurysm of unspecified site
+    code: aneurysm_of_unspecified_site
+    next: t_I72_9
+- id: t_I72_0
+  type: terminal
+  code: I72.0
+  description: Aneurysm of carotid artery
+- id: t_I72_1
+  type: terminal
+  code: I72.1
+  description: Aneurysm of artery of upper extremity
+- id: t_I72_2
+  type: terminal
+  code: I72.2
+  description: Aneurysm of renal artery
+- id: t_I72_3
+  type: terminal
+  code: I72.3
+  description: Aneurysm of iliac artery
+- id: t_I72_4
+  type: terminal
+  code: I72.4
+  description: Aneurysm of artery of lower extremity
+- id: t_I72_5
+  type: terminal
+  code: I72.5
+  description: Aneurysm of other precerebral arteries
+- id: t_I72_6
+  type: terminal
+  code: I72.6
+  description: Aneurysm of vertebral artery
+- id: t_I72_8
+  type: terminal
+  code: I72.8
+  description: Aneurysm of other specified arteries
+- id: t_I72_9
+  type: terminal
+  code: I72.9
+  description: Aneurysm of unspecified site

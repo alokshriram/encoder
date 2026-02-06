@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F81
+  title: Specific developmental disorders of scholastic skills
+  description: Guided coding for specific developmental disorders of scholastic skills
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F81
+nodes:
+- id: q_F81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: reading disorder
+    code: reading_disorder
+    next: t_F81_0
+  - text: Mathematics disorder
+    code: mathematics_disorder
+    next: t_F81_2
+  - text: Other developmental disorders of scholastic skills
+    code: other_developmental_disorders_
+    next: q_F81_8
+  - text: Developmental disorder of scholastic skills, unspecified
+    code: developmental_disorder_of_scho
+    next: t_F81_9
+- id: q_F81_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of written expression
+    code: disorder_of_written_expression
+    next: t_F81_81
+  - text: Other developmental disorders of scholastic skills
+    code: other_developmental_disorders_
+    next: t_F81_89
+- id: t_F81_0
+  type: terminal
+  code: F81.0
+  description: Specific reading disorder
+- id: t_F81_2
+  type: terminal
+  code: F81.2
+  description: Mathematics disorder
+- id: t_F81_81
+  type: terminal
+  code: F81.81
+  description: Disorder of written expression
+- id: t_F81_89
+  type: terminal
+  code: F81.89
+  description: Other developmental disorders of scholastic skills
+- id: t_F81_9
+  type: terminal
+  code: F81.9
+  description: Developmental disorder of scholastic skills, unspecified

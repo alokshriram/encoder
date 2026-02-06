@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P19
+  title: Metabolic acidemia in newborn
+  description: Guided coding for metabolic acidemia in newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P19
+nodes:
+- id: q_P19
+  type: question
+  question: 'Select the specific type of metabolic acidemia in newborn:'
+  answers:
+  - text: first noted before onset of labor
+    code: first_noted_before_onset_of_la
+    next: t_P19_0
+  - text: first noted during labor
+    code: first_noted_during_labor
+    next: t_P19_1
+  - text: noted at birth
+    code: noted_at_birth
+    next: t_P19_2
+  - text: unspecified
+    code: unspecified
+    next: t_P19_9
+- id: t_P19_0
+  type: terminal
+  code: P19.0
+  description: Metabolic acidemia in newborn first noted before onset of labor
+- id: t_P19_1
+  type: terminal
+  code: P19.1
+  description: Metabolic acidemia in newborn first noted during labor
+- id: t_P19_2
+  type: terminal
+  code: P19.2
+  description: Metabolic acidemia noted at birth
+- id: t_P19_9
+  type: terminal
+  code: P19.9
+  description: Metabolic acidemia in newborn, unspecified

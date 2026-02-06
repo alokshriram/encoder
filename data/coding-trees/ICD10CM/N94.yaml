@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N94
+  title: Pain and other conditions associated with female genital organs and menstrual cycle
+  description: Guided coding for pain and other conditions associated with female genital organs and menstrual cycle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N94
+nodes:
+- id: q_N94
+  type: question
+  question: 'Select the specific type of pain and other conditions associated with female genital organs and menstrual cycle:'
+  answers:
+  - text: Mittelschmerz
+    code: mittelschmerz
+    next: t_N94_0
+  - text: Dyspareunia
+    code: dyspareunia
+    next: q_N94_1
+  - text: Vaginismus
+    code: vaginismus
+    next: t_N94_2
+  - text: Premenstrual tension syndrome
+    code: premenstrual_tension_syndrome
+    next: t_N94_3
+  - text: Primary dysmenorrhea
+    code: primary_dysmenorrhea
+    next: t_N94_4
+  - text: Secondary dysmenorrhea
+    code: secondary_dysmenorrhea
+    next: t_N94_5
+  - text: Dysmenorrhea, unspecified
+    code: dysmenorrhea_unspecified
+    next: t_N94_6
+  - text: Other specified conditions associated with female genital organs and menstrual cycle
+    code: other_specified_conditions_ass
+    next: q_N94_8
+  - text: Unspecified condition associated with female genital organs and menstrual cycle
+    code: unspecified_condition_associat
+    next: t_N94_9
+- id: q_N94_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified dyspareunia
+    code: unspecified_dyspareunia
+    next: t_N94_10
+  - text: Superficial (introital) dyspareunia
+    code: superficial_introital_dyspareu
+    next: t_N94_11
+  - text: Deep dyspareunia
+    code: deep_dyspareunia
+    next: t_N94_12
+  - text: Other specified dyspareunia
+    code: other_specified_dyspareunia
+    next: t_N94_19
+- id: q_N94_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vulvar vestibulitis
+    code: vulvar_vestibulitis
+    next: t_N94_810
+  - text: Other vulvodynia
+    code: other_vulvodynia
+    next: t_N94_818
+  - text: unspecified
+    code: unspecified
+    next: t_N94_819
+- id: q_N94_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vulvodynia
+    code: vulvodynia
+    next: q_N94_81
+  - text: Other specified conditions associated with female genital organs and menstrual cycle
+    code: other_specified_conditions_ass
+    next: t_N94_89
+- id: t_N94_0
+  type: terminal
+  code: N94.0
+  description: Mittelschmerz
+- id: t_N94_10
+  type: terminal
+  code: N94.10
+  description: Unspecified dyspareunia
+- id: t_N94_11
+  type: terminal
+  code: N94.11
+  description: Superficial (introital) dyspareunia
+- id: t_N94_12
+  type: terminal
+  code: N94.12
+  description: Deep dyspareunia
+- id: t_N94_19
+  type: terminal
+  code: N94.19
+  description: Other specified dyspareunia
+- id: t_N94_2
+  type: terminal
+  code: N94.2
+  description: Vaginismus
+- id: t_N94_3
+  type: terminal
+  code: N94.3
+  description: Premenstrual tension syndrome
+- id: t_N94_4
+  type: terminal
+  code: N94.4
+  description: Primary dysmenorrhea
+- id: t_N94_5
+  type: terminal
+  code: N94.5
+  description: Secondary dysmenorrhea
+- id: t_N94_6
+  type: terminal
+  code: N94.6
+  description: Dysmenorrhea, unspecified
+- id: t_N94_810
+  type: terminal
+  code: N94.810
+  description: Vulvar vestibulitis
+- id: t_N94_818
+  type: terminal
+  code: N94.818
+  description: Other vulvodynia
+- id: t_N94_819
+  type: terminal
+  code: N94.819
+  description: Vulvodynia, unspecified
+- id: t_N94_89
+  type: terminal
+  code: N94.89
+  description: Other specified conditions associated with female genital organs and menstrual cycle
+- id: t_N94_9
+  type: terminal
+  code: N94.9
+  description: Unspecified condition associated with female genital organs and menstrual cycle

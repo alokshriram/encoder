@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J70
+  title: Respiratory conditions due to other external agents
+  description: Guided coding for respiratory conditions due to other external agents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J70
+nodes:
+- id: q_J70
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute pulmonary manifestations due to radiation
+    code: acute_pulmonary_manifestations
+    next: t_J70_0
+  - text: Chronic and other pulmonary manifestations due to radiation
+    code: chronic_and_other_pulmonary_ma
+    next: t_J70_1
+  - text: Acute drug-induced interstitial lung disorders
+    code: acute_drug_induced_interstitia
+    next: t_J70_2
+  - text: Chronic drug-induced interstitial lung disorders
+    code: chronic_drug_induced_interstit
+    next: t_J70_3
+  - text: Drug-induced interstitial lung disorders, unspecified
+    code: drug_induced_interstitial_lung
+    next: t_J70_4
+  - text: smoke inhalation
+    code: smoke_inhalation
+    next: t_J70_5
+  - text: specified external agents
+    code: specified_external_agents
+    next: t_J70_8
+  - text: unspecified external agent
+    code: unspecified_external_agent
+    next: t_J70_9
+- id: t_J70_0
+  type: terminal
+  code: J70.0
+  description: Acute pulmonary manifestations due to radiation
+- id: t_J70_1
+  type: terminal
+  code: J70.1
+  description: Chronic and other pulmonary manifestations due to radiation
+- id: t_J70_2
+  type: terminal
+  code: J70.2
+  description: Acute drug-induced interstitial lung disorders
+- id: t_J70_3
+  type: terminal
+  code: J70.3
+  description: Chronic drug-induced interstitial lung disorders
+- id: t_J70_4
+  type: terminal
+  code: J70.4
+  description: Drug-induced interstitial lung disorders, unspecified
+- id: t_J70_5
+  type: terminal
+  code: J70.5
+  description: Respiratory conditions due to smoke inhalation
+- id: t_J70_8
+  type: terminal
+  code: J70.8
+  description: Respiratory conditions due to other specified external agents
+- id: t_J70_9
+  type: terminal
+  code: J70.9
+  description: Respiratory conditions due to unspecified external agent

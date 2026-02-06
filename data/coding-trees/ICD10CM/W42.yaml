@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W42
+  title: Exposure to noise
+  description: Guided coding for exposure to noise
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W42
+nodes:
+- id: q_W42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: supersonic waves
+    code: supersonic_waves
+    next: q_W42_0
+  - text: other noise
+    code: other_noise
+    next: q_W42_9
+- id: q_W42_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W42_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W42_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W42_0XXS
+- id: q_W42_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W42_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W42_9XXD
+  - text: sequela
+    code: sequela
+    next: t_W42_9XXS
+- id: t_W42_0XXA
+  type: terminal
+  code: W42.0XXA
+  description: Exposure to supersonic waves, initial encounter
+- id: t_W42_0XXD
+  type: terminal
+  code: W42.0XXD
+  description: Exposure to supersonic waves, subsequent encounter
+- id: t_W42_0XXS
+  type: terminal
+  code: W42.0XXS
+  description: Exposure to supersonic waves, sequela
+- id: t_W42_9XXA
+  type: terminal
+  code: W42.9XXA
+  description: Exposure to other noise, initial encounter
+- id: t_W42_9XXD
+  type: terminal
+  code: W42.9XXD
+  description: Exposure to other noise, subsequent encounter
+- id: t_W42_9XXS
+  type: terminal
+  code: W42.9XXS
+  description: Exposure to other noise, sequela

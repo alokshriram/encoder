@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K46
+  title: Unspecified abdominal hernia
+  description: Guided coding for unspecified abdominal hernia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K46
+nodes:
+- id: q_K46
+  type: question
+  question: Are complications present?
+  answers:
+  - text: with obstruction, without gangrene
+    code: with_obstruction_without_gangr
+    next: t_K46_0
+  - text: with gangrene
+    code: with_gangrene
+    next: t_K46_1
+  - text: without obstruction or gangrene
+    code: without_obstruction_or_gangren
+    next: t_K46_9
+- id: t_K46_0
+  type: terminal
+  code: K46.0
+  description: Unspecified abdominal hernia with obstruction, without gangrene
+- id: t_K46_1
+  type: terminal
+  code: K46.1
+  description: Unspecified abdominal hernia with gangrene
+- id: t_K46_9
+  type: terminal
+  code: K46.9
+  description: Unspecified abdominal hernia without obstruction or gangrene

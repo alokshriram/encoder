@@ -1,0 +1,120 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z94
+  title: Transplanted organ and tissue status
+  description: Guided coding for transplanted organ and tissue status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z94
+nodes:
+- id: q_Z94
+  type: question
+  question: 'Select the specific type of transplanted organ and tissue status:'
+  answers:
+  - text: Kidney transplant status
+    code: kidney_transplant_status
+    next: t_Z94_0
+  - text: Heart transplant status
+    code: heart_transplant_status
+    next: t_Z94_1
+  - text: Lung transplant status
+    code: lung_transplant_status
+    next: t_Z94_2
+  - text: Heart and lungs transplant status
+    code: heart_and_lungs_transplant_sta
+    next: t_Z94_3
+  - text: Liver transplant status
+    code: liver_transplant_status
+    next: t_Z94_4
+  - text: Skin transplant status
+    code: skin_transplant_status
+    next: t_Z94_5
+  - text: Bone transplant status
+    code: bone_transplant_status
+    next: t_Z94_6
+  - text: Corneal transplant status
+    code: corneal_transplant_status
+    next: t_Z94_7
+  - text: Other transplanted organ and tissue status
+    code: other_transplanted_organ_and_t
+    next: q_Z94_8
+  - text: unspecified
+    code: unspecified
+    next: t_Z94_9
+- id: q_Z94_8
+  type: question
+  question: 'Select the specific type of other transplanted organ and tissue status:'
+  answers:
+  - text: Bone marrow transplant status
+    code: bone_marrow_transplant_status
+    next: t_Z94_81
+  - text: Intestine transplant status
+    code: intestine_transplant_status
+    next: t_Z94_82
+  - text: Pancreas transplant status
+    code: pancreas_transplant_status
+    next: t_Z94_83
+  - text: Stem cells transplant status
+    code: stem_cells_transplant_status
+    next: t_Z94_84
+  - text: Other transplanted organ and tissue status
+    code: other_transplanted_organ_and_t
+    next: t_Z94_89
+- id: t_Z94_0
+  type: terminal
+  code: Z94.0
+  description: Kidney transplant status
+- id: t_Z94_1
+  type: terminal
+  code: Z94.1
+  description: Heart transplant status
+- id: t_Z94_2
+  type: terminal
+  code: Z94.2
+  description: Lung transplant status
+- id: t_Z94_3
+  type: terminal
+  code: Z94.3
+  description: Heart and lungs transplant status
+- id: t_Z94_4
+  type: terminal
+  code: Z94.4
+  description: Liver transplant status
+- id: t_Z94_5
+  type: terminal
+  code: Z94.5
+  description: Skin transplant status
+- id: t_Z94_6
+  type: terminal
+  code: Z94.6
+  description: Bone transplant status
+- id: t_Z94_7
+  type: terminal
+  code: Z94.7
+  description: Corneal transplant status
+- id: t_Z94_81
+  type: terminal
+  code: Z94.81
+  description: Bone marrow transplant status
+- id: t_Z94_82
+  type: terminal
+  code: Z94.82
+  description: Intestine transplant status
+- id: t_Z94_83
+  type: terminal
+  code: Z94.83
+  description: Pancreas transplant status
+- id: t_Z94_84
+  type: terminal
+  code: Z94.84
+  description: Stem cells transplant status
+- id: t_Z94_89
+  type: terminal
+  code: Z94.89
+  description: Other transplanted organ and tissue status
+- id: t_Z94_9
+  type: terminal
+  code: Z94.9
+  description: Transplanted organ and tissue status, unspecified

@@ -1,0 +1,1359 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I82
+  title: Other venous embolism and thrombosis
+  description: Guided coding for other venous embolism and thrombosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I82
+nodes:
+- id: q_I82
+  type: question
+  question: 'Select the specific type of other venous embolism and thrombosis:'
+  answers:
+  - text: Budd-Chiari syndrome
+    code: budd_chiari_syndrome
+    next: t_I82_0
+  - text: Thrombophlebitis migrans
+    code: thrombophlebitis_migrans
+    next: t_I82_1
+  - text: Embolism and thrombosis of vena cava and other thoracic veins
+    code: embolism_and_thrombosis_of_ven
+    next: q_I82_2
+  - text: Embolism and thrombosis of renal vein
+    code: embolism_and_thrombosis_of_ren
+    next: t_I82_3
+  - text: Acute embolism and thrombosis of deep veins of lower extremity
+    code: acute_embolism_and_thrombosis_
+    next: q_I82_4
+  - text: Chronic embolism and thrombosis of deep veins of lower extremity
+    code: chronic_embolism_and_thrombosi
+    next: q_I82_5
+  - text: Acute embolism and thrombosis of veins of upper extremity
+    code: acute_embolism_and_thrombosis__2
+    next: q_I82_6
+  - text: Chronic embolism and thrombosis of veins of upper extremity
+    code: chronic_embolism_and_thrombosi_2
+    next: q_I82_7
+  - text: Embolism and thrombosis of other specified veins
+    code: embolism_and_thrombosis_of_oth
+    next: q_I82_8
+  - text: Embolism and thrombosis of unspecified vein
+    code: embolism_and_thrombosis_of_uns
+    next: q_I82_9
+  - text: Embolism and thrombosis of axillary vein
+    code: embolism_and_thrombosis_of_axi
+    next: q_I82_A
+  - text: Embolism and thrombosis of subclavian vein
+    code: embolism_and_thrombosis_of_sub
+    next: q_I82_B
+  - text: Embolism and thrombosis of internal jugular vein
+    code: embolism_and_thrombosis_of_int
+    next: q_I82_C
+- id: q_I82_21
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of superior vena cava
+    code: acute_embolism_and_thrombosis_
+    next: t_I82_210
+  - text: Chronic embolism and thrombosis of superior vena cava
+    code: chronic_embolism_and_thrombosi
+    next: t_I82_211
+- id: q_I82_22
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of inferior vena cava
+    code: acute_embolism_and_thrombosis_
+    next: t_I82_220
+  - text: Chronic embolism and thrombosis of inferior vena cava
+    code: chronic_embolism_and_thrombosi
+    next: t_I82_221
+- id: q_I82_29
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of other thoracic veins
+    code: acute_embolism_and_thrombosis_
+    next: t_I82_290
+  - text: Chronic embolism and thrombosis of other thoracic veins
+    code: chronic_embolism_and_thrombosi
+    next: t_I82_291
+- id: q_I82_2
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: superior vena cava
+    code: superior_vena_cava
+    next: q_I82_21
+  - text: inferior vena cava
+    code: inferior_vena_cava
+    next: q_I82_22
+  - text: other thoracic veins
+    code: other_thoracic_veins
+    next: q_I82_29
+- id: q_I82_40
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I82_401
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I82_402
+  - text: bilateral
+    code: bilateral
+    next: t_I82_403
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I82_409
+- id: q_I82_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right femoral vein
+    code: right_femoral_vein
+    next: t_I82_411
+  - text: left femoral vein
+    code: left_femoral_vein
+    next: t_I82_412
+  - text: bilateral
+    code: bilateral
+    next: t_I82_413
+  - text: unspecified femoral vein
+    code: unspecified_femoral_vein
+    next: t_I82_419
+- id: q_I82_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right iliac vein
+    code: right_iliac_vein
+    next: t_I82_421
+  - text: left iliac vein
+    code: left_iliac_vein
+    next: t_I82_422
+  - text: bilateral
+    code: bilateral
+    next: t_I82_423
+  - text: unspecified iliac vein
+    code: unspecified_iliac_vein
+    next: t_I82_429
+- id: q_I82_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right popliteal vein
+    code: right_popliteal_vein
+    next: t_I82_431
+  - text: left popliteal vein
+    code: left_popliteal_vein
+    next: t_I82_432
+  - text: bilateral
+    code: bilateral
+    next: t_I82_433
+  - text: unspecified popliteal vein
+    code: unspecified_popliteal_vein
+    next: t_I82_439
+- id: q_I82_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibial vein
+    code: right_tibial_vein
+    next: t_I82_441
+  - text: left tibial vein
+    code: left_tibial_vein
+    next: t_I82_442
+  - text: bilateral
+    code: bilateral
+    next: t_I82_443
+  - text: unspecified tibial vein
+    code: unspecified_tibial_vein
+    next: t_I82_449
+- id: q_I82_45
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right peroneal vein
+    code: right_peroneal_vein
+    next: t_I82_451
+  - text: left peroneal vein
+    code: left_peroneal_vein
+    next: t_I82_452
+  - text: bilateral
+    code: bilateral
+    next: t_I82_453
+  - text: unspecified peroneal vein
+    code: unspecified_peroneal_vein
+    next: t_I82_459
+- id: q_I82_46
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right calf muscular vein
+    code: right_calf_muscular_vein
+    next: t_I82_461
+  - text: left calf muscular vein
+    code: left_calf_muscular_vein
+    next: t_I82_462
+  - text: bilateral
+    code: bilateral
+    next: t_I82_463
+  - text: unspecified calf muscular vein
+    code: unspecified_calf_muscular_vein
+    next: t_I82_469
+- id: q_I82_49
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I82_491
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I82_492
+  - text: bilateral
+    code: bilateral
+    next: t_I82_493
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I82_499
+- id: q_I82_4Y
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right proximal lower extremity
+    code: right_proximal_lower_extremity
+    next: t_I82_4Y1
+  - text: left proximal lower extremity
+    code: left_proximal_lower_extremity
+    next: t_I82_4Y2
+  - text: bilateral
+    code: bilateral
+    next: t_I82_4Y3
+  - text: unspecified proximal lower extremity
+    code: unspecified_proximal_lower_ext
+    next: t_I82_4Y9
+- id: q_I82_4Z
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right distal lower extremity
+    code: right_distal_lower_extremity
+    next: t_I82_4Z1
+  - text: left distal lower extremity
+    code: left_distal_lower_extremity
+    next: t_I82_4Z2
+  - text: bilateral
+    code: bilateral
+    next: t_I82_4Z3
+  - text: unspecified distal lower extremity
+    code: unspecified_distal_lower_extre
+    next: t_I82_4Z9
+- id: q_I82_4
+  type: question
+  question: 'Select the specific type of acute embolism and thrombosis of deep veins of lower extremity:'
+  answers:
+  - text: unspecified deep veins of lower extremity
+    code: unspecified_deep_veins_of_lowe
+    next: q_I82_40
+  - text: femoral vein
+    code: femoral_vein
+    next: q_I82_41
+  - text: iliac vein
+    code: iliac_vein
+    next: q_I82_42
+  - text: popliteal vein
+    code: popliteal_vein
+    next: q_I82_43
+  - text: tibial vein
+    code: tibial_vein
+    next: q_I82_44
+  - text: peroneal vein
+    code: peroneal_vein
+    next: q_I82_45
+  - text: calf muscular vein
+    code: calf_muscular_vein
+    next: q_I82_46
+  - text: other specified deep vein of lower extremity
+    code: other_specified_deep_vein_of_l
+    next: q_I82_49
+  - text: unspecified deep veins of proximal lower extremity
+    code: unspecified_deep_veins_of_prox
+    next: q_I82_4Y
+  - text: unspecified deep veins of distal lower extremity
+    code: unspecified_deep_veins_of_dist
+    next: q_I82_4Z
+- id: q_I82_50
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I82_501
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I82_502
+  - text: bilateral
+    code: bilateral
+    next: t_I82_503
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I82_509
+- id: q_I82_51
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right femoral vein
+    code: right_femoral_vein
+    next: t_I82_511
+  - text: left femoral vein
+    code: left_femoral_vein
+    next: t_I82_512
+  - text: bilateral
+    code: bilateral
+    next: t_I82_513
+  - text: unspecified femoral vein
+    code: unspecified_femoral_vein
+    next: t_I82_519
+- id: q_I82_52
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right iliac vein
+    code: right_iliac_vein
+    next: t_I82_521
+  - text: left iliac vein
+    code: left_iliac_vein
+    next: t_I82_522
+  - text: bilateral
+    code: bilateral
+    next: t_I82_523
+  - text: unspecified iliac vein
+    code: unspecified_iliac_vein
+    next: t_I82_529
+- id: q_I82_53
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right popliteal vein
+    code: right_popliteal_vein
+    next: t_I82_531
+  - text: left popliteal vein
+    code: left_popliteal_vein
+    next: t_I82_532
+  - text: bilateral
+    code: bilateral
+    next: t_I82_533
+  - text: unspecified popliteal vein
+    code: unspecified_popliteal_vein
+    next: t_I82_539
+- id: q_I82_54
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibial vein
+    code: right_tibial_vein
+    next: t_I82_541
+  - text: left tibial vein
+    code: left_tibial_vein
+    next: t_I82_542
+  - text: bilateral
+    code: bilateral
+    next: t_I82_543
+  - text: unspecified tibial vein
+    code: unspecified_tibial_vein
+    next: t_I82_549
+- id: q_I82_55
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right peroneal vein
+    code: right_peroneal_vein
+    next: t_I82_551
+  - text: left peroneal vein
+    code: left_peroneal_vein
+    next: t_I82_552
+  - text: bilateral
+    code: bilateral
+    next: t_I82_553
+  - text: unspecified peroneal vein
+    code: unspecified_peroneal_vein
+    next: t_I82_559
+- id: q_I82_56
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right calf muscular vein
+    code: right_calf_muscular_vein
+    next: t_I82_561
+  - text: left calf muscular vein
+    code: left_calf_muscular_vein
+    next: t_I82_562
+  - text: bilateral
+    code: bilateral
+    next: t_I82_563
+  - text: unspecified calf muscular vein
+    code: unspecified_calf_muscular_vein
+    next: t_I82_569
+- id: q_I82_59
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I82_591
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I82_592
+  - text: bilateral
+    code: bilateral
+    next: t_I82_593
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I82_599
+- id: q_I82_5Y
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right proximal lower extremity
+    code: right_proximal_lower_extremity
+    next: t_I82_5Y1
+  - text: left proximal lower extremity
+    code: left_proximal_lower_extremity
+    next: t_I82_5Y2
+  - text: bilateral
+    code: bilateral
+    next: t_I82_5Y3
+  - text: unspecified proximal lower extremity
+    code: unspecified_proximal_lower_ext
+    next: t_I82_5Y9
+- id: q_I82_5Z
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right distal lower extremity
+    code: right_distal_lower_extremity
+    next: t_I82_5Z1
+  - text: left distal lower extremity
+    code: left_distal_lower_extremity
+    next: t_I82_5Z2
+  - text: bilateral
+    code: bilateral
+    next: t_I82_5Z3
+  - text: unspecified distal lower extremity
+    code: unspecified_distal_lower_extre
+    next: t_I82_5Z9
+- id: q_I82_5
+  type: question
+  question: 'Select the specific type of chronic embolism and thrombosis of deep veins of lower extremity:'
+  answers:
+  - text: unspecified deep veins of lower extremity
+    code: unspecified_deep_veins_of_lowe
+    next: q_I82_50
+  - text: femoral vein
+    code: femoral_vein
+    next: q_I82_51
+  - text: iliac vein
+    code: iliac_vein
+    next: q_I82_52
+  - text: popliteal vein
+    code: popliteal_vein
+    next: q_I82_53
+  - text: tibial vein
+    code: tibial_vein
+    next: q_I82_54
+  - text: peroneal vein
+    code: peroneal_vein
+    next: q_I82_55
+  - text: calf muscular vein
+    code: calf_muscular_vein
+    next: q_I82_56
+  - text: other specified deep vein of lower extremity
+    code: other_specified_deep_vein_of_l
+    next: q_I82_59
+  - text: unspecified deep veins of proximal lower extremity
+    code: unspecified_deep_veins_of_prox
+    next: q_I82_5Y
+  - text: unspecified deep veins of distal lower extremity
+    code: unspecified_deep_veins_of_dist
+    next: q_I82_5Z
+- id: q_I82_60
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_601
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_602
+  - text: bilateral
+    code: bilateral
+    next: t_I82_603
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_609
+- id: q_I82_61
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_611
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_612
+  - text: bilateral
+    code: bilateral
+    next: t_I82_613
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_619
+- id: q_I82_62
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_621
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_622
+  - text: bilateral
+    code: bilateral
+    next: t_I82_623
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_629
+- id: q_I82_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified veins of upper extremity
+    code: unspecified_veins_of_upper_ext
+    next: q_I82_60
+  - text: superficial veins of upper extremity
+    code: superficial_veins_of_upper_ext
+    next: q_I82_61
+  - text: deep veins of upper extremity
+    code: deep_veins_of_upper_extremity
+    next: q_I82_62
+- id: q_I82_70
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_701
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_702
+  - text: bilateral
+    code: bilateral
+    next: t_I82_703
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_709
+- id: q_I82_71
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_711
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_712
+  - text: bilateral
+    code: bilateral
+    next: t_I82_713
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_719
+- id: q_I82_72
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I82_721
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I82_722
+  - text: bilateral
+    code: bilateral
+    next: t_I82_723
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I82_729
+- id: q_I82_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified veins of upper extremity
+    code: unspecified_veins_of_upper_ext
+    next: q_I82_70
+  - text: superficial veins of upper extremity
+    code: superficial_veins_of_upper_ext
+    next: q_I82_71
+  - text: deep veins of upper extremity
+    code: deep_veins_of_upper_extremity
+    next: q_I82_72
+- id: q_I82_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I82_811
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I82_812
+  - text: bilateral
+    code: bilateral
+    next: t_I82_813
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I82_819
+- id: q_I82_89
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of other specified veins
+    code: acute_embolism_and_thrombosis_
+    next: t_I82_890
+  - text: Chronic embolism and thrombosis of other specified veins
+    code: chronic_embolism_and_thrombosi
+    next: t_I82_891
+- id: q_I82_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: superficial veins of lower extremities
+    code: superficial_veins_of_lower_ext
+    next: q_I82_81
+  - text: Embolism and thrombosis of other specified veins
+    code: embolism_and_thrombosis_of_oth
+    next: q_I82_89
+- id: q_I82_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of unspecified vein
+    code: acute_embolism_and_thrombosis_
+    next: t_I82_90
+  - text: Chronic embolism and thrombosis of unspecified vein
+    code: chronic_embolism_and_thrombosi
+    next: t_I82_91
+- id: q_I82_A1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axillary vein
+    code: right_axillary_vein
+    next: t_I82_A11
+  - text: left axillary vein
+    code: left_axillary_vein
+    next: t_I82_A12
+  - text: bilateral
+    code: bilateral
+    next: t_I82_A13
+  - text: unspecified axillary vein
+    code: unspecified_axillary_vein
+    next: t_I82_A19
+- id: q_I82_A2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axillary vein
+    code: right_axillary_vein
+    next: t_I82_A21
+  - text: left axillary vein
+    code: left_axillary_vein
+    next: t_I82_A22
+  - text: bilateral
+    code: bilateral
+    next: t_I82_A23
+  - text: unspecified axillary vein
+    code: unspecified_axillary_vein
+    next: t_I82_A29
+- id: q_I82_A
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of axillary vein
+    code: acute_embolism_and_thrombosis_
+    next: q_I82_A1
+  - text: Chronic embolism and thrombosis of axillary vein
+    code: chronic_embolism_and_thrombosi
+    next: q_I82_A2
+- id: q_I82_B1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right subclavian vein
+    code: right_subclavian_vein
+    next: t_I82_B11
+  - text: left subclavian vein
+    code: left_subclavian_vein
+    next: t_I82_B12
+  - text: bilateral
+    code: bilateral
+    next: t_I82_B13
+  - text: unspecified subclavian vein
+    code: unspecified_subclavian_vein
+    next: t_I82_B19
+- id: q_I82_B2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right subclavian vein
+    code: right_subclavian_vein
+    next: t_I82_B21
+  - text: left subclavian vein
+    code: left_subclavian_vein
+    next: t_I82_B22
+  - text: bilateral
+    code: bilateral
+    next: t_I82_B23
+  - text: unspecified subclavian vein
+    code: unspecified_subclavian_vein
+    next: t_I82_B29
+- id: q_I82_B
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of subclavian vein
+    code: acute_embolism_and_thrombosis_
+    next: q_I82_B1
+  - text: Chronic embolism and thrombosis of subclavian vein
+    code: chronic_embolism_and_thrombosi
+    next: q_I82_B2
+- id: q_I82_C1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right internal jugular vein
+    code: right_internal_jugular_vein
+    next: t_I82_C11
+  - text: left internal jugular vein
+    code: left_internal_jugular_vein
+    next: t_I82_C12
+  - text: bilateral
+    code: bilateral
+    next: t_I82_C13
+  - text: unspecified internal jugular vein
+    code: unspecified_internal_jugular_v
+    next: t_I82_C19
+- id: q_I82_C2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right internal jugular vein
+    code: right_internal_jugular_vein
+    next: t_I82_C21
+  - text: left internal jugular vein
+    code: left_internal_jugular_vein
+    next: t_I82_C22
+  - text: bilateral
+    code: bilateral
+    next: t_I82_C23
+  - text: unspecified internal jugular vein
+    code: unspecified_internal_jugular_v
+    next: t_I82_C29
+- id: q_I82_C
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute embolism and thrombosis of internal jugular vein
+    code: acute_embolism_and_thrombosis_
+    next: q_I82_C1
+  - text: Chronic embolism and thrombosis of internal jugular vein
+    code: chronic_embolism_and_thrombosi
+    next: q_I82_C2
+- id: t_I82_0
+  type: terminal
+  code: I82.0
+  description: Budd-Chiari syndrome
+- id: t_I82_1
+  type: terminal
+  code: I82.1
+  description: Thrombophlebitis migrans
+- id: t_I82_210
+  type: terminal
+  code: I82.210
+  description: Acute embolism and thrombosis of superior vena cava
+- id: t_I82_211
+  type: terminal
+  code: I82.211
+  description: Chronic embolism and thrombosis of superior vena cava
+- id: t_I82_220
+  type: terminal
+  code: I82.220
+  description: Acute embolism and thrombosis of inferior vena cava
+- id: t_I82_221
+  type: terminal
+  code: I82.221
+  description: Chronic embolism and thrombosis of inferior vena cava
+- id: t_I82_290
+  type: terminal
+  code: I82.290
+  description: Acute embolism and thrombosis of other thoracic veins
+- id: t_I82_291
+  type: terminal
+  code: I82.291
+  description: Chronic embolism and thrombosis of other thoracic veins
+- id: t_I82_3
+  type: terminal
+  code: I82.3
+  description: Embolism and thrombosis of renal vein
+- id: t_I82_401
+  type: terminal
+  code: I82.401
+  description: Acute embolism and thrombosis of unspecified deep veins of right lower extremity
+- id: t_I82_402
+  type: terminal
+  code: I82.402
+  description: Acute embolism and thrombosis of unspecified deep veins of left lower extremity
+- id: t_I82_403
+  type: terminal
+  code: I82.403
+  description: Acute embolism and thrombosis of unspecified deep veins of lower extremity, bilateral
+- id: t_I82_409
+  type: terminal
+  code: I82.409
+  description: Acute embolism and thrombosis of unspecified deep veins of unspecified lower extremity
+- id: t_I82_411
+  type: terminal
+  code: I82.411
+  description: Acute embolism and thrombosis of right femoral vein
+- id: t_I82_412
+  type: terminal
+  code: I82.412
+  description: Acute embolism and thrombosis of left femoral vein
+- id: t_I82_413
+  type: terminal
+  code: I82.413
+  description: Acute embolism and thrombosis of femoral vein, bilateral
+- id: t_I82_419
+  type: terminal
+  code: I82.419
+  description: Acute embolism and thrombosis of unspecified femoral vein
+- id: t_I82_421
+  type: terminal
+  code: I82.421
+  description: Acute embolism and thrombosis of right iliac vein
+- id: t_I82_422
+  type: terminal
+  code: I82.422
+  description: Acute embolism and thrombosis of left iliac vein
+- id: t_I82_423
+  type: terminal
+  code: I82.423
+  description: Acute embolism and thrombosis of iliac vein, bilateral
+- id: t_I82_429
+  type: terminal
+  code: I82.429
+  description: Acute embolism and thrombosis of unspecified iliac vein
+- id: t_I82_431
+  type: terminal
+  code: I82.431
+  description: Acute embolism and thrombosis of right popliteal vein
+- id: t_I82_432
+  type: terminal
+  code: I82.432
+  description: Acute embolism and thrombosis of left popliteal vein
+- id: t_I82_433
+  type: terminal
+  code: I82.433
+  description: Acute embolism and thrombosis of popliteal vein, bilateral
+- id: t_I82_439
+  type: terminal
+  code: I82.439
+  description: Acute embolism and thrombosis of unspecified popliteal vein
+- id: t_I82_441
+  type: terminal
+  code: I82.441
+  description: Acute embolism and thrombosis of right tibial vein
+- id: t_I82_442
+  type: terminal
+  code: I82.442
+  description: Acute embolism and thrombosis of left tibial vein
+- id: t_I82_443
+  type: terminal
+  code: I82.443
+  description: Acute embolism and thrombosis of tibial vein, bilateral
+- id: t_I82_449
+  type: terminal
+  code: I82.449
+  description: Acute embolism and thrombosis of unspecified tibial vein
+- id: t_I82_451
+  type: terminal
+  code: I82.451
+  description: Acute embolism and thrombosis of right peroneal vein
+- id: t_I82_452
+  type: terminal
+  code: I82.452
+  description: Acute embolism and thrombosis of left peroneal vein
+- id: t_I82_453
+  type: terminal
+  code: I82.453
+  description: Acute embolism and thrombosis of peroneal vein, bilateral
+- id: t_I82_459
+  type: terminal
+  code: I82.459
+  description: Acute embolism and thrombosis of unspecified peroneal vein
+- id: t_I82_461
+  type: terminal
+  code: I82.461
+  description: Acute embolism and thrombosis of right calf muscular vein
+- id: t_I82_462
+  type: terminal
+  code: I82.462
+  description: Acute embolism and thrombosis of left calf muscular vein
+- id: t_I82_463
+  type: terminal
+  code: I82.463
+  description: Acute embolism and thrombosis of calf muscular vein, bilateral
+- id: t_I82_469
+  type: terminal
+  code: I82.469
+  description: Acute embolism and thrombosis of unspecified calf muscular vein
+- id: t_I82_491
+  type: terminal
+  code: I82.491
+  description: Acute embolism and thrombosis of other specified deep vein of right lower extremity
+- id: t_I82_492
+  type: terminal
+  code: I82.492
+  description: Acute embolism and thrombosis of other specified deep vein of left lower extremity
+- id: t_I82_493
+  type: terminal
+  code: I82.493
+  description: Acute embolism and thrombosis of other specified deep vein of lower extremity, bilateral
+- id: t_I82_499
+  type: terminal
+  code: I82.499
+  description: Acute embolism and thrombosis of other specified deep vein of unspecified lower extremity
+- id: t_I82_4Y1
+  type: terminal
+  code: I82.4Y1
+  description: Acute embolism and thrombosis of unspecified deep veins of right proximal lower extremity
+- id: t_I82_4Y2
+  type: terminal
+  code: I82.4Y2
+  description: Acute embolism and thrombosis of unspecified deep veins of left proximal lower extremity
+- id: t_I82_4Y3
+  type: terminal
+  code: I82.4Y3
+  description: Acute embolism and thrombosis of unspecified deep veins of proximal lower extremity, bilateral
+- id: t_I82_4Y9
+  type: terminal
+  code: I82.4Y9
+  description: Acute embolism and thrombosis of unspecified deep veins of unspecified proximal lower extremity
+- id: t_I82_4Z1
+  type: terminal
+  code: I82.4Z1
+  description: Acute embolism and thrombosis of unspecified deep veins of right distal lower extremity
+- id: t_I82_4Z2
+  type: terminal
+  code: I82.4Z2
+  description: Acute embolism and thrombosis of unspecified deep veins of left distal lower extremity
+- id: t_I82_4Z3
+  type: terminal
+  code: I82.4Z3
+  description: Acute embolism and thrombosis of unspecified deep veins of distal lower extremity, bilateral
+- id: t_I82_4Z9
+  type: terminal
+  code: I82.4Z9
+  description: Acute embolism and thrombosis of unspecified deep veins of unspecified distal lower extremity
+- id: t_I82_501
+  type: terminal
+  code: I82.501
+  description: Chronic embolism and thrombosis of unspecified deep veins of right lower extremity
+- id: t_I82_502
+  type: terminal
+  code: I82.502
+  description: Chronic embolism and thrombosis of unspecified deep veins of left lower extremity
+- id: t_I82_503
+  type: terminal
+  code: I82.503
+  description: Chronic embolism and thrombosis of unspecified deep veins of lower extremity, bilateral
+- id: t_I82_509
+  type: terminal
+  code: I82.509
+  description: Chronic embolism and thrombosis of unspecified deep veins of unspecified lower extremity
+- id: t_I82_511
+  type: terminal
+  code: I82.511
+  description: Chronic embolism and thrombosis of right femoral vein
+- id: t_I82_512
+  type: terminal
+  code: I82.512
+  description: Chronic embolism and thrombosis of left femoral vein
+- id: t_I82_513
+  type: terminal
+  code: I82.513
+  description: Chronic embolism and thrombosis of femoral vein, bilateral
+- id: t_I82_519
+  type: terminal
+  code: I82.519
+  description: Chronic embolism and thrombosis of unspecified femoral vein
+- id: t_I82_521
+  type: terminal
+  code: I82.521
+  description: Chronic embolism and thrombosis of right iliac vein
+- id: t_I82_522
+  type: terminal
+  code: I82.522
+  description: Chronic embolism and thrombosis of left iliac vein
+- id: t_I82_523
+  type: terminal
+  code: I82.523
+  description: Chronic embolism and thrombosis of iliac vein, bilateral
+- id: t_I82_529
+  type: terminal
+  code: I82.529
+  description: Chronic embolism and thrombosis of unspecified iliac vein
+- id: t_I82_531
+  type: terminal
+  code: I82.531
+  description: Chronic embolism and thrombosis of right popliteal vein
+- id: t_I82_532
+  type: terminal
+  code: I82.532
+  description: Chronic embolism and thrombosis of left popliteal vein
+- id: t_I82_533
+  type: terminal
+  code: I82.533
+  description: Chronic embolism and thrombosis of popliteal vein, bilateral
+- id: t_I82_539
+  type: terminal
+  code: I82.539
+  description: Chronic embolism and thrombosis of unspecified popliteal vein
+- id: t_I82_541
+  type: terminal
+  code: I82.541
+  description: Chronic embolism and thrombosis of right tibial vein
+- id: t_I82_542
+  type: terminal
+  code: I82.542
+  description: Chronic embolism and thrombosis of left tibial vein
+- id: t_I82_543
+  type: terminal
+  code: I82.543
+  description: Chronic embolism and thrombosis of tibial vein, bilateral
+- id: t_I82_549
+  type: terminal
+  code: I82.549
+  description: Chronic embolism and thrombosis of unspecified tibial vein
+- id: t_I82_551
+  type: terminal
+  code: I82.551
+  description: Chronic embolism and thrombosis of right peroneal vein
+- id: t_I82_552
+  type: terminal
+  code: I82.552
+  description: Chronic embolism and thrombosis of left peroneal vein
+- id: t_I82_553
+  type: terminal
+  code: I82.553
+  description: Chronic embolism and thrombosis of peroneal vein, bilateral
+- id: t_I82_559
+  type: terminal
+  code: I82.559
+  description: Chronic embolism and thrombosis of unspecified peroneal vein
+- id: t_I82_561
+  type: terminal
+  code: I82.561
+  description: Chronic embolism and thrombosis of right calf muscular vein
+- id: t_I82_562
+  type: terminal
+  code: I82.562
+  description: Chronic embolism and thrombosis of left calf muscular vein
+- id: t_I82_563
+  type: terminal
+  code: I82.563
+  description: Chronic embolism and thrombosis of calf muscular vein, bilateral
+- id: t_I82_569
+  type: terminal
+  code: I82.569
+  description: Chronic embolism and thrombosis of unspecified calf muscular vein
+- id: t_I82_591
+  type: terminal
+  code: I82.591
+  description: Chronic embolism and thrombosis of other specified deep vein of right lower extremity
+- id: t_I82_592
+  type: terminal
+  code: I82.592
+  description: Chronic embolism and thrombosis of other specified deep vein of left lower extremity
+- id: t_I82_593
+  type: terminal
+  code: I82.593
+  description: Chronic embolism and thrombosis of other specified deep vein of lower extremity, bilateral
+- id: t_I82_599
+  type: terminal
+  code: I82.599
+  description: Chronic embolism and thrombosis of other specified deep vein of unspecified lower extremity
+- id: t_I82_5Y1
+  type: terminal
+  code: I82.5Y1
+  description: Chronic embolism and thrombosis of unspecified deep veins of right proximal lower extremity
+- id: t_I82_5Y2
+  type: terminal
+  code: I82.5Y2
+  description: Chronic embolism and thrombosis of unspecified deep veins of left proximal lower extremity
+- id: t_I82_5Y3
+  type: terminal
+  code: I82.5Y3
+  description: Chronic embolism and thrombosis of unspecified deep veins of proximal lower extremity, bilateral
+- id: t_I82_5Y9
+  type: terminal
+  code: I82.5Y9
+  description: Chronic embolism and thrombosis of unspecified deep veins of unspecified proximal lower extremity
+- id: t_I82_5Z1
+  type: terminal
+  code: I82.5Z1
+  description: Chronic embolism and thrombosis of unspecified deep veins of right distal lower extremity
+- id: t_I82_5Z2
+  type: terminal
+  code: I82.5Z2
+  description: Chronic embolism and thrombosis of unspecified deep veins of left distal lower extremity
+- id: t_I82_5Z3
+  type: terminal
+  code: I82.5Z3
+  description: Chronic embolism and thrombosis of unspecified deep veins of distal lower extremity, bilateral
+- id: t_I82_5Z9
+  type: terminal
+  code: I82.5Z9
+  description: Chronic embolism and thrombosis of unspecified deep veins of unspecified distal lower extremity
+- id: t_I82_601
+  type: terminal
+  code: I82.601
+  description: Acute embolism and thrombosis of unspecified veins of right upper extremity
+- id: t_I82_602
+  type: terminal
+  code: I82.602
+  description: Acute embolism and thrombosis of unspecified veins of left upper extremity
+- id: t_I82_603
+  type: terminal
+  code: I82.603
+  description: Acute embolism and thrombosis of unspecified veins of upper extremity, bilateral
+- id: t_I82_609
+  type: terminal
+  code: I82.609
+  description: Acute embolism and thrombosis of unspecified veins of unspecified upper extremity
+- id: t_I82_611
+  type: terminal
+  code: I82.611
+  description: Acute embolism and thrombosis of superficial veins of right upper extremity
+- id: t_I82_612
+  type: terminal
+  code: I82.612
+  description: Acute embolism and thrombosis of superficial veins of left upper extremity
+- id: t_I82_613
+  type: terminal
+  code: I82.613
+  description: Acute embolism and thrombosis of superficial veins of upper extremity, bilateral
+- id: t_I82_619
+  type: terminal
+  code: I82.619
+  description: Acute embolism and thrombosis of superficial veins of unspecified upper extremity
+- id: t_I82_621
+  type: terminal
+  code: I82.621
+  description: Acute embolism and thrombosis of deep veins of right upper extremity
+- id: t_I82_622
+  type: terminal
+  code: I82.622
+  description: Acute embolism and thrombosis of deep veins of left upper extremity
+- id: t_I82_623
+  type: terminal
+  code: I82.623
+  description: Acute embolism and thrombosis of deep veins of upper extremity, bilateral
+- id: t_I82_629
+  type: terminal
+  code: I82.629
+  description: Acute embolism and thrombosis of deep veins of unspecified upper extremity
+- id: t_I82_701
+  type: terminal
+  code: I82.701
+  description: Chronic embolism and thrombosis of unspecified veins of right upper extremity
+- id: t_I82_702
+  type: terminal
+  code: I82.702
+  description: Chronic embolism and thrombosis of unspecified veins of left upper extremity
+- id: t_I82_703
+  type: terminal
+  code: I82.703
+  description: Chronic embolism and thrombosis of unspecified veins of upper extremity, bilateral
+- id: t_I82_709
+  type: terminal
+  code: I82.709
+  description: Chronic embolism and thrombosis of unspecified veins of unspecified upper extremity
+- id: t_I82_711
+  type: terminal
+  code: I82.711
+  description: Chronic embolism and thrombosis of superficial veins of right upper extremity
+- id: t_I82_712
+  type: terminal
+  code: I82.712
+  description: Chronic embolism and thrombosis of superficial veins of left upper extremity
+- id: t_I82_713
+  type: terminal
+  code: I82.713
+  description: Chronic embolism and thrombosis of superficial veins of upper extremity, bilateral
+- id: t_I82_719
+  type: terminal
+  code: I82.719
+  description: Chronic embolism and thrombosis of superficial veins of unspecified upper extremity
+- id: t_I82_721
+  type: terminal
+  code: I82.721
+  description: Chronic embolism and thrombosis of deep veins of right upper extremity
+- id: t_I82_722
+  type: terminal
+  code: I82.722
+  description: Chronic embolism and thrombosis of deep veins of left upper extremity
+- id: t_I82_723
+  type: terminal
+  code: I82.723
+  description: Chronic embolism and thrombosis of deep veins of upper extremity, bilateral
+- id: t_I82_729
+  type: terminal
+  code: I82.729
+  description: Chronic embolism and thrombosis of deep veins of unspecified upper extremity
+- id: t_I82_811
+  type: terminal
+  code: I82.811
+  description: Embolism and thrombosis of superficial veins of right lower extremity
+- id: t_I82_812
+  type: terminal
+  code: I82.812
+  description: Embolism and thrombosis of superficial veins of left lower extremity
+- id: t_I82_813
+  type: terminal
+  code: I82.813
+  description: Embolism and thrombosis of superficial veins of lower extremities, bilateral
+- id: t_I82_819
+  type: terminal
+  code: I82.819
+  description: Embolism and thrombosis of superficial veins of unspecified lower extremity
+- id: t_I82_890
+  type: terminal
+  code: I82.890
+  description: Acute embolism and thrombosis of other specified veins
+- id: t_I82_891
+  type: terminal
+  code: I82.891
+  description: Chronic embolism and thrombosis of other specified veins
+- id: t_I82_90
+  type: terminal
+  code: I82.90
+  description: Acute embolism and thrombosis of unspecified vein
+- id: t_I82_91
+  type: terminal
+  code: I82.91
+  description: Chronic embolism and thrombosis of unspecified vein
+- id: t_I82_A11
+  type: terminal
+  code: I82.A11
+  description: Acute embolism and thrombosis of right axillary vein
+- id: t_I82_A12
+  type: terminal
+  code: I82.A12
+  description: Acute embolism and thrombosis of left axillary vein
+- id: t_I82_A13
+  type: terminal
+  code: I82.A13
+  description: Acute embolism and thrombosis of axillary vein, bilateral
+- id: t_I82_A19
+  type: terminal
+  code: I82.A19
+  description: Acute embolism and thrombosis of unspecified axillary vein
+- id: t_I82_A21
+  type: terminal
+  code: I82.A21
+  description: Chronic embolism and thrombosis of right axillary vein
+- id: t_I82_A22
+  type: terminal
+  code: I82.A22
+  description: Chronic embolism and thrombosis of left axillary vein
+- id: t_I82_A23
+  type: terminal
+  code: I82.A23
+  description: Chronic embolism and thrombosis of axillary vein, bilateral
+- id: t_I82_A29
+  type: terminal
+  code: I82.A29
+  description: Chronic embolism and thrombosis of unspecified axillary vein
+- id: t_I82_B11
+  type: terminal
+  code: I82.B11
+  description: Acute embolism and thrombosis of right subclavian vein
+- id: t_I82_B12
+  type: terminal
+  code: I82.B12
+  description: Acute embolism and thrombosis of left subclavian vein
+- id: t_I82_B13
+  type: terminal
+  code: I82.B13
+  description: Acute embolism and thrombosis of subclavian vein, bilateral
+- id: t_I82_B19
+  type: terminal
+  code: I82.B19
+  description: Acute embolism and thrombosis of unspecified subclavian vein
+- id: t_I82_B21
+  type: terminal
+  code: I82.B21
+  description: Chronic embolism and thrombosis of right subclavian vein
+- id: t_I82_B22
+  type: terminal
+  code: I82.B22
+  description: Chronic embolism and thrombosis of left subclavian vein
+- id: t_I82_B23
+  type: terminal
+  code: I82.B23
+  description: Chronic embolism and thrombosis of subclavian vein, bilateral
+- id: t_I82_B29
+  type: terminal
+  code: I82.B29
+  description: Chronic embolism and thrombosis of unspecified subclavian vein
+- id: t_I82_C11
+  type: terminal
+  code: I82.C11
+  description: Acute embolism and thrombosis of right internal jugular vein
+- id: t_I82_C12
+  type: terminal
+  code: I82.C12
+  description: Acute embolism and thrombosis of left internal jugular vein
+- id: t_I82_C13
+  type: terminal
+  code: I82.C13
+  description: Acute embolism and thrombosis of internal jugular vein, bilateral
+- id: t_I82_C19
+  type: terminal
+  code: I82.C19
+  description: Acute embolism and thrombosis of unspecified internal jugular vein
+- id: t_I82_C21
+  type: terminal
+  code: I82.C21
+  description: Chronic embolism and thrombosis of right internal jugular vein
+- id: t_I82_C22
+  type: terminal
+  code: I82.C22
+  description: Chronic embolism and thrombosis of left internal jugular vein
+- id: t_I82_C23
+  type: terminal
+  code: I82.C23
+  description: Chronic embolism and thrombosis of internal jugular vein, bilateral
+- id: t_I82_C29
+  type: terminal
+  code: I82.C29
+  description: Chronic embolism and thrombosis of unspecified internal jugular vein

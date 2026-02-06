@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B16
+  title: Acute hepatitis B
+  description: Guided coding for acute hepatitis b
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B16
+nodes:
+- id: q_B16
+  type: question
+  question: 'Select the specific type of acute hepatitis b:'
+  answers:
+  - text: with delta-agent with hepatic coma
+    code: with_delta_agent_with_hepatic_
+    next: t_B16_0
+  - text: with delta-agent without hepatic coma
+    code: with_delta_agent_without_hepat
+    next: t_B16_1
+  - text: without delta-agent with hepatic coma
+    code: without_delta_agent_with_hepat
+    next: t_B16_2
+  - text: without delta-agent and without hepatic coma
+    code: without_delta_agent_and_withou
+    next: t_B16_9
+- id: t_B16_0
+  type: terminal
+  code: B16.0
+  description: Acute hepatitis B with delta-agent with hepatic coma
+- id: t_B16_1
+  type: terminal
+  code: B16.1
+  description: Acute hepatitis B with delta-agent without hepatic coma
+- id: t_B16_2
+  type: terminal
+  code: B16.2
+  description: Acute hepatitis B without delta-agent with hepatic coma
+- id: t_B16_9
+  type: terminal
+  code: B16.9
+  description: Acute hepatitis B without delta-agent and without hepatic coma

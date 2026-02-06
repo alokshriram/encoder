@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A71
+  title: Trachoma
+  description: Guided coding for trachoma
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A71
+nodes:
+- id: q_A71
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Initial stage of trachoma
+    code: initial_stage_of_trachoma
+    next: t_A71_0
+  - text: Active stage of trachoma
+    code: active_stage_of_trachoma
+    next: t_A71_1
+  - text: unspecified
+    code: unspecified
+    next: t_A71_9
+- id: t_A71_0
+  type: terminal
+  code: A71.0
+  description: Initial stage of trachoma
+- id: t_A71_1
+  type: terminal
+  code: A71.1
+  description: Active stage of trachoma
+- id: t_A71_9
+  type: terminal
+  code: A71.9
+  description: Trachoma, unspecified

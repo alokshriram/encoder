@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N92
+  title: Excessive, frequent and irregular menstruation
+  description: Guided coding for excessive, frequent and irregular menstruation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N92
+nodes:
+- id: q_N92
+  type: question
+  question: 'Select the specific type of excessive, frequent and irregular menstruation:'
+  answers:
+  - text: Excessive and frequent menstruation with regular cycle
+    code: excessive_and_frequent_menstru
+    next: t_N92_0
+  - text: Excessive and frequent menstruation with irregular cycle
+    code: excessive_and_frequent_menstru_2
+    next: t_N92_1
+  - text: Excessive menstruation at puberty
+    code: excessive_menstruation_at_pube
+    next: t_N92_2
+  - text: Ovulation bleeding
+    code: ovulation_bleeding
+    next: t_N92_3
+  - text: Excessive bleeding in the premenopausal period
+    code: excessive_bleeding_in_the_prem
+    next: t_N92_4
+  - text: Other specified irregular menstruation
+    code: other_specified_irregular_mens
+    next: t_N92_5
+  - text: Irregular menstruation, unspecified
+    code: irregular_menstruation_unspeci
+    next: t_N92_6
+- id: t_N92_0
+  type: terminal
+  code: N92.0
+  description: Excessive and frequent menstruation with regular cycle
+- id: t_N92_1
+  type: terminal
+  code: N92.1
+  description: Excessive and frequent menstruation with irregular cycle
+- id: t_N92_2
+  type: terminal
+  code: N92.2
+  description: Excessive menstruation at puberty
+- id: t_N92_3
+  type: terminal
+  code: N92.3
+  description: Ovulation bleeding
+- id: t_N92_4
+  type: terminal
+  code: N92.4
+  description: Excessive bleeding in the premenopausal period
+- id: t_N92_5
+  type: terminal
+  code: N92.5
+  description: Other specified irregular menstruation
+- id: t_N92_6
+  type: terminal
+  code: N92.6
+  description: Irregular menstruation, unspecified

@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F30
+  title: Manic episode
+  description: Guided coding for manic episode
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F30
+nodes:
+- id: q_F30
+  type: question
+  question: 'Select the specific type of manic episode:'
+  answers:
+  - text: without psychotic symptoms
+    code: without_psychotic_symptoms
+    next: q_F30_1
+  - text: severe with psychotic symptoms
+    code: severe_with_psychotic_symptoms
+    next: t_F30_2
+  - text: in partial remission
+    code: in_partial_remission
+    next: t_F30_3
+  - text: in full remission
+    code: in_full_remission
+    next: t_F30_4
+  - text: Other manic episodes
+    code: other_manic_episodes
+    next: t_F30_8
+  - text: unspecified
+    code: unspecified
+    next: t_F30_9
+- id: q_F30_1
+  type: question
+  question: What is the severity?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F30_10
+  - text: mild
+    code: mild
+    next: t_F30_11
+  - text: moderate
+    code: moderate
+    next: t_F30_12
+  - text: episode, severe, without psychotic symptoms
+    code: episode_severe_without_psychot
+    next: t_F30_13
+- id: t_F30_10
+  type: terminal
+  code: F30.10
+  description: Manic episode without psychotic symptoms, unspecified
+- id: t_F30_11
+  type: terminal
+  code: F30.11
+  description: Manic episode without psychotic symptoms, mild
+- id: t_F30_12
+  type: terminal
+  code: F30.12
+  description: Manic episode without psychotic symptoms, moderate
+- id: t_F30_13
+  type: terminal
+  code: F30.13
+  description: Manic episode, severe, without psychotic symptoms
+- id: t_F30_2
+  type: terminal
+  code: F30.2
+  description: Manic episode, severe with psychotic symptoms
+- id: t_F30_3
+  type: terminal
+  code: F30.3
+  description: Manic episode in partial remission
+- id: t_F30_4
+  type: terminal
+  code: F30.4
+  description: Manic episode in full remission
+- id: t_F30_8
+  type: terminal
+  code: F30.8
+  description: Other manic episodes
+- id: t_F30_9
+  type: terminal
+  code: F30.9
+  description: Manic episode, unspecified

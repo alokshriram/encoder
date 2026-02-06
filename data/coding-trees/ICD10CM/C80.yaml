@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C80
+  title: Malignant neoplasm without specification of site
+  description: Guided coding for malignant neoplasm without specification of site
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C80
+nodes:
+- id: q_C80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disseminated malignant neoplasm, unspecified
+    code: disseminated_malignant_neoplas
+    next: t_C80_0
+  - text: (primary) neoplasm, unspecified
+    code: primary_neoplasm_unspecified
+    next: t_C80_1
+  - text: associated with transplanted organ
+    code: associated_with_transplanted_o
+    next: t_C80_2
+- id: t_C80_0
+  type: terminal
+  code: C80.0
+  description: Disseminated malignant neoplasm, unspecified
+- id: t_C80_1
+  type: terminal
+  code: C80.1
+  description: Malignant (primary) neoplasm, unspecified
+- id: t_C80_2
+  type: terminal
+  code: C80.2
+  description: Malignant neoplasm associated with transplanted organ

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J21
+  title: Acute bronchiolitis
+  description: Guided coding for acute bronchiolitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J21
+nodes:
+- id: q_J21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to respiratory syncytial virus
+    code: due_to_respiratory_syncytial_v
+    next: t_J21_0
+  - text: due to human metapneumovirus
+    code: due_to_human_metapneumovirus
+    next: t_J21_1
+  - text: due to other specified organisms
+    code: due_to_other_specified_organis
+    next: t_J21_8
+  - text: unspecified
+    code: unspecified
+    next: t_J21_9
+- id: t_J21_0
+  type: terminal
+  code: J21.0
+  description: Acute bronchiolitis due to respiratory syncytial virus
+- id: t_J21_1
+  type: terminal
+  code: J21.1
+  description: Acute bronchiolitis due to human metapneumovirus
+- id: t_J21_8
+  type: terminal
+  code: J21.8
+  description: Acute bronchiolitis due to other specified organisms
+- id: t_J21_9
+  type: terminal
+  code: J21.9
+  description: Acute bronchiolitis, unspecified

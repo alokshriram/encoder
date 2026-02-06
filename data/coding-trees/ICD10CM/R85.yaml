@@ -1,0 +1,186 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R85
+  title: Abnormal findings in specimens from digestive organs and abdominal cavity
+  description: Guided coding for abnormal findings in specimens from digestive organs and abdominal cavity
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R85
+nodes:
+- id: q_R85
+  type: question
+  question: 'Select the specific type of abnormal findings in specimens from digestive organs and abdominal cavity:'
+  answers:
+  - text: level of enzymes in specimens from digestive organs and abdominal cavity
+    code: level_of_enzymes_in_specimens_
+    next: t_R85_0
+  - text: level of hormones in specimens from digestive organs and abdominal cavity
+    code: level_of_hormones_in_specimens
+    next: t_R85_1
+  - text: level of other drugs, medicaments and biological substances in specimens from digestive organs and abdominal cavity
+    code: level_of_other_drugs_medicamen
+    next: t_R85_2
+  - text: level of substances chiefly nonmedicinal as to source in specimens from digestive organs and abdominal cavity
+    code: level_of_substances_chiefly_no
+    next: t_R85_3
+  - text: immunological findings in specimens from digestive organs and abdominal cavity
+    code: immunological_findings_in_spec
+    next: t_R85_4
+  - text: microbiological findings in specimens from digestive organs and abdominal cavity
+    code: microbiological_findings_in_sp
+    next: t_R85_5
+  - text: cytological findings in specimens from digestive organs and abdominal cavity
+    code: cytological_findings_in_specim
+    next: q_R85_6
+  - text: histological findings in specimens from digestive organs and abdominal cavity
+    code: histological_findings_in_speci
+    next: t_R85_7
+  - text: Other abnormal findings in specimens from digestive organs and abdominal cavity
+    code: other_abnormal_findings_in_spe
+    next: q_R85_8
+  - text: Unspecified abnormal finding in specimens from digestive organs and abdominal cavity
+    code: unspecified_abnormal_finding_i
+    next: t_R85_9
+- id: q_R85_61
+  type: question
+  question: 'Select the specific type of abnormal cytologic smear of anus:'
+  answers:
+  - text: Atypical squamous cells of undetermined significance on cytologic smear of anus (ASC-US)
+    code: atypical_squamous_cells_of_und
+    next: t_R85_610
+  - text: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of anus (ASC-H)
+    code: atypical_squamous_cells_cannot
+    next: t_R85_611
+  - text: Low grade squamous intraepithelial lesion on cytologic smear of anus (LGSIL)
+    code: low_grade_squamous_intraepithe
+    next: t_R85_612
+  - text: High grade squamous intraepithelial lesion on cytologic smear of anus (HGSIL)
+    code: high_grade_squamous_intraepith
+    next: t_R85_613
+  - text: Cytologic evidence of malignancy on smear of anus
+    code: cytologic_evidence_of_malignan
+    next: t_R85_614
+  - text: Unsatisfactory cytologic smear of anus
+    code: unsatisfactory_cytologic_smear
+    next: t_R85_615
+  - text: Satisfactory anal smear but lacking transformation zone
+    code: satisfactory_anal_smear_but_la
+    next: t_R85_616
+  - text: Other abnormal cytological findings on specimens from anus
+    code: other_abnormal_cytological_fin
+    next: t_R85_618
+  - text: Unspecified abnormal cytological findings in specimens from anus
+    code: unspecified_abnormal_cytologic
+    next: t_R85_619
+- id: q_R85_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cytologic smear of anus
+    code: cytologic_smear_of_anus
+    next: q_R85_61
+  - text: other digestive organs and abdominal cavity
+    code: other_digestive_organs_and_abd
+    next: t_R85_69
+- id: q_R85_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anal high risk human papillomavirus (HPV) DNA test positive
+    code: anal_high_risk_human_papilloma
+    next: t_R85_81
+  - text: Anal low risk human papillomavirus (HPV) DNA test positive
+    code: anal_low_risk_human_papillomav
+    next: t_R85_82
+  - text: Other abnormal findings in specimens from digestive organs and abdominal cavity
+    code: other_abnormal_findings_in_spe
+    next: t_R85_89
+- id: t_R85_0
+  type: terminal
+  code: R85.0
+  description: Abnormal level of enzymes in specimens from digestive organs and abdominal cavity
+- id: t_R85_1
+  type: terminal
+  code: R85.1
+  description: Abnormal level of hormones in specimens from digestive organs and abdominal cavity
+- id: t_R85_2
+  type: terminal
+  code: R85.2
+  description: Abnormal level of other drugs, medicaments and biological substances in specimens from digestive organs and
+    abdominal cavity
+- id: t_R85_3
+  type: terminal
+  code: R85.3
+  description: Abnormal level of substances chiefly nonmedicinal as to source in specimens from digestive organs and abdominal
+    cavity
+- id: t_R85_4
+  type: terminal
+  code: R85.4
+  description: Abnormal immunological findings in specimens from digestive organs and abdominal cavity
+- id: t_R85_5
+  type: terminal
+  code: R85.5
+  description: Abnormal microbiological findings in specimens from digestive organs and abdominal cavity
+- id: t_R85_610
+  type: terminal
+  code: R85.610
+  description: Atypical squamous cells of undetermined significance on cytologic smear of anus (ASC-US)
+- id: t_R85_611
+  type: terminal
+  code: R85.611
+  description: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of anus
+    (ASC-H)
+- id: t_R85_612
+  type: terminal
+  code: R85.612
+  description: Low grade squamous intraepithelial lesion on cytologic smear of anus (LGSIL)
+- id: t_R85_613
+  type: terminal
+  code: R85.613
+  description: High grade squamous intraepithelial lesion on cytologic smear of anus (HGSIL)
+- id: t_R85_614
+  type: terminal
+  code: R85.614
+  description: Cytologic evidence of malignancy on smear of anus
+- id: t_R85_615
+  type: terminal
+  code: R85.615
+  description: Unsatisfactory cytologic smear of anus
+- id: t_R85_616
+  type: terminal
+  code: R85.616
+  description: Satisfactory anal smear but lacking transformation zone
+- id: t_R85_618
+  type: terminal
+  code: R85.618
+  description: Other abnormal cytological findings on specimens from anus
+- id: t_R85_619
+  type: terminal
+  code: R85.619
+  description: Unspecified abnormal cytological findings in specimens from anus
+- id: t_R85_69
+  type: terminal
+  code: R85.69
+  description: Abnormal cytological findings in specimens from other digestive organs and abdominal cavity
+- id: t_R85_7
+  type: terminal
+  code: R85.7
+  description: Abnormal histological findings in specimens from digestive organs and abdominal cavity
+- id: t_R85_81
+  type: terminal
+  code: R85.81
+  description: Anal high risk human papillomavirus (HPV) DNA test positive
+- id: t_R85_82
+  type: terminal
+  code: R85.82
+  description: Anal low risk human papillomavirus (HPV) DNA test positive
+- id: t_R85_89
+  type: terminal
+  code: R85.89
+  description: Other abnormal findings in specimens from digestive organs and abdominal cavity
+- id: t_R85_9
+  type: terminal
+  code: R85.9
+  description: Unspecified abnormal finding in specimens from digestive organs and abdominal cavity

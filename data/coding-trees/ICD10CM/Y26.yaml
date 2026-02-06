@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y26
+  title: Exposure to smoke, fire and flames, undetermined intent
+  description: Guided coding for exposure to smoke, fire and flames, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y26
+nodes:
+- id: q_Y26
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y26_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y26_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y26_XXXS
+- id: t_Y26_XXXA
+  type: terminal
+  code: Y26.XXXA
+  description: Exposure to smoke, fire and flames, undetermined intent, initial encounter
+- id: t_Y26_XXXD
+  type: terminal
+  code: Y26.XXXD
+  description: Exposure to smoke, fire and flames, undetermined intent, subsequent encounter
+- id: t_Y26_XXXS
+  type: terminal
+  code: Y26.XXXS
+  description: Exposure to smoke, fire and flames, undetermined intent, sequela

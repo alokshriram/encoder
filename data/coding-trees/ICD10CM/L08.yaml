@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L08
+  title: Other local infections of skin and subcutaneous tissue
+  description: Guided coding for other local infections of skin and subcutaneous tissue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L08
+nodes:
+- id: q_L08
+  type: question
+  question: 'Select the specific type of other local infections of skin and subcutaneous tissue:'
+  answers:
+  - text: Pyoderma
+    code: pyoderma
+    next: t_L08_0
+  - text: Erythrasma
+    code: erythrasma
+    next: t_L08_1
+  - text: specified local infections of the skin and subcutaneous tissue
+    code: specified_local_infections_of_
+    next: q_L08_8
+  - text: Local infection of the skin and subcutaneous tissue, unspecified
+    code: local_infection_of_the_skin_an
+    next: t_L08_9
+- id: q_L08_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Pyoderma vegetans
+    code: pyoderma_vegetans
+    next: t_L08_81
+  - text: Omphalitis not of newborn
+    code: omphalitis_not_of_newborn
+    next: t_L08_82
+  - text: Other specified local infections of the skin and subcutaneous tissue
+    code: other_specified_local_infectio
+    next: t_L08_89
+- id: t_L08_0
+  type: terminal
+  code: L08.0
+  description: Pyoderma
+- id: t_L08_1
+  type: terminal
+  code: L08.1
+  description: Erythrasma
+- id: t_L08_81
+  type: terminal
+  code: L08.81
+  description: Pyoderma vegetans
+- id: t_L08_82
+  type: terminal
+  code: L08.82
+  description: Omphalitis not of newborn
+- id: t_L08_89
+  type: terminal
+  code: L08.89
+  description: Other specified local infections of the skin and subcutaneous tissue
+- id: t_L08_9
+  type: terminal
+  code: L08.9
+  description: Local infection of the skin and subcutaneous tissue, unspecified

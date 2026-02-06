@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G62
+  title: Other and unspecified polyneuropathies
+  description: Guided coding for other and unspecified polyneuropathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G62
+nodes:
+- id: q_G62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug-induced polyneuropathy
+    code: drug_induced_polyneuropathy
+    next: t_G62_0
+  - text: Alcoholic polyneuropathy
+    code: alcoholic_polyneuropathy
+    next: t_G62_1
+  - text: Polyneuropathy due to other toxic agents
+    code: polyneuropathy_due_to_other_to
+    next: t_G62_2
+  - text: specified polyneuropathies
+    code: specified_polyneuropathies
+    next: q_G62_8
+  - text: Polyneuropathy, unspecified
+    code: polyneuropathy_unspecified
+    next: t_G62_9
+- id: q_G62_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Critical illness polyneuropathy
+    code: critical_illness_polyneuropath
+    next: t_G62_81
+  - text: Radiation-induced polyneuropathy
+    code: radiation_induced_polyneuropat
+    next: t_G62_82
+  - text: Other specified polyneuropathies
+    code: other_specified_polyneuropathi
+    next: t_G62_89
+- id: t_G62_0
+  type: terminal
+  code: G62.0
+  description: Drug-induced polyneuropathy
+- id: t_G62_1
+  type: terminal
+  code: G62.1
+  description: Alcoholic polyneuropathy
+- id: t_G62_2
+  type: terminal
+  code: G62.2
+  description: Polyneuropathy due to other toxic agents
+- id: t_G62_81
+  type: terminal
+  code: G62.81
+  description: Critical illness polyneuropathy
+- id: t_G62_82
+  type: terminal
+  code: G62.82
+  description: Radiation-induced polyneuropathy
+- id: t_G62_89
+  type: terminal
+  code: G62.89
+  description: Other specified polyneuropathies
+- id: t_G62_9
+  type: terminal
+  code: G62.9
+  description: Polyneuropathy, unspecified

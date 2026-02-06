@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F20
+  title: Schizophrenia
+  description: Guided coding for schizophrenia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F20
+nodes:
+- id: q_F20
+  type: question
+  question: 'Select the specific type of schizophrenia:'
+  answers:
+  - text: Paranoid schizophrenia
+    code: paranoid_schizophrenia
+    next: t_F20_0
+  - text: Disorganized schizophrenia
+    code: disorganized_schizophrenia
+    next: t_F20_1
+  - text: Catatonic schizophrenia
+    code: catatonic_schizophrenia
+    next: t_F20_2
+  - text: Undifferentiated schizophrenia
+    code: undifferentiated_schizophrenia
+    next: t_F20_3
+  - text: Residual schizophrenia
+    code: residual_schizophrenia
+    next: t_F20_5
+  - text: Other schizophrenia
+    code: other_schizophrenia
+    next: q_F20_8
+  - text: unspecified
+    code: unspecified
+    next: t_F20_9
+- id: q_F20_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Schizophreniform disorder
+    code: schizophreniform_disorder
+    next: t_F20_81
+  - text: Other schizophrenia
+    code: other_schizophrenia
+    next: t_F20_89
+- id: t_F20_0
+  type: terminal
+  code: F20.0
+  description: Paranoid schizophrenia
+- id: t_F20_1
+  type: terminal
+  code: F20.1
+  description: Disorganized schizophrenia
+- id: t_F20_2
+  type: terminal
+  code: F20.2
+  description: Catatonic schizophrenia
+- id: t_F20_3
+  type: terminal
+  code: F20.3
+  description: Undifferentiated schizophrenia
+- id: t_F20_5
+  type: terminal
+  code: F20.5
+  description: Residual schizophrenia
+- id: t_F20_81
+  type: terminal
+  code: F20.81
+  description: Schizophreniform disorder
+- id: t_F20_89
+  type: terminal
+  code: F20.89
+  description: Other schizophrenia
+- id: t_F20_9
+  type: terminal
+  code: F20.9
+  description: Schizophrenia, unspecified

@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L64
+  title: Androgenic alopecia
+  description: Guided coding for androgenic alopecia
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L64
+nodes:
+- id: q_L64
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug-induced androgenic alopecia
+    code: drug_induced_androgenic_alopec
+    next: t_L64_0
+  - text: Other androgenic alopecia
+    code: other_androgenic_alopecia
+    next: t_L64_8
+  - text: unspecified
+    code: unspecified
+    next: t_L64_9
+- id: t_L64_0
+  type: terminal
+  code: L64.0
+  description: Drug-induced androgenic alopecia
+- id: t_L64_8
+  type: terminal
+  code: L64.8
+  description: Other androgenic alopecia
+- id: t_L64_9
+  type: terminal
+  code: L64.9
+  description: Androgenic alopecia, unspecified

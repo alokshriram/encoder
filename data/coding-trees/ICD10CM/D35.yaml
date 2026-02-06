@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D35
+  title: Benign neoplasm of other and unspecified endocrine glands
+  description: Guided coding for benign neoplasm of other and unspecified endocrine glands
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D35
+nodes:
+- id: q_D35
+  type: question
+  question: 'Select the specific type of benign neoplasm of other and unspecified endocrine glands:'
+  answers:
+  - text: adrenal gland
+    code: adrenal_gland
+    next: q_D35_0
+  - text: parathyroid gland
+    code: parathyroid_gland
+    next: t_D35_1
+  - text: pituitary gland
+    code: pituitary_gland
+    next: t_D35_2
+  - text: craniopharyngeal duct
+    code: craniopharyngeal_duct
+    next: t_D35_3
+  - text: pineal gland
+    code: pineal_gland
+    next: t_D35_4
+  - text: carotid body
+    code: carotid_body
+    next: t_D35_5
+  - text: aortic body and other paraganglia
+    code: aortic_body_and_other_paragang
+    next: t_D35_6
+  - text: specified endocrine glands
+    code: specified_endocrine_glands
+    next: t_D35_7
+  - text: endocrine gland, unspecified
+    code: endocrine_gland_unspecified
+    next: t_D35_9
+- id: q_D35_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified adrenal gland
+    code: unspecified_adrenal_gland
+    next: t_D35_00
+  - text: right adrenal gland
+    code: right_adrenal_gland
+    next: t_D35_01
+  - text: left adrenal gland
+    code: left_adrenal_gland
+    next: t_D35_02
+- id: t_D35_00
+  type: terminal
+  code: D35.00
+  description: Benign neoplasm of unspecified adrenal gland
+- id: t_D35_01
+  type: terminal
+  code: D35.01
+  description: Benign neoplasm of right adrenal gland
+- id: t_D35_02
+  type: terminal
+  code: D35.02
+  description: Benign neoplasm of left adrenal gland
+- id: t_D35_1
+  type: terminal
+  code: D35.1
+  description: Benign neoplasm of parathyroid gland
+- id: t_D35_2
+  type: terminal
+  code: D35.2
+  description: Benign neoplasm of pituitary gland
+- id: t_D35_3
+  type: terminal
+  code: D35.3
+  description: Benign neoplasm of craniopharyngeal duct
+- id: t_D35_4
+  type: terminal
+  code: D35.4
+  description: Benign neoplasm of pineal gland
+- id: t_D35_5
+  type: terminal
+  code: D35.5
+  description: Benign neoplasm of carotid body
+- id: t_D35_6
+  type: terminal
+  code: D35.6
+  description: Benign neoplasm of aortic body and other paraganglia
+- id: t_D35_7
+  type: terminal
+  code: D35.7
+  description: Benign neoplasm of other specified endocrine glands
+- id: t_D35_9
+  type: terminal
+  code: D35.9
+  description: Benign neoplasm of endocrine gland, unspecified

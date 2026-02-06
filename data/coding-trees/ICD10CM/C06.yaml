@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C06
+  title: Malignant neoplasm of other and unspecified parts of mouth
+  description: Guided coding for malignant neoplasm of other and unspecified parts of mouth
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C06
+nodes:
+- id: q_C06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cheek mucosa
+    code: cheek_mucosa
+    next: t_C06_0
+  - text: vestibule of mouth
+    code: vestibule_of_mouth
+    next: t_C06_1
+  - text: retromolar area
+    code: retromolar_area
+    next: t_C06_2
+  - text: overlapping sites of other and unspecified parts of mouth
+    code: overlapping_sites_of_other_and
+    next: q_C06_8
+  - text: mouth, unspecified
+    code: mouth_unspecified
+    next: t_C06_9
+- id: q_C06_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified parts of mouth
+    code: unspecified_parts_of_mouth
+    next: t_C06_80
+  - text: parts of mouth
+    code: parts_of_mouth
+    next: t_C06_89
+- id: t_C06_0
+  type: terminal
+  code: C06.0
+  description: Malignant neoplasm of cheek mucosa
+- id: t_C06_1
+  type: terminal
+  code: C06.1
+  description: Malignant neoplasm of vestibule of mouth
+- id: t_C06_2
+  type: terminal
+  code: C06.2
+  description: Malignant neoplasm of retromolar area
+- id: t_C06_80
+  type: terminal
+  code: C06.80
+  description: Malignant neoplasm of overlapping sites of unspecified parts of mouth
+- id: t_C06_89
+  type: terminal
+  code: C06.89
+  description: Malignant neoplasm of overlapping sites of other parts of mouth
+- id: t_C06_9
+  type: terminal
+  code: C06.9
+  description: Malignant neoplasm of mouth, unspecified

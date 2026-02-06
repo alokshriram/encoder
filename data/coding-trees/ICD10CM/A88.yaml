@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A88
+  title: Other viral infections of central nervous system, not elsewhere classified
+  description: Guided coding for other viral infections of central nervous system, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A88
+nodes:
+- id: q_A88
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: Enteroviral exanthematous fever [Boston exanthem]
+    code: enteroviral_exanthematous_feve
+    next: t_A88_0
+  - text: Epidemic vertigo
+    code: epidemic_vertigo
+    next: t_A88_1
+  - text: specified viral infections of central nervous system
+    code: specified_viral_infections_of_
+    next: t_A88_8
+- id: t_A88_0
+  type: terminal
+  code: A88.0
+  description: Enteroviral exanthematous fever [Boston exanthem]
+- id: t_A88_1
+  type: terminal
+  code: A88.1
+  description: Epidemic vertigo
+- id: t_A88_8
+  type: terminal
+  code: A88.8
+  description: Other specified viral infections of central nervous system

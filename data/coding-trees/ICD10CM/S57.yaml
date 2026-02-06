@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S57
+  title: Crushing injury of elbow and forearm
+  description: Guided coding for crushing injury of elbow and forearm
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S57
+nodes:
+- id: q_S57
+  type: question
+  question: 'Select the specific type of crushing injury of elbow and forearm:'
+  answers:
+  - text: Crushing injury of elbow
+    code: crushing_injury_of_elbow
+    next: q_S57_0
+  - text: forearm
+    code: forearm
+    next: q_S57_8
+- id: q_S57_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_00XD
+  - text: sequela
+    code: sequela
+    next: t_S57_00XS
+- id: q_S57_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_01XD
+  - text: sequela
+    code: sequela
+    next: t_S57_01XS
+- id: q_S57_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_02XD
+  - text: sequela
+    code: sequela
+    next: t_S57_02XS
+- id: q_S57_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_S57_00
+  - text: right elbow
+    code: right_elbow
+    next: q_S57_01
+  - text: left elbow
+    code: left_elbow
+    next: q_S57_02
+- id: q_S57_80
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_80XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_80XD
+  - text: sequela
+    code: sequela
+    next: t_S57_80XS
+- id: q_S57_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_81XD
+  - text: sequela
+    code: sequela
+    next: t_S57_81XS
+- id: q_S57_82
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S57_82XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S57_82XD
+  - text: sequela
+    code: sequela
+    next: t_S57_82XS
+- id: q_S57_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified forearm
+    code: unspecified_forearm
+    next: q_S57_80
+  - text: right forearm
+    code: right_forearm
+    next: q_S57_81
+  - text: left forearm
+    code: left_forearm
+    next: q_S57_82
+- id: t_S57_00XA
+  type: terminal
+  code: S57.00XA
+  description: Crushing injury of unspecified elbow, initial encounter
+- id: t_S57_00XD
+  type: terminal
+  code: S57.00XD
+  description: Crushing injury of unspecified elbow, subsequent encounter
+- id: t_S57_00XS
+  type: terminal
+  code: S57.00XS
+  description: Crushing injury of unspecified elbow, sequela
+- id: t_S57_01XA
+  type: terminal
+  code: S57.01XA
+  description: Crushing injury of right elbow, initial encounter
+- id: t_S57_01XD
+  type: terminal
+  code: S57.01XD
+  description: Crushing injury of right elbow, subsequent encounter
+- id: t_S57_01XS
+  type: terminal
+  code: S57.01XS
+  description: Crushing injury of right elbow, sequela
+- id: t_S57_02XA
+  type: terminal
+  code: S57.02XA
+  description: Crushing injury of left elbow, initial encounter
+- id: t_S57_02XD
+  type: terminal
+  code: S57.02XD
+  description: Crushing injury of left elbow, subsequent encounter
+- id: t_S57_02XS
+  type: terminal
+  code: S57.02XS
+  description: Crushing injury of left elbow, sequela
+- id: t_S57_80XA
+  type: terminal
+  code: S57.80XA
+  description: Crushing injury of unspecified forearm, initial encounter
+- id: t_S57_80XD
+  type: terminal
+  code: S57.80XD
+  description: Crushing injury of unspecified forearm, subsequent encounter
+- id: t_S57_80XS
+  type: terminal
+  code: S57.80XS
+  description: Crushing injury of unspecified forearm, sequela
+- id: t_S57_81XA
+  type: terminal
+  code: S57.81XA
+  description: Crushing injury of right forearm, initial encounter
+- id: t_S57_81XD
+  type: terminal
+  code: S57.81XD
+  description: Crushing injury of right forearm, subsequent encounter
+- id: t_S57_81XS
+  type: terminal
+  code: S57.81XS
+  description: Crushing injury of right forearm, sequela
+- id: t_S57_82XA
+  type: terminal
+  code: S57.82XA
+  description: Crushing injury of left forearm, initial encounter
+- id: t_S57_82XD
+  type: terminal
+  code: S57.82XD
+  description: Crushing injury of left forearm, subsequent encounter
+- id: t_S57_82XS
+  type: terminal
+  code: S57.82XS
+  description: Crushing injury of left forearm, sequela

@@ -1,0 +1,435 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F14
+  title: Cocaine related disorders
+  description: Guided coding for cocaine related disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F14
+nodes:
+- id: q_F14
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: abuse
+    code: abuse
+    next: q_F14_1
+  - text: dependence
+    code: dependence
+    next: q_F14_2
+  - text: use, unspecified
+    code: use_unspecified
+    next: q_F14_9
+- id: q_F14_12
+  type: question
+  question: 'Select the specific type of cocaine abuse with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_120
+  - text: with delirium
+    code: with_delirium
+    next: t_F14_121
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F14_122
+  - text: unspecified
+    code: unspecified
+    next: t_F14_129
+- id: q_F14_15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F14_150
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F14_151
+  - text: unspecified
+    code: unspecified
+    next: t_F14_159
+- id: q_F14_18
+  type: question
+  question: 'Select the specific type of cocaine abuse with other cocaine-induced disorder:'
+  answers:
+  - text: cocaine-induced anxiety disorder
+    code: cocaine_induced_anxiety_disord
+    next: t_F14_180
+  - text: cocaine-induced sexual dysfunction
+    code: cocaine_induced_sexual_dysfunc
+    next: t_F14_181
+  - text: cocaine-induced sleep disorder
+    code: cocaine_induced_sleep_disorder
+    next: t_F14_182
+  - text: Cocaine abuse with other cocaine-induced disorder
+    code: cocaine_abuse_with_other_cocai
+    next: t_F14_188
+- id: q_F14_1
+  type: question
+  question: 'Select the specific type of cocaine abuse:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_10
+  - text: in remission
+    code: in_remission
+    next: t_F14_11
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F14_12
+  - text: unspecified with withdrawal
+    code: unspecified_with_withdrawal
+    next: t_F14_13
+  - text: with cocaine-induced mood disorder
+    code: with_cocaine_induced_mood_diso
+    next: t_F14_14
+  - text: with cocaine-induced psychotic disorder
+    code: with_cocaine_induced_psychotic
+    next: q_F14_15
+  - text: with other cocaine-induced disorder
+    code: with_other_cocaine_induced_dis
+    next: q_F14_18
+  - text: with unspecified cocaine-induced disorder
+    code: with_unspecified_cocaine_induc
+    next: t_F14_19
+- id: q_F14_22
+  type: question
+  question: 'Select the specific type of cocaine dependence with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_220
+  - text: delirium
+    code: delirium
+    next: t_F14_221
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F14_222
+  - text: unspecified
+    code: unspecified
+    next: t_F14_229
+- id: q_F14_25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F14_250
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F14_251
+  - text: unspecified
+    code: unspecified
+    next: t_F14_259
+- id: q_F14_28
+  type: question
+  question: 'Select the specific type of cocaine dependence with other cocaine-induced disorder:'
+  answers:
+  - text: cocaine-induced anxiety disorder
+    code: cocaine_induced_anxiety_disord
+    next: t_F14_280
+  - text: cocaine-induced sexual dysfunction
+    code: cocaine_induced_sexual_dysfunc
+    next: t_F14_281
+  - text: cocaine-induced sleep disorder
+    code: cocaine_induced_sleep_disorder
+    next: t_F14_282
+  - text: Cocaine dependence with other cocaine-induced disorder
+    code: cocaine_dependence_with_other_
+    next: t_F14_288
+- id: q_F14_2
+  type: question
+  question: 'Select the specific type of cocaine dependence:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_20
+  - text: in remission
+    code: in_remission
+    next: t_F14_21
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F14_22
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F14_23
+  - text: with cocaine-induced mood disorder
+    code: with_cocaine_induced_mood_diso
+    next: t_F14_24
+  - text: with cocaine-induced psychotic disorder
+    code: with_cocaine_induced_psychotic
+    next: q_F14_25
+  - text: with other cocaine-induced disorder
+    code: with_other_cocaine_induced_dis
+    next: q_F14_28
+  - text: with unspecified cocaine-induced disorder
+    code: with_unspecified_cocaine_induc
+    next: t_F14_29
+- id: q_F14_92
+  type: question
+  question: 'Select the specific type of cocaine use, unspecified with intoxication:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_920
+  - text: delirium
+    code: delirium
+    next: t_F14_921
+  - text: with perceptual disturbance
+    code: with_perceptual_disturbance
+    next: t_F14_922
+  - text: unspecified
+    code: unspecified
+    next: t_F14_929
+- id: q_F14_95
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with delusions
+    code: with_delusions
+    next: t_F14_950
+  - text: with hallucinations
+    code: with_hallucinations
+    next: t_F14_951
+  - text: unspecified
+    code: unspecified
+    next: t_F14_959
+- id: q_F14_98
+  type: question
+  question: 'Select the specific type of cocaine use, unspecified with other specified cocaine-induced disorder:'
+  answers:
+  - text: cocaine-induced anxiety disorder
+    code: cocaine_induced_anxiety_disord
+    next: t_F14_980
+  - text: cocaine-induced sexual dysfunction
+    code: cocaine_induced_sexual_dysfunc
+    next: t_F14_981
+  - text: cocaine-induced sleep disorder
+    code: cocaine_induced_sleep_disorder
+    next: t_F14_982
+  - text: cocaine-induced disorder
+    code: cocaine_induced_disorder
+    next: t_F14_988
+- id: q_F14_9
+  type: question
+  question: 'Select the specific type of cocaine use, unspecified:'
+  answers:
+  - text: uncomplicated
+    code: uncomplicated
+    next: t_F14_90
+  - text: in remission
+    code: in_remission
+    next: t_F14_91
+  - text: with intoxication
+    code: with_intoxication
+    next: q_F14_92
+  - text: with withdrawal
+    code: with_withdrawal
+    next: t_F14_93
+  - text: with cocaine-induced mood disorder
+    code: with_cocaine_induced_mood_diso
+    next: t_F14_94
+  - text: with cocaine-induced psychotic disorder
+    code: with_cocaine_induced_psychotic
+    next: q_F14_95
+  - text: with other specified cocaine-induced disorder
+    code: with_other_specified_cocaine_i
+    next: q_F14_98
+  - text: with unspecified cocaine-induced disorder
+    code: with_unspecified_cocaine_induc
+    next: t_F14_99
+- id: t_F14_10
+  type: terminal
+  code: F14.10
+  description: Cocaine abuse, uncomplicated
+- id: t_F14_11
+  type: terminal
+  code: F14.11
+  description: Cocaine abuse, in remission
+- id: t_F14_120
+  type: terminal
+  code: F14.120
+  description: Cocaine abuse with intoxication, uncomplicated
+- id: t_F14_121
+  type: terminal
+  code: F14.121
+  description: Cocaine abuse with intoxication with delirium
+- id: t_F14_122
+  type: terminal
+  code: F14.122
+  description: Cocaine abuse with intoxication with perceptual disturbance
+- id: t_F14_129
+  type: terminal
+  code: F14.129
+  description: Cocaine abuse with intoxication, unspecified
+- id: t_F14_13
+  type: terminal
+  code: F14.13
+  description: Cocaine abuse, unspecified with withdrawal
+- id: t_F14_14
+  type: terminal
+  code: F14.14
+  description: Cocaine abuse with cocaine-induced mood disorder
+- id: t_F14_150
+  type: terminal
+  code: F14.150
+  description: Cocaine abuse with cocaine-induced psychotic disorder with delusions
+- id: t_F14_151
+  type: terminal
+  code: F14.151
+  description: Cocaine abuse with cocaine-induced psychotic disorder with hallucinations
+- id: t_F14_159
+  type: terminal
+  code: F14.159
+  description: Cocaine abuse with cocaine-induced psychotic disorder, unspecified
+- id: t_F14_180
+  type: terminal
+  code: F14.180
+  description: Cocaine abuse with cocaine-induced anxiety disorder
+- id: t_F14_181
+  type: terminal
+  code: F14.181
+  description: Cocaine abuse with cocaine-induced sexual dysfunction
+- id: t_F14_182
+  type: terminal
+  code: F14.182
+  description: Cocaine abuse with cocaine-induced sleep disorder
+- id: t_F14_188
+  type: terminal
+  code: F14.188
+  description: Cocaine abuse with other cocaine-induced disorder
+- id: t_F14_19
+  type: terminal
+  code: F14.19
+  description: Cocaine abuse with unspecified cocaine-induced disorder
+- id: t_F14_20
+  type: terminal
+  code: F14.20
+  description: Cocaine dependence, uncomplicated
+- id: t_F14_21
+  type: terminal
+  code: F14.21
+  description: Cocaine dependence, in remission
+- id: t_F14_220
+  type: terminal
+  code: F14.220
+  description: Cocaine dependence with intoxication, uncomplicated
+- id: t_F14_221
+  type: terminal
+  code: F14.221
+  description: Cocaine dependence with intoxication delirium
+- id: t_F14_222
+  type: terminal
+  code: F14.222
+  description: Cocaine dependence with intoxication with perceptual disturbance
+- id: t_F14_229
+  type: terminal
+  code: F14.229
+  description: Cocaine dependence with intoxication, unspecified
+- id: t_F14_23
+  type: terminal
+  code: F14.23
+  description: Cocaine dependence with withdrawal
+- id: t_F14_24
+  type: terminal
+  code: F14.24
+  description: Cocaine dependence with cocaine-induced mood disorder
+- id: t_F14_250
+  type: terminal
+  code: F14.250
+  description: Cocaine dependence with cocaine-induced psychotic disorder with delusions
+- id: t_F14_251
+  type: terminal
+  code: F14.251
+  description: Cocaine dependence with cocaine-induced psychotic disorder with hallucinations
+- id: t_F14_259
+  type: terminal
+  code: F14.259
+  description: Cocaine dependence with cocaine-induced psychotic disorder, unspecified
+- id: t_F14_280
+  type: terminal
+  code: F14.280
+  description: Cocaine dependence with cocaine-induced anxiety disorder
+- id: t_F14_281
+  type: terminal
+  code: F14.281
+  description: Cocaine dependence with cocaine-induced sexual dysfunction
+- id: t_F14_282
+  type: terminal
+  code: F14.282
+  description: Cocaine dependence with cocaine-induced sleep disorder
+- id: t_F14_288
+  type: terminal
+  code: F14.288
+  description: Cocaine dependence with other cocaine-induced disorder
+- id: t_F14_29
+  type: terminal
+  code: F14.29
+  description: Cocaine dependence with unspecified cocaine-induced disorder
+- id: t_F14_90
+  type: terminal
+  code: F14.90
+  description: Cocaine use, unspecified, uncomplicated
+- id: t_F14_91
+  type: terminal
+  code: F14.91
+  description: Cocaine use, unspecified, in remission
+- id: t_F14_920
+  type: terminal
+  code: F14.920
+  description: Cocaine use, unspecified with intoxication, uncomplicated
+- id: t_F14_921
+  type: terminal
+  code: F14.921
+  description: Cocaine use, unspecified with intoxication delirium
+- id: t_F14_922
+  type: terminal
+  code: F14.922
+  description: Cocaine use, unspecified with intoxication with perceptual disturbance
+- id: t_F14_929
+  type: terminal
+  code: F14.929
+  description: Cocaine use, unspecified with intoxication, unspecified
+- id: t_F14_93
+  type: terminal
+  code: F14.93
+  description: Cocaine use, unspecified with withdrawal
+- id: t_F14_94
+  type: terminal
+  code: F14.94
+  description: Cocaine use, unspecified with cocaine-induced mood disorder
+- id: t_F14_950
+  type: terminal
+  code: F14.950
+  description: Cocaine use, unspecified with cocaine-induced psychotic disorder with delusions
+- id: t_F14_951
+  type: terminal
+  code: F14.951
+  description: Cocaine use, unspecified with cocaine-induced psychotic disorder with hallucinations
+- id: t_F14_959
+  type: terminal
+  code: F14.959
+  description: Cocaine use, unspecified with cocaine-induced psychotic disorder, unspecified
+- id: t_F14_980
+  type: terminal
+  code: F14.980
+  description: Cocaine use, unspecified with cocaine-induced anxiety disorder
+- id: t_F14_981
+  type: terminal
+  code: F14.981
+  description: Cocaine use, unspecified with cocaine-induced sexual dysfunction
+- id: t_F14_982
+  type: terminal
+  code: F14.982
+  description: Cocaine use, unspecified with cocaine-induced sleep disorder
+- id: t_F14_988
+  type: terminal
+  code: F14.988
+  description: Cocaine use, unspecified with other cocaine-induced disorder
+- id: t_F14_99
+  type: terminal
+  code: F14.99
+  description: Cocaine use, unspecified with unspecified cocaine-induced disorder

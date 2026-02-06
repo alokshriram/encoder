@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I99
+  title: Other and unspecified disorders of circulatory system
+  description: Guided coding for other and unspecified disorders of circulatory system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I99
+nodes:
+- id: q_I99
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: disorder of circulatory system
+    code: disorder_of_circulatory_system
+    next: t_I99_8
+  - text: Unspecified disorder of circulatory system
+    code: unspecified_disorder_of_circul
+    next: t_I99_9
+- id: t_I99_8
+  type: terminal
+  code: I99.8
+  description: Other disorder of circulatory system
+- id: t_I99_9
+  type: terminal
+  code: I99.9
+  description: Unspecified disorder of circulatory system

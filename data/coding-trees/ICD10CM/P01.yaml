@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P01
+  title: Newborn affected by maternal complications of pregnancy
+  description: Guided coding for newborn affected by maternal complications of pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P01
+nodes:
+- id: q_P01
+  type: question
+  question: 'Select the specific type of newborn affected by maternal complications of pregnancy:'
+  answers:
+  - text: incompetent cervix
+    code: incompetent_cervix
+    next: t_P01_0
+  - text: premature rupture of membranes
+    code: premature_rupture_of_membranes
+    next: t_P01_1
+  - text: oligohydramnios
+    code: oligohydramnios
+    next: t_P01_2
+  - text: polyhydramnios
+    code: polyhydramnios
+    next: t_P01_3
+  - text: ectopic pregnancy
+    code: ectopic_pregnancy
+    next: t_P01_4
+  - text: multiple pregnancy
+    code: multiple_pregnancy
+    next: t_P01_5
+  - text: death
+    code: death
+    next: t_P01_6
+  - text: malpresentation before labor
+    code: malpresentation_before_labor
+    next: t_P01_7
+  - text: other maternal complications of pregnancy
+    code: other_maternal_complications_o
+    next: t_P01_8
+  - text: complication of pregnancy, unspecified
+    code: complication_of_pregnancy_unsp
+    next: t_P01_9
+- id: t_P01_0
+  type: terminal
+  code: P01.0
+  description: Newborn affected by incompetent cervix
+- id: t_P01_1
+  type: terminal
+  code: P01.1
+  description: Newborn affected by premature rupture of membranes
+- id: t_P01_2
+  type: terminal
+  code: P01.2
+  description: Newborn affected by oligohydramnios
+- id: t_P01_3
+  type: terminal
+  code: P01.3
+  description: Newborn affected by polyhydramnios
+- id: t_P01_4
+  type: terminal
+  code: P01.4
+  description: Newborn affected by ectopic pregnancy
+- id: t_P01_5
+  type: terminal
+  code: P01.5
+  description: Newborn affected by multiple pregnancy
+- id: t_P01_6
+  type: terminal
+  code: P01.6
+  description: Newborn affected by maternal death
+- id: t_P01_7
+  type: terminal
+  code: P01.7
+  description: Newborn affected by malpresentation before labor
+- id: t_P01_8
+  type: terminal
+  code: P01.8
+  description: Newborn affected by other maternal complications of pregnancy
+- id: t_P01_9
+  type: terminal
+  code: P01.9
+  description: Newborn affected by maternal complication of pregnancy, unspecified

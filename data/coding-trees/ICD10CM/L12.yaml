@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L12
+  title: Pemphigoid
+  description: Guided coding for pemphigoid
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L12
+nodes:
+- id: q_L12
+  type: question
+  question: 'Select the specific type of pemphigoid:'
+  answers:
+  - text: Bullous pemphigoid
+    code: bullous_pemphigoid
+    next: t_L12_0
+  - text: Cicatricial pemphigoid
+    code: cicatricial_pemphigoid
+    next: t_L12_1
+  - text: Chronic bullous disease of childhood
+    code: chronic_bullous_disease_of_chi
+    next: t_L12_2
+  - text: Acquired epidermolysis bullosa
+    code: acquired_epidermolysis_bullosa
+    next: q_L12_3
+  - text: Other pemphigoid
+    code: other_pemphigoid
+    next: t_L12_8
+  - text: unspecified
+    code: unspecified
+    next: t_L12_9
+- id: q_L12_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_L12_30
+  - text: Epidermolysis bullosa due to drug
+    code: epidermolysis_bullosa_due_to_d
+    next: t_L12_31
+  - text: Other acquired epidermolysis bullosa
+    code: other_acquired_epidermolysis_b
+    next: t_L12_35
+- id: t_L12_0
+  type: terminal
+  code: L12.0
+  description: Bullous pemphigoid
+- id: t_L12_1
+  type: terminal
+  code: L12.1
+  description: Cicatricial pemphigoid
+- id: t_L12_2
+  type: terminal
+  code: L12.2
+  description: Chronic bullous disease of childhood
+- id: t_L12_30
+  type: terminal
+  code: L12.30
+  description: Acquired epidermolysis bullosa, unspecified
+- id: t_L12_31
+  type: terminal
+  code: L12.31
+  description: Epidermolysis bullosa due to drug
+- id: t_L12_35
+  type: terminal
+  code: L12.35
+  description: Other acquired epidermolysis bullosa
+- id: t_L12_8
+  type: terminal
+  code: L12.8
+  description: Other pemphigoid
+- id: t_L12_9
+  type: terminal
+  code: L12.9
+  description: Pemphigoid, unspecified

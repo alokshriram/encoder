@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P25
+  title: Interstitial emphysema and related conditions originating in the perinatal period
+  description: Guided coding for interstitial emphysema and related conditions originating in the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P25
+nodes:
+- id: q_P25
+  type: question
+  question: 'Select the specific type of interstitial emphysema and related conditions originating in the perinatal period:'
+  answers:
+  - text: originating in the perinatal period
+    code: originating_in_the_perinatal_p
+    next: t_P25_0
+  - text: Pneumothorax originating in the perinatal period
+    code: pneumothorax_originating_in_th
+    next: t_P25_1
+  - text: Pneumomediastinum originating in the perinatal period
+    code: pneumomediastinum_originating_
+    next: t_P25_2
+  - text: Pneumopericardium originating in the perinatal period
+    code: pneumopericardium_originating_
+    next: t_P25_3
+  - text: Other conditions related to interstitial emphysema originating in the perinatal period
+    code: other_conditions_related_to_in
+    next: t_P25_8
+- id: t_P25_0
+  type: terminal
+  code: P25.0
+  description: Interstitial emphysema originating in the perinatal period
+- id: t_P25_1
+  type: terminal
+  code: P25.1
+  description: Pneumothorax originating in the perinatal period
+- id: t_P25_2
+  type: terminal
+  code: P25.2
+  description: Pneumomediastinum originating in the perinatal period
+- id: t_P25_3
+  type: terminal
+  code: P25.3
+  description: Pneumopericardium originating in the perinatal period
+- id: t_P25_8
+  type: terminal
+  code: P25.8
+  description: Other conditions related to interstitial emphysema originating in the perinatal period

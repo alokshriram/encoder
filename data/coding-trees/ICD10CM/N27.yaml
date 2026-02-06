@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N27
+  title: Small kidney of unknown cause
+  description: Guided coding for small kidney of unknown cause
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N27
+nodes:
+- id: q_N27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: kidney, unilateral
+    code: kidney_unilateral
+    next: t_N27_0
+  - text: kidney, bilateral
+    code: kidney_bilateral
+    next: t_N27_1
+  - text: kidney, unspecified
+    code: kidney_unspecified
+    next: t_N27_9
+- id: t_N27_0
+  type: terminal
+  code: N27.0
+  description: Small kidney, unilateral
+- id: t_N27_1
+  type: terminal
+  code: N27.1
+  description: Small kidney, bilateral
+- id: t_N27_9
+  type: terminal
+  code: N27.9
+  description: Small kidney, unspecified

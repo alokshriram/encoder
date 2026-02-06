@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N39
+  title: Other disorders of urinary system
+  description: Guided coding for other disorders of urinary system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N39
+nodes:
+- id: q_N39
+  type: question
+  question: 'Select the specific type of other disorders of urinary system:'
+  answers:
+  - text: Urinary tract infection, site not specified
+    code: urinary_tract_infection_site_n
+    next: t_N39_0
+  - text: Stress incontinence (female) (male)
+    code: stress_incontinence_female_mal
+    next: t_N39_3
+  - text: specified urinary incontinence
+    code: specified_urinary_incontinence
+    next: q_N39_4
+  - text: specified disorders of urinary system
+    code: specified_disorders_of_urinary
+    next: t_N39_8
+  - text: Disorder of urinary system, unspecified
+    code: disorder_of_urinary_system_uns
+    next: t_N39_9
+- id: q_N39_49
+  type: question
+  question: 'Select the specific type of other specified urinary incontinence:'
+  answers:
+  - text: Overflow incontinence
+    code: overflow_incontinence
+    next: t_N39_490
+  - text: Coital incontinence
+    code: coital_incontinence
+    next: t_N39_491
+  - text: Postural (urinary) incontinence
+    code: postural_urinary_incontinence
+    next: t_N39_492
+  - text: Other specified urinary incontinence
+    code: other_specified_urinary_incont
+    next: t_N39_498
+- id: q_N39_4
+  type: question
+  question: 'Select the specific type of other specified urinary incontinence:'
+  answers:
+  - text: Urge incontinence
+    code: urge_incontinence
+    next: t_N39_41
+  - text: Incontinence without sensory awareness
+    code: incontinence_without_sensory_a
+    next: t_N39_42
+  - text: Post-void dribbling
+    code: post_void_dribbling
+    next: t_N39_43
+  - text: Nocturnal enuresis
+    code: nocturnal_enuresis
+    next: t_N39_44
+  - text: Continuous leakage
+    code: continuous_leakage
+    next: t_N39_45
+  - text: Mixed incontinence
+    code: mixed_incontinence
+    next: t_N39_46
+  - text: Other specified urinary incontinence
+    code: other_specified_urinary_incont
+    next: q_N39_49
+- id: t_N39_0
+  type: terminal
+  code: N39.0
+  description: Urinary tract infection, site not specified
+- id: t_N39_3
+  type: terminal
+  code: N39.3
+  description: Stress incontinence (female) (male)
+- id: t_N39_41
+  type: terminal
+  code: N39.41
+  description: Urge incontinence
+- id: t_N39_42
+  type: terminal
+  code: N39.42
+  description: Incontinence without sensory awareness
+- id: t_N39_43
+  type: terminal
+  code: N39.43
+  description: Post-void dribbling
+- id: t_N39_44
+  type: terminal
+  code: N39.44
+  description: Nocturnal enuresis
+- id: t_N39_45
+  type: terminal
+  code: N39.45
+  description: Continuous leakage
+- id: t_N39_46
+  type: terminal
+  code: N39.46
+  description: Mixed incontinence
+- id: t_N39_490
+  type: terminal
+  code: N39.490
+  description: Overflow incontinence
+- id: t_N39_491
+  type: terminal
+  code: N39.491
+  description: Coital incontinence
+- id: t_N39_492
+  type: terminal
+  code: N39.492
+  description: Postural (urinary) incontinence
+- id: t_N39_498
+  type: terminal
+  code: N39.498
+  description: Other specified urinary incontinence
+- id: t_N39_8
+  type: terminal
+  code: N39.8
+  description: Other specified disorders of urinary system
+- id: t_N39_9
+  type: terminal
+  code: N39.9
+  description: Disorder of urinary system, unspecified

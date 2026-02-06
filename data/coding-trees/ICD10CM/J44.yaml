@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J44
+  title: Other chronic obstructive pulmonary disease
+  description: Guided coding for other chronic obstructive pulmonary disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J44
+nodes:
+- id: q_J44
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic obstructive pulmonary disease with (acute) lower respiratory infection
+    code: chronic_obstructive_pulmonary_
+    next: t_J44_0
+  - text: Chronic obstructive pulmonary disease with (acute) exacerbation
+    code: chronic_obstructive_pulmonary__2
+    next: t_J44_1
+  - text: specified chronic obstructive pulmonary disease
+    code: specified_chronic_obstructive_
+    next: q_J44_8
+  - text: Chronic obstructive pulmonary disease, unspecified
+    code: chronic_obstructive_pulmonary__3
+    next: t_J44_9
+- id: q_J44_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Bronchiolitis obliterans and bronchiolitis obliterans syndrome
+    code: bronchiolitis_obliterans_and_b
+    next: t_J44_81
+  - text: Other specified chronic obstructive pulmonary disease
+    code: other_specified_chronic_obstru
+    next: t_J44_89
+- id: t_J44_0
+  type: terminal
+  code: J44.0
+  description: Chronic obstructive pulmonary disease with (acute) lower respiratory infection
+- id: t_J44_1
+  type: terminal
+  code: J44.1
+  description: Chronic obstructive pulmonary disease with (acute) exacerbation
+- id: t_J44_81
+  type: terminal
+  code: J44.81
+  description: Bronchiolitis obliterans and bronchiolitis obliterans syndrome
+- id: t_J44_89
+  type: terminal
+  code: J44.89
+  description: Other specified chronic obstructive pulmonary disease
+- id: t_J44_9
+  type: terminal
+  code: J44.9
+  description: Chronic obstructive pulmonary disease, unspecified

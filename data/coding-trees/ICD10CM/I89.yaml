@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I89
+  title: Other noninfective disorders of lymphatic vessels and lymph nodes
+  description: Guided coding for other noninfective disorders of lymphatic vessels and lymph nodes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I89
+nodes:
+- id: q_I89
+  type: question
+  question: 'Select the specific type of other noninfective disorders of lymphatic vessels and lymph nodes:'
+  answers:
+  - text: Lymphedema, not elsewhere classified
+    code: lymphedema_not_elsewhere_class
+    next: t_I89_0
+  - text: Lymphangitis
+    code: lymphangitis
+    next: t_I89_1
+  - text: specified noninfective disorders of lymphatic vessels and lymph nodes
+    code: specified_noninfective_disorde
+    next: t_I89_8
+  - text: Noninfective disorder of lymphatic vessels and lymph nodes, unspecified
+    code: noninfective_disorder_of_lymph
+    next: t_I89_9
+- id: t_I89_0
+  type: terminal
+  code: I89.0
+  description: Lymphedema, not elsewhere classified
+- id: t_I89_1
+  type: terminal
+  code: I89.1
+  description: Lymphangitis
+- id: t_I89_8
+  type: terminal
+  code: I89.8
+  description: Other specified noninfective disorders of lymphatic vessels and lymph nodes
+- id: t_I89_9
+  type: terminal
+  code: I89.9
+  description: Noninfective disorder of lymphatic vessels and lymph nodes, unspecified

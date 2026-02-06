@@ -1,0 +1,492 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V23
+  title: Motorcycle rider injured in collision with car, pick-up truck or van
+  description: Guided coding for motorcycle rider injured in collision with car, pick-up truck or van
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V23
+nodes:
+- id: q_V23
+  type: question
+  question: 'Select the specific type of motorcycle rider injured in collision with car, pick-up truck or van:'
+  answers:
+  - text: driver injured in collision with car, pick-up truck or van in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V23_0
+  - text: passenger injured in collision with car, pick-up truck or van in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V23_1
+  - text: Unspecified motorcycle rider injured in collision with car, pick-up truck or van in nontraffic accident
+    code: unspecified_motorcycle_rider_i
+    next: q_V23_2
+  - text: Person boarding or alighting a motorcycle injured in collision with car, pick-up truck or van
+    code: person_boarding_or_alighting_a
+    next: q_V23_3
+  - text: driver injured in collision with car, pick-up truck or van in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V23_4
+  - text: passenger injured in collision with car, pick-up truck or van in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V23_5
+  - text: Unspecified motorcycle rider injured in collision with car, pick-up truck or van in traffic accident
+    code: unspecified_motorcycle_rider_i_2
+    next: q_V23_9
+- id: q_V23_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_01XD
+  - text: sequela
+    code: sequela
+    next: t_V23_01XS
+- id: q_V23_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_09XD
+  - text: sequela
+    code: sequela
+    next: t_V23_09XS
+- id: q_V23_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in nontraffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V23_01
+  - text: Other motorcycle driver injured in collision with car, pick-up truck or van in nontraffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V23_09
+- id: q_V23_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_11XD
+  - text: sequela
+    code: sequela
+    next: t_V23_11XS
+- id: q_V23_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_19XD
+  - text: sequela
+    code: sequela
+    next: t_V23_19XS
+- id: q_V23_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in nontraffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V23_11
+  - text: Other motorcycle passenger injured in collision with car, pick-up truck or van in nontraffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V23_19
+- id: q_V23_21
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_21XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_21XD
+  - text: sequela
+    code: sequela
+    next: t_V23_21XS
+- id: q_V23_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_29XD
+  - text: sequela
+    code: sequela
+    next: t_V23_29XS
+- id: q_V23_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in nontraffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V23_21
+  - text: rider of other motorcycle injured in collision with car, pick-up truck or van in nontraffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V23_29
+- id: q_V23_31
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_31XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_31XD
+  - text: sequela
+    code: sequela
+    next: t_V23_31XS
+- id: q_V23_39
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_39XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_39XD
+  - text: sequela
+    code: sequela
+    next: t_V23_39XS
+- id: q_V23_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: an electric (assisted) bicycle injured in collision with car, pick-up truck or van
+    code: an_electric_assisted_bicycle_i
+    next: q_V23_31
+  - text: other motorcycle injured in collision with car, pick-up truck or van
+    code: other_motorcycle_injured_in_co
+    next: q_V23_39
+- id: q_V23_41
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_41XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_41XD
+  - text: sequela
+    code: sequela
+    next: t_V23_41XS
+- id: q_V23_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_49XD
+  - text: sequela
+    code: sequela
+    next: t_V23_49XS
+- id: q_V23_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in traffic accident
+    code: electric_assisted_bicycle_driv
+    next: q_V23_41
+  - text: Other motorcycle driver injured in collision with car, pick-up truck or van in traffic accident
+    code: other_motorcycle_driver_injure
+    next: q_V23_49
+- id: q_V23_51
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_51XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_51XD
+  - text: sequela
+    code: sequela
+    next: t_V23_51XS
+- id: q_V23_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_59XD
+  - text: sequela
+    code: sequela
+    next: t_V23_59XS
+- id: q_V23_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in traffic accident
+    code: electric_assisted_bicycle_pass
+    next: q_V23_51
+  - text: Other motorcycle passenger injured in collision with car, pick-up truck or van in traffic accident
+    code: other_motorcycle_passenger_inj
+    next: q_V23_59
+- id: q_V23_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_91XD
+  - text: sequela
+    code: sequela
+    next: t_V23_91XS
+- id: q_V23_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V23_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V23_99XD
+  - text: sequela
+    code: sequela
+    next: t_V23_99XS
+- id: q_V23_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in traffic accident
+    code: electric_assisted_bicycle_ride
+    next: q_V23_91
+  - text: rider of other motorcycle injured in collision with car, pick-up truck or van in traffic accident
+    code: rider_of_other_motorcycle_inju
+    next: q_V23_99
+- id: t_V23_01XA
+  type: terminal
+  code: V23.01XA
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in nontraffic accident,
+    initial encounter
+- id: t_V23_01XD
+  type: terminal
+  code: V23.01XD
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in nontraffic accident,
+    subsequent encounter
+- id: t_V23_01XS
+  type: terminal
+  code: V23.01XS
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in nontraffic accident,
+    sequela
+- id: t_V23_09XA
+  type: terminal
+  code: V23.09XA
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in nontraffic accident, initial
+    encounter
+- id: t_V23_09XD
+  type: terminal
+  code: V23.09XD
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V23_09XS
+  type: terminal
+  code: V23.09XS
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V23_11XA
+  type: terminal
+  code: V23.11XA
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in nontraffic accident,
+    initial encounter
+- id: t_V23_11XD
+  type: terminal
+  code: V23.11XD
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in nontraffic accident,
+    subsequent encounter
+- id: t_V23_11XS
+  type: terminal
+  code: V23.11XS
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in nontraffic accident,
+    sequela
+- id: t_V23_19XA
+  type: terminal
+  code: V23.19XA
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, initial
+    encounter
+- id: t_V23_19XD
+  type: terminal
+  code: V23.19XD
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, subsequent
+    encounter
+- id: t_V23_19XS
+  type: terminal
+  code: V23.19XS
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in nontraffic accident, sequela
+- id: t_V23_21XA
+  type: terminal
+  code: V23.21XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in nontraffic
+    accident, initial encounter
+- id: t_V23_21XD
+  type: terminal
+  code: V23.21XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in nontraffic
+    accident, subsequent encounter
+- id: t_V23_21XS
+  type: terminal
+  code: V23.21XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in nontraffic
+    accident, sequela
+- id: t_V23_29XA
+  type: terminal
+  code: V23.29XA
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in nontraffic accident,
+    initial encounter
+- id: t_V23_29XD
+  type: terminal
+  code: V23.29XD
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in nontraffic accident,
+    subsequent encounter
+- id: t_V23_29XS
+  type: terminal
+  code: V23.29XS
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in nontraffic accident,
+    sequela
+- id: t_V23_31XA
+  type: terminal
+  code: V23.31XA
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with car, pick-up truck or
+    van, initial encounter
+- id: t_V23_31XD
+  type: terminal
+  code: V23.31XD
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with car, pick-up truck or
+    van, subsequent encounter
+- id: t_V23_31XS
+  type: terminal
+  code: V23.31XS
+  description: Person boarding or alighting an electric (assisted) bicycle injured in collision with car, pick-up truck or
+    van, sequela
+- id: t_V23_39XA
+  type: terminal
+  code: V23.39XA
+  description: Person boarding or alighting other motorcycle injured in collision with car, pick-up truck or van, initial
+    encounter
+- id: t_V23_39XD
+  type: terminal
+  code: V23.39XD
+  description: Person boarding or alighting other motorcycle injured in collision with car, pick-up truck or van, subsequent
+    encounter
+- id: t_V23_39XS
+  type: terminal
+  code: V23.39XS
+  description: Person boarding or alighting other motorcycle injured in collision with car, pick-up truck or van, sequela
+- id: t_V23_41XA
+  type: terminal
+  code: V23.41XA
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in traffic accident,
+    initial encounter
+- id: t_V23_41XD
+  type: terminal
+  code: V23.41XD
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in traffic accident,
+    subsequent encounter
+- id: t_V23_41XS
+  type: terminal
+  code: V23.41XS
+  description: Electric (assisted) bicycle driver injured in collision with car, pick-up truck or van in traffic accident,
+    sequela
+- id: t_V23_49XA
+  type: terminal
+  code: V23.49XA
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in traffic accident, initial encounter
+- id: t_V23_49XD
+  type: terminal
+  code: V23.49XD
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V23_49XS
+  type: terminal
+  code: V23.49XS
+  description: Other motorcycle driver injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V23_51XA
+  type: terminal
+  code: V23.51XA
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in traffic accident,
+    initial encounter
+- id: t_V23_51XD
+  type: terminal
+  code: V23.51XD
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in traffic accident,
+    subsequent encounter
+- id: t_V23_51XS
+  type: terminal
+  code: V23.51XS
+  description: Electric (assisted) bicycle passenger injured in collision with car, pick-up truck or van in traffic accident,
+    sequela
+- id: t_V23_59XA
+  type: terminal
+  code: V23.59XA
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in traffic accident, initial
+    encounter
+- id: t_V23_59XD
+  type: terminal
+  code: V23.59XD
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in traffic accident, subsequent
+    encounter
+- id: t_V23_59XS
+  type: terminal
+  code: V23.59XS
+  description: Other motorcycle passenger injured in collision with car, pick-up truck or van in traffic accident, sequela
+- id: t_V23_91XA
+  type: terminal
+  code: V23.91XA
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in traffic
+    accident, initial encounter
+- id: t_V23_91XD
+  type: terminal
+  code: V23.91XD
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in traffic
+    accident, subsequent encounter
+- id: t_V23_91XS
+  type: terminal
+  code: V23.91XS
+  description: Unspecified electric (assisted) bicycle rider injured in collision with car, pick-up truck or van in traffic
+    accident, sequela
+- id: t_V23_99XA
+  type: terminal
+  code: V23.99XA
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in traffic accident,
+    initial encounter
+- id: t_V23_99XD
+  type: terminal
+  code: V23.99XD
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in traffic accident,
+    subsequent encounter
+- id: t_V23_99XS
+  type: terminal
+  code: V23.99XS
+  description: Unspecified rider of other motorcycle injured in collision with car, pick-up truck or van in traffic accident,
+    sequela

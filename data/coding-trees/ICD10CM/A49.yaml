@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A49
+  title: Bacterial infection of unspecified site
+  description: Guided coding for bacterial infection of unspecified site
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A49
+nodes:
+- id: q_A49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Staphylococcal infection, unspecified site
+    code: staphylococcal_infection_unspe
+    next: q_A49_0
+  - text: Streptococcal infection, unspecified site
+    code: streptococcal_infection_unspec
+    next: t_A49_1
+  - text: Hemophilus influenzae infection, unspecified site
+    code: hemophilus_influenzae_infectio
+    next: t_A49_2
+  - text: Mycoplasma infection, unspecified site
+    code: mycoplasma_infection_unspecifi
+    next: t_A49_3
+  - text: Other bacterial infections of unspecified site
+    code: other_bacterial_infections_of_
+    next: t_A49_8
+  - text: infection, unspecified
+    code: infection_unspecified
+    next: t_A49_9
+- id: q_A49_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Methicillin susceptible Staphylococcus aureus infection, unspecified site
+    code: methicillin_susceptible_staphy
+    next: t_A49_01
+  - text: Methicillin resistant Staphylococcus aureus infection, unspecified site
+    code: methicillin_resistant_staphylo
+    next: t_A49_02
+- id: t_A49_01
+  type: terminal
+  code: A49.01
+  description: Methicillin susceptible Staphylococcus aureus infection, unspecified site
+- id: t_A49_02
+  type: terminal
+  code: A49.02
+  description: Methicillin resistant Staphylococcus aureus infection, unspecified site
+- id: t_A49_1
+  type: terminal
+  code: A49.1
+  description: Streptococcal infection, unspecified site
+- id: t_A49_2
+  type: terminal
+  code: A49.2
+  description: Hemophilus influenzae infection, unspecified site
+- id: t_A49_3
+  type: terminal
+  code: A49.3
+  description: Mycoplasma infection, unspecified site
+- id: t_A49_8
+  type: terminal
+  code: A49.8
+  description: Other bacterial infections of unspecified site
+- id: t_A49_9
+  type: terminal
+  code: A49.9
+  description: Bacterial infection, unspecified

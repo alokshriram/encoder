@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J02
+  title: Acute pharyngitis
+  description: Guided coding for acute pharyngitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J02
+nodes:
+- id: q_J02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Streptococcal pharyngitis
+    code: streptococcal_pharyngitis
+    next: t_J02_0
+  - text: due to other specified organisms
+    code: due_to_other_specified_organis
+    next: t_J02_8
+  - text: unspecified
+    code: unspecified
+    next: t_J02_9
+- id: t_J02_0
+  type: terminal
+  code: J02.0
+  description: Streptococcal pharyngitis
+- id: t_J02_8
+  type: terminal
+  code: J02.8
+  description: Acute pharyngitis due to other specified organisms
+- id: t_J02_9
+  type: terminal
+  code: J02.9
+  description: Acute pharyngitis, unspecified

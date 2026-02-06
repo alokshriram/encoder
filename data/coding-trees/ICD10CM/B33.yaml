@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B33
+  title: Other viral diseases, not elsewhere classified
+  description: Guided coding for other viral diseases, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B33
+nodes:
+- id: q_B33
+  type: question
+  question: 'Select the specific type of other viral diseases, not elsewhere classified:'
+  answers:
+  - text: Epidemic myalgia
+    code: epidemic_myalgia
+    next: t_B33_0
+  - text: Ross River disease
+    code: ross_river_disease
+    next: t_B33_1
+  - text: Viral carditis
+    code: viral_carditis
+    next: q_B33_2
+  - text: Retrovirus infections, not elsewhere classified
+    code: retrovirus_infections_not_else
+    next: t_B33_3
+  - text: Hantavirus (cardio)-pulmonary syndrome [HPS] [HCPS]
+    code: hantavirus_cardio_pulmonary_sy
+    next: t_B33_4
+  - text: specified viral diseases
+    code: specified_viral_diseases
+    next: t_B33_8
+- id: q_B33_2
+  type: question
+  question: 'Select the specific type of viral carditis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_B33_20
+  - text: endocarditis
+    code: endocarditis
+    next: t_B33_21
+  - text: myocarditis
+    code: myocarditis
+    next: t_B33_22
+  - text: pericarditis
+    code: pericarditis
+    next: t_B33_23
+  - text: cardiomyopathy
+    code: cardiomyopathy
+    next: t_B33_24
+- id: t_B33_0
+  type: terminal
+  code: B33.0
+  description: Epidemic myalgia
+- id: t_B33_1
+  type: terminal
+  code: B33.1
+  description: Ross River disease
+- id: t_B33_20
+  type: terminal
+  code: B33.20
+  description: Viral carditis, unspecified
+- id: t_B33_21
+  type: terminal
+  code: B33.21
+  description: Viral endocarditis
+- id: t_B33_22
+  type: terminal
+  code: B33.22
+  description: Viral myocarditis
+- id: t_B33_23
+  type: terminal
+  code: B33.23
+  description: Viral pericarditis
+- id: t_B33_24
+  type: terminal
+  code: B33.24
+  description: Viral cardiomyopathy
+- id: t_B33_3
+  type: terminal
+  code: B33.3
+  description: Retrovirus infections, not elsewhere classified
+- id: t_B33_4
+  type: terminal
+  code: B33.4
+  description: Hantavirus (cardio)-pulmonary syndrome [HPS] [HCPS]
+- id: t_B33_8
+  type: terminal
+  code: B33.8
+  description: Other specified viral diseases

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I15
+  title: Secondary hypertension
+  description: Guided coding for secondary hypertension
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I15
+nodes:
+- id: q_I15
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Renovascular hypertension
+    code: renovascular_hypertension
+    next: t_I15_0
+  - text: Hypertension secondary to other renal disorders
+    code: hypertension_secondary_to_othe
+    next: t_I15_1
+  - text: Hypertension secondary to endocrine disorders
+    code: hypertension_secondary_to_endo
+    next: t_I15_2
+  - text: Other secondary hypertension
+    code: other_secondary_hypertension
+    next: t_I15_8
+  - text: unspecified
+    code: unspecified
+    next: t_I15_9
+- id: t_I15_0
+  type: terminal
+  code: I15.0
+  description: Renovascular hypertension
+- id: t_I15_1
+  type: terminal
+  code: I15.1
+  description: Hypertension secondary to other renal disorders
+- id: t_I15_2
+  type: terminal
+  code: I15.2
+  description: Hypertension secondary to endocrine disorders
+- id: t_I15_8
+  type: terminal
+  code: I15.8
+  description: Other secondary hypertension
+- id: t_I15_9
+  type: terminal
+  code: I15.9
+  description: Secondary hypertension, unspecified

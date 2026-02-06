@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L59
+  title: Other disorders of skin and subcutaneous tissue related to radiation
+  description: Guided coding for other disorders of skin and subcutaneous tissue related to radiation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L59
+nodes:
+- id: q_L59
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Erythema ab igne [dermatitis ab igne]
+    code: erythema_ab_igne_dermatitis_ab
+    next: t_L59_0
+  - text: specified disorders of the skin and subcutaneous tissue related to radiation
+    code: specified_disorders_of_the_ski
+    next: t_L59_8
+  - text: Disorder of the skin and subcutaneous tissue related to radiation, unspecified
+    code: disorder_of_the_skin_and_subcu
+    next: t_L59_9
+- id: t_L59_0
+  type: terminal
+  code: L59.0
+  description: Erythema ab igne [dermatitis ab igne]
+- id: t_L59_8
+  type: terminal
+  code: L59.8
+  description: Other specified disorders of the skin and subcutaneous tissue related to radiation
+- id: t_L59_9
+  type: terminal
+  code: L59.9
+  description: Disorder of the skin and subcutaneous tissue related to radiation, unspecified

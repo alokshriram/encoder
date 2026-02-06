@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R53
+  title: Malaise and fatigue
+  description: Guided coding for malaise and fatigue
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R53
+nodes:
+- id: q_R53
+  type: question
+  question: 'Select the specific type of malaise and fatigue:'
+  answers:
+  - text: Neoplastic (malignant) related fatigue
+    code: neoplastic_malignant_related_f
+    next: t_R53_0
+  - text: Weakness
+    code: weakness
+    next: t_R53_1
+  - text: Functional quadriplegia
+    code: functional_quadriplegia
+    next: t_R53_2
+  - text: Other malaise and fatigue
+    code: other_malaise_and_fatigue
+    next: q_R53_8
+- id: q_R53_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Other malaise
+    code: other_malaise
+    next: t_R53_81
+  - text: Chronic fatigue, unspecified
+    code: chronic_fatigue_unspecified
+    next: t_R53_82
+  - text: fatigue
+    code: fatigue
+    next: t_R53_83
+- id: t_R53_0
+  type: terminal
+  code: R53.0
+  description: Neoplastic (malignant) related fatigue
+- id: t_R53_1
+  type: terminal
+  code: R53.1
+  description: Weakness
+- id: t_R53_2
+  type: terminal
+  code: R53.2
+  description: Functional quadriplegia
+- id: t_R53_81
+  type: terminal
+  code: R53.81
+  description: Other malaise
+- id: t_R53_82
+  type: terminal
+  code: R53.82
+  description: Chronic fatigue, unspecified
+- id: t_R53_83
+  type: terminal
+  code: R53.83
+  description: Other fatigue

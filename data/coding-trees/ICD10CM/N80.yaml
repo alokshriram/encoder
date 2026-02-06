@@ -1,0 +1,1254 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N80
+  title: Endometriosis
+  description: Guided coding for endometriosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N80
+nodes:
+- id: q_N80
+  type: question
+  question: 'Select the specific type of endometriosis:'
+  answers:
+  - text: of uterus
+    code: of_uterus
+    next: q_N80_0
+  - text: of ovary
+    code: of_ovary
+    next: q_N80_1
+  - text: of fallopian tube
+    code: of_fallopian_tube
+    next: q_N80_2
+  - text: of pelvic peritoneum
+    code: of_pelvic_peritoneum
+    next: q_N80_3
+  - text: of rectovaginal septum and vagina
+    code: of_rectovaginal_septum_and_vag
+    next: q_N80_4
+  - text: of intestine
+    code: of_intestine
+    next: q_N80_5
+  - text: in cutaneous scar
+    code: in_cutaneous_scar
+    next: t_N80_6
+  - text: Other endometriosis
+    code: other_endometriosis
+    next: t_N80_8
+  - text: unspecified
+    code: unspecified
+    next: t_N80_9
+  - text: of bladder and ureters
+    code: of_bladder_and_ureters
+    next: q_N80_A
+  - text: of cardiothoracic space
+    code: of_cardiothoracic_space
+    next: q_N80_B
+  - text: of the abdomen
+    code: of_the_abdomen
+    next: q_N80_C
+  - text: of the pelvic nerves
+    code: of_the_pelvic_nerves
+    next: q_N80_D
+- id: q_N80_0
+  type: question
+  question: 'Select the specific type of endometriosis of uterus:'
+  answers:
+  - text: the uterus, unspecified
+    code: the_uterus_unspecified
+    next: t_N80_00
+  - text: Superficial endometriosis of the uterus
+    code: superficial_endometriosis_of_t
+    next: t_N80_01
+  - text: Deep endometriosis of the uterus
+    code: deep_endometriosis_of_the_uter
+    next: t_N80_02
+  - text: Adenomyosis of the uterus
+    code: adenomyosis_of_the_uterus
+    next: t_N80_03
+- id: q_N80_10
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right ovary, unspecified depth
+    code: right_ovary_unspecified_depth
+    next: t_N80_101
+  - text: left ovary, unspecified depth
+    code: left_ovary_unspecified_depth
+    next: t_N80_102
+  - text: bilateral ovaries, unspecified depth
+    code: bilateral_ovaries_unspecified_
+    next: t_N80_103
+  - text: side, unspecified depth
+    code: side_unspecified_depth
+    next: t_N80_109
+- id: q_N80_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ovary
+    code: right_ovary
+    next: t_N80_111
+  - text: left ovary
+    code: left_ovary
+    next: t_N80_112
+  - text: bilateral ovaries
+    code: bilateral_ovaries
+    next: t_N80_113
+  - text: ovary, unspecified ovary
+    code: ovary_unspecified_ovary
+    next: t_N80_119
+- id: q_N80_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ovary
+    code: right_ovary
+    next: t_N80_121
+  - text: left ovary
+    code: left_ovary
+    next: t_N80_122
+  - text: bilateral ovaries
+    code: bilateral_ovaries
+    next: t_N80_123
+  - text: unspecified ovary
+    code: unspecified_ovary
+    next: t_N80_129
+- id: q_N80_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified depth
+    code: unspecified_depth
+    next: q_N80_10
+  - text: Superficial endometriosis of the ovary
+    code: superficial_endometriosis_of_t
+    next: q_N80_11
+  - text: Deep endometriosis of ovary
+    code: deep_endometriosis_of_ovary
+    next: q_N80_12
+- id: q_N80_20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right fallopian tube, unspecified depth
+    code: right_fallopian_tube_unspecifi
+    next: t_N80_201
+  - text: left fallopian tube, unspecified depth
+    code: left_fallopian_tube_unspecifie
+    next: t_N80_202
+  - text: bilateral fallopian tubes, unspecified depth
+    code: bilateral_fallopian_tubes_unsp
+    next: t_N80_203
+  - text: unspecified fallopian tube, unspecified depth
+    code: unspecified_fallopian_tube_uns
+    next: t_N80_209
+- id: q_N80_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right fallopian tube
+    code: right_fallopian_tube
+    next: t_N80_211
+  - text: left fallopian tube
+    code: left_fallopian_tube
+    next: t_N80_212
+  - text: bilateral fallopian tubes
+    code: bilateral_fallopian_tubes
+    next: t_N80_213
+  - text: unspecified fallopian tube
+    code: unspecified_fallopian_tube
+    next: t_N80_219
+- id: q_N80_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right fallopian tube
+    code: right_fallopian_tube
+    next: t_N80_221
+  - text: left fallopian tube
+    code: left_fallopian_tube
+    next: t_N80_222
+  - text: bilateral fallopian tubes
+    code: bilateral_fallopian_tubes
+    next: t_N80_223
+  - text: unspecified fallopian tube
+    code: unspecified_fallopian_tube
+    next: t_N80_229
+- id: q_N80_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified depth
+    code: unspecified_depth
+    next: q_N80_20
+  - text: Superficial endometriosis of fallopian tube
+    code: superficial_endometriosis_of_f
+    next: q_N80_21
+  - text: Deep endometriosis of the fallopian tube
+    code: deep_endometriosis_of_the_fall
+    next: q_N80_22
+- id: q_N80_31
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Superficial endometriosis of the anterior cul-de-sac
+    code: superficial_endometriosis_of_t
+    next: t_N80_311
+  - text: Deep endometriosis of the anterior cul-de-sac
+    code: deep_endometriosis_of_the_ante
+    next: t_N80_312
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_319
+- id: q_N80_32
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Superficial endometriosis of the posterior cul-de-sac
+    code: superficial_endometriosis_of_t
+    next: t_N80_321
+  - text: Deep endometriosis of the posterior cul-de-sac
+    code: deep_endometriosis_of_the_post
+    next: t_N80_322
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_329
+- id: q_N80_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right pelvic sidewall
+    code: right_pelvic_sidewall
+    next: t_N80_331
+  - text: left pelvic sidewall
+    code: left_pelvic_sidewall
+    next: t_N80_332
+  - text: bilateral pelvic sidewall
+    code: bilateral_pelvic_sidewall
+    next: t_N80_333
+  - text: pelvic sidewall, unspecified side
+    code: pelvic_sidewall_unspecified_si
+    next: t_N80_339
+- id: q_N80_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right pelvic sidewall
+    code: right_pelvic_sidewall
+    next: t_N80_341
+  - text: left pelvic sidewall
+    code: left_pelvic_sidewall
+    next: t_N80_342
+  - text: bilateral pelvic sidewall
+    code: bilateral_pelvic_sidewall
+    next: t_N80_343
+  - text: unspecified side
+    code: unspecified_side
+    next: t_N80_349
+- id: q_N80_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right pelvic sidewall, unspecified depth
+    code: right_pelvic_sidewall_unspecif
+    next: t_N80_351
+  - text: left pelvic sidewall, unspecified depth
+    code: left_pelvic_sidewall_unspecifi
+    next: t_N80_352
+  - text: bilateral pelvic sidewall, unspecified depth
+    code: bilateral_pelvic_sidewall_unsp
+    next: t_N80_353
+  - text: pelvic sidewall, unspecified side, unspecified depth
+    code: pelvic_sidewall_unspecified_si
+    next: t_N80_359
+- id: q_N80_36
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right pelvic brim
+    code: right_pelvic_brim
+    next: t_N80_361
+  - text: left pelvic brim
+    code: left_pelvic_brim
+    next: t_N80_362
+  - text: bilateral pelvic brim
+    code: bilateral_pelvic_brim
+    next: t_N80_363
+  - text: unspecified side
+    code: unspecified_side
+    next: t_N80_369
+- id: q_N80_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right pelvic brim
+    code: right_pelvic_brim
+    next: t_N80_371
+  - text: left pelvic brim
+    code: left_pelvic_brim
+    next: t_N80_372
+  - text: bilateral pelvic brim
+    code: bilateral_pelvic_brim
+    next: t_N80_373
+  - text: unspecified side
+    code: unspecified_side
+    next: t_N80_379
+- id: q_N80_38
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right pelvic brim, unspecified depth
+    code: right_pelvic_brim_unspecified_
+    next: t_N80_381
+  - text: left pelvic brim, unspecified depth
+    code: left_pelvic_brim_unspecified_d
+    next: t_N80_382
+  - text: bilateral pelvic brim, unspecified depth
+    code: bilateral_pelvic_brim_unspecif
+    next: t_N80_383
+  - text: side, unspecified depth
+    code: side_unspecified_depth
+    next: t_N80_389
+- id: q_N80_39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the pelvic peritoneum, other specified sites
+    code: superficial_endometriosis_of_t
+    next: t_N80_391
+  - text: Deep endometriosis of the pelvic peritoneum, other specified sites
+    code: deep_endometriosis_of_the_pelv
+    next: t_N80_392
+  - text: the pelvic peritoneum, other specified sites, unspecified depth
+    code: the_pelvic_peritoneum_other_sp
+    next: t_N80_399
+- id: q_N80_3A
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right uterosacral ligament
+    code: right_uterosacral_ligament
+    next: t_N80_3A1
+  - text: left uterosacral ligament
+    code: left_uterosacral_ligament
+    next: t_N80_3A2
+  - text: bilateral uterosacral ligament(s)
+    code: bilateral_uterosacral_ligament
+    next: t_N80_3A3
+  - text: unspecified side
+    code: unspecified_side
+    next: t_N80_3A9
+- id: q_N80_3B
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right uterosacral ligament
+    code: right_uterosacral_ligament
+    next: t_N80_3B1
+  - text: left uterosacral ligament
+    code: left_uterosacral_ligament
+    next: t_N80_3B2
+  - text: bilateral uterosacral ligament(s)
+    code: bilateral_uterosacral_ligament
+    next: t_N80_3B3
+  - text: unspecified side
+    code: unspecified_side
+    next: t_N80_3B9
+- id: q_N80_3C
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right uterosacral ligament, unspecified depth
+    code: right_uterosacral_ligament_uns
+    next: t_N80_3C1
+  - text: left uterosacral ligament, unspecified depth
+    code: left_uterosacral_ligament_unsp
+    next: t_N80_3C2
+  - text: bilateral uterosacral ligament(s), unspecified depth
+    code: bilateral_uterosacral_ligament
+    next: t_N80_3C3
+  - text: side, unspecified depth
+    code: side_unspecified_depth
+    next: t_N80_3C9
+- id: q_N80_3
+  type: question
+  question: 'Select the specific type of endometriosis of pelvic peritoneum:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N80_30
+  - text: the anterior cul-de-sac
+    code: the_anterior_cul_de_sac
+    next: q_N80_31
+  - text: the posterior cul-de-sac
+    code: the_posterior_cul_de_sac
+    next: q_N80_32
+  - text: Superficial endometriosis of the pelvic sidewall
+    code: superficial_endometriosis_of_t
+    next: q_N80_33
+  - text: Deep endometriosis of the pelvic sidewall
+    code: deep_endometriosis_of_the_pelv
+    next: q_N80_34
+  - text: the pelvic sidewall, unspecified depth
+    code: the_pelvic_sidewall_unspecifie
+    next: q_N80_35
+  - text: Superficial endometriosis of the pelvic brim
+    code: superficial_endometriosis_of_t_2
+    next: q_N80_36
+  - text: Deep endometriosis of the pelvic brim
+    code: deep_endometriosis_of_the_pelv_2
+    next: q_N80_37
+  - text: the pelvic brim, unspecified depth
+    code: the_pelvic_brim_unspecified_de
+    next: q_N80_38
+  - text: other pelvic peritoneum
+    code: other_pelvic_peritoneum
+    next: q_N80_39
+  - text: Superficial endometriosis of the uterosacral ligament(s)
+    code: superficial_endometriosis_of_t_3
+    next: q_N80_3A
+  - text: Deep endometriosis of the uterosacral ligament(s)
+    code: deep_endometriosis_of_the_uter
+    next: q_N80_3B
+  - text: the uterosacral ligament(s), unspecified depth
+    code: the_uterosacral_ligament_s_uns
+    next: q_N80_3C
+- id: q_N80_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: septum, unspecified involvement of vagina
+    code: septum_unspecified_involvement
+    next: t_N80_40
+  - text: without involvement of vagina
+    code: without_involvement_of_vagina
+    next: t_N80_41
+  - text: with involvement of vagina
+    code: with_involvement_of_vagina
+    next: t_N80_42
+- id: q_N80_51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the rectum
+    code: superficial_endometriosis_of_t
+    next: t_N80_511
+  - text: Deep endometriosis of the rectum
+    code: deep_endometriosis_of_the_rect
+    next: t_N80_512
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_519
+- id: q_N80_52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the sigmoid colon
+    code: superficial_endometriosis_of_t
+    next: t_N80_521
+  - text: Deep endometriosis of the sigmoid colon
+    code: deep_endometriosis_of_the_sigm
+    next: t_N80_522
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_529
+- id: q_N80_53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the cecum
+    code: superficial_endometriosis_of_t
+    next: t_N80_531
+  - text: Deep endometriosis of the cecum
+    code: deep_endometriosis_of_the_cecu
+    next: t_N80_532
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_539
+- id: q_N80_54
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the appendix
+    code: superficial_endometriosis_of_t
+    next: t_N80_541
+  - text: Deep endometriosis of the appendix
+    code: deep_endometriosis_of_the_appe
+    next: t_N80_542
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_549
+- id: q_N80_55
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of other parts of the colon
+    code: superficial_endometriosis_of_o
+    next: t_N80_551
+  - text: Deep endometriosis of other parts of the colon
+    code: deep_endometriosis_of_other_pa
+    next: t_N80_552
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_559
+- id: q_N80_56
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of the small intestine
+    code: superficial_endometriosis_of_t
+    next: t_N80_561
+  - text: Deep endometriosis of the small intestine
+    code: deep_endometriosis_of_the_smal
+    next: t_N80_562
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_569
+- id: q_N80_5
+  type: question
+  question: 'Select the specific type of endometriosis of intestine:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N80_50
+  - text: the rectum
+    code: the_rectum
+    next: q_N80_51
+  - text: the sigmoid colon
+    code: the_sigmoid_colon
+    next: q_N80_52
+  - text: the cecum
+    code: the_cecum
+    next: q_N80_53
+  - text: the appendix
+    code: the_appendix
+    next: q_N80_54
+  - text: other parts of the colon
+    code: other_parts_of_the_colon
+    next: q_N80_55
+  - text: the small intestine
+    code: the_small_intestine
+    next: q_N80_56
+- id: q_N80_A4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ureter
+    code: right_ureter
+    next: t_N80_A41
+  - text: left ureter
+    code: left_ureter
+    next: t_N80_A42
+  - text: bilateral ureters
+    code: bilateral_ureters
+    next: t_N80_A43
+  - text: unspecified ureter
+    code: unspecified_ureter
+    next: t_N80_A49
+- id: q_N80_A5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ureter
+    code: right_ureter
+    next: t_N80_A51
+  - text: left ureter
+    code: left_ureter
+    next: t_N80_A52
+  - text: bilateral ureters
+    code: bilateral_ureters
+    next: t_N80_A53
+  - text: unspecified ureter
+    code: unspecified_ureter
+    next: t_N80_A59
+- id: q_N80_A6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: right ureter, unspecified depth
+    code: right_ureter_unspecified_depth
+    next: t_N80_A61
+  - text: left ureter, unspecified depth
+    code: left_ureter_unspecified_depth
+    next: t_N80_A62
+  - text: bilateral ureters, unspecified depth
+    code: bilateral_ureters_unspecified_
+    next: t_N80_A63
+  - text: unspecified ureter, unspecified depth
+    code: unspecified_ureter_unspecified
+    next: t_N80_A69
+- id: q_N80_A
+  type: question
+  question: 'Select the specific type of endometriosis of bladder and ureters:'
+  answers:
+  - text: bladder, unspecified depth
+    code: bladder_unspecified_depth
+    next: t_N80_A0
+  - text: Superficial endometriosis of bladder
+    code: superficial_endometriosis_of_b
+    next: t_N80_A1
+  - text: Deep endometriosis of bladder
+    code: deep_endometriosis_of_bladder
+    next: t_N80_A2
+  - text: Superficial endometriosis of ureter
+    code: superficial_endometriosis_of_u
+    next: q_N80_A4
+  - text: Deep endometriosis of ureter
+    code: deep_endometriosis_of_ureter
+    next: q_N80_A5
+  - text: ureter, unspecified depth
+    code: ureter_unspecified_depth
+    next: q_N80_A6
+- id: q_N80_B3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Superficial endometriosis of diaphragm
+    code: superficial_endometriosis_of_d
+    next: t_N80_B31
+  - text: Deep endometriosis of diaphragm
+    code: deep_endometriosis_of_diaphrag
+    next: t_N80_B32
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_B39
+- id: q_N80_B
+  type: question
+  question: 'Select the specific type of endometriosis of cardiothoracic space:'
+  answers:
+  - text: pleura
+    code: pleura
+    next: t_N80_B1
+  - text: lung
+    code: lung
+    next: t_N80_B2
+  - text: diaphragm
+    code: diaphragm
+    next: q_N80_B3
+  - text: the pericardial space
+    code: the_pericardial_space
+    next: t_N80_B4
+  - text: the mediastinal space
+    code: the_mediastinal_space
+    next: t_N80_B5
+  - text: Endometriosis of cardiothoracic space
+    code: endometriosis_of_cardiothoraci
+    next: t_N80_B6
+- id: q_N80_C1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: subcutaneous tissue
+    code: subcutaneous_tissue
+    next: t_N80_C10
+  - text: fascia and muscular layers
+    code: fascia_and_muscular_layers
+    next: t_N80_C11
+  - text: unspecified depth
+    code: unspecified_depth
+    next: t_N80_C19
+- id: q_N80_C
+  type: question
+  question: 'Select the specific type of endometriosis of the abdomen:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N80_C0
+  - text: anterior abdominal wall
+    code: anterior_abdominal_wall
+    next: q_N80_C1
+  - text: umbilicus
+    code: umbilicus
+    next: t_N80_C2
+  - text: inguinal canal
+    code: inguinal_canal
+    next: t_N80_C3
+  - text: extra-pelvic abdominal peritoneum
+    code: extra_pelvic_abdominal_periton
+    next: t_N80_C4
+  - text: other site of abdomen
+    code: other_site_of_abdomen
+    next: t_N80_C9
+- id: q_N80_D
+  type: question
+  question: 'Select the specific type of endometriosis of the pelvic nerves:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N80_D0
+  - text: sacral splanchnic nerves
+    code: sacral_splanchnic_nerves
+    next: t_N80_D1
+  - text: sacral nerve roots
+    code: sacral_nerve_roots
+    next: t_N80_D2
+  - text: obturator nerve
+    code: obturator_nerve
+    next: t_N80_D3
+  - text: sciatic nerve
+    code: sciatic_nerve
+    next: t_N80_D4
+  - text: pudendal nerve
+    code: pudendal_nerve
+    next: t_N80_D5
+  - text: femoral nerve
+    code: femoral_nerve
+    next: t_N80_D6
+  - text: other pelvic nerve
+    code: other_pelvic_nerve
+    next: t_N80_D9
+- id: t_N80_00
+  type: terminal
+  code: N80.00
+  description: Endometriosis of the uterus, unspecified
+- id: t_N80_01
+  type: terminal
+  code: N80.01
+  description: Superficial endometriosis of the uterus
+- id: t_N80_02
+  type: terminal
+  code: N80.02
+  description: Deep endometriosis of the uterus
+- id: t_N80_03
+  type: terminal
+  code: N80.03
+  description: Adenomyosis of the uterus
+- id: t_N80_101
+  type: terminal
+  code: N80.101
+  description: Endometriosis of right ovary, unspecified depth
+- id: t_N80_102
+  type: terminal
+  code: N80.102
+  description: Endometriosis of left ovary, unspecified depth
+- id: t_N80_103
+  type: terminal
+  code: N80.103
+  description: Endometriosis of bilateral ovaries, unspecified depth
+- id: t_N80_109
+  type: terminal
+  code: N80.109
+  description: Endometriosis of ovary, unspecified side, unspecified depth
+- id: t_N80_111
+  type: terminal
+  code: N80.111
+  description: Superficial endometriosis of right ovary
+- id: t_N80_112
+  type: terminal
+  code: N80.112
+  description: Superficial endometriosis of left ovary
+- id: t_N80_113
+  type: terminal
+  code: N80.113
+  description: Superficial endometriosis of bilateral ovaries
+- id: t_N80_119
+  type: terminal
+  code: N80.119
+  description: Superficial endometriosis of ovary, unspecified ovary
+- id: t_N80_121
+  type: terminal
+  code: N80.121
+  description: Deep endometriosis of right ovary
+- id: t_N80_122
+  type: terminal
+  code: N80.122
+  description: Deep endometriosis of left ovary
+- id: t_N80_123
+  type: terminal
+  code: N80.123
+  description: Deep endometriosis of bilateral ovaries
+- id: t_N80_129
+  type: terminal
+  code: N80.129
+  description: Deep endometriosis of ovary, unspecified ovary
+- id: t_N80_201
+  type: terminal
+  code: N80.201
+  description: Endometriosis of right fallopian tube, unspecified depth
+- id: t_N80_202
+  type: terminal
+  code: N80.202
+  description: Endometriosis of left fallopian tube, unspecified depth
+- id: t_N80_203
+  type: terminal
+  code: N80.203
+  description: Endometriosis of bilateral fallopian tubes, unspecified depth
+- id: t_N80_209
+  type: terminal
+  code: N80.209
+  description: Endometriosis of unspecified fallopian tube, unspecified depth
+- id: t_N80_211
+  type: terminal
+  code: N80.211
+  description: Superficial endometriosis of right fallopian tube
+- id: t_N80_212
+  type: terminal
+  code: N80.212
+  description: Superficial endometriosis of left fallopian tube
+- id: t_N80_213
+  type: terminal
+  code: N80.213
+  description: Superficial endometriosis of bilateral fallopian tubes
+- id: t_N80_219
+  type: terminal
+  code: N80.219
+  description: Superficial endometriosis of unspecified fallopian tube
+- id: t_N80_221
+  type: terminal
+  code: N80.221
+  description: Deep endometriosis of right fallopian tube
+- id: t_N80_222
+  type: terminal
+  code: N80.222
+  description: Deep endometriosis of left fallopian tube
+- id: t_N80_223
+  type: terminal
+  code: N80.223
+  description: Deep endometriosis of bilateral fallopian tubes
+- id: t_N80_229
+  type: terminal
+  code: N80.229
+  description: Deep endometriosis of unspecified fallopian tube
+- id: t_N80_30
+  type: terminal
+  code: N80.30
+  description: Endometriosis of pelvic peritoneum, unspecified
+- id: t_N80_311
+  type: terminal
+  code: N80.311
+  description: Superficial endometriosis of the anterior cul-de-sac
+- id: t_N80_312
+  type: terminal
+  code: N80.312
+  description: Deep endometriosis of the anterior cul-de-sac
+- id: t_N80_319
+  type: terminal
+  code: N80.319
+  description: Endometriosis of the anterior cul-de-sac, unspecified depth
+- id: t_N80_321
+  type: terminal
+  code: N80.321
+  description: Superficial endometriosis of the posterior cul-de-sac
+- id: t_N80_322
+  type: terminal
+  code: N80.322
+  description: Deep endometriosis of the posterior cul-de-sac
+- id: t_N80_329
+  type: terminal
+  code: N80.329
+  description: Endometriosis of the posterior cul-de-sac, unspecified depth
+- id: t_N80_331
+  type: terminal
+  code: N80.331
+  description: Superficial endometriosis of the right pelvic sidewall
+- id: t_N80_332
+  type: terminal
+  code: N80.332
+  description: Superficial endometriosis of the left pelvic sidewall
+- id: t_N80_333
+  type: terminal
+  code: N80.333
+  description: Superficial endometriosis of bilateral pelvic sidewall
+- id: t_N80_339
+  type: terminal
+  code: N80.339
+  description: Superficial endometriosis of pelvic sidewall, unspecified side
+- id: t_N80_341
+  type: terminal
+  code: N80.341
+  description: Deep endometriosis of the right pelvic sidewall
+- id: t_N80_342
+  type: terminal
+  code: N80.342
+  description: Deep endometriosis of the left pelvic sidewall
+- id: t_N80_343
+  type: terminal
+  code: N80.343
+  description: Deep endometriosis of the bilateral pelvic sidewall
+- id: t_N80_349
+  type: terminal
+  code: N80.349
+  description: Deep endometriosis of the pelvic sidewall, unspecified side
+- id: t_N80_351
+  type: terminal
+  code: N80.351
+  description: Endometriosis of the right pelvic sidewall, unspecified depth
+- id: t_N80_352
+  type: terminal
+  code: N80.352
+  description: Endometriosis of the left pelvic sidewall, unspecified depth
+- id: t_N80_353
+  type: terminal
+  code: N80.353
+  description: Endometriosis of bilateral pelvic sidewall, unspecified depth
+- id: t_N80_359
+  type: terminal
+  code: N80.359
+  description: Endometriosis of pelvic sidewall, unspecified side, unspecified depth
+- id: t_N80_361
+  type: terminal
+  code: N80.361
+  description: Superficial endometriosis of the right pelvic brim
+- id: t_N80_362
+  type: terminal
+  code: N80.362
+  description: Superficial endometriosis of the left pelvic brim
+- id: t_N80_363
+  type: terminal
+  code: N80.363
+  description: Superficial endometriosis of bilateral pelvic brim
+- id: t_N80_369
+  type: terminal
+  code: N80.369
+  description: Superficial endometriosis of the pelvic brim, unspecified side
+- id: t_N80_371
+  type: terminal
+  code: N80.371
+  description: Deep endometriosis of the right pelvic brim
+- id: t_N80_372
+  type: terminal
+  code: N80.372
+  description: Deep endometriosis of the left pelvic brim
+- id: t_N80_373
+  type: terminal
+  code: N80.373
+  description: Deep endometriosis of bilateral pelvic brim
+- id: t_N80_379
+  type: terminal
+  code: N80.379
+  description: Deep endometriosis of the pelvic brim, unspecified side
+- id: t_N80_381
+  type: terminal
+  code: N80.381
+  description: Endometriosis of the right pelvic brim, unspecified depth
+- id: t_N80_382
+  type: terminal
+  code: N80.382
+  description: Endometriosis of the left pelvic brim, unspecified depth
+- id: t_N80_383
+  type: terminal
+  code: N80.383
+  description: Endometriosis of bilateral pelvic brim, unspecified depth
+- id: t_N80_389
+  type: terminal
+  code: N80.389
+  description: Endometriosis of the pelvic brim, unspecified side, unspecified depth
+- id: t_N80_391
+  type: terminal
+  code: N80.391
+  description: Superficial endometriosis of the pelvic peritoneum, other specified sites
+- id: t_N80_392
+  type: terminal
+  code: N80.392
+  description: Deep endometriosis of the pelvic peritoneum, other specified sites
+- id: t_N80_399
+  type: terminal
+  code: N80.399
+  description: Endometriosis of the pelvic peritoneum, other specified sites, unspecified depth
+- id: t_N80_3A1
+  type: terminal
+  code: N80.3A1
+  description: Superficial endometriosis of the right uterosacral ligament
+- id: t_N80_3A2
+  type: terminal
+  code: N80.3A2
+  description: Superficial endometriosis of the left uterosacral ligament
+- id: t_N80_3A3
+  type: terminal
+  code: N80.3A3
+  description: Superficial endometriosis of the bilateral uterosacral ligament(s)
+- id: t_N80_3A9
+  type: terminal
+  code: N80.3A9
+  description: Superficial endometriosis of the uterosacral ligament(s), unspecified side
+- id: t_N80_3B1
+  type: terminal
+  code: N80.3B1
+  description: Deep endometriosis of the right uterosacral ligament
+- id: t_N80_3B2
+  type: terminal
+  code: N80.3B2
+  description: Deep endometriosis of the left uterosacral ligament
+- id: t_N80_3B3
+  type: terminal
+  code: N80.3B3
+  description: Deep endometriosis of bilateral uterosacral ligament(s)
+- id: t_N80_3B9
+  type: terminal
+  code: N80.3B9
+  description: Deep endometriosis of the uterosacral ligament(s), unspecified side
+- id: t_N80_3C1
+  type: terminal
+  code: N80.3C1
+  description: Endometriosis of the right uterosacral ligament, unspecified depth
+- id: t_N80_3C2
+  type: terminal
+  code: N80.3C2
+  description: Endometriosis of the left uterosacral ligament, unspecified depth
+- id: t_N80_3C3
+  type: terminal
+  code: N80.3C3
+  description: Endometriosis of bilateral uterosacral ligament(s), unspecified depth
+- id: t_N80_3C9
+  type: terminal
+  code: N80.3C9
+  description: Endometriosis of the uterosacral ligament(s), unspecified side, unspecified depth
+- id: t_N80_40
+  type: terminal
+  code: N80.40
+  description: Endometriosis of rectovaginal septum, unspecified involvement of vagina
+- id: t_N80_41
+  type: terminal
+  code: N80.41
+  description: Endometriosis of rectovaginal septum without involvement of vagina
+- id: t_N80_42
+  type: terminal
+  code: N80.42
+  description: Endometriosis of rectovaginal septum with involvement of vagina
+- id: t_N80_50
+  type: terminal
+  code: N80.50
+  description: Endometriosis of intestine, unspecified
+- id: t_N80_511
+  type: terminal
+  code: N80.511
+  description: Superficial endometriosis of the rectum
+- id: t_N80_512
+  type: terminal
+  code: N80.512
+  description: Deep endometriosis of the rectum
+- id: t_N80_519
+  type: terminal
+  code: N80.519
+  description: Endometriosis of the rectum, unspecified depth
+- id: t_N80_521
+  type: terminal
+  code: N80.521
+  description: Superficial endometriosis of the sigmoid colon
+- id: t_N80_522
+  type: terminal
+  code: N80.522
+  description: Deep endometriosis of the sigmoid colon
+- id: t_N80_529
+  type: terminal
+  code: N80.529
+  description: Endometriosis of the sigmoid colon, unspecified depth
+- id: t_N80_531
+  type: terminal
+  code: N80.531
+  description: Superficial endometriosis of the cecum
+- id: t_N80_532
+  type: terminal
+  code: N80.532
+  description: Deep endometriosis of the cecum
+- id: t_N80_539
+  type: terminal
+  code: N80.539
+  description: Endometriosis of the cecum, unspecified depth
+- id: t_N80_541
+  type: terminal
+  code: N80.541
+  description: Superficial endometriosis of the appendix
+- id: t_N80_542
+  type: terminal
+  code: N80.542
+  description: Deep endometriosis of the appendix
+- id: t_N80_549
+  type: terminal
+  code: N80.549
+  description: Endometriosis of the appendix, unspecified depth
+- id: t_N80_551
+  type: terminal
+  code: N80.551
+  description: Superficial endometriosis of other parts of the colon
+- id: t_N80_552
+  type: terminal
+  code: N80.552
+  description: Deep endometriosis of other parts of the colon
+- id: t_N80_559
+  type: terminal
+  code: N80.559
+  description: Endometriosis of other parts of the colon, unspecified depth
+- id: t_N80_561
+  type: terminal
+  code: N80.561
+  description: Superficial endometriosis of the small intestine
+- id: t_N80_562
+  type: terminal
+  code: N80.562
+  description: Deep endometriosis of the small intestine
+- id: t_N80_569
+  type: terminal
+  code: N80.569
+  description: Endometriosis of the small intestine, unspecified depth
+- id: t_N80_6
+  type: terminal
+  code: N80.6
+  description: Endometriosis in cutaneous scar
+- id: t_N80_8
+  type: terminal
+  code: N80.8
+  description: Other endometriosis
+- id: t_N80_9
+  type: terminal
+  code: N80.9
+  description: Endometriosis, unspecified
+- id: t_N80_A0
+  type: terminal
+  code: N80.A0
+  description: Endometriosis of bladder, unspecified depth
+- id: t_N80_A1
+  type: terminal
+  code: N80.A1
+  description: Superficial endometriosis of bladder
+- id: t_N80_A2
+  type: terminal
+  code: N80.A2
+  description: Deep endometriosis of bladder
+- id: t_N80_A41
+  type: terminal
+  code: N80.A41
+  description: Superficial endometriosis of right ureter
+- id: t_N80_A42
+  type: terminal
+  code: N80.A42
+  description: Superficial endometriosis of left ureter
+- id: t_N80_A43
+  type: terminal
+  code: N80.A43
+  description: Superficial endometriosis of bilateral ureters
+- id: t_N80_A49
+  type: terminal
+  code: N80.A49
+  description: Superficial endometriosis of unspecified ureter
+- id: t_N80_A51
+  type: terminal
+  code: N80.A51
+  description: Deep endometriosis of right ureter
+- id: t_N80_A52
+  type: terminal
+  code: N80.A52
+  description: Deep endometriosis of left ureter
+- id: t_N80_A53
+  type: terminal
+  code: N80.A53
+  description: Deep endometriosis of bilateral ureters
+- id: t_N80_A59
+  type: terminal
+  code: N80.A59
+  description: Deep endometriosis of unspecified ureter
+- id: t_N80_A61
+  type: terminal
+  code: N80.A61
+  description: Endometriosis of right ureter, unspecified depth
+- id: t_N80_A62
+  type: terminal
+  code: N80.A62
+  description: Endometriosis of left ureter, unspecified depth
+- id: t_N80_A63
+  type: terminal
+  code: N80.A63
+  description: Endometriosis of bilateral ureters, unspecified depth
+- id: t_N80_A69
+  type: terminal
+  code: N80.A69
+  description: Endometriosis of unspecified ureter, unspecified depth
+- id: t_N80_B1
+  type: terminal
+  code: N80.B1
+  description: Endometriosis of pleura
+- id: t_N80_B2
+  type: terminal
+  code: N80.B2
+  description: Endometriosis of lung
+- id: t_N80_B31
+  type: terminal
+  code: N80.B31
+  description: Superficial endometriosis of diaphragm
+- id: t_N80_B32
+  type: terminal
+  code: N80.B32
+  description: Deep endometriosis of diaphragm
+- id: t_N80_B39
+  type: terminal
+  code: N80.B39
+  description: Endometriosis of diaphragm, unspecified depth
+- id: t_N80_B4
+  type: terminal
+  code: N80.B4
+  description: Endometriosis of the pericardial space
+- id: t_N80_B5
+  type: terminal
+  code: N80.B5
+  description: Endometriosis of the mediastinal space
+- id: t_N80_B6
+  type: terminal
+  code: N80.B6
+  description: Endometriosis of cardiothoracic space
+- id: t_N80_C0
+  type: terminal
+  code: N80.C0
+  description: Endometriosis of the abdomen, unspecified
+- id: t_N80_C10
+  type: terminal
+  code: N80.C10
+  description: Endometriosis of the anterior abdominal wall, subcutaneous tissue
+- id: t_N80_C11
+  type: terminal
+  code: N80.C11
+  description: Endometriosis of the anterior abdominal wall, fascia and muscular layers
+- id: t_N80_C19
+  type: terminal
+  code: N80.C19
+  description: Endometriosis of the anterior abdominal wall, unspecified depth
+- id: t_N80_C2
+  type: terminal
+  code: N80.C2
+  description: Endometriosis of the umbilicus
+- id: t_N80_C3
+  type: terminal
+  code: N80.C3
+  description: Endometriosis of the inguinal canal
+- id: t_N80_C4
+  type: terminal
+  code: N80.C4
+  description: Endometriosis of extra-pelvic abdominal peritoneum
+- id: t_N80_C9
+  type: terminal
+  code: N80.C9
+  description: Endometriosis of other site of abdomen
+- id: t_N80_D0
+  type: terminal
+  code: N80.D0
+  description: Endometriosis of the pelvic nerves, unspecified
+- id: t_N80_D1
+  type: terminal
+  code: N80.D1
+  description: Endometriosis of the sacral splanchnic nerves
+- id: t_N80_D2
+  type: terminal
+  code: N80.D2
+  description: Endometriosis of the sacral nerve roots
+- id: t_N80_D3
+  type: terminal
+  code: N80.D3
+  description: Endometriosis of the obturator nerve
+- id: t_N80_D4
+  type: terminal
+  code: N80.D4
+  description: Endometriosis of the sciatic nerve
+- id: t_N80_D5
+  type: terminal
+  code: N80.D5
+  description: Endometriosis of the pudendal nerve
+- id: t_N80_D6
+  type: terminal
+  code: N80.D6
+  description: Endometriosis of the femoral nerve
+- id: t_N80_D9
+  type: terminal
+  code: N80.D9
+  description: Endometriosis of other pelvic nerve

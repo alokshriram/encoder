@@ -1,0 +1,358 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I80
+  title: Phlebitis and thrombophlebitis
+  description: Guided coding for phlebitis and thrombophlebitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I80
+nodes:
+- id: q_I80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of superficial vessels of lower extremities
+    code: of_superficial_vessels_of_lowe
+    next: q_I80_0
+  - text: of femoral vein
+    code: of_femoral_vein
+    next: q_I80_1
+  - text: of other and unspecified deep vessels of lower extremities
+    code: of_other_and_unspecified_deep_
+    next: q_I80_2
+  - text: of lower extremities, unspecified
+    code: of_lower_extremities_unspecifi
+    next: t_I80_3
+  - text: of other sites
+    code: of_other_sites
+    next: t_I80_8
+  - text: of unspecified site
+    code: of_unspecified_site
+    next: t_I80_9
+- id: q_I80_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I80_00
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I80_01
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I80_02
+  - text: bilateral
+    code: bilateral
+    next: t_I80_03
+- id: q_I80_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified femoral vein
+    code: unspecified_femoral_vein
+    next: t_I80_10
+  - text: right femoral vein
+    code: right_femoral_vein
+    next: t_I80_11
+  - text: left femoral vein
+    code: left_femoral_vein
+    next: t_I80_12
+  - text: bilateral
+    code: bilateral
+    next: t_I80_13
+- id: q_I80_20
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I80_201
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I80_202
+  - text: bilateral
+    code: bilateral
+    next: t_I80_203
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I80_209
+- id: q_I80_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right iliac vein
+    code: right_iliac_vein
+    next: t_I80_211
+  - text: left iliac vein
+    code: left_iliac_vein
+    next: t_I80_212
+  - text: bilateral
+    code: bilateral
+    next: t_I80_213
+  - text: unspecified iliac vein
+    code: unspecified_iliac_vein
+    next: t_I80_219
+- id: q_I80_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right popliteal vein
+    code: right_popliteal_vein
+    next: t_I80_221
+  - text: left popliteal vein
+    code: left_popliteal_vein
+    next: t_I80_222
+  - text: bilateral
+    code: bilateral
+    next: t_I80_223
+  - text: unspecified popliteal vein
+    code: unspecified_popliteal_vein
+    next: t_I80_229
+- id: q_I80_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right tibial vein
+    code: right_tibial_vein
+    next: t_I80_231
+  - text: left tibial vein
+    code: left_tibial_vein
+    next: t_I80_232
+  - text: bilateral
+    code: bilateral
+    next: t_I80_233
+  - text: unspecified tibial vein
+    code: unspecified_tibial_vein
+    next: t_I80_239
+- id: q_I80_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right peroneal vein
+    code: right_peroneal_vein
+    next: t_I80_241
+  - text: left peroneal vein
+    code: left_peroneal_vein
+    next: t_I80_242
+  - text: bilateral
+    code: bilateral
+    next: t_I80_243
+  - text: unspecified peroneal vein
+    code: unspecified_peroneal_vein
+    next: t_I80_249
+- id: q_I80_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right calf muscular vein
+    code: right_calf_muscular_vein
+    next: t_I80_251
+  - text: left calf muscular vein
+    code: left_calf_muscular_vein
+    next: t_I80_252
+  - text: bilateral
+    code: bilateral
+    next: t_I80_253
+  - text: unspecified calf muscular vein
+    code: unspecified_calf_muscular_vein
+    next: t_I80_259
+- id: q_I80_29
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I80_291
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I80_292
+  - text: extremity, bilateral
+    code: extremity_bilateral
+    next: t_I80_293
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I80_299
+- id: q_I80_2
+  type: question
+  question: 'Select the specific type of phlebitis and thrombophlebitis of other and unspecified deep vessels of lower extremities:'
+  answers:
+  - text: unspecified deep vessels of lower extremities
+    code: unspecified_deep_vessels_of_lo
+    next: q_I80_20
+  - text: iliac vein
+    code: iliac_vein
+    next: q_I80_21
+  - text: popliteal vein
+    code: popliteal_vein
+    next: q_I80_22
+  - text: tibial vein
+    code: tibial_vein
+    next: q_I80_23
+  - text: peroneal vein
+    code: peroneal_vein
+    next: q_I80_24
+  - text: calf muscular vein
+    code: calf_muscular_vein
+    next: q_I80_25
+  - text: deep vessels of lower extremities
+    code: deep_vessels_of_lower_extremit
+    next: q_I80_29
+- id: t_I80_00
+  type: terminal
+  code: I80.00
+  description: Phlebitis and thrombophlebitis of superficial vessels of unspecified lower extremity
+- id: t_I80_01
+  type: terminal
+  code: I80.01
+  description: Phlebitis and thrombophlebitis of superficial vessels of right lower extremity
+- id: t_I80_02
+  type: terminal
+  code: I80.02
+  description: Phlebitis and thrombophlebitis of superficial vessels of left lower extremity
+- id: t_I80_03
+  type: terminal
+  code: I80.03
+  description: Phlebitis and thrombophlebitis of superficial vessels of lower extremities, bilateral
+- id: t_I80_10
+  type: terminal
+  code: I80.10
+  description: Phlebitis and thrombophlebitis of unspecified femoral vein
+- id: t_I80_11
+  type: terminal
+  code: I80.11
+  description: Phlebitis and thrombophlebitis of right femoral vein
+- id: t_I80_12
+  type: terminal
+  code: I80.12
+  description: Phlebitis and thrombophlebitis of left femoral vein
+- id: t_I80_13
+  type: terminal
+  code: I80.13
+  description: Phlebitis and thrombophlebitis of femoral vein, bilateral
+- id: t_I80_201
+  type: terminal
+  code: I80.201
+  description: Phlebitis and thrombophlebitis of unspecified deep vessels of right lower extremity
+- id: t_I80_202
+  type: terminal
+  code: I80.202
+  description: Phlebitis and thrombophlebitis of unspecified deep vessels of left lower extremity
+- id: t_I80_203
+  type: terminal
+  code: I80.203
+  description: Phlebitis and thrombophlebitis of unspecified deep vessels of lower extremities, bilateral
+- id: t_I80_209
+  type: terminal
+  code: I80.209
+  description: Phlebitis and thrombophlebitis of unspecified deep vessels of unspecified lower extremity
+- id: t_I80_211
+  type: terminal
+  code: I80.211
+  description: Phlebitis and thrombophlebitis of right iliac vein
+- id: t_I80_212
+  type: terminal
+  code: I80.212
+  description: Phlebitis and thrombophlebitis of left iliac vein
+- id: t_I80_213
+  type: terminal
+  code: I80.213
+  description: Phlebitis and thrombophlebitis of iliac vein, bilateral
+- id: t_I80_219
+  type: terminal
+  code: I80.219
+  description: Phlebitis and thrombophlebitis of unspecified iliac vein
+- id: t_I80_221
+  type: terminal
+  code: I80.221
+  description: Phlebitis and thrombophlebitis of right popliteal vein
+- id: t_I80_222
+  type: terminal
+  code: I80.222
+  description: Phlebitis and thrombophlebitis of left popliteal vein
+- id: t_I80_223
+  type: terminal
+  code: I80.223
+  description: Phlebitis and thrombophlebitis of popliteal vein, bilateral
+- id: t_I80_229
+  type: terminal
+  code: I80.229
+  description: Phlebitis and thrombophlebitis of unspecified popliteal vein
+- id: t_I80_231
+  type: terminal
+  code: I80.231
+  description: Phlebitis and thrombophlebitis of right tibial vein
+- id: t_I80_232
+  type: terminal
+  code: I80.232
+  description: Phlebitis and thrombophlebitis of left tibial vein
+- id: t_I80_233
+  type: terminal
+  code: I80.233
+  description: Phlebitis and thrombophlebitis of tibial vein, bilateral
+- id: t_I80_239
+  type: terminal
+  code: I80.239
+  description: Phlebitis and thrombophlebitis of unspecified tibial vein
+- id: t_I80_241
+  type: terminal
+  code: I80.241
+  description: Phlebitis and thrombophlebitis of right peroneal vein
+- id: t_I80_242
+  type: terminal
+  code: I80.242
+  description: Phlebitis and thrombophlebitis of left peroneal vein
+- id: t_I80_243
+  type: terminal
+  code: I80.243
+  description: Phlebitis and thrombophlebitis of peroneal vein, bilateral
+- id: t_I80_249
+  type: terminal
+  code: I80.249
+  description: Phlebitis and thrombophlebitis of unspecified peroneal vein
+- id: t_I80_251
+  type: terminal
+  code: I80.251
+  description: Phlebitis and thrombophlebitis of right calf muscular vein
+- id: t_I80_252
+  type: terminal
+  code: I80.252
+  description: Phlebitis and thrombophlebitis of left calf muscular vein
+- id: t_I80_253
+  type: terminal
+  code: I80.253
+  description: Phlebitis and thrombophlebitis of calf muscular vein, bilateral
+- id: t_I80_259
+  type: terminal
+  code: I80.259
+  description: Phlebitis and thrombophlebitis of unspecified calf muscular vein
+- id: t_I80_291
+  type: terminal
+  code: I80.291
+  description: Phlebitis and thrombophlebitis of other deep vessels of right lower extremity
+- id: t_I80_292
+  type: terminal
+  code: I80.292
+  description: Phlebitis and thrombophlebitis of other deep vessels of left lower extremity
+- id: t_I80_293
+  type: terminal
+  code: I80.293
+  description: Phlebitis and thrombophlebitis of other deep vessels of lower extremity, bilateral
+- id: t_I80_299
+  type: terminal
+  code: I80.299
+  description: Phlebitis and thrombophlebitis of other deep vessels of unspecified lower extremity
+- id: t_I80_3
+  type: terminal
+  code: I80.3
+  description: Phlebitis and thrombophlebitis of lower extremities, unspecified
+- id: t_I80_8
+  type: terminal
+  code: I80.8
+  description: Phlebitis and thrombophlebitis of other sites
+- id: t_I80_9
+  type: terminal
+  code: I80.9
+  description: Phlebitis and thrombophlebitis of unspecified site

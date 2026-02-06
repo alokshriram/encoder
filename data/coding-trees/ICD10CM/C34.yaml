@@ -1,0 +1,162 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C34
+  title: Malignant neoplasm of bronchus and lung
+  description: Guided coding for malignant neoplasm of bronchus and lung
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C34
+nodes:
+- id: q_C34
+  type: question
+  question: 'Select the specific type of malignant neoplasm of bronchus and lung:'
+  answers:
+  - text: main bronchus
+    code: main_bronchus
+    next: q_C34_0
+  - text: upper lobe, bronchus or lung
+    code: upper_lobe_bronchus_or_lung
+    next: q_C34_1
+  - text: middle lobe, bronchus or lung
+    code: middle_lobe_bronchus_or_lung
+    next: t_C34_2
+  - text: lower lobe, bronchus or lung
+    code: lower_lobe_bronchus_or_lung
+    next: q_C34_3
+  - text: overlapping sites of bronchus and lung
+    code: overlapping_sites_of_bronchus_
+    next: q_C34_8
+  - text: unspecified part of bronchus or lung
+    code: unspecified_part_of_bronchus_o
+    next: q_C34_9
+- id: q_C34_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified main bronchus
+    code: unspecified_main_bronchus
+    next: t_C34_00
+  - text: right main bronchus
+    code: right_main_bronchus
+    next: t_C34_01
+  - text: left main bronchus
+    code: left_main_bronchus
+    next: t_C34_02
+- id: q_C34_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus or lung
+    code: unspecified_bronchus_or_lung
+    next: t_C34_10
+  - text: right bronchus or lung
+    code: right_bronchus_or_lung
+    next: t_C34_11
+  - text: left bronchus or lung
+    code: left_bronchus_or_lung
+    next: t_C34_12
+- id: q_C34_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus or lung
+    code: unspecified_bronchus_or_lung
+    next: t_C34_30
+  - text: right bronchus or lung
+    code: right_bronchus_or_lung
+    next: t_C34_31
+  - text: left bronchus or lung
+    code: left_bronchus_or_lung
+    next: t_C34_32
+- id: q_C34_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus and lung
+    code: unspecified_bronchus_and_lung
+    next: t_C34_80
+  - text: right bronchus and lung
+    code: right_bronchus_and_lung
+    next: t_C34_81
+  - text: left bronchus and lung
+    code: left_bronchus_and_lung
+    next: t_C34_82
+- id: q_C34_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified bronchus or lung
+    code: unspecified_bronchus_or_lung
+    next: t_C34_90
+  - text: right bronchus or lung
+    code: right_bronchus_or_lung
+    next: t_C34_91
+  - text: left bronchus or lung
+    code: left_bronchus_or_lung
+    next: t_C34_92
+- id: t_C34_00
+  type: terminal
+  code: C34.00
+  description: Malignant neoplasm of unspecified main bronchus
+- id: t_C34_01
+  type: terminal
+  code: C34.01
+  description: Malignant neoplasm of right main bronchus
+- id: t_C34_02
+  type: terminal
+  code: C34.02
+  description: Malignant neoplasm of left main bronchus
+- id: t_C34_10
+  type: terminal
+  code: C34.10
+  description: Malignant neoplasm of upper lobe, unspecified bronchus or lung
+- id: t_C34_11
+  type: terminal
+  code: C34.11
+  description: Malignant neoplasm of upper lobe, right bronchus or lung
+- id: t_C34_12
+  type: terminal
+  code: C34.12
+  description: Malignant neoplasm of upper lobe, left bronchus or lung
+- id: t_C34_2
+  type: terminal
+  code: C34.2
+  description: Malignant neoplasm of middle lobe, bronchus or lung
+- id: t_C34_30
+  type: terminal
+  code: C34.30
+  description: Malignant neoplasm of lower lobe, unspecified bronchus or lung
+- id: t_C34_31
+  type: terminal
+  code: C34.31
+  description: Malignant neoplasm of lower lobe, right bronchus or lung
+- id: t_C34_32
+  type: terminal
+  code: C34.32
+  description: Malignant neoplasm of lower lobe, left bronchus or lung
+- id: t_C34_80
+  type: terminal
+  code: C34.80
+  description: Malignant neoplasm of overlapping sites of unspecified bronchus and lung
+- id: t_C34_81
+  type: terminal
+  code: C34.81
+  description: Malignant neoplasm of overlapping sites of right bronchus and lung
+- id: t_C34_82
+  type: terminal
+  code: C34.82
+  description: Malignant neoplasm of overlapping sites of left bronchus and lung
+- id: t_C34_90
+  type: terminal
+  code: C34.90
+  description: Malignant neoplasm of unspecified part of unspecified bronchus or lung
+- id: t_C34_91
+  type: terminal
+  code: C34.91
+  description: Malignant neoplasm of unspecified part of right bronchus or lung
+- id: t_C34_92
+  type: terminal
+  code: C34.92
+  description: Malignant neoplasm of unspecified part of left bronchus or lung

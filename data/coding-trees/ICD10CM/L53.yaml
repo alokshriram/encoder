@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L53
+  title: Other erythematous conditions
+  description: Guided coding for other erythematous conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L53
+nodes:
+- id: q_L53
+  type: question
+  question: 'Select the specific type of other erythematous conditions:'
+  answers:
+  - text: Toxic erythema
+    code: toxic_erythema
+    next: t_L53_0
+  - text: Erythema annulare centrifugum
+    code: erythema_annulare_centrifugum
+    next: t_L53_1
+  - text: Erythema marginatum
+    code: erythema_marginatum
+    next: t_L53_2
+  - text: chronic figurate erythema
+    code: chronic_figurate_erythema
+    next: t_L53_3
+  - text: specified erythematous conditions
+    code: specified_erythematous_conditi
+    next: t_L53_8
+  - text: Erythematous condition, unspecified
+    code: erythematous_condition_unspeci
+    next: t_L53_9
+- id: t_L53_0
+  type: terminal
+  code: L53.0
+  description: Toxic erythema
+- id: t_L53_1
+  type: terminal
+  code: L53.1
+  description: Erythema annulare centrifugum
+- id: t_L53_2
+  type: terminal
+  code: L53.2
+  description: Erythema marginatum
+- id: t_L53_3
+  type: terminal
+  code: L53.3
+  description: Other chronic figurate erythema
+- id: t_L53_8
+  type: terminal
+  code: L53.8
+  description: Other specified erythematous conditions
+- id: t_L53_9
+  type: terminal
+  code: L53.9
+  description: Erythematous condition, unspecified

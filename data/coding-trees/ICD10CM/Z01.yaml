@@ -1,0 +1,247 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z01
+  title: Encounter for other special examination without complaint, suspected or reported diagnosis
+  description: Guided coding for encounter for other special examination without complaint, suspected or reported diagnosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z01
+nodes:
+- id: q_Z01
+  type: question
+  question: 'Select the specific type of encounter for other special examination without complaint, suspected or reported
+    diagnosis:'
+  answers:
+  - text: examination of eyes and vision
+    code: examination_of_eyes_and_vision
+    next: q_Z01_0
+  - text: examination of ears and hearing
+    code: examination_of_ears_and_hearin
+    next: q_Z01_1
+  - text: dental examination and cleaning
+    code: dental_examination_and_cleanin
+    next: q_Z01_2
+  - text: examination of blood pressure
+    code: examination_of_blood_pressure
+    next: q_Z01_3
+  - text: gynecological examination
+    code: gynecological_examination
+    next: q_Z01_4
+  - text: specified special examinations
+    code: specified_special_examinations
+    next: q_Z01_8
+- id: q_Z01_02
+  type: question
+  question: 'Select the specific type of encounter for examination of eyes and vision following failed vision screening:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z01_020
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z01_021
+- id: q_Z01_0
+  type: question
+  question: 'Select the specific type of encounter for examination of eyes and vision:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z01_00
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z01_01
+  - text: following failed vision screening
+    code: following_failed_vision_screen
+    next: q_Z01_02
+- id: q_Z01_11
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: hearing examination following failed hearing screening
+    code: hearing_examination_following_
+    next: t_Z01_110
+  - text: other abnormal findings
+    code: other_abnormal_findings
+    next: t_Z01_118
+- id: q_Z01_1
+  type: question
+  question: 'Select the specific type of encounter for examination of ears and hearing:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z01_10
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: q_Z01_11
+  - text: hearing conservation and treatment
+    code: hearing_conservation_and_treat
+    next: t_Z01_12
+- id: q_Z01_2
+  type: question
+  question: 'Select the specific type of encounter for dental examination and cleaning:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z01_20
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z01_21
+- id: q_Z01_3
+  type: question
+  question: 'Select the specific type of encounter for examination of blood pressure:'
+  answers:
+  - text: without abnormal findings
+    code: without_abnormal_findings
+    next: t_Z01_30
+  - text: with abnormal findings
+    code: with_abnormal_findings
+    next: t_Z01_31
+- id: q_Z01_41
+  type: question
+  question: 'Select the specific type of encounter for routine gynecological examination:'
+  answers:
+  - text: gynecological examination (general) (routine) with abnormal findings
+    code: gynecological_examination_gene
+    next: t_Z01_411
+  - text: gynecological examination (general) (routine) without abnormal findings
+    code: gynecological_examination_gene_2
+    next: t_Z01_419
+- id: q_Z01_4
+  type: question
+  question: 'Select the specific type of encounter for gynecological examination:'
+  answers:
+  - text: routine gynecological examination
+    code: routine_gynecological_examinat
+    next: q_Z01_41
+  - text: cervical smear to confirm findings of recent normal smear following initial abnormal smear
+    code: cervical_smear_to_confirm_find
+    next: t_Z01_42
+- id: q_Z01_81
+  type: question
+  question: 'Select the specific type of encounter for preprocedural examinations:'
+  answers:
+  - text: cardiovascular examination
+    code: cardiovascular_examination
+    next: t_Z01_810
+  - text: respiratory examination
+    code: respiratory_examination
+    next: t_Z01_811
+  - text: laboratory examination
+    code: laboratory_examination
+    next: t_Z01_812
+  - text: other preprocedural examination
+    code: other_preprocedural_examinatio
+    next: t_Z01_818
+- id: q_Z01_8
+  type: question
+  question: 'Select the specific type of encounter for other specified special examinations:'
+  answers:
+  - text: preprocedural examinations
+    code: preprocedural_examinations
+    next: q_Z01_81
+  - text: allergy testing
+    code: allergy_testing
+    next: t_Z01_82
+  - text: blood typing
+    code: blood_typing
+    next: t_Z01_83
+  - text: antibody response examination
+    code: antibody_response_examination
+    next: t_Z01_84
+  - text: Encounter for other specified special examinations
+    code: encounter_for_other_specified_
+    next: t_Z01_89
+- id: t_Z01_00
+  type: terminal
+  code: Z01.00
+  description: Encounter for examination of eyes and vision without abnormal findings
+- id: t_Z01_01
+  type: terminal
+  code: Z01.01
+  description: Encounter for examination of eyes and vision with abnormal findings
+- id: t_Z01_020
+  type: terminal
+  code: Z01.020
+  description: Encounter for examination of eyes and vision following failed vision screening without abnormal findings
+- id: t_Z01_021
+  type: terminal
+  code: Z01.021
+  description: Encounter for examination of eyes and vision following failed vision screening with abnormal findings
+- id: t_Z01_10
+  type: terminal
+  code: Z01.10
+  description: Encounter for examination of ears and hearing without abnormal findings
+- id: t_Z01_110
+  type: terminal
+  code: Z01.110
+  description: Encounter for hearing examination following failed hearing screening
+- id: t_Z01_118
+  type: terminal
+  code: Z01.118
+  description: Encounter for examination of ears and hearing with other abnormal findings
+- id: t_Z01_12
+  type: terminal
+  code: Z01.12
+  description: Encounter for hearing conservation and treatment
+- id: t_Z01_20
+  type: terminal
+  code: Z01.20
+  description: Encounter for dental examination and cleaning without abnormal findings
+- id: t_Z01_21
+  type: terminal
+  code: Z01.21
+  description: Encounter for dental examination and cleaning with abnormal findings
+- id: t_Z01_30
+  type: terminal
+  code: Z01.30
+  description: Encounter for examination of blood pressure without abnormal findings
+- id: t_Z01_31
+  type: terminal
+  code: Z01.31
+  description: Encounter for examination of blood pressure with abnormal findings
+- id: t_Z01_411
+  type: terminal
+  code: Z01.411
+  description: Encounter for gynecological examination (general) (routine) with abnormal findings
+- id: t_Z01_419
+  type: terminal
+  code: Z01.419
+  description: Encounter for gynecological examination (general) (routine) without abnormal findings
+- id: t_Z01_42
+  type: terminal
+  code: Z01.42
+  description: Encounter for cervical smear to confirm findings of recent normal smear following initial abnormal smear
+- id: t_Z01_810
+  type: terminal
+  code: Z01.810
+  description: Encounter for preprocedural cardiovascular examination
+- id: t_Z01_811
+  type: terminal
+  code: Z01.811
+  description: Encounter for preprocedural respiratory examination
+- id: t_Z01_812
+  type: terminal
+  code: Z01.812
+  description: Encounter for preprocedural laboratory examination
+- id: t_Z01_818
+  type: terminal
+  code: Z01.818
+  description: Encounter for other preprocedural examination
+- id: t_Z01_82
+  type: terminal
+  code: Z01.82
+  description: Encounter for allergy testing
+- id: t_Z01_83
+  type: terminal
+  code: Z01.83
+  description: Encounter for blood typing
+- id: t_Z01_84
+  type: terminal
+  code: Z01.84
+  description: Encounter for antibody response examination
+- id: t_Z01_89
+  type: terminal
+  code: Z01.89
+  description: Encounter for other specified special examinations

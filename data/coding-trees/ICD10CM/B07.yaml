@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B07
+  title: Viral warts
+  description: Guided coding for viral warts
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B07
+nodes:
+- id: q_B07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Plantar wart
+    code: plantar_wart
+    next: t_B07_0
+  - text: Other viral warts
+    code: other_viral_warts
+    next: t_B07_8
+  - text: wart, unspecified
+    code: wart_unspecified
+    next: t_B07_9
+- id: t_B07_0
+  type: terminal
+  code: B07.0
+  description: Plantar wart
+- id: t_B07_8
+  type: terminal
+  code: B07.8
+  description: Other viral warts
+- id: t_B07_9
+  type: terminal
+  code: B07.9
+  description: Viral wart, unspecified

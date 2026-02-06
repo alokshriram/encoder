@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J31
+  title: Chronic rhinitis, nasopharyngitis and pharyngitis
+  description: Guided coding for chronic rhinitis, nasopharyngitis and pharyngitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J31
+nodes:
+- id: q_J31
+  type: question
+  question: 'Select the specific type of chronic rhinitis, nasopharyngitis and pharyngitis:'
+  answers:
+  - text: rhinitis
+    code: rhinitis
+    next: t_J31_0
+  - text: nasopharyngitis
+    code: nasopharyngitis
+    next: t_J31_1
+  - text: pharyngitis
+    code: pharyngitis
+    next: t_J31_2
+- id: t_J31_0
+  type: terminal
+  code: J31.0
+  description: Chronic rhinitis
+- id: t_J31_1
+  type: terminal
+  code: J31.1
+  description: Chronic nasopharyngitis
+- id: t_J31_2
+  type: terminal
+  code: J31.2
+  description: Chronic pharyngitis

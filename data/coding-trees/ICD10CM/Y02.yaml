@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y02
+  title: Assault by pushing or placing victim in front of moving object
+  description: Guided coding for assault by pushing or placing victim in front of moving object
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y02
+nodes:
+- id: q_Y02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: motor vehicle
+    code: motor_vehicle
+    next: q_Y02_0
+  - text: (subway) train
+    code: subway_train
+    next: q_Y02_1
+  - text: other moving object
+    code: other_moving_object
+    next: q_Y02_8
+- id: q_Y02_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y02_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y02_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y02_0XXS
+- id: q_Y02_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y02_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y02_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y02_1XXS
+- id: q_Y02_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y02_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y02_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y02_8XXS
+- id: t_Y02_0XXA
+  type: terminal
+  code: Y02.0XXA
+  description: Assault by pushing or placing victim in front of motor vehicle, initial encounter
+- id: t_Y02_0XXD
+  type: terminal
+  code: Y02.0XXD
+  description: Assault by pushing or placing victim in front of motor vehicle, subsequent encounter
+- id: t_Y02_0XXS
+  type: terminal
+  code: Y02.0XXS
+  description: Assault by pushing or placing victim in front of motor vehicle, sequela
+- id: t_Y02_1XXA
+  type: terminal
+  code: Y02.1XXA
+  description: Assault by pushing or placing victim in front of (subway) train, initial encounter
+- id: t_Y02_1XXD
+  type: terminal
+  code: Y02.1XXD
+  description: Assault by pushing or placing victim in front of (subway) train, subsequent encounter
+- id: t_Y02_1XXS
+  type: terminal
+  code: Y02.1XXS
+  description: Assault by pushing or placing victim in front of (subway) train, sequela
+- id: t_Y02_8XXA
+  type: terminal
+  code: Y02.8XXA
+  description: Assault by pushing or placing victim in front of other moving object, initial encounter
+- id: t_Y02_8XXD
+  type: terminal
+  code: Y02.8XXD
+  description: Assault by pushing or placing victim in front of other moving object, subsequent encounter
+- id: t_Y02_8XXS
+  type: terminal
+  code: Y02.8XXS
+  description: Assault by pushing or placing victim in front of other moving object, sequela

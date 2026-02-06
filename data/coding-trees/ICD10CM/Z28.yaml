@@ -1,0 +1,169 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z28
+  title: Immunization not carried out and underimmunization status
+  description: Guided coding for immunization not carried out and underimmunization status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z28
+nodes:
+- id: q_Z28
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: because of contraindication
+    code: because_of_contraindication
+    next: q_Z28_0
+  - text: because of patient decision for reasons of belief or group pressure
+    code: because_of_patient_decision_fo
+    next: t_Z28_1
+  - text: because of patient decision for other and unspecified reason
+    code: because_of_patient_decision_fo_2
+    next: q_Z28_2
+  - text: Underimmunization status
+    code: underimmunization_status
+    next: q_Z28_3
+  - text: for other reason
+    code: for_other_reason
+    next: q_Z28_8
+  - text: for unspecified reason
+    code: for_unspecified_reason
+    next: t_Z28_9
+- id: q_Z28_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: acute illness of patient
+    code: acute_illness_of_patient
+    next: t_Z28_01
+  - text: chronic illness or condition of patient
+    code: chronic_illness_or_condition_o
+    next: t_Z28_02
+  - text: immune compromised state of patient
+    code: immune_compromised_state_of_pa
+    next: t_Z28_03
+  - text: patient allergy to vaccine or component
+    code: patient_allergy_to_vaccine_or_
+    next: t_Z28_04
+  - text: other contraindication
+    code: other_contraindication
+    next: t_Z28_09
+- id: q_Z28_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified reason
+    code: unspecified_reason
+    next: t_Z28_20
+  - text: refusal
+    code: refusal
+    next: t_Z28_21
+  - text: reason
+    code: reason
+    next: t_Z28_29
+- id: q_Z28_31
+  type: question
+  question: 'Select the specific type of underimmunization for covid-19 status:'
+  answers:
+  - text: Unvaccinated for COVID-19
+    code: unvaccinated_for_covid_19
+    next: t_Z28_310
+  - text: Partially vaccinated for COVID-19
+    code: partially_vaccinated_for_covid
+    next: t_Z28_311
+- id: q_Z28_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: for COVID-19 status
+    code: for_covid_19_status
+    next: q_Z28_31
+  - text: Other underimmunization status
+    code: other_underimmunization_status
+    next: t_Z28_39
+- id: q_Z28_8
+  type: question
+  question: 'Select the specific type of immunization not carried out for other reason:'
+  answers:
+  - text: due to patient having had the disease
+    code: due_to_patient_having_had_the_
+    next: t_Z28_81
+  - text: because of caregiver refusal
+    code: because_of_caregiver_refusal
+    next: t_Z28_82
+  - text: due to unavailability of vaccine
+    code: due_to_unavailability_of_vacci
+    next: t_Z28_83
+  - text: Immunization not carried out for other reason
+    code: immunization_not_carried_out_f
+    next: t_Z28_89
+- id: t_Z28_01
+  type: terminal
+  code: Z28.01
+  description: Immunization not carried out because of acute illness of patient
+- id: t_Z28_02
+  type: terminal
+  code: Z28.02
+  description: Immunization not carried out because of chronic illness or condition of patient
+- id: t_Z28_03
+  type: terminal
+  code: Z28.03
+  description: Immunization not carried out because of immune compromised state of patient
+- id: t_Z28_04
+  type: terminal
+  code: Z28.04
+  description: Immunization not carried out because of patient allergy to vaccine or component
+- id: t_Z28_09
+  type: terminal
+  code: Z28.09
+  description: Immunization not carried out because of other contraindication
+- id: t_Z28_1
+  type: terminal
+  code: Z28.1
+  description: Immunization not carried out because of patient decision for reasons of belief or group pressure
+- id: t_Z28_20
+  type: terminal
+  code: Z28.20
+  description: Immunization not carried out because of patient decision for unspecified reason
+- id: t_Z28_21
+  type: terminal
+  code: Z28.21
+  description: Immunization not carried out because of patient refusal
+- id: t_Z28_29
+  type: terminal
+  code: Z28.29
+  description: Immunization not carried out because of patient decision for other reason
+- id: t_Z28_310
+  type: terminal
+  code: Z28.310
+  description: Unvaccinated for COVID-19
+- id: t_Z28_311
+  type: terminal
+  code: Z28.311
+  description: Partially vaccinated for COVID-19
+- id: t_Z28_39
+  type: terminal
+  code: Z28.39
+  description: Other underimmunization status
+- id: t_Z28_81
+  type: terminal
+  code: Z28.81
+  description: Immunization not carried out due to patient having had the disease
+- id: t_Z28_82
+  type: terminal
+  code: Z28.82
+  description: Immunization not carried out because of caregiver refusal
+- id: t_Z28_83
+  type: terminal
+  code: Z28.83
+  description: Immunization not carried out due to unavailability of vaccine
+- id: t_Z28_89
+  type: terminal
+  code: Z28.89
+  description: Immunization not carried out for other reason
+- id: t_Z28_9
+  type: terminal
+  code: Z28.9
+  description: Immunization not carried out for unspecified reason

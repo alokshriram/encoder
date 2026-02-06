@@ -1,0 +1,306 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J95
+  title: Intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of respiratory system, not
+    elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J95
+nodes:
+- id: q_J95
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of respiratory system,
+    not elsewhere classified:'
+  answers:
+  - text: Tracheostomy complications
+    code: tracheostomy_complications
+    next: q_J95_0
+  - text: Acute pulmonary insufficiency following thoracic surgery
+    code: acute_pulmonary_insufficiency_
+    next: t_J95_1
+  - text: Acute pulmonary insufficiency following nonthoracic surgery
+    code: acute_pulmonary_insufficiency__2
+    next: t_J95_2
+  - text: Chronic pulmonary insufficiency following surgery
+    code: chronic_pulmonary_insufficienc
+    next: t_J95_3
+  - text: Chemical pneumonitis due to anesthesia
+    code: chemical_pneumonitis_due_to_an
+    next: t_J95_4
+  - text: Postprocedural subglottic stenosis
+    code: postprocedural_subglottic_sten
+    next: t_J95_5
+  - text: hemorrhage and hematoma of a respiratory system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_a_r
+    next: q_J95_6
+  - text: Accidental puncture and laceration of a respiratory system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_J95_7
+  - text: Other intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified
+    code: other_intraoperative_and_postp
+    next: q_J95_8
+- id: q_J95_0
+  type: question
+  question: 'Select the specific type of tracheostomy complications:'
+  answers:
+  - text: Unspecified tracheostomy complication
+    code: unspecified_tracheostomy_compl
+    next: t_J95_00
+  - text: Hemorrhage from tracheostomy stoma
+    code: hemorrhage_from_tracheostomy_s
+    next: t_J95_01
+  - text: Infection of tracheostomy stoma
+    code: infection_of_tracheostomy_stom
+    next: t_J95_02
+  - text: Malfunction of tracheostomy stoma
+    code: malfunction_of_tracheostomy_st
+    next: t_J95_03
+  - text: Tracheo-esophageal fistula following tracheostomy
+    code: tracheo_esophageal_fistula_fol
+    next: t_J95_04
+  - text: Other tracheostomy complication
+    code: other_tracheostomy_complicatio
+    next: t_J95_09
+- id: q_J95_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: respiratory system procedure
+    code: respiratory_system_procedure
+    next: t_J95_61
+  - text: other procedure
+    code: other_procedure
+    next: t_J95_62
+- id: q_J95_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: respiratory system procedure
+    code: respiratory_system_procedure
+    next: t_J95_71
+  - text: other procedure
+    code: other_procedure
+    next: t_J95_72
+- id: q_J95_81
+  type: question
+  question: 'Select the specific type of postprocedural pneumothorax and air leak:'
+  answers:
+  - text: Postprocedural pneumothorax
+    code: postprocedural_pneumothorax
+    next: t_J95_811
+  - text: air leak
+    code: air_leak
+    next: t_J95_812
+- id: q_J95_82
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute postprocedural respiratory failure
+    code: acute_postprocedural_respirato
+    next: t_J95_821
+  - text: Acute and chronic postprocedural respiratory failure
+    code: acute_and_chronic_postprocedur
+    next: t_J95_822
+- id: q_J95_83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: respiratory system procedure
+    code: respiratory_system_procedure
+    next: t_J95_830
+  - text: other procedure
+    code: other_procedure
+    next: t_J95_831
+- id: q_J95_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Mechanical complication of respirator
+    code: mechanical_complication_of_res
+    next: t_J95_850
+  - text: Ventilator associated pneumonia
+    code: ventilator_associated_pneumoni
+    next: t_J95_851
+  - text: Other complication of respirator [ventilator]
+    code: other_complication_of_respirat
+    next: t_J95_859
+- id: q_J95_86
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of a respiratory system organ or structure following a respiratory system procedure
+    code: of_a_respiratory_system_organ_
+    next: t_J95_860
+  - text: of a respiratory system organ or structure following other procedure
+    code: of_a_respiratory_system_organ__2
+    next: t_J95_861
+  - text: seroma of a respiratory system organ or structure following a respiratory system procedure
+    code: seroma_of_a_respiratory_system
+    next: t_J95_862
+  - text: seroma of a respiratory system organ or structure following other procedure
+    code: seroma_of_a_respiratory_system_2
+    next: t_J95_863
+- id: q_J95_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of respiratory
+    system, not elsewhere classified:'
+  answers:
+  - text: Postprocedural pneumothorax and air leak
+    code: postprocedural_pneumothorax_an
+    next: q_J95_81
+  - text: Postprocedural respiratory failure
+    code: postprocedural_respiratory_fai
+    next: q_J95_82
+  - text: Postprocedural hemorrhage of a respiratory system organ or structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_J95_83
+  - text: Transfusion-related acute lung injury (TRALI)
+    code: transfusion_related_acute_lung
+    next: t_J95_84
+  - text: Complication of respirator [ventilator]
+    code: complication_of_respirator_ven
+    next: q_J95_85
+  - text: Postprocedural hematoma and seroma of a respiratory system organ or structure following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_J95_86
+  - text: Transfusion-associated dyspnea (TAD)
+    code: transfusion_associated_dyspnea
+    next: t_J95_87
+  - text: complications of respiratory system, not elsewhere classified
+    code: complications_of_respiratory_s
+    next: t_J95_88
+  - text: postprocedural complications and disorders of respiratory system, not elsewhere classified
+    code: postprocedural_complications_a
+    next: t_J95_89
+- id: t_J95_00
+  type: terminal
+  code: J95.00
+  description: Unspecified tracheostomy complication
+- id: t_J95_01
+  type: terminal
+  code: J95.01
+  description: Hemorrhage from tracheostomy stoma
+- id: t_J95_02
+  type: terminal
+  code: J95.02
+  description: Infection of tracheostomy stoma
+- id: t_J95_03
+  type: terminal
+  code: J95.03
+  description: Malfunction of tracheostomy stoma
+- id: t_J95_04
+  type: terminal
+  code: J95.04
+  description: Tracheo-esophageal fistula following tracheostomy
+- id: t_J95_09
+  type: terminal
+  code: J95.09
+  description: Other tracheostomy complication
+- id: t_J95_1
+  type: terminal
+  code: J95.1
+  description: Acute pulmonary insufficiency following thoracic surgery
+- id: t_J95_2
+  type: terminal
+  code: J95.2
+  description: Acute pulmonary insufficiency following nonthoracic surgery
+- id: t_J95_3
+  type: terminal
+  code: J95.3
+  description: Chronic pulmonary insufficiency following surgery
+- id: t_J95_4
+  type: terminal
+  code: J95.4
+  description: Chemical pneumonitis due to anesthesia
+- id: t_J95_5
+  type: terminal
+  code: J95.5
+  description: Postprocedural subglottic stenosis
+- id: t_J95_61
+  type: terminal
+  code: J95.61
+  description: Intraoperative hemorrhage and hematoma of a respiratory system organ or structure complicating a respiratory
+    system procedure
+- id: t_J95_62
+  type: terminal
+  code: J95.62
+  description: Intraoperative hemorrhage and hematoma of a respiratory system organ or structure complicating other procedure
+- id: t_J95_71
+  type: terminal
+  code: J95.71
+  description: Accidental puncture and laceration of a respiratory system organ or structure during a respiratory system procedure
+- id: t_J95_72
+  type: terminal
+  code: J95.72
+  description: Accidental puncture and laceration of a respiratory system organ or structure during other procedure
+- id: t_J95_811
+  type: terminal
+  code: J95.811
+  description: Postprocedural pneumothorax
+- id: t_J95_812
+  type: terminal
+  code: J95.812
+  description: Postprocedural air leak
+- id: t_J95_821
+  type: terminal
+  code: J95.821
+  description: Acute postprocedural respiratory failure
+- id: t_J95_822
+  type: terminal
+  code: J95.822
+  description: Acute and chronic postprocedural respiratory failure
+- id: t_J95_830
+  type: terminal
+  code: J95.830
+  description: Postprocedural hemorrhage of a respiratory system organ or structure following a respiratory system procedure
+- id: t_J95_831
+  type: terminal
+  code: J95.831
+  description: Postprocedural hemorrhage of a respiratory system organ or structure following other procedure
+- id: t_J95_84
+  type: terminal
+  code: J95.84
+  description: Transfusion-related acute lung injury (TRALI)
+- id: t_J95_850
+  type: terminal
+  code: J95.850
+  description: Mechanical complication of respirator
+- id: t_J95_851
+  type: terminal
+  code: J95.851
+  description: Ventilator associated pneumonia
+- id: t_J95_859
+  type: terminal
+  code: J95.859
+  description: Other complication of respirator [ventilator]
+- id: t_J95_860
+  type: terminal
+  code: J95.860
+  description: Postprocedural hematoma of a respiratory system organ or structure following a respiratory system procedure
+- id: t_J95_861
+  type: terminal
+  code: J95.861
+  description: Postprocedural hematoma of a respiratory system organ or structure following other procedure
+- id: t_J95_862
+  type: terminal
+  code: J95.862
+  description: Postprocedural seroma of a respiratory system organ or structure following a respiratory system procedure
+- id: t_J95_863
+  type: terminal
+  code: J95.863
+  description: Postprocedural seroma of a respiratory system organ or structure following other procedure
+- id: t_J95_87
+  type: terminal
+  code: J95.87
+  description: Transfusion-associated dyspnea (TAD)
+- id: t_J95_88
+  type: terminal
+  code: J95.88
+  description: Other intraoperative complications of respiratory system, not elsewhere classified
+- id: t_J95_89
+  type: terminal
+  code: J95.89
+  description: Other postprocedural complications and disorders of respiratory system, not elsewhere classified

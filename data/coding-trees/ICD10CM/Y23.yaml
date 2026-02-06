@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y23
+  title: Rifle, shotgun and larger firearm discharge, undetermined intent
+  description: Guided coding for rifle, shotgun and larger firearm discharge, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y23
+nodes:
+- id: q_Y23
+  type: question
+  question: 'Select the specific type of rifle, shotgun and larger firearm discharge, undetermined intent:'
+  answers:
+  - text: Shotgun discharge, undetermined intent
+    code: shotgun_discharge_undetermined
+    next: q_Y23_0
+  - text: Hunting rifle discharge, undetermined intent
+    code: hunting_rifle_discharge_undete
+    next: q_Y23_1
+  - text: Military firearm discharge, undetermined intent
+    code: military_firearm_discharge_und
+    next: q_Y23_2
+  - text: Machine gun discharge, undetermined intent
+    code: machine_gun_discharge_undeterm
+    next: q_Y23_3
+  - text: Other larger firearm discharge, undetermined intent
+    code: other_larger_firearm_discharge
+    next: q_Y23_8
+  - text: Unspecified larger firearm discharge, undetermined intent
+    code: unspecified_larger_firearm_dis
+    next: q_Y23_9
+- id: q_Y23_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_0XXS
+- id: q_Y23_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_1XXS
+- id: q_Y23_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_2XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_2XXS
+- id: q_Y23_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_3XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_3XXS
+- id: q_Y23_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_8XXS
+- id: q_Y23_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y23_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y23_9XXD
+  - text: sequela
+    code: sequela
+    next: t_Y23_9XXS
+- id: t_Y23_0XXA
+  type: terminal
+  code: Y23.0XXA
+  description: Shotgun discharge, undetermined intent, initial encounter
+- id: t_Y23_0XXD
+  type: terminal
+  code: Y23.0XXD
+  description: Shotgun discharge, undetermined intent, subsequent encounter
+- id: t_Y23_0XXS
+  type: terminal
+  code: Y23.0XXS
+  description: Shotgun discharge, undetermined intent, sequela
+- id: t_Y23_1XXA
+  type: terminal
+  code: Y23.1XXA
+  description: Hunting rifle discharge, undetermined intent, initial encounter
+- id: t_Y23_1XXD
+  type: terminal
+  code: Y23.1XXD
+  description: Hunting rifle discharge, undetermined intent, subsequent encounter
+- id: t_Y23_1XXS
+  type: terminal
+  code: Y23.1XXS
+  description: Hunting rifle discharge, undetermined intent, sequela
+- id: t_Y23_2XXA
+  type: terminal
+  code: Y23.2XXA
+  description: Military firearm discharge, undetermined intent, initial encounter
+- id: t_Y23_2XXD
+  type: terminal
+  code: Y23.2XXD
+  description: Military firearm discharge, undetermined intent, subsequent encounter
+- id: t_Y23_2XXS
+  type: terminal
+  code: Y23.2XXS
+  description: Military firearm discharge, undetermined intent, sequela
+- id: t_Y23_3XXA
+  type: terminal
+  code: Y23.3XXA
+  description: Machine gun discharge, undetermined intent, initial encounter
+- id: t_Y23_3XXD
+  type: terminal
+  code: Y23.3XXD
+  description: Machine gun discharge, undetermined intent, subsequent encounter
+- id: t_Y23_3XXS
+  type: terminal
+  code: Y23.3XXS
+  description: Machine gun discharge, undetermined intent, sequela
+- id: t_Y23_8XXA
+  type: terminal
+  code: Y23.8XXA
+  description: Other larger firearm discharge, undetermined intent, initial encounter
+- id: t_Y23_8XXD
+  type: terminal
+  code: Y23.8XXD
+  description: Other larger firearm discharge, undetermined intent, subsequent encounter
+- id: t_Y23_8XXS
+  type: terminal
+  code: Y23.8XXS
+  description: Other larger firearm discharge, undetermined intent, sequela
+- id: t_Y23_9XXA
+  type: terminal
+  code: Y23.9XXA
+  description: Unspecified larger firearm discharge, undetermined intent, initial encounter
+- id: t_Y23_9XXD
+  type: terminal
+  code: Y23.9XXD
+  description: Unspecified larger firearm discharge, undetermined intent, subsequent encounter
+- id: t_Y23_9XXS
+  type: terminal
+  code: Y23.9XXS
+  description: Unspecified larger firearm discharge, undetermined intent, sequela

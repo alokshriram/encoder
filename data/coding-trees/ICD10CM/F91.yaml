@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F91
+  title: Conduct disorders
+  description: Guided coding for conduct disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F91
+nodes:
+- id: q_F91
+  type: question
+  question: 'Select the specific type of conduct disorders:'
+  answers:
+  - text: disorder confined to family context
+    code: disorder_confined_to_family_co
+    next: t_F91_0
+  - text: disorder, childhood-onset type
+    code: disorder_childhood_onset_type
+    next: t_F91_1
+  - text: disorder, adolescent-onset type
+    code: disorder_adolescent_onset_type
+    next: t_F91_2
+  - text: Oppositional defiant disorder
+    code: oppositional_defiant_disorder
+    next: t_F91_3
+  - text: Other conduct disorders
+    code: other_conduct_disorders
+    next: t_F91_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F91_9
+- id: t_F91_0
+  type: terminal
+  code: F91.0
+  description: Conduct disorder confined to family context
+- id: t_F91_1
+  type: terminal
+  code: F91.1
+  description: Conduct disorder, childhood-onset type
+- id: t_F91_2
+  type: terminal
+  code: F91.2
+  description: Conduct disorder, adolescent-onset type
+- id: t_F91_3
+  type: terminal
+  code: F91.3
+  description: Oppositional defiant disorder
+- id: t_F91_8
+  type: terminal
+  code: F91.8
+  description: Other conduct disorders
+- id: t_F91_9
+  type: terminal
+  code: F91.9
+  description: Conduct disorder, unspecified

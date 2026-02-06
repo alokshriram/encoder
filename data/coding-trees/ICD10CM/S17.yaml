@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: S17
+  title: Crushing injury of neck
+  description: Guided coding for crushing injury of neck
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_S17
+nodes:
+- id: q_S17
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: larynx and trachea
+    code: larynx_and_trachea
+    next: q_S17_0
+  - text: other specified parts of neck
+    code: other_specified_parts_of_neck
+    next: q_S17_8
+  - text: part unspecified
+    code: part_unspecified
+    next: q_S17_9
+- id: q_S17_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S17_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S17_0XXD
+  - text: sequela
+    code: sequela
+    next: t_S17_0XXS
+- id: q_S17_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S17_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S17_8XXD
+  - text: sequela
+    code: sequela
+    next: t_S17_8XXS
+- id: q_S17_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_S17_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_S17_9XXD
+  - text: sequela
+    code: sequela
+    next: t_S17_9XXS
+- id: t_S17_0XXA
+  type: terminal
+  code: S17.0XXA
+  description: Crushing injury of larynx and trachea, initial encounter
+- id: t_S17_0XXD
+  type: terminal
+  code: S17.0XXD
+  description: Crushing injury of larynx and trachea, subsequent encounter
+- id: t_S17_0XXS
+  type: terminal
+  code: S17.0XXS
+  description: Crushing injury of larynx and trachea, sequela
+- id: t_S17_8XXA
+  type: terminal
+  code: S17.8XXA
+  description: Crushing injury of other specified parts of neck, initial encounter
+- id: t_S17_8XXD
+  type: terminal
+  code: S17.8XXD
+  description: Crushing injury of other specified parts of neck, subsequent encounter
+- id: t_S17_8XXS
+  type: terminal
+  code: S17.8XXS
+  description: Crushing injury of other specified parts of neck, sequela
+- id: t_S17_9XXA
+  type: terminal
+  code: S17.9XXA
+  description: Crushing injury of neck, part unspecified, initial encounter
+- id: t_S17_9XXD
+  type: terminal
+  code: S17.9XXD
+  description: Crushing injury of neck, part unspecified, subsequent encounter
+- id: t_S17_9XXS
+  type: terminal
+  code: S17.9XXS
+  description: Crushing injury of neck, part unspecified, sequela

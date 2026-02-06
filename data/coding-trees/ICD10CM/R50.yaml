@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R50
+  title: Fever of other and unknown origin
+  description: Guided coding for fever of other and unknown origin
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R50
+nodes:
+- id: q_R50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Drug induced fever
+    code: drug_induced_fever
+    next: t_R50_2
+  - text: Other specified fever
+    code: other_specified_fever
+    next: q_R50_8
+  - text: Fever, unspecified
+    code: fever_unspecified
+    next: t_R50_9
+- id: q_R50_8
+  type: question
+  question: 'Select the specific type of other specified fever:'
+  answers:
+  - text: Fever presenting with conditions classified elsewhere
+    code: fever_presenting_with_conditio
+    next: t_R50_81
+  - text: Postprocedural fever
+    code: postprocedural_fever
+    next: t_R50_82
+  - text: Postvaccination fever
+    code: postvaccination_fever
+    next: t_R50_83
+  - text: Febrile nonhemolytic transfusion reaction
+    code: febrile_nonhemolytic_transfusi
+    next: t_R50_84
+- id: t_R50_2
+  type: terminal
+  code: R50.2
+  description: Drug induced fever
+- id: t_R50_81
+  type: terminal
+  code: R50.81
+  description: Fever presenting with conditions classified elsewhere
+- id: t_R50_82
+  type: terminal
+  code: R50.82
+  description: Postprocedural fever
+- id: t_R50_83
+  type: terminal
+  code: R50.83
+  description: Postvaccination fever
+- id: t_R50_84
+  type: terminal
+  code: R50.84
+  description: Febrile nonhemolytic transfusion reaction
+- id: t_R50_9
+  type: terminal
+  code: R50.9
+  description: Fever, unspecified

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P22
+  title: Respiratory distress of newborn
+  description: Guided coding for respiratory distress of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P22
+nodes:
+- id: q_P22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: syndrome of newborn
+    code: syndrome_of_newborn
+    next: t_P22_0
+  - text: Transient tachypnea of newborn
+    code: transient_tachypnea_of_newborn
+    next: t_P22_1
+  - text: Other respiratory distress of newborn
+    code: other_respiratory_distress_of_
+    next: t_P22_8
+  - text: unspecified
+    code: unspecified
+    next: t_P22_9
+- id: t_P22_0
+  type: terminal
+  code: P22.0
+  description: Respiratory distress syndrome of newborn
+- id: t_P22_1
+  type: terminal
+  code: P22.1
+  description: Transient tachypnea of newborn
+- id: t_P22_8
+  type: terminal
+  code: P22.8
+  description: Other respiratory distress of newborn
+- id: t_P22_9
+  type: terminal
+  code: P22.9
+  description: Respiratory distress of newborn, unspecified

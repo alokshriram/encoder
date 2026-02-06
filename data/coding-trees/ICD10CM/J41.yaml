@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J41
+  title: Simple and mucopurulent chronic bronchitis
+  description: Guided coding for simple and mucopurulent chronic bronchitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J41
+nodes:
+- id: q_J41
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: chronic bronchitis
+    code: chronic_bronchitis
+    next: t_J41_0
+  - text: Mucopurulent chronic bronchitis
+    code: mucopurulent_chronic_bronchiti
+    next: t_J41_1
+  - text: Mixed simple and mucopurulent chronic bronchitis
+    code: mixed_simple_and_mucopurulent_
+    next: t_J41_8
+- id: t_J41_0
+  type: terminal
+  code: J41.0
+  description: Simple chronic bronchitis
+- id: t_J41_1
+  type: terminal
+  code: J41.1
+  description: Mucopurulent chronic bronchitis
+- id: t_J41_8
+  type: terminal
+  code: J41.8
+  description: Mixed simple and mucopurulent chronic bronchitis

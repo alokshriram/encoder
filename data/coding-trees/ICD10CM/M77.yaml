@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M77
+  title: Other enthesopathies
+  description: Guided coding for other enthesopathies
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M77
+nodes:
+- id: q_M77
+  type: question
+  question: 'Select the specific type of other enthesopathies:'
+  answers:
+  - text: Medial epicondylitis
+    code: medial_epicondylitis
+    next: q_M77_0
+  - text: Lateral epicondylitis
+    code: lateral_epicondylitis
+    next: q_M77_1
+  - text: Periarthritis of wrist
+    code: periarthritis_of_wrist
+    next: q_M77_2
+  - text: Calcaneal spur
+    code: calcaneal_spur
+    next: q_M77_3
+  - text: Metatarsalgia
+    code: metatarsalgia
+    next: q_M77_4
+  - text: enthesopathy of foot and ankle
+    code: enthesopathy_of_foot_and_ankle
+    next: q_M77_5
+  - text: not elsewhere classified
+    code: not_elsewhere_classified
+    next: t_M77_8
+  - text: Enthesopathy, unspecified
+    code: enthesopathy_unspecified
+    next: t_M77_9
+- id: q_M77_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M77_00
+  - text: right elbow
+    code: right_elbow
+    next: t_M77_01
+  - text: left elbow
+    code: left_elbow
+    next: t_M77_02
+- id: q_M77_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: t_M77_10
+  - text: right elbow
+    code: right_elbow
+    next: t_M77_11
+  - text: left elbow
+    code: left_elbow
+    next: t_M77_12
+- id: q_M77_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Periarthritis, unspecified wrist
+    code: periarthritis_unspecified_wris
+    next: t_M77_20
+  - text: Periarthritis, right wrist
+    code: periarthritis_right_wrist
+    next: t_M77_21
+  - text: Periarthritis, left wrist
+    code: periarthritis_left_wrist
+    next: t_M77_22
+- id: q_M77_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M77_30
+  - text: right foot
+    code: right_foot
+    next: t_M77_31
+  - text: left foot
+    code: left_foot
+    next: t_M77_32
+- id: q_M77_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot
+    code: unspecified_foot
+    next: t_M77_40
+  - text: right foot
+    code: right_foot
+    next: t_M77_41
+  - text: left foot
+    code: left_foot
+    next: t_M77_42
+- id: q_M77_5
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified foot and ankle
+    code: unspecified_foot_and_ankle
+    next: t_M77_50
+  - text: right foot and ankle
+    code: right_foot_and_ankle
+    next: t_M77_51
+  - text: left foot and ankle
+    code: left_foot_and_ankle
+    next: t_M77_52
+- id: t_M77_00
+  type: terminal
+  code: M77.00
+  description: Medial epicondylitis, unspecified elbow
+- id: t_M77_01
+  type: terminal
+  code: M77.01
+  description: Medial epicondylitis, right elbow
+- id: t_M77_02
+  type: terminal
+  code: M77.02
+  description: Medial epicondylitis, left elbow
+- id: t_M77_10
+  type: terminal
+  code: M77.10
+  description: Lateral epicondylitis, unspecified elbow
+- id: t_M77_11
+  type: terminal
+  code: M77.11
+  description: Lateral epicondylitis, right elbow
+- id: t_M77_12
+  type: terminal
+  code: M77.12
+  description: Lateral epicondylitis, left elbow
+- id: t_M77_20
+  type: terminal
+  code: M77.20
+  description: Periarthritis, unspecified wrist
+- id: t_M77_21
+  type: terminal
+  code: M77.21
+  description: Periarthritis, right wrist
+- id: t_M77_22
+  type: terminal
+  code: M77.22
+  description: Periarthritis, left wrist
+- id: t_M77_30
+  type: terminal
+  code: M77.30
+  description: Calcaneal spur, unspecified foot
+- id: t_M77_31
+  type: terminal
+  code: M77.31
+  description: Calcaneal spur, right foot
+- id: t_M77_32
+  type: terminal
+  code: M77.32
+  description: Calcaneal spur, left foot
+- id: t_M77_40
+  type: terminal
+  code: M77.40
+  description: Metatarsalgia, unspecified foot
+- id: t_M77_41
+  type: terminal
+  code: M77.41
+  description: Metatarsalgia, right foot
+- id: t_M77_42
+  type: terminal
+  code: M77.42
+  description: Metatarsalgia, left foot
+- id: t_M77_50
+  type: terminal
+  code: M77.50
+  description: Other enthesopathy of unspecified foot and ankle
+- id: t_M77_51
+  type: terminal
+  code: M77.51
+  description: Other enthesopathy of right foot and ankle
+- id: t_M77_52
+  type: terminal
+  code: M77.52
+  description: Other enthesopathy of left foot and ankle
+- id: t_M77_8
+  type: terminal
+  code: M77.8
+  description: Other enthesopathies, not elsewhere classified
+- id: t_M77_9
+  type: terminal
+  code: M77.9
+  description: Enthesopathy, unspecified

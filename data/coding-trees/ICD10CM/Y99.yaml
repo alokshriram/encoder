@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y99
+  title: External cause status
+  description: Guided coding for external cause status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y99
+nodes:
+- id: q_Y99
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Civilian activity done for income or pay
+    code: civilian_activity_done_for_inc
+    next: t_Y99_0
+  - text: Military activity
+    code: military_activity
+    next: t_Y99_1
+  - text: Volunteer activity
+    code: volunteer_activity
+    next: t_Y99_2
+  - text: Other external cause status
+    code: other_external_cause_status
+    next: t_Y99_8
+  - text: Unspecified external cause status
+    code: unspecified_external_cause_sta
+    next: t_Y99_9
+- id: t_Y99_0
+  type: terminal
+  code: Y99.0
+  description: Civilian activity done for income or pay
+- id: t_Y99_1
+  type: terminal
+  code: Y99.1
+  description: Military activity
+- id: t_Y99_2
+  type: terminal
+  code: Y99.2
+  description: Volunteer activity
+- id: t_Y99_8
+  type: terminal
+  code: Y99.8
+  description: Other external cause status
+- id: t_Y99_9
+  type: terminal
+  code: Y99.9
+  description: Unspecified external cause status

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J94
+  title: Other pleural conditions
+  description: Guided coding for other pleural conditions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J94
+nodes:
+- id: q_J94
+  type: question
+  question: 'Select the specific type of other pleural conditions:'
+  answers:
+  - text: Chylous effusion
+    code: chylous_effusion
+    next: t_J94_0
+  - text: Fibrothorax
+    code: fibrothorax
+    next: t_J94_1
+  - text: Hemothorax
+    code: hemothorax
+    next: t_J94_2
+  - text: specified pleural conditions
+    code: specified_pleural_conditions
+    next: t_J94_8
+  - text: Pleural condition, unspecified
+    code: pleural_condition_unspecified
+    next: t_J94_9
+- id: t_J94_0
+  type: terminal
+  code: J94.0
+  description: Chylous effusion
+- id: t_J94_1
+  type: terminal
+  code: J94.1
+  description: Fibrothorax
+- id: t_J94_2
+  type: terminal
+  code: J94.2
+  description: Hemothorax
+- id: t_J94_8
+  type: terminal
+  code: J94.8
+  description: Other specified pleural conditions
+- id: t_J94_9
+  type: terminal
+  code: J94.9
+  description: Pleural condition, unspecified

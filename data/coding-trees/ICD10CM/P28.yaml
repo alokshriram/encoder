@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P28
+  title: Other respiratory conditions originating in the perinatal period
+  description: Guided coding for other respiratory conditions originating in the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P28
+nodes:
+- id: q_P28
+  type: question
+  question: 'Select the specific type of other respiratory conditions originating in the perinatal period:'
+  answers:
+  - text: Primary atelectasis of newborn
+    code: primary_atelectasis_of_newborn
+    next: t_P28_0
+  - text: and unspecified atelectasis of newborn
+    code: and_unspecified_atelectasis_of
+    next: q_P28_1
+  - text: Cyanotic attacks of newborn
+    code: cyanotic_attacks_of_newborn
+    next: t_P28_2
+  - text: Primary sleep apnea of newborn
+    code: primary_sleep_apnea_of_newborn
+    next: q_P28_3
+  - text: apnea of newborn
+    code: apnea_of_newborn
+    next: q_P28_4
+  - text: Respiratory failure of newborn
+    code: respiratory_failure_of_newborn
+    next: t_P28_5
+  - text: specified respiratory conditions of newborn
+    code: specified_respiratory_conditio
+    next: q_P28_8
+  - text: Respiratory condition of newborn, unspecified
+    code: respiratory_condition_of_newbo
+    next: t_P28_9
+- id: q_P28_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified atelectasis of newborn
+    code: unspecified_atelectasis_of_new
+    next: t_P28_10
+  - text: Resorption atelectasis without respiratory distress syndrome
+    code: resorption_atelectasis_without
+    next: t_P28_11
+  - text: atelectasis of newborn
+    code: atelectasis_of_newborn
+    next: t_P28_19
+- id: q_P28_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_P28_30
+  - text: central sleep apnea of newborn
+    code: central_sleep_apnea_of_newborn
+    next: t_P28_31
+  - text: obstructive sleep apnea of newborn
+    code: obstructive_sleep_apnea_of_new
+    next: t_P28_32
+  - text: mixed sleep apnea of newborn
+    code: mixed_sleep_apnea_of_newborn
+    next: t_P28_33
+  - text: Other primary sleep apnea of newborn
+    code: other_primary_sleep_apnea_of_n
+    next: t_P28_39
+- id: q_P28_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified apnea of newborn
+    code: unspecified_apnea_of_newborn
+    next: t_P28_40
+  - text: Central neonatal apnea of newborn
+    code: central_neonatal_apnea_of_newb
+    next: t_P28_41
+  - text: Obstructive apnea of newborn
+    code: obstructive_apnea_of_newborn
+    next: t_P28_42
+  - text: Mixed neonatal apnea of newborn
+    code: mixed_neonatal_apnea_of_newbor
+    next: t_P28_43
+  - text: Other apnea of newborn
+    code: other_apnea_of_newborn
+    next: t_P28_49
+- id: q_P28_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Respiratory arrest of newborn
+    code: respiratory_arrest_of_newborn
+    next: t_P28_81
+  - text: Other specified respiratory conditions of newborn
+    code: other_specified_respiratory_co
+    next: t_P28_89
+- id: t_P28_0
+  type: terminal
+  code: P28.0
+  description: Primary atelectasis of newborn
+- id: t_P28_10
+  type: terminal
+  code: P28.10
+  description: Unspecified atelectasis of newborn
+- id: t_P28_11
+  type: terminal
+  code: P28.11
+  description: Resorption atelectasis without respiratory distress syndrome
+- id: t_P28_19
+  type: terminal
+  code: P28.19
+  description: Other atelectasis of newborn
+- id: t_P28_2
+  type: terminal
+  code: P28.2
+  description: Cyanotic attacks of newborn
+- id: t_P28_30
+  type: terminal
+  code: P28.30
+  description: Primary sleep apnea of newborn, unspecified
+- id: t_P28_31
+  type: terminal
+  code: P28.31
+  description: Primary central sleep apnea of newborn
+- id: t_P28_32
+  type: terminal
+  code: P28.32
+  description: Primary obstructive sleep apnea of newborn
+- id: t_P28_33
+  type: terminal
+  code: P28.33
+  description: Primary mixed sleep apnea of newborn
+- id: t_P28_39
+  type: terminal
+  code: P28.39
+  description: Other primary sleep apnea of newborn
+- id: t_P28_40
+  type: terminal
+  code: P28.40
+  description: Unspecified apnea of newborn
+- id: t_P28_41
+  type: terminal
+  code: P28.41
+  description: Central neonatal apnea of newborn
+- id: t_P28_42
+  type: terminal
+  code: P28.42
+  description: Obstructive apnea of newborn
+- id: t_P28_43
+  type: terminal
+  code: P28.43
+  description: Mixed neonatal apnea of newborn
+- id: t_P28_49
+  type: terminal
+  code: P28.49
+  description: Other apnea of newborn
+- id: t_P28_5
+  type: terminal
+  code: P28.5
+  description: Respiratory failure of newborn
+- id: t_P28_81
+  type: terminal
+  code: P28.81
+  description: Respiratory arrest of newborn
+- id: t_P28_89
+  type: terminal
+  code: P28.89
+  description: Other specified respiratory conditions of newborn
+- id: t_P28_9
+  type: terminal
+  code: P28.9
+  description: Respiratory condition of newborn, unspecified

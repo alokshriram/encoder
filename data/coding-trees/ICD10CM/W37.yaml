@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W37
+  title: Explosion and rupture of pressurized tire, pipe or hose
+  description: Guided coding for explosion and rupture of pressurized tire, pipe or hose
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W37
+nodes:
+- id: q_W37
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of bicycle tire
+    code: of_bicycle_tire
+    next: q_W37_0
+  - text: other pressurized tire, pipe or hose
+    code: other_pressurized_tire_pipe_or
+    next: q_W37_8
+- id: q_W37_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W37_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W37_0XXD
+  - text: sequela
+    code: sequela
+    next: t_W37_0XXS
+- id: q_W37_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W37_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W37_8XXD
+  - text: sequela
+    code: sequela
+    next: t_W37_8XXS
+- id: t_W37_0XXA
+  type: terminal
+  code: W37.0XXA
+  description: Explosion of bicycle tire, initial encounter
+- id: t_W37_0XXD
+  type: terminal
+  code: W37.0XXD
+  description: Explosion of bicycle tire, subsequent encounter
+- id: t_W37_0XXS
+  type: terminal
+  code: W37.0XXS
+  description: Explosion of bicycle tire, sequela
+- id: t_W37_8XXA
+  type: terminal
+  code: W37.8XXA
+  description: Explosion and rupture of other pressurized tire, pipe or hose, initial encounter
+- id: t_W37_8XXD
+  type: terminal
+  code: W37.8XXD
+  description: Explosion and rupture of other pressurized tire, pipe or hose, subsequent encounter
+- id: t_W37_8XXS
+  type: terminal
+  code: W37.8XXS
+  description: Explosion and rupture of other pressurized tire, pipe or hose, sequela

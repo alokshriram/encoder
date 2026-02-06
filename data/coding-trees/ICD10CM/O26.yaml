@@ -1,0 +1,659 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O26
+  title: Maternal care for other conditions predominantly related to pregnancy
+  description: Guided coding for maternal care for other conditions predominantly related to pregnancy
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O26
+nodes:
+- id: q_O26
+  type: question
+  question: 'Select the specific type of maternal care for other conditions predominantly related to pregnancy:'
+  answers:
+  - text: Excessive weight gain in pregnancy
+    code: excessive_weight_gain_in_pregn
+    next: q_O26_0
+  - text: Low weight gain in pregnancy
+    code: low_weight_gain_in_pregnancy
+    next: q_O26_1
+  - text: Pregnancy care for patient with recurrent pregnancy loss
+    code: pregnancy_care_for_patient_wit
+    next: q_O26_2
+  - text: Retained intrauterine contraceptive device in pregnancy
+    code: retained_intrauterine_contrace
+    next: q_O26_3
+  - text: Herpes gestationis
+    code: herpes_gestationis
+    next: q_O26_4
+  - text: hypotension syndrome
+    code: hypotension_syndrome
+    next: q_O26_5
+  - text: Liver and biliary tract disorders in pregnancy, childbirth and the puerperium
+    code: liver_and_biliary_tract_disord
+    next: q_O26_6
+  - text: Subluxation of symphysis (pubis) in pregnancy, childbirth and the puerperium
+    code: subluxation_of_symphysis_pubis
+    next: q_O26_7
+  - text: Other specified pregnancy related conditions
+    code: other_specified_pregnancy_rela
+    next: q_O26_8
+  - text: Pregnancy related conditions, unspecified
+    code: pregnancy_related_conditions_u
+    next: q_O26_9
+- id: q_O26_0
+  type: question
+  question: 'Select the specific type of excessive weight gain in pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_00
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_01
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_02
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_03
+- id: q_O26_1
+  type: question
+  question: 'Select the specific type of low weight gain in pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_10
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_11
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_12
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_13
+- id: q_O26_2
+  type: question
+  question: 'Select the specific type of pregnancy care for patient with recurrent pregnancy loss:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_20
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_21
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_22
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_23
+- id: q_O26_3
+  type: question
+  question: 'Select the specific type of retained intrauterine contraceptive device in pregnancy:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_30
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_31
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_32
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_33
+- id: q_O26_4
+  type: question
+  question: 'Select the specific type of herpes gestationis:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_40
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_41
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_42
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_43
+- id: q_O26_5
+  type: question
+  question: 'Select the specific type of maternal hypotension syndrome:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_50
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_51
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_52
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_53
+- id: q_O26_61
+  type: question
+  question: 'Select the specific type of liver and biliary tract disorders in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_611
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_612
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_613
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_619
+- id: q_O26_64
+  type: question
+  question: 'Select the specific type of intrahepatic cholestasis of pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_641
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_642
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_643
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_649
+- id: q_O26_6
+  type: question
+  question: 'Select the specific type of liver and biliary tract disorders in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O26_61
+  - text: childbirth
+    code: childbirth
+    next: t_O26_62
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O26_63
+  - text: Intrahepatic cholestasis of pregnancy
+    code: intrahepatic_cholestasis_of_pr
+    next: q_O26_64
+- id: q_O26_71
+  type: question
+  question: 'Select the specific type of subluxation of symphysis (pubis) in pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_711
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_712
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_713
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_719
+- id: q_O26_7
+  type: question
+  question: 'Select the specific type of subluxation of symphysis (pubis) in pregnancy, childbirth and the puerperium:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O26_71
+  - text: childbirth
+    code: childbirth
+    next: t_O26_72
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O26_73
+- id: q_O26_81
+  type: question
+  question: 'Select the specific type of pregnancy related exhaustion and fatigue:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_811
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_812
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_813
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_819
+- id: q_O26_82
+  type: question
+  question: 'Select the specific type of pregnancy related peripheral neuritis:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_821
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_822
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_823
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_829
+- id: q_O26_83
+  type: question
+  question: 'Select the specific type of pregnancy related renal disease:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_831
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_832
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_833
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_839
+- id: q_O26_84
+  type: question
+  question: 'Select the specific type of uterine size-date discrepancy complicating pregnancy:'
+  answers:
+  - text: discrepancy, first trimester
+    code: discrepancy_first_trimester
+    next: t_O26_841
+  - text: discrepancy, second trimester
+    code: discrepancy_second_trimester
+    next: t_O26_842
+  - text: discrepancy, third trimester
+    code: discrepancy_third_trimester
+    next: t_O26_843
+  - text: discrepancy, unspecified trimester
+    code: discrepancy_unspecified_trimes
+    next: t_O26_849
+- id: q_O26_85
+  type: question
+  question: 'Select the specific type of spotting complicating pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_851
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_852
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_853
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_859
+- id: q_O26_87
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_872
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_873
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_879
+- id: q_O26_89
+  type: question
+  question: 'Select the specific type of other specified pregnancy related conditions:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_891
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_892
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_893
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_899
+- id: q_O26_8
+  type: question
+  question: 'Select the specific type of other specified pregnancy related conditions:'
+  answers:
+  - text: Pregnancy related exhaustion and fatigue
+    code: pregnancy_related_exhaustion_a
+    next: q_O26_81
+  - text: Pregnancy related peripheral neuritis
+    code: pregnancy_related_peripheral_n
+    next: q_O26_82
+  - text: Pregnancy related renal disease
+    code: pregnancy_related_renal_diseas
+    next: q_O26_83
+  - text: Uterine size-date discrepancy complicating pregnancy
+    code: uterine_size_date_discrepancy_
+    next: q_O26_84
+  - text: Spotting complicating pregnancy
+    code: spotting_complicating_pregnanc
+    next: q_O26_85
+  - text: Pruritic urticarial papules and plaques of pregnancy (PUPPP)
+    code: pruritic_urticarial_papules_an
+    next: t_O26_86
+  - text: Cervical shortening
+    code: cervical_shortening
+    next: q_O26_87
+  - text: Other specified pregnancy related conditions
+    code: other_specified_pregnancy_rela
+    next: q_O26_89
+- id: q_O26_9
+  type: question
+  question: 'Select the specific type of pregnancy related conditions, unspecified:'
+  answers:
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O26_90
+  - text: first trimester
+    code: first_trimester
+    next: t_O26_91
+  - text: second trimester
+    code: second_trimester
+    next: t_O26_92
+  - text: third trimester
+    code: third_trimester
+    next: t_O26_93
+- id: t_O26_00
+  type: terminal
+  code: O26.00
+  description: Excessive weight gain in pregnancy, unspecified trimester
+- id: t_O26_01
+  type: terminal
+  code: O26.01
+  description: Excessive weight gain in pregnancy, first trimester
+- id: t_O26_02
+  type: terminal
+  code: O26.02
+  description: Excessive weight gain in pregnancy, second trimester
+- id: t_O26_03
+  type: terminal
+  code: O26.03
+  description: Excessive weight gain in pregnancy, third trimester
+- id: t_O26_10
+  type: terminal
+  code: O26.10
+  description: Low weight gain in pregnancy, unspecified trimester
+- id: t_O26_11
+  type: terminal
+  code: O26.11
+  description: Low weight gain in pregnancy, first trimester
+- id: t_O26_12
+  type: terminal
+  code: O26.12
+  description: Low weight gain in pregnancy, second trimester
+- id: t_O26_13
+  type: terminal
+  code: O26.13
+  description: Low weight gain in pregnancy, third trimester
+- id: t_O26_20
+  type: terminal
+  code: O26.20
+  description: Pregnancy care for patient with recurrent pregnancy loss, unspecified trimester
+- id: t_O26_21
+  type: terminal
+  code: O26.21
+  description: Pregnancy care for patient with recurrent pregnancy loss, first trimester
+- id: t_O26_22
+  type: terminal
+  code: O26.22
+  description: Pregnancy care for patient with recurrent pregnancy loss, second trimester
+- id: t_O26_23
+  type: terminal
+  code: O26.23
+  description: Pregnancy care for patient with recurrent pregnancy loss, third trimester
+- id: t_O26_30
+  type: terminal
+  code: O26.30
+  description: Retained intrauterine contraceptive device in pregnancy, unspecified trimester
+- id: t_O26_31
+  type: terminal
+  code: O26.31
+  description: Retained intrauterine contraceptive device in pregnancy, first trimester
+- id: t_O26_32
+  type: terminal
+  code: O26.32
+  description: Retained intrauterine contraceptive device in pregnancy, second trimester
+- id: t_O26_33
+  type: terminal
+  code: O26.33
+  description: Retained intrauterine contraceptive device in pregnancy, third trimester
+- id: t_O26_40
+  type: terminal
+  code: O26.40
+  description: Herpes gestationis, unspecified trimester
+- id: t_O26_41
+  type: terminal
+  code: O26.41
+  description: Herpes gestationis, first trimester
+- id: t_O26_42
+  type: terminal
+  code: O26.42
+  description: Herpes gestationis, second trimester
+- id: t_O26_43
+  type: terminal
+  code: O26.43
+  description: Herpes gestationis, third trimester
+- id: t_O26_50
+  type: terminal
+  code: O26.50
+  description: Maternal hypotension syndrome, unspecified trimester
+- id: t_O26_51
+  type: terminal
+  code: O26.51
+  description: Maternal hypotension syndrome, first trimester
+- id: t_O26_52
+  type: terminal
+  code: O26.52
+  description: Maternal hypotension syndrome, second trimester
+- id: t_O26_53
+  type: terminal
+  code: O26.53
+  description: Maternal hypotension syndrome, third trimester
+- id: t_O26_611
+  type: terminal
+  code: O26.611
+  description: Liver and biliary tract disorders in pregnancy, first trimester
+- id: t_O26_612
+  type: terminal
+  code: O26.612
+  description: Liver and biliary tract disorders in pregnancy, second trimester
+- id: t_O26_613
+  type: terminal
+  code: O26.613
+  description: Liver and biliary tract disorders in pregnancy, third trimester
+- id: t_O26_619
+  type: terminal
+  code: O26.619
+  description: Liver and biliary tract disorders in pregnancy, unspecified trimester
+- id: t_O26_62
+  type: terminal
+  code: O26.62
+  description: Liver and biliary tract disorders in childbirth
+- id: t_O26_63
+  type: terminal
+  code: O26.63
+  description: Liver and biliary tract disorders in the puerperium
+- id: t_O26_641
+  type: terminal
+  code: O26.641
+  description: Intrahepatic cholestasis of pregnancy, first trimester
+- id: t_O26_642
+  type: terminal
+  code: O26.642
+  description: Intrahepatic cholestasis of pregnancy, second trimester
+- id: t_O26_643
+  type: terminal
+  code: O26.643
+  description: Intrahepatic cholestasis of pregnancy, third trimester
+- id: t_O26_649
+  type: terminal
+  code: O26.649
+  description: Intrahepatic cholestasis of pregnancy, unspecified trimester
+- id: t_O26_711
+  type: terminal
+  code: O26.711
+  description: Subluxation of symphysis (pubis) in pregnancy, first trimester
+- id: t_O26_712
+  type: terminal
+  code: O26.712
+  description: Subluxation of symphysis (pubis) in pregnancy, second trimester
+- id: t_O26_713
+  type: terminal
+  code: O26.713
+  description: Subluxation of symphysis (pubis) in pregnancy, third trimester
+- id: t_O26_719
+  type: terminal
+  code: O26.719
+  description: Subluxation of symphysis (pubis) in pregnancy, unspecified trimester
+- id: t_O26_72
+  type: terminal
+  code: O26.72
+  description: Subluxation of symphysis (pubis) in childbirth
+- id: t_O26_73
+  type: terminal
+  code: O26.73
+  description: Subluxation of symphysis (pubis) in the puerperium
+- id: t_O26_811
+  type: terminal
+  code: O26.811
+  description: Pregnancy related exhaustion and fatigue, first trimester
+- id: t_O26_812
+  type: terminal
+  code: O26.812
+  description: Pregnancy related exhaustion and fatigue, second trimester
+- id: t_O26_813
+  type: terminal
+  code: O26.813
+  description: Pregnancy related exhaustion and fatigue, third trimester
+- id: t_O26_819
+  type: terminal
+  code: O26.819
+  description: Pregnancy related exhaustion and fatigue, unspecified trimester
+- id: t_O26_821
+  type: terminal
+  code: O26.821
+  description: Pregnancy related peripheral neuritis, first trimester
+- id: t_O26_822
+  type: terminal
+  code: O26.822
+  description: Pregnancy related peripheral neuritis, second trimester
+- id: t_O26_823
+  type: terminal
+  code: O26.823
+  description: Pregnancy related peripheral neuritis, third trimester
+- id: t_O26_829
+  type: terminal
+  code: O26.829
+  description: Pregnancy related peripheral neuritis, unspecified trimester
+- id: t_O26_831
+  type: terminal
+  code: O26.831
+  description: Pregnancy related renal disease, first trimester
+- id: t_O26_832
+  type: terminal
+  code: O26.832
+  description: Pregnancy related renal disease, second trimester
+- id: t_O26_833
+  type: terminal
+  code: O26.833
+  description: Pregnancy related renal disease, third trimester
+- id: t_O26_839
+  type: terminal
+  code: O26.839
+  description: Pregnancy related renal disease, unspecified trimester
+- id: t_O26_841
+  type: terminal
+  code: O26.841
+  description: Uterine size-date discrepancy, first trimester
+- id: t_O26_842
+  type: terminal
+  code: O26.842
+  description: Uterine size-date discrepancy, second trimester
+- id: t_O26_843
+  type: terminal
+  code: O26.843
+  description: Uterine size-date discrepancy, third trimester
+- id: t_O26_849
+  type: terminal
+  code: O26.849
+  description: Uterine size-date discrepancy, unspecified trimester
+- id: t_O26_851
+  type: terminal
+  code: O26.851
+  description: Spotting complicating pregnancy, first trimester
+- id: t_O26_852
+  type: terminal
+  code: O26.852
+  description: Spotting complicating pregnancy, second trimester
+- id: t_O26_853
+  type: terminal
+  code: O26.853
+  description: Spotting complicating pregnancy, third trimester
+- id: t_O26_859
+  type: terminal
+  code: O26.859
+  description: Spotting complicating pregnancy, unspecified trimester
+- id: t_O26_86
+  type: terminal
+  code: O26.86
+  description: Pruritic urticarial papules and plaques of pregnancy (PUPPP)
+- id: t_O26_872
+  type: terminal
+  code: O26.872
+  description: Cervical shortening, second trimester
+- id: t_O26_873
+  type: terminal
+  code: O26.873
+  description: Cervical shortening, third trimester
+- id: t_O26_879
+  type: terminal
+  code: O26.879
+  description: Cervical shortening, unspecified trimester
+- id: t_O26_891
+  type: terminal
+  code: O26.891
+  description: Other specified pregnancy related conditions, first trimester
+- id: t_O26_892
+  type: terminal
+  code: O26.892
+  description: Other specified pregnancy related conditions, second trimester
+- id: t_O26_893
+  type: terminal
+  code: O26.893
+  description: Other specified pregnancy related conditions, third trimester
+- id: t_O26_899
+  type: terminal
+  code: O26.899
+  description: Other specified pregnancy related conditions, unspecified trimester
+- id: t_O26_90
+  type: terminal
+  code: O26.90
+  description: Pregnancy related conditions, unspecified, unspecified trimester
+- id: t_O26_91
+  type: terminal
+  code: O26.91
+  description: Pregnancy related conditions, unspecified, first trimester
+- id: t_O26_92
+  type: terminal
+  code: O26.92
+  description: Pregnancy related conditions, unspecified, second trimester
+- id: t_O26_93
+  type: terminal
+  code: O26.93
+  description: Pregnancy related conditions, unspecified, third trimester

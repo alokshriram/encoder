@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z78
+  title: Other specified health status
+  description: Guided coding for other specified health status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z78
+nodes:
+- id: q_Z78
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Asymptomatic menopausal state
+    code: asymptomatic_menopausal_state
+    next: t_Z78_0
+  - text: Physical restraint status
+    code: physical_restraint_status
+    next: t_Z78_1
+  - text: Other specified health status
+    code: other_specified_health_status
+    next: t_Z78_9
+- id: t_Z78_0
+  type: terminal
+  code: Z78.0
+  description: Asymptomatic menopausal state
+- id: t_Z78_1
+  type: terminal
+  code: Z78.1
+  description: Physical restraint status
+- id: t_Z78_9
+  type: terminal
+  code: Z78.9
+  description: Other specified health status

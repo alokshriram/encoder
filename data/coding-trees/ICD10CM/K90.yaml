@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K90
+  title: Intestinal malabsorption
+  description: Guided coding for intestinal malabsorption
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K90
+nodes:
+- id: q_K90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Celiac disease
+    code: celiac_disease
+    next: t_K90_0
+  - text: Tropical sprue
+    code: tropical_sprue
+    next: t_K90_1
+  - text: Blind loop syndrome, not elsewhere classified
+    code: blind_loop_syndrome_not_elsewh
+    next: t_K90_2
+  - text: Pancreatic steatorrhea
+    code: pancreatic_steatorrhea
+    next: t_K90_3
+  - text: Other malabsorption due to intolerance
+    code: other_malabsorption_due_to_int
+    next: q_K90_4
+  - text: Other intestinal malabsorption
+    code: other_intestinal_malabsorption
+    next: q_K90_8
+  - text: unspecified
+    code: unspecified
+    next: t_K90_9
+- id: q_K90_4
+  type: question
+  question: 'Select the specific type of other malabsorption due to intolerance:'
+  answers:
+  - text: Non-celiac gluten sensitivity
+    code: non_celiac_gluten_sensitivity
+    next: t_K90_41
+  - text: Malabsorption due to intolerance, not elsewhere classified
+    code: malabsorption_due_to_intoleran
+    next: t_K90_49
+- id: q_K90_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with colon in continuity
+    code: with_colon_in_continuity
+    next: t_K90_821
+  - text: without colon in continuity
+    code: without_colon_in_continuity
+    next: t_K90_822
+  - text: unspecified
+    code: unspecified
+    next: t_K90_829
+- id: q_K90_8
+  type: question
+  question: 'Select the specific type of other intestinal malabsorption:'
+  answers:
+  - text: Whipple's disease
+    code: whipple_s_disease
+    next: t_K90_81
+  - text: Short bowel syndrome
+    code: short_bowel_syndrome
+    next: q_K90_82
+  - text: Intestinal failure
+    code: intestinal_failure
+    next: t_K90_83
+  - text: Other intestinal malabsorption
+    code: other_intestinal_malabsorption
+    next: t_K90_89
+- id: t_K90_0
+  type: terminal
+  code: K90.0
+  description: Celiac disease
+- id: t_K90_1
+  type: terminal
+  code: K90.1
+  description: Tropical sprue
+- id: t_K90_2
+  type: terminal
+  code: K90.2
+  description: Blind loop syndrome, not elsewhere classified
+- id: t_K90_3
+  type: terminal
+  code: K90.3
+  description: Pancreatic steatorrhea
+- id: t_K90_41
+  type: terminal
+  code: K90.41
+  description: Non-celiac gluten sensitivity
+- id: t_K90_49
+  type: terminal
+  code: K90.49
+  description: Malabsorption due to intolerance, not elsewhere classified
+- id: t_K90_81
+  type: terminal
+  code: K90.81
+  description: Whipple's disease
+- id: t_K90_821
+  type: terminal
+  code: K90.821
+  description: Short bowel syndrome with colon in continuity
+- id: t_K90_822
+  type: terminal
+  code: K90.822
+  description: Short bowel syndrome without colon in continuity
+- id: t_K90_829
+  type: terminal
+  code: K90.829
+  description: Short bowel syndrome, unspecified
+- id: t_K90_83
+  type: terminal
+  code: K90.83
+  description: Intestinal failure
+- id: t_K90_89
+  type: terminal
+  code: K90.89
+  description: Other intestinal malabsorption
+- id: t_K90_9
+  type: terminal
+  code: K90.9
+  description: Intestinal malabsorption, unspecified

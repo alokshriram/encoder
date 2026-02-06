@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P37
+  title: Other congenital infectious and parasitic diseases
+  description: Guided coding for other congenital infectious and parasitic diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P37
+nodes:
+- id: q_P37
+  type: question
+  question: 'Select the specific type of other congenital infectious and parasitic diseases:'
+  answers:
+  - text: Congenital tuberculosis
+    code: congenital_tuberculosis
+    next: t_P37_0
+  - text: Congenital toxoplasmosis
+    code: congenital_toxoplasmosis
+    next: t_P37_1
+  - text: Neonatal (disseminated) listeriosis
+    code: neonatal_disseminated_listerio
+    next: t_P37_2
+  - text: Congenital falciparum malaria
+    code: congenital_falciparum_malaria
+    next: t_P37_3
+  - text: malaria
+    code: malaria
+    next: t_P37_4
+  - text: Neonatal candidiasis
+    code: neonatal_candidiasis
+    next: t_P37_5
+  - text: specified congenital infectious and parasitic diseases
+    code: specified_congenital_infectiou
+    next: t_P37_8
+  - text: Congenital infectious or parasitic disease, unspecified
+    code: congenital_infectious_or_paras
+    next: t_P37_9
+- id: t_P37_0
+  type: terminal
+  code: P37.0
+  description: Congenital tuberculosis
+- id: t_P37_1
+  type: terminal
+  code: P37.1
+  description: Congenital toxoplasmosis
+- id: t_P37_2
+  type: terminal
+  code: P37.2
+  description: Neonatal (disseminated) listeriosis
+- id: t_P37_3
+  type: terminal
+  code: P37.3
+  description: Congenital falciparum malaria
+- id: t_P37_4
+  type: terminal
+  code: P37.4
+  description: Other congenital malaria
+- id: t_P37_5
+  type: terminal
+  code: P37.5
+  description: Neonatal candidiasis
+- id: t_P37_8
+  type: terminal
+  code: P37.8
+  description: Other specified congenital infectious and parasitic diseases
+- id: t_P37_9
+  type: terminal
+  code: P37.9
+  description: Congenital infectious or parasitic disease, unspecified

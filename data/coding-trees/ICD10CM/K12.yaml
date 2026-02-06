@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K12
+  title: Stomatitis and related lesions
+  description: Guided coding for stomatitis and related lesions
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K12
+nodes:
+- id: q_K12
+  type: question
+  question: 'Select the specific type of stomatitis and related lesions:'
+  answers:
+  - text: Recurrent oral aphthae
+    code: recurrent_oral_aphthae
+    next: t_K12_0
+  - text: Other forms of stomatitis
+    code: other_forms_of_stomatitis
+    next: t_K12_1
+  - text: Cellulitis and abscess of mouth
+    code: cellulitis_and_abscess_of_mout
+    next: t_K12_2
+  - text: Oral mucositis (ulcerative)
+    code: oral_mucositis_ulcerative
+    next: q_K12_3
+- id: q_K12_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K12_30
+  - text: due to antineoplastic therapy
+    code: due_to_antineoplastic_therapy
+    next: t_K12_31
+  - text: due to other drugs
+    code: due_to_other_drugs
+    next: t_K12_32
+  - text: due to radiation
+    code: due_to_radiation
+    next: t_K12_33
+  - text: Other oral mucositis (ulcerative)
+    code: other_oral_mucositis_ulcerativ
+    next: t_K12_39
+- id: t_K12_0
+  type: terminal
+  code: K12.0
+  description: Recurrent oral aphthae
+- id: t_K12_1
+  type: terminal
+  code: K12.1
+  description: Other forms of stomatitis
+- id: t_K12_2
+  type: terminal
+  code: K12.2
+  description: Cellulitis and abscess of mouth
+- id: t_K12_30
+  type: terminal
+  code: K12.30
+  description: Oral mucositis (ulcerative), unspecified
+- id: t_K12_31
+  type: terminal
+  code: K12.31
+  description: Oral mucositis (ulcerative) due to antineoplastic therapy
+- id: t_K12_32
+  type: terminal
+  code: K12.32
+  description: Oral mucositis (ulcerative) due to other drugs
+- id: t_K12_33
+  type: terminal
+  code: K12.33
+  description: Oral mucositis (ulcerative) due to radiation
+- id: t_K12_39
+  type: terminal
+  code: K12.39
+  description: Other oral mucositis (ulcerative)

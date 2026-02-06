@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K71
+  title: Toxic liver disease
+  description: Guided coding for toxic liver disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K71
+nodes:
+- id: q_K71
+  type: question
+  question: 'Select the specific type of toxic liver disease:'
+  answers:
+  - text: with cholestasis
+    code: with_cholestasis
+    next: t_K71_0
+  - text: with hepatic necrosis
+    code: with_hepatic_necrosis
+    next: q_K71_1
+  - text: with acute hepatitis
+    code: with_acute_hepatitis
+    next: t_K71_2
+  - text: with chronic persistent hepatitis
+    code: with_chronic_persistent_hepati
+    next: t_K71_3
+  - text: with chronic lobular hepatitis
+    code: with_chronic_lobular_hepatitis
+    next: t_K71_4
+  - text: with chronic active hepatitis
+    code: with_chronic_active_hepatitis
+    next: q_K71_5
+  - text: with hepatitis, not elsewhere classified
+    code: with_hepatitis_not_elsewhere_c
+    next: t_K71_6
+  - text: with fibrosis and cirrhosis of liver
+    code: with_fibrosis_and_cirrhosis_of
+    next: t_K71_7
+  - text: with other disorders of liver
+    code: with_other_disorders_of_liver
+    next: t_K71_8
+  - text: unspecified
+    code: unspecified
+    next: t_K71_9
+- id: q_K71_1
+  type: question
+  question: Are complications present?
+  answers:
+  - text: without coma
+    code: without_coma
+    next: t_K71_10
+  - text: with coma
+    code: with_coma
+    next: t_K71_11
+- id: q_K71_5
+  type: question
+  question: 'Select the specific type of toxic liver disease with chronic active hepatitis:'
+  answers:
+  - text: without ascites
+    code: without_ascites
+    next: t_K71_50
+  - text: with ascites
+    code: with_ascites
+    next: t_K71_51
+- id: t_K71_0
+  type: terminal
+  code: K71.0
+  description: Toxic liver disease with cholestasis
+- id: t_K71_10
+  type: terminal
+  code: K71.10
+  description: Toxic liver disease with hepatic necrosis, without coma
+- id: t_K71_11
+  type: terminal
+  code: K71.11
+  description: Toxic liver disease with hepatic necrosis, with coma
+- id: t_K71_2
+  type: terminal
+  code: K71.2
+  description: Toxic liver disease with acute hepatitis
+- id: t_K71_3
+  type: terminal
+  code: K71.3
+  description: Toxic liver disease with chronic persistent hepatitis
+- id: t_K71_4
+  type: terminal
+  code: K71.4
+  description: Toxic liver disease with chronic lobular hepatitis
+- id: t_K71_50
+  type: terminal
+  code: K71.50
+  description: Toxic liver disease with chronic active hepatitis without ascites
+- id: t_K71_51
+  type: terminal
+  code: K71.51
+  description: Toxic liver disease with chronic active hepatitis with ascites
+- id: t_K71_6
+  type: terminal
+  code: K71.6
+  description: Toxic liver disease with hepatitis, not elsewhere classified
+- id: t_K71_7
+  type: terminal
+  code: K71.7
+  description: Toxic liver disease with fibrosis and cirrhosis of liver
+- id: t_K71_8
+  type: terminal
+  code: K71.8
+  description: Toxic liver disease with other disorders of liver
+- id: t_K71_9
+  type: terminal
+  code: K71.9
+  description: Toxic liver disease, unspecified

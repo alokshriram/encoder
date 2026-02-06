@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C56
+  title: Malignant neoplasm of ovary
+  description: Guided coding for malignant neoplasm of ovary
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C56
+nodes:
+- id: q_C56
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ovary
+    code: right_ovary
+    next: t_C56_1
+  - text: left ovary
+    code: left_ovary
+    next: t_C56_2
+  - text: bilateral ovaries
+    code: bilateral_ovaries
+    next: t_C56_3
+  - text: unspecified ovary
+    code: unspecified_ovary
+    next: t_C56_9
+- id: t_C56_1
+  type: terminal
+  code: C56.1
+  description: Malignant neoplasm of right ovary
+- id: t_C56_2
+  type: terminal
+  code: C56.2
+  description: Malignant neoplasm of left ovary
+- id: t_C56_3
+  type: terminal
+  code: C56.3
+  description: Malignant neoplasm of bilateral ovaries
+- id: t_C56_9
+  type: terminal
+  code: C56.9
+  description: Malignant neoplasm of unspecified ovary

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R35
+  title: Polyuria
+  description: Guided coding for polyuria
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R35
+nodes:
+- id: q_R35
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Frequency of micturition
+    code: frequency_of_micturition
+    next: t_R35_0
+  - text: Nocturia
+    code: nocturia
+    next: t_R35_1
+  - text: Other polyuria
+    code: other_polyuria
+    next: q_R35_8
+- id: q_R35_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nocturnal polyuria
+    code: nocturnal_polyuria
+    next: t_R35_81
+  - text: Other polyuria
+    code: other_polyuria
+    next: t_R35_89
+- id: t_R35_0
+  type: terminal
+  code: R35.0
+  description: Frequency of micturition
+- id: t_R35_1
+  type: terminal
+  code: R35.1
+  description: Nocturia
+- id: t_R35_81
+  type: terminal
+  code: R35.81
+  description: Nocturnal polyuria
+- id: t_R35_89
+  type: terminal
+  code: R35.89
+  description: Other polyuria

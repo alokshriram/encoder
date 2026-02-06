@@ -1,0 +1,197 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H91
+  title: Other and unspecified hearing loss
+  description: Guided coding for other and unspecified hearing loss
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H91
+nodes:
+- id: q_H91
+  type: question
+  question: 'Select the specific type of other and unspecified hearing loss:'
+  answers:
+  - text: Ototoxic hearing loss
+    code: ototoxic_hearing_loss
+    next: q_H91_0
+  - text: Presbycusis
+    code: presbycusis
+    next: q_H91_1
+  - text: Sudden idiopathic hearing loss
+    code: sudden_idiopathic_hearing_loss
+    next: q_H91_2
+  - text: Deaf nonspeaking, not elsewhere classified
+    code: deaf_nonspeaking_not_elsewhere
+    next: t_H91_3
+  - text: specified hearing loss
+    code: specified_hearing_loss
+    next: q_H91_8X
+  - text: Unspecified hearing loss
+    code: unspecified_hearing_loss
+    next: q_H91_9
+- id: q_H91_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H91_01
+  - text: left ear
+    code: left_ear
+    next: t_H91_02
+  - text: bilateral
+    code: bilateral
+    next: t_H91_03
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H91_09
+- id: q_H91_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H91_10
+  - text: right ear
+    code: right_ear
+    next: t_H91_11
+  - text: left ear
+    code: left_ear
+    next: t_H91_12
+  - text: bilateral
+    code: bilateral
+    next: t_H91_13
+- id: q_H91_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H91_20
+  - text: right ear
+    code: right_ear
+    next: t_H91_21
+  - text: left ear
+    code: left_ear
+    next: t_H91_22
+  - text: bilateral
+    code: bilateral
+    next: t_H91_23
+- id: q_H91_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H91_8X1
+  - text: left ear
+    code: left_ear
+    next: t_H91_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H91_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H91_8X9
+- id: q_H91_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H91_90
+  - text: right ear
+    code: right_ear
+    next: t_H91_91
+  - text: left ear
+    code: left_ear
+    next: t_H91_92
+  - text: bilateral
+    code: bilateral
+    next: t_H91_93
+- id: t_H91_01
+  type: terminal
+  code: H91.01
+  description: Ototoxic hearing loss, right ear
+- id: t_H91_02
+  type: terminal
+  code: H91.02
+  description: Ototoxic hearing loss, left ear
+- id: t_H91_03
+  type: terminal
+  code: H91.03
+  description: Ototoxic hearing loss, bilateral
+- id: t_H91_09
+  type: terminal
+  code: H91.09
+  description: Ototoxic hearing loss, unspecified ear
+- id: t_H91_10
+  type: terminal
+  code: H91.10
+  description: Presbycusis, unspecified ear
+- id: t_H91_11
+  type: terminal
+  code: H91.11
+  description: Presbycusis, right ear
+- id: t_H91_12
+  type: terminal
+  code: H91.12
+  description: Presbycusis, left ear
+- id: t_H91_13
+  type: terminal
+  code: H91.13
+  description: Presbycusis, bilateral
+- id: t_H91_20
+  type: terminal
+  code: H91.20
+  description: Sudden idiopathic hearing loss, unspecified ear
+- id: t_H91_21
+  type: terminal
+  code: H91.21
+  description: Sudden idiopathic hearing loss, right ear
+- id: t_H91_22
+  type: terminal
+  code: H91.22
+  description: Sudden idiopathic hearing loss, left ear
+- id: t_H91_23
+  type: terminal
+  code: H91.23
+  description: Sudden idiopathic hearing loss, bilateral
+- id: t_H91_3
+  type: terminal
+  code: H91.3
+  description: Deaf nonspeaking, not elsewhere classified
+- id: t_H91_8X1
+  type: terminal
+  code: H91.8X1
+  description: Other specified hearing loss, right ear
+- id: t_H91_8X2
+  type: terminal
+  code: H91.8X2
+  description: Other specified hearing loss, left ear
+- id: t_H91_8X3
+  type: terminal
+  code: H91.8X3
+  description: Other specified hearing loss, bilateral
+- id: t_H91_8X9
+  type: terminal
+  code: H91.8X9
+  description: Other specified hearing loss, unspecified ear
+- id: t_H91_90
+  type: terminal
+  code: H91.90
+  description: Unspecified hearing loss, unspecified ear
+- id: t_H91_91
+  type: terminal
+  code: H91.91
+  description: Unspecified hearing loss, right ear
+- id: t_H91_92
+  type: terminal
+  code: H91.92
+  description: Unspecified hearing loss, left ear
+- id: t_H91_93
+  type: terminal
+  code: H91.93
+  description: Unspecified hearing loss, bilateral

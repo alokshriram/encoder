@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K65
+  title: Peritonitis
+  description: Guided coding for peritonitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K65
+nodes:
+- id: q_K65
+  type: question
+  question: 'Select the specific type of peritonitis:'
+  answers:
+  - text: Generalized (acute) peritonitis
+    code: generalized_acute_peritonitis
+    next: t_K65_0
+  - text: Peritoneal abscess
+    code: peritoneal_abscess
+    next: t_K65_1
+  - text: Spontaneous bacterial peritonitis
+    code: spontaneous_bacterial_peritoni
+    next: t_K65_2
+  - text: Choleperitonitis
+    code: choleperitonitis
+    next: t_K65_3
+  - text: Sclerosing mesenteritis
+    code: sclerosing_mesenteritis
+    next: t_K65_4
+  - text: Other peritonitis
+    code: other_peritonitis
+    next: t_K65_8
+  - text: unspecified
+    code: unspecified
+    next: t_K65_9
+- id: t_K65_0
+  type: terminal
+  code: K65.0
+  description: Generalized (acute) peritonitis
+- id: t_K65_1
+  type: terminal
+  code: K65.1
+  description: Peritoneal abscess
+- id: t_K65_2
+  type: terminal
+  code: K65.2
+  description: Spontaneous bacterial peritonitis
+- id: t_K65_3
+  type: terminal
+  code: K65.3
+  description: Choleperitonitis
+- id: t_K65_4
+  type: terminal
+  code: K65.4
+  description: Sclerosing mesenteritis
+- id: t_K65_8
+  type: terminal
+  code: K65.8
+  description: Other peritonitis
+- id: t_K65_9
+  type: terminal
+  code: K65.9
+  description: Peritonitis, unspecified

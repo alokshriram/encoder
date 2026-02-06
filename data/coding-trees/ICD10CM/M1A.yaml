@@ -1,0 +1,2836 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M1A
+  title: Chronic gout
+  description: Guided coding for chronic gout
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M1A
+nodes:
+- id: q_M1A
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Idiopathic chronic gout
+    code: idiopathic_chronic_gout
+    next: q_M1A_0
+  - text: Lead-induced chronic gout
+    code: lead_induced_chronic_gout
+    next: q_M1A_1
+  - text: Drug-induced chronic gout
+    code: drug_induced_chronic_gout
+    next: q_M1A_2
+  - text: due to renal impairment
+    code: due_to_renal_impairment
+    next: q_M1A_3
+  - text: Other secondary chronic gout
+    code: other_secondary_chronic_gout
+    next: q_M1A_4
+  - text: unspecified
+    code: unspecified
+    next: q_M1A_9
+- id: q_M1A_00
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified site:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_00X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_00X1
+- id: q_M1A_011
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0110
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0111
+- id: q_M1A_012
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0120
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0121
+- id: q_M1A_019
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0190
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0191
+- id: q_M1A_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: q_M1A_011
+  - text: left shoulder
+    code: left_shoulder
+    next: q_M1A_012
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: q_M1A_019
+- id: q_M1A_021
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0210
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0211
+- id: q_M1A_022
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0220
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0221
+- id: q_M1A_029
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0290
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0291
+- id: q_M1A_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: q_M1A_021
+  - text: left elbow
+    code: left_elbow
+    next: q_M1A_022
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_M1A_029
+- id: q_M1A_031
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0310
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0311
+- id: q_M1A_032
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0320
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0321
+- id: q_M1A_039
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0390
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0391
+- id: q_M1A_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: q_M1A_031
+  - text: left wrist
+    code: left_wrist
+    next: q_M1A_032
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: q_M1A_039
+- id: q_M1A_041
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0410
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0411
+- id: q_M1A_042
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0420
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0421
+- id: q_M1A_049
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0490
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0491
+- id: q_M1A_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: q_M1A_041
+  - text: left hand
+    code: left_hand
+    next: q_M1A_042
+  - text: unspecified hand
+    code: unspecified_hand
+    next: q_M1A_049
+- id: q_M1A_051
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0510
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0511
+- id: q_M1A_052
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0520
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0521
+- id: q_M1A_059
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0590
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0591
+- id: q_M1A_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: q_M1A_051
+  - text: left hip
+    code: left_hip
+    next: q_M1A_052
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_M1A_059
+- id: q_M1A_061
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0610
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0611
+- id: q_M1A_062
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0620
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0621
+- id: q_M1A_069
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0690
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0691
+- id: q_M1A_06
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: q_M1A_061
+  - text: left knee
+    code: left_knee
+    next: q_M1A_062
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_M1A_069
+- id: q_M1A_071
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, right ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0710
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0711
+- id: q_M1A_072
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, left ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0720
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0721
+- id: q_M1A_079
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, unspecified ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_0790
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_0791
+- id: q_M1A_07
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: q_M1A_071
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: q_M1A_072
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: q_M1A_079
+- id: q_M1A_08
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, vertebrae:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_08X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_08X1
+- id: q_M1A_09
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout, multiple sites:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_09X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_09X1
+- id: q_M1A_0
+  type: question
+  question: 'Select the specific type of idiopathic chronic gout:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M1A_00
+  - text: shoulder
+    code: shoulder
+    next: q_M1A_01
+  - text: elbow
+    code: elbow
+    next: q_M1A_02
+  - text: wrist
+    code: wrist
+    next: q_M1A_03
+  - text: hand
+    code: hand
+    next: q_M1A_04
+  - text: hip
+    code: hip
+    next: q_M1A_05
+  - text: knee
+    code: knee
+    next: q_M1A_06
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M1A_07
+  - text: vertebrae
+    code: vertebrae
+    next: q_M1A_08
+  - text: multiple sites
+    code: multiple_sites
+    next: q_M1A_09
+- id: q_M1A_10
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified site:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_10X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_10X1
+- id: q_M1A_111
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1110
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1111
+- id: q_M1A_112
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1120
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1121
+- id: q_M1A_119
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1190
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1191
+- id: q_M1A_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: q_M1A_111
+  - text: left shoulder
+    code: left_shoulder
+    next: q_M1A_112
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: q_M1A_119
+- id: q_M1A_121
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1210
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1211
+- id: q_M1A_122
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1220
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1221
+- id: q_M1A_129
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1290
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1291
+- id: q_M1A_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: q_M1A_121
+  - text: left elbow
+    code: left_elbow
+    next: q_M1A_122
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_M1A_129
+- id: q_M1A_131
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1310
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1311
+- id: q_M1A_132
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1320
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1321
+- id: q_M1A_139
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1390
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1391
+- id: q_M1A_13
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: q_M1A_131
+  - text: left wrist
+    code: left_wrist
+    next: q_M1A_132
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: q_M1A_139
+- id: q_M1A_141
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1410
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1411
+- id: q_M1A_142
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1420
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1421
+- id: q_M1A_149
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1490
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1491
+- id: q_M1A_14
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: q_M1A_141
+  - text: left hand
+    code: left_hand
+    next: q_M1A_142
+  - text: unspecified hand
+    code: unspecified_hand
+    next: q_M1A_149
+- id: q_M1A_151
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1510
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1511
+- id: q_M1A_152
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1520
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1521
+- id: q_M1A_159
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1590
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1591
+- id: q_M1A_15
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: q_M1A_151
+  - text: left hip
+    code: left_hip
+    next: q_M1A_152
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_M1A_159
+- id: q_M1A_161
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1610
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1611
+- id: q_M1A_162
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1620
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1621
+- id: q_M1A_169
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1690
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1691
+- id: q_M1A_16
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: q_M1A_161
+  - text: left knee
+    code: left_knee
+    next: q_M1A_162
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_M1A_169
+- id: q_M1A_171
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, right ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1710
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1711
+- id: q_M1A_172
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, left ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1720
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1721
+- id: q_M1A_179
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, unspecified ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_1790
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_1791
+- id: q_M1A_17
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: q_M1A_171
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: q_M1A_172
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: q_M1A_179
+- id: q_M1A_18
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, vertebrae:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_18X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_18X1
+- id: q_M1A_19
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout, multiple sites:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_19X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_19X1
+- id: q_M1A_1
+  type: question
+  question: 'Select the specific type of lead-induced chronic gout:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M1A_10
+  - text: shoulder
+    code: shoulder
+    next: q_M1A_11
+  - text: elbow
+    code: elbow
+    next: q_M1A_12
+  - text: wrist
+    code: wrist
+    next: q_M1A_13
+  - text: hand
+    code: hand
+    next: q_M1A_14
+  - text: hip
+    code: hip
+    next: q_M1A_15
+  - text: knee
+    code: knee
+    next: q_M1A_16
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M1A_17
+  - text: vertebrae
+    code: vertebrae
+    next: q_M1A_18
+  - text: multiple sites
+    code: multiple_sites
+    next: q_M1A_19
+- id: q_M1A_20
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified site:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_20X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_20X1
+- id: q_M1A_211
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2110
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2111
+- id: q_M1A_212
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2120
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2121
+- id: q_M1A_219
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2190
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2191
+- id: q_M1A_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: q_M1A_211
+  - text: left shoulder
+    code: left_shoulder
+    next: q_M1A_212
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: q_M1A_219
+- id: q_M1A_221
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2210
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2211
+- id: q_M1A_222
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2220
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2221
+- id: q_M1A_229
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2290
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2291
+- id: q_M1A_22
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: q_M1A_221
+  - text: left elbow
+    code: left_elbow
+    next: q_M1A_222
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_M1A_229
+- id: q_M1A_231
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2310
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2311
+- id: q_M1A_232
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2320
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2321
+- id: q_M1A_239
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2390
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2391
+- id: q_M1A_23
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: q_M1A_231
+  - text: left wrist
+    code: left_wrist
+    next: q_M1A_232
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: q_M1A_239
+- id: q_M1A_241
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2410
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2411
+- id: q_M1A_242
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2420
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2421
+- id: q_M1A_249
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2490
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2491
+- id: q_M1A_24
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: q_M1A_241
+  - text: left hand
+    code: left_hand
+    next: q_M1A_242
+  - text: unspecified hand
+    code: unspecified_hand
+    next: q_M1A_249
+- id: q_M1A_251
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2510
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2511
+- id: q_M1A_252
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2520
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2521
+- id: q_M1A_259
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2590
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2591
+- id: q_M1A_25
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: q_M1A_251
+  - text: left hip
+    code: left_hip
+    next: q_M1A_252
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_M1A_259
+- id: q_M1A_261
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2610
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2611
+- id: q_M1A_262
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2620
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2621
+- id: q_M1A_269
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2690
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2691
+- id: q_M1A_26
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: q_M1A_261
+  - text: left knee
+    code: left_knee
+    next: q_M1A_262
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_M1A_269
+- id: q_M1A_271
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, right ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2710
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2711
+- id: q_M1A_272
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, left ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2720
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2721
+- id: q_M1A_279
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, unspecified ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_2790
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_2791
+- id: q_M1A_27
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: q_M1A_271
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: q_M1A_272
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: q_M1A_279
+- id: q_M1A_28
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, vertebrae:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_28X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_28X1
+- id: q_M1A_29
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout, multiple sites:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_29X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_29X1
+- id: q_M1A_2
+  type: question
+  question: 'Select the specific type of drug-induced chronic gout:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M1A_20
+  - text: shoulder
+    code: shoulder
+    next: q_M1A_21
+  - text: elbow
+    code: elbow
+    next: q_M1A_22
+  - text: wrist
+    code: wrist
+    next: q_M1A_23
+  - text: hand
+    code: hand
+    next: q_M1A_24
+  - text: hip
+    code: hip
+    next: q_M1A_25
+  - text: knee
+    code: knee
+    next: q_M1A_26
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M1A_27
+  - text: vertebrae
+    code: vertebrae
+    next: q_M1A_28
+  - text: multiple sites
+    code: multiple_sites
+    next: q_M1A_29
+- id: q_M1A_30
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified site:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_30X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_30X1
+- id: q_M1A_311
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3110
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3111
+- id: q_M1A_312
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3120
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3121
+- id: q_M1A_319
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3190
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3191
+- id: q_M1A_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: q_M1A_311
+  - text: left shoulder
+    code: left_shoulder
+    next: q_M1A_312
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: q_M1A_319
+- id: q_M1A_321
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3210
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3211
+- id: q_M1A_322
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3220
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3221
+- id: q_M1A_329
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3290
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3291
+- id: q_M1A_32
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: q_M1A_321
+  - text: left elbow
+    code: left_elbow
+    next: q_M1A_322
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_M1A_329
+- id: q_M1A_331
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3310
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3311
+- id: q_M1A_332
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3320
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3321
+- id: q_M1A_339
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3390
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3391
+- id: q_M1A_33
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: q_M1A_331
+  - text: left wrist
+    code: left_wrist
+    next: q_M1A_332
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: q_M1A_339
+- id: q_M1A_341
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3410
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3411
+- id: q_M1A_342
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3420
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3421
+- id: q_M1A_349
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3490
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3491
+- id: q_M1A_34
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: q_M1A_341
+  - text: left hand
+    code: left_hand
+    next: q_M1A_342
+  - text: unspecified hand
+    code: unspecified_hand
+    next: q_M1A_349
+- id: q_M1A_351
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3510
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3511
+- id: q_M1A_352
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3520
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3521
+- id: q_M1A_359
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3590
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3591
+- id: q_M1A_35
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: q_M1A_351
+  - text: left hip
+    code: left_hip
+    next: q_M1A_352
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_M1A_359
+- id: q_M1A_361
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3610
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3611
+- id: q_M1A_362
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3620
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3621
+- id: q_M1A_369
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3690
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3691
+- id: q_M1A_36
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: q_M1A_361
+  - text: left knee
+    code: left_knee
+    next: q_M1A_362
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_M1A_369
+- id: q_M1A_371
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, right ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3710
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3711
+- id: q_M1A_372
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, left ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3720
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3721
+- id: q_M1A_379
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, unspecified ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_3790
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_3791
+- id: q_M1A_37
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: q_M1A_371
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: q_M1A_372
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: q_M1A_379
+- id: q_M1A_38
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, vertebrae:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_38X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_38X1
+- id: q_M1A_39
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment, multiple sites:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_39X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_39X1
+- id: q_M1A_3
+  type: question
+  question: 'Select the specific type of chronic gout due to renal impairment:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M1A_30
+  - text: shoulder
+    code: shoulder
+    next: q_M1A_31
+  - text: elbow
+    code: elbow
+    next: q_M1A_32
+  - text: wrist
+    code: wrist
+    next: q_M1A_33
+  - text: hand
+    code: hand
+    next: q_M1A_34
+  - text: hip
+    code: hip
+    next: q_M1A_35
+  - text: knee
+    code: knee
+    next: q_M1A_36
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M1A_37
+  - text: vertebrae
+    code: vertebrae
+    next: q_M1A_38
+  - text: multiple sites
+    code: multiple_sites
+    next: q_M1A_39
+- id: q_M1A_40
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified site:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_40X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_40X1
+- id: q_M1A_411
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4110
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4111
+- id: q_M1A_412
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4120
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4121
+- id: q_M1A_419
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified shoulder:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4190
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4191
+- id: q_M1A_41
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right shoulder
+    code: right_shoulder
+    next: q_M1A_411
+  - text: left shoulder
+    code: left_shoulder
+    next: q_M1A_412
+  - text: unspecified shoulder
+    code: unspecified_shoulder
+    next: q_M1A_419
+- id: q_M1A_421
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4210
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4211
+- id: q_M1A_422
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4220
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4221
+- id: q_M1A_429
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified elbow:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4290
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4291
+- id: q_M1A_42
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right elbow
+    code: right_elbow
+    next: q_M1A_421
+  - text: left elbow
+    code: left_elbow
+    next: q_M1A_422
+  - text: unspecified elbow
+    code: unspecified_elbow
+    next: q_M1A_429
+- id: q_M1A_431
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4310
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4311
+- id: q_M1A_432
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4320
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4321
+- id: q_M1A_439
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified wrist:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4390
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4391
+- id: q_M1A_43
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right wrist
+    code: right_wrist
+    next: q_M1A_431
+  - text: left wrist
+    code: left_wrist
+    next: q_M1A_432
+  - text: unspecified wrist
+    code: unspecified_wrist
+    next: q_M1A_439
+- id: q_M1A_441
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4410
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4411
+- id: q_M1A_442
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4420
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4421
+- id: q_M1A_449
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified hand:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4490
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4491
+- id: q_M1A_44
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hand
+    code: right_hand
+    next: q_M1A_441
+  - text: left hand
+    code: left_hand
+    next: q_M1A_442
+  - text: unspecified hand
+    code: unspecified_hand
+    next: q_M1A_449
+- id: q_M1A_451
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4510
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4511
+- id: q_M1A_452
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4520
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4521
+- id: q_M1A_459
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified hip:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4590
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4591
+- id: q_M1A_45
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right hip
+    code: right_hip
+    next: q_M1A_451
+  - text: left hip
+    code: left_hip
+    next: q_M1A_452
+  - text: unspecified hip
+    code: unspecified_hip
+    next: q_M1A_459
+- id: q_M1A_461
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4610
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4611
+- id: q_M1A_462
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4620
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4621
+- id: q_M1A_469
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified knee:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4690
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4691
+- id: q_M1A_46
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right knee
+    code: right_knee
+    next: q_M1A_461
+  - text: left knee
+    code: left_knee
+    next: q_M1A_462
+  - text: unspecified knee
+    code: unspecified_knee
+    next: q_M1A_469
+- id: q_M1A_471
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, right ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4710
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4711
+- id: q_M1A_472
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, left ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4720
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4721
+- id: q_M1A_479
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, unspecified ankle and foot:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_4790
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_4791
+- id: q_M1A_47
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ankle and foot
+    code: right_ankle_and_foot
+    next: q_M1A_471
+  - text: left ankle and foot
+    code: left_ankle_and_foot
+    next: q_M1A_472
+  - text: unspecified ankle and foot
+    code: unspecified_ankle_and_foot
+    next: q_M1A_479
+- id: q_M1A_48
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, vertebrae:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_48X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_48X1
+- id: q_M1A_49
+  type: question
+  question: 'Select the specific type of other secondary chronic gout, multiple sites:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_49X0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_49X1
+- id: q_M1A_4
+  type: question
+  question: 'Select the specific type of other secondary chronic gout:'
+  answers:
+  - text: unspecified site
+    code: unspecified_site
+    next: q_M1A_40
+  - text: shoulder
+    code: shoulder
+    next: q_M1A_41
+  - text: elbow
+    code: elbow
+    next: q_M1A_42
+  - text: wrist
+    code: wrist
+    next: q_M1A_43
+  - text: hand
+    code: hand
+    next: q_M1A_44
+  - text: hip
+    code: hip
+    next: q_M1A_45
+  - text: knee
+    code: knee
+    next: q_M1A_46
+  - text: ankle and foot
+    code: ankle_and_foot
+    next: q_M1A_47
+  - text: vertebrae
+    code: vertebrae
+    next: q_M1A_48
+  - text: multiple sites
+    code: multiple_sites
+    next: q_M1A_49
+- id: q_M1A_9
+  type: question
+  question: 'Select the specific type of chronic gout, unspecified:'
+  answers:
+  - text: without tophus (tophi)
+    code: without_tophus_tophi
+    next: t_M1A_9XX0
+  - text: with tophus (tophi)
+    code: with_tophus_tophi
+    next: t_M1A_9XX1
+- id: t_M1A_00X0
+  type: terminal
+  code: M1A.00X0
+  description: Idiopathic chronic gout, unspecified site, without tophus (tophi)
+- id: t_M1A_00X1
+  type: terminal
+  code: M1A.00X1
+  description: Idiopathic chronic gout, unspecified site, with tophus (tophi)
+- id: t_M1A_0110
+  type: terminal
+  code: M1A.0110
+  description: Idiopathic chronic gout, right shoulder, without tophus (tophi)
+- id: t_M1A_0111
+  type: terminal
+  code: M1A.0111
+  description: Idiopathic chronic gout, right shoulder, with tophus (tophi)
+- id: t_M1A_0120
+  type: terminal
+  code: M1A.0120
+  description: Idiopathic chronic gout, left shoulder, without tophus (tophi)
+- id: t_M1A_0121
+  type: terminal
+  code: M1A.0121
+  description: Idiopathic chronic gout, left shoulder, with tophus (tophi)
+- id: t_M1A_0190
+  type: terminal
+  code: M1A.0190
+  description: Idiopathic chronic gout, unspecified shoulder, without tophus (tophi)
+- id: t_M1A_0191
+  type: terminal
+  code: M1A.0191
+  description: Idiopathic chronic gout, unspecified shoulder, with tophus (tophi)
+- id: t_M1A_0210
+  type: terminal
+  code: M1A.0210
+  description: Idiopathic chronic gout, right elbow, without tophus (tophi)
+- id: t_M1A_0211
+  type: terminal
+  code: M1A.0211
+  description: Idiopathic chronic gout, right elbow, with tophus (tophi)
+- id: t_M1A_0220
+  type: terminal
+  code: M1A.0220
+  description: Idiopathic chronic gout, left elbow, without tophus (tophi)
+- id: t_M1A_0221
+  type: terminal
+  code: M1A.0221
+  description: Idiopathic chronic gout, left elbow, with tophus (tophi)
+- id: t_M1A_0290
+  type: terminal
+  code: M1A.0290
+  description: Idiopathic chronic gout, unspecified elbow, without tophus (tophi)
+- id: t_M1A_0291
+  type: terminal
+  code: M1A.0291
+  description: Idiopathic chronic gout, unspecified elbow, with tophus (tophi)
+- id: t_M1A_0310
+  type: terminal
+  code: M1A.0310
+  description: Idiopathic chronic gout, right wrist, without tophus (tophi)
+- id: t_M1A_0311
+  type: terminal
+  code: M1A.0311
+  description: Idiopathic chronic gout, right wrist, with tophus (tophi)
+- id: t_M1A_0320
+  type: terminal
+  code: M1A.0320
+  description: Idiopathic chronic gout, left wrist, without tophus (tophi)
+- id: t_M1A_0321
+  type: terminal
+  code: M1A.0321
+  description: Idiopathic chronic gout, left wrist, with tophus (tophi)
+- id: t_M1A_0390
+  type: terminal
+  code: M1A.0390
+  description: Idiopathic chronic gout, unspecified wrist, without tophus (tophi)
+- id: t_M1A_0391
+  type: terminal
+  code: M1A.0391
+  description: Idiopathic chronic gout, unspecified wrist, with tophus (tophi)
+- id: t_M1A_0410
+  type: terminal
+  code: M1A.0410
+  description: Idiopathic chronic gout, right hand, without tophus (tophi)
+- id: t_M1A_0411
+  type: terminal
+  code: M1A.0411
+  description: Idiopathic chronic gout, right hand, with tophus (tophi)
+- id: t_M1A_0420
+  type: terminal
+  code: M1A.0420
+  description: Idiopathic chronic gout, left hand, without tophus (tophi)
+- id: t_M1A_0421
+  type: terminal
+  code: M1A.0421
+  description: Idiopathic chronic gout, left hand, with tophus (tophi)
+- id: t_M1A_0490
+  type: terminal
+  code: M1A.0490
+  description: Idiopathic chronic gout, unspecified hand, without tophus (tophi)
+- id: t_M1A_0491
+  type: terminal
+  code: M1A.0491
+  description: Idiopathic chronic gout, unspecified hand, with tophus (tophi)
+- id: t_M1A_0510
+  type: terminal
+  code: M1A.0510
+  description: Idiopathic chronic gout, right hip, without tophus (tophi)
+- id: t_M1A_0511
+  type: terminal
+  code: M1A.0511
+  description: Idiopathic chronic gout, right hip, with tophus (tophi)
+- id: t_M1A_0520
+  type: terminal
+  code: M1A.0520
+  description: Idiopathic chronic gout, left hip, without tophus (tophi)
+- id: t_M1A_0521
+  type: terminal
+  code: M1A.0521
+  description: Idiopathic chronic gout, left hip, with tophus (tophi)
+- id: t_M1A_0590
+  type: terminal
+  code: M1A.0590
+  description: Idiopathic chronic gout, unspecified hip, without tophus (tophi)
+- id: t_M1A_0591
+  type: terminal
+  code: M1A.0591
+  description: Idiopathic chronic gout, unspecified hip, with tophus (tophi)
+- id: t_M1A_0610
+  type: terminal
+  code: M1A.0610
+  description: Idiopathic chronic gout, right knee, without tophus (tophi)
+- id: t_M1A_0611
+  type: terminal
+  code: M1A.0611
+  description: Idiopathic chronic gout, right knee, with tophus (tophi)
+- id: t_M1A_0620
+  type: terminal
+  code: M1A.0620
+  description: Idiopathic chronic gout, left knee, without tophus (tophi)
+- id: t_M1A_0621
+  type: terminal
+  code: M1A.0621
+  description: Idiopathic chronic gout, left knee, with tophus (tophi)
+- id: t_M1A_0690
+  type: terminal
+  code: M1A.0690
+  description: Idiopathic chronic gout, unspecified knee, without tophus (tophi)
+- id: t_M1A_0691
+  type: terminal
+  code: M1A.0691
+  description: Idiopathic chronic gout, unspecified knee, with tophus (tophi)
+- id: t_M1A_0710
+  type: terminal
+  code: M1A.0710
+  description: Idiopathic chronic gout, right ankle and foot, without tophus (tophi)
+- id: t_M1A_0711
+  type: terminal
+  code: M1A.0711
+  description: Idiopathic chronic gout, right ankle and foot, with tophus (tophi)
+- id: t_M1A_0720
+  type: terminal
+  code: M1A.0720
+  description: Idiopathic chronic gout, left ankle and foot, without tophus (tophi)
+- id: t_M1A_0721
+  type: terminal
+  code: M1A.0721
+  description: Idiopathic chronic gout, left ankle and foot, with tophus (tophi)
+- id: t_M1A_0790
+  type: terminal
+  code: M1A.0790
+  description: Idiopathic chronic gout, unspecified ankle and foot, without tophus (tophi)
+- id: t_M1A_0791
+  type: terminal
+  code: M1A.0791
+  description: Idiopathic chronic gout, unspecified ankle and foot, with tophus (tophi)
+- id: t_M1A_08X0
+  type: terminal
+  code: M1A.08X0
+  description: Idiopathic chronic gout, vertebrae, without tophus (tophi)
+- id: t_M1A_08X1
+  type: terminal
+  code: M1A.08X1
+  description: Idiopathic chronic gout, vertebrae, with tophus (tophi)
+- id: t_M1A_09X0
+  type: terminal
+  code: M1A.09X0
+  description: Idiopathic chronic gout, multiple sites, without tophus (tophi)
+- id: t_M1A_09X1
+  type: terminal
+  code: M1A.09X1
+  description: Idiopathic chronic gout, multiple sites, with tophus (tophi)
+- id: t_M1A_10X0
+  type: terminal
+  code: M1A.10X0
+  description: Lead-induced chronic gout, unspecified site, without tophus (tophi)
+- id: t_M1A_10X1
+  type: terminal
+  code: M1A.10X1
+  description: Lead-induced chronic gout, unspecified site, with tophus (tophi)
+- id: t_M1A_1110
+  type: terminal
+  code: M1A.1110
+  description: Lead-induced chronic gout, right shoulder, without tophus (tophi)
+- id: t_M1A_1111
+  type: terminal
+  code: M1A.1111
+  description: Lead-induced chronic gout, right shoulder, with tophus (tophi)
+- id: t_M1A_1120
+  type: terminal
+  code: M1A.1120
+  description: Lead-induced chronic gout, left shoulder, without tophus (tophi)
+- id: t_M1A_1121
+  type: terminal
+  code: M1A.1121
+  description: Lead-induced chronic gout, left shoulder, with tophus (tophi)
+- id: t_M1A_1190
+  type: terminal
+  code: M1A.1190
+  description: Lead-induced chronic gout, unspecified shoulder, without tophus (tophi)
+- id: t_M1A_1191
+  type: terminal
+  code: M1A.1191
+  description: Lead-induced chronic gout, unspecified shoulder, with tophus (tophi)
+- id: t_M1A_1210
+  type: terminal
+  code: M1A.1210
+  description: Lead-induced chronic gout, right elbow, without tophus (tophi)
+- id: t_M1A_1211
+  type: terminal
+  code: M1A.1211
+  description: Lead-induced chronic gout, right elbow, with tophus (tophi)
+- id: t_M1A_1220
+  type: terminal
+  code: M1A.1220
+  description: Lead-induced chronic gout, left elbow, without tophus (tophi)
+- id: t_M1A_1221
+  type: terminal
+  code: M1A.1221
+  description: Lead-induced chronic gout, left elbow, with tophus (tophi)
+- id: t_M1A_1290
+  type: terminal
+  code: M1A.1290
+  description: Lead-induced chronic gout, unspecified elbow, without tophus (tophi)
+- id: t_M1A_1291
+  type: terminal
+  code: M1A.1291
+  description: Lead-induced chronic gout, unspecified elbow, with tophus (tophi)
+- id: t_M1A_1310
+  type: terminal
+  code: M1A.1310
+  description: Lead-induced chronic gout, right wrist, without tophus (tophi)
+- id: t_M1A_1311
+  type: terminal
+  code: M1A.1311
+  description: Lead-induced chronic gout, right wrist, with tophus (tophi)
+- id: t_M1A_1320
+  type: terminal
+  code: M1A.1320
+  description: Lead-induced chronic gout, left wrist, without tophus (tophi)
+- id: t_M1A_1321
+  type: terminal
+  code: M1A.1321
+  description: Lead-induced chronic gout, left wrist, with tophus (tophi)
+- id: t_M1A_1390
+  type: terminal
+  code: M1A.1390
+  description: Lead-induced chronic gout, unspecified wrist, without tophus (tophi)
+- id: t_M1A_1391
+  type: terminal
+  code: M1A.1391
+  description: Lead-induced chronic gout, unspecified wrist, with tophus (tophi)
+- id: t_M1A_1410
+  type: terminal
+  code: M1A.1410
+  description: Lead-induced chronic gout, right hand, without tophus (tophi)
+- id: t_M1A_1411
+  type: terminal
+  code: M1A.1411
+  description: Lead-induced chronic gout, right hand, with tophus (tophi)
+- id: t_M1A_1420
+  type: terminal
+  code: M1A.1420
+  description: Lead-induced chronic gout, left hand, without tophus (tophi)
+- id: t_M1A_1421
+  type: terminal
+  code: M1A.1421
+  description: Lead-induced chronic gout, left hand, with tophus (tophi)
+- id: t_M1A_1490
+  type: terminal
+  code: M1A.1490
+  description: Lead-induced chronic gout, unspecified hand, without tophus (tophi)
+- id: t_M1A_1491
+  type: terminal
+  code: M1A.1491
+  description: Lead-induced chronic gout, unspecified hand, with tophus (tophi)
+- id: t_M1A_1510
+  type: terminal
+  code: M1A.1510
+  description: Lead-induced chronic gout, right hip, without tophus (tophi)
+- id: t_M1A_1511
+  type: terminal
+  code: M1A.1511
+  description: Lead-induced chronic gout, right hip, with tophus (tophi)
+- id: t_M1A_1520
+  type: terminal
+  code: M1A.1520
+  description: Lead-induced chronic gout, left hip, without tophus (tophi)
+- id: t_M1A_1521
+  type: terminal
+  code: M1A.1521
+  description: Lead-induced chronic gout, left hip, with tophus (tophi)
+- id: t_M1A_1590
+  type: terminal
+  code: M1A.1590
+  description: Lead-induced chronic gout, unspecified hip, without tophus (tophi)
+- id: t_M1A_1591
+  type: terminal
+  code: M1A.1591
+  description: Lead-induced chronic gout, unspecified hip, with tophus (tophi)
+- id: t_M1A_1610
+  type: terminal
+  code: M1A.1610
+  description: Lead-induced chronic gout, right knee, without tophus (tophi)
+- id: t_M1A_1611
+  type: terminal
+  code: M1A.1611
+  description: Lead-induced chronic gout, right knee, with tophus (tophi)
+- id: t_M1A_1620
+  type: terminal
+  code: M1A.1620
+  description: Lead-induced chronic gout, left knee, without tophus (tophi)
+- id: t_M1A_1621
+  type: terminal
+  code: M1A.1621
+  description: Lead-induced chronic gout, left knee, with tophus (tophi)
+- id: t_M1A_1690
+  type: terminal
+  code: M1A.1690
+  description: Lead-induced chronic gout, unspecified knee, without tophus (tophi)
+- id: t_M1A_1691
+  type: terminal
+  code: M1A.1691
+  description: Lead-induced chronic gout, unspecified knee, with tophus (tophi)
+- id: t_M1A_1710
+  type: terminal
+  code: M1A.1710
+  description: Lead-induced chronic gout, right ankle and foot, without tophus (tophi)
+- id: t_M1A_1711
+  type: terminal
+  code: M1A.1711
+  description: Lead-induced chronic gout, right ankle and foot, with tophus (tophi)
+- id: t_M1A_1720
+  type: terminal
+  code: M1A.1720
+  description: Lead-induced chronic gout, left ankle and foot, without tophus (tophi)
+- id: t_M1A_1721
+  type: terminal
+  code: M1A.1721
+  description: Lead-induced chronic gout, left ankle and foot, with tophus (tophi)
+- id: t_M1A_1790
+  type: terminal
+  code: M1A.1790
+  description: Lead-induced chronic gout, unspecified ankle and foot, without tophus (tophi)
+- id: t_M1A_1791
+  type: terminal
+  code: M1A.1791
+  description: Lead-induced chronic gout, unspecified ankle and foot, with tophus (tophi)
+- id: t_M1A_18X0
+  type: terminal
+  code: M1A.18X0
+  description: Lead-induced chronic gout, vertebrae, without tophus (tophi)
+- id: t_M1A_18X1
+  type: terminal
+  code: M1A.18X1
+  description: Lead-induced chronic gout, vertebrae, with tophus (tophi)
+- id: t_M1A_19X0
+  type: terminal
+  code: M1A.19X0
+  description: Lead-induced chronic gout, multiple sites, without tophus (tophi)
+- id: t_M1A_19X1
+  type: terminal
+  code: M1A.19X1
+  description: Lead-induced chronic gout, multiple sites, with tophus (tophi)
+- id: t_M1A_20X0
+  type: terminal
+  code: M1A.20X0
+  description: Drug-induced chronic gout, unspecified site, without tophus (tophi)
+- id: t_M1A_20X1
+  type: terminal
+  code: M1A.20X1
+  description: Drug-induced chronic gout, unspecified site, with tophus (tophi)
+- id: t_M1A_2110
+  type: terminal
+  code: M1A.2110
+  description: Drug-induced chronic gout, right shoulder, without tophus (tophi)
+- id: t_M1A_2111
+  type: terminal
+  code: M1A.2111
+  description: Drug-induced chronic gout, right shoulder, with tophus (tophi)
+- id: t_M1A_2120
+  type: terminal
+  code: M1A.2120
+  description: Drug-induced chronic gout, left shoulder, without tophus (tophi)
+- id: t_M1A_2121
+  type: terminal
+  code: M1A.2121
+  description: Drug-induced chronic gout, left shoulder, with tophus (tophi)
+- id: t_M1A_2190
+  type: terminal
+  code: M1A.2190
+  description: Drug-induced chronic gout, unspecified shoulder, without tophus (tophi)
+- id: t_M1A_2191
+  type: terminal
+  code: M1A.2191
+  description: Drug-induced chronic gout, unspecified shoulder, with tophus (tophi)
+- id: t_M1A_2210
+  type: terminal
+  code: M1A.2210
+  description: Drug-induced chronic gout, right elbow, without tophus (tophi)
+- id: t_M1A_2211
+  type: terminal
+  code: M1A.2211
+  description: Drug-induced chronic gout, right elbow, with tophus (tophi)
+- id: t_M1A_2220
+  type: terminal
+  code: M1A.2220
+  description: Drug-induced chronic gout, left elbow, without tophus (tophi)
+- id: t_M1A_2221
+  type: terminal
+  code: M1A.2221
+  description: Drug-induced chronic gout, left elbow, with tophus (tophi)
+- id: t_M1A_2290
+  type: terminal
+  code: M1A.2290
+  description: Drug-induced chronic gout, unspecified elbow, without tophus (tophi)
+- id: t_M1A_2291
+  type: terminal
+  code: M1A.2291
+  description: Drug-induced chronic gout, unspecified elbow, with tophus (tophi)
+- id: t_M1A_2310
+  type: terminal
+  code: M1A.2310
+  description: Drug-induced chronic gout, right wrist, without tophus (tophi)
+- id: t_M1A_2311
+  type: terminal
+  code: M1A.2311
+  description: Drug-induced chronic gout, right wrist, with tophus (tophi)
+- id: t_M1A_2320
+  type: terminal
+  code: M1A.2320
+  description: Drug-induced chronic gout, left wrist, without tophus (tophi)
+- id: t_M1A_2321
+  type: terminal
+  code: M1A.2321
+  description: Drug-induced chronic gout, left wrist, with tophus (tophi)
+- id: t_M1A_2390
+  type: terminal
+  code: M1A.2390
+  description: Drug-induced chronic gout, unspecified wrist, without tophus (tophi)
+- id: t_M1A_2391
+  type: terminal
+  code: M1A.2391
+  description: Drug-induced chronic gout, unspecified wrist, with tophus (tophi)
+- id: t_M1A_2410
+  type: terminal
+  code: M1A.2410
+  description: Drug-induced chronic gout, right hand, without tophus (tophi)
+- id: t_M1A_2411
+  type: terminal
+  code: M1A.2411
+  description: Drug-induced chronic gout, right hand, with tophus (tophi)
+- id: t_M1A_2420
+  type: terminal
+  code: M1A.2420
+  description: Drug-induced chronic gout, left hand, without tophus (tophi)
+- id: t_M1A_2421
+  type: terminal
+  code: M1A.2421
+  description: Drug-induced chronic gout, left hand, with tophus (tophi)
+- id: t_M1A_2490
+  type: terminal
+  code: M1A.2490
+  description: Drug-induced chronic gout, unspecified hand, without tophus (tophi)
+- id: t_M1A_2491
+  type: terminal
+  code: M1A.2491
+  description: Drug-induced chronic gout, unspecified hand, with tophus (tophi)
+- id: t_M1A_2510
+  type: terminal
+  code: M1A.2510
+  description: Drug-induced chronic gout, right hip, without tophus (tophi)
+- id: t_M1A_2511
+  type: terminal
+  code: M1A.2511
+  description: Drug-induced chronic gout, right hip, with tophus (tophi)
+- id: t_M1A_2520
+  type: terminal
+  code: M1A.2520
+  description: Drug-induced chronic gout, left hip, without tophus (tophi)
+- id: t_M1A_2521
+  type: terminal
+  code: M1A.2521
+  description: Drug-induced chronic gout, left hip, with tophus (tophi)
+- id: t_M1A_2590
+  type: terminal
+  code: M1A.2590
+  description: Drug-induced chronic gout, unspecified hip, without tophus (tophi)
+- id: t_M1A_2591
+  type: terminal
+  code: M1A.2591
+  description: Drug-induced chronic gout, unspecified hip, with tophus (tophi)
+- id: t_M1A_2610
+  type: terminal
+  code: M1A.2610
+  description: Drug-induced chronic gout, right knee, without tophus (tophi)
+- id: t_M1A_2611
+  type: terminal
+  code: M1A.2611
+  description: Drug-induced chronic gout, right knee, with tophus (tophi)
+- id: t_M1A_2620
+  type: terminal
+  code: M1A.2620
+  description: Drug-induced chronic gout, left knee, without tophus (tophi)
+- id: t_M1A_2621
+  type: terminal
+  code: M1A.2621
+  description: Drug-induced chronic gout, left knee, with tophus (tophi)
+- id: t_M1A_2690
+  type: terminal
+  code: M1A.2690
+  description: Drug-induced chronic gout, unspecified knee, without tophus (tophi)
+- id: t_M1A_2691
+  type: terminal
+  code: M1A.2691
+  description: Drug-induced chronic gout, unspecified knee, with tophus (tophi)
+- id: t_M1A_2710
+  type: terminal
+  code: M1A.2710
+  description: Drug-induced chronic gout, right ankle and foot, without tophus (tophi)
+- id: t_M1A_2711
+  type: terminal
+  code: M1A.2711
+  description: Drug-induced chronic gout, right ankle and foot, with tophus (tophi)
+- id: t_M1A_2720
+  type: terminal
+  code: M1A.2720
+  description: Drug-induced chronic gout, left ankle and foot, without tophus (tophi)
+- id: t_M1A_2721
+  type: terminal
+  code: M1A.2721
+  description: Drug-induced chronic gout, left ankle and foot, with tophus (tophi)
+- id: t_M1A_2790
+  type: terminal
+  code: M1A.2790
+  description: Drug-induced chronic gout, unspecified ankle and foot, without tophus (tophi)
+- id: t_M1A_2791
+  type: terminal
+  code: M1A.2791
+  description: Drug-induced chronic gout, unspecified ankle and foot, with tophus (tophi)
+- id: t_M1A_28X0
+  type: terminal
+  code: M1A.28X0
+  description: Drug-induced chronic gout, vertebrae, without tophus (tophi)
+- id: t_M1A_28X1
+  type: terminal
+  code: M1A.28X1
+  description: Drug-induced chronic gout, vertebrae, with tophus (tophi)
+- id: t_M1A_29X0
+  type: terminal
+  code: M1A.29X0
+  description: Drug-induced chronic gout, multiple sites, without tophus (tophi)
+- id: t_M1A_29X1
+  type: terminal
+  code: M1A.29X1
+  description: Drug-induced chronic gout, multiple sites, with tophus (tophi)
+- id: t_M1A_30X0
+  type: terminal
+  code: M1A.30X0
+  description: Chronic gout due to renal impairment, unspecified site, without tophus (tophi)
+- id: t_M1A_30X1
+  type: terminal
+  code: M1A.30X1
+  description: Chronic gout due to renal impairment, unspecified site, with tophus (tophi)
+- id: t_M1A_3110
+  type: terminal
+  code: M1A.3110
+  description: Chronic gout due to renal impairment, right shoulder, without tophus (tophi)
+- id: t_M1A_3111
+  type: terminal
+  code: M1A.3111
+  description: Chronic gout due to renal impairment, right shoulder, with tophus (tophi)
+- id: t_M1A_3120
+  type: terminal
+  code: M1A.3120
+  description: Chronic gout due to renal impairment, left shoulder, without tophus (tophi)
+- id: t_M1A_3121
+  type: terminal
+  code: M1A.3121
+  description: Chronic gout due to renal impairment, left shoulder, with tophus (tophi)
+- id: t_M1A_3190
+  type: terminal
+  code: M1A.3190
+  description: Chronic gout due to renal impairment, unspecified shoulder, without tophus (tophi)
+- id: t_M1A_3191
+  type: terminal
+  code: M1A.3191
+  description: Chronic gout due to renal impairment, unspecified shoulder, with tophus (tophi)
+- id: t_M1A_3210
+  type: terminal
+  code: M1A.3210
+  description: Chronic gout due to renal impairment, right elbow, without tophus (tophi)
+- id: t_M1A_3211
+  type: terminal
+  code: M1A.3211
+  description: Chronic gout due to renal impairment, right elbow, with tophus (tophi)
+- id: t_M1A_3220
+  type: terminal
+  code: M1A.3220
+  description: Chronic gout due to renal impairment, left elbow, without tophus (tophi)
+- id: t_M1A_3221
+  type: terminal
+  code: M1A.3221
+  description: Chronic gout due to renal impairment, left elbow, with tophus (tophi)
+- id: t_M1A_3290
+  type: terminal
+  code: M1A.3290
+  description: Chronic gout due to renal impairment, unspecified elbow, without tophus (tophi)
+- id: t_M1A_3291
+  type: terminal
+  code: M1A.3291
+  description: Chronic gout due to renal impairment, unspecified elbow, with tophus (tophi)
+- id: t_M1A_3310
+  type: terminal
+  code: M1A.3310
+  description: Chronic gout due to renal impairment, right wrist, without tophus (tophi)
+- id: t_M1A_3311
+  type: terminal
+  code: M1A.3311
+  description: Chronic gout due to renal impairment, right wrist, with tophus (tophi)
+- id: t_M1A_3320
+  type: terminal
+  code: M1A.3320
+  description: Chronic gout due to renal impairment, left wrist, without tophus (tophi)
+- id: t_M1A_3321
+  type: terminal
+  code: M1A.3321
+  description: Chronic gout due to renal impairment, left wrist, with tophus (tophi)
+- id: t_M1A_3390
+  type: terminal
+  code: M1A.3390
+  description: Chronic gout due to renal impairment, unspecified wrist, without tophus (tophi)
+- id: t_M1A_3391
+  type: terminal
+  code: M1A.3391
+  description: Chronic gout due to renal impairment, unspecified wrist, with tophus (tophi)
+- id: t_M1A_3410
+  type: terminal
+  code: M1A.3410
+  description: Chronic gout due to renal impairment, right hand, without tophus (tophi)
+- id: t_M1A_3411
+  type: terminal
+  code: M1A.3411
+  description: Chronic gout due to renal impairment, right hand, with tophus (tophi)
+- id: t_M1A_3420
+  type: terminal
+  code: M1A.3420
+  description: Chronic gout due to renal impairment, left hand, without tophus (tophi)
+- id: t_M1A_3421
+  type: terminal
+  code: M1A.3421
+  description: Chronic gout due to renal impairment, left hand, with tophus (tophi)
+- id: t_M1A_3490
+  type: terminal
+  code: M1A.3490
+  description: Chronic gout due to renal impairment, unspecified hand, without tophus (tophi)
+- id: t_M1A_3491
+  type: terminal
+  code: M1A.3491
+  description: Chronic gout due to renal impairment, unspecified hand, with tophus (tophi)
+- id: t_M1A_3510
+  type: terminal
+  code: M1A.3510
+  description: Chronic gout due to renal impairment, right hip, without tophus (tophi)
+- id: t_M1A_3511
+  type: terminal
+  code: M1A.3511
+  description: Chronic gout due to renal impairment, right hip, with tophus (tophi)
+- id: t_M1A_3520
+  type: terminal
+  code: M1A.3520
+  description: Chronic gout due to renal impairment, left hip, without tophus (tophi)
+- id: t_M1A_3521
+  type: terminal
+  code: M1A.3521
+  description: Chronic gout due to renal impairment, left hip, with tophus (tophi)
+- id: t_M1A_3590
+  type: terminal
+  code: M1A.3590
+  description: Chronic gout due to renal impairment, unspecified hip, without tophus (tophi)
+- id: t_M1A_3591
+  type: terminal
+  code: M1A.3591
+  description: Chronic gout due to renal impairment, unspecified hip, with tophus (tophi)
+- id: t_M1A_3610
+  type: terminal
+  code: M1A.3610
+  description: Chronic gout due to renal impairment, right knee, without tophus (tophi)
+- id: t_M1A_3611
+  type: terminal
+  code: M1A.3611
+  description: Chronic gout due to renal impairment, right knee, with tophus (tophi)
+- id: t_M1A_3620
+  type: terminal
+  code: M1A.3620
+  description: Chronic gout due to renal impairment, left knee, without tophus (tophi)
+- id: t_M1A_3621
+  type: terminal
+  code: M1A.3621
+  description: Chronic gout due to renal impairment, left knee, with tophus (tophi)
+- id: t_M1A_3690
+  type: terminal
+  code: M1A.3690
+  description: Chronic gout due to renal impairment, unspecified knee, without tophus (tophi)
+- id: t_M1A_3691
+  type: terminal
+  code: M1A.3691
+  description: Chronic gout due to renal impairment, unspecified knee, with tophus (tophi)
+- id: t_M1A_3710
+  type: terminal
+  code: M1A.3710
+  description: Chronic gout due to renal impairment, right ankle and foot, without tophus (tophi)
+- id: t_M1A_3711
+  type: terminal
+  code: M1A.3711
+  description: Chronic gout due to renal impairment, right ankle and foot, with tophus (tophi)
+- id: t_M1A_3720
+  type: terminal
+  code: M1A.3720
+  description: Chronic gout due to renal impairment, left ankle and foot, without tophus (tophi)
+- id: t_M1A_3721
+  type: terminal
+  code: M1A.3721
+  description: Chronic gout due to renal impairment, left ankle and foot, with tophus (tophi)
+- id: t_M1A_3790
+  type: terminal
+  code: M1A.3790
+  description: Chronic gout due to renal impairment, unspecified ankle and foot, without tophus (tophi)
+- id: t_M1A_3791
+  type: terminal
+  code: M1A.3791
+  description: Chronic gout due to renal impairment, unspecified ankle and foot, with tophus (tophi)
+- id: t_M1A_38X0
+  type: terminal
+  code: M1A.38X0
+  description: Chronic gout due to renal impairment, vertebrae, without tophus (tophi)
+- id: t_M1A_38X1
+  type: terminal
+  code: M1A.38X1
+  description: Chronic gout due to renal impairment, vertebrae, with tophus (tophi)
+- id: t_M1A_39X0
+  type: terminal
+  code: M1A.39X0
+  description: Chronic gout due to renal impairment, multiple sites, without tophus (tophi)
+- id: t_M1A_39X1
+  type: terminal
+  code: M1A.39X1
+  description: Chronic gout due to renal impairment, multiple sites, with tophus (tophi)
+- id: t_M1A_40X0
+  type: terminal
+  code: M1A.40X0
+  description: Other secondary chronic gout, unspecified site, without tophus (tophi)
+- id: t_M1A_40X1
+  type: terminal
+  code: M1A.40X1
+  description: Other secondary chronic gout, unspecified site, with tophus (tophi)
+- id: t_M1A_4110
+  type: terminal
+  code: M1A.4110
+  description: Other secondary chronic gout, right shoulder, without tophus (tophi)
+- id: t_M1A_4111
+  type: terminal
+  code: M1A.4111
+  description: Other secondary chronic gout, right shoulder, with tophus (tophi)
+- id: t_M1A_4120
+  type: terminal
+  code: M1A.4120
+  description: Other secondary chronic gout, left shoulder, without tophus (tophi)
+- id: t_M1A_4121
+  type: terminal
+  code: M1A.4121
+  description: Other secondary chronic gout, left shoulder, with tophus (tophi)
+- id: t_M1A_4190
+  type: terminal
+  code: M1A.4190
+  description: Other secondary chronic gout, unspecified shoulder, without tophus (tophi)
+- id: t_M1A_4191
+  type: terminal
+  code: M1A.4191
+  description: Other secondary chronic gout, unspecified shoulder, with tophus (tophi)
+- id: t_M1A_4210
+  type: terminal
+  code: M1A.4210
+  description: Other secondary chronic gout, right elbow, without tophus (tophi)
+- id: t_M1A_4211
+  type: terminal
+  code: M1A.4211
+  description: Other secondary chronic gout, right elbow, with tophus (tophi)
+- id: t_M1A_4220
+  type: terminal
+  code: M1A.4220
+  description: Other secondary chronic gout, left elbow, without tophus (tophi)
+- id: t_M1A_4221
+  type: terminal
+  code: M1A.4221
+  description: Other secondary chronic gout, left elbow, with tophus (tophi)
+- id: t_M1A_4290
+  type: terminal
+  code: M1A.4290
+  description: Other secondary chronic gout, unspecified elbow, without tophus (tophi)
+- id: t_M1A_4291
+  type: terminal
+  code: M1A.4291
+  description: Other secondary chronic gout, unspecified elbow, with tophus (tophi)
+- id: t_M1A_4310
+  type: terminal
+  code: M1A.4310
+  description: Other secondary chronic gout, right wrist, without tophus (tophi)
+- id: t_M1A_4311
+  type: terminal
+  code: M1A.4311
+  description: Other secondary chronic gout, right wrist, with tophus (tophi)
+- id: t_M1A_4320
+  type: terminal
+  code: M1A.4320
+  description: Other secondary chronic gout, left wrist, without tophus (tophi)
+- id: t_M1A_4321
+  type: terminal
+  code: M1A.4321
+  description: Other secondary chronic gout, left wrist, with tophus (tophi)
+- id: t_M1A_4390
+  type: terminal
+  code: M1A.4390
+  description: Other secondary chronic gout, unspecified wrist, without tophus (tophi)
+- id: t_M1A_4391
+  type: terminal
+  code: M1A.4391
+  description: Other secondary chronic gout, unspecified wrist, with tophus (tophi)
+- id: t_M1A_4410
+  type: terminal
+  code: M1A.4410
+  description: Other secondary chronic gout, right hand, without tophus (tophi)
+- id: t_M1A_4411
+  type: terminal
+  code: M1A.4411
+  description: Other secondary chronic gout, right hand, with tophus (tophi)
+- id: t_M1A_4420
+  type: terminal
+  code: M1A.4420
+  description: Other secondary chronic gout, left hand, without tophus (tophi)
+- id: t_M1A_4421
+  type: terminal
+  code: M1A.4421
+  description: Other secondary chronic gout, left hand, with tophus (tophi)
+- id: t_M1A_4490
+  type: terminal
+  code: M1A.4490
+  description: Other secondary chronic gout, unspecified hand, without tophus (tophi)
+- id: t_M1A_4491
+  type: terminal
+  code: M1A.4491
+  description: Other secondary chronic gout, unspecified hand, with tophus (tophi)
+- id: t_M1A_4510
+  type: terminal
+  code: M1A.4510
+  description: Other secondary chronic gout, right hip, without tophus (tophi)
+- id: t_M1A_4511
+  type: terminal
+  code: M1A.4511
+  description: Other secondary chronic gout, right hip, with tophus (tophi)
+- id: t_M1A_4520
+  type: terminal
+  code: M1A.4520
+  description: Other secondary chronic gout, left hip, without tophus (tophi)
+- id: t_M1A_4521
+  type: terminal
+  code: M1A.4521
+  description: Other secondary chronic gout, left hip, with tophus (tophi)
+- id: t_M1A_4590
+  type: terminal
+  code: M1A.4590
+  description: Other secondary chronic gout, unspecified hip, without tophus (tophi)
+- id: t_M1A_4591
+  type: terminal
+  code: M1A.4591
+  description: Other secondary chronic gout, unspecified hip, with tophus (tophi)
+- id: t_M1A_4610
+  type: terminal
+  code: M1A.4610
+  description: Other secondary chronic gout, right knee, without tophus (tophi)
+- id: t_M1A_4611
+  type: terminal
+  code: M1A.4611
+  description: Other secondary chronic gout, right knee, with tophus (tophi)
+- id: t_M1A_4620
+  type: terminal
+  code: M1A.4620
+  description: Other secondary chronic gout, left knee, without tophus (tophi)
+- id: t_M1A_4621
+  type: terminal
+  code: M1A.4621
+  description: Other secondary chronic gout, left knee, with tophus (tophi)
+- id: t_M1A_4690
+  type: terminal
+  code: M1A.4690
+  description: Other secondary chronic gout, unspecified knee, without tophus (tophi)
+- id: t_M1A_4691
+  type: terminal
+  code: M1A.4691
+  description: Other secondary chronic gout, unspecified knee, with tophus (tophi)
+- id: t_M1A_4710
+  type: terminal
+  code: M1A.4710
+  description: Other secondary chronic gout, right ankle and foot, without tophus (tophi)
+- id: t_M1A_4711
+  type: terminal
+  code: M1A.4711
+  description: Other secondary chronic gout, right ankle and foot, with tophus (tophi)
+- id: t_M1A_4720
+  type: terminal
+  code: M1A.4720
+  description: Other secondary chronic gout, left ankle and foot, without tophus (tophi)
+- id: t_M1A_4721
+  type: terminal
+  code: M1A.4721
+  description: Other secondary chronic gout, left ankle and foot, with tophus (tophi)
+- id: t_M1A_4790
+  type: terminal
+  code: M1A.4790
+  description: Other secondary chronic gout, unspecified ankle and foot, without tophus (tophi)
+- id: t_M1A_4791
+  type: terminal
+  code: M1A.4791
+  description: Other secondary chronic gout, unspecified ankle and foot, with tophus (tophi)
+- id: t_M1A_48X0
+  type: terminal
+  code: M1A.48X0
+  description: Other secondary chronic gout, vertebrae, without tophus (tophi)
+- id: t_M1A_48X1
+  type: terminal
+  code: M1A.48X1
+  description: Other secondary chronic gout, vertebrae, with tophus (tophi)
+- id: t_M1A_49X0
+  type: terminal
+  code: M1A.49X0
+  description: Other secondary chronic gout, multiple sites, without tophus (tophi)
+- id: t_M1A_49X1
+  type: terminal
+  code: M1A.49X1
+  description: Other secondary chronic gout, multiple sites, with tophus (tophi)
+- id: t_M1A_9XX0
+  type: terminal
+  code: M1A.9XX0
+  description: Chronic gout, unspecified, without tophus (tophi)
+- id: t_M1A_9XX1
+  type: terminal
+  code: M1A.9XX1
+  description: Chronic gout, unspecified, with tophus (tophi)

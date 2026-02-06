@@ -1,0 +1,176 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G93
+  title: Other disorders of brain
+  description: Guided coding for other disorders of brain
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G93
+nodes:
+- id: q_G93
+  type: question
+  question: 'Select the specific type of other disorders of brain:'
+  answers:
+  - text: Cerebral cysts
+    code: cerebral_cysts
+    next: t_G93_0
+  - text: Anoxic brain damage, not elsewhere classified
+    code: anoxic_brain_damage_not_elsewh
+    next: t_G93_1
+  - text: Benign intracranial hypertension
+    code: benign_intracranial_hypertensi
+    next: t_G93_2
+  - text: Postviral and related fatigue syndromes
+    code: postviral_and_related_fatigue_
+    next: q_G93_3
+  - text: and unspecified encephalopathy
+    code: and_unspecified_encephalopathy
+    next: q_G93_4
+  - text: Compression of brain
+    code: compression_of_brain
+    next: t_G93_5
+  - text: Cerebral edema
+    code: cerebral_edema
+    next: t_G93_6
+  - text: Reye's syndrome
+    code: reye_s_syndrome
+    next: t_G93_7
+  - text: specified disorders of brain
+    code: specified_disorders_of_brain
+    next: q_G93_8
+  - text: Disorder of brain, unspecified
+    code: disorder_of_brain_unspecified
+    next: t_G93_9
+- id: q_G93_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: fatigue syndrome
+    code: fatigue_syndrome
+    next: t_G93_31
+  - text: Myalgic encephalomyelitis/chronic fatigue syndrome
+    code: myalgic_encephalomyelitis_chro
+    next: t_G93_32
+  - text: Other post infection and related fatigue syndromes
+    code: other_post_infection_and_relat
+    next: t_G93_39
+- id: q_G93_4
+  type: question
+  question: 'Select the specific type of other and unspecified encephalopathy:'
+  answers:
+  - text: Encephalopathy, unspecified
+    code: encephalopathy_unspecified
+    next: t_G93_40
+  - text: Metabolic encephalopathy
+    code: metabolic_encephalopathy
+    next: t_G93_41
+  - text: Megalencephalic leukoencephalopathy with subcortical cysts
+    code: megalencephalic_leukoencephalo
+    next: t_G93_42
+  - text: Leukoencephalopathy with calcifications and cysts
+    code: leukoencephalopathy_with_calci
+    next: t_G93_43
+  - text: Adult-onset leukodystrophy with axonal spheroids
+    code: adult_onset_leukodystrophy_wit
+    next: t_G93_44
+  - text: Developmental and epileptic encephalopathy
+    code: developmental_and_epileptic_en
+    next: t_G93_45
+  - text: encephalopathy
+    code: encephalopathy
+    next: t_G93_49
+- id: q_G93_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Temporal sclerosis
+    code: temporal_sclerosis
+    next: t_G93_81
+  - text: Brain death
+    code: brain_death
+    next: t_G93_82
+  - text: Other specified disorders of brain
+    code: other_specified_disorders_of_b
+    next: t_G93_89
+- id: t_G93_0
+  type: terminal
+  code: G93.0
+  description: Cerebral cysts
+- id: t_G93_1
+  type: terminal
+  code: G93.1
+  description: Anoxic brain damage, not elsewhere classified
+- id: t_G93_2
+  type: terminal
+  code: G93.2
+  description: Benign intracranial hypertension
+- id: t_G93_31
+  type: terminal
+  code: G93.31
+  description: Postviral fatigue syndrome
+- id: t_G93_32
+  type: terminal
+  code: G93.32
+  description: Myalgic encephalomyelitis/chronic fatigue syndrome
+- id: t_G93_39
+  type: terminal
+  code: G93.39
+  description: Other post infection and related fatigue syndromes
+- id: t_G93_40
+  type: terminal
+  code: G93.40
+  description: Encephalopathy, unspecified
+- id: t_G93_41
+  type: terminal
+  code: G93.41
+  description: Metabolic encephalopathy
+- id: t_G93_42
+  type: terminal
+  code: G93.42
+  description: Megalencephalic leukoencephalopathy with subcortical cysts
+- id: t_G93_43
+  type: terminal
+  code: G93.43
+  description: Leukoencephalopathy with calcifications and cysts
+- id: t_G93_44
+  type: terminal
+  code: G93.44
+  description: Adult-onset leukodystrophy with axonal spheroids
+- id: t_G93_45
+  type: terminal
+  code: G93.45
+  description: Developmental and epileptic encephalopathy
+- id: t_G93_49
+  type: terminal
+  code: G93.49
+  description: Other encephalopathy
+- id: t_G93_5
+  type: terminal
+  code: G93.5
+  description: Compression of brain
+- id: t_G93_6
+  type: terminal
+  code: G93.6
+  description: Cerebral edema
+- id: t_G93_7
+  type: terminal
+  code: G93.7
+  description: Reye's syndrome
+- id: t_G93_81
+  type: terminal
+  code: G93.81
+  description: Temporal sclerosis
+- id: t_G93_82
+  type: terminal
+  code: G93.82
+  description: Brain death
+- id: t_G93_89
+  type: terminal
+  code: G93.89
+  description: Other specified disorders of brain
+- id: t_G93_9
+  type: terminal
+  code: G93.9
+  description: Disorder of brain, unspecified

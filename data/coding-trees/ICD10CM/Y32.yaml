@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y32
+  title: Crashing of motor vehicle, undetermined intent
+  description: Guided coding for crashing of motor vehicle, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y32
+nodes:
+- id: q_Y32
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y32_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y32_XXXD
+  - text: sequela
+    code: sequela
+    next: t_Y32_XXXS
+- id: t_Y32_XXXA
+  type: terminal
+  code: Y32.XXXA
+  description: Crashing of motor vehicle, undetermined intent, initial encounter
+- id: t_Y32_XXXD
+  type: terminal
+  code: Y32.XXXD
+  description: Crashing of motor vehicle, undetermined intent, subsequent encounter
+- id: t_Y32_XXXS
+  type: terminal
+  code: Y32.XXXS
+  description: Crashing of motor vehicle, undetermined intent, sequela

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R49
+  title: Voice and resonance disorders
+  description: Guided coding for voice and resonance disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R49
+nodes:
+- id: q_R49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dysphonia
+    code: dysphonia
+    next: t_R49_0
+  - text: Aphonia
+    code: aphonia
+    next: t_R49_1
+  - text: Hypernasality and hyponasality
+    code: hypernasality_and_hyponasality
+    next: q_R49_2
+  - text: Other voice and resonance disorders
+    code: other_voice_and_resonance_diso
+    next: t_R49_8
+  - text: Unspecified voice and resonance disorder
+    code: unspecified_voice_and_resonanc
+    next: t_R49_9
+- id: q_R49_2
+  type: question
+  question: 'Select the specific type of hypernasality and hyponasality:'
+  answers:
+  - text: Hypernasality
+    code: hypernasality
+    next: t_R49_21
+  - text: Hyponasality
+    code: hyponasality
+    next: t_R49_22
+- id: t_R49_0
+  type: terminal
+  code: R49.0
+  description: Dysphonia
+- id: t_R49_1
+  type: terminal
+  code: R49.1
+  description: Aphonia
+- id: t_R49_21
+  type: terminal
+  code: R49.21
+  description: Hypernasality
+- id: t_R49_22
+  type: terminal
+  code: R49.22
+  description: Hyponasality
+- id: t_R49_8
+  type: terminal
+  code: R49.8
+  description: Other voice and resonance disorders
+- id: t_R49_9
+  type: terminal
+  code: R49.9
+  description: Unspecified voice and resonance disorder

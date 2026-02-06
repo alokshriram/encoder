@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V99
+  title: Unspecified transport accident
+  description: Guided coding for unspecified transport accident
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V99
+nodes:
+- id: q_V99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V99_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V99_XXXD
+  - text: sequela
+    code: sequela
+    next: t_V99_XXXS
+- id: t_V99_XXXA
+  type: terminal
+  code: V99.XXXA
+  description: Unspecified transport accident, initial encounter
+- id: t_V99_XXXD
+  type: terminal
+  code: V99.XXXD
+  description: Unspecified transport accident, subsequent encounter
+- id: t_V99_XXXS
+  type: terminal
+  code: V99.XXXS
+  description: Unspecified transport accident, sequela

@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L25
+  title: Unspecified contact dermatitis
+  description: Guided coding for unspecified contact dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L25
+nodes:
+- id: q_L25
+  type: question
+  question: 'Select the specific type of unspecified contact dermatitis:'
+  answers:
+  - text: due to cosmetics
+    code: due_to_cosmetics
+    next: t_L25_0
+  - text: due to drugs in contact with skin
+    code: due_to_drugs_in_contact_with_s
+    next: t_L25_1
+  - text: due to dyes
+    code: due_to_dyes
+    next: t_L25_2
+  - text: due to other chemical products
+    code: due_to_other_chemical_products
+    next: t_L25_3
+  - text: due to food in contact with skin
+    code: due_to_food_in_contact_with_sk
+    next: t_L25_4
+  - text: due to plants, except food
+    code: due_to_plants_except_food
+    next: t_L25_5
+  - text: due to other agents
+    code: due_to_other_agents
+    next: t_L25_8
+  - text: unspecified cause
+    code: unspecified_cause
+    next: t_L25_9
+- id: t_L25_0
+  type: terminal
+  code: L25.0
+  description: Unspecified contact dermatitis due to cosmetics
+- id: t_L25_1
+  type: terminal
+  code: L25.1
+  description: Unspecified contact dermatitis due to drugs in contact with skin
+- id: t_L25_2
+  type: terminal
+  code: L25.2
+  description: Unspecified contact dermatitis due to dyes
+- id: t_L25_3
+  type: terminal
+  code: L25.3
+  description: Unspecified contact dermatitis due to other chemical products
+- id: t_L25_4
+  type: terminal
+  code: L25.4
+  description: Unspecified contact dermatitis due to food in contact with skin
+- id: t_L25_5
+  type: terminal
+  code: L25.5
+  description: Unspecified contact dermatitis due to plants, except food
+- id: t_L25_8
+  type: terminal
+  code: L25.8
+  description: Unspecified contact dermatitis due to other agents
+- id: t_L25_9
+  type: terminal
+  code: L25.9
+  description: Unspecified contact dermatitis, unspecified cause

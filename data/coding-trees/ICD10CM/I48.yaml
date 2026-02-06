@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I48
+  title: Atrial fibrillation and flutter
+  description: Guided coding for atrial fibrillation and flutter
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I48
+nodes:
+- id: q_I48
+  type: question
+  question: 'Select the specific type of atrial fibrillation and flutter:'
+  answers:
+  - text: Paroxysmal atrial fibrillation
+    code: paroxysmal_atrial_fibrillation
+    next: t_I48_0
+  - text: Persistent atrial fibrillation
+    code: persistent_atrial_fibrillation
+    next: q_I48_1
+  - text: Chronic atrial fibrillation
+    code: chronic_atrial_fibrillation
+    next: q_I48_2
+  - text: Typical atrial flutter
+    code: typical_atrial_flutter
+    next: t_I48_3
+  - text: Atypical atrial flutter
+    code: atypical_atrial_flutter
+    next: t_I48_4
+  - text: Unspecified atrial fibrillation and atrial flutter
+    code: unspecified_atrial_fibrillatio
+    next: q_I48_9
+- id: q_I48_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Longstanding persistent atrial fibrillation
+    code: longstanding_persistent_atrial
+    next: t_I48_11
+  - text: Other persistent atrial fibrillation
+    code: other_persistent_atrial_fibril
+    next: t_I48_19
+- id: q_I48_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I48_20
+  - text: Permanent atrial fibrillation
+    code: permanent_atrial_fibrillation
+    next: t_I48_21
+- id: q_I48_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified atrial fibrillation
+    code: unspecified_atrial_fibrillatio
+    next: t_I48_91
+  - text: flutter
+    code: flutter
+    next: t_I48_92
+- id: t_I48_0
+  type: terminal
+  code: I48.0
+  description: Paroxysmal atrial fibrillation
+- id: t_I48_11
+  type: terminal
+  code: I48.11
+  description: Longstanding persistent atrial fibrillation
+- id: t_I48_19
+  type: terminal
+  code: I48.19
+  description: Other persistent atrial fibrillation
+- id: t_I48_20
+  type: terminal
+  code: I48.20
+  description: Chronic atrial fibrillation, unspecified
+- id: t_I48_21
+  type: terminal
+  code: I48.21
+  description: Permanent atrial fibrillation
+- id: t_I48_3
+  type: terminal
+  code: I48.3
+  description: Typical atrial flutter
+- id: t_I48_4
+  type: terminal
+  code: I48.4
+  description: Atypical atrial flutter
+- id: t_I48_91
+  type: terminal
+  code: I48.91
+  description: Unspecified atrial fibrillation
+- id: t_I48_92
+  type: terminal
+  code: I48.92
+  description: Unspecified atrial flutter

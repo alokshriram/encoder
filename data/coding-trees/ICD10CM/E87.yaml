@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E87
+  title: Other disorders of fluid, electrolyte and acid-base balance
+  description: Guided coding for other disorders of fluid, electrolyte and acid-base balance
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E87
+nodes:
+- id: q_E87
+  type: question
+  question: 'Select the specific type of other disorders of fluid, electrolyte and acid-base balance:'
+  answers:
+  - text: Hyperosmolality and hypernatremia
+    code: hyperosmolality_and_hypernatre
+    next: t_E87_0
+  - text: Hypo-osmolality and hyponatremia
+    code: hypo_osmolality_and_hyponatrem
+    next: t_E87_1
+  - text: Acidosis
+    code: acidosis
+    next: q_E87_2
+  - text: Alkalosis
+    code: alkalosis
+    next: t_E87_3
+  - text: Mixed disorder of acid-base balance
+    code: mixed_disorder_of_acid_base_ba
+    next: t_E87_4
+  - text: Hyperkalemia
+    code: hyperkalemia
+    next: t_E87_5
+  - text: Hypokalemia
+    code: hypokalemia
+    next: t_E87_6
+  - text: Fluid overload
+    code: fluid_overload
+    next: q_E87_7
+  - text: electrolyte and fluid balance, not elsewhere classified
+    code: electrolyte_and_fluid_balance_
+    next: t_E87_8
+- id: q_E87_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E87_20
+  - text: Acute metabolic acidosis
+    code: acute_metabolic_acidosis
+    next: t_E87_21
+  - text: Chronic metabolic acidosis
+    code: chronic_metabolic_acidosis
+    next: t_E87_22
+  - text: Other acidosis
+    code: other_acidosis
+    next: t_E87_29
+- id: q_E87_7
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E87_70
+  - text: Transfusion associated circulatory overload
+    code: transfusion_associated_circula
+    next: t_E87_71
+  - text: Other fluid overload
+    code: other_fluid_overload
+    next: t_E87_79
+- id: t_E87_0
+  type: terminal
+  code: E87.0
+  description: Hyperosmolality and hypernatremia
+- id: t_E87_1
+  type: terminal
+  code: E87.1
+  description: Hypo-osmolality and hyponatremia
+- id: t_E87_20
+  type: terminal
+  code: E87.20
+  description: Acidosis, unspecified
+- id: t_E87_21
+  type: terminal
+  code: E87.21
+  description: Acute metabolic acidosis
+- id: t_E87_22
+  type: terminal
+  code: E87.22
+  description: Chronic metabolic acidosis
+- id: t_E87_29
+  type: terminal
+  code: E87.29
+  description: Other acidosis
+- id: t_E87_3
+  type: terminal
+  code: E87.3
+  description: Alkalosis
+- id: t_E87_4
+  type: terminal
+  code: E87.4
+  description: Mixed disorder of acid-base balance
+- id: t_E87_5
+  type: terminal
+  code: E87.5
+  description: Hyperkalemia
+- id: t_E87_6
+  type: terminal
+  code: E87.6
+  description: Hypokalemia
+- id: t_E87_70
+  type: terminal
+  code: E87.70
+  description: Fluid overload, unspecified
+- id: t_E87_71
+  type: terminal
+  code: E87.71
+  description: Transfusion associated circulatory overload
+- id: t_E87_79
+  type: terminal
+  code: E87.79
+  description: Other fluid overload
+- id: t_E87_8
+  type: terminal
+  code: E87.8
+  description: Other disorders of electrolyte and fluid balance, not elsewhere classified

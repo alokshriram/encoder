@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O65
+  title: Obstructed labor due to maternal pelvic abnormality
+  description: Guided coding for obstructed labor due to maternal pelvic abnormality
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O65
+nodes:
+- id: q_O65
+  type: question
+  question: 'Select the specific type of obstructed labor due to maternal pelvic abnormality:'
+  answers:
+  - text: deformed pelvis
+    code: deformed_pelvis
+    next: t_O65_0
+  - text: generally contracted pelvis
+    code: generally_contracted_pelvis
+    next: t_O65_1
+  - text: pelvic inlet contraction
+    code: pelvic_inlet_contraction
+    next: t_O65_2
+  - text: pelvic outlet and mid-cavity contraction
+    code: pelvic_outlet_and_mid_cavity_c
+    next: t_O65_3
+  - text: fetopelvic disproportion, unspecified
+    code: fetopelvic_disproportion_unspe
+    next: t_O65_4
+  - text: abnormality of maternal pelvic organs
+    code: abnormality_of_maternal_pelvic
+    next: t_O65_5
+  - text: other maternal pelvic abnormalities
+    code: other_maternal_pelvic_abnormal
+    next: t_O65_8
+  - text: unspecified
+    code: unspecified
+    next: t_O65_9
+- id: t_O65_0
+  type: terminal
+  code: O65.0
+  description: Obstructed labor due to deformed pelvis
+- id: t_O65_1
+  type: terminal
+  code: O65.1
+  description: Obstructed labor due to generally contracted pelvis
+- id: t_O65_2
+  type: terminal
+  code: O65.2
+  description: Obstructed labor due to pelvic inlet contraction
+- id: t_O65_3
+  type: terminal
+  code: O65.3
+  description: Obstructed labor due to pelvic outlet and mid-cavity contraction
+- id: t_O65_4
+  type: terminal
+  code: O65.4
+  description: Obstructed labor due to fetopelvic disproportion, unspecified
+- id: t_O65_5
+  type: terminal
+  code: O65.5
+  description: Obstructed labor due to abnormality of maternal pelvic organs
+- id: t_O65_8
+  type: terminal
+  code: O65.8
+  description: Obstructed labor due to other maternal pelvic abnormalities
+- id: t_O65_9
+  type: terminal
+  code: O65.9
+  description: Obstructed labor due to maternal pelvic abnormality, unspecified

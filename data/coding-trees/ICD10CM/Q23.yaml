@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q23
+  title: Congenital malformations of aortic and mitral valves
+  description: Guided coding for congenital malformations of aortic and mitral valves
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q23
+nodes:
+- id: q_Q23
+  type: question
+  question: 'Select the specific type of congenital malformations of aortic and mitral valves:'
+  answers:
+  - text: stenosis of aortic valve
+    code: stenosis_of_aortic_valve
+    next: t_Q23_0
+  - text: insufficiency of aortic valve
+    code: insufficiency_of_aortic_valve
+    next: t_Q23_1
+  - text: mitral stenosis
+    code: mitral_stenosis
+    next: t_Q23_2
+  - text: mitral insufficiency
+    code: mitral_insufficiency
+    next: t_Q23_3
+  - text: Hypoplastic left heart syndrome
+    code: hypoplastic_left_heart_syndrom
+    next: t_Q23_4
+  - text: Other congenital malformations of aortic and mitral valves
+    code: other_congenital_malformations
+    next: q_Q23_8
+  - text: malformation of aortic and mitral valves, unspecified
+    code: malformation_of_aortic_and_mit
+    next: t_Q23_9
+- id: q_Q23_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Bicuspid aortic valve
+    code: bicuspid_aortic_valve
+    next: t_Q23_81
+  - text: Congenital mitral valve cleft leaflet
+    code: congenital_mitral_valve_cleft_
+    next: t_Q23_82
+  - text: Other congenital malformations of aortic and mitral valves
+    code: other_congenital_malformations
+    next: t_Q23_88
+- id: t_Q23_0
+  type: terminal
+  code: Q23.0
+  description: Congenital stenosis of aortic valve
+- id: t_Q23_1
+  type: terminal
+  code: Q23.1
+  description: Congenital insufficiency of aortic valve
+- id: t_Q23_2
+  type: terminal
+  code: Q23.2
+  description: Congenital mitral stenosis
+- id: t_Q23_3
+  type: terminal
+  code: Q23.3
+  description: Congenital mitral insufficiency
+- id: t_Q23_4
+  type: terminal
+  code: Q23.4
+  description: Hypoplastic left heart syndrome
+- id: t_Q23_81
+  type: terminal
+  code: Q23.81
+  description: Bicuspid aortic valve
+- id: t_Q23_82
+  type: terminal
+  code: Q23.82
+  description: Congenital mitral valve cleft leaflet
+- id: t_Q23_88
+  type: terminal
+  code: Q23.88
+  description: Other congenital malformations of aortic and mitral valves
+- id: t_Q23_9
+  type: terminal
+  code: Q23.9
+  description: Congenital malformation of aortic and mitral valves, unspecified

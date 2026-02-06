@@ -1,0 +1,134 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F43
+  title: Reaction to severe stress, and adjustment disorders
+  description: Guided coding for reaction to severe stress, and adjustment disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F43
+nodes:
+- id: q_F43
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Acute stress reaction
+    code: acute_stress_reaction
+    next: t_F43_0
+  - text: Post-traumatic stress disorder (PTSD)
+    code: post_traumatic_stress_disorder
+    next: q_F43_1
+  - text: Adjustment disorders
+    code: adjustment_disorders
+    next: q_F43_2
+  - text: Other reactions to severe stress
+    code: other_reactions_to_severe_stre
+    next: q_F43_8
+  - text: unspecified
+    code: unspecified
+    next: t_F43_9
+- id: q_F43_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F43_10
+  - text: disorder, acute
+    code: disorder_acute
+    next: t_F43_11
+  - text: disorder, chronic
+    code: disorder_chronic
+    next: t_F43_12
+- id: q_F43_2
+  type: question
+  question: 'Select the specific type of adjustment disorders:'
+  answers:
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F43_20
+  - text: disorder with depressed mood
+    code: disorder_with_depressed_mood
+    next: t_F43_21
+  - text: disorder with anxiety
+    code: disorder_with_anxiety
+    next: t_F43_22
+  - text: disorder with mixed anxiety and depressed mood
+    code: disorder_with_mixed_anxiety_an
+    next: t_F43_23
+  - text: disorder with disturbance of conduct
+    code: disorder_with_disturbance_of_c
+    next: t_F43_24
+  - text: disorder with mixed disturbance of emotions and conduct
+    code: disorder_with_mixed_disturbanc
+    next: t_F43_25
+  - text: disorder with other symptoms
+    code: disorder_with_other_symptoms
+    next: t_F43_29
+- id: q_F43_8
+  type: question
+  question: What is the severity?
+  answers:
+  - text: Prolonged grief disorder
+    code: prolonged_grief_disorder
+    next: t_F43_81
+  - text: Other reactions to severe stress
+    code: other_reactions_to_severe_stre
+    next: t_F43_89
+- id: t_F43_0
+  type: terminal
+  code: F43.0
+  description: Acute stress reaction
+- id: t_F43_10
+  type: terminal
+  code: F43.10
+  description: Post-traumatic stress disorder, unspecified
+- id: t_F43_11
+  type: terminal
+  code: F43.11
+  description: Post-traumatic stress disorder, acute
+- id: t_F43_12
+  type: terminal
+  code: F43.12
+  description: Post-traumatic stress disorder, chronic
+- id: t_F43_20
+  type: terminal
+  code: F43.20
+  description: Adjustment disorder, unspecified
+- id: t_F43_21
+  type: terminal
+  code: F43.21
+  description: Adjustment disorder with depressed mood
+- id: t_F43_22
+  type: terminal
+  code: F43.22
+  description: Adjustment disorder with anxiety
+- id: t_F43_23
+  type: terminal
+  code: F43.23
+  description: Adjustment disorder with mixed anxiety and depressed mood
+- id: t_F43_24
+  type: terminal
+  code: F43.24
+  description: Adjustment disorder with disturbance of conduct
+- id: t_F43_25
+  type: terminal
+  code: F43.25
+  description: Adjustment disorder with mixed disturbance of emotions and conduct
+- id: t_F43_29
+  type: terminal
+  code: F43.29
+  description: Adjustment disorder with other symptoms
+- id: t_F43_81
+  type: terminal
+  code: F43.81
+  description: Prolonged grief disorder
+- id: t_F43_89
+  type: terminal
+  code: F43.89
+  description: Other reactions to severe stress
+- id: t_F43_9
+  type: terminal
+  code: F43.9
+  description: Reaction to severe stress, unspecified

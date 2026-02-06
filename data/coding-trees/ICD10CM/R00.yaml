@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R00
+  title: Abnormalities of heart beat
+  description: Guided coding for abnormalities of heart beat
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R00
+nodes:
+- id: q_R00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Tachycardia, unspecified
+    code: tachycardia_unspecified
+    next: t_R00_0
+  - text: Bradycardia, unspecified
+    code: bradycardia_unspecified
+    next: t_R00_1
+  - text: Palpitations
+    code: palpitations
+    next: t_R00_2
+  - text: Other abnormalities of heart beat
+    code: other_abnormalities_of_heart_b
+    next: t_R00_8
+  - text: Unspecified abnormalities of heart beat
+    code: unspecified_abnormalities_of_h
+    next: t_R00_9
+- id: t_R00_0
+  type: terminal
+  code: R00.0
+  description: Tachycardia, unspecified
+- id: t_R00_1
+  type: terminal
+  code: R00.1
+  description: Bradycardia, unspecified
+- id: t_R00_2
+  type: terminal
+  code: R00.2
+  description: Palpitations
+- id: t_R00_8
+  type: terminal
+  code: R00.8
+  description: Other abnormalities of heart beat
+- id: t_R00_9
+  type: terminal
+  code: R00.9
+  description: Unspecified abnormalities of heart beat

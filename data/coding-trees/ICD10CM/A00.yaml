@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A00
+  title: Cholera
+  description: Guided coding for cholera
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A00
+nodes:
+- id: q_A00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to Vibrio cholerae 01, biovar cholerae
+    code: due_to_vibrio_cholerae_01_biov
+    next: t_A00_0
+  - text: due to Vibrio cholerae 01, biovar eltor
+    code: due_to_vibrio_cholerae_01_biov_2
+    next: t_A00_1
+  - text: unspecified
+    code: unspecified
+    next: t_A00_9
+- id: t_A00_0
+  type: terminal
+  code: A00.0
+  description: Cholera due to Vibrio cholerae 01, biovar cholerae
+- id: t_A00_1
+  type: terminal
+  code: A00.1
+  description: Cholera due to Vibrio cholerae 01, biovar eltor
+- id: t_A00_9
+  type: terminal
+  code: A00.9
+  description: Cholera, unspecified

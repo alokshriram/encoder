@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G37
+  title: Other demyelinating diseases of central nervous system
+  description: Guided coding for other demyelinating diseases of central nervous system
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G37
+nodes:
+- id: q_G37
+  type: question
+  question: 'Select the specific type of other demyelinating diseases of central nervous system:'
+  answers:
+  - text: Diffuse sclerosis of central nervous system
+    code: diffuse_sclerosis_of_central_n
+    next: t_G37_0
+  - text: Central demyelination of corpus callosum
+    code: central_demyelination_of_corpu
+    next: t_G37_1
+  - text: Central pontine myelinolysis
+    code: central_pontine_myelinolysis
+    next: t_G37_2
+  - text: Acute transverse myelitis in demyelinating disease of central nervous system
+    code: acute_transverse_myelitis_in_d
+    next: t_G37_3
+  - text: Subacute necrotizing myelitis of central nervous system
+    code: subacute_necrotizing_myelitis_
+    next: t_G37_4
+  - text: Concentric sclerosis [Balo] of central nervous system
+    code: concentric_sclerosis_balo_of_c
+    next: t_G37_5
+  - text: specified demyelinating diseases of central nervous system
+    code: specified_demyelinating_diseas
+    next: q_G37_8
+  - text: Demyelinating disease of central nervous system, unspecified
+    code: demyelinating_disease_of_centr
+    next: t_G37_9
+- id: q_G37_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Myelin oligodendrocyte glycoprotein antibody disease
+    code: myelin_oligodendrocyte_glycopr
+    next: t_G37_81
+  - text: Other specified demyelinating diseases of central nervous system
+    code: other_specified_demyelinating_
+    next: t_G37_89
+- id: t_G37_0
+  type: terminal
+  code: G37.0
+  description: Diffuse sclerosis of central nervous system
+- id: t_G37_1
+  type: terminal
+  code: G37.1
+  description: Central demyelination of corpus callosum
+- id: t_G37_2
+  type: terminal
+  code: G37.2
+  description: Central pontine myelinolysis
+- id: t_G37_3
+  type: terminal
+  code: G37.3
+  description: Acute transverse myelitis in demyelinating disease of central nervous system
+- id: t_G37_4
+  type: terminal
+  code: G37.4
+  description: Subacute necrotizing myelitis of central nervous system
+- id: t_G37_5
+  type: terminal
+  code: G37.5
+  description: Concentric sclerosis [Balo] of central nervous system
+- id: t_G37_81
+  type: terminal
+  code: G37.81
+  description: Myelin oligodendrocyte glycoprotein antibody disease
+- id: t_G37_89
+  type: terminal
+  code: G37.89
+  description: Other specified demyelinating diseases of central nervous system
+- id: t_G37_9
+  type: terminal
+  code: G37.9
+  description: Demyelinating disease of central nervous system, unspecified

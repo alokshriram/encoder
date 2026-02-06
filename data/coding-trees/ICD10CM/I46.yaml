@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I46
+  title: Cardiac arrest
+  description: Guided coding for cardiac arrest
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I46
+nodes:
+- id: q_I46
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: due to underlying cardiac condition
+    code: due_to_underlying_cardiac_cond
+    next: t_I46_2
+  - text: due to other underlying condition
+    code: due_to_other_underlying_condit
+    next: t_I46_8
+  - text: cause unspecified
+    code: cause_unspecified
+    next: t_I46_9
+- id: t_I46_2
+  type: terminal
+  code: I46.2
+  description: Cardiac arrest due to underlying cardiac condition
+- id: t_I46_8
+  type: terminal
+  code: I46.8
+  description: Cardiac arrest due to other underlying condition
+- id: t_I46_9
+  type: terminal
+  code: I46.9
+  description: Cardiac arrest, cause unspecified

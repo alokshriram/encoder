@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C26
+  title: Malignant neoplasm of other and ill-defined digestive organs
+  description: Guided coding for malignant neoplasm of other and ill-defined digestive organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C26
+nodes:
+- id: q_C26
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: intestinal tract, part unspecified
+    code: intestinal_tract_part_unspecif
+    next: t_C26_0
+  - text: spleen
+    code: spleen
+    next: t_C26_1
+  - text: ill-defined sites within the digestive system
+    code: ill_defined_sites_within_the_d
+    next: t_C26_9
+- id: t_C26_0
+  type: terminal
+  code: C26.0
+  description: Malignant neoplasm of intestinal tract, part unspecified
+- id: t_C26_1
+  type: terminal
+  code: C26.1
+  description: Malignant neoplasm of spleen
+- id: t_C26_9
+  type: terminal
+  code: C26.9
+  description: Malignant neoplasm of ill-defined sites within the digestive system

@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G95
+  title: Other and unspecified diseases of spinal cord
+  description: Guided coding for other and unspecified diseases of spinal cord
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G95
+nodes:
+- id: q_G95
+  type: question
+  question: 'Select the specific type of other and unspecified diseases of spinal cord:'
+  answers:
+  - text: Syringomyelia and syringobulbia
+    code: syringomyelia_and_syringobulbi
+    next: t_G95_0
+  - text: Vascular myelopathies
+    code: vascular_myelopathies
+    next: q_G95_1
+  - text: cord compression
+    code: cord_compression
+    next: q_G95_2
+  - text: specified diseases of spinal cord
+    code: specified_diseases_of_spinal_c
+    next: q_G95_8
+  - text: Disease of spinal cord, unspecified
+    code: disease_of_spinal_cord_unspeci
+    next: t_G95_9
+- id: q_G95_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute infarction of spinal cord (embolic) (nonembolic)
+    code: acute_infarction_of_spinal_cor
+    next: t_G95_11
+  - text: Other vascular myelopathies
+    code: other_vascular_myelopathies
+    next: t_G95_19
+- id: q_G95_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified cord compression
+    code: unspecified_cord_compression
+    next: t_G95_20
+  - text: cord compression
+    code: cord_compression
+    next: t_G95_29
+- id: q_G95_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Conus medullaris syndrome
+    code: conus_medullaris_syndrome
+    next: t_G95_81
+  - text: Other specified diseases of spinal cord
+    code: other_specified_diseases_of_sp
+    next: t_G95_89
+- id: t_G95_0
+  type: terminal
+  code: G95.0
+  description: Syringomyelia and syringobulbia
+- id: t_G95_11
+  type: terminal
+  code: G95.11
+  description: Acute infarction of spinal cord (embolic) (nonembolic)
+- id: t_G95_19
+  type: terminal
+  code: G95.19
+  description: Other vascular myelopathies
+- id: t_G95_20
+  type: terminal
+  code: G95.20
+  description: Unspecified cord compression
+- id: t_G95_29
+  type: terminal
+  code: G95.29
+  description: Other cord compression
+- id: t_G95_81
+  type: terminal
+  code: G95.81
+  description: Conus medullaris syndrome
+- id: t_G95_89
+  type: terminal
+  code: G95.89
+  description: Other specified diseases of spinal cord
+- id: t_G95_9
+  type: terminal
+  code: G95.9
+  description: Disease of spinal cord, unspecified

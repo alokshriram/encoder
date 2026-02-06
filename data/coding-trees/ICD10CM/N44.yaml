@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N44
+  title: Noninflammatory disorders of testis
+  description: Guided coding for noninflammatory disorders of testis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N44
+nodes:
+- id: q_N44
+  type: question
+  question: 'Select the specific type of noninflammatory disorders of testis:'
+  answers:
+  - text: Torsion of testis
+    code: torsion_of_testis
+    next: q_N44_0
+  - text: Cyst of tunica albuginea testis
+    code: cyst_of_tunica_albuginea_testi
+    next: t_N44_1
+  - text: Benign cyst of testis
+    code: benign_cyst_of_testis
+    next: t_N44_2
+  - text: Other noninflammatory disorders of the testis
+    code: other_noninflammatory_disorder
+    next: t_N44_8
+- id: q_N44_0
+  type: question
+  question: 'Select the specific type of torsion of testis:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N44_00
+  - text: Extravaginal torsion of spermatic cord
+    code: extravaginal_torsion_of_sperma
+    next: t_N44_01
+  - text: Intravaginal torsion of spermatic cord
+    code: intravaginal_torsion_of_sperma
+    next: t_N44_02
+  - text: appendix testis
+    code: appendix_testis
+    next: t_N44_03
+  - text: appendix epididymis
+    code: appendix_epididymis
+    next: t_N44_04
+- id: t_N44_00
+  type: terminal
+  code: N44.00
+  description: Torsion of testis, unspecified
+- id: t_N44_01
+  type: terminal
+  code: N44.01
+  description: Extravaginal torsion of spermatic cord
+- id: t_N44_02
+  type: terminal
+  code: N44.02
+  description: Intravaginal torsion of spermatic cord
+- id: t_N44_03
+  type: terminal
+  code: N44.03
+  description: Torsion of appendix testis
+- id: t_N44_04
+  type: terminal
+  code: N44.04
+  description: Torsion of appendix epididymis
+- id: t_N44_1
+  type: terminal
+  code: N44.1
+  description: Cyst of tunica albuginea testis
+- id: t_N44_2
+  type: terminal
+  code: N44.2
+  description: Benign cyst of testis
+- id: t_N44_8
+  type: terminal
+  code: N44.8
+  description: Other noninflammatory disorders of the testis

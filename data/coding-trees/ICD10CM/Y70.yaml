@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y70
+  title: Anesthesiology devices associated with adverse incidents
+  description: Guided coding for anesthesiology devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y70
+nodes:
+- id: q_Y70
+  type: question
+  question: 'Select the specific type of anesthesiology devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring anesthesiology devices associated with adverse incidents
+    code: diagnostic_and_monitoring_anes
+    next: t_Y70_0
+  - text: Therapeutic (nonsurgical) and rehabilitative anesthesiology devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y70_1
+  - text: Prosthetic and other implants, materials and accessory anesthesiology devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y70_2
+  - text: Surgical instruments, materials and anesthesiology devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y70_3
+  - text: Miscellaneous anesthesiology devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_anesthesiology_d
+    next: t_Y70_8
+- id: t_Y70_0
+  type: terminal
+  code: Y70.0
+  description: Diagnostic and monitoring anesthesiology devices associated with adverse incidents
+- id: t_Y70_1
+  type: terminal
+  code: Y70.1
+  description: Therapeutic (nonsurgical) and rehabilitative anesthesiology devices associated with adverse incidents
+- id: t_Y70_2
+  type: terminal
+  code: Y70.2
+  description: Prosthetic and other implants, materials and accessory anesthesiology devices associated with adverse incidents
+- id: t_Y70_3
+  type: terminal
+  code: Y70.3
+  description: Surgical instruments, materials and anesthesiology devices (including sutures) associated with adverse incidents
+- id: t_Y70_8
+  type: terminal
+  code: Y70.8
+  description: Miscellaneous anesthesiology devices associated with adverse incidents, not elsewhere classified

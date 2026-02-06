@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F53
+  title: Mental and behavioral disorders associated with the puerperium, not elsewhere classified
+  description: Guided coding for mental and behavioral disorders associated with the puerperium, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F53
+nodes:
+- id: q_F53
+  type: question
+  question: 'Select the specific type of mental and behavioral disorders associated with the puerperium, not elsewhere classified:'
+  answers:
+  - text: Postpartum depression
+    code: postpartum_depression
+    next: t_F53_0
+  - text: Puerperal psychosis
+    code: puerperal_psychosis
+    next: t_F53_1
+- id: t_F53_0
+  type: terminal
+  code: F53.0
+  description: Postpartum depression
+- id: t_F53_1
+  type: terminal
+  code: F53.1
+  description: Puerperal psychosis

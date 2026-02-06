@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G83
+  title: Other paralytic syndromes
+  description: Guided coding for other paralytic syndromes
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G83
+nodes:
+- id: q_G83
+  type: question
+  question: 'Select the specific type of other paralytic syndromes:'
+  answers:
+  - text: Diplegia of upper limbs
+    code: diplegia_of_upper_limbs
+    next: t_G83_0
+  - text: Monoplegia of lower limb
+    code: monoplegia_of_lower_limb
+    next: q_G83_1
+  - text: Monoplegia of upper limb
+    code: monoplegia_of_upper_limb
+    next: q_G83_2
+  - text: Monoplegia, unspecified
+    code: monoplegia_unspecified
+    next: q_G83_3
+  - text: Cauda equina syndrome
+    code: cauda_equina_syndrome
+    next: t_G83_4
+  - text: Locked-in state
+    code: locked_in_state
+    next: t_G83_5
+  - text: specified paralytic syndromes
+    code: specified_paralytic_syndromes
+    next: q_G83_8
+  - text: Paralytic syndrome, unspecified
+    code: paralytic_syndrome_unspecified
+    next: t_G83_9
+- id: q_G83_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G83_10
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G83_11
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G83_12
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G83_13
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G83_14
+- id: q_G83_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G83_20
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G83_21
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G83_22
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G83_23
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G83_24
+- id: q_G83_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: affecting unspecified side
+    code: affecting_unspecified_side
+    next: t_G83_30
+  - text: affecting right dominant side
+    code: affecting_right_dominant_side
+    next: t_G83_31
+  - text: affecting left dominant side
+    code: affecting_left_dominant_side
+    next: t_G83_32
+  - text: affecting right nondominant side
+    code: affecting_right_nondominant_si
+    next: t_G83_33
+  - text: affecting left nondominant side
+    code: affecting_left_nondominant_sid
+    next: t_G83_34
+- id: q_G83_8
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Brown-Sequard syndrome
+    code: brown_sequard_syndrome
+    next: t_G83_81
+  - text: Anterior cord syndrome
+    code: anterior_cord_syndrome
+    next: t_G83_82
+  - text: Posterior cord syndrome
+    code: posterior_cord_syndrome
+    next: t_G83_83
+  - text: Todd's paralysis (postepileptic)
+    code: todd_s_paralysis_postepileptic
+    next: t_G83_84
+  - text: Other specified paralytic syndromes
+    code: other_specified_paralytic_synd
+    next: t_G83_89
+- id: t_G83_0
+  type: terminal
+  code: G83.0
+  description: Diplegia of upper limbs
+- id: t_G83_10
+  type: terminal
+  code: G83.10
+  description: Monoplegia of lower limb affecting unspecified side
+- id: t_G83_11
+  type: terminal
+  code: G83.11
+  description: Monoplegia of lower limb affecting right dominant side
+- id: t_G83_12
+  type: terminal
+  code: G83.12
+  description: Monoplegia of lower limb affecting left dominant side
+- id: t_G83_13
+  type: terminal
+  code: G83.13
+  description: Monoplegia of lower limb affecting right nondominant side
+- id: t_G83_14
+  type: terminal
+  code: G83.14
+  description: Monoplegia of lower limb affecting left nondominant side
+- id: t_G83_20
+  type: terminal
+  code: G83.20
+  description: Monoplegia of upper limb affecting unspecified side
+- id: t_G83_21
+  type: terminal
+  code: G83.21
+  description: Monoplegia of upper limb affecting right dominant side
+- id: t_G83_22
+  type: terminal
+  code: G83.22
+  description: Monoplegia of upper limb affecting left dominant side
+- id: t_G83_23
+  type: terminal
+  code: G83.23
+  description: Monoplegia of upper limb affecting right nondominant side
+- id: t_G83_24
+  type: terminal
+  code: G83.24
+  description: Monoplegia of upper limb affecting left nondominant side
+- id: t_G83_30
+  type: terminal
+  code: G83.30
+  description: Monoplegia, unspecified affecting unspecified side
+- id: t_G83_31
+  type: terminal
+  code: G83.31
+  description: Monoplegia, unspecified affecting right dominant side
+- id: t_G83_32
+  type: terminal
+  code: G83.32
+  description: Monoplegia, unspecified affecting left dominant side
+- id: t_G83_33
+  type: terminal
+  code: G83.33
+  description: Monoplegia, unspecified affecting right nondominant side
+- id: t_G83_34
+  type: terminal
+  code: G83.34
+  description: Monoplegia, unspecified affecting left nondominant side
+- id: t_G83_4
+  type: terminal
+  code: G83.4
+  description: Cauda equina syndrome
+- id: t_G83_5
+  type: terminal
+  code: G83.5
+  description: Locked-in state
+- id: t_G83_81
+  type: terminal
+  code: G83.81
+  description: Brown-Sequard syndrome
+- id: t_G83_82
+  type: terminal
+  code: G83.82
+  description: Anterior cord syndrome
+- id: t_G83_83
+  type: terminal
+  code: G83.83
+  description: Posterior cord syndrome
+- id: t_G83_84
+  type: terminal
+  code: G83.84
+  description: Todd's paralysis (postepileptic)
+- id: t_G83_89
+  type: terminal
+  code: G83.89
+  description: Other specified paralytic syndromes
+- id: t_G83_9
+  type: terminal
+  code: G83.9
+  description: Paralytic syndrome, unspecified

@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y21
+  title: Drowning and submersion, undetermined intent
+  description: Guided coding for drowning and submersion, undetermined intent
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y21
+nodes:
+- id: q_Y21
+  type: question
+  question: 'Select the specific type of drowning and submersion, undetermined intent:'
+  answers:
+  - text: submersion while in bathtub, undetermined intent
+    code: submersion_while_in_bathtub_un
+    next: q_Y21_0
+  - text: submersion after fall into bathtub, undetermined intent
+    code: submersion_after_fall_into_bat
+    next: q_Y21_1
+  - text: submersion while in swimming pool, undetermined intent
+    code: submersion_while_in_swimming_p
+    next: q_Y21_2
+  - text: submersion after fall into swimming pool, undetermined intent
+    code: submersion_after_fall_into_swi
+    next: q_Y21_3
+  - text: submersion in natural water, undetermined intent
+    code: submersion_in_natural_water_un
+    next: q_Y21_4
+  - text: Other drowning and submersion, undetermined intent
+    code: other_drowning_and_submersion_
+    next: q_Y21_8
+  - text: Unspecified drowning and submersion, undetermined intent
+    code: unspecified_drowning_and_subme
+    next: q_Y21_9
+- id: q_Y21_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_0XXS
+- id: q_Y21_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_1XXS
+- id: q_Y21_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_2XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_2XXS
+- id: q_Y21_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_3XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_3XXS
+- id: q_Y21_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_4XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_4XXS
+- id: q_Y21_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_8XXS
+- id: q_Y21_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y21_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y21_9XXD
+  - text: sequela
+    code: sequela
+    next: t_Y21_9XXS
+- id: t_Y21_0XXA
+  type: terminal
+  code: Y21.0XXA
+  description: Drowning and submersion while in bathtub, undetermined intent, initial encounter
+- id: t_Y21_0XXD
+  type: terminal
+  code: Y21.0XXD
+  description: Drowning and submersion while in bathtub, undetermined intent, subsequent encounter
+- id: t_Y21_0XXS
+  type: terminal
+  code: Y21.0XXS
+  description: Drowning and submersion while in bathtub, undetermined intent, sequela
+- id: t_Y21_1XXA
+  type: terminal
+  code: Y21.1XXA
+  description: Drowning and submersion after fall into bathtub, undetermined intent, initial encounter
+- id: t_Y21_1XXD
+  type: terminal
+  code: Y21.1XXD
+  description: Drowning and submersion after fall into bathtub, undetermined intent, subsequent encounter
+- id: t_Y21_1XXS
+  type: terminal
+  code: Y21.1XXS
+  description: Drowning and submersion after fall into bathtub, undetermined intent, sequela
+- id: t_Y21_2XXA
+  type: terminal
+  code: Y21.2XXA
+  description: Drowning and submersion while in swimming pool, undetermined intent, initial encounter
+- id: t_Y21_2XXD
+  type: terminal
+  code: Y21.2XXD
+  description: Drowning and submersion while in swimming pool, undetermined intent, subsequent encounter
+- id: t_Y21_2XXS
+  type: terminal
+  code: Y21.2XXS
+  description: Drowning and submersion while in swimming pool, undetermined intent, sequela
+- id: t_Y21_3XXA
+  type: terminal
+  code: Y21.3XXA
+  description: Drowning and submersion after fall into swimming pool, undetermined intent, initial encounter
+- id: t_Y21_3XXD
+  type: terminal
+  code: Y21.3XXD
+  description: Drowning and submersion after fall into swimming pool, undetermined intent, subsequent encounter
+- id: t_Y21_3XXS
+  type: terminal
+  code: Y21.3XXS
+  description: Drowning and submersion after fall into swimming pool, undetermined intent, sequela
+- id: t_Y21_4XXA
+  type: terminal
+  code: Y21.4XXA
+  description: Drowning and submersion in natural water, undetermined intent, initial encounter
+- id: t_Y21_4XXD
+  type: terminal
+  code: Y21.4XXD
+  description: Drowning and submersion in natural water, undetermined intent, subsequent encounter
+- id: t_Y21_4XXS
+  type: terminal
+  code: Y21.4XXS
+  description: Drowning and submersion in natural water, undetermined intent, sequela
+- id: t_Y21_8XXA
+  type: terminal
+  code: Y21.8XXA
+  description: Other drowning and submersion, undetermined intent, initial encounter
+- id: t_Y21_8XXD
+  type: terminal
+  code: Y21.8XXD
+  description: Other drowning and submersion, undetermined intent, subsequent encounter
+- id: t_Y21_8XXS
+  type: terminal
+  code: Y21.8XXS
+  description: Other drowning and submersion, undetermined intent, sequela
+- id: t_Y21_9XXA
+  type: terminal
+  code: Y21.9XXA
+  description: Unspecified drowning and submersion, undetermined intent, initial encounter
+- id: t_Y21_9XXD
+  type: terminal
+  code: Y21.9XXD
+  description: Unspecified drowning and submersion, undetermined intent, subsequent encounter
+- id: t_Y21_9XXS
+  type: terminal
+  code: Y21.9XXS
+  description: Unspecified drowning and submersion, undetermined intent, sequela

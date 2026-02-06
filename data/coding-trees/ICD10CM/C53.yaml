@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C53
+  title: Malignant neoplasm of cervix uteri
+  description: Guided coding for malignant neoplasm of cervix uteri
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C53
+nodes:
+- id: q_C53
+  type: question
+  question: 'Select the specific type of malignant neoplasm of cervix uteri:'
+  answers:
+  - text: endocervix
+    code: endocervix
+    next: t_C53_0
+  - text: exocervix
+    code: exocervix
+    next: t_C53_1
+  - text: overlapping sites of cervix uteri
+    code: overlapping_sites_of_cervix_ut
+    next: t_C53_8
+  - text: unspecified
+    code: unspecified
+    next: t_C53_9
+- id: t_C53_0
+  type: terminal
+  code: C53.0
+  description: Malignant neoplasm of endocervix
+- id: t_C53_1
+  type: terminal
+  code: C53.1
+  description: Malignant neoplasm of exocervix
+- id: t_C53_8
+  type: terminal
+  code: C53.8
+  description: Malignant neoplasm of overlapping sites of cervix uteri
+- id: t_C53_9
+  type: terminal
+  code: C53.9
+  description: Malignant neoplasm of cervix uteri, unspecified

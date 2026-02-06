@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I05
+  title: Rheumatic mitral valve diseases
+  description: Guided coding for rheumatic mitral valve diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I05
+nodes:
+- id: q_I05
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: stenosis
+    code: stenosis
+    next: t_I05_0
+  - text: insufficiency
+    code: insufficiency
+    next: t_I05_1
+  - text: stenosis with insufficiency
+    code: stenosis_with_insufficiency
+    next: t_I05_2
+  - text: Other rheumatic mitral valve diseases
+    code: other_rheumatic_mitral_valve_d
+    next: t_I05_8
+  - text: disease, unspecified
+    code: disease_unspecified
+    next: t_I05_9
+- id: t_I05_0
+  type: terminal
+  code: I05.0
+  description: Rheumatic mitral stenosis
+- id: t_I05_1
+  type: terminal
+  code: I05.1
+  description: Rheumatic mitral insufficiency
+- id: t_I05_2
+  type: terminal
+  code: I05.2
+  description: Rheumatic mitral stenosis with insufficiency
+- id: t_I05_8
+  type: terminal
+  code: I05.8
+  description: Other rheumatic mitral valve diseases
+- id: t_I05_9
+  type: terminal
+  code: I05.9
+  description: Rheumatic mitral valve disease, unspecified

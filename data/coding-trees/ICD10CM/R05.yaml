@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R05
+  title: Cough
+  description: Guided coding for cough
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R05
+nodes:
+- id: q_R05
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute cough
+    code: acute_cough
+    next: t_R05_1
+  - text: Subacute cough
+    code: subacute_cough
+    next: t_R05_2
+  - text: Chronic cough
+    code: chronic_cough
+    next: t_R05_3
+  - text: syncope
+    code: syncope
+    next: t_R05_4
+  - text: Other specified cough
+    code: other_specified_cough
+    next: t_R05_8
+  - text: unspecified
+    code: unspecified
+    next: t_R05_9
+- id: t_R05_1
+  type: terminal
+  code: R05.1
+  description: Acute cough
+- id: t_R05_2
+  type: terminal
+  code: R05.2
+  description: Subacute cough
+- id: t_R05_3
+  type: terminal
+  code: R05.3
+  description: Chronic cough
+- id: t_R05_4
+  type: terminal
+  code: R05.4
+  description: Cough syncope
+- id: t_R05_8
+  type: terminal
+  code: R05.8
+  description: Other specified cough
+- id: t_R05_9
+  type: terminal
+  code: R05.9
+  description: Cough, unspecified

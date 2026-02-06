@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z41
+  title: Encounter for procedures for purposes other than remedying health state
+  description: Guided coding for encounter for procedures for purposes other than remedying health state
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z41
+nodes:
+- id: q_Z41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cosmetic surgery
+    code: cosmetic_surgery
+    next: t_Z41_1
+  - text: routine and ritual male circumcision
+    code: routine_and_ritual_male_circum
+    next: t_Z41_2
+  - text: ear piercing
+    code: ear_piercing
+    next: t_Z41_3
+  - text: other procedures for purposes other than remedying health state
+    code: other_procedures_for_purposes_
+    next: t_Z41_8
+  - text: procedure for purposes other than remedying health state, unspecified
+    code: procedure_for_purposes_other_t
+    next: t_Z41_9
+- id: t_Z41_1
+  type: terminal
+  code: Z41.1
+  description: Encounter for cosmetic surgery
+- id: t_Z41_2
+  type: terminal
+  code: Z41.2
+  description: Encounter for routine and ritual male circumcision
+- id: t_Z41_3
+  type: terminal
+  code: Z41.3
+  description: Encounter for ear piercing
+- id: t_Z41_8
+  type: terminal
+  code: Z41.8
+  description: Encounter for other procedures for purposes other than remedying health state
+- id: t_Z41_9
+  type: terminal
+  code: Z41.9
+  description: Encounter for procedure for purposes other than remedying health state, unspecified

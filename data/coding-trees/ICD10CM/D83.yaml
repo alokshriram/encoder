@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D83
+  title: Common variable immunodeficiency
+  description: Guided coding for common variable immunodeficiency
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D83
+nodes:
+- id: q_D83
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with predominant abnormalities of B-cell numbers and function
+    code: with_predominant_abnormalities
+    next: t_D83_0
+  - text: with predominant immunoregulatory T-cell disorders
+    code: with_predominant_immunoregulat
+    next: t_D83_1
+  - text: with autoantibodies to B- or T-cells
+    code: with_autoantibodies_to_b_or_t_
+    next: t_D83_2
+  - text: Other common variable immunodeficiencies
+    code: other_common_variable_immunode
+    next: t_D83_8
+  - text: unspecified
+    code: unspecified
+    next: t_D83_9
+- id: t_D83_0
+  type: terminal
+  code: D83.0
+  description: Common variable immunodeficiency with predominant abnormalities of B-cell numbers and function
+- id: t_D83_1
+  type: terminal
+  code: D83.1
+  description: Common variable immunodeficiency with predominant immunoregulatory T-cell disorders
+- id: t_D83_2
+  type: terminal
+  code: D83.2
+  description: Common variable immunodeficiency with autoantibodies to B- or T-cells
+- id: t_D83_8
+  type: terminal
+  code: D83.8
+  description: Other common variable immunodeficiencies
+- id: t_D83_9
+  type: terminal
+  code: D83.9
+  description: Common variable immunodeficiency, unspecified

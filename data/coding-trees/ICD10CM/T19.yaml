@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T19
+  title: Foreign body in genitourinary tract
+  description: Guided coding for foreign body in genitourinary tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T19
+nodes:
+- id: q_T19
+  type: question
+  question: 'Select the specific type of foreign body in genitourinary tract:'
+  answers:
+  - text: urethra
+    code: urethra
+    next: q_T19_0
+  - text: bladder
+    code: bladder
+    next: q_T19_1
+  - text: vulva and vagina
+    code: vulva_and_vagina
+    next: q_T19_2
+  - text: uterus
+    code: uterus
+    next: q_T19_3
+  - text: penis
+    code: penis
+    next: q_T19_4
+  - text: other parts of genitourinary tract
+    code: other_parts_of_genitourinary_t
+    next: q_T19_8
+  - text: part unspecified
+    code: part_unspecified
+    next: q_T19_9
+- id: q_T19_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_0XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_0XXS
+- id: q_T19_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_1XXS
+- id: q_T19_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_2XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_2XXS
+- id: q_T19_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_3XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_3XXS
+- id: q_T19_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_4XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_4XXS
+- id: q_T19_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_8XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_8XXS
+- id: q_T19_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T19_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T19_9XXD
+  - text: sequela
+    code: sequela
+    next: t_T19_9XXS
+- id: t_T19_0XXA
+  type: terminal
+  code: T19.0XXA
+  description: Foreign body in urethra, initial encounter
+- id: t_T19_0XXD
+  type: terminal
+  code: T19.0XXD
+  description: Foreign body in urethra, subsequent encounter
+- id: t_T19_0XXS
+  type: terminal
+  code: T19.0XXS
+  description: Foreign body in urethra, sequela
+- id: t_T19_1XXA
+  type: terminal
+  code: T19.1XXA
+  description: Foreign body in bladder, initial encounter
+- id: t_T19_1XXD
+  type: terminal
+  code: T19.1XXD
+  description: Foreign body in bladder, subsequent encounter
+- id: t_T19_1XXS
+  type: terminal
+  code: T19.1XXS
+  description: Foreign body in bladder, sequela
+- id: t_T19_2XXA
+  type: terminal
+  code: T19.2XXA
+  description: Foreign body in vulva and vagina, initial encounter
+- id: t_T19_2XXD
+  type: terminal
+  code: T19.2XXD
+  description: Foreign body in vulva and vagina, subsequent encounter
+- id: t_T19_2XXS
+  type: terminal
+  code: T19.2XXS
+  description: Foreign body in vulva and vagina, sequela
+- id: t_T19_3XXA
+  type: terminal
+  code: T19.3XXA
+  description: Foreign body in uterus, initial encounter
+- id: t_T19_3XXD
+  type: terminal
+  code: T19.3XXD
+  description: Foreign body in uterus, subsequent encounter
+- id: t_T19_3XXS
+  type: terminal
+  code: T19.3XXS
+  description: Foreign body in uterus, sequela
+- id: t_T19_4XXA
+  type: terminal
+  code: T19.4XXA
+  description: Foreign body in penis, initial encounter
+- id: t_T19_4XXD
+  type: terminal
+  code: T19.4XXD
+  description: Foreign body in penis, subsequent encounter
+- id: t_T19_4XXS
+  type: terminal
+  code: T19.4XXS
+  description: Foreign body in penis, sequela
+- id: t_T19_8XXA
+  type: terminal
+  code: T19.8XXA
+  description: Foreign body in other parts of genitourinary tract, initial encounter
+- id: t_T19_8XXD
+  type: terminal
+  code: T19.8XXD
+  description: Foreign body in other parts of genitourinary tract, subsequent encounter
+- id: t_T19_8XXS
+  type: terminal
+  code: T19.8XXS
+  description: Foreign body in other parts of genitourinary tract, sequela
+- id: t_T19_9XXA
+  type: terminal
+  code: T19.9XXA
+  description: Foreign body in genitourinary tract, part unspecified, initial encounter
+- id: t_T19_9XXD
+  type: terminal
+  code: T19.9XXD
+  description: Foreign body in genitourinary tract, part unspecified, subsequent encounter
+- id: t_T19_9XXS
+  type: terminal
+  code: T19.9XXS
+  description: Foreign body in genitourinary tract, part unspecified, sequela

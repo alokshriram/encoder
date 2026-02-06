@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L21
+  title: Seborrheic dermatitis
+  description: Guided coding for seborrheic dermatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L21
+nodes:
+- id: q_L21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Seborrhea capitis
+    code: seborrhea_capitis
+    next: t_L21_0
+  - text: infantile dermatitis
+    code: infantile_dermatitis
+    next: t_L21_1
+  - text: Other seborrheic dermatitis
+    code: other_seborrheic_dermatitis
+    next: t_L21_8
+  - text: unspecified
+    code: unspecified
+    next: t_L21_9
+- id: t_L21_0
+  type: terminal
+  code: L21.0
+  description: Seborrhea capitis
+- id: t_L21_1
+  type: terminal
+  code: L21.1
+  description: Seborrheic infantile dermatitis
+- id: t_L21_8
+  type: terminal
+  code: L21.8
+  description: Other seborrheic dermatitis
+- id: t_L21_9
+  type: terminal
+  code: L21.9
+  description: Seborrheic dermatitis, unspecified

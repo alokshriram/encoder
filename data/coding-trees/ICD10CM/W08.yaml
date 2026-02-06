@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W08
+  title: Fall from other furniture
+  description: Guided coding for fall from other furniture
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W08
+nodes:
+- id: q_W08
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W08_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W08_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W08_XXXS
+- id: t_W08_XXXA
+  type: terminal
+  code: W08.XXXA
+  description: Fall from other furniture, initial encounter
+- id: t_W08_XXXD
+  type: terminal
+  code: W08.XXXD
+  description: Fall from other furniture, subsequent encounter
+- id: t_W08_XXXS
+  type: terminal
+  code: W08.XXXS
+  description: Fall from other furniture, sequela

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J32
+  title: Chronic sinusitis
+  description: Guided coding for chronic sinusitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J32
+nodes:
+- id: q_J32
+  type: question
+  question: 'Select the specific type of chronic sinusitis:'
+  answers:
+  - text: maxillary sinusitis
+    code: maxillary_sinusitis
+    next: t_J32_0
+  - text: frontal sinusitis
+    code: frontal_sinusitis
+    next: t_J32_1
+  - text: ethmoidal sinusitis
+    code: ethmoidal_sinusitis
+    next: t_J32_2
+  - text: sphenoidal sinusitis
+    code: sphenoidal_sinusitis
+    next: t_J32_3
+  - text: pansinusitis
+    code: pansinusitis
+    next: t_J32_4
+  - text: Other chronic sinusitis
+    code: other_chronic_sinusitis
+    next: t_J32_8
+  - text: unspecified
+    code: unspecified
+    next: t_J32_9
+- id: t_J32_0
+  type: terminal
+  code: J32.0
+  description: Chronic maxillary sinusitis
+- id: t_J32_1
+  type: terminal
+  code: J32.1
+  description: Chronic frontal sinusitis
+- id: t_J32_2
+  type: terminal
+  code: J32.2
+  description: Chronic ethmoidal sinusitis
+- id: t_J32_3
+  type: terminal
+  code: J32.3
+  description: Chronic sphenoidal sinusitis
+- id: t_J32_4
+  type: terminal
+  code: J32.4
+  description: Chronic pansinusitis
+- id: t_J32_8
+  type: terminal
+  code: J32.8
+  description: Other chronic sinusitis
+- id: t_J32_9
+  type: terminal
+  code: J32.9
+  description: Chronic sinusitis, unspecified

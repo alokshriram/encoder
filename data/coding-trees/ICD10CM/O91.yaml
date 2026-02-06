@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O91
+  title: Infections of breast associated with pregnancy, the puerperium and lactation
+  description: Guided coding for infections of breast associated with pregnancy, the puerperium and lactation
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O91
+nodes:
+- id: q_O91
+  type: question
+  question: 'Select the specific type of infections of breast associated with pregnancy, the puerperium and lactation:'
+  answers:
+  - text: Infection of nipple associated with pregnancy, the puerperium and lactation
+    code: infection_of_nipple_associated
+    next: q_O91_0
+  - text: Abscess of breast associated with pregnancy, the puerperium and lactation
+    code: abscess_of_breast_associated_w
+    next: q_O91_1
+  - text: Nonpurulent mastitis associated with pregnancy, the puerperium and lactation
+    code: nonpurulent_mastitis_associate
+    next: q_O91_2
+- id: q_O91_01
+  type: question
+  question: 'Select the specific type of infection of nipple associated with pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O91_011
+  - text: second trimester
+    code: second_trimester
+    next: t_O91_012
+  - text: third trimester
+    code: third_trimester
+    next: t_O91_013
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O91_019
+- id: q_O91_0
+  type: question
+  question: 'Select the specific type of infection of nipple associated with pregnancy, the puerperium and lactation:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O91_01
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O91_02
+  - text: lactation
+    code: lactation
+    next: t_O91_03
+- id: q_O91_11
+  type: question
+  question: 'Select the specific type of abscess of breast associated with pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O91_111
+  - text: second trimester
+    code: second_trimester
+    next: t_O91_112
+  - text: third trimester
+    code: third_trimester
+    next: t_O91_113
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O91_119
+- id: q_O91_1
+  type: question
+  question: 'Select the specific type of abscess of breast associated with pregnancy, the puerperium and lactation:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O91_11
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O91_12
+  - text: lactation
+    code: lactation
+    next: t_O91_13
+- id: q_O91_21
+  type: question
+  question: 'Select the specific type of nonpurulent mastitis associated with pregnancy:'
+  answers:
+  - text: first trimester
+    code: first_trimester
+    next: t_O91_211
+  - text: second trimester
+    code: second_trimester
+    next: t_O91_212
+  - text: third trimester
+    code: third_trimester
+    next: t_O91_213
+  - text: unspecified trimester
+    code: unspecified_trimester
+    next: t_O91_219
+- id: q_O91_2
+  type: question
+  question: 'Select the specific type of nonpurulent mastitis associated with pregnancy, the puerperium and lactation:'
+  answers:
+  - text: pregnancy
+    code: pregnancy
+    next: q_O91_21
+  - text: the puerperium
+    code: the_puerperium
+    next: t_O91_22
+  - text: lactation
+    code: lactation
+    next: t_O91_23
+- id: t_O91_011
+  type: terminal
+  code: O91.011
+  description: Infection of nipple associated with pregnancy, first trimester
+- id: t_O91_012
+  type: terminal
+  code: O91.012
+  description: Infection of nipple associated with pregnancy, second trimester
+- id: t_O91_013
+  type: terminal
+  code: O91.013
+  description: Infection of nipple associated with pregnancy, third trimester
+- id: t_O91_019
+  type: terminal
+  code: O91.019
+  description: Infection of nipple associated with pregnancy, unspecified trimester
+- id: t_O91_02
+  type: terminal
+  code: O91.02
+  description: Infection of nipple associated with the puerperium
+- id: t_O91_03
+  type: terminal
+  code: O91.03
+  description: Infection of nipple associated with lactation
+- id: t_O91_111
+  type: terminal
+  code: O91.111
+  description: Abscess of breast associated with pregnancy, first trimester
+- id: t_O91_112
+  type: terminal
+  code: O91.112
+  description: Abscess of breast associated with pregnancy, second trimester
+- id: t_O91_113
+  type: terminal
+  code: O91.113
+  description: Abscess of breast associated with pregnancy, third trimester
+- id: t_O91_119
+  type: terminal
+  code: O91.119
+  description: Abscess of breast associated with pregnancy, unspecified trimester
+- id: t_O91_12
+  type: terminal
+  code: O91.12
+  description: Abscess of breast associated with the puerperium
+- id: t_O91_13
+  type: terminal
+  code: O91.13
+  description: Abscess of breast associated with lactation
+- id: t_O91_211
+  type: terminal
+  code: O91.211
+  description: Nonpurulent mastitis associated with pregnancy, first trimester
+- id: t_O91_212
+  type: terminal
+  code: O91.212
+  description: Nonpurulent mastitis associated with pregnancy, second trimester
+- id: t_O91_213
+  type: terminal
+  code: O91.213
+  description: Nonpurulent mastitis associated with pregnancy, third trimester
+- id: t_O91_219
+  type: terminal
+  code: O91.219
+  description: Nonpurulent mastitis associated with pregnancy, unspecified trimester
+- id: t_O91_22
+  type: terminal
+  code: O91.22
+  description: Nonpurulent mastitis associated with the puerperium
+- id: t_O91_23
+  type: terminal
+  code: O91.23
+  description: Nonpurulent mastitis associated with lactation

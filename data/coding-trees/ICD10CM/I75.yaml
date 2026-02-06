@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I75
+  title: Atheroembolism
+  description: Guided coding for atheroembolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I75
+nodes:
+- id: q_I75
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of extremities
+    code: of_extremities
+    next: q_I75_0
+  - text: of other sites
+    code: of_other_sites
+    next: q_I75_8
+- id: q_I75_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right upper extremity
+    code: right_upper_extremity
+    next: t_I75_011
+  - text: left upper extremity
+    code: left_upper_extremity
+    next: t_I75_012
+  - text: bilateral upper extremities
+    code: bilateral_upper_extremities
+    next: t_I75_013
+  - text: unspecified upper extremity
+    code: unspecified_upper_extremity
+    next: t_I75_019
+- id: q_I75_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right lower extremity
+    code: right_lower_extremity
+    next: t_I75_021
+  - text: left lower extremity
+    code: left_lower_extremity
+    next: t_I75_022
+  - text: bilateral lower extremities
+    code: bilateral_lower_extremities
+    next: t_I75_023
+  - text: unspecified lower extremity
+    code: unspecified_lower_extremity
+    next: t_I75_029
+- id: q_I75_0
+  type: question
+  question: 'Select the specific type of atheroembolism of extremities:'
+  answers:
+  - text: upper extremity
+    code: upper_extremity
+    next: q_I75_01
+  - text: lower extremity
+    code: lower_extremity
+    next: q_I75_02
+- id: q_I75_8
+  type: question
+  question: 'Select the specific type of atheroembolism of other sites:'
+  answers:
+  - text: kidney
+    code: kidney
+    next: t_I75_81
+  - text: site
+    code: site
+    next: t_I75_89
+- id: t_I75_011
+  type: terminal
+  code: I75.011
+  description: Atheroembolism of right upper extremity
+- id: t_I75_012
+  type: terminal
+  code: I75.012
+  description: Atheroembolism of left upper extremity
+- id: t_I75_013
+  type: terminal
+  code: I75.013
+  description: Atheroembolism of bilateral upper extremities
+- id: t_I75_019
+  type: terminal
+  code: I75.019
+  description: Atheroembolism of unspecified upper extremity
+- id: t_I75_021
+  type: terminal
+  code: I75.021
+  description: Atheroembolism of right lower extremity
+- id: t_I75_022
+  type: terminal
+  code: I75.022
+  description: Atheroembolism of left lower extremity
+- id: t_I75_023
+  type: terminal
+  code: I75.023
+  description: Atheroembolism of bilateral lower extremities
+- id: t_I75_029
+  type: terminal
+  code: I75.029
+  description: Atheroembolism of unspecified lower extremity
+- id: t_I75_81
+  type: terminal
+  code: I75.81
+  description: Atheroembolism of kidney
+- id: t_I75_89
+  type: terminal
+  code: I75.89
+  description: Atheroembolism of other site

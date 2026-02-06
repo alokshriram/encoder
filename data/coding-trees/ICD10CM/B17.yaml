@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B17
+  title: Other acute viral hepatitis
+  description: Guided coding for other acute viral hepatitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B17
+nodes:
+- id: q_B17
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute delta-(super) infection of hepatitis B carrier
+    code: acute_delta_super_infection_of
+    next: t_B17_0
+  - text: Acute hepatitis C
+    code: acute_hepatitis_c
+    next: q_B17_1
+  - text: Acute hepatitis E
+    code: acute_hepatitis_e
+    next: t_B17_2
+  - text: specified acute viral hepatitis
+    code: specified_acute_viral_hepatiti
+    next: t_B17_8
+  - text: Acute viral hepatitis, unspecified
+    code: acute_viral_hepatitis_unspecif
+    next: t_B17_9
+- id: q_B17_1
+  type: question
+  question: 'Select the specific type of acute hepatitis c:'
+  answers:
+  - text: without hepatic coma
+    code: without_hepatic_coma
+    next: t_B17_10
+  - text: with hepatic coma
+    code: with_hepatic_coma
+    next: t_B17_11
+- id: t_B17_0
+  type: terminal
+  code: B17.0
+  description: Acute delta-(super) infection of hepatitis B carrier
+- id: t_B17_10
+  type: terminal
+  code: B17.10
+  description: Acute hepatitis C without hepatic coma
+- id: t_B17_11
+  type: terminal
+  code: B17.11
+  description: Acute hepatitis C with hepatic coma
+- id: t_B17_2
+  type: terminal
+  code: B17.2
+  description: Acute hepatitis E
+- id: t_B17_8
+  type: terminal
+  code: B17.8
+  description: Other specified acute viral hepatitis
+- id: t_B17_9
+  type: terminal
+  code: B17.9
+  description: Acute viral hepatitis, unspecified

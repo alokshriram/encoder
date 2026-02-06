@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N97
+  title: Female infertility
+  description: Guided coding for female infertility
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N97
+nodes:
+- id: q_N97
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: associated with anovulation
+    code: associated_with_anovulation
+    next: t_N97_0
+  - text: of tubal origin
+    code: of_tubal_origin
+    next: t_N97_1
+  - text: of uterine origin
+    code: of_uterine_origin
+    next: t_N97_2
+  - text: of other origin
+    code: of_other_origin
+    next: t_N97_8
+  - text: unspecified
+    code: unspecified
+    next: t_N97_9
+- id: t_N97_0
+  type: terminal
+  code: N97.0
+  description: Female infertility associated with anovulation
+- id: t_N97_1
+  type: terminal
+  code: N97.1
+  description: Female infertility of tubal origin
+- id: t_N97_2
+  type: terminal
+  code: N97.2
+  description: Female infertility of uterine origin
+- id: t_N97_8
+  type: terminal
+  code: N97.8
+  description: Female infertility of other origin
+- id: t_N97_9
+  type: terminal
+  code: N97.9
+  description: Female infertility, unspecified

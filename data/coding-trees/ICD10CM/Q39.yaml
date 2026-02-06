@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q39
+  title: Congenital malformations of esophagus
+  description: Guided coding for congenital malformations of esophagus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q39
+nodes:
+- id: q_Q39
+  type: question
+  question: 'Select the specific type of congenital malformations of esophagus:'
+  answers:
+  - text: Atresia of esophagus without fistula
+    code: atresia_of_esophagus_without_f
+    next: t_Q39_0
+  - text: Atresia of esophagus with tracheo-esophageal fistula
+    code: atresia_of_esophagus_with_trac
+    next: t_Q39_1
+  - text: tracheo-esophageal fistula without atresia
+    code: tracheo_esophageal_fistula_wit
+    next: t_Q39_2
+  - text: stenosis and stricture of esophagus
+    code: stenosis_and_stricture_of_esop
+    next: t_Q39_3
+  - text: Esophageal web
+    code: esophageal_web
+    next: t_Q39_4
+  - text: dilatation of esophagus
+    code: dilatation_of_esophagus
+    next: t_Q39_5
+  - text: diverticulum of esophagus
+    code: diverticulum_of_esophagus
+    next: t_Q39_6
+  - text: Other congenital malformations of esophagus
+    code: other_congenital_malformations
+    next: t_Q39_8
+  - text: malformation of esophagus, unspecified
+    code: malformation_of_esophagus_unsp
+    next: t_Q39_9
+- id: t_Q39_0
+  type: terminal
+  code: Q39.0
+  description: Atresia of esophagus without fistula
+- id: t_Q39_1
+  type: terminal
+  code: Q39.1
+  description: Atresia of esophagus with tracheo-esophageal fistula
+- id: t_Q39_2
+  type: terminal
+  code: Q39.2
+  description: Congenital tracheo-esophageal fistula without atresia
+- id: t_Q39_3
+  type: terminal
+  code: Q39.3
+  description: Congenital stenosis and stricture of esophagus
+- id: t_Q39_4
+  type: terminal
+  code: Q39.4
+  description: Esophageal web
+- id: t_Q39_5
+  type: terminal
+  code: Q39.5
+  description: Congenital dilatation of esophagus
+- id: t_Q39_6
+  type: terminal
+  code: Q39.6
+  description: Congenital diverticulum of esophagus
+- id: t_Q39_8
+  type: terminal
+  code: Q39.8
+  description: Other congenital malformations of esophagus
+- id: t_Q39_9
+  type: terminal
+  code: Q39.9
+  description: Congenital malformation of esophagus, unspecified

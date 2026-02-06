@@ -1,0 +1,288 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H25
+  title: Age-related cataract
+  description: Guided coding for age-related cataract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H25
+nodes:
+- id: q_H25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: incipient cataract
+    code: incipient_cataract
+    next: q_H25_0
+  - text: nuclear cataract
+    code: nuclear_cataract
+    next: q_H25_1
+  - text: morgagnian type
+    code: morgagnian_type
+    next: q_H25_2
+  - text: Other age-related cataract
+    code: other_age_related_cataract
+    next: q_H25_8
+  - text: Unspecified age-related cataract
+    code: unspecified_age_related_catara
+    next: t_H25_9
+- id: q_H25_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H25_011
+  - text: left eye
+    code: left_eye
+    next: t_H25_012
+  - text: bilateral
+    code: bilateral
+    next: t_H25_013
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_019
+- id: q_H25_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H25_031
+  - text: left eye
+    code: left_eye
+    next: t_H25_032
+  - text: bilateral
+    code: bilateral
+    next: t_H25_033
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_039
+- id: q_H25_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H25_041
+  - text: left eye
+    code: left_eye
+    next: t_H25_042
+  - text: bilateral
+    code: bilateral
+    next: t_H25_043
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_049
+- id: q_H25_09
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H25_091
+  - text: left eye
+    code: left_eye
+    next: t_H25_092
+  - text: bilateral
+    code: bilateral
+    next: t_H25_093
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_099
+- id: q_H25_0
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Cortical age-related cataract
+    code: cortical_age_related_cataract
+    next: q_H25_01
+  - text: Anterior subcapsular polar age-related cataract
+    code: anterior_subcapsular_polar_age
+    next: q_H25_03
+  - text: Posterior subcapsular polar age-related cataract
+    code: posterior_subcapsular_polar_ag
+    next: q_H25_04
+  - text: Other age-related incipient cataract
+    code: other_age_related_incipient_ca
+    next: q_H25_09
+- id: q_H25_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_10
+  - text: right eye
+    code: right_eye
+    next: t_H25_11
+  - text: left eye
+    code: left_eye
+    next: t_H25_12
+  - text: bilateral
+    code: bilateral
+    next: t_H25_13
+- id: q_H25_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_20
+  - text: right eye
+    code: right_eye
+    next: t_H25_21
+  - text: left eye
+    code: left_eye
+    next: t_H25_22
+  - text: bilateral
+    code: bilateral
+    next: t_H25_23
+- id: q_H25_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H25_811
+  - text: left eye
+    code: left_eye
+    next: t_H25_812
+  - text: bilateral
+    code: bilateral
+    next: t_H25_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H25_819
+- id: q_H25_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Combined forms of age-related cataract
+    code: combined_forms_of_age_related_
+    next: q_H25_81
+  - text: Other age-related cataract
+    code: other_age_related_cataract
+    next: t_H25_89
+- id: t_H25_011
+  type: terminal
+  code: H25.011
+  description: Cortical age-related cataract, right eye
+- id: t_H25_012
+  type: terminal
+  code: H25.012
+  description: Cortical age-related cataract, left eye
+- id: t_H25_013
+  type: terminal
+  code: H25.013
+  description: Cortical age-related cataract, bilateral
+- id: t_H25_019
+  type: terminal
+  code: H25.019
+  description: Cortical age-related cataract, unspecified eye
+- id: t_H25_031
+  type: terminal
+  code: H25.031
+  description: Anterior subcapsular polar age-related cataract, right eye
+- id: t_H25_032
+  type: terminal
+  code: H25.032
+  description: Anterior subcapsular polar age-related cataract, left eye
+- id: t_H25_033
+  type: terminal
+  code: H25.033
+  description: Anterior subcapsular polar age-related cataract, bilateral
+- id: t_H25_039
+  type: terminal
+  code: H25.039
+  description: Anterior subcapsular polar age-related cataract, unspecified eye
+- id: t_H25_041
+  type: terminal
+  code: H25.041
+  description: Posterior subcapsular polar age-related cataract, right eye
+- id: t_H25_042
+  type: terminal
+  code: H25.042
+  description: Posterior subcapsular polar age-related cataract, left eye
+- id: t_H25_043
+  type: terminal
+  code: H25.043
+  description: Posterior subcapsular polar age-related cataract, bilateral
+- id: t_H25_049
+  type: terminal
+  code: H25.049
+  description: Posterior subcapsular polar age-related cataract, unspecified eye
+- id: t_H25_091
+  type: terminal
+  code: H25.091
+  description: Other age-related incipient cataract, right eye
+- id: t_H25_092
+  type: terminal
+  code: H25.092
+  description: Other age-related incipient cataract, left eye
+- id: t_H25_093
+  type: terminal
+  code: H25.093
+  description: Other age-related incipient cataract, bilateral
+- id: t_H25_099
+  type: terminal
+  code: H25.099
+  description: Other age-related incipient cataract, unspecified eye
+- id: t_H25_10
+  type: terminal
+  code: H25.10
+  description: Age-related nuclear cataract, unspecified eye
+- id: t_H25_11
+  type: terminal
+  code: H25.11
+  description: Age-related nuclear cataract, right eye
+- id: t_H25_12
+  type: terminal
+  code: H25.12
+  description: Age-related nuclear cataract, left eye
+- id: t_H25_13
+  type: terminal
+  code: H25.13
+  description: Age-related nuclear cataract, bilateral
+- id: t_H25_20
+  type: terminal
+  code: H25.20
+  description: Age-related cataract, morgagnian type, unspecified eye
+- id: t_H25_21
+  type: terminal
+  code: H25.21
+  description: Age-related cataract, morgagnian type, right eye
+- id: t_H25_22
+  type: terminal
+  code: H25.22
+  description: Age-related cataract, morgagnian type, left eye
+- id: t_H25_23
+  type: terminal
+  code: H25.23
+  description: Age-related cataract, morgagnian type, bilateral
+- id: t_H25_811
+  type: terminal
+  code: H25.811
+  description: Combined forms of age-related cataract, right eye
+- id: t_H25_812
+  type: terminal
+  code: H25.812
+  description: Combined forms of age-related cataract, left eye
+- id: t_H25_813
+  type: terminal
+  code: H25.813
+  description: Combined forms of age-related cataract, bilateral
+- id: t_H25_819
+  type: terminal
+  code: H25.819
+  description: Combined forms of age-related cataract, unspecified eye
+- id: t_H25_89
+  type: terminal
+  code: H25.89
+  description: Other age-related cataract
+- id: t_H25_9
+  type: terminal
+  code: H25.9
+  description: Unspecified age-related cataract

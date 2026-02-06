@@ -1,0 +1,127 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y04
+  title: Assault by bodily force
+  description: Guided coding for assault by bodily force
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y04
+nodes:
+- id: q_Y04
+  type: question
+  question: 'Select the specific type of assault by bodily force:'
+  answers:
+  - text: unarmed brawl or fight
+    code: unarmed_brawl_or_fight
+    next: q_Y04_0
+  - text: human bite
+    code: human_bite
+    next: q_Y04_1
+  - text: strike against or bumped into by another person
+    code: strike_against_or_bumped_into_
+    next: q_Y04_2
+  - text: other bodily force
+    code: other_bodily_force
+    next: q_Y04_8
+- id: q_Y04_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y04_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y04_0XXD
+  - text: sequela
+    code: sequela
+    next: t_Y04_0XXS
+- id: q_Y04_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y04_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y04_1XXD
+  - text: sequela
+    code: sequela
+    next: t_Y04_1XXS
+- id: q_Y04_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y04_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y04_2XXD
+  - text: sequela
+    code: sequela
+    next: t_Y04_2XXS
+- id: q_Y04_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_Y04_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_Y04_8XXD
+  - text: sequela
+    code: sequela
+    next: t_Y04_8XXS
+- id: t_Y04_0XXA
+  type: terminal
+  code: Y04.0XXA
+  description: Assault by unarmed brawl or fight, initial encounter
+- id: t_Y04_0XXD
+  type: terminal
+  code: Y04.0XXD
+  description: Assault by unarmed brawl or fight, subsequent encounter
+- id: t_Y04_0XXS
+  type: terminal
+  code: Y04.0XXS
+  description: Assault by unarmed brawl or fight, sequela
+- id: t_Y04_1XXA
+  type: terminal
+  code: Y04.1XXA
+  description: Assault by human bite, initial encounter
+- id: t_Y04_1XXD
+  type: terminal
+  code: Y04.1XXD
+  description: Assault by human bite, subsequent encounter
+- id: t_Y04_1XXS
+  type: terminal
+  code: Y04.1XXS
+  description: Assault by human bite, sequela
+- id: t_Y04_2XXA
+  type: terminal
+  code: Y04.2XXA
+  description: Assault by strike against or bumped into by another person, initial encounter
+- id: t_Y04_2XXD
+  type: terminal
+  code: Y04.2XXD
+  description: Assault by strike against or bumped into by another person, subsequent encounter
+- id: t_Y04_2XXS
+  type: terminal
+  code: Y04.2XXS
+  description: Assault by strike against or bumped into by another person, sequela
+- id: t_Y04_8XXA
+  type: terminal
+  code: Y04.8XXA
+  description: Assault by other bodily force, initial encounter
+- id: t_Y04_8XXD
+  type: terminal
+  code: Y04.8XXD
+  description: Assault by other bodily force, subsequent encounter
+- id: t_Y04_8XXS
+  type: terminal
+  code: Y04.8XXS
+  description: Assault by other bodily force, sequela

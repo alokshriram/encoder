@@ -1,0 +1,521 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V19
+  title: Pedal cycle rider injured in other and unspecified transport accidents
+  description: Guided coding for pedal cycle rider injured in other and unspecified transport accidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V19
+nodes:
+- id: q_V19
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: driver injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: driver_injured_in_collision_wi
+    next: q_V19_0
+  - text: passenger injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: passenger_injured_in_collision
+    next: q_V19_1
+  - text: Unspecified pedal cyclist injured in collision with other and unspecified motor vehicles in nontraffic accident
+    code: unspecified_pedal_cyclist_inju
+    next: q_V19_2
+  - text: cyclist (driver) (passenger) injured in unspecified nontraffic accident
+    code: cyclist_driver_passenger_injur
+    next: q_V19_3
+  - text: driver injured in collision with other and unspecified motor vehicles in traffic accident
+    code: driver_injured_in_collision_wi_2
+    next: q_V19_4
+  - text: passenger injured in collision with other and unspecified motor vehicles in traffic accident
+    code: passenger_injured_in_collision_2
+    next: q_V19_5
+  - text: Unspecified pedal cyclist injured in collision with other and unspecified motor vehicles in traffic accident
+    code: unspecified_pedal_cyclist_inju_2
+    next: q_V19_6
+  - text: cyclist (driver) (passenger) injured in other specified transport accidents
+    code: cyclist_driver_passenger_injur_2
+    next: q_V19_8
+  - text: cyclist (driver) (passenger) injured in unspecified traffic accident
+    code: cyclist_driver_passenger_injur_3
+    next: q_V19_9
+- id: q_V19_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_00XD
+  - text: sequela
+    code: sequela
+    next: t_V19_00XS
+- id: q_V19_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_09XD
+  - text: sequela
+    code: sequela
+    next: t_V19_09XS
+- id: q_V19_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_00
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V19_09
+- id: q_V19_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_10XD
+  - text: sequela
+    code: sequela
+    next: t_V19_10XS
+- id: q_V19_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_19XD
+  - text: sequela
+    code: sequela
+    next: t_V19_19XS
+- id: q_V19_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_10
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V19_19
+- id: q_V19_20
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_20XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_20XD
+  - text: sequela
+    code: sequela
+    next: t_V19_20XS
+- id: q_V19_29
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_29XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_29XD
+  - text: sequela
+    code: sequela
+    next: t_V19_29XS
+- id: q_V19_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in nontraffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_20
+  - text: motor vehicles in nontraffic accident
+    code: motor_vehicles_in_nontraffic_a
+    next: q_V19_29
+- id: q_V19_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V19_3XXS
+- id: q_V19_40
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_40XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_40XD
+  - text: sequela
+    code: sequela
+    next: t_V19_40XS
+- id: q_V19_49
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_49XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_49XD
+  - text: sequela
+    code: sequela
+    next: t_V19_49XS
+- id: q_V19_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_40
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V19_49
+- id: q_V19_50
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_50XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_50XD
+  - text: sequela
+    code: sequela
+    next: t_V19_50XS
+- id: q_V19_59
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_59XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_59XD
+  - text: sequela
+    code: sequela
+    next: t_V19_59XS
+- id: q_V19_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_50
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V19_59
+- id: q_V19_60
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_60XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_60XD
+  - text: sequela
+    code: sequela
+    next: t_V19_60XS
+- id: q_V19_69
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_69XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_69XD
+  - text: sequela
+    code: sequela
+    next: t_V19_69XS
+- id: q_V19_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified motor vehicles in traffic accident
+    code: unspecified_motor_vehicles_in_
+    next: q_V19_60
+  - text: motor vehicles in traffic accident
+    code: motor_vehicles_in_traffic_acci
+    next: q_V19_69
+- id: q_V19_81
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_81XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_81XD
+  - text: sequela
+    code: sequela
+    next: t_V19_81XS
+- id: q_V19_88
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_88XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_88XD
+  - text: sequela
+    code: sequela
+    next: t_V19_88XS
+- id: q_V19_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: transport accident with military vehicle
+    code: transport_accident_with_milita
+    next: q_V19_81
+  - text: Pedal cyclist (driver) (passenger) injured in other specified transport accidents
+    code: pedal_cyclist_driver_passenger
+    next: q_V19_88
+- id: q_V19_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V19_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V19_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V19_9XXS
+- id: t_V19_00XA
+  type: terminal
+  code: V19.00XA
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in nontraffic accident, initial encounter
+- id: t_V19_00XD
+  type: terminal
+  code: V19.00XD
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V19_00XS
+  type: terminal
+  code: V19.00XS
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V19_09XA
+  type: terminal
+  code: V19.09XA
+  description: Pedal cycle driver injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V19_09XD
+  type: terminal
+  code: V19.09XD
+  description: Pedal cycle driver injured in collision with other motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V19_09XS
+  type: terminal
+  code: V19.09XS
+  description: Pedal cycle driver injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V19_10XA
+  type: terminal
+  code: V19.10XA
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in nontraffic accident, initial
+    encounter
+- id: t_V19_10XD
+  type: terminal
+  code: V19.10XD
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V19_10XS
+  type: terminal
+  code: V19.10XS
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V19_19XA
+  type: terminal
+  code: V19.19XA
+  description: Pedal cycle passenger injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V19_19XD
+  type: terminal
+  code: V19.19XD
+  description: Pedal cycle passenger injured in collision with other motor vehicles in nontraffic accident, subsequent encounter
+- id: t_V19_19XS
+  type: terminal
+  code: V19.19XS
+  description: Pedal cycle passenger injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V19_20XA
+  type: terminal
+  code: V19.20XA
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in nontraffic accident, initial
+    encounter
+- id: t_V19_20XD
+  type: terminal
+  code: V19.20XD
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V19_20XS
+  type: terminal
+  code: V19.20XS
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in nontraffic accident, sequela
+- id: t_V19_29XA
+  type: terminal
+  code: V19.29XA
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in nontraffic accident, initial encounter
+- id: t_V19_29XD
+  type: terminal
+  code: V19.29XD
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in nontraffic accident, subsequent
+    encounter
+- id: t_V19_29XS
+  type: terminal
+  code: V19.29XS
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in nontraffic accident, sequela
+- id: t_V19_3XXA
+  type: terminal
+  code: V19.3XXA
+  description: Pedal cyclist (driver) (passenger) injured in unspecified nontraffic accident, initial encounter
+- id: t_V19_3XXD
+  type: terminal
+  code: V19.3XXD
+  description: Pedal cyclist (driver) (passenger) injured in unspecified nontraffic accident, subsequent encounter
+- id: t_V19_3XXS
+  type: terminal
+  code: V19.3XXS
+  description: Pedal cyclist (driver) (passenger) injured in unspecified nontraffic accident, sequela
+- id: t_V19_40XA
+  type: terminal
+  code: V19.40XA
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in traffic accident, initial encounter
+- id: t_V19_40XD
+  type: terminal
+  code: V19.40XD
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in traffic accident, subsequent encounter
+- id: t_V19_40XS
+  type: terminal
+  code: V19.40XS
+  description: Pedal cycle driver injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V19_49XA
+  type: terminal
+  code: V19.49XA
+  description: Pedal cycle driver injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V19_49XD
+  type: terminal
+  code: V19.49XD
+  description: Pedal cycle driver injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V19_49XS
+  type: terminal
+  code: V19.49XS
+  description: Pedal cycle driver injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V19_50XA
+  type: terminal
+  code: V19.50XA
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in traffic accident, initial encounter
+- id: t_V19_50XD
+  type: terminal
+  code: V19.50XD
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in traffic accident, subsequent
+    encounter
+- id: t_V19_50XS
+  type: terminal
+  code: V19.50XS
+  description: Pedal cycle passenger injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V19_59XA
+  type: terminal
+  code: V19.59XA
+  description: Pedal cycle passenger injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V19_59XD
+  type: terminal
+  code: V19.59XD
+  description: Pedal cycle passenger injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V19_59XS
+  type: terminal
+  code: V19.59XS
+  description: Pedal cycle passenger injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V19_60XA
+  type: terminal
+  code: V19.60XA
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in traffic accident, initial
+    encounter
+- id: t_V19_60XD
+  type: terminal
+  code: V19.60XD
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in traffic accident, subsequent
+    encounter
+- id: t_V19_60XS
+  type: terminal
+  code: V19.60XS
+  description: Unspecified pedal cyclist injured in collision with unspecified motor vehicles in traffic accident, sequela
+- id: t_V19_69XA
+  type: terminal
+  code: V19.69XA
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in traffic accident, initial encounter
+- id: t_V19_69XD
+  type: terminal
+  code: V19.69XD
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in traffic accident, subsequent encounter
+- id: t_V19_69XS
+  type: terminal
+  code: V19.69XS
+  description: Unspecified pedal cyclist injured in collision with other motor vehicles in traffic accident, sequela
+- id: t_V19_81XA
+  type: terminal
+  code: V19.81XA
+  description: Pedal cyclist (driver) (passenger) injured in transport accident with military vehicle, initial encounter
+- id: t_V19_81XD
+  type: terminal
+  code: V19.81XD
+  description: Pedal cyclist (driver) (passenger) injured in transport accident with military vehicle, subsequent encounter
+- id: t_V19_81XS
+  type: terminal
+  code: V19.81XS
+  description: Pedal cyclist (driver) (passenger) injured in transport accident with military vehicle, sequela
+- id: t_V19_88XA
+  type: terminal
+  code: V19.88XA
+  description: Pedal cyclist (driver) (passenger) injured in other specified transport accidents, initial encounter
+- id: t_V19_88XD
+  type: terminal
+  code: V19.88XD
+  description: Pedal cyclist (driver) (passenger) injured in other specified transport accidents, subsequent encounter
+- id: t_V19_88XS
+  type: terminal
+  code: V19.88XS
+  description: Pedal cyclist (driver) (passenger) injured in other specified transport accidents, sequela
+- id: t_V19_9XXA
+  type: terminal
+  code: V19.9XXA
+  description: Pedal cyclist (driver) (passenger) injured in unspecified traffic accident, initial encounter
+- id: t_V19_9XXD
+  type: terminal
+  code: V19.9XXD
+  description: Pedal cyclist (driver) (passenger) injured in unspecified traffic accident, subsequent encounter
+- id: t_V19_9XXS
+  type: terminal
+  code: V19.9XXS
+  description: Pedal cyclist (driver) (passenger) injured in unspecified traffic accident, sequela

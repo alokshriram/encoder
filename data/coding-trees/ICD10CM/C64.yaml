@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C64
+  title: Malignant neoplasm of kidney, except renal pelvis
+  description: Guided coding for malignant neoplasm of kidney, except renal pelvis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C64
+nodes:
+- id: q_C64
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right kidney, except renal pelvis
+    code: right_kidney_except_renal_pelv
+    next: t_C64_1
+  - text: left kidney, except renal pelvis
+    code: left_kidney_except_renal_pelvi
+    next: t_C64_2
+  - text: unspecified kidney, except renal pelvis
+    code: unspecified_kidney_except_rena
+    next: t_C64_9
+- id: t_C64_1
+  type: terminal
+  code: C64.1
+  description: Malignant neoplasm of right kidney, except renal pelvis
+- id: t_C64_2
+  type: terminal
+  code: C64.2
+  description: Malignant neoplasm of left kidney, except renal pelvis
+- id: t_C64_9
+  type: terminal
+  code: C64.9
+  description: Malignant neoplasm of unspecified kidney, except renal pelvis

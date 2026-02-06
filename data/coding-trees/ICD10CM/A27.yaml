@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A27
+  title: Leptospirosis
+  description: Guided coding for leptospirosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A27
+nodes:
+- id: q_A27
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: icterohemorrhagica
+    code: icterohemorrhagica
+    next: t_A27_0
+  - text: Other forms of leptospirosis
+    code: other_forms_of_leptospirosis
+    next: q_A27_8
+  - text: unspecified
+    code: unspecified
+    next: t_A27_9
+- id: q_A27_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aseptic meningitis in leptospirosis
+    code: aseptic_meningitis_in_leptospi
+    next: t_A27_81
+  - text: Other forms of leptospirosis
+    code: other_forms_of_leptospirosis
+    next: t_A27_89
+- id: t_A27_0
+  type: terminal
+  code: A27.0
+  description: Leptospirosis icterohemorrhagica
+- id: t_A27_81
+  type: terminal
+  code: A27.81
+  description: Aseptic meningitis in leptospirosis
+- id: t_A27_89
+  type: terminal
+  code: A27.89
+  description: Other forms of leptospirosis
+- id: t_A27_9
+  type: terminal
+  code: A27.9
+  description: Leptospirosis, unspecified

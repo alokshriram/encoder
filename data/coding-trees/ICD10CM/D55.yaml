@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D55
+  title: Anemia due to enzyme disorders
+  description: Guided coding for anemia due to enzyme disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D55
+nodes:
+- id: q_D55
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: glucose-6-phosphate dehydrogenase [G6PD] deficiency
+    code: glucose_6_phosphate_dehydrogen
+    next: t_D55_0
+  - text: other disorders of glutathione metabolism
+    code: other_disorders_of_glutathione
+    next: t_D55_1
+  - text: disorders of glycolytic enzymes
+    code: disorders_of_glycolytic_enzyme
+    next: q_D55_2
+  - text: disorders of nucleotide metabolism
+    code: disorders_of_nucleotide_metabo
+    next: t_D55_3
+  - text: Other anemias due to enzyme disorders
+    code: other_anemias_due_to_enzyme_di
+    next: t_D55_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_D55_9
+- id: q_D55_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pyruvate kinase deficiency
+    code: pyruvate_kinase_deficiency
+    next: t_D55_21
+  - text: other disorders of glycolytic enzymes
+    code: other_disorders_of_glycolytic_
+    next: t_D55_29
+- id: t_D55_0
+  type: terminal
+  code: D55.0
+  description: Anemia due to glucose-6-phosphate dehydrogenase [G6PD] deficiency
+- id: t_D55_1
+  type: terminal
+  code: D55.1
+  description: Anemia due to other disorders of glutathione metabolism
+- id: t_D55_21
+  type: terminal
+  code: D55.21
+  description: Anemia due to pyruvate kinase deficiency
+- id: t_D55_29
+  type: terminal
+  code: D55.29
+  description: Anemia due to other disorders of glycolytic enzymes
+- id: t_D55_3
+  type: terminal
+  code: D55.3
+  description: Anemia due to disorders of nucleotide metabolism
+- id: t_D55_8
+  type: terminal
+  code: D55.8
+  description: Other anemias due to enzyme disorders
+- id: t_D55_9
+  type: terminal
+  code: D55.9
+  description: Anemia due to enzyme disorder, unspecified

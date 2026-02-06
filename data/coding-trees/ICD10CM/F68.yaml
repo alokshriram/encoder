@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F68
+  title: Other disorders of adult personality and behavior
+  description: Guided coding for other disorders of adult personality and behavior
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F68
+nodes:
+- id: q_F68
+  type: question
+  question: 'Select the specific type of other disorders of adult personality and behavior:'
+  answers:
+  - text: Factitious disorder imposed on self
+    code: factitious_disorder_imposed_on
+    next: q_F68_1
+  - text: specified disorders of adult personality and behavior
+    code: specified_disorders_of_adult_p
+    next: t_F68_8
+  - text: Factitious disorder imposed on another
+    code: factitious_disorder_imposed_on_2
+    next: t_F68_A
+- id: q_F68_1
+  type: question
+  question: 'Select the specific type of factitious disorder imposed on self:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F68_10
+  - text: with predominantly psychological signs and symptoms
+    code: with_predominantly_psychologic
+    next: t_F68_11
+  - text: with predominantly physical signs and symptoms
+    code: with_predominantly_physical_si
+    next: t_F68_12
+  - text: with combined psychological and physical signs and symptoms
+    code: with_combined_psychological_an
+    next: t_F68_13
+- id: t_F68_10
+  type: terminal
+  code: F68.10
+  description: Factitious disorder imposed on self, unspecified
+- id: t_F68_11
+  type: terminal
+  code: F68.11
+  description: Factitious disorder imposed on self, with predominantly psychological signs and symptoms
+- id: t_F68_12
+  type: terminal
+  code: F68.12
+  description: Factitious disorder imposed on self, with predominantly physical signs and symptoms
+- id: t_F68_13
+  type: terminal
+  code: F68.13
+  description: Factitious disorder imposed on self, with combined psychological and physical signs and symptoms
+- id: t_F68_8
+  type: terminal
+  code: F68.8
+  description: Other specified disorders of adult personality and behavior
+- id: t_F68_A
+  type: terminal
+  code: F68.A
+  description: Factitious disorder imposed on another

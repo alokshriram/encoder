@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L27
+  title: Dermatitis due to substances taken internally
+  description: Guided coding for dermatitis due to substances taken internally
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L27
+nodes:
+- id: q_L27
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Generalized skin eruption due to drugs and medicaments taken internally
+    code: generalized_skin_eruption_due_
+    next: t_L27_0
+  - text: Localized skin eruption due to drugs and medicaments taken internally
+    code: localized_skin_eruption_due_to
+    next: t_L27_1
+  - text: ingested food
+    code: ingested_food
+    next: t_L27_2
+  - text: other substances taken internally
+    code: other_substances_taken_interna
+    next: t_L27_8
+  - text: unspecified substance taken internally
+    code: unspecified_substance_taken_in
+    next: t_L27_9
+- id: t_L27_0
+  type: terminal
+  code: L27.0
+  description: Generalized skin eruption due to drugs and medicaments taken internally
+- id: t_L27_1
+  type: terminal
+  code: L27.1
+  description: Localized skin eruption due to drugs and medicaments taken internally
+- id: t_L27_2
+  type: terminal
+  code: L27.2
+  description: Dermatitis due to ingested food
+- id: t_L27_8
+  type: terminal
+  code: L27.8
+  description: Dermatitis due to other substances taken internally
+- id: t_L27_9
+  type: terminal
+  code: L27.9
+  description: Dermatitis due to unspecified substance taken internally

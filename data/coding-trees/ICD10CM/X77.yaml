@@ -1,0 +1,183 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X77
+  title: Intentional self-harm by steam, hot vapors and hot objects
+  description: Guided coding for intentional self-harm by steam, hot vapors and hot objects
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X77
+nodes:
+- id: q_X77
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: steam or hot vapors
+    code: steam_or_hot_vapors
+    next: q_X77_0
+  - text: hot tap water
+    code: hot_tap_water
+    next: q_X77_1
+  - text: other hot fluids
+    code: other_hot_fluids
+    next: q_X77_2
+  - text: hot household appliances
+    code: hot_household_appliances
+    next: q_X77_3
+  - text: other hot objects
+    code: other_hot_objects
+    next: q_X77_8
+  - text: unspecified hot objects
+    code: unspecified_hot_objects
+    next: q_X77_9
+- id: q_X77_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_0XXS
+- id: q_X77_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_1XXS
+- id: q_X77_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_2XXS
+- id: q_X77_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_3XXS
+- id: q_X77_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_8XXS
+- id: q_X77_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X77_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X77_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X77_9XXS
+- id: t_X77_0XXA
+  type: terminal
+  code: X77.0XXA
+  description: Intentional self-harm by steam or hot vapors, initial encounter
+- id: t_X77_0XXD
+  type: terminal
+  code: X77.0XXD
+  description: Intentional self-harm by steam or hot vapors, subsequent encounter
+- id: t_X77_0XXS
+  type: terminal
+  code: X77.0XXS
+  description: Intentional self-harm by steam or hot vapors, sequela
+- id: t_X77_1XXA
+  type: terminal
+  code: X77.1XXA
+  description: Intentional self-harm by hot tap water, initial encounter
+- id: t_X77_1XXD
+  type: terminal
+  code: X77.1XXD
+  description: Intentional self-harm by hot tap water, subsequent encounter
+- id: t_X77_1XXS
+  type: terminal
+  code: X77.1XXS
+  description: Intentional self-harm by hot tap water, sequela
+- id: t_X77_2XXA
+  type: terminal
+  code: X77.2XXA
+  description: Intentional self-harm by other hot fluids, initial encounter
+- id: t_X77_2XXD
+  type: terminal
+  code: X77.2XXD
+  description: Intentional self-harm by other hot fluids, subsequent encounter
+- id: t_X77_2XXS
+  type: terminal
+  code: X77.2XXS
+  description: Intentional self-harm by other hot fluids, sequela
+- id: t_X77_3XXA
+  type: terminal
+  code: X77.3XXA
+  description: Intentional self-harm by hot household appliances, initial encounter
+- id: t_X77_3XXD
+  type: terminal
+  code: X77.3XXD
+  description: Intentional self-harm by hot household appliances, subsequent encounter
+- id: t_X77_3XXS
+  type: terminal
+  code: X77.3XXS
+  description: Intentional self-harm by hot household appliances, sequela
+- id: t_X77_8XXA
+  type: terminal
+  code: X77.8XXA
+  description: Intentional self-harm by other hot objects, initial encounter
+- id: t_X77_8XXD
+  type: terminal
+  code: X77.8XXD
+  description: Intentional self-harm by other hot objects, subsequent encounter
+- id: t_X77_8XXS
+  type: terminal
+  code: X77.8XXS
+  description: Intentional self-harm by other hot objects, sequela
+- id: t_X77_9XXA
+  type: terminal
+  code: X77.9XXA
+  description: Intentional self-harm by unspecified hot objects, initial encounter
+- id: t_X77_9XXD
+  type: terminal
+  code: X77.9XXD
+  description: Intentional self-harm by unspecified hot objects, subsequent encounter
+- id: t_X77_9XXS
+  type: terminal
+  code: X77.9XXS
+  description: Intentional self-harm by unspecified hot objects, sequela

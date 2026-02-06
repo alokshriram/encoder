@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C25
+  title: Malignant neoplasm of pancreas
+  description: Guided coding for malignant neoplasm of pancreas
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C25
+nodes:
+- id: q_C25
+  type: question
+  question: 'Select the specific type of malignant neoplasm of pancreas:'
+  answers:
+  - text: head of pancreas
+    code: head_of_pancreas
+    next: t_C25_0
+  - text: body of pancreas
+    code: body_of_pancreas
+    next: t_C25_1
+  - text: tail of pancreas
+    code: tail_of_pancreas
+    next: t_C25_2
+  - text: pancreatic duct
+    code: pancreatic_duct
+    next: t_C25_3
+  - text: endocrine pancreas
+    code: endocrine_pancreas
+    next: t_C25_4
+  - text: other parts of pancreas
+    code: other_parts_of_pancreas
+    next: t_C25_7
+  - text: overlapping sites of pancreas
+    code: overlapping_sites_of_pancreas
+    next: t_C25_8
+  - text: unspecified
+    code: unspecified
+    next: t_C25_9
+- id: t_C25_0
+  type: terminal
+  code: C25.0
+  description: Malignant neoplasm of head of pancreas
+- id: t_C25_1
+  type: terminal
+  code: C25.1
+  description: Malignant neoplasm of body of pancreas
+- id: t_C25_2
+  type: terminal
+  code: C25.2
+  description: Malignant neoplasm of tail of pancreas
+- id: t_C25_3
+  type: terminal
+  code: C25.3
+  description: Malignant neoplasm of pancreatic duct
+- id: t_C25_4
+  type: terminal
+  code: C25.4
+  description: Malignant neoplasm of endocrine pancreas
+- id: t_C25_7
+  type: terminal
+  code: C25.7
+  description: Malignant neoplasm of other parts of pancreas
+- id: t_C25_8
+  type: terminal
+  code: C25.8
+  description: Malignant neoplasm of overlapping sites of pancreas
+- id: t_C25_9
+  type: terminal
+  code: C25.9
+  description: Malignant neoplasm of pancreas, unspecified

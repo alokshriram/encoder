@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N25
+  title: Disorders resulting from impaired renal tubular function
+  description: Guided coding for disorders resulting from impaired renal tubular function
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N25
+nodes:
+- id: q_N25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Renal osteodystrophy
+    code: renal_osteodystrophy
+    next: t_N25_0
+  - text: Nephrogenic diabetes insipidus
+    code: nephrogenic_diabetes_insipidus
+    next: t_N25_1
+  - text: Other disorders resulting from impaired renal tubular function
+    code: other_disorders_resulting_from
+    next: q_N25_8
+  - text: Disorder resulting from impaired renal tubular function, unspecified
+    code: disorder_resulting_from_impair
+    next: t_N25_9
+- id: q_N25_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Secondary hyperparathyroidism of renal origin
+    code: secondary_hyperparathyroidism_
+    next: t_N25_81
+  - text: Other disorders resulting from impaired renal tubular function
+    code: other_disorders_resulting_from
+    next: t_N25_89
+- id: t_N25_0
+  type: terminal
+  code: N25.0
+  description: Renal osteodystrophy
+- id: t_N25_1
+  type: terminal
+  code: N25.1
+  description: Nephrogenic diabetes insipidus
+- id: t_N25_81
+  type: terminal
+  code: N25.81
+  description: Secondary hyperparathyroidism of renal origin
+- id: t_N25_89
+  type: terminal
+  code: N25.89
+  description: Other disorders resulting from impaired renal tubular function
+- id: t_N25_9
+  type: terminal
+  code: N25.9
+  description: Disorder resulting from impaired renal tubular function, unspecified

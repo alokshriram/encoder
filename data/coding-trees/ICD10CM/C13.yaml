@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C13
+  title: Malignant neoplasm of hypopharynx
+  description: Guided coding for malignant neoplasm of hypopharynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C13
+nodes:
+- id: q_C13
+  type: question
+  question: 'Select the specific type of malignant neoplasm of hypopharynx:'
+  answers:
+  - text: postcricoid region
+    code: postcricoid_region
+    next: t_C13_0
+  - text: aryepiglottic fold, hypopharyngeal aspect
+    code: aryepiglottic_fold_hypopharyng
+    next: t_C13_1
+  - text: posterior wall of hypopharynx
+    code: posterior_wall_of_hypopharynx
+    next: t_C13_2
+  - text: overlapping sites of hypopharynx
+    code: overlapping_sites_of_hypophary
+    next: t_C13_8
+  - text: unspecified
+    code: unspecified
+    next: t_C13_9
+- id: t_C13_0
+  type: terminal
+  code: C13.0
+  description: Malignant neoplasm of postcricoid region
+- id: t_C13_1
+  type: terminal
+  code: C13.1
+  description: Malignant neoplasm of aryepiglottic fold, hypopharyngeal aspect
+- id: t_C13_2
+  type: terminal
+  code: C13.2
+  description: Malignant neoplasm of posterior wall of hypopharynx
+- id: t_C13_8
+  type: terminal
+  code: C13.8
+  description: Malignant neoplasm of overlapping sites of hypopharynx
+- id: t_C13_9
+  type: terminal
+  code: C13.9
+  description: Malignant neoplasm of hypopharynx, unspecified

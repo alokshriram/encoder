@@ -1,0 +1,274 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H81
+  title: Disorders of vestibular function
+  description: Guided coding for disorders of vestibular function
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H81
+nodes:
+- id: q_H81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Meniere's disease
+    code: meniere_s_disease
+    next: q_H81_0
+  - text: Benign paroxysmal vertigo
+    code: benign_paroxysmal_vertigo
+    next: q_H81_1
+  - text: Vestibular neuronitis
+    code: vestibular_neuronitis
+    next: q_H81_2
+  - text: Other peripheral vertigo
+    code: other_peripheral_vertigo
+    next: q_H81_3
+  - text: Vertigo of central origin
+    code: vertigo_of_central_origin
+    next: t_H81_4
+  - text: Other disorders of vestibular function
+    code: other_disorders_of_vestibular_
+    next: q_H81_8X
+  - text: Unspecified disorder of vestibular function
+    code: unspecified_disorder_of_vestib
+    next: q_H81_9
+- id: q_H81_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H81_01
+  - text: left ear
+    code: left_ear
+    next: t_H81_02
+  - text: bilateral
+    code: bilateral
+    next: t_H81_03
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_09
+- id: q_H81_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_10
+  - text: right ear
+    code: right_ear
+    next: t_H81_11
+  - text: left ear
+    code: left_ear
+    next: t_H81_12
+  - text: bilateral
+    code: bilateral
+    next: t_H81_13
+- id: q_H81_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_20
+  - text: right ear
+    code: right_ear
+    next: t_H81_21
+  - text: left ear
+    code: left_ear
+    next: t_H81_22
+  - text: bilateral
+    code: bilateral
+    next: t_H81_23
+- id: q_H81_31
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H81_311
+  - text: left ear
+    code: left_ear
+    next: t_H81_312
+  - text: bilateral
+    code: bilateral
+    next: t_H81_313
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_319
+- id: q_H81_39
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H81_391
+  - text: left ear
+    code: left_ear
+    next: t_H81_392
+  - text: bilateral
+    code: bilateral
+    next: t_H81_393
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_399
+- id: q_H81_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Aural vertigo
+    code: aural_vertigo
+    next: q_H81_31
+  - text: Other peripheral vertigo
+    code: other_peripheral_vertigo
+    next: q_H81_39
+- id: q_H81_8X
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right ear
+    code: right_ear
+    next: t_H81_8X1
+  - text: left ear
+    code: left_ear
+    next: t_H81_8X2
+  - text: bilateral
+    code: bilateral
+    next: t_H81_8X3
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_8X9
+- id: q_H81_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified ear
+    code: unspecified_ear
+    next: t_H81_90
+  - text: right ear
+    code: right_ear
+    next: t_H81_91
+  - text: left ear
+    code: left_ear
+    next: t_H81_92
+  - text: bilateral
+    code: bilateral
+    next: t_H81_93
+- id: t_H81_01
+  type: terminal
+  code: H81.01
+  description: Meniere's disease, right ear
+- id: t_H81_02
+  type: terminal
+  code: H81.02
+  description: Meniere's disease, left ear
+- id: t_H81_03
+  type: terminal
+  code: H81.03
+  description: Meniere's disease, bilateral
+- id: t_H81_09
+  type: terminal
+  code: H81.09
+  description: Meniere's disease, unspecified ear
+- id: t_H81_10
+  type: terminal
+  code: H81.10
+  description: Benign paroxysmal vertigo, unspecified ear
+- id: t_H81_11
+  type: terminal
+  code: H81.11
+  description: Benign paroxysmal vertigo, right ear
+- id: t_H81_12
+  type: terminal
+  code: H81.12
+  description: Benign paroxysmal vertigo, left ear
+- id: t_H81_13
+  type: terminal
+  code: H81.13
+  description: Benign paroxysmal vertigo, bilateral
+- id: t_H81_20
+  type: terminal
+  code: H81.20
+  description: Vestibular neuronitis, unspecified ear
+- id: t_H81_21
+  type: terminal
+  code: H81.21
+  description: Vestibular neuronitis, right ear
+- id: t_H81_22
+  type: terminal
+  code: H81.22
+  description: Vestibular neuronitis, left ear
+- id: t_H81_23
+  type: terminal
+  code: H81.23
+  description: Vestibular neuronitis, bilateral
+- id: t_H81_311
+  type: terminal
+  code: H81.311
+  description: Aural vertigo, right ear
+- id: t_H81_312
+  type: terminal
+  code: H81.312
+  description: Aural vertigo, left ear
+- id: t_H81_313
+  type: terminal
+  code: H81.313
+  description: Aural vertigo, bilateral
+- id: t_H81_319
+  type: terminal
+  code: H81.319
+  description: Aural vertigo, unspecified ear
+- id: t_H81_391
+  type: terminal
+  code: H81.391
+  description: Other peripheral vertigo, right ear
+- id: t_H81_392
+  type: terminal
+  code: H81.392
+  description: Other peripheral vertigo, left ear
+- id: t_H81_393
+  type: terminal
+  code: H81.393
+  description: Other peripheral vertigo, bilateral
+- id: t_H81_399
+  type: terminal
+  code: H81.399
+  description: Other peripheral vertigo, unspecified ear
+- id: t_H81_4
+  type: terminal
+  code: H81.4
+  description: Vertigo of central origin
+- id: t_H81_8X1
+  type: terminal
+  code: H81.8X1
+  description: Other disorders of vestibular function, right ear
+- id: t_H81_8X2
+  type: terminal
+  code: H81.8X2
+  description: Other disorders of vestibular function, left ear
+- id: t_H81_8X3
+  type: terminal
+  code: H81.8X3
+  description: Other disorders of vestibular function, bilateral
+- id: t_H81_8X9
+  type: terminal
+  code: H81.8X9
+  description: Other disorders of vestibular function, unspecified ear
+- id: t_H81_90
+  type: terminal
+  code: H81.90
+  description: Unspecified disorder of vestibular function, unspecified ear
+- id: t_H81_91
+  type: terminal
+  code: H81.91
+  description: Unspecified disorder of vestibular function, right ear
+- id: t_H81_92
+  type: terminal
+  code: H81.92
+  description: Unspecified disorder of vestibular function, left ear
+- id: t_H81_93
+  type: terminal
+  code: H81.93
+  description: Unspecified disorder of vestibular function, bilateral

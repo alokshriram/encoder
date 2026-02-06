@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X10
+  title: Contact with hot drinks, food, fats and cooking oils
+  description: Guided coding for contact with hot drinks, food, fats and cooking oils
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X10
+nodes:
+- id: q_X10
+  type: question
+  question: 'Select the specific type of contact with hot drinks, food, fats and cooking oils:'
+  answers:
+  - text: drinks
+    code: drinks
+    next: q_X10_0
+  - text: food
+    code: food
+    next: q_X10_1
+  - text: fats and cooking oils
+    code: fats_and_cooking_oils
+    next: q_X10_2
+- id: q_X10_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X10_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X10_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X10_0XXS
+- id: q_X10_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X10_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X10_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X10_1XXS
+- id: q_X10_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X10_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X10_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X10_2XXS
+- id: t_X10_0XXA
+  type: terminal
+  code: X10.0XXA
+  description: Contact with hot drinks, initial encounter
+- id: t_X10_0XXD
+  type: terminal
+  code: X10.0XXD
+  description: Contact with hot drinks, subsequent encounter
+- id: t_X10_0XXS
+  type: terminal
+  code: X10.0XXS
+  description: Contact with hot drinks, sequela
+- id: t_X10_1XXA
+  type: terminal
+  code: X10.1XXA
+  description: Contact with hot food, initial encounter
+- id: t_X10_1XXD
+  type: terminal
+  code: X10.1XXD
+  description: Contact with hot food, subsequent encounter
+- id: t_X10_1XXS
+  type: terminal
+  code: X10.1XXS
+  description: Contact with hot food, sequela
+- id: t_X10_2XXA
+  type: terminal
+  code: X10.2XXA
+  description: Contact with fats and cooking oils, initial encounter
+- id: t_X10_2XXD
+  type: terminal
+  code: X10.2XXD
+  description: Contact with fats and cooking oils, subsequent encounter
+- id: t_X10_2XXS
+  type: terminal
+  code: X10.2XXS
+  description: Contact with fats and cooking oils, sequela

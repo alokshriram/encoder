@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N88
+  title: Other noninflammatory disorders of cervix uteri
+  description: Guided coding for other noninflammatory disorders of cervix uteri
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N88
+nodes:
+- id: q_N88
+  type: question
+  question: 'Select the specific type of other noninflammatory disorders of cervix uteri:'
+  answers:
+  - text: Leukoplakia of cervix uteri
+    code: leukoplakia_of_cervix_uteri
+    next: t_N88_0
+  - text: Old laceration of cervix uteri
+    code: old_laceration_of_cervix_uteri
+    next: t_N88_1
+  - text: Stricture and stenosis of cervix uteri
+    code: stricture_and_stenosis_of_cerv
+    next: t_N88_2
+  - text: Incompetence of cervix uteri
+    code: incompetence_of_cervix_uteri
+    next: t_N88_3
+  - text: Hypertrophic elongation of cervix uteri
+    code: hypertrophic_elongation_of_cer
+    next: t_N88_4
+  - text: specified noninflammatory disorders of cervix uteri
+    code: specified_noninflammatory_diso
+    next: t_N88_8
+  - text: Noninflammatory disorder of cervix uteri, unspecified
+    code: noninflammatory_disorder_of_ce
+    next: t_N88_9
+- id: t_N88_0
+  type: terminal
+  code: N88.0
+  description: Leukoplakia of cervix uteri
+- id: t_N88_1
+  type: terminal
+  code: N88.1
+  description: Old laceration of cervix uteri
+- id: t_N88_2
+  type: terminal
+  code: N88.2
+  description: Stricture and stenosis of cervix uteri
+- id: t_N88_3
+  type: terminal
+  code: N88.3
+  description: Incompetence of cervix uteri
+- id: t_N88_4
+  type: terminal
+  code: N88.4
+  description: Hypertrophic elongation of cervix uteri
+- id: t_N88_8
+  type: terminal
+  code: N88.8
+  description: Other specified noninflammatory disorders of cervix uteri
+- id: t_N88_9
+  type: terminal
+  code: N88.9
+  description: Noninflammatory disorder of cervix uteri, unspecified

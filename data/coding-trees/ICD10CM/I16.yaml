@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I16
+  title: Hypertensive crisis
+  description: Guided coding for hypertensive crisis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I16
+nodes:
+- id: q_I16
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: urgency
+    code: urgency
+    next: t_I16_0
+  - text: emergency
+    code: emergency
+    next: t_I16_1
+  - text: unspecified
+    code: unspecified
+    next: t_I16_9
+- id: t_I16_0
+  type: terminal
+  code: I16.0
+  description: Hypertensive urgency
+- id: t_I16_1
+  type: terminal
+  code: I16.1
+  description: Hypertensive emergency
+- id: t_I16_9
+  type: terminal
+  code: I16.9
+  description: Hypertensive crisis, unspecified

@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q65
+  title: Congenital deformities of hip
+  description: Guided coding for congenital deformities of hip
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q65
+nodes:
+- id: q_Q65
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: dislocation of hip, unilateral
+    code: dislocation_of_hip_unilateral
+    next: q_Q65_0
+  - text: dislocation of hip, bilateral
+    code: dislocation_of_hip_bilateral
+    next: t_Q65_1
+  - text: dislocation of hip, unspecified
+    code: dislocation_of_hip_unspecified
+    next: t_Q65_2
+  - text: partial dislocation of hip, unilateral
+    code: partial_dislocation_of_hip_uni
+    next: q_Q65_3
+  - text: partial dislocation of hip, bilateral
+    code: partial_dislocation_of_hip_bil
+    next: t_Q65_4
+  - text: partial dislocation of hip, unspecified
+    code: partial_dislocation_of_hip_uns
+    next: t_Q65_5
+  - text: unstable hip
+    code: unstable_hip
+    next: t_Q65_6
+  - text: Other congenital deformities of hip
+    code: other_congenital_deformities_o
+    next: q_Q65_8
+  - text: deformity of hip, unspecified
+    code: deformity_of_hip_unspecified
+    next: t_Q65_9
+- id: q_Q65_0
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip, unilateral
+    code: unspecified_hip_unilateral
+    next: t_Q65_00
+  - text: right hip, unilateral
+    code: right_hip_unilateral
+    next: t_Q65_01
+  - text: left hip, unilateral
+    code: left_hip_unilateral
+    next: t_Q65_02
+- id: q_Q65_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip, unilateral
+    code: unspecified_hip_unilateral
+    next: t_Q65_30
+  - text: right hip, unilateral
+    code: right_hip_unilateral
+    next: t_Q65_31
+  - text: left hip, unilateral
+    code: left_hip_unilateral
+    next: t_Q65_32
+- id: q_Q65_8
+  type: question
+  question: 'Select the specific type of other congenital deformities of hip:'
+  answers:
+  - text: Congenital coxa valga
+    code: congenital_coxa_valga
+    next: t_Q65_81
+  - text: Congenital coxa vara
+    code: congenital_coxa_vara
+    next: t_Q65_82
+  - text: specified congenital deformities of hip
+    code: specified_congenital_deformiti
+    next: t_Q65_89
+- id: t_Q65_00
+  type: terminal
+  code: Q65.00
+  description: Congenital dislocation of unspecified hip, unilateral
+- id: t_Q65_01
+  type: terminal
+  code: Q65.01
+  description: Congenital dislocation of right hip, unilateral
+- id: t_Q65_02
+  type: terminal
+  code: Q65.02
+  description: Congenital dislocation of left hip, unilateral
+- id: t_Q65_1
+  type: terminal
+  code: Q65.1
+  description: Congenital dislocation of hip, bilateral
+- id: t_Q65_2
+  type: terminal
+  code: Q65.2
+  description: Congenital dislocation of hip, unspecified
+- id: t_Q65_30
+  type: terminal
+  code: Q65.30
+  description: Congenital partial dislocation of unspecified hip, unilateral
+- id: t_Q65_31
+  type: terminal
+  code: Q65.31
+  description: Congenital partial dislocation of right hip, unilateral
+- id: t_Q65_32
+  type: terminal
+  code: Q65.32
+  description: Congenital partial dislocation of left hip, unilateral
+- id: t_Q65_4
+  type: terminal
+  code: Q65.4
+  description: Congenital partial dislocation of hip, bilateral
+- id: t_Q65_5
+  type: terminal
+  code: Q65.5
+  description: Congenital partial dislocation of hip, unspecified
+- id: t_Q65_6
+  type: terminal
+  code: Q65.6
+  description: Congenital unstable hip
+- id: t_Q65_81
+  type: terminal
+  code: Q65.81
+  description: Congenital coxa valga
+- id: t_Q65_82
+  type: terminal
+  code: Q65.82
+  description: Congenital coxa vara
+- id: t_Q65_89
+  type: terminal
+  code: Q65.89
+  description: Other specified congenital deformities of hip
+- id: t_Q65_9
+  type: terminal
+  code: Q65.9
+  description: Congenital deformity of hip, unspecified

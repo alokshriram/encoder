@@ -1,0 +1,526 @@
+tree:
+  code_system: ICD10CM
+  entry_code: L03
+  title: Cellulitis and acute lymphangitis
+  description: Guided coding for cellulitis and acute lymphangitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_L03
+nodes:
+- id: q_L03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of finger and toe
+    code: of_finger_and_toe
+    next: q_L03_0
+  - text: of other parts of limb
+    code: of_other_parts_of_limb
+    next: q_L03_1
+  - text: of face and neck
+    code: of_face_and_neck
+    next: q_L03_2
+  - text: of trunk
+    code: of_trunk
+    next: q_L03_3
+  - text: of other sites
+    code: of_other_sites
+    next: q_L03_8
+  - text: unspecified
+    code: unspecified
+    next: q_L03_9
+- id: q_L03_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right finger
+    code: right_finger
+    next: t_L03_011
+  - text: left finger
+    code: left_finger
+    next: t_L03_012
+  - text: unspecified finger
+    code: unspecified_finger
+    next: t_L03_019
+- id: q_L03_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right finger
+    code: right_finger
+    next: t_L03_021
+  - text: left finger
+    code: left_finger
+    next: t_L03_022
+  - text: unspecified finger
+    code: unspecified_finger
+    next: t_L03_029
+- id: q_L03_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right toe
+    code: right_toe
+    next: t_L03_031
+  - text: left toe
+    code: left_toe
+    next: t_L03_032
+  - text: unspecified toe
+    code: unspecified_toe
+    next: t_L03_039
+- id: q_L03_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right toe
+    code: right_toe
+    next: t_L03_041
+  - text: left toe
+    code: left_toe
+    next: t_L03_042
+  - text: unspecified toe
+    code: unspecified_toe
+    next: t_L03_049
+- id: q_L03_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: of finger
+    code: of_finger
+    next: q_L03_01
+  - text: Acute lymphangitis of finger
+    code: acute_lymphangitis_of_finger
+    next: q_L03_02
+  - text: of toe
+    code: of_toe
+    next: q_L03_03
+  - text: Acute lymphangitis of toe
+    code: acute_lymphangitis_of_toe
+    next: q_L03_04
+- id: q_L03_11
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axilla
+    code: right_axilla
+    next: t_L03_111
+  - text: left axilla
+    code: left_axilla
+    next: t_L03_112
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_L03_113
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_L03_114
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_L03_115
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_L03_116
+  - text: unspecified part of limb
+    code: unspecified_part_of_limb
+    next: t_L03_119
+- id: q_L03_12
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right axilla
+    code: right_axilla
+    next: t_L03_121
+  - text: left axilla
+    code: left_axilla
+    next: t_L03_122
+  - text: right upper limb
+    code: right_upper_limb
+    next: t_L03_123
+  - text: left upper limb
+    code: left_upper_limb
+    next: t_L03_124
+  - text: right lower limb
+    code: right_lower_limb
+    next: t_L03_125
+  - text: left lower limb
+    code: left_lower_limb
+    next: t_L03_126
+  - text: unspecified part of limb
+    code: unspecified_part_of_limb
+    next: t_L03_129
+- id: q_L03_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of other parts of limb
+    code: of_other_parts_of_limb
+    next: q_L03_11
+  - text: Acute lymphangitis of other parts of limb
+    code: acute_lymphangitis_of_other_pa
+    next: q_L03_12
+- id: q_L03_21
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: of face
+    code: of_face
+    next: t_L03_211
+  - text: Acute lymphangitis of face
+    code: acute_lymphangitis_of_face
+    next: t_L03_212
+  - text: Periorbital cellulitis
+    code: periorbital_cellulitis
+    next: t_L03_213
+- id: q_L03_22
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: of neck
+    code: of_neck
+    next: t_L03_221
+  - text: Acute lymphangitis of neck
+    code: acute_lymphangitis_of_neck
+    next: t_L03_222
+- id: q_L03_2
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Cellulitis and acute lymphangitis of face
+    code: cellulitis_and_acute_lymphangi
+    next: q_L03_21
+  - text: neck
+    code: neck
+    next: q_L03_22
+- id: q_L03_31
+  type: question
+  question: 'Select the specific type of cellulitis of trunk:'
+  answers:
+  - text: abdominal wall
+    code: abdominal_wall
+    next: t_L03_311
+  - text: back [any part except buttock]
+    code: back_any_part_except_buttock
+    next: t_L03_312
+  - text: chest wall
+    code: chest_wall
+    next: t_L03_313
+  - text: groin
+    code: groin
+    next: t_L03_314
+  - text: perineum
+    code: perineum
+    next: t_L03_315
+  - text: umbilicus
+    code: umbilicus
+    next: t_L03_316
+  - text: buttock
+    code: buttock
+    next: t_L03_317
+  - text: unspecified
+    code: unspecified
+    next: t_L03_319
+  - text: flank
+    code: flank
+    next: t_L03_31A
+- id: q_L03_32
+  type: question
+  question: 'Select the specific type of acute lymphangitis of trunk:'
+  answers:
+  - text: abdominal wall
+    code: abdominal_wall
+    next: t_L03_321
+  - text: back [any part except buttock]
+    code: back_any_part_except_buttock
+    next: t_L03_322
+  - text: chest wall
+    code: chest_wall
+    next: t_L03_323
+  - text: groin
+    code: groin
+    next: t_L03_324
+  - text: perineum
+    code: perineum
+    next: t_L03_325
+  - text: umbilicus
+    code: umbilicus
+    next: t_L03_326
+  - text: buttock
+    code: buttock
+    next: t_L03_327
+  - text: unspecified
+    code: unspecified
+    next: t_L03_329
+  - text: flank
+    code: flank
+    next: t_L03_32A
+- id: q_L03_3
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: of trunk
+    code: of_trunk
+    next: q_L03_31
+  - text: Acute lymphangitis of trunk
+    code: acute_lymphangitis_of_trunk
+    next: q_L03_32
+- id: q_L03_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: head [any part, except face]
+    code: head_any_part_except_face
+    next: t_L03_811
+  - text: Cellulitis of other sites
+    code: cellulitis_of_other_sites
+    next: t_L03_818
+- id: q_L03_89
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: head [any part, except face]
+    code: head_any_part_except_face
+    next: t_L03_891
+  - text: Acute lymphangitis of other sites
+    code: acute_lymphangitis_of_other_si
+    next: t_L03_898
+- id: q_L03_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of other sites
+    code: of_other_sites
+    next: q_L03_81
+  - text: Acute lymphangitis of other sites
+    code: acute_lymphangitis_of_other_si
+    next: q_L03_89
+- id: q_L03_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cellulitis, unspecified
+    code: cellulitis_unspecified
+    next: t_L03_90
+  - text: Acute lymphangitis, unspecified
+    code: acute_lymphangitis_unspecified
+    next: t_L03_91
+- id: t_L03_011
+  type: terminal
+  code: L03.011
+  description: Cellulitis of right finger
+- id: t_L03_012
+  type: terminal
+  code: L03.012
+  description: Cellulitis of left finger
+- id: t_L03_019
+  type: terminal
+  code: L03.019
+  description: Cellulitis of unspecified finger
+- id: t_L03_021
+  type: terminal
+  code: L03.021
+  description: Acute lymphangitis of right finger
+- id: t_L03_022
+  type: terminal
+  code: L03.022
+  description: Acute lymphangitis of left finger
+- id: t_L03_029
+  type: terminal
+  code: L03.029
+  description: Acute lymphangitis of unspecified finger
+- id: t_L03_031
+  type: terminal
+  code: L03.031
+  description: Cellulitis of right toe
+- id: t_L03_032
+  type: terminal
+  code: L03.032
+  description: Cellulitis of left toe
+- id: t_L03_039
+  type: terminal
+  code: L03.039
+  description: Cellulitis of unspecified toe
+- id: t_L03_041
+  type: terminal
+  code: L03.041
+  description: Acute lymphangitis of right toe
+- id: t_L03_042
+  type: terminal
+  code: L03.042
+  description: Acute lymphangitis of left toe
+- id: t_L03_049
+  type: terminal
+  code: L03.049
+  description: Acute lymphangitis of unspecified toe
+- id: t_L03_111
+  type: terminal
+  code: L03.111
+  description: Cellulitis of right axilla
+- id: t_L03_112
+  type: terminal
+  code: L03.112
+  description: Cellulitis of left axilla
+- id: t_L03_113
+  type: terminal
+  code: L03.113
+  description: Cellulitis of right upper limb
+- id: t_L03_114
+  type: terminal
+  code: L03.114
+  description: Cellulitis of left upper limb
+- id: t_L03_115
+  type: terminal
+  code: L03.115
+  description: Cellulitis of right lower limb
+- id: t_L03_116
+  type: terminal
+  code: L03.116
+  description: Cellulitis of left lower limb
+- id: t_L03_119
+  type: terminal
+  code: L03.119
+  description: Cellulitis of unspecified part of limb
+- id: t_L03_121
+  type: terminal
+  code: L03.121
+  description: Acute lymphangitis of right axilla
+- id: t_L03_122
+  type: terminal
+  code: L03.122
+  description: Acute lymphangitis of left axilla
+- id: t_L03_123
+  type: terminal
+  code: L03.123
+  description: Acute lymphangitis of right upper limb
+- id: t_L03_124
+  type: terminal
+  code: L03.124
+  description: Acute lymphangitis of left upper limb
+- id: t_L03_125
+  type: terminal
+  code: L03.125
+  description: Acute lymphangitis of right lower limb
+- id: t_L03_126
+  type: terminal
+  code: L03.126
+  description: Acute lymphangitis of left lower limb
+- id: t_L03_129
+  type: terminal
+  code: L03.129
+  description: Acute lymphangitis of unspecified part of limb
+- id: t_L03_211
+  type: terminal
+  code: L03.211
+  description: Cellulitis of face
+- id: t_L03_212
+  type: terminal
+  code: L03.212
+  description: Acute lymphangitis of face
+- id: t_L03_213
+  type: terminal
+  code: L03.213
+  description: Periorbital cellulitis
+- id: t_L03_221
+  type: terminal
+  code: L03.221
+  description: Cellulitis of neck
+- id: t_L03_222
+  type: terminal
+  code: L03.222
+  description: Acute lymphangitis of neck
+- id: t_L03_311
+  type: terminal
+  code: L03.311
+  description: Cellulitis of abdominal wall
+- id: t_L03_312
+  type: terminal
+  code: L03.312
+  description: Cellulitis of back [any part except buttock]
+- id: t_L03_313
+  type: terminal
+  code: L03.313
+  description: Cellulitis of chest wall
+- id: t_L03_314
+  type: terminal
+  code: L03.314
+  description: Cellulitis of groin
+- id: t_L03_315
+  type: terminal
+  code: L03.315
+  description: Cellulitis of perineum
+- id: t_L03_316
+  type: terminal
+  code: L03.316
+  description: Cellulitis of umbilicus
+- id: t_L03_317
+  type: terminal
+  code: L03.317
+  description: Cellulitis of buttock
+- id: t_L03_319
+  type: terminal
+  code: L03.319
+  description: Cellulitis of trunk, unspecified
+- id: t_L03_31A
+  type: terminal
+  code: L03.31A
+  description: Cellulitis of flank
+- id: t_L03_321
+  type: terminal
+  code: L03.321
+  description: Acute lymphangitis of abdominal wall
+- id: t_L03_322
+  type: terminal
+  code: L03.322
+  description: Acute lymphangitis of back [any part except buttock]
+- id: t_L03_323
+  type: terminal
+  code: L03.323
+  description: Acute lymphangitis of chest wall
+- id: t_L03_324
+  type: terminal
+  code: L03.324
+  description: Acute lymphangitis of groin
+- id: t_L03_325
+  type: terminal
+  code: L03.325
+  description: Acute lymphangitis of perineum
+- id: t_L03_326
+  type: terminal
+  code: L03.326
+  description: Acute lymphangitis of umbilicus
+- id: t_L03_327
+  type: terminal
+  code: L03.327
+  description: Acute lymphangitis of buttock
+- id: t_L03_329
+  type: terminal
+  code: L03.329
+  description: Acute lymphangitis of trunk, unspecified
+- id: t_L03_32A
+  type: terminal
+  code: L03.32A
+  description: Acute lymphangitis of flank
+- id: t_L03_811
+  type: terminal
+  code: L03.811
+  description: Cellulitis of head [any part, except face]
+- id: t_L03_818
+  type: terminal
+  code: L03.818
+  description: Cellulitis of other sites
+- id: t_L03_891
+  type: terminal
+  code: L03.891
+  description: Acute lymphangitis of head [any part, except face]
+- id: t_L03_898
+  type: terminal
+  code: L03.898
+  description: Acute lymphangitis of other sites
+- id: t_L03_90
+  type: terminal
+  code: L03.90
+  description: Cellulitis, unspecified
+- id: t_L03_91
+  type: terminal
+  code: L03.91
+  description: Acute lymphangitis, unspecified

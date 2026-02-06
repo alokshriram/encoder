@@ -1,0 +1,179 @@
+tree:
+  code_system: ICD10CM
+  entry_code: G97
+  title: Intraoperative and postprocedural complications and disorders of nervous system, not elsewhere classified
+  description: Guided coding for intraoperative and postprocedural complications and disorders of nervous system, not elsewhere
+    classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_G97
+nodes:
+- id: q_G97
+  type: question
+  question: 'Select the specific type of intraoperative and postprocedural complications and disorders of nervous system,
+    not elsewhere classified:'
+  answers:
+  - text: Cerebrospinal fluid leak from spinal puncture
+    code: cerebrospinal_fluid_leak_from_
+    next: t_G97_0
+  - text: Other reaction to spinal and lumbar puncture
+    code: other_reaction_to_spinal_and_l
+    next: t_G97_1
+  - text: Intracranial hypotension following ventricular shunting
+    code: intracranial_hypotension_follo
+    next: t_G97_2
+  - text: hemorrhage and hematoma of a nervous system organ or structure complicating a procedure
+    code: hemorrhage_and_hematoma_of_a_n
+    next: q_G97_3
+  - text: Accidental puncture and laceration of a nervous system organ or structure during a procedure
+    code: accidental_puncture_and_lacera
+    next: q_G97_4
+  - text: Postprocedural hemorrhage of a nervous system organ or structure following a procedure
+    code: postprocedural_hemorrhage_of_a
+    next: q_G97_5
+  - text: Postprocedural hematoma and seroma of a nervous system organ or structure following a procedure
+    code: postprocedural_hematoma_and_se
+    next: q_G97_6
+  - text: Other intraoperative and postprocedural complications and disorders of nervous system
+    code: other_intraoperative_and_postp
+    next: q_G97_8
+- id: q_G97_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nervous system procedure
+    code: nervous_system_procedure
+    next: t_G97_31
+  - text: other procedure
+    code: other_procedure
+    next: t_G97_32
+- id: q_G97_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: or laceration of dura during a procedure
+    code: or_laceration_of_dura_during_a
+    next: t_G97_41
+  - text: other nervous system organ or structure during a nervous system procedure
+    code: other_nervous_system_organ_or_
+    next: t_G97_48
+  - text: other nervous system organ or structure during other procedure
+    code: other_nervous_system_organ_or__2
+    next: t_G97_49
+- id: q_G97_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: nervous system procedure
+    code: nervous_system_procedure
+    next: t_G97_51
+  - text: other procedure
+    code: other_procedure
+    next: t_G97_52
+- id: q_G97_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: of a nervous system organ or structure following a nervous system procedure
+    code: of_a_nervous_system_organ_or_s
+    next: t_G97_61
+  - text: of a nervous system organ or structure following other procedure
+    code: of_a_nervous_system_organ_or_s_2
+    next: t_G97_62
+  - text: seroma of a nervous system organ or structure following a nervous system procedure
+    code: seroma_of_a_nervous_system_org
+    next: t_G97_63
+  - text: seroma of a nervous system organ or structure following other procedure
+    code: seroma_of_a_nervous_system_org_2
+    next: t_G97_64
+- id: q_G97_8
+  type: question
+  question: 'Select the specific type of other intraoperative and postprocedural complications and disorders of nervous system:'
+  answers:
+  - text: complications of nervous system
+    code: complications_of_nervous_syste
+    next: t_G97_81
+  - text: postprocedural complications and disorders of nervous system
+    code: postprocedural_complications_a
+    next: t_G97_82
+  - text: Intracranial hypotension following lumbar cerebrospinal fluid shunting
+    code: intracranial_hypotension_follo
+    next: t_G97_83
+  - text: Intracranial hypotension following other procedure
+    code: intracranial_hypotension_follo_2
+    next: t_G97_84
+- id: t_G97_0
+  type: terminal
+  code: G97.0
+  description: Cerebrospinal fluid leak from spinal puncture
+- id: t_G97_1
+  type: terminal
+  code: G97.1
+  description: Other reaction to spinal and lumbar puncture
+- id: t_G97_2
+  type: terminal
+  code: G97.2
+  description: Intracranial hypotension following ventricular shunting
+- id: t_G97_31
+  type: terminal
+  code: G97.31
+  description: Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating a nervous system
+    procedure
+- id: t_G97_32
+  type: terminal
+  code: G97.32
+  description: Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating other procedure
+- id: t_G97_41
+  type: terminal
+  code: G97.41
+  description: Accidental puncture or laceration of dura during a procedure
+- id: t_G97_48
+  type: terminal
+  code: G97.48
+  description: Accidental puncture and laceration of other nervous system organ or structure during a nervous system procedure
+- id: t_G97_49
+  type: terminal
+  code: G97.49
+  description: Accidental puncture and laceration of other nervous system organ or structure during other procedure
+- id: t_G97_51
+  type: terminal
+  code: G97.51
+  description: Postprocedural hemorrhage of a nervous system organ or structure following a nervous system procedure
+- id: t_G97_52
+  type: terminal
+  code: G97.52
+  description: Postprocedural hemorrhage of a nervous system organ or structure following other procedure
+- id: t_G97_61
+  type: terminal
+  code: G97.61
+  description: Postprocedural hematoma of a nervous system organ or structure following a nervous system procedure
+- id: t_G97_62
+  type: terminal
+  code: G97.62
+  description: Postprocedural hematoma of a nervous system organ or structure following other procedure
+- id: t_G97_63
+  type: terminal
+  code: G97.63
+  description: Postprocedural seroma of a nervous system organ or structure following a nervous system procedure
+- id: t_G97_64
+  type: terminal
+  code: G97.64
+  description: Postprocedural seroma of a nervous system organ or structure following other procedure
+- id: t_G97_81
+  type: terminal
+  code: G97.81
+  description: Other intraoperative complications of nervous system
+- id: t_G97_82
+  type: terminal
+  code: G97.82
+  description: Other postprocedural complications and disorders of nervous system
+- id: t_G97_83
+  type: terminal
+  code: G97.83
+  description: Intracranial hypotension following lumbar cerebrospinal fluid shunting
+- id: t_G97_84
+  type: terminal
+  code: G97.84
+  description: Intracranial hypotension following other procedure

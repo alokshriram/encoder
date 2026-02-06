@@ -1,0 +1,141 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z03
+  title: Encounter for medical observation for suspected diseases and conditions ruled out
+  description: Guided coding for encounter for medical observation for suspected diseases and conditions ruled out
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z03
+nodes:
+- id: q_Z03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: observation for suspected toxic effect from ingested substance ruled out
+    code: observation_for_suspected_toxi
+    next: t_Z03_6
+  - text: suspected maternal and fetal conditions ruled out
+    code: suspected_maternal_and_fetal_c
+    next: q_Z03_7
+  - text: observation for other suspected diseases and conditions ruled out
+    code: observation_for_other_suspecte
+    next: q_Z03_8
+- id: q_Z03_7
+  type: question
+  question: 'Select the specific type of encounter for suspected maternal and fetal conditions ruled out:'
+  answers:
+  - text: problem with amniotic cavity and membrane ruled out
+    code: problem_with_amniotic_cavity_a
+    next: t_Z03_71
+  - text: placental problem ruled out
+    code: placental_problem_ruled_out
+    next: t_Z03_72
+  - text: fetal anomaly ruled out
+    code: fetal_anomaly_ruled_out
+    next: t_Z03_73
+  - text: problem with fetal growth ruled out
+    code: problem_with_fetal_growth_rule
+    next: t_Z03_74
+  - text: cervical shortening ruled out
+    code: cervical_shortening_ruled_out
+    next: t_Z03_75
+  - text: other suspected maternal and fetal conditions ruled out
+    code: other_suspected_maternal_and_f
+    next: t_Z03_79
+- id: q_Z03_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: anthrax ruled out
+    code: anthrax_ruled_out
+    next: t_Z03_810
+  - text: other biological agents ruled out
+    code: other_biological_agents_ruled_
+    next: t_Z03_818
+- id: q_Z03_82
+  type: question
+  question: 'Select the specific type of encounter for observation for suspected foreign body ruled out:'
+  answers:
+  - text: ingested foreign body ruled out
+    code: ingested_foreign_body_ruled_ou
+    next: t_Z03_821
+  - text: aspirated (inhaled) foreign body ruled out
+    code: aspirated_inhaled_foreign_body
+    next: t_Z03_822
+  - text: inserted (injected) foreign body ruled out
+    code: inserted_injected_foreign_body
+    next: t_Z03_823
+- id: q_Z03_8
+  type: question
+  question: 'Select the specific type of encounter for observation for other suspected diseases and conditions ruled out:'
+  answers:
+  - text: suspected exposure to biological agents ruled out
+    code: suspected_exposure_to_biologic
+    next: q_Z03_81
+  - text: suspected foreign body ruled out
+    code: suspected_foreign_body_ruled_o
+    next: q_Z03_82
+  - text: suspected conditions related to home physiologic monitoring device ruled out
+    code: suspected_conditions_related_t
+    next: t_Z03_83
+  - text: Encounter for observation for other suspected diseases and conditions ruled out
+    code: encounter_for_observation_for_
+    next: t_Z03_89
+- id: t_Z03_6
+  type: terminal
+  code: Z03.6
+  description: Encounter for observation for suspected toxic effect from ingested substance ruled out
+- id: t_Z03_71
+  type: terminal
+  code: Z03.71
+  description: Encounter for suspected problem with amniotic cavity and membrane ruled out
+- id: t_Z03_72
+  type: terminal
+  code: Z03.72
+  description: Encounter for suspected placental problem ruled out
+- id: t_Z03_73
+  type: terminal
+  code: Z03.73
+  description: Encounter for suspected fetal anomaly ruled out
+- id: t_Z03_74
+  type: terminal
+  code: Z03.74
+  description: Encounter for suspected problem with fetal growth ruled out
+- id: t_Z03_75
+  type: terminal
+  code: Z03.75
+  description: Encounter for suspected cervical shortening ruled out
+- id: t_Z03_79
+  type: terminal
+  code: Z03.79
+  description: Encounter for other suspected maternal and fetal conditions ruled out
+- id: t_Z03_810
+  type: terminal
+  code: Z03.810
+  description: Encounter for observation for suspected exposure to anthrax ruled out
+- id: t_Z03_818
+  type: terminal
+  code: Z03.818
+  description: Encounter for observation for suspected exposure to other biological agents ruled out
+- id: t_Z03_821
+  type: terminal
+  code: Z03.821
+  description: Encounter for observation for suspected ingested foreign body ruled out
+- id: t_Z03_822
+  type: terminal
+  code: Z03.822
+  description: Encounter for observation for suspected aspirated (inhaled) foreign body ruled out
+- id: t_Z03_823
+  type: terminal
+  code: Z03.823
+  description: Encounter for observation for suspected inserted (injected) foreign body ruled out
+- id: t_Z03_83
+  type: terminal
+  code: Z03.83
+  description: Encounter for observation for suspected conditions related to home physiologic monitoring device ruled out
+- id: t_Z03_89
+  type: terminal
+  code: Z03.89
+  description: Encounter for observation for other suspected diseases and conditions ruled out

@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A20
+  title: Plague
+  description: Guided coding for plague
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A20
+nodes:
+- id: q_A20
+  type: question
+  question: 'Select the specific type of plague:'
+  answers:
+  - text: Bubonic plague
+    code: bubonic_plague
+    next: t_A20_0
+  - text: Cellulocutaneous plague
+    code: cellulocutaneous_plague
+    next: t_A20_1
+  - text: Pneumonic plague
+    code: pneumonic_plague
+    next: t_A20_2
+  - text: meningitis
+    code: meningitis
+    next: t_A20_3
+  - text: Septicemic plague
+    code: septicemic_plague
+    next: t_A20_7
+  - text: Other forms of plague
+    code: other_forms_of_plague
+    next: t_A20_8
+  - text: unspecified
+    code: unspecified
+    next: t_A20_9
+- id: t_A20_0
+  type: terminal
+  code: A20.0
+  description: Bubonic plague
+- id: t_A20_1
+  type: terminal
+  code: A20.1
+  description: Cellulocutaneous plague
+- id: t_A20_2
+  type: terminal
+  code: A20.2
+  description: Pneumonic plague
+- id: t_A20_3
+  type: terminal
+  code: A20.3
+  description: Plague meningitis
+- id: t_A20_7
+  type: terminal
+  code: A20.7
+  description: Septicemic plague
+- id: t_A20_8
+  type: terminal
+  code: A20.8
+  description: Other forms of plague
+- id: t_A20_9
+  type: terminal
+  code: A20.9
+  description: Plague, unspecified

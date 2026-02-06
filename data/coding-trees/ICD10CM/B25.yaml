@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B25
+  title: Cytomegaloviral disease
+  description: Guided coding for cytomegaloviral disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B25
+nodes:
+- id: q_B25
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pneumonitis
+    code: pneumonitis
+    next: t_B25_0
+  - text: hepatitis
+    code: hepatitis
+    next: t_B25_1
+  - text: pancreatitis
+    code: pancreatitis
+    next: t_B25_2
+  - text: Other cytomegaloviral diseases
+    code: other_cytomegaloviral_diseases
+    next: t_B25_8
+  - text: unspecified
+    code: unspecified
+    next: t_B25_9
+- id: t_B25_0
+  type: terminal
+  code: B25.0
+  description: Cytomegaloviral pneumonitis
+- id: t_B25_1
+  type: terminal
+  code: B25.1
+  description: Cytomegaloviral hepatitis
+- id: t_B25_2
+  type: terminal
+  code: B25.2
+  description: Cytomegaloviral pancreatitis
+- id: t_B25_8
+  type: terminal
+  code: B25.8
+  description: Other cytomegaloviral diseases
+- id: t_B25_9
+  type: terminal
+  code: B25.9
+  description: Cytomegaloviral disease, unspecified

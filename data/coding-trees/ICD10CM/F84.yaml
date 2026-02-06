@@ -1,0 +1,57 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F84
+  title: Pervasive developmental disorders
+  description: Guided coding for pervasive developmental disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F84
+nodes:
+- id: q_F84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Autistic disorder
+    code: autistic_disorder
+    next: t_F84_0
+  - text: Rett's syndrome
+    code: rett_s_syndrome
+    next: t_F84_2
+  - text: Other childhood disintegrative disorder
+    code: other_childhood_disintegrative
+    next: t_F84_3
+  - text: Asperger's syndrome
+    code: asperger_s_syndrome
+    next: t_F84_5
+  - text: Other pervasive developmental disorders
+    code: other_pervasive_developmental_
+    next: t_F84_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F84_9
+- id: t_F84_0
+  type: terminal
+  code: F84.0
+  description: Autistic disorder
+- id: t_F84_2
+  type: terminal
+  code: F84.2
+  description: Rett's syndrome
+- id: t_F84_3
+  type: terminal
+  code: F84.3
+  description: Other childhood disintegrative disorder
+- id: t_F84_5
+  type: terminal
+  code: F84.5
+  description: Asperger's syndrome
+- id: t_F84_8
+  type: terminal
+  code: F84.8
+  description: Other pervasive developmental disorders
+- id: t_F84_9
+  type: terminal
+  code: F84.9
+  description: Pervasive developmental disorder, unspecified

@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N70
+  title: Salpingitis and oophoritis
+  description: Guided coding for salpingitis and oophoritis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N70
+nodes:
+- id: q_N70
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute salpingitis and oophoritis
+    code: acute_salpingitis_and_oophorit
+    next: q_N70_0
+  - text: Chronic salpingitis and oophoritis
+    code: chronic_salpingitis_and_oophor
+    next: q_N70_1
+  - text: unspecified
+    code: unspecified
+    next: q_N70_9
+- id: q_N70_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute salpingitis
+    code: acute_salpingitis
+    next: t_N70_01
+  - text: oophoritis
+    code: oophoritis
+    next: t_N70_02
+  - text: Acute salpingitis and oophoritis
+    code: acute_salpingitis_and_oophorit
+    next: t_N70_03
+- id: q_N70_1
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Chronic salpingitis
+    code: chronic_salpingitis
+    next: t_N70_11
+  - text: oophoritis
+    code: oophoritis
+    next: t_N70_12
+  - text: Chronic salpingitis and oophoritis
+    code: chronic_salpingitis_and_oophor
+    next: t_N70_13
+- id: q_N70_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Salpingitis, unspecified
+    code: salpingitis_unspecified
+    next: t_N70_91
+  - text: Oophoritis, unspecified
+    code: oophoritis_unspecified
+    next: t_N70_92
+  - text: Salpingitis and oophoritis, unspecified
+    code: salpingitis_and_oophoritis_uns
+    next: t_N70_93
+- id: t_N70_01
+  type: terminal
+  code: N70.01
+  description: Acute salpingitis
+- id: t_N70_02
+  type: terminal
+  code: N70.02
+  description: Acute oophoritis
+- id: t_N70_03
+  type: terminal
+  code: N70.03
+  description: Acute salpingitis and oophoritis
+- id: t_N70_11
+  type: terminal
+  code: N70.11
+  description: Chronic salpingitis
+- id: t_N70_12
+  type: terminal
+  code: N70.12
+  description: Chronic oophoritis
+- id: t_N70_13
+  type: terminal
+  code: N70.13
+  description: Chronic salpingitis and oophoritis
+- id: t_N70_91
+  type: terminal
+  code: N70.91
+  description: Salpingitis, unspecified
+- id: t_N70_92
+  type: terminal
+  code: N70.92
+  description: Oophoritis, unspecified
+- id: t_N70_93
+  type: terminal
+  code: N70.93
+  description: Salpingitis and oophoritis, unspecified

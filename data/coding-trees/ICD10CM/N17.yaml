@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N17
+  title: Acute kidney failure
+  description: Guided coding for acute kidney failure
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N17
+nodes:
+- id: q_N17
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with tubular necrosis
+    code: with_tubular_necrosis
+    next: t_N17_0
+  - text: with acute cortical necrosis
+    code: with_acute_cortical_necrosis
+    next: t_N17_1
+  - text: with medullary necrosis
+    code: with_medullary_necrosis
+    next: t_N17_2
+  - text: Other acute kidney failure
+    code: other_acute_kidney_failure
+    next: t_N17_8
+  - text: unspecified
+    code: unspecified
+    next: t_N17_9
+- id: t_N17_0
+  type: terminal
+  code: N17.0
+  description: Acute kidney failure with tubular necrosis
+- id: t_N17_1
+  type: terminal
+  code: N17.1
+  description: Acute kidney failure with acute cortical necrosis
+- id: t_N17_2
+  type: terminal
+  code: N17.2
+  description: Acute kidney failure with medullary necrosis
+- id: t_N17_8
+  type: terminal
+  code: N17.8
+  description: Other acute kidney failure
+- id: t_N17_9
+  type: terminal
+  code: N17.9
+  description: Acute kidney failure, unspecified

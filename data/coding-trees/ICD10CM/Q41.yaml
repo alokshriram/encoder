@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q41
+  title: Congenital absence, atresia and stenosis of small intestine
+  description: Guided coding for congenital absence, atresia and stenosis of small intestine
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q41
+nodes:
+- id: q_Q41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: duodenum
+    code: duodenum
+    next: t_Q41_0
+  - text: jejunum
+    code: jejunum
+    next: t_Q41_1
+  - text: ileum
+    code: ileum
+    next: t_Q41_2
+  - text: other specified parts of small intestine
+    code: other_specified_parts_of_small
+    next: t_Q41_8
+  - text: part unspecified
+    code: part_unspecified
+    next: t_Q41_9
+- id: t_Q41_0
+  type: terminal
+  code: Q41.0
+  description: Congenital absence, atresia and stenosis of duodenum
+- id: t_Q41_1
+  type: terminal
+  code: Q41.1
+  description: Congenital absence, atresia and stenosis of jejunum
+- id: t_Q41_2
+  type: terminal
+  code: Q41.2
+  description: Congenital absence, atresia and stenosis of ileum
+- id: t_Q41_8
+  type: terminal
+  code: Q41.8
+  description: Congenital absence, atresia and stenosis of other specified parts of small intestine
+- id: t_Q41_9
+  type: terminal
+  code: Q41.9
+  description: Congenital absence, atresia and stenosis of small intestine, part unspecified

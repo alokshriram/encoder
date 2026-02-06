@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P13
+  title: Birth injury to skeleton
+  description: Guided coding for birth injury to skeleton
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P13
+nodes:
+- id: q_P13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fracture of skull due to birth injury
+    code: fracture_of_skull_due_to_birth
+    next: t_P13_0
+  - text: Other birth injuries to skull
+    code: other_birth_injuries_to_skull
+    next: t_P13_1
+  - text: femur
+    code: femur
+    next: t_P13_2
+  - text: other long bones
+    code: other_long_bones
+    next: t_P13_3
+  - text: Fracture of clavicle due to birth injury
+    code: fracture_of_clavicle_due_to_bi
+    next: t_P13_4
+  - text: injuries to other parts of skeleton
+    code: injuries_to_other_parts_of_ske
+    next: t_P13_8
+  - text: unspecified
+    code: unspecified
+    next: t_P13_9
+- id: t_P13_0
+  type: terminal
+  code: P13.0
+  description: Fracture of skull due to birth injury
+- id: t_P13_1
+  type: terminal
+  code: P13.1
+  description: Other birth injuries to skull
+- id: t_P13_2
+  type: terminal
+  code: P13.2
+  description: Birth injury to femur
+- id: t_P13_3
+  type: terminal
+  code: P13.3
+  description: Birth injury to other long bones
+- id: t_P13_4
+  type: terminal
+  code: P13.4
+  description: Fracture of clavicle due to birth injury
+- id: t_P13_8
+  type: terminal
+  code: P13.8
+  description: Birth injuries to other parts of skeleton
+- id: t_P13_9
+  type: terminal
+  code: P13.9
+  description: Birth injury to skeleton, unspecified

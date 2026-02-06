@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N82
+  title: Fistulae involving female genital tract
+  description: Guided coding for fistulae involving female genital tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N82
+nodes:
+- id: q_N82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Vesicovaginal fistula
+    code: vesicovaginal_fistula
+    next: t_N82_0
+  - text: Other female urinary-genital tract fistulae
+    code: other_female_urinary_genital_t
+    next: t_N82_1
+  - text: Fistula of vagina to small intestine
+    code: fistula_of_vagina_to_small_int
+    next: t_N82_2
+  - text: Fistula of vagina to large intestine
+    code: fistula_of_vagina_to_large_int
+    next: t_N82_3
+  - text: Other female intestinal-genital tract fistulae
+    code: other_female_intestinal_genita
+    next: t_N82_4
+  - text: Female genital tract-skin fistulae
+    code: female_genital_tract_skin_fist
+    next: t_N82_5
+  - text: Other female genital tract fistulae
+    code: other_female_genital_tract_fis
+    next: t_N82_8
+  - text: Female genital tract fistula, unspecified
+    code: female_genital_tract_fistula_u
+    next: t_N82_9
+- id: t_N82_0
+  type: terminal
+  code: N82.0
+  description: Vesicovaginal fistula
+- id: t_N82_1
+  type: terminal
+  code: N82.1
+  description: Other female urinary-genital tract fistulae
+- id: t_N82_2
+  type: terminal
+  code: N82.2
+  description: Fistula of vagina to small intestine
+- id: t_N82_3
+  type: terminal
+  code: N82.3
+  description: Fistula of vagina to large intestine
+- id: t_N82_4
+  type: terminal
+  code: N82.4
+  description: Other female intestinal-genital tract fistulae
+- id: t_N82_5
+  type: terminal
+  code: N82.5
+  description: Female genital tract-skin fistulae
+- id: t_N82_8
+  type: terminal
+  code: N82.8
+  description: Other female genital tract fistulae
+- id: t_N82_9
+  type: terminal
+  code: N82.9
+  description: Female genital tract fistula, unspecified

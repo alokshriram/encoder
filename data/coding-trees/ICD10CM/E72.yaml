@@ -1,0 +1,281 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E72
+  title: Other disorders of amino-acid metabolism
+  description: Guided coding for other disorders of amino-acid metabolism
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E72
+nodes:
+- id: q_E72
+  type: question
+  question: 'Select the specific type of other disorders of amino-acid metabolism:'
+  answers:
+  - text: Disorders of amino-acid transport
+    code: disorders_of_amino_acid_transp
+    next: q_E72_0
+  - text: Disorders of sulfur-bearing amino-acid metabolism
+    code: disorders_of_sulfur_bearing_am
+    next: q_E72_1
+  - text: Disorders of urea cycle metabolism
+    code: disorders_of_urea_cycle_metabo
+    next: q_E72_2
+  - text: Disorders of lysine and hydroxylysine metabolism
+    code: disorders_of_lysine_and_hydrox
+    next: t_E72_3
+  - text: Disorders of ornithine metabolism
+    code: disorders_of_ornithine_metabol
+    next: t_E72_4
+  - text: Disorders of glycine metabolism
+    code: disorders_of_glycine_metabolis
+    next: q_E72_5
+  - text: specified disorders of amino-acid metabolism
+    code: specified_disorders_of_amino_a
+    next: q_E72_8
+  - text: Disorder of amino-acid metabolism, unspecified
+    code: disorder_of_amino_acid_metabol
+    next: t_E72_9
+- id: q_E72_0
+  type: question
+  question: 'Select the specific type of disorders of amino-acid transport:'
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E72_00
+  - text: Cystinuria
+    code: cystinuria
+    next: t_E72_01
+  - text: Hartnup's disease
+    code: hartnup_s_disease
+    next: t_E72_02
+  - text: Lowe's syndrome
+    code: lowe_s_syndrome
+    next: t_E72_03
+  - text: Cystinosis
+    code: cystinosis
+    next: t_E72_04
+  - text: Other disorders of amino-acid transport
+    code: other_disorders_of_amino_acid_
+    next: t_E72_09
+- id: q_E72_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_E72_10
+  - text: Homocystinuria
+    code: homocystinuria
+    next: t_E72_11
+  - text: Methylenetetrahydrofolate reductase deficiency
+    code: methylenetetrahydrofolate_redu
+    next: t_E72_12
+  - text: Other disorders of sulfur-bearing amino-acid metabolism
+    code: other_disorders_of_sulfur_bear
+    next: t_E72_19
+- id: q_E72_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorder of urea cycle metabolism, unspecified
+    code: disorder_of_urea_cycle_metabol
+    next: t_E72_20
+  - text: Argininemia
+    code: argininemia
+    next: t_E72_21
+  - text: Arginosuccinic aciduria
+    code: arginosuccinic_aciduria
+    next: t_E72_22
+  - text: Citrullinemia
+    code: citrullinemia
+    next: t_E72_23
+  - text: Other disorders of urea cycle metabolism
+    code: other_disorders_of_urea_cycle_
+    next: t_E72_29
+- id: q_E72_53
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: type 1
+    code: type_1
+    next: t_E72_530
+  - text: Other specified primary hyperoxaluria
+    code: other_specified_primary_hypero
+    next: t_E72_538
+  - text: unspecified
+    code: unspecified
+    next: t_E72_539
+- id: q_E72_54
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Dietary hyperoxaluria
+    code: dietary_hyperoxaluria
+    next: t_E72_540
+  - text: Enteric hyperoxaluria
+    code: enteric_hyperoxaluria
+    next: t_E72_541
+  - text: Other secondary hyperoxaluria
+    code: other_secondary_hyperoxaluria
+    next: t_E72_548
+  - text: unspecified
+    code: unspecified
+    next: t_E72_549
+- id: q_E72_5
+  type: question
+  question: 'Select the specific type of disorders of glycine metabolism:'
+  answers:
+  - text: Disorder of glycine metabolism, unspecified
+    code: disorder_of_glycine_metabolism
+    next: t_E72_50
+  - text: Non-ketotic hyperglycinemia
+    code: non_ketotic_hyperglycinemia
+    next: t_E72_51
+  - text: Trimethylaminuria
+    code: trimethylaminuria
+    next: t_E72_52
+  - text: Primary hyperoxaluria
+    code: primary_hyperoxaluria
+    next: q_E72_53
+  - text: Secondary hyperoxaluria
+    code: secondary_hyperoxaluria
+    next: q_E72_54
+  - text: Other disorders of glycine metabolism
+    code: other_disorders_of_glycine_met
+    next: t_E72_59
+- id: q_E72_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Disorders of gamma aminobutyric acid metabolism
+    code: disorders_of_gamma_aminobutyri
+    next: t_E72_81
+  - text: Other specified disorders of amino-acid metabolism
+    code: other_specified_disorders_of_a
+    next: t_E72_89
+- id: t_E72_00
+  type: terminal
+  code: E72.00
+  description: Disorders of amino-acid transport, unspecified
+- id: t_E72_01
+  type: terminal
+  code: E72.01
+  description: Cystinuria
+- id: t_E72_02
+  type: terminal
+  code: E72.02
+  description: Hartnup's disease
+- id: t_E72_03
+  type: terminal
+  code: E72.03
+  description: Lowe's syndrome
+- id: t_E72_04
+  type: terminal
+  code: E72.04
+  description: Cystinosis
+- id: t_E72_09
+  type: terminal
+  code: E72.09
+  description: Other disorders of amino-acid transport
+- id: t_E72_10
+  type: terminal
+  code: E72.10
+  description: Disorders of sulfur-bearing amino-acid metabolism, unspecified
+- id: t_E72_11
+  type: terminal
+  code: E72.11
+  description: Homocystinuria
+- id: t_E72_12
+  type: terminal
+  code: E72.12
+  description: Methylenetetrahydrofolate reductase deficiency
+- id: t_E72_19
+  type: terminal
+  code: E72.19
+  description: Other disorders of sulfur-bearing amino-acid metabolism
+- id: t_E72_20
+  type: terminal
+  code: E72.20
+  description: Disorder of urea cycle metabolism, unspecified
+- id: t_E72_21
+  type: terminal
+  code: E72.21
+  description: Argininemia
+- id: t_E72_22
+  type: terminal
+  code: E72.22
+  description: Arginosuccinic aciduria
+- id: t_E72_23
+  type: terminal
+  code: E72.23
+  description: Citrullinemia
+- id: t_E72_29
+  type: terminal
+  code: E72.29
+  description: Other disorders of urea cycle metabolism
+- id: t_E72_3
+  type: terminal
+  code: E72.3
+  description: Disorders of lysine and hydroxylysine metabolism
+- id: t_E72_4
+  type: terminal
+  code: E72.4
+  description: Disorders of ornithine metabolism
+- id: t_E72_50
+  type: terminal
+  code: E72.50
+  description: Disorder of glycine metabolism, unspecified
+- id: t_E72_51
+  type: terminal
+  code: E72.51
+  description: Non-ketotic hyperglycinemia
+- id: t_E72_52
+  type: terminal
+  code: E72.52
+  description: Trimethylaminuria
+- id: t_E72_530
+  type: terminal
+  code: E72.530
+  description: Primary hyperoxaluria, type 1
+- id: t_E72_538
+  type: terminal
+  code: E72.538
+  description: Other specified primary hyperoxaluria
+- id: t_E72_539
+  type: terminal
+  code: E72.539
+  description: Primary hyperoxaluria, unspecified
+- id: t_E72_540
+  type: terminal
+  code: E72.540
+  description: Dietary hyperoxaluria
+- id: t_E72_541
+  type: terminal
+  code: E72.541
+  description: Enteric hyperoxaluria
+- id: t_E72_548
+  type: terminal
+  code: E72.548
+  description: Other secondary hyperoxaluria
+- id: t_E72_549
+  type: terminal
+  code: E72.549
+  description: Secondary hyperoxaluria, unspecified
+- id: t_E72_59
+  type: terminal
+  code: E72.59
+  description: Other disorders of glycine metabolism
+- id: t_E72_81
+  type: terminal
+  code: E72.81
+  description: Disorders of gamma aminobutyric acid metabolism
+- id: t_E72_89
+  type: terminal
+  code: E72.89
+  description: Other specified disorders of amino-acid metabolism
+- id: t_E72_9
+  type: terminal
+  code: E72.9
+  description: Disorder of amino-acid metabolism, unspecified

@@ -1,0 +1,626 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V02
+  title: Pedestrian injured in collision with two- or three-wheeled motor vehicle
+  description: Guided coding for pedestrian injured in collision with two- or three-wheeled motor vehicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V02
+nodes:
+- id: q_V02
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in nontraffic accident
+    code: in_nontraffic_accident
+    next: q_V02_0
+  - text: in traffic accident
+    code: in_traffic_accident
+    next: q_V02_1
+  - text: unspecified whether traffic or nontraffic accident
+    code: unspecified_whether_traffic_or
+    next: q_V02_9
+- id: q_V02_00
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_00XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_00XD
+  - text: sequela
+    code: sequela
+    next: t_V02_00XS
+- id: q_V02_01
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_01XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_01XD
+  - text: sequela
+    code: sequela
+    next: t_V02_01XS
+- id: q_V02_02
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_02XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_02XD
+  - text: sequela
+    code: sequela
+    next: t_V02_02XS
+- id: q_V02_031
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_031A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_031D
+  - text: sequela
+    code: sequela
+    next: t_V02_031S
+- id: q_V02_038
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_038A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_038D
+  - text: sequela
+    code: sequela
+    next: t_V02_038S
+- id: q_V02_03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V02_031
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled motor vehicle
+      in nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V02_038
+- id: q_V02_09
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_09XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_09XD
+  - text: sequela
+    code: sequela
+    next: t_V02_09XS
+- id: q_V02_0
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident:'
+  answers:
+  - text: on foot injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V02_00
+  - text: on roller-skates injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V02_01
+  - text: on skateboard injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V02_02
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled motor vehicle in
+      nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V02_03
+  - text: with other conveyance injured in collision with two- or three-wheeled motor vehicle in nontraffic accident
+    code: with_other_conveyance_injured_
+    next: q_V02_09
+- id: q_V02_10
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_10XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_10XD
+  - text: sequela
+    code: sequela
+    next: t_V02_10XS
+- id: q_V02_11
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_11XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_11XD
+  - text: sequela
+    code: sequela
+    next: t_V02_11XS
+- id: q_V02_12
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_12XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_12XD
+  - text: sequela
+    code: sequela
+    next: t_V02_12XS
+- id: q_V02_131
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_131A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_131D
+  - text: sequela
+    code: sequela
+    next: t_V02_131S
+- id: q_V02_138
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_138A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_138D
+  - text: sequela
+    code: sequela
+    next: t_V02_138S
+- id: q_V02_13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: electric_scooter_injured_in_co
+    next: q_V02_131
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled motor vehicle
+      in traffic accident
+    code: other_standing_micro_mobility_
+    next: q_V02_138
+- id: q_V02_19
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_19XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_19XD
+  - text: sequela
+    code: sequela
+    next: t_V02_19XS
+- id: q_V02_1
+  type: question
+  question: 'Select the specific type of pedestrian injured in collision with two- or three-wheeled motor vehicle in traffic
+    accident:'
+  answers:
+  - text: on foot injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: on_foot_injured_in_collision_w
+    next: q_V02_10
+  - text: on roller-skates injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: on_roller_skates_injured_in_co
+    next: q_V02_11
+  - text: on skateboard injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: on_skateboard_injured_in_colli
+    next: q_V02_12
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled motor vehicle in
+      traffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V02_13
+  - text: with other conveyance injured in collision with two- or three-wheeled motor vehicle in traffic accident
+    code: with_other_conveyance_injured_
+    next: q_V02_19
+- id: q_V02_90
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_90XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_90XD
+  - text: sequela
+    code: sequela
+    next: t_V02_90XS
+- id: q_V02_91
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_91XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_91XD
+  - text: sequela
+    code: sequela
+    next: t_V02_91XS
+- id: q_V02_92
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_92XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_92XD
+  - text: sequela
+    code: sequela
+    next: t_V02_92XS
+- id: q_V02_931
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_931A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_931D
+  - text: sequela
+    code: sequela
+    next: t_V02_931S
+- id: q_V02_938
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_938A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_938D
+  - text: sequela
+    code: sequela
+    next: t_V02_938S
+- id: q_V02_93
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: electric scooter injured in collision with two- or three wheeled motor vehicle, unspecified whether traffic or nontraffic
+      accident
+    code: electric_scooter_injured_in_co
+    next: q_V02_931
+  - text: other standing micro-mobility pedestrian conveyance injured in collision with two- or three wheeled motor vehicle,
+      unspecified whether traffic or nontraffic accident
+    code: other_standing_micro_mobility_
+    next: q_V02_938
+- id: q_V02_99
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V02_99XA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V02_99XD
+  - text: sequela
+    code: sequela
+    next: t_V02_99XS
+- id: q_V02_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: on foot injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic or nontraffic
+      accident
+    code: on_foot_injured_in_collision_w
+    next: q_V02_90
+  - text: on roller-skates injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic or nontraffic
+      accident
+    code: on_roller_skates_injured_in_co
+    next: q_V02_91
+  - text: on skateboard injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic or nontraffic
+      accident
+    code: on_skateboard_injured_in_colli
+    next: q_V02_92
+  - text: on standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled motor vehicle,
+      unspecified whether traffic or nontraffic accident
+    code: on_standing_micro_mobility_ped
+    next: q_V02_93
+  - text: with other conveyance injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic
+      or nontraffic accident
+    code: with_other_conveyance_injured_
+    next: q_V02_99
+- id: t_V02_00XA
+  type: terminal
+  code: V02.00XA
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, initial
+    encounter
+- id: t_V02_00XD
+  type: terminal
+  code: V02.00XD
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, subsequent
+    encounter
+- id: t_V02_00XS
+  type: terminal
+  code: V02.00XS
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in nontraffic accident, sequela
+- id: t_V02_01XA
+  type: terminal
+  code: V02.01XA
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V02_01XD
+  type: terminal
+  code: V02.01XD
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V02_01XS
+  type: terminal
+  code: V02.01XS
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V02_02XA
+  type: terminal
+  code: V02.02XA
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    initial encounter
+- id: t_V02_02XD
+  type: terminal
+  code: V02.02XD
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    subsequent encounter
+- id: t_V02_02XS
+  type: terminal
+  code: V02.02XS
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in nontraffic accident,
+    sequela
+- id: t_V02_031A
+  type: terminal
+  code: V02.031A
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, initial encounter
+- id: t_V02_031D
+  type: terminal
+  code: V02.031D
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V02_031S
+  type: terminal
+  code: V02.031S
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, sequela
+- id: t_V02_038A
+  type: terminal
+  code: V02.038A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in nontraffic accident, initial encounter
+- id: t_V02_038D
+  type: terminal
+  code: V02.038D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in nontraffic accident, subsequent encounter
+- id: t_V02_038S
+  type: terminal
+  code: V02.038S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in nontraffic accident, sequela
+- id: t_V02_09XA
+  type: terminal
+  code: V02.09XA
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, initial encounter
+- id: t_V02_09XD
+  type: terminal
+  code: V02.09XD
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, subsequent encounter
+- id: t_V02_09XS
+  type: terminal
+  code: V02.09XS
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in nontraffic
+    accident, sequela
+- id: t_V02_10XA
+  type: terminal
+  code: V02.10XA
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in traffic accident, initial
+    encounter
+- id: t_V02_10XD
+  type: terminal
+  code: V02.10XD
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in traffic accident, subsequent
+    encounter
+- id: t_V02_10XS
+  type: terminal
+  code: V02.10XS
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle in traffic accident, sequela
+- id: t_V02_11XA
+  type: terminal
+  code: V02.11XA
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V02_11XD
+  type: terminal
+  code: V02.11XD
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V02_11XS
+  type: terminal
+  code: V02.11XS
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela
+- id: t_V02_12XA
+  type: terminal
+  code: V02.12XA
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V02_12XD
+  type: terminal
+  code: V02.12XD
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V02_12XS
+  type: terminal
+  code: V02.12XS
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela
+- id: t_V02_131A
+  type: terminal
+  code: V02.131A
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in traffic
+    accident, initial encounter
+- id: t_V02_131D
+  type: terminal
+  code: V02.131D
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in traffic
+    accident, subsequent encounter
+- id: t_V02_131S
+  type: terminal
+  code: V02.131S
+  description: Pedestrian on standing electric scooter injured in collision with two- or three-wheeled motor vehicle in traffic
+    accident, sequela
+- id: t_V02_138A
+  type: terminal
+  code: V02.138A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in traffic accident, initial encounter
+- id: t_V02_138D
+  type: terminal
+  code: V02.138D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in traffic accident, subsequent encounter
+- id: t_V02_138S
+  type: terminal
+  code: V02.138S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three-wheeled
+    motor vehicle in traffic accident, sequela
+- id: t_V02_19XA
+  type: terminal
+  code: V02.19XA
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    initial encounter
+- id: t_V02_19XD
+  type: terminal
+  code: V02.19XD
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    subsequent encounter
+- id: t_V02_19XS
+  type: terminal
+  code: V02.19XS
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle in traffic accident,
+    sequela
+- id: t_V02_90XA
+  type: terminal
+  code: V02.90XA
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic
+    or nontraffic accident, initial encounter
+- id: t_V02_90XD
+  type: terminal
+  code: V02.90XD
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic
+    or nontraffic accident, subsequent encounter
+- id: t_V02_90XS
+  type: terminal
+  code: V02.90XS
+  description: Pedestrian on foot injured in collision with two- or three-wheeled motor vehicle, unspecified whether traffic
+    or nontraffic accident, sequela
+- id: t_V02_91XA
+  type: terminal
+  code: V02.91XA
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, initial encounter
+- id: t_V02_91XD
+  type: terminal
+  code: V02.91XD
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, subsequent encounter
+- id: t_V02_91XS
+  type: terminal
+  code: V02.91XS
+  description: Pedestrian on roller-skates injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, sequela
+- id: t_V02_92XA
+  type: terminal
+  code: V02.92XA
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, initial encounter
+- id: t_V02_92XD
+  type: terminal
+  code: V02.92XD
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, subsequent encounter
+- id: t_V02_92XS
+  type: terminal
+  code: V02.92XS
+  description: Pedestrian on skateboard injured in collision with two- or three-wheeled motor vehicle, unspecified whether
+    traffic or nontraffic accident, sequela
+- id: t_V02_931A
+  type: terminal
+  code: V02.931A
+  description: Pedestrian on standing electric scooter injured in collision with two- or three wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, initial encounter
+- id: t_V02_931D
+  type: terminal
+  code: V02.931D
+  description: Pedestrian on standing electric scooter injured in collision with two- or three wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, subsequent encounter
+- id: t_V02_931S
+  type: terminal
+  code: V02.931S
+  description: Pedestrian on standing electric scooter injured in collision with two- or three wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, sequela
+- id: t_V02_938A
+  type: terminal
+  code: V02.938A
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three wheeled
+    motor vehicle, unspecified whether traffic or nontraffic accident, initial encounter
+- id: t_V02_938D
+  type: terminal
+  code: V02.938D
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three wheeled
+    motor vehicle, unspecified whether traffic or nontraffic accident, subsequent encounter
+- id: t_V02_938S
+  type: terminal
+  code: V02.938S
+  description: Pedestrian on other standing micro-mobility pedestrian conveyance injured in collision with two- or three wheeled
+    motor vehicle, unspecified whether traffic or nontraffic accident, sequela
+- id: t_V02_99XA
+  type: terminal
+  code: V02.99XA
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, initial encounter
+- id: t_V02_99XD
+  type: terminal
+  code: V02.99XD
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, subsequent encounter
+- id: t_V02_99XS
+  type: terminal
+  code: V02.99XS
+  description: Pedestrian with other conveyance injured in collision with two- or three-wheeled motor vehicle, unspecified
+    whether traffic or nontraffic accident, sequela

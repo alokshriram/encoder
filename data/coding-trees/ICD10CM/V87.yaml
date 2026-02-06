@@ -1,0 +1,303 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V87
+  title: Traffic accident of specified type but victim's mode of transport unknown
+  description: Guided coding for traffic accident of specified type but victim's mode of transport unknown
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V87
+nodes:
+- id: q_V87
+  type: question
+  question: 'Select the specific type of traffic accident of specified type but victim''s mode of transport unknown:'
+  answers:
+  - text: Person injured in collision between car and two- or three-wheeled powered vehicle (traffic)
+    code: person_injured_in_collision_be
+    next: q_V87_0
+  - text: Person injured in collision between other motor vehicle and two- or three-wheeled motor vehicle (traffic)
+    code: person_injured_in_collision_be_2
+    next: q_V87_1
+  - text: Person injured in collision between car and pick-up truck or van (traffic)
+    code: person_injured_in_collision_be_3
+    next: q_V87_2
+  - text: Person injured in collision between car and bus (traffic)
+    code: person_injured_in_collision_be_4
+    next: q_V87_3
+  - text: Person injured in collision between car and heavy transport vehicle (traffic)
+    code: person_injured_in_collision_be_5
+    next: q_V87_4
+  - text: Person injured in collision between heavy transport vehicle and bus (traffic)
+    code: person_injured_in_collision_be_6
+    next: q_V87_5
+  - text: Person injured in collision between railway train or railway vehicle and car (traffic)
+    code: person_injured_in_collision_be_7
+    next: q_V87_6
+  - text: Person injured in collision between other specified motor vehicles (traffic)
+    code: person_injured_in_collision_be_8
+    next: q_V87_7
+  - text: Person injured in other specified noncollision transport accidents involving motor vehicle (traffic)
+    code: person_injured_in_other_specif
+    next: q_V87_8
+  - text: Person injured in other specified (collision)(noncollision) transport accidents involving nonmotor vehicle (traffic)
+    code: person_injured_in_other_specif_2
+    next: q_V87_9
+- id: q_V87_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_0XXS
+- id: q_V87_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_1XXS
+- id: q_V87_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_2XXS
+- id: q_V87_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_3XXS
+- id: q_V87_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_4XXS
+- id: q_V87_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_5XXS
+- id: q_V87_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_6XXS
+- id: q_V87_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_7XXS
+- id: q_V87_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_8XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_8XXS
+- id: q_V87_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V87_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V87_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V87_9XXS
+- id: t_V87_0XXA
+  type: terminal
+  code: V87.0XXA
+  description: Person injured in collision between car and two- or three-wheeled powered vehicle (traffic), initial encounter
+- id: t_V87_0XXD
+  type: terminal
+  code: V87.0XXD
+  description: Person injured in collision between car and two- or three-wheeled powered vehicle (traffic), subsequent encounter
+- id: t_V87_0XXS
+  type: terminal
+  code: V87.0XXS
+  description: Person injured in collision between car and two- or three-wheeled powered vehicle (traffic), sequela
+- id: t_V87_1XXA
+  type: terminal
+  code: V87.1XXA
+  description: Person injured in collision between other motor vehicle and two- or three-wheeled motor vehicle (traffic),
+    initial encounter
+- id: t_V87_1XXD
+  type: terminal
+  code: V87.1XXD
+  description: Person injured in collision between other motor vehicle and two- or three-wheeled motor vehicle (traffic),
+    subsequent encounter
+- id: t_V87_1XXS
+  type: terminal
+  code: V87.1XXS
+  description: Person injured in collision between other motor vehicle and two- or three-wheeled motor vehicle (traffic),
+    sequela
+- id: t_V87_2XXA
+  type: terminal
+  code: V87.2XXA
+  description: Person injured in collision between car and pick-up truck or van (traffic), initial encounter
+- id: t_V87_2XXD
+  type: terminal
+  code: V87.2XXD
+  description: Person injured in collision between car and pick-up truck or van (traffic), subsequent encounter
+- id: t_V87_2XXS
+  type: terminal
+  code: V87.2XXS
+  description: Person injured in collision between car and pick-up truck or van (traffic), sequela
+- id: t_V87_3XXA
+  type: terminal
+  code: V87.3XXA
+  description: Person injured in collision between car and bus (traffic), initial encounter
+- id: t_V87_3XXD
+  type: terminal
+  code: V87.3XXD
+  description: Person injured in collision between car and bus (traffic), subsequent encounter
+- id: t_V87_3XXS
+  type: terminal
+  code: V87.3XXS
+  description: Person injured in collision between car and bus (traffic), sequela
+- id: t_V87_4XXA
+  type: terminal
+  code: V87.4XXA
+  description: Person injured in collision between car and heavy transport vehicle (traffic), initial encounter
+- id: t_V87_4XXD
+  type: terminal
+  code: V87.4XXD
+  description: Person injured in collision between car and heavy transport vehicle (traffic), subsequent encounter
+- id: t_V87_4XXS
+  type: terminal
+  code: V87.4XXS
+  description: Person injured in collision between car and heavy transport vehicle (traffic), sequela
+- id: t_V87_5XXA
+  type: terminal
+  code: V87.5XXA
+  description: Person injured in collision between heavy transport vehicle and bus (traffic), initial encounter
+- id: t_V87_5XXD
+  type: terminal
+  code: V87.5XXD
+  description: Person injured in collision between heavy transport vehicle and bus (traffic), subsequent encounter
+- id: t_V87_5XXS
+  type: terminal
+  code: V87.5XXS
+  description: Person injured in collision between heavy transport vehicle and bus (traffic), sequela
+- id: t_V87_6XXA
+  type: terminal
+  code: V87.6XXA
+  description: Person injured in collision between railway train or railway vehicle and car (traffic), initial encounter
+- id: t_V87_6XXD
+  type: terminal
+  code: V87.6XXD
+  description: Person injured in collision between railway train or railway vehicle and car (traffic), subsequent encounter
+- id: t_V87_6XXS
+  type: terminal
+  code: V87.6XXS
+  description: Person injured in collision between railway train or railway vehicle and car (traffic), sequela
+- id: t_V87_7XXA
+  type: terminal
+  code: V87.7XXA
+  description: Person injured in collision between other specified motor vehicles (traffic), initial encounter
+- id: t_V87_7XXD
+  type: terminal
+  code: V87.7XXD
+  description: Person injured in collision between other specified motor vehicles (traffic), subsequent encounter
+- id: t_V87_7XXS
+  type: terminal
+  code: V87.7XXS
+  description: Person injured in collision between other specified motor vehicles (traffic), sequela
+- id: t_V87_8XXA
+  type: terminal
+  code: V87.8XXA
+  description: Person injured in other specified noncollision transport accidents involving motor vehicle (traffic), initial
+    encounter
+- id: t_V87_8XXD
+  type: terminal
+  code: V87.8XXD
+  description: Person injured in other specified noncollision transport accidents involving motor vehicle (traffic), subsequent
+    encounter
+- id: t_V87_8XXS
+  type: terminal
+  code: V87.8XXS
+  description: Person injured in other specified noncollision transport accidents involving motor vehicle (traffic), sequela
+- id: t_V87_9XXA
+  type: terminal
+  code: V87.9XXA
+  description: Person injured in other specified (collision)(noncollision) transport accidents involving nonmotor vehicle
+    (traffic), initial encounter
+- id: t_V87_9XXD
+  type: terminal
+  code: V87.9XXD
+  description: Person injured in other specified (collision)(noncollision) transport accidents involving nonmotor vehicle
+    (traffic), subsequent encounter
+- id: t_V87_9XXS
+  type: terminal
+  code: V87.9XXS
+  description: Person injured in other specified (collision)(noncollision) transport accidents involving nonmotor vehicle
+    (traffic), sequela

@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R57
+  title: Shock, not elsewhere classified
+  description: Guided coding for shock, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R57
+nodes:
+- id: q_R57
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cardiogenic shock
+    code: cardiogenic_shock
+    next: t_R57_0
+  - text: Hypovolemic shock
+    code: hypovolemic_shock
+    next: t_R57_1
+  - text: Other shock
+    code: other_shock
+    next: t_R57_8
+  - text: unspecified
+    code: unspecified
+    next: t_R57_9
+- id: t_R57_0
+  type: terminal
+  code: R57.0
+  description: Cardiogenic shock
+- id: t_R57_1
+  type: terminal
+  code: R57.1
+  description: Hypovolemic shock
+- id: t_R57_8
+  type: terminal
+  code: R57.8
+  description: Other shock
+- id: t_R57_9
+  type: terminal
+  code: R57.9
+  description: Shock, unspecified

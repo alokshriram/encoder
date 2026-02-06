@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q92
+  title: Other trisomies and partial trisomies of the autosomes, not elsewhere classified
+  description: Guided coding for other trisomies and partial trisomies of the autosomes, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q92
+nodes:
+- id: q_Q92
+  type: question
+  question: 'Select the specific type of other trisomies and partial trisomies of the autosomes, not elsewhere classified:'
+  answers:
+  - text: Whole chromosome trisomy, nonmosaicism (meiotic nondisjunction)
+    code: whole_chromosome_trisomy_nonmo
+    next: t_Q92_0
+  - text: Whole chromosome trisomy, mosaicism (mitotic nondisjunction)
+    code: whole_chromosome_trisomy_mosai
+    next: t_Q92_1
+  - text: Partial trisomy
+    code: partial_trisomy
+    next: t_Q92_2
+  - text: Duplications with other complex rearrangements
+    code: duplications_with_other_comple
+    next: t_Q92_5
+  - text: Marker chromosomes
+    code: marker_chromosomes
+    next: q_Q92_6
+  - text: Triploidy and polyploidy
+    code: triploidy_and_polyploidy
+    next: t_Q92_7
+  - text: specified trisomies and partial trisomies of autosomes
+    code: specified_trisomies_and_partia
+    next: t_Q92_8
+  - text: Trisomy and partial trisomy of autosomes, unspecified
+    code: trisomy_and_partial_trisomy_of
+    next: t_Q92_9
+- id: q_Q92_6
+  type: question
+  question: 'Select the specific type of marker chromosomes:'
+  answers:
+  - text: in normal individual
+    code: in_normal_individual
+    next: t_Q92_61
+  - text: in abnormal individual
+    code: in_abnormal_individual
+    next: t_Q92_62
+- id: t_Q92_0
+  type: terminal
+  code: Q92.0
+  description: Whole chromosome trisomy, nonmosaicism (meiotic nondisjunction)
+- id: t_Q92_1
+  type: terminal
+  code: Q92.1
+  description: Whole chromosome trisomy, mosaicism (mitotic nondisjunction)
+- id: t_Q92_2
+  type: terminal
+  code: Q92.2
+  description: Partial trisomy
+- id: t_Q92_5
+  type: terminal
+  code: Q92.5
+  description: Duplications with other complex rearrangements
+- id: t_Q92_61
+  type: terminal
+  code: Q92.61
+  description: Marker chromosomes in normal individual
+- id: t_Q92_62
+  type: terminal
+  code: Q92.62
+  description: Marker chromosomes in abnormal individual
+- id: t_Q92_7
+  type: terminal
+  code: Q92.7
+  description: Triploidy and polyploidy
+- id: t_Q92_8
+  type: terminal
+  code: Q92.8
+  description: Other specified trisomies and partial trisomies of autosomes
+- id: t_Q92_9
+  type: terminal
+  code: Q92.9
+  description: Trisomy and partial trisomy of autosomes, unspecified

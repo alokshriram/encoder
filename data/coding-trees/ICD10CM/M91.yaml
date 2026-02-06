@@ -1,0 +1,190 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M91
+  title: Juvenile osteochondrosis of hip and pelvis
+  description: Guided coding for juvenile osteochondrosis of hip and pelvis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M91
+nodes:
+- id: q_M91
+  type: question
+  question: 'Select the specific type of juvenile osteochondrosis of hip and pelvis:'
+  answers:
+  - text: pelvis
+    code: pelvis
+    next: t_M91_0
+  - text: head of femur [Legg-Calve-Perthes]
+    code: head_of_femur_legg_calve_perth
+    next: q_M91_1
+  - text: Coxa plana
+    code: coxa_plana
+    next: q_M91_2
+  - text: Pseudocoxalgia
+    code: pseudocoxalgia
+    next: q_M91_3
+  - text: Coxa magna
+    code: coxa_magna
+    next: q_M91_4
+  - text: Other juvenile osteochondrosis of hip and pelvis
+    code: other_juvenile_osteochondrosis
+    next: q_M91_8
+  - text: unspecified
+    code: unspecified
+    next: q_M91_9
+- id: q_M91_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M91_10
+  - text: right leg
+    code: right_leg
+    next: t_M91_11
+  - text: left leg
+    code: left_leg
+    next: t_M91_12
+- id: q_M91_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M91_20
+  - text: right hip
+    code: right_hip
+    next: t_M91_21
+  - text: left hip
+    code: left_hip
+    next: t_M91_22
+- id: q_M91_3
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M91_30
+  - text: right hip
+    code: right_hip
+    next: t_M91_31
+  - text: left hip
+    code: left_hip
+    next: t_M91_32
+- id: q_M91_4
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified hip
+    code: unspecified_hip
+    next: t_M91_40
+  - text: right hip
+    code: right_hip
+    next: t_M91_41
+  - text: left hip
+    code: left_hip
+    next: t_M91_42
+- id: q_M91_8
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M91_80
+  - text: right leg
+    code: right_leg
+    next: t_M91_81
+  - text: left leg
+    code: left_leg
+    next: t_M91_82
+- id: q_M91_9
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified leg
+    code: unspecified_leg
+    next: t_M91_90
+  - text: right leg
+    code: right_leg
+    next: t_M91_91
+  - text: left leg
+    code: left_leg
+    next: t_M91_92
+- id: t_M91_0
+  type: terminal
+  code: M91.0
+  description: Juvenile osteochondrosis of pelvis
+- id: t_M91_10
+  type: terminal
+  code: M91.10
+  description: Juvenile osteochondrosis of head of femur [Legg-Calve-Perthes], unspecified leg
+- id: t_M91_11
+  type: terminal
+  code: M91.11
+  description: Juvenile osteochondrosis of head of femur [Legg-Calve-Perthes], right leg
+- id: t_M91_12
+  type: terminal
+  code: M91.12
+  description: Juvenile osteochondrosis of head of femur [Legg-Calve-Perthes], left leg
+- id: t_M91_20
+  type: terminal
+  code: M91.20
+  description: Coxa plana, unspecified hip
+- id: t_M91_21
+  type: terminal
+  code: M91.21
+  description: Coxa plana, right hip
+- id: t_M91_22
+  type: terminal
+  code: M91.22
+  description: Coxa plana, left hip
+- id: t_M91_30
+  type: terminal
+  code: M91.30
+  description: Pseudocoxalgia, unspecified hip
+- id: t_M91_31
+  type: terminal
+  code: M91.31
+  description: Pseudocoxalgia, right hip
+- id: t_M91_32
+  type: terminal
+  code: M91.32
+  description: Pseudocoxalgia, left hip
+- id: t_M91_40
+  type: terminal
+  code: M91.40
+  description: Coxa magna, unspecified hip
+- id: t_M91_41
+  type: terminal
+  code: M91.41
+  description: Coxa magna, right hip
+- id: t_M91_42
+  type: terminal
+  code: M91.42
+  description: Coxa magna, left hip
+- id: t_M91_80
+  type: terminal
+  code: M91.80
+  description: Other juvenile osteochondrosis of hip and pelvis, unspecified leg
+- id: t_M91_81
+  type: terminal
+  code: M91.81
+  description: Other juvenile osteochondrosis of hip and pelvis, right leg
+- id: t_M91_82
+  type: terminal
+  code: M91.82
+  description: Other juvenile osteochondrosis of hip and pelvis, left leg
+- id: t_M91_90
+  type: terminal
+  code: M91.90
+  description: Juvenile osteochondrosis of hip and pelvis, unspecified, unspecified leg
+- id: t_M91_91
+  type: terminal
+  code: M91.91
+  description: Juvenile osteochondrosis of hip and pelvis, unspecified, right leg
+- id: t_M91_92
+  type: terminal
+  code: M91.92
+  description: Juvenile osteochondrosis of hip and pelvis, unspecified, left leg

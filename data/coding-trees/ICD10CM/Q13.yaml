@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q13
+  title: Congenital malformations of anterior segment of eye
+  description: Guided coding for congenital malformations of anterior segment of eye
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q13
+nodes:
+- id: q_Q13
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Coloboma of iris
+    code: coloboma_of_iris
+    next: t_Q13_0
+  - text: Absence of iris
+    code: absence_of_iris
+    next: t_Q13_1
+  - text: Other congenital malformations of iris
+    code: other_congenital_malformations
+    next: t_Q13_2
+  - text: corneal opacity
+    code: corneal_opacity
+    next: t_Q13_3
+  - text: Other congenital corneal malformations
+    code: other_congenital_corneal_malfo
+    next: t_Q13_4
+  - text: Blue sclera
+    code: blue_sclera
+    next: t_Q13_5
+  - text: Other congenital malformations of anterior segment of eye
+    code: other_congenital_malformations_2
+    next: q_Q13_8
+  - text: malformation of anterior segment of eye, unspecified
+    code: malformation_of_anterior_segme
+    next: t_Q13_9
+- id: q_Q13_8
+  type: question
+  question: What is the anatomical location?
+  answers:
+  - text: Rieger anomaly
+    code: rieger_anomaly
+    next: t_Q13_81
+  - text: Other congenital malformations of anterior segment of eye
+    code: other_congenital_malformations
+    next: t_Q13_89
+- id: t_Q13_0
+  type: terminal
+  code: Q13.0
+  description: Coloboma of iris
+- id: t_Q13_1
+  type: terminal
+  code: Q13.1
+  description: Absence of iris
+- id: t_Q13_2
+  type: terminal
+  code: Q13.2
+  description: Other congenital malformations of iris
+- id: t_Q13_3
+  type: terminal
+  code: Q13.3
+  description: Congenital corneal opacity
+- id: t_Q13_4
+  type: terminal
+  code: Q13.4
+  description: Other congenital corneal malformations
+- id: t_Q13_5
+  type: terminal
+  code: Q13.5
+  description: Blue sclera
+- id: t_Q13_81
+  type: terminal
+  code: Q13.81
+  description: Rieger anomaly
+- id: t_Q13_89
+  type: terminal
+  code: Q13.89
+  description: Other congenital malformations of anterior segment of eye
+- id: t_Q13_9
+  type: terminal
+  code: Q13.9
+  description: Congenital malformation of anterior segment of eye, unspecified

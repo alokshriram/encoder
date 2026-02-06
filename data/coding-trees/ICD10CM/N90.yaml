@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: N90
+  title: Other noninflammatory disorders of vulva and perineum
+  description: Guided coding for other noninflammatory disorders of vulva and perineum
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_N90
+nodes:
+- id: q_N90
+  type: question
+  question: 'Select the specific type of other noninflammatory disorders of vulva and perineum:'
+  answers:
+  - text: Mild vulvar dysplasia
+    code: mild_vulvar_dysplasia
+    next: t_N90_0
+  - text: Moderate vulvar dysplasia
+    code: moderate_vulvar_dysplasia
+    next: t_N90_1
+  - text: Dysplasia of vulva, unspecified
+    code: dysplasia_of_vulva_unspecified
+    next: t_N90_3
+  - text: Leukoplakia of vulva
+    code: leukoplakia_of_vulva
+    next: t_N90_4
+  - text: Atrophy of vulva
+    code: atrophy_of_vulva
+    next: t_N90_5
+  - text: Hypertrophy of vulva
+    code: hypertrophy_of_vulva
+    next: q_N90_6
+  - text: Vulvar cyst
+    code: vulvar_cyst
+    next: t_N90_7
+  - text: specified noninflammatory disorders of vulva and perineum
+    code: specified_noninflammatory_diso
+    next: q_N90_8
+  - text: Noninflammatory disorder of vulva and perineum, unspecified
+    code: noninflammatory_disorder_of_vu
+    next: t_N90_9
+- id: q_N90_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified hypertrophy of vulva
+    code: unspecified_hypertrophy_of_vul
+    next: t_N90_60
+  - text: Childhood asymmetric labium majus enlargement
+    code: childhood_asymmetric_labium_ma
+    next: t_N90_61
+  - text: Other specified hypertrophy of vulva
+    code: other_specified_hypertrophy_of
+    next: t_N90_69
+- id: q_N90_81
+  type: question
+  question: What type?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_N90_810
+  - text: Type I status
+    code: type_i_status
+    next: t_N90_811
+  - text: Type II status
+    code: type_ii_status
+    next: t_N90_812
+  - text: Type III status
+    code: type_iii_status
+    next: t_N90_813
+  - text: Other female genital mutilation status
+    code: other_female_genital_mutilatio
+    next: t_N90_818
+- id: q_N90_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Female genital mutilation status
+    code: female_genital_mutilation_stat
+    next: q_N90_81
+  - text: Other specified noninflammatory disorders of vulva and perineum
+    code: other_specified_noninflammator
+    next: t_N90_89
+- id: t_N90_0
+  type: terminal
+  code: N90.0
+  description: Mild vulvar dysplasia
+- id: t_N90_1
+  type: terminal
+  code: N90.1
+  description: Moderate vulvar dysplasia
+- id: t_N90_3
+  type: terminal
+  code: N90.3
+  description: Dysplasia of vulva, unspecified
+- id: t_N90_4
+  type: terminal
+  code: N90.4
+  description: Leukoplakia of vulva
+- id: t_N90_5
+  type: terminal
+  code: N90.5
+  description: Atrophy of vulva
+- id: t_N90_60
+  type: terminal
+  code: N90.60
+  description: Unspecified hypertrophy of vulva
+- id: t_N90_61
+  type: terminal
+  code: N90.61
+  description: Childhood asymmetric labium majus enlargement
+- id: t_N90_69
+  type: terminal
+  code: N90.69
+  description: Other specified hypertrophy of vulva
+- id: t_N90_7
+  type: terminal
+  code: N90.7
+  description: Vulvar cyst
+- id: t_N90_810
+  type: terminal
+  code: N90.810
+  description: Female genital mutilation status, unspecified
+- id: t_N90_811
+  type: terminal
+  code: N90.811
+  description: Female genital mutilation Type I status
+- id: t_N90_812
+  type: terminal
+  code: N90.812
+  description: Female genital mutilation Type II status
+- id: t_N90_813
+  type: terminal
+  code: N90.813
+  description: Female genital mutilation Type III status
+- id: t_N90_818
+  type: terminal
+  code: N90.818
+  description: Other female genital mutilation status
+- id: t_N90_89
+  type: terminal
+  code: N90.89
+  description: Other specified noninflammatory disorders of vulva and perineum
+- id: t_N90_9
+  type: terminal
+  code: N90.9
+  description: Noninflammatory disorder of vulva and perineum, unspecified

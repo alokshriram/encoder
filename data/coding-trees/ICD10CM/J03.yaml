@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J03
+  title: Acute tonsillitis
+  description: Guided coding for acute tonsillitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J03
+nodes:
+- id: q_J03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Streptococcal tonsillitis
+    code: streptococcal_tonsillitis
+    next: q_J03_0
+  - text: due to other specified organisms
+    code: due_to_other_specified_organis
+    next: q_J03_8
+  - text: unspecified
+    code: unspecified
+    next: q_J03_9
+- id: q_J03_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute streptococcal tonsillitis, unspecified
+    code: acute_streptococcal_tonsilliti
+    next: t_J03_00
+  - text: Acute recurrent streptococcal tonsillitis
+    code: acute_recurrent_streptococcal_
+    next: t_J03_01
+- id: q_J03_8
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute tonsillitis due to other specified organisms
+    code: acute_tonsillitis_due_to_other
+    next: t_J03_80
+  - text: recurrent tonsillitis due to other specified organisms
+    code: recurrent_tonsillitis_due_to_o
+    next: t_J03_81
+- id: q_J03_9
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute tonsillitis, unspecified
+    code: acute_tonsillitis_unspecified
+    next: t_J03_90
+  - text: recurrent tonsillitis, unspecified
+    code: recurrent_tonsillitis_unspecif
+    next: t_J03_91
+- id: t_J03_00
+  type: terminal
+  code: J03.00
+  description: Acute streptococcal tonsillitis, unspecified
+- id: t_J03_01
+  type: terminal
+  code: J03.01
+  description: Acute recurrent streptococcal tonsillitis
+- id: t_J03_80
+  type: terminal
+  code: J03.80
+  description: Acute tonsillitis due to other specified organisms
+- id: t_J03_81
+  type: terminal
+  code: J03.81
+  description: Acute recurrent tonsillitis due to other specified organisms
+- id: t_J03_90
+  type: terminal
+  code: J03.90
+  description: Acute tonsillitis, unspecified
+- id: t_J03_91
+  type: terminal
+  code: J03.91
+  description: Acute recurrent tonsillitis, unspecified

@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y71
+  title: Cardiovascular devices associated with adverse incidents
+  description: Guided coding for cardiovascular devices associated with adverse incidents
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y71
+nodes:
+- id: q_Y71
+  type: question
+  question: 'Select the specific type of cardiovascular devices associated with adverse incidents:'
+  answers:
+  - text: Diagnostic and monitoring cardiovascular devices associated with adverse incidents
+    code: diagnostic_and_monitoring_card
+    next: t_Y71_0
+  - text: Therapeutic (nonsurgical) and rehabilitative cardiovascular devices associated with adverse incidents
+    code: therapeutic_nonsurgical_and_re
+    next: t_Y71_1
+  - text: Prosthetic and other implants, materials and accessory cardiovascular devices associated with adverse incidents
+    code: prosthetic_and_other_implants_
+    next: t_Y71_2
+  - text: Surgical instruments, materials and cardiovascular devices (including sutures) associated with adverse incidents
+    code: surgical_instruments_materials
+    next: t_Y71_3
+  - text: Miscellaneous cardiovascular devices associated with adverse incidents, not elsewhere classified
+    code: miscellaneous_cardiovascular_d
+    next: t_Y71_8
+- id: t_Y71_0
+  type: terminal
+  code: Y71.0
+  description: Diagnostic and monitoring cardiovascular devices associated with adverse incidents
+- id: t_Y71_1
+  type: terminal
+  code: Y71.1
+  description: Therapeutic (nonsurgical) and rehabilitative cardiovascular devices associated with adverse incidents
+- id: t_Y71_2
+  type: terminal
+  code: Y71.2
+  description: Prosthetic and other implants, materials and accessory cardiovascular devices associated with adverse incidents
+- id: t_Y71_3
+  type: terminal
+  code: Y71.3
+  description: Surgical instruments, materials and cardiovascular devices (including sutures) associated with adverse incidents
+- id: t_Y71_8
+  type: terminal
+  code: Y71.8
+  description: Miscellaneous cardiovascular devices associated with adverse incidents, not elsewhere classified

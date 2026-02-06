@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: M81
+  title: Osteoporosis without current pathological fracture
+  description: Guided coding for osteoporosis without current pathological fracture
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_M81
+nodes:
+- id: q_M81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Age-related osteoporosis without current pathological fracture
+    code: age_related_osteoporosis_witho
+    next: t_M81_0
+  - text: Localized osteoporosis [Lequesne]
+    code: localized_osteoporosis_lequesn
+    next: t_M81_6
+  - text: Other osteoporosis without current pathological fracture
+    code: other_osteoporosis_without_cur
+    next: t_M81_8
+- id: t_M81_0
+  type: terminal
+  code: M81.0
+  description: Age-related osteoporosis without current pathological fracture
+- id: t_M81_6
+  type: terminal
+  code: M81.6
+  description: Localized osteoporosis [Lequesne]
+- id: t_M81_8
+  type: terminal
+  code: M81.8
+  description: Other osteoporosis without current pathological fracture

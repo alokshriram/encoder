@@ -1,0 +1,178 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z92
+  title: Personal history of medical treatment
+  description: Guided coding for personal history of medical treatment
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z92
+nodes:
+- id: q_Z92
+  type: question
+  question: 'Select the specific type of personal history of medical treatment:'
+  answers:
+  - text: contraception
+    code: contraception
+    next: t_Z92_0
+  - text: drug therapy
+    code: drug_therapy
+    next: q_Z92_2
+  - text: irradiation
+    code: irradiation
+    next: t_Z92_3
+  - text: other medical treatment
+    code: other_medical_treatment
+    next: q_Z92_8
+- id: q_Z92_24
+  type: question
+  question: 'Select the specific type of personal history of steroid therapy:'
+  answers:
+  - text: inhaled steroid therapy
+    code: inhaled_steroid_therapy
+    next: t_Z92_240
+  - text: systemic steroid therapy
+    code: systemic_steroid_therapy
+    next: t_Z92_241
+- id: q_Z92_2
+  type: question
+  question: 'Select the specific type of personal history of drug therapy:'
+  answers:
+  - text: antineoplastic chemotherapy
+    code: antineoplastic_chemotherapy
+    next: t_Z92_21
+  - text: monoclonal drug therapy
+    code: monoclonal_drug_therapy
+    next: t_Z92_22
+  - text: estrogen therapy
+    code: estrogen_therapy
+    next: t_Z92_23
+  - text: steroid therapy
+    code: steroid_therapy
+    next: q_Z92_24
+  - text: immunosuppression therapy
+    code: immunosuppression_therapy
+    next: t_Z92_25
+  - text: immune checkpoint inhibitor therapy
+    code: immune_checkpoint_inhibitor_th
+    next: t_Z92_26
+  - text: other drug therapy
+    code: other_drug_therapy
+    next: t_Z92_29
+- id: q_Z92_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Chimeric Antigen Receptor T-cell therapy
+    code: chimeric_antigen_receptor_t_ce
+    next: t_Z92_850
+  - text: other cellular therapy
+    code: other_cellular_therapy
+    next: t_Z92_858
+  - text: unspecified
+    code: unspecified
+    next: t_Z92_859
+- id: q_Z92_8
+  type: question
+  question: 'Select the specific type of personal history of other medical treatment:'
+  answers:
+  - text: extracorporeal membrane oxygenation (ECMO)
+    code: extracorporeal_membrane_oxygen
+    next: t_Z92_81
+  - text: Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission to
+      current facility
+    code: status_post_administration_of_
+    next: t_Z92_82
+  - text: failed moderate sedation
+    code: failed_moderate_sedation
+    next: t_Z92_83
+  - text: unintended awareness under general anesthesia
+    code: unintended_awareness_under_gen
+    next: t_Z92_84
+  - text: cellular therapy
+    code: cellular_therapy
+    next: q_Z92_85
+  - text: gene therapy
+    code: gene_therapy
+    next: t_Z92_86
+  - text: Personal history of other medical treatment
+    code: personal_history_of_other_medi
+    next: t_Z92_89
+- id: t_Z92_0
+  type: terminal
+  code: Z92.0
+  description: Personal history of contraception
+- id: t_Z92_21
+  type: terminal
+  code: Z92.21
+  description: Personal history of antineoplastic chemotherapy
+- id: t_Z92_22
+  type: terminal
+  code: Z92.22
+  description: Personal history of monoclonal drug therapy
+- id: t_Z92_23
+  type: terminal
+  code: Z92.23
+  description: Personal history of estrogen therapy
+- id: t_Z92_240
+  type: terminal
+  code: Z92.240
+  description: Personal history of inhaled steroid therapy
+- id: t_Z92_241
+  type: terminal
+  code: Z92.241
+  description: Personal history of systemic steroid therapy
+- id: t_Z92_25
+  type: terminal
+  code: Z92.25
+  description: Personal history of immunosuppression therapy
+- id: t_Z92_26
+  type: terminal
+  code: Z92.26
+  description: Personal history of immune checkpoint inhibitor therapy
+- id: t_Z92_29
+  type: terminal
+  code: Z92.29
+  description: Personal history of other drug therapy
+- id: t_Z92_3
+  type: terminal
+  code: Z92.3
+  description: Personal history of irradiation
+- id: t_Z92_81
+  type: terminal
+  code: Z92.81
+  description: Personal history of extracorporeal membrane oxygenation (ECMO)
+- id: t_Z92_82
+  type: terminal
+  code: Z92.82
+  description: Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission
+    to current facility
+- id: t_Z92_83
+  type: terminal
+  code: Z92.83
+  description: Personal history of failed moderate sedation
+- id: t_Z92_84
+  type: terminal
+  code: Z92.84
+  description: Personal history of unintended awareness under general anesthesia
+- id: t_Z92_850
+  type: terminal
+  code: Z92.850
+  description: Personal history of Chimeric Antigen Receptor T-cell therapy
+- id: t_Z92_858
+  type: terminal
+  code: Z92.858
+  description: Personal history of other cellular therapy
+- id: t_Z92_859
+  type: terminal
+  code: Z92.859
+  description: Personal history of cellular therapy, unspecified
+- id: t_Z92_86
+  type: terminal
+  code: Z92.86
+  description: Personal history of gene therapy
+- id: t_Z92_89
+  type: terminal
+  code: Z92.89
+  description: Personal history of other medical treatment

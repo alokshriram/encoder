@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: W14
+  title: Fall from tree
+  description: Guided coding for fall from tree
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_W14
+nodes:
+- id: q_W14
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_W14_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_W14_XXXD
+  - text: sequela
+    code: sequela
+    next: t_W14_XXXS
+- id: t_W14_XXXA
+  type: terminal
+  code: W14.XXXA
+  description: Fall from tree, initial encounter
+- id: t_W14_XXXD
+  type: terminal
+  code: W14.XXXD
+  description: Fall from tree, subsequent encounter
+- id: t_W14_XXXS
+  type: terminal
+  code: W14.XXXS
+  description: Fall from tree, sequela

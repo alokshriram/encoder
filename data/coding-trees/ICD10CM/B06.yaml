@@ -1,0 +1,85 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B06
+  title: Rubella [German measles]
+  description: Guided coding for rubella [german measles]
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B06
+nodes:
+- id: q_B06
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with neurological complications
+    code: with_neurological_complication
+    next: q_B06_0
+  - text: with other complications
+    code: with_other_complications
+    next: q_B06_8
+  - text: without complication
+    code: without_complication
+    next: t_B06_9
+- id: q_B06_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: complication, unspecified
+    code: complication_unspecified
+    next: t_B06_00
+  - text: encephalitis
+    code: encephalitis
+    next: t_B06_01
+  - text: meningitis
+    code: meningitis
+    next: t_B06_02
+  - text: Other neurological complications of rubella
+    code: other_neurological_complicatio
+    next: t_B06_09
+- id: q_B06_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: pneumonia
+    code: pneumonia
+    next: t_B06_81
+  - text: arthritis
+    code: arthritis
+    next: t_B06_82
+  - text: Other rubella complications
+    code: other_rubella_complications
+    next: t_B06_89
+- id: t_B06_00
+  type: terminal
+  code: B06.00
+  description: Rubella with neurological complication, unspecified
+- id: t_B06_01
+  type: terminal
+  code: B06.01
+  description: Rubella encephalitis
+- id: t_B06_02
+  type: terminal
+  code: B06.02
+  description: Rubella meningitis
+- id: t_B06_09
+  type: terminal
+  code: B06.09
+  description: Other neurological complications of rubella
+- id: t_B06_81
+  type: terminal
+  code: B06.81
+  description: Rubella pneumonia
+- id: t_B06_82
+  type: terminal
+  code: B06.82
+  description: Rubella arthritis
+- id: t_B06_89
+  type: terminal
+  code: B06.89
+  description: Other rubella complications
+- id: t_B06_9
+  type: terminal
+  code: B06.9
+  description: Rubella without complication

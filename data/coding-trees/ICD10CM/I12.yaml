@@ -1,0 +1,30 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I12
+  title: Hypertensive chronic kidney disease
+  description: Guided coding for hypertensive chronic kidney disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I12
+nodes:
+- id: q_I12
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: with stage 5 chronic kidney disease or end stage renal disease
+    code: with_stage_5_chronic_kidney_di
+    next: t_I12_0
+  - text: with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+    code: with_stage_1_through_stage_4_c
+    next: t_I12_9
+- id: t_I12_0
+  type: terminal
+  code: I12.0
+  description: Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease
+- id: t_I12_9
+  type: terminal
+  code: I12.9
+  description: Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic
+    kidney disease

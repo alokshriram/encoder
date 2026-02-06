@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X97
+  title: Assault by smoke, fire and flames
+  description: Guided coding for assault by smoke, fire and flames
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X97
+nodes:
+- id: q_X97
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X97_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X97_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X97_XXXS
+- id: t_X97_XXXA
+  type: terminal
+  code: X97.XXXA
+  description: Assault by smoke, fire and flames, initial encounter
+- id: t_X97_XXXD
+  type: terminal
+  code: X97.XXXD
+  description: Assault by smoke, fire and flames, subsequent encounter
+- id: t_X97_XXXS
+  type: terminal
+  code: X97.XXXS
+  description: Assault by smoke, fire and flames, sequela

@@ -1,0 +1,113 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B57
+  title: Chagas' disease
+  description: Guided coding for chagas' disease
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B57
+nodes:
+- id: q_B57
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute Chagas' disease with heart involvement
+    code: acute_chagas_disease_with_hear
+    next: t_B57_0
+  - text: Acute Chagas' disease without heart involvement
+    code: acute_chagas_disease_without_h
+    next: t_B57_1
+  - text: (chronic) with heart involvement
+    code: chronic_with_heart_involvement
+    next: t_B57_2
+  - text: (chronic) with digestive system involvement
+    code: chronic_with_digestive_system_
+    next: q_B57_3
+  - text: (chronic) with nervous system involvement
+    code: chronic_with_nervous_system_in
+    next: q_B57_4
+  - text: (chronic) with other organ involvement
+    code: chronic_with_other_organ_invol
+    next: t_B57_5
+- id: q_B57_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with digestive system involvement, unspecified
+    code: with_digestive_system_involvem
+    next: t_B57_30
+  - text: Megaesophagus in Chagas' disease
+    code: megaesophagus_in_chagas_diseas
+    next: t_B57_31
+  - text: Megacolon in Chagas' disease
+    code: megacolon_in_chagas_disease
+    next: t_B57_32
+  - text: Other digestive system involvement in Chagas' disease
+    code: other_digestive_system_involve
+    next: t_B57_39
+- id: q_B57_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: with nervous system involvement, unspecified
+    code: with_nervous_system_involvemen
+    next: t_B57_40
+  - text: Meningitis in Chagas' disease
+    code: meningitis_in_chagas_disease
+    next: t_B57_41
+  - text: Meningoencephalitis in Chagas' disease
+    code: meningoencephalitis_in_chagas_
+    next: t_B57_42
+  - text: Other nervous system involvement in Chagas' disease
+    code: other_nervous_system_involveme
+    next: t_B57_49
+- id: t_B57_0
+  type: terminal
+  code: B57.0
+  description: Acute Chagas' disease with heart involvement
+- id: t_B57_1
+  type: terminal
+  code: B57.1
+  description: Acute Chagas' disease without heart involvement
+- id: t_B57_2
+  type: terminal
+  code: B57.2
+  description: Chagas' disease (chronic) with heart involvement
+- id: t_B57_30
+  type: terminal
+  code: B57.30
+  description: Chagas' disease with digestive system involvement, unspecified
+- id: t_B57_31
+  type: terminal
+  code: B57.31
+  description: Megaesophagus in Chagas' disease
+- id: t_B57_32
+  type: terminal
+  code: B57.32
+  description: Megacolon in Chagas' disease
+- id: t_B57_39
+  type: terminal
+  code: B57.39
+  description: Other digestive system involvement in Chagas' disease
+- id: t_B57_40
+  type: terminal
+  code: B57.40
+  description: Chagas' disease with nervous system involvement, unspecified
+- id: t_B57_41
+  type: terminal
+  code: B57.41
+  description: Meningitis in Chagas' disease
+- id: t_B57_42
+  type: terminal
+  code: B57.42
+  description: Meningoencephalitis in Chagas' disease
+- id: t_B57_49
+  type: terminal
+  code: B57.49
+  description: Other nervous system involvement in Chagas' disease
+- id: t_B57_5
+  type: terminal
+  code: B57.5
+  description: Chagas' disease (chronic) with other organ involvement

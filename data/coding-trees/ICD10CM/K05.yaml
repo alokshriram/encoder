@@ -1,0 +1,246 @@
+tree:
+  code_system: ICD10CM
+  entry_code: K05
+  title: Gingivitis and periodontal diseases
+  description: Guided coding for gingivitis and periodontal diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_K05
+nodes:
+- id: q_K05
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute gingivitis
+    code: acute_gingivitis
+    next: q_K05_0
+  - text: Chronic gingivitis
+    code: chronic_gingivitis
+    next: q_K05_1
+  - text: Aggressive periodontitis
+    code: aggressive_periodontitis
+    next: q_K05_2
+  - text: Chronic periodontitis
+    code: chronic_periodontitis
+    next: q_K05_3
+  - text: Periodontosis
+    code: periodontosis
+    next: t_K05_4
+  - text: Other periodontal diseases
+    code: other_periodontal_diseases
+    next: t_K05_5
+  - text: Periodontal disease, unspecified
+    code: periodontal_disease_unspecifie
+    next: t_K05_6
+- id: q_K05_0
+  type: question
+  question: 'Select the specific type of acute gingivitis:'
+  answers:
+  - text: plaque induced
+    code: plaque_induced
+    next: t_K05_00
+  - text: non-plaque induced
+    code: non_plaque_induced
+    next: t_K05_01
+- id: q_K05_1
+  type: question
+  question: 'Select the specific type of chronic gingivitis:'
+  answers:
+  - text: plaque induced
+    code: plaque_induced
+    next: t_K05_10
+  - text: non-plaque induced
+    code: non_plaque_induced
+    next: t_K05_11
+- id: q_K05_21
+  type: question
+  question: What is the severity?
+  answers:
+  - text: slight
+    code: slight
+    next: t_K05_211
+  - text: moderate
+    code: moderate
+    next: t_K05_212
+  - text: severe
+    code: severe
+    next: t_K05_213
+  - text: unspecified severity
+    code: unspecified_severity
+    next: t_K05_219
+- id: q_K05_22
+  type: question
+  question: What is the severity?
+  answers:
+  - text: slight
+    code: slight
+    next: t_K05_221
+  - text: moderate
+    code: moderate
+    next: t_K05_222
+  - text: severe
+    code: severe
+    next: t_K05_223
+  - text: unspecified severity
+    code: unspecified_severity
+    next: t_K05_229
+- id: q_K05_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K05_20
+  - text: localized
+    code: localized
+    next: q_K05_21
+  - text: generalized
+    code: generalized
+    next: q_K05_22
+- id: q_K05_31
+  type: question
+  question: What is the severity?
+  answers:
+  - text: slight
+    code: slight
+    next: t_K05_311
+  - text: moderate
+    code: moderate
+    next: t_K05_312
+  - text: severe
+    code: severe
+    next: t_K05_313
+  - text: unspecified severity
+    code: unspecified_severity
+    next: t_K05_319
+- id: q_K05_32
+  type: question
+  question: What is the severity?
+  answers:
+  - text: slight
+    code: slight
+    next: t_K05_321
+  - text: moderate
+    code: moderate
+    next: t_K05_322
+  - text: severe
+    code: severe
+    next: t_K05_323
+  - text: unspecified severity
+    code: unspecified_severity
+    next: t_K05_329
+- id: q_K05_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_K05_30
+  - text: localized
+    code: localized
+    next: q_K05_31
+  - text: generalized
+    code: generalized
+    next: q_K05_32
+- id: t_K05_00
+  type: terminal
+  code: K05.00
+  description: Acute gingivitis, plaque induced
+- id: t_K05_01
+  type: terminal
+  code: K05.01
+  description: Acute gingivitis, non-plaque induced
+- id: t_K05_10
+  type: terminal
+  code: K05.10
+  description: Chronic gingivitis, plaque induced
+- id: t_K05_11
+  type: terminal
+  code: K05.11
+  description: Chronic gingivitis, non-plaque induced
+- id: t_K05_20
+  type: terminal
+  code: K05.20
+  description: Aggressive periodontitis, unspecified
+- id: t_K05_211
+  type: terminal
+  code: K05.211
+  description: Aggressive periodontitis, localized, slight
+- id: t_K05_212
+  type: terminal
+  code: K05.212
+  description: Aggressive periodontitis, localized, moderate
+- id: t_K05_213
+  type: terminal
+  code: K05.213
+  description: Aggressive periodontitis, localized, severe
+- id: t_K05_219
+  type: terminal
+  code: K05.219
+  description: Aggressive periodontitis, localized, unspecified severity
+- id: t_K05_221
+  type: terminal
+  code: K05.221
+  description: Aggressive periodontitis, generalized, slight
+- id: t_K05_222
+  type: terminal
+  code: K05.222
+  description: Aggressive periodontitis, generalized, moderate
+- id: t_K05_223
+  type: terminal
+  code: K05.223
+  description: Aggressive periodontitis, generalized, severe
+- id: t_K05_229
+  type: terminal
+  code: K05.229
+  description: Aggressive periodontitis, generalized, unspecified severity
+- id: t_K05_30
+  type: terminal
+  code: K05.30
+  description: Chronic periodontitis, unspecified
+- id: t_K05_311
+  type: terminal
+  code: K05.311
+  description: Chronic periodontitis, localized, slight
+- id: t_K05_312
+  type: terminal
+  code: K05.312
+  description: Chronic periodontitis, localized, moderate
+- id: t_K05_313
+  type: terminal
+  code: K05.313
+  description: Chronic periodontitis, localized, severe
+- id: t_K05_319
+  type: terminal
+  code: K05.319
+  description: Chronic periodontitis, localized, unspecified severity
+- id: t_K05_321
+  type: terminal
+  code: K05.321
+  description: Chronic periodontitis, generalized, slight
+- id: t_K05_322
+  type: terminal
+  code: K05.322
+  description: Chronic periodontitis, generalized, moderate
+- id: t_K05_323
+  type: terminal
+  code: K05.323
+  description: Chronic periodontitis, generalized, severe
+- id: t_K05_329
+  type: terminal
+  code: K05.329
+  description: Chronic periodontitis, generalized, unspecified severity
+- id: t_K05_4
+  type: terminal
+  code: K05.4
+  description: Periodontosis
+- id: t_K05_5
+  type: terminal
+  code: K05.5
+  description: Other periodontal diseases
+- id: t_K05_6
+  type: terminal
+  code: K05.6
+  description: Periodontal disease, unspecified

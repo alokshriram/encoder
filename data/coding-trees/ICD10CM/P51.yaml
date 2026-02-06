@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P51
+  title: Umbilical hemorrhage of newborn
+  description: Guided coding for umbilical hemorrhage of newborn
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P51
+nodes:
+- id: q_P51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Massive umbilical hemorrhage of newborn
+    code: massive_umbilical_hemorrhage_o
+    next: t_P51_0
+  - text: Other umbilical hemorrhages of newborn
+    code: other_umbilical_hemorrhages_of
+    next: t_P51_8
+  - text: unspecified
+    code: unspecified
+    next: t_P51_9
+- id: t_P51_0
+  type: terminal
+  code: P51.0
+  description: Massive umbilical hemorrhage of newborn
+- id: t_P51_8
+  type: terminal
+  code: P51.8
+  description: Other umbilical hemorrhages of newborn
+- id: t_P51_9
+  type: terminal
+  code: P51.9
+  description: Umbilical hemorrhage of newborn, unspecified

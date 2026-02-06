@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P07
+  title: Disorders of newborn related to short gestation and low birth weight, not elsewhere classified
+  description: Guided coding for disorders of newborn related to short gestation and low birth weight, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P07
+nodes:
+- id: q_P07
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Extremely low birth weight newborn
+    code: extremely_low_birth_weight_new
+    next: q_P07_0
+  - text: Other low birth weight newborn
+    code: other_low_birth_weight_newborn
+    next: q_P07_1
+  - text: Extreme immaturity of newborn
+    code: extreme_immaturity_of_newborn
+    next: q_P07_2
+  - text: Preterm [premature] newborn [other]
+    code: preterm_premature_newborn_othe
+    next: q_P07_3
+- id: q_P07_0
+  type: question
+  question: 'Select the specific type of extremely low birth weight newborn:'
+  answers:
+  - text: unspecified weight
+    code: unspecified_weight
+    next: t_P07_00
+  - text: less than 500 grams
+    code: less_than_500_grams
+    next: t_P07_01
+  - text: 500-749 grams
+    code: 500_749_grams
+    next: t_P07_02
+  - text: 750-999 grams
+    code: 750_999_grams
+    next: t_P07_03
+- id: q_P07_1
+  type: question
+  question: 'Select the specific type of other low birth weight newborn:'
+  answers:
+  - text: unspecified weight
+    code: unspecified_weight
+    next: t_P07_10
+  - text: 1000-1249 grams
+    code: 1000_1249_grams
+    next: t_P07_14
+  - text: 1250-1499 grams
+    code: 1250_1499_grams
+    next: t_P07_15
+  - text: 1500-1749 grams
+    code: 1500_1749_grams
+    next: t_P07_16
+  - text: 1750-1999 grams
+    code: 1750_1999_grams
+    next: t_P07_17
+  - text: 2000-2499 grams
+    code: 2000_2499_grams
+    next: t_P07_18
+- id: q_P07_2
+  type: question
+  question: 'Select the specific type of extreme immaturity of newborn:'
+  answers:
+  - text: unspecified weeks of gestation
+    code: unspecified_weeks_of_gestation
+    next: t_P07_20
+  - text: gestational age less than 23 completed weeks
+    code: gestational_age_less_than_23_c
+    next: t_P07_21
+  - text: gestational age 23 completed weeks
+    code: gestational_age_23_completed_w
+    next: t_P07_22
+  - text: gestational age 24 completed weeks
+    code: gestational_age_24_completed_w
+    next: t_P07_23
+  - text: gestational age 25 completed weeks
+    code: gestational_age_25_completed_w
+    next: t_P07_24
+  - text: gestational age 26 completed weeks
+    code: gestational_age_26_completed_w
+    next: t_P07_25
+  - text: gestational age 27 completed weeks
+    code: gestational_age_27_completed_w
+    next: t_P07_26
+- id: q_P07_3
+  type: question
+  question: 'Select the specific type of preterm [premature] newborn [other]:'
+  answers:
+  - text: newborn, unspecified weeks of gestation
+    code: newborn_unspecified_weeks_of_g
+    next: t_P07_30
+  - text: newborn, gestational age 28 completed weeks
+    code: newborn_gestational_age_28_com
+    next: t_P07_31
+  - text: newborn, gestational age 29 completed weeks
+    code: newborn_gestational_age_29_com
+    next: t_P07_32
+  - text: newborn, gestational age 30 completed weeks
+    code: newborn_gestational_age_30_com
+    next: t_P07_33
+  - text: newborn, gestational age 31 completed weeks
+    code: newborn_gestational_age_31_com
+    next: t_P07_34
+  - text: newborn, gestational age 32 completed weeks
+    code: newborn_gestational_age_32_com
+    next: t_P07_35
+  - text: newborn, gestational age 33 completed weeks
+    code: newborn_gestational_age_33_com
+    next: t_P07_36
+  - text: newborn, gestational age 34 completed weeks
+    code: newborn_gestational_age_34_com
+    next: t_P07_37
+  - text: newborn, gestational age 35 completed weeks
+    code: newborn_gestational_age_35_com
+    next: t_P07_38
+  - text: newborn, gestational age 36 completed weeks
+    code: newborn_gestational_age_36_com
+    next: t_P07_39
+- id: t_P07_00
+  type: terminal
+  code: P07.00
+  description: Extremely low birth weight newborn, unspecified weight
+- id: t_P07_01
+  type: terminal
+  code: P07.01
+  description: Extremely low birth weight newborn, less than 500 grams
+- id: t_P07_02
+  type: terminal
+  code: P07.02
+  description: Extremely low birth weight newborn, 500-749 grams
+- id: t_P07_03
+  type: terminal
+  code: P07.03
+  description: Extremely low birth weight newborn, 750-999 grams
+- id: t_P07_10
+  type: terminal
+  code: P07.10
+  description: Other low birth weight newborn, unspecified weight
+- id: t_P07_14
+  type: terminal
+  code: P07.14
+  description: Other low birth weight newborn, 1000-1249 grams
+- id: t_P07_15
+  type: terminal
+  code: P07.15
+  description: Other low birth weight newborn, 1250-1499 grams
+- id: t_P07_16
+  type: terminal
+  code: P07.16
+  description: Other low birth weight newborn, 1500-1749 grams
+- id: t_P07_17
+  type: terminal
+  code: P07.17
+  description: Other low birth weight newborn, 1750-1999 grams
+- id: t_P07_18
+  type: terminal
+  code: P07.18
+  description: Other low birth weight newborn, 2000-2499 grams
+- id: t_P07_20
+  type: terminal
+  code: P07.20
+  description: Extreme immaturity of newborn, unspecified weeks of gestation
+- id: t_P07_21
+  type: terminal
+  code: P07.21
+  description: Extreme immaturity of newborn, gestational age less than 23 completed weeks
+- id: t_P07_22
+  type: terminal
+  code: P07.22
+  description: Extreme immaturity of newborn, gestational age 23 completed weeks
+- id: t_P07_23
+  type: terminal
+  code: P07.23
+  description: Extreme immaturity of newborn, gestational age 24 completed weeks
+- id: t_P07_24
+  type: terminal
+  code: P07.24
+  description: Extreme immaturity of newborn, gestational age 25 completed weeks
+- id: t_P07_25
+  type: terminal
+  code: P07.25
+  description: Extreme immaturity of newborn, gestational age 26 completed weeks
+- id: t_P07_26
+  type: terminal
+  code: P07.26
+  description: Extreme immaturity of newborn, gestational age 27 completed weeks
+- id: t_P07_30
+  type: terminal
+  code: P07.30
+  description: Preterm newborn, unspecified weeks of gestation
+- id: t_P07_31
+  type: terminal
+  code: P07.31
+  description: Preterm newborn, gestational age 28 completed weeks
+- id: t_P07_32
+  type: terminal
+  code: P07.32
+  description: Preterm newborn, gestational age 29 completed weeks
+- id: t_P07_33
+  type: terminal
+  code: P07.33
+  description: Preterm newborn, gestational age 30 completed weeks
+- id: t_P07_34
+  type: terminal
+  code: P07.34
+  description: Preterm newborn, gestational age 31 completed weeks
+- id: t_P07_35
+  type: terminal
+  code: P07.35
+  description: Preterm newborn, gestational age 32 completed weeks
+- id: t_P07_36
+  type: terminal
+  code: P07.36
+  description: Preterm newborn, gestational age 33 completed weeks
+- id: t_P07_37
+  type: terminal
+  code: P07.37
+  description: Preterm newborn, gestational age 34 completed weeks
+- id: t_P07_38
+  type: terminal
+  code: P07.38
+  description: Preterm newborn, gestational age 35 completed weeks
+- id: t_P07_39
+  type: terminal
+  code: P07.39
+  description: Preterm newborn, gestational age 36 completed weeks

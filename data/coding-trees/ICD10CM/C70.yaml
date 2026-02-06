@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C70
+  title: Malignant neoplasm of meninges
+  description: Guided coding for malignant neoplasm of meninges
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C70
+nodes:
+- id: q_C70
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cerebral meninges
+    code: cerebral_meninges
+    next: t_C70_0
+  - text: spinal meninges
+    code: spinal_meninges
+    next: t_C70_1
+  - text: unspecified
+    code: unspecified
+    next: t_C70_9
+- id: t_C70_0
+  type: terminal
+  code: C70.0
+  description: Malignant neoplasm of cerebral meninges
+- id: t_C70_1
+  type: terminal
+  code: C70.1
+  description: Malignant neoplasm of spinal meninges
+- id: t_C70_9
+  type: terminal
+  code: C70.9
+  description: Malignant neoplasm of meninges, unspecified

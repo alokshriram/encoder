@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C15
+  title: Malignant neoplasm of esophagus
+  description: Guided coding for malignant neoplasm of esophagus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C15
+nodes:
+- id: q_C15
+  type: question
+  question: 'Select the specific type of malignant neoplasm of esophagus:'
+  answers:
+  - text: upper third of esophagus
+    code: upper_third_of_esophagus
+    next: t_C15_3
+  - text: middle third of esophagus
+    code: middle_third_of_esophagus
+    next: t_C15_4
+  - text: lower third of esophagus
+    code: lower_third_of_esophagus
+    next: t_C15_5
+  - text: overlapping sites of esophagus
+    code: overlapping_sites_of_esophagus
+    next: t_C15_8
+  - text: unspecified
+    code: unspecified
+    next: t_C15_9
+- id: t_C15_3
+  type: terminal
+  code: C15.3
+  description: Malignant neoplasm of upper third of esophagus
+- id: t_C15_4
+  type: terminal
+  code: C15.4
+  description: Malignant neoplasm of middle third of esophagus
+- id: t_C15_5
+  type: terminal
+  code: C15.5
+  description: Malignant neoplasm of lower third of esophagus
+- id: t_C15_8
+  type: terminal
+  code: C15.8
+  description: Malignant neoplasm of overlapping sites of esophagus
+- id: t_C15_9
+  type: terminal
+  code: C15.9
+  description: Malignant neoplasm of esophagus, unspecified

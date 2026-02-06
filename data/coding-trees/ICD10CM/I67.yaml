@@ -1,0 +1,155 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I67
+  title: Other cerebrovascular diseases
+  description: Guided coding for other cerebrovascular diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I67
+nodes:
+- id: q_I67
+  type: question
+  question: 'Select the specific type of other cerebrovascular diseases:'
+  answers:
+  - text: Dissection of cerebral arteries, nonruptured
+    code: dissection_of_cerebral_arterie
+    next: t_I67_0
+  - text: Cerebral aneurysm, nonruptured
+    code: cerebral_aneurysm_nonruptured
+    next: t_I67_1
+  - text: Cerebral atherosclerosis
+    code: cerebral_atherosclerosis
+    next: t_I67_2
+  - text: Progressive vascular leukoencephalopathy
+    code: progressive_vascular_leukoence
+    next: t_I67_3
+  - text: Hypertensive encephalopathy
+    code: hypertensive_encephalopathy
+    next: t_I67_4
+  - text: Moyamoya disease
+    code: moyamoya_disease
+    next: t_I67_5
+  - text: Nonpyogenic thrombosis of intracranial venous system
+    code: nonpyogenic_thrombosis_of_intr
+    next: t_I67_6
+  - text: Cerebral arteritis, not elsewhere classified
+    code: cerebral_arteritis_not_elsewhe
+    next: t_I67_7
+  - text: specified cerebrovascular diseases
+    code: specified_cerebrovascular_dise
+    next: q_I67_8
+  - text: Cerebrovascular disease, unspecified
+    code: cerebrovascular_disease_unspec
+    next: t_I67_9
+- id: q_I67_84
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Reversible cerebrovascular vasoconstriction syndrome
+    code: reversible_cerebrovascular_vas
+    next: t_I67_841
+  - text: Other cerebrovascular vasospasm and vasoconstriction
+    code: other_cerebrovascular_vasospas
+    next: t_I67_848
+- id: q_I67_85
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy
+    code: cerebral_autosomal_dominant_ar
+    next: t_I67_850
+  - text: Other hereditary cerebrovascular disease
+    code: other_hereditary_cerebrovascul
+    next: t_I67_858
+- id: q_I67_8
+  type: question
+  question: 'Select the specific type of other specified cerebrovascular diseases:'
+  answers:
+  - text: Acute cerebrovascular insufficiency
+    code: acute_cerebrovascular_insuffic
+    next: t_I67_81
+  - text: Cerebral ischemia
+    code: cerebral_ischemia
+    next: t_I67_82
+  - text: Posterior reversible encephalopathy syndrome
+    code: posterior_reversible_encephalo
+    next: t_I67_83
+  - text: Cerebral vasospasm and vasoconstriction
+    code: cerebral_vasospasm_and_vasocon
+    next: q_I67_84
+  - text: Hereditary cerebrovascular diseases
+    code: hereditary_cerebrovascular_dis
+    next: q_I67_85
+  - text: cerebrovascular disease
+    code: cerebrovascular_disease
+    next: t_I67_89
+- id: t_I67_0
+  type: terminal
+  code: I67.0
+  description: Dissection of cerebral arteries, nonruptured
+- id: t_I67_1
+  type: terminal
+  code: I67.1
+  description: Cerebral aneurysm, nonruptured
+- id: t_I67_2
+  type: terminal
+  code: I67.2
+  description: Cerebral atherosclerosis
+- id: t_I67_3
+  type: terminal
+  code: I67.3
+  description: Progressive vascular leukoencephalopathy
+- id: t_I67_4
+  type: terminal
+  code: I67.4
+  description: Hypertensive encephalopathy
+- id: t_I67_5
+  type: terminal
+  code: I67.5
+  description: Moyamoya disease
+- id: t_I67_6
+  type: terminal
+  code: I67.6
+  description: Nonpyogenic thrombosis of intracranial venous system
+- id: t_I67_7
+  type: terminal
+  code: I67.7
+  description: Cerebral arteritis, not elsewhere classified
+- id: t_I67_81
+  type: terminal
+  code: I67.81
+  description: Acute cerebrovascular insufficiency
+- id: t_I67_82
+  type: terminal
+  code: I67.82
+  description: Cerebral ischemia
+- id: t_I67_83
+  type: terminal
+  code: I67.83
+  description: Posterior reversible encephalopathy syndrome
+- id: t_I67_841
+  type: terminal
+  code: I67.841
+  description: Reversible cerebrovascular vasoconstriction syndrome
+- id: t_I67_848
+  type: terminal
+  code: I67.848
+  description: Other cerebrovascular vasospasm and vasoconstriction
+- id: t_I67_850
+  type: terminal
+  code: I67.850
+  description: Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy
+- id: t_I67_858
+  type: terminal
+  code: I67.858
+  description: Other hereditary cerebrovascular disease
+- id: t_I67_89
+  type: terminal
+  code: I67.89
+  description: Other cerebrovascular disease
+- id: t_I67_9
+  type: terminal
+  code: I67.9
+  description: Cerebrovascular disease, unspecified

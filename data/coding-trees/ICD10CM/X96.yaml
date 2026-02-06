@@ -1,0 +1,211 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X96
+  title: Assault by explosive material
+  description: Guided coding for assault by explosive material
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X96
+nodes:
+- id: q_X96
+  type: question
+  question: 'Select the specific type of assault by explosive material:'
+  answers:
+  - text: antipersonnel bomb
+    code: antipersonnel_bomb
+    next: q_X96_0
+  - text: gasoline bomb
+    code: gasoline_bomb
+    next: q_X96_1
+  - text: letter bomb
+    code: letter_bomb
+    next: q_X96_2
+  - text: fertilizer bomb
+    code: fertilizer_bomb
+    next: q_X96_3
+  - text: pipe bomb
+    code: pipe_bomb
+    next: q_X96_4
+  - text: other specified explosive
+    code: other_specified_explosive
+    next: q_X96_8
+  - text: unspecified explosive
+    code: unspecified_explosive
+    next: q_X96_9
+- id: q_X96_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_0XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_0XXS
+- id: q_X96_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_1XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_1XXS
+- id: q_X96_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_2XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_2XXS
+- id: q_X96_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_3XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_3XXS
+- id: q_X96_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_4XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_4XXS
+- id: q_X96_8
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_8XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_8XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_8XXS
+- id: q_X96_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X96_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X96_9XXD
+  - text: sequela
+    code: sequela
+    next: t_X96_9XXS
+- id: t_X96_0XXA
+  type: terminal
+  code: X96.0XXA
+  description: Assault by antipersonnel bomb, initial encounter
+- id: t_X96_0XXD
+  type: terminal
+  code: X96.0XXD
+  description: Assault by antipersonnel bomb, subsequent encounter
+- id: t_X96_0XXS
+  type: terminal
+  code: X96.0XXS
+  description: Assault by antipersonnel bomb, sequela
+- id: t_X96_1XXA
+  type: terminal
+  code: X96.1XXA
+  description: Assault by gasoline bomb, initial encounter
+- id: t_X96_1XXD
+  type: terminal
+  code: X96.1XXD
+  description: Assault by gasoline bomb, subsequent encounter
+- id: t_X96_1XXS
+  type: terminal
+  code: X96.1XXS
+  description: Assault by gasoline bomb, sequela
+- id: t_X96_2XXA
+  type: terminal
+  code: X96.2XXA
+  description: Assault by letter bomb, initial encounter
+- id: t_X96_2XXD
+  type: terminal
+  code: X96.2XXD
+  description: Assault by letter bomb, subsequent encounter
+- id: t_X96_2XXS
+  type: terminal
+  code: X96.2XXS
+  description: Assault by letter bomb, sequela
+- id: t_X96_3XXA
+  type: terminal
+  code: X96.3XXA
+  description: Assault by fertilizer bomb, initial encounter
+- id: t_X96_3XXD
+  type: terminal
+  code: X96.3XXD
+  description: Assault by fertilizer bomb, subsequent encounter
+- id: t_X96_3XXS
+  type: terminal
+  code: X96.3XXS
+  description: Assault by fertilizer bomb, sequela
+- id: t_X96_4XXA
+  type: terminal
+  code: X96.4XXA
+  description: Assault by pipe bomb, initial encounter
+- id: t_X96_4XXD
+  type: terminal
+  code: X96.4XXD
+  description: Assault by pipe bomb, subsequent encounter
+- id: t_X96_4XXS
+  type: terminal
+  code: X96.4XXS
+  description: Assault by pipe bomb, sequela
+- id: t_X96_8XXA
+  type: terminal
+  code: X96.8XXA
+  description: Assault by other specified explosive, initial encounter
+- id: t_X96_8XXD
+  type: terminal
+  code: X96.8XXD
+  description: Assault by other specified explosive, subsequent encounter
+- id: t_X96_8XXS
+  type: terminal
+  code: X96.8XXS
+  description: Assault by other specified explosive, sequela
+- id: t_X96_9XXA
+  type: terminal
+  code: X96.9XXA
+  description: Assault by unspecified explosive, initial encounter
+- id: t_X96_9XXD
+  type: terminal
+  code: X96.9XXD
+  description: Assault by unspecified explosive, subsequent encounter
+- id: t_X96_9XXS
+  type: terminal
+  code: X96.9XXS
+  description: Assault by unspecified explosive, sequela

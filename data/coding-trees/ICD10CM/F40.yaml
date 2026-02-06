@@ -1,0 +1,232 @@
+tree:
+  code_system: ICD10CM
+  entry_code: F40
+  title: Phobic anxiety disorders
+  description: Guided coding for phobic anxiety disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_F40
+nodes:
+- id: q_F40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Agoraphobia
+    code: agoraphobia
+    next: q_F40_0
+  - text: Social phobias
+    code: social_phobias
+    next: q_F40_1
+  - text: Specific (isolated) phobias
+    code: specific_isolated_phobias
+    next: q_F40_2
+  - text: Other phobic anxiety disorders
+    code: other_phobic_anxiety_disorders
+    next: t_F40_8
+  - text: disorder, unspecified
+    code: disorder_unspecified
+    next: t_F40_9
+- id: q_F40_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_F40_00
+  - text: with panic disorder
+    code: with_panic_disorder
+    next: t_F40_01
+  - text: without panic disorder
+    code: without_panic_disorder
+    next: t_F40_02
+- id: q_F40_1
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: phobia, unspecified
+    code: phobia_unspecified
+    next: t_F40_10
+  - text: phobia, generalized
+    code: phobia_generalized
+    next: t_F40_11
+- id: q_F40_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Arachnophobia
+    code: arachnophobia
+    next: t_F40_210
+  - text: Other animal type phobia
+    code: other_animal_type_phobia
+    next: t_F40_218
+- id: q_F40_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Fear of thunderstorms
+    code: fear_of_thunderstorms
+    next: t_F40_220
+  - text: Other natural environment type phobia
+    code: other_natural_environment_type
+    next: t_F40_228
+- id: q_F40_23
+  type: question
+  question: 'Select the specific type of blood, injection, injury type phobia:'
+  answers:
+  - text: Fear of blood
+    code: fear_of_blood
+    next: t_F40_230
+  - text: Fear of injections and transfusions
+    code: fear_of_injections_and_transfu
+    next: t_F40_231
+  - text: Fear of other medical care
+    code: fear_of_other_medical_care
+    next: t_F40_232
+  - text: Fear of injury
+    code: fear_of_injury
+    next: t_F40_233
+- id: q_F40_24
+  type: question
+  question: 'Select the specific type of situational type phobia:'
+  answers:
+  - text: Claustrophobia
+    code: claustrophobia
+    next: t_F40_240
+  - text: Acrophobia
+    code: acrophobia
+    next: t_F40_241
+  - text: Fear of bridges
+    code: fear_of_bridges
+    next: t_F40_242
+  - text: Fear of flying
+    code: fear_of_flying
+    next: t_F40_243
+  - text: Other situational type phobia
+    code: other_situational_type_phobia
+    next: t_F40_248
+- id: q_F40_29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Androphobia
+    code: androphobia
+    next: t_F40_290
+  - text: Gynephobia
+    code: gynephobia
+    next: t_F40_291
+  - text: Other specified phobia
+    code: other_specified_phobia
+    next: t_F40_298
+- id: q_F40_2
+  type: question
+  question: 'Select the specific type of specific (isolated) phobias:'
+  answers:
+  - text: Animal type phobia
+    code: animal_type_phobia
+    next: q_F40_21
+  - text: Natural environment type phobia
+    code: natural_environment_type_phobi
+    next: q_F40_22
+  - text: Blood, injection, injury type phobia
+    code: blood_injection_injury_type_ph
+    next: q_F40_23
+  - text: Situational type phobia
+    code: situational_type_phobia
+    next: q_F40_24
+  - text: Other specified phobia
+    code: other_specified_phobia
+    next: q_F40_29
+- id: t_F40_00
+  type: terminal
+  code: F40.00
+  description: Agoraphobia, unspecified
+- id: t_F40_01
+  type: terminal
+  code: F40.01
+  description: Agoraphobia with panic disorder
+- id: t_F40_02
+  type: terminal
+  code: F40.02
+  description: Agoraphobia without panic disorder
+- id: t_F40_10
+  type: terminal
+  code: F40.10
+  description: Social phobia, unspecified
+- id: t_F40_11
+  type: terminal
+  code: F40.11
+  description: Social phobia, generalized
+- id: t_F40_210
+  type: terminal
+  code: F40.210
+  description: Arachnophobia
+- id: t_F40_218
+  type: terminal
+  code: F40.218
+  description: Other animal type phobia
+- id: t_F40_220
+  type: terminal
+  code: F40.220
+  description: Fear of thunderstorms
+- id: t_F40_228
+  type: terminal
+  code: F40.228
+  description: Other natural environment type phobia
+- id: t_F40_230
+  type: terminal
+  code: F40.230
+  description: Fear of blood
+- id: t_F40_231
+  type: terminal
+  code: F40.231
+  description: Fear of injections and transfusions
+- id: t_F40_232
+  type: terminal
+  code: F40.232
+  description: Fear of other medical care
+- id: t_F40_233
+  type: terminal
+  code: F40.233
+  description: Fear of injury
+- id: t_F40_240
+  type: terminal
+  code: F40.240
+  description: Claustrophobia
+- id: t_F40_241
+  type: terminal
+  code: F40.241
+  description: Acrophobia
+- id: t_F40_242
+  type: terminal
+  code: F40.242
+  description: Fear of bridges
+- id: t_F40_243
+  type: terminal
+  code: F40.243
+  description: Fear of flying
+- id: t_F40_248
+  type: terminal
+  code: F40.248
+  description: Other situational type phobia
+- id: t_F40_290
+  type: terminal
+  code: F40.290
+  description: Androphobia
+- id: t_F40_291
+  type: terminal
+  code: F40.291
+  description: Gynephobia
+- id: t_F40_298
+  type: terminal
+  code: F40.298
+  description: Other specified phobia
+- id: t_F40_8
+  type: terminal
+  code: F40.8
+  description: Other phobic anxiety disorders
+- id: t_F40_9
+  type: terminal
+  code: F40.9
+  description: Phobic anxiety disorder, unspecified

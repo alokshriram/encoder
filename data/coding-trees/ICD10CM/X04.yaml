@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X04
+  title: Exposure to ignition of highly flammable material
+  description: Guided coding for exposure to ignition of highly flammable material
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X04
+nodes:
+- id: q_X04
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X04_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X04_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X04_XXXS
+- id: t_X04_XXXA
+  type: terminal
+  code: X04.XXXA
+  description: Exposure to ignition of highly flammable material, initial encounter
+- id: t_X04_XXXD
+  type: terminal
+  code: X04.XXXD
+  description: Exposure to ignition of highly flammable material, subsequent encounter
+- id: t_X04_XXXS
+  type: terminal
+  code: X04.XXXS
+  description: Exposure to ignition of highly flammable material, sequela

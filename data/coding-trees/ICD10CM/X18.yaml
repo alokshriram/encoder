@@ -1,0 +1,36 @@
+tree:
+  code_system: ICD10CM
+  entry_code: X18
+  title: Contact with other hot metals
+  description: Guided coding for contact with other hot metals
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_X18
+nodes:
+- id: q_X18
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_X18_XXXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_X18_XXXD
+  - text: sequela
+    code: sequela
+    next: t_X18_XXXS
+- id: t_X18_XXXA
+  type: terminal
+  code: X18.XXXA
+  description: Contact with other hot metals, initial encounter
+- id: t_X18_XXXD
+  type: terminal
+  code: X18.XXXD
+  description: Contact with other hot metals, subsequent encounter
+- id: t_X18_XXXS
+  type: terminal
+  code: X18.XXXS
+  description: Contact with other hot metals, sequela

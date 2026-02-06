@@ -1,0 +1,1625 @@
+tree:
+  code_system: ICD10CM
+  entry_code: T17
+  title: Foreign body in respiratory tract
+  description: Guided coding for foreign body in respiratory tract
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_T17
+nodes:
+- id: q_T17
+  type: question
+  question: 'Select the specific type of foreign body in respiratory tract:'
+  answers:
+  - text: nasal sinus
+    code: nasal_sinus
+    next: q_T17_0
+  - text: nostril
+    code: nostril
+    next: q_T17_1
+  - text: pharynx
+    code: pharynx
+    next: q_T17_2
+  - text: larynx
+    code: larynx
+    next: q_T17_3
+  - text: trachea
+    code: trachea
+    next: q_T17_4
+  - text: bronchus
+    code: bronchus
+    next: q_T17_5
+  - text: other parts of respiratory tract
+    code: other_parts_of_respiratory_tra
+    next: q_T17_8
+  - text: part unspecified
+    code: part_unspecified
+    next: q_T17_9
+- id: q_T17_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_0XXD
+  - text: sequela
+    code: sequela
+    next: t_T17_0XXS
+- id: q_T17_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_1XXD
+  - text: sequela
+    code: sequela
+    next: t_T17_1XXS
+- id: q_T17_200
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_200A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_200D
+  - text: sequela
+    code: sequela
+    next: t_T17_200S
+- id: q_T17_208
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_208A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_208D
+  - text: sequela
+    code: sequela
+    next: t_T17_208S
+- id: q_T17_20
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_200
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_208
+- id: q_T17_210
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_210A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_210D
+  - text: sequela
+    code: sequela
+    next: t_T17_210S
+- id: q_T17_218
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_218A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_218D
+  - text: sequela
+    code: sequela
+    next: t_T17_218S
+- id: q_T17_21
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_210
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_218
+- id: q_T17_220
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_220A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_220D
+  - text: sequela
+    code: sequela
+    next: t_T17_220S
+- id: q_T17_228
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_228A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_228D
+  - text: sequela
+    code: sequela
+    next: t_T17_228S
+- id: q_T17_22
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_220
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_228
+- id: q_T17_290
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_290A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_290D
+  - text: sequela
+    code: sequela
+    next: t_T17_290S
+- id: q_T17_298
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_298A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_298D
+  - text: sequela
+    code: sequela
+    next: t_T17_298S
+- id: q_T17_29
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_290
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_298
+- id: q_T17_2
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in pharynx
+    code: unspecified_foreign_body_in_ph
+    next: q_T17_20
+  - text: Gastric contents in pharynx
+    code: gastric_contents_in_pharynx
+    next: q_T17_21
+  - text: Food in pharynx
+    code: food_in_pharynx
+    next: q_T17_22
+  - text: Other foreign object in pharynx
+    code: other_foreign_object_in_pharyn
+    next: q_T17_29
+- id: q_T17_300
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_300A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_300D
+  - text: sequela
+    code: sequela
+    next: t_T17_300S
+- id: q_T17_308
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_308A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_308D
+  - text: sequela
+    code: sequela
+    next: t_T17_308S
+- id: q_T17_30
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_300
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_308
+- id: q_T17_310
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_310A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_310D
+  - text: sequela
+    code: sequela
+    next: t_T17_310S
+- id: q_T17_318
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_318A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_318D
+  - text: sequela
+    code: sequela
+    next: t_T17_318S
+- id: q_T17_31
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_310
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_318
+- id: q_T17_320
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_320A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_320D
+  - text: sequela
+    code: sequela
+    next: t_T17_320S
+- id: q_T17_328
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_328A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_328D
+  - text: sequela
+    code: sequela
+    next: t_T17_328S
+- id: q_T17_32
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_320
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_328
+- id: q_T17_390
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_390A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_390D
+  - text: sequela
+    code: sequela
+    next: t_T17_390S
+- id: q_T17_398
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_398A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_398D
+  - text: sequela
+    code: sequela
+    next: t_T17_398S
+- id: q_T17_39
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_390
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_398
+- id: q_T17_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in larynx
+    code: unspecified_foreign_body_in_la
+    next: q_T17_30
+  - text: Gastric contents in larynx
+    code: gastric_contents_in_larynx
+    next: q_T17_31
+  - text: Food in larynx
+    code: food_in_larynx
+    next: q_T17_32
+  - text: Other foreign object in larynx
+    code: other_foreign_object_in_larynx
+    next: q_T17_39
+- id: q_T17_400
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_400A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_400D
+  - text: sequela
+    code: sequela
+    next: t_T17_400S
+- id: q_T17_408
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_408A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_408D
+  - text: sequela
+    code: sequela
+    next: t_T17_408S
+- id: q_T17_40
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_400
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_408
+- id: q_T17_410
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_410A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_410D
+  - text: sequela
+    code: sequela
+    next: t_T17_410S
+- id: q_T17_418
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_418A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_418D
+  - text: sequela
+    code: sequela
+    next: t_T17_418S
+- id: q_T17_41
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_410
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_418
+- id: q_T17_420
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_420A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_420D
+  - text: sequela
+    code: sequela
+    next: t_T17_420S
+- id: q_T17_428
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_428A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_428D
+  - text: sequela
+    code: sequela
+    next: t_T17_428S
+- id: q_T17_42
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_420
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_428
+- id: q_T17_490
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_490A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_490D
+  - text: sequela
+    code: sequela
+    next: t_T17_490S
+- id: q_T17_498
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_498A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_498D
+  - text: sequela
+    code: sequela
+    next: t_T17_498S
+- id: q_T17_49
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_490
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_498
+- id: q_T17_4
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in trachea
+    code: unspecified_foreign_body_in_tr
+    next: q_T17_40
+  - text: Gastric contents in trachea
+    code: gastric_contents_in_trachea
+    next: q_T17_41
+  - text: Food in trachea
+    code: food_in_trachea
+    next: q_T17_42
+  - text: Other foreign object in trachea
+    code: other_foreign_object_in_trache
+    next: q_T17_49
+- id: q_T17_500
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_500A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_500D
+  - text: sequela
+    code: sequela
+    next: t_T17_500S
+- id: q_T17_508
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_508A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_508D
+  - text: sequela
+    code: sequela
+    next: t_T17_508S
+- id: q_T17_50
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_500
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_508
+- id: q_T17_510
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_510A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_510D
+  - text: sequela
+    code: sequela
+    next: t_T17_510S
+- id: q_T17_518
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_518A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_518D
+  - text: sequela
+    code: sequela
+    next: t_T17_518S
+- id: q_T17_51
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_510
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_518
+- id: q_T17_520
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_520A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_520D
+  - text: sequela
+    code: sequela
+    next: t_T17_520S
+- id: q_T17_528
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_528A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_528D
+  - text: sequela
+    code: sequela
+    next: t_T17_528S
+- id: q_T17_52
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_520
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_528
+- id: q_T17_590
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_590A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_590D
+  - text: sequela
+    code: sequela
+    next: t_T17_590S
+- id: q_T17_598
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_598A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_598D
+  - text: sequela
+    code: sequela
+    next: t_T17_598S
+- id: q_T17_59
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_590
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_598
+- id: q_T17_5
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in bronchus
+    code: unspecified_foreign_body_in_br
+    next: q_T17_50
+  - text: Gastric contents in bronchus
+    code: gastric_contents_in_bronchus
+    next: q_T17_51
+  - text: Food in bronchus
+    code: food_in_bronchus
+    next: q_T17_52
+  - text: Other foreign object in bronchus
+    code: other_foreign_object_in_bronch
+    next: q_T17_59
+- id: q_T17_800
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_800A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_800D
+  - text: sequela
+    code: sequela
+    next: t_T17_800S
+- id: q_T17_808
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_808A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_808D
+  - text: sequela
+    code: sequela
+    next: t_T17_808S
+- id: q_T17_80
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_800
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_808
+- id: q_T17_810
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_810A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_810D
+  - text: sequela
+    code: sequela
+    next: t_T17_810S
+- id: q_T17_818
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_818A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_818D
+  - text: sequela
+    code: sequela
+    next: t_T17_818S
+- id: q_T17_81
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_810
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_818
+- id: q_T17_820
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_820A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_820D
+  - text: sequela
+    code: sequela
+    next: t_T17_820S
+- id: q_T17_828
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_828A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_828D
+  - text: sequela
+    code: sequela
+    next: t_T17_828S
+- id: q_T17_82
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_820
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_828
+- id: q_T17_890
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_890A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_890D
+  - text: sequela
+    code: sequela
+    next: t_T17_890S
+- id: q_T17_898
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_898A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_898D
+  - text: sequela
+    code: sequela
+    next: t_T17_898S
+- id: q_T17_89
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_890
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_898
+- id: q_T17_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in other parts of respiratory tract
+    code: unspecified_foreign_body_in_ot
+    next: q_T17_80
+  - text: Gastric contents in other parts of respiratory tract
+    code: gastric_contents_in_other_part
+    next: q_T17_81
+  - text: Food in other parts of respiratory tract
+    code: food_in_other_parts_of_respira
+    next: q_T17_82
+  - text: Other foreign object in other parts of respiratory tract
+    code: other_foreign_object_in_other_
+    next: q_T17_89
+- id: q_T17_900
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_900A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_900D
+  - text: sequela
+    code: sequela
+    next: t_T17_900S
+- id: q_T17_908
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_908A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_908D
+  - text: sequela
+    code: sequela
+    next: t_T17_908S
+- id: q_T17_90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_900
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_908
+- id: q_T17_910
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_910A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_910D
+  - text: sequela
+    code: sequela
+    next: t_T17_910S
+- id: q_T17_918
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_918A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_918D
+  - text: sequela
+    code: sequela
+    next: t_T17_918S
+- id: q_T17_91
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_910
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_918
+- id: q_T17_920
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_920A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_920D
+  - text: sequela
+    code: sequela
+    next: t_T17_920S
+- id: q_T17_928
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_928A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_928D
+  - text: sequela
+    code: sequela
+    next: t_T17_928S
+- id: q_T17_92
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: causing asphyxiation
+    code: causing_asphyxiation
+    next: q_T17_920
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_928
+- id: q_T17_990
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_990A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_990D
+  - text: sequela
+    code: sequela
+    next: t_T17_990S
+- id: q_T17_998
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_T17_998A
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_T17_998D
+  - text: sequela
+    code: sequela
+    next: t_T17_998S
+- id: q_T17_99
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: in causing asphyxiation
+    code: in_causing_asphyxiation
+    next: q_T17_990
+  - text: causing other injury
+    code: causing_other_injury
+    next: q_T17_998
+- id: q_T17_9
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Unspecified foreign body in respiratory tract, part unspecified
+    code: unspecified_foreign_body_in_re
+    next: q_T17_90
+  - text: Gastric contents in respiratory tract, part unspecified
+    code: gastric_contents_in_respirator
+    next: q_T17_91
+  - text: Food in respiratory tract, part unspecified
+    code: food_in_respiratory_tract_part
+    next: q_T17_92
+  - text: Other foreign object in respiratory tract, part unspecified
+    code: other_foreign_object_in_respir
+    next: q_T17_99
+- id: t_T17_0XXA
+  type: terminal
+  code: T17.0XXA
+  description: Foreign body in nasal sinus, initial encounter
+- id: t_T17_0XXD
+  type: terminal
+  code: T17.0XXD
+  description: Foreign body in nasal sinus, subsequent encounter
+- id: t_T17_0XXS
+  type: terminal
+  code: T17.0XXS
+  description: Foreign body in nasal sinus, sequela
+- id: t_T17_1XXA
+  type: terminal
+  code: T17.1XXA
+  description: Foreign body in nostril, initial encounter
+- id: t_T17_1XXD
+  type: terminal
+  code: T17.1XXD
+  description: Foreign body in nostril, subsequent encounter
+- id: t_T17_1XXS
+  type: terminal
+  code: T17.1XXS
+  description: Foreign body in nostril, sequela
+- id: t_T17_200A
+  type: terminal
+  code: T17.200A
+  description: Unspecified foreign body in pharynx causing asphyxiation, initial encounter
+- id: t_T17_200D
+  type: terminal
+  code: T17.200D
+  description: Unspecified foreign body in pharynx causing asphyxiation, subsequent encounter
+- id: t_T17_200S
+  type: terminal
+  code: T17.200S
+  description: Unspecified foreign body in pharynx causing asphyxiation, sequela
+- id: t_T17_208A
+  type: terminal
+  code: T17.208A
+  description: Unspecified foreign body in pharynx causing other injury, initial encounter
+- id: t_T17_208D
+  type: terminal
+  code: T17.208D
+  description: Unspecified foreign body in pharynx causing other injury, subsequent encounter
+- id: t_T17_208S
+  type: terminal
+  code: T17.208S
+  description: Unspecified foreign body in pharynx causing other injury, sequela
+- id: t_T17_210A
+  type: terminal
+  code: T17.210A
+  description: Gastric contents in pharynx causing asphyxiation, initial encounter
+- id: t_T17_210D
+  type: terminal
+  code: T17.210D
+  description: Gastric contents in pharynx causing asphyxiation, subsequent encounter
+- id: t_T17_210S
+  type: terminal
+  code: T17.210S
+  description: Gastric contents in pharynx causing asphyxiation, sequela
+- id: t_T17_218A
+  type: terminal
+  code: T17.218A
+  description: Gastric contents in pharynx causing other injury, initial encounter
+- id: t_T17_218D
+  type: terminal
+  code: T17.218D
+  description: Gastric contents in pharynx causing other injury, subsequent encounter
+- id: t_T17_218S
+  type: terminal
+  code: T17.218S
+  description: Gastric contents in pharynx causing other injury, sequela
+- id: t_T17_220A
+  type: terminal
+  code: T17.220A
+  description: Food in pharynx causing asphyxiation, initial encounter
+- id: t_T17_220D
+  type: terminal
+  code: T17.220D
+  description: Food in pharynx causing asphyxiation, subsequent encounter
+- id: t_T17_220S
+  type: terminal
+  code: T17.220S
+  description: Food in pharynx causing asphyxiation, sequela
+- id: t_T17_228A
+  type: terminal
+  code: T17.228A
+  description: Food in pharynx causing other injury, initial encounter
+- id: t_T17_228D
+  type: terminal
+  code: T17.228D
+  description: Food in pharynx causing other injury, subsequent encounter
+- id: t_T17_228S
+  type: terminal
+  code: T17.228S
+  description: Food in pharynx causing other injury, sequela
+- id: t_T17_290A
+  type: terminal
+  code: T17.290A
+  description: Other foreign object in pharynx causing asphyxiation, initial encounter
+- id: t_T17_290D
+  type: terminal
+  code: T17.290D
+  description: Other foreign object in pharynx causing asphyxiation, subsequent encounter
+- id: t_T17_290S
+  type: terminal
+  code: T17.290S
+  description: Other foreign object in pharynx causing asphyxiation, sequela
+- id: t_T17_298A
+  type: terminal
+  code: T17.298A
+  description: Other foreign object in pharynx causing other injury, initial encounter
+- id: t_T17_298D
+  type: terminal
+  code: T17.298D
+  description: Other foreign object in pharynx causing other injury, subsequent encounter
+- id: t_T17_298S
+  type: terminal
+  code: T17.298S
+  description: Other foreign object in pharynx causing other injury, sequela
+- id: t_T17_300A
+  type: terminal
+  code: T17.300A
+  description: Unspecified foreign body in larynx causing asphyxiation, initial encounter
+- id: t_T17_300D
+  type: terminal
+  code: T17.300D
+  description: Unspecified foreign body in larynx causing asphyxiation, subsequent encounter
+- id: t_T17_300S
+  type: terminal
+  code: T17.300S
+  description: Unspecified foreign body in larynx causing asphyxiation, sequela
+- id: t_T17_308A
+  type: terminal
+  code: T17.308A
+  description: Unspecified foreign body in larynx causing other injury, initial encounter
+- id: t_T17_308D
+  type: terminal
+  code: T17.308D
+  description: Unspecified foreign body in larynx causing other injury, subsequent encounter
+- id: t_T17_308S
+  type: terminal
+  code: T17.308S
+  description: Unspecified foreign body in larynx causing other injury, sequela
+- id: t_T17_310A
+  type: terminal
+  code: T17.310A
+  description: Gastric contents in larynx causing asphyxiation, initial encounter
+- id: t_T17_310D
+  type: terminal
+  code: T17.310D
+  description: Gastric contents in larynx causing asphyxiation, subsequent encounter
+- id: t_T17_310S
+  type: terminal
+  code: T17.310S
+  description: Gastric contents in larynx causing asphyxiation, sequela
+- id: t_T17_318A
+  type: terminal
+  code: T17.318A
+  description: Gastric contents in larynx causing other injury, initial encounter
+- id: t_T17_318D
+  type: terminal
+  code: T17.318D
+  description: Gastric contents in larynx causing other injury, subsequent encounter
+- id: t_T17_318S
+  type: terminal
+  code: T17.318S
+  description: Gastric contents in larynx causing other injury, sequela
+- id: t_T17_320A
+  type: terminal
+  code: T17.320A
+  description: Food in larynx causing asphyxiation, initial encounter
+- id: t_T17_320D
+  type: terminal
+  code: T17.320D
+  description: Food in larynx causing asphyxiation, subsequent encounter
+- id: t_T17_320S
+  type: terminal
+  code: T17.320S
+  description: Food in larynx causing asphyxiation, sequela
+- id: t_T17_328A
+  type: terminal
+  code: T17.328A
+  description: Food in larynx causing other injury, initial encounter
+- id: t_T17_328D
+  type: terminal
+  code: T17.328D
+  description: Food in larynx causing other injury, subsequent encounter
+- id: t_T17_328S
+  type: terminal
+  code: T17.328S
+  description: Food in larynx causing other injury, sequela
+- id: t_T17_390A
+  type: terminal
+  code: T17.390A
+  description: Other foreign object in larynx causing asphyxiation, initial encounter
+- id: t_T17_390D
+  type: terminal
+  code: T17.390D
+  description: Other foreign object in larynx causing asphyxiation, subsequent encounter
+- id: t_T17_390S
+  type: terminal
+  code: T17.390S
+  description: Other foreign object in larynx causing asphyxiation, sequela
+- id: t_T17_398A
+  type: terminal
+  code: T17.398A
+  description: Other foreign object in larynx causing other injury, initial encounter
+- id: t_T17_398D
+  type: terminal
+  code: T17.398D
+  description: Other foreign object in larynx causing other injury, subsequent encounter
+- id: t_T17_398S
+  type: terminal
+  code: T17.398S
+  description: Other foreign object in larynx causing other injury, sequela
+- id: t_T17_400A
+  type: terminal
+  code: T17.400A
+  description: Unspecified foreign body in trachea causing asphyxiation, initial encounter
+- id: t_T17_400D
+  type: terminal
+  code: T17.400D
+  description: Unspecified foreign body in trachea causing asphyxiation, subsequent encounter
+- id: t_T17_400S
+  type: terminal
+  code: T17.400S
+  description: Unspecified foreign body in trachea causing asphyxiation, sequela
+- id: t_T17_408A
+  type: terminal
+  code: T17.408A
+  description: Unspecified foreign body in trachea causing other injury, initial encounter
+- id: t_T17_408D
+  type: terminal
+  code: T17.408D
+  description: Unspecified foreign body in trachea causing other injury, subsequent encounter
+- id: t_T17_408S
+  type: terminal
+  code: T17.408S
+  description: Unspecified foreign body in trachea causing other injury, sequela
+- id: t_T17_410A
+  type: terminal
+  code: T17.410A
+  description: Gastric contents in trachea causing asphyxiation, initial encounter
+- id: t_T17_410D
+  type: terminal
+  code: T17.410D
+  description: Gastric contents in trachea causing asphyxiation, subsequent encounter
+- id: t_T17_410S
+  type: terminal
+  code: T17.410S
+  description: Gastric contents in trachea causing asphyxiation, sequela
+- id: t_T17_418A
+  type: terminal
+  code: T17.418A
+  description: Gastric contents in trachea causing other injury, initial encounter
+- id: t_T17_418D
+  type: terminal
+  code: T17.418D
+  description: Gastric contents in trachea causing other injury, subsequent encounter
+- id: t_T17_418S
+  type: terminal
+  code: T17.418S
+  description: Gastric contents in trachea causing other injury, sequela
+- id: t_T17_420A
+  type: terminal
+  code: T17.420A
+  description: Food in trachea causing asphyxiation, initial encounter
+- id: t_T17_420D
+  type: terminal
+  code: T17.420D
+  description: Food in trachea causing asphyxiation, subsequent encounter
+- id: t_T17_420S
+  type: terminal
+  code: T17.420S
+  description: Food in trachea causing asphyxiation, sequela
+- id: t_T17_428A
+  type: terminal
+  code: T17.428A
+  description: Food in trachea causing other injury, initial encounter
+- id: t_T17_428D
+  type: terminal
+  code: T17.428D
+  description: Food in trachea causing other injury, subsequent encounter
+- id: t_T17_428S
+  type: terminal
+  code: T17.428S
+  description: Food in trachea causing other injury, sequela
+- id: t_T17_490A
+  type: terminal
+  code: T17.490A
+  description: Other foreign object in trachea causing asphyxiation, initial encounter
+- id: t_T17_490D
+  type: terminal
+  code: T17.490D
+  description: Other foreign object in trachea causing asphyxiation, subsequent encounter
+- id: t_T17_490S
+  type: terminal
+  code: T17.490S
+  description: Other foreign object in trachea causing asphyxiation, sequela
+- id: t_T17_498A
+  type: terminal
+  code: T17.498A
+  description: Other foreign object in trachea causing other injury, initial encounter
+- id: t_T17_498D
+  type: terminal
+  code: T17.498D
+  description: Other foreign object in trachea causing other injury, subsequent encounter
+- id: t_T17_498S
+  type: terminal
+  code: T17.498S
+  description: Other foreign object in trachea causing other injury, sequela
+- id: t_T17_500A
+  type: terminal
+  code: T17.500A
+  description: Unspecified foreign body in bronchus causing asphyxiation, initial encounter
+- id: t_T17_500D
+  type: terminal
+  code: T17.500D
+  description: Unspecified foreign body in bronchus causing asphyxiation, subsequent encounter
+- id: t_T17_500S
+  type: terminal
+  code: T17.500S
+  description: Unspecified foreign body in bronchus causing asphyxiation, sequela
+- id: t_T17_508A
+  type: terminal
+  code: T17.508A
+  description: Unspecified foreign body in bronchus causing other injury, initial encounter
+- id: t_T17_508D
+  type: terminal
+  code: T17.508D
+  description: Unspecified foreign body in bronchus causing other injury, subsequent encounter
+- id: t_T17_508S
+  type: terminal
+  code: T17.508S
+  description: Unspecified foreign body in bronchus causing other injury, sequela
+- id: t_T17_510A
+  type: terminal
+  code: T17.510A
+  description: Gastric contents in bronchus causing asphyxiation, initial encounter
+- id: t_T17_510D
+  type: terminal
+  code: T17.510D
+  description: Gastric contents in bronchus causing asphyxiation, subsequent encounter
+- id: t_T17_510S
+  type: terminal
+  code: T17.510S
+  description: Gastric contents in bronchus causing asphyxiation, sequela
+- id: t_T17_518A
+  type: terminal
+  code: T17.518A
+  description: Gastric contents in bronchus causing other injury, initial encounter
+- id: t_T17_518D
+  type: terminal
+  code: T17.518D
+  description: Gastric contents in bronchus causing other injury, subsequent encounter
+- id: t_T17_518S
+  type: terminal
+  code: T17.518S
+  description: Gastric contents in bronchus causing other injury, sequela
+- id: t_T17_520A
+  type: terminal
+  code: T17.520A
+  description: Food in bronchus causing asphyxiation, initial encounter
+- id: t_T17_520D
+  type: terminal
+  code: T17.520D
+  description: Food in bronchus causing asphyxiation, subsequent encounter
+- id: t_T17_520S
+  type: terminal
+  code: T17.520S
+  description: Food in bronchus causing asphyxiation, sequela
+- id: t_T17_528A
+  type: terminal
+  code: T17.528A
+  description: Food in bronchus causing other injury, initial encounter
+- id: t_T17_528D
+  type: terminal
+  code: T17.528D
+  description: Food in bronchus causing other injury, subsequent encounter
+- id: t_T17_528S
+  type: terminal
+  code: T17.528S
+  description: Food in bronchus causing other injury, sequela
+- id: t_T17_590A
+  type: terminal
+  code: T17.590A
+  description: Other foreign object in bronchus causing asphyxiation, initial encounter
+- id: t_T17_590D
+  type: terminal
+  code: T17.590D
+  description: Other foreign object in bronchus causing asphyxiation, subsequent encounter
+- id: t_T17_590S
+  type: terminal
+  code: T17.590S
+  description: Other foreign object in bronchus causing asphyxiation, sequela
+- id: t_T17_598A
+  type: terminal
+  code: T17.598A
+  description: Other foreign object in bronchus causing other injury, initial encounter
+- id: t_T17_598D
+  type: terminal
+  code: T17.598D
+  description: Other foreign object in bronchus causing other injury, subsequent encounter
+- id: t_T17_598S
+  type: terminal
+  code: T17.598S
+  description: Other foreign object in bronchus causing other injury, sequela
+- id: t_T17_800A
+  type: terminal
+  code: T17.800A
+  description: Unspecified foreign body in other parts of respiratory tract causing asphyxiation, initial encounter
+- id: t_T17_800D
+  type: terminal
+  code: T17.800D
+  description: Unspecified foreign body in other parts of respiratory tract causing asphyxiation, subsequent encounter
+- id: t_T17_800S
+  type: terminal
+  code: T17.800S
+  description: Unspecified foreign body in other parts of respiratory tract causing asphyxiation, sequela
+- id: t_T17_808A
+  type: terminal
+  code: T17.808A
+  description: Unspecified foreign body in other parts of respiratory tract causing other injury, initial encounter
+- id: t_T17_808D
+  type: terminal
+  code: T17.808D
+  description: Unspecified foreign body in other parts of respiratory tract causing other injury, subsequent encounter
+- id: t_T17_808S
+  type: terminal
+  code: T17.808S
+  description: Unspecified foreign body in other parts of respiratory tract causing other injury, sequela
+- id: t_T17_810A
+  type: terminal
+  code: T17.810A
+  description: Gastric contents in other parts of respiratory tract causing asphyxiation, initial encounter
+- id: t_T17_810D
+  type: terminal
+  code: T17.810D
+  description: Gastric contents in other parts of respiratory tract causing asphyxiation, subsequent encounter
+- id: t_T17_810S
+  type: terminal
+  code: T17.810S
+  description: Gastric contents in other parts of respiratory tract causing asphyxiation, sequela
+- id: t_T17_818A
+  type: terminal
+  code: T17.818A
+  description: Gastric contents in other parts of respiratory tract causing other injury, initial encounter
+- id: t_T17_818D
+  type: terminal
+  code: T17.818D
+  description: Gastric contents in other parts of respiratory tract causing other injury, subsequent encounter
+- id: t_T17_818S
+  type: terminal
+  code: T17.818S
+  description: Gastric contents in other parts of respiratory tract causing other injury, sequela
+- id: t_T17_820A
+  type: terminal
+  code: T17.820A
+  description: Food in other parts of respiratory tract causing asphyxiation, initial encounter
+- id: t_T17_820D
+  type: terminal
+  code: T17.820D
+  description: Food in other parts of respiratory tract causing asphyxiation, subsequent encounter
+- id: t_T17_820S
+  type: terminal
+  code: T17.820S
+  description: Food in other parts of respiratory tract causing asphyxiation, sequela
+- id: t_T17_828A
+  type: terminal
+  code: T17.828A
+  description: Food in other parts of respiratory tract causing other injury, initial encounter
+- id: t_T17_828D
+  type: terminal
+  code: T17.828D
+  description: Food in other parts of respiratory tract causing other injury, subsequent encounter
+- id: t_T17_828S
+  type: terminal
+  code: T17.828S
+  description: Food in other parts of respiratory tract causing other injury, sequela
+- id: t_T17_890A
+  type: terminal
+  code: T17.890A
+  description: Other foreign object in other parts of respiratory tract causing asphyxiation, initial encounter
+- id: t_T17_890D
+  type: terminal
+  code: T17.890D
+  description: Other foreign object in other parts of respiratory tract causing asphyxiation, subsequent encounter
+- id: t_T17_890S
+  type: terminal
+  code: T17.890S
+  description: Other foreign object in other parts of respiratory tract causing asphyxiation, sequela
+- id: t_T17_898A
+  type: terminal
+  code: T17.898A
+  description: Other foreign object in other parts of respiratory tract causing other injury, initial encounter
+- id: t_T17_898D
+  type: terminal
+  code: T17.898D
+  description: Other foreign object in other parts of respiratory tract causing other injury, subsequent encounter
+- id: t_T17_898S
+  type: terminal
+  code: T17.898S
+  description: Other foreign object in other parts of respiratory tract causing other injury, sequela
+- id: t_T17_900A
+  type: terminal
+  code: T17.900A
+  description: Unspecified foreign body in respiratory tract, part unspecified causing asphyxiation, initial encounter
+- id: t_T17_900D
+  type: terminal
+  code: T17.900D
+  description: Unspecified foreign body in respiratory tract, part unspecified causing asphyxiation, subsequent encounter
+- id: t_T17_900S
+  type: terminal
+  code: T17.900S
+  description: Unspecified foreign body in respiratory tract, part unspecified causing asphyxiation, sequela
+- id: t_T17_908A
+  type: terminal
+  code: T17.908A
+  description: Unspecified foreign body in respiratory tract, part unspecified causing other injury, initial encounter
+- id: t_T17_908D
+  type: terminal
+  code: T17.908D
+  description: Unspecified foreign body in respiratory tract, part unspecified causing other injury, subsequent encounter
+- id: t_T17_908S
+  type: terminal
+  code: T17.908S
+  description: Unspecified foreign body in respiratory tract, part unspecified causing other injury, sequela
+- id: t_T17_910A
+  type: terminal
+  code: T17.910A
+  description: Gastric contents in respiratory tract, part unspecified causing asphyxiation, initial encounter
+- id: t_T17_910D
+  type: terminal
+  code: T17.910D
+  description: Gastric contents in respiratory tract, part unspecified causing asphyxiation, subsequent encounter
+- id: t_T17_910S
+  type: terminal
+  code: T17.910S
+  description: Gastric contents in respiratory tract, part unspecified causing asphyxiation, sequela
+- id: t_T17_918A
+  type: terminal
+  code: T17.918A
+  description: Gastric contents in respiratory tract, part unspecified causing other injury, initial encounter
+- id: t_T17_918D
+  type: terminal
+  code: T17.918D
+  description: Gastric contents in respiratory tract, part unspecified causing other injury, subsequent encounter
+- id: t_T17_918S
+  type: terminal
+  code: T17.918S
+  description: Gastric contents in respiratory tract, part unspecified causing other injury, sequela
+- id: t_T17_920A
+  type: terminal
+  code: T17.920A
+  description: Food in respiratory tract, part unspecified causing asphyxiation, initial encounter
+- id: t_T17_920D
+  type: terminal
+  code: T17.920D
+  description: Food in respiratory tract, part unspecified causing asphyxiation, subsequent encounter
+- id: t_T17_920S
+  type: terminal
+  code: T17.920S
+  description: Food in respiratory tract, part unspecified causing asphyxiation, sequela
+- id: t_T17_928A
+  type: terminal
+  code: T17.928A
+  description: Food in respiratory tract, part unspecified causing other injury, initial encounter
+- id: t_T17_928D
+  type: terminal
+  code: T17.928D
+  description: Food in respiratory tract, part unspecified causing other injury, subsequent encounter
+- id: t_T17_928S
+  type: terminal
+  code: T17.928S
+  description: Food in respiratory tract, part unspecified causing other injury, sequela
+- id: t_T17_990A
+  type: terminal
+  code: T17.990A
+  description: Other foreign object in respiratory tract, part unspecified in causing asphyxiation, initial encounter
+- id: t_T17_990D
+  type: terminal
+  code: T17.990D
+  description: Other foreign object in respiratory tract, part unspecified in causing asphyxiation, subsequent encounter
+- id: t_T17_990S
+  type: terminal
+  code: T17.990S
+  description: Other foreign object in respiratory tract, part unspecified in causing asphyxiation, sequela
+- id: t_T17_998A
+  type: terminal
+  code: T17.998A
+  description: Other foreign object in respiratory tract, part unspecified causing other injury, initial encounter
+- id: t_T17_998D
+  type: terminal
+  code: T17.998D
+  description: Other foreign object in respiratory tract, part unspecified causing other injury, subsequent encounter
+- id: t_T17_998S
+  type: terminal
+  code: T17.998S
+  description: Other foreign object in respiratory tract, part unspecified causing other injury, sequela

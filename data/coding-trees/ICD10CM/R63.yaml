@@ -1,0 +1,99 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R63
+  title: Symptoms and signs concerning food and fluid intake
+  description: Guided coding for symptoms and signs concerning food and fluid intake
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R63
+nodes:
+- id: q_R63
+  type: question
+  question: 'Select the specific type of symptoms and signs concerning food and fluid intake:'
+  answers:
+  - text: Anorexia
+    code: anorexia
+    next: t_R63_0
+  - text: Polydipsia
+    code: polydipsia
+    next: t_R63_1
+  - text: Polyphagia
+    code: polyphagia
+    next: t_R63_2
+  - text: Feeding difficulties
+    code: feeding_difficulties
+    next: q_R63_3
+  - text: Abnormal weight loss
+    code: abnormal_weight_loss
+    next: t_R63_4
+  - text: Abnormal weight gain
+    code: abnormal_weight_gain
+    next: t_R63_5
+  - text: Underweight
+    code: underweight
+    next: t_R63_6
+  - text: Other symptoms and signs concerning food and fluid intake
+    code: other_symptoms_and_signs_conce
+    next: t_R63_8
+- id: q_R63_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_R63_30
+  - text: Pediatric feeding disorder, acute
+    code: pediatric_feeding_disorder_acu
+    next: t_R63_31
+  - text: Pediatric feeding disorder, chronic
+    code: pediatric_feeding_disorder_chr
+    next: t_R63_32
+  - text: Other feeding difficulties
+    code: other_feeding_difficulties
+    next: t_R63_39
+- id: t_R63_0
+  type: terminal
+  code: R63.0
+  description: Anorexia
+- id: t_R63_1
+  type: terminal
+  code: R63.1
+  description: Polydipsia
+- id: t_R63_2
+  type: terminal
+  code: R63.2
+  description: Polyphagia
+- id: t_R63_30
+  type: terminal
+  code: R63.30
+  description: Feeding difficulties, unspecified
+- id: t_R63_31
+  type: terminal
+  code: R63.31
+  description: Pediatric feeding disorder, acute
+- id: t_R63_32
+  type: terminal
+  code: R63.32
+  description: Pediatric feeding disorder, chronic
+- id: t_R63_39
+  type: terminal
+  code: R63.39
+  description: Other feeding difficulties
+- id: t_R63_4
+  type: terminal
+  code: R63.4
+  description: Abnormal weight loss
+- id: t_R63_5
+  type: terminal
+  code: R63.5
+  description: Abnormal weight gain
+- id: t_R63_6
+  type: terminal
+  code: R63.6
+  description: Underweight
+- id: t_R63_8
+  type: terminal
+  code: R63.8
+  description: Other symptoms and signs concerning food and fluid intake

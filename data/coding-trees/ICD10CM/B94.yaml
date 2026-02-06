@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B94
+  title: Sequelae of other and unspecified infectious and parasitic diseases
+  description: Guided coding for sequelae of other and unspecified infectious and parasitic diseases
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B94
+nodes:
+- id: q_B94
+  type: question
+  question: What is the causative organism?
+  answers:
+  - text: trachoma
+    code: trachoma
+    next: t_B94_0
+  - text: viral encephalitis
+    code: viral_encephalitis
+    next: t_B94_1
+  - text: viral hepatitis
+    code: viral_hepatitis
+    next: t_B94_2
+  - text: specified infectious and parasitic diseases
+    code: specified_infectious_and_paras
+    next: t_B94_8
+  - text: unspecified infectious and parasitic disease
+    code: unspecified_infectious_and_par
+    next: t_B94_9
+- id: t_B94_0
+  type: terminal
+  code: B94.0
+  description: Sequelae of trachoma
+- id: t_B94_1
+  type: terminal
+  code: B94.1
+  description: Sequelae of viral encephalitis
+- id: t_B94_2
+  type: terminal
+  code: B94.2
+  description: Sequelae of viral hepatitis
+- id: t_B94_8
+  type: terminal
+  code: B94.8
+  description: Sequelae of other specified infectious and parasitic diseases
+- id: t_B94_9
+  type: terminal
+  code: B94.9
+  description: Sequelae of unspecified infectious and parasitic disease

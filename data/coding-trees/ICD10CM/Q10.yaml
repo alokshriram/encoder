@@ -1,0 +1,71 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q10
+  title: Congenital malformations of eyelid, lacrimal apparatus and orbit
+  description: Guided coding for congenital malformations of eyelid, lacrimal apparatus and orbit
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q10
+nodes:
+- id: q_Q10
+  type: question
+  question: 'Select the specific type of congenital malformations of eyelid, lacrimal apparatus and orbit:'
+  answers:
+  - text: ptosis
+    code: ptosis
+    next: t_Q10_0
+  - text: ectropion
+    code: ectropion
+    next: t_Q10_1
+  - text: entropion
+    code: entropion
+    next: t_Q10_2
+  - text: Other congenital malformations of eyelid
+    code: other_congenital_malformations
+    next: t_Q10_3
+  - text: Absence and agenesis of lacrimal apparatus
+    code: absence_and_agenesis_of_lacrim
+    next: t_Q10_4
+  - text: stenosis and stricture of lacrimal duct
+    code: stenosis_and_stricture_of_lacr
+    next: t_Q10_5
+  - text: Other congenital malformations of lacrimal apparatus
+    code: other_congenital_malformations_2
+    next: t_Q10_6
+  - text: malformation of orbit
+    code: malformation_of_orbit
+    next: t_Q10_7
+- id: t_Q10_0
+  type: terminal
+  code: Q10.0
+  description: Congenital ptosis
+- id: t_Q10_1
+  type: terminal
+  code: Q10.1
+  description: Congenital ectropion
+- id: t_Q10_2
+  type: terminal
+  code: Q10.2
+  description: Congenital entropion
+- id: t_Q10_3
+  type: terminal
+  code: Q10.3
+  description: Other congenital malformations of eyelid
+- id: t_Q10_4
+  type: terminal
+  code: Q10.4
+  description: Absence and agenesis of lacrimal apparatus
+- id: t_Q10_5
+  type: terminal
+  code: Q10.5
+  description: Congenital stenosis and stricture of lacrimal duct
+- id: t_Q10_6
+  type: terminal
+  code: Q10.6
+  description: Other congenital malformations of lacrimal apparatus
+- id: t_Q10_7
+  type: terminal
+  code: Q10.7
+  description: Congenital malformation of orbit

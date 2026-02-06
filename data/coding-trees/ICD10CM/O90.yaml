@@ -1,0 +1,106 @@
+tree:
+  code_system: ICD10CM
+  entry_code: O90
+  title: Complications of the puerperium, not elsewhere classified
+  description: Guided coding for complications of the puerperium, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_O90
+nodes:
+- id: q_O90
+  type: question
+  question: 'Select the specific type of complications of the puerperium, not elsewhere classified:'
+  answers:
+  - text: Disruption of cesarean delivery wound
+    code: disruption_of_cesarean_deliver
+    next: t_O90_0
+  - text: Disruption of perineal obstetric wound
+    code: disruption_of_perineal_obstetr
+    next: t_O90_1
+  - text: Hematoma of obstetric wound
+    code: hematoma_of_obstetric_wound
+    next: t_O90_2
+  - text: Peripartum cardiomyopathy
+    code: peripartum_cardiomyopathy
+    next: t_O90_3
+  - text: Postpartum acute kidney failure
+    code: postpartum_acute_kidney_failur
+    next: q_O90_4
+  - text: Postpartum thyroiditis
+    code: postpartum_thyroiditis
+    next: t_O90_5
+  - text: Postpartum mood disturbance
+    code: postpartum_mood_disturbance
+    next: t_O90_6
+  - text: Other complications of the puerperium, not elsewhere classified
+    code: other_complications_of_the_pue
+    next: q_O90_8
+  - text: Complication of the puerperium, unspecified
+    code: complication_of_the_puerperium
+    next: t_O90_9
+- id: q_O90_4
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Hepatorenal syndrome following labor and delivery
+    code: hepatorenal_syndrome_following
+    next: t_O90_41
+  - text: Other postpartum acute kidney failure
+    code: other_postpartum_acute_kidney_
+    next: t_O90_49
+- id: q_O90_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Anemia of the puerperium
+    code: anemia_of_the_puerperium
+    next: t_O90_81
+  - text: Other complications of the puerperium, not elsewhere classified
+    code: other_complications_of_the_pue
+    next: t_O90_89
+- id: t_O90_0
+  type: terminal
+  code: O90.0
+  description: Disruption of cesarean delivery wound
+- id: t_O90_1
+  type: terminal
+  code: O90.1
+  description: Disruption of perineal obstetric wound
+- id: t_O90_2
+  type: terminal
+  code: O90.2
+  description: Hematoma of obstetric wound
+- id: t_O90_3
+  type: terminal
+  code: O90.3
+  description: Peripartum cardiomyopathy
+- id: t_O90_41
+  type: terminal
+  code: O90.41
+  description: Hepatorenal syndrome following labor and delivery
+- id: t_O90_49
+  type: terminal
+  code: O90.49
+  description: Other postpartum acute kidney failure
+- id: t_O90_5
+  type: terminal
+  code: O90.5
+  description: Postpartum thyroiditis
+- id: t_O90_6
+  type: terminal
+  code: O90.6
+  description: Postpartum mood disturbance
+- id: t_O90_81
+  type: terminal
+  code: O90.81
+  description: Anemia of the puerperium
+- id: t_O90_89
+  type: terminal
+  code: O90.89
+  description: Other complications of the puerperium, not elsewhere classified
+- id: t_O90_9
+  type: terminal
+  code: O90.9
+  description: Complication of the puerperium, unspecified

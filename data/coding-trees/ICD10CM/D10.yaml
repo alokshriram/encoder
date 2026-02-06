@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: D10
+  title: Benign neoplasm of mouth and pharynx
+  description: Guided coding for benign neoplasm of mouth and pharynx
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_D10
+nodes:
+- id: q_D10
+  type: question
+  question: 'Select the specific type of benign neoplasm of mouth and pharynx:'
+  answers:
+  - text: lip
+    code: lip
+    next: t_D10_0
+  - text: tongue
+    code: tongue
+    next: t_D10_1
+  - text: floor of mouth
+    code: floor_of_mouth
+    next: t_D10_2
+  - text: other and unspecified parts of mouth
+    code: other_and_unspecified_parts_of
+    next: q_D10_3
+  - text: tonsil
+    code: tonsil
+    next: t_D10_4
+  - text: other parts of oropharynx
+    code: other_parts_of_oropharynx
+    next: t_D10_5
+  - text: nasopharynx
+    code: nasopharynx
+    next: t_D10_6
+  - text: hypopharynx
+    code: hypopharynx
+    next: t_D10_7
+  - text: pharynx, unspecified
+    code: pharynx_unspecified
+    next: t_D10_9
+- id: q_D10_3
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified part of mouth
+    code: unspecified_part_of_mouth
+    next: t_D10_30
+  - text: parts of mouth
+    code: parts_of_mouth
+    next: t_D10_39
+- id: t_D10_0
+  type: terminal
+  code: D10.0
+  description: Benign neoplasm of lip
+- id: t_D10_1
+  type: terminal
+  code: D10.1
+  description: Benign neoplasm of tongue
+- id: t_D10_2
+  type: terminal
+  code: D10.2
+  description: Benign neoplasm of floor of mouth
+- id: t_D10_30
+  type: terminal
+  code: D10.30
+  description: Benign neoplasm of unspecified part of mouth
+- id: t_D10_39
+  type: terminal
+  code: D10.39
+  description: Benign neoplasm of other parts of mouth
+- id: t_D10_4
+  type: terminal
+  code: D10.4
+  description: Benign neoplasm of tonsil
+- id: t_D10_5
+  type: terminal
+  code: D10.5
+  description: Benign neoplasm of other parts of oropharynx
+- id: t_D10_6
+  type: terminal
+  code: D10.6
+  description: Benign neoplasm of nasopharynx
+- id: t_D10_7
+  type: terminal
+  code: D10.7
+  description: Benign neoplasm of hypopharynx
+- id: t_D10_9
+  type: terminal
+  code: D10.9
+  description: Benign neoplasm of pharynx, unspecified

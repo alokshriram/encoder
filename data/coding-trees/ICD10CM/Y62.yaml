@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Y62
+  title: Failure of sterile precautions during surgical and medical care
+  description: Guided coding for failure of sterile precautions during surgical and medical care
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Y62
+nodes:
+- id: q_Y62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: operation
+    code: operation
+    next: t_Y62_0
+  - text: infusion or transfusion
+    code: infusion_or_transfusion
+    next: t_Y62_1
+  - text: kidney dialysis and other perfusion
+    code: kidney_dialysis_and_other_perf
+    next: t_Y62_2
+  - text: injection or immunization
+    code: injection_or_immunization
+    next: t_Y62_3
+  - text: endoscopic examination
+    code: endoscopic_examination
+    next: t_Y62_4
+  - text: heart catheterization
+    code: heart_catheterization
+    next: t_Y62_5
+  - text: aspiration, puncture and other catheterization
+    code: aspiration_puncture_and_other_
+    next: t_Y62_6
+  - text: other surgical and medical care
+    code: other_surgical_and_medical_car
+    next: t_Y62_8
+  - text: unspecified surgical and medical care
+    code: unspecified_surgical_and_medic
+    next: t_Y62_9
+- id: t_Y62_0
+  type: terminal
+  code: Y62.0
+  description: Failure of sterile precautions during surgical operation
+- id: t_Y62_1
+  type: terminal
+  code: Y62.1
+  description: Failure of sterile precautions during infusion or transfusion
+- id: t_Y62_2
+  type: terminal
+  code: Y62.2
+  description: Failure of sterile precautions during kidney dialysis and other perfusion
+- id: t_Y62_3
+  type: terminal
+  code: Y62.3
+  description: Failure of sterile precautions during injection or immunization
+- id: t_Y62_4
+  type: terminal
+  code: Y62.4
+  description: Failure of sterile precautions during endoscopic examination
+- id: t_Y62_5
+  type: terminal
+  code: Y62.5
+  description: Failure of sterile precautions during heart catheterization
+- id: t_Y62_6
+  type: terminal
+  code: Y62.6
+  description: Failure of sterile precautions during aspiration, puncture and other catheterization
+- id: t_Y62_8
+  type: terminal
+  code: Y62.8
+  description: Failure of sterile precautions during other surgical and medical care
+- id: t_Y62_9
+  type: terminal
+  code: Y62.9
+  description: Failure of sterile precautions during unspecified surgical and medical care

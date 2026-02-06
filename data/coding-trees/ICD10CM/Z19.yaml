@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Z19
+  title: Hormone sensitivity malignancy status
+  description: Guided coding for hormone sensitivity malignancy status
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Z19
+nodes:
+- id: q_Z19
+  type: question
+  question: 'Select the specific type of hormone sensitivity malignancy status:'
+  answers:
+  - text: sensitive malignancy status
+    code: sensitive_malignancy_status
+    next: t_Z19_1
+  - text: resistant malignancy status
+    code: resistant_malignancy_status
+    next: t_Z19_2
+- id: t_Z19_1
+  type: terminal
+  code: Z19.1
+  description: Hormone sensitive malignancy status
+- id: t_Z19_2
+  type: terminal
+  code: Z19.2
+  description: Hormone resistant malignancy status

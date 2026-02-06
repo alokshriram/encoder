@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: B90
+  title: Sequelae of tuberculosis
+  description: Guided coding for sequelae of tuberculosis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_B90
+nodes:
+- id: q_B90
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: central nervous system tuberculosis
+    code: central_nervous_system_tubercu
+    next: t_B90_0
+  - text: genitourinary tuberculosis
+    code: genitourinary_tuberculosis
+    next: t_B90_1
+  - text: of bones and joints
+    code: of_bones_and_joints
+    next: t_B90_2
+  - text: of other organs
+    code: of_other_organs
+    next: t_B90_8
+  - text: respiratory and unspecified tuberculosis
+    code: respiratory_and_unspecified_tu
+    next: t_B90_9
+- id: t_B90_0
+  type: terminal
+  code: B90.0
+  description: Sequelae of central nervous system tuberculosis
+- id: t_B90_1
+  type: terminal
+  code: B90.1
+  description: Sequelae of genitourinary tuberculosis
+- id: t_B90_2
+  type: terminal
+  code: B90.2
+  description: Sequelae of tuberculosis of bones and joints
+- id: t_B90_8
+  type: terminal
+  code: B90.8
+  description: Sequelae of tuberculosis of other organs
+- id: t_B90_9
+  type: terminal
+  code: B90.9
+  description: Sequelae of respiratory and unspecified tuberculosis

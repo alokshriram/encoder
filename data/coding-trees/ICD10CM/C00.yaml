@@ -1,0 +1,78 @@
+tree:
+  code_system: ICD10CM
+  entry_code: C00
+  title: Malignant neoplasm of lip
+  description: Guided coding for malignant neoplasm of lip
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_C00
+nodes:
+- id: q_C00
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: external upper lip
+    code: external_upper_lip
+    next: t_C00_0
+  - text: external lower lip
+    code: external_lower_lip
+    next: t_C00_1
+  - text: external lip, unspecified
+    code: external_lip_unspecified
+    next: t_C00_2
+  - text: upper lip, inner aspect
+    code: upper_lip_inner_aspect
+    next: t_C00_3
+  - text: lower lip, inner aspect
+    code: lower_lip_inner_aspect
+    next: t_C00_4
+  - text: unspecified, inner aspect
+    code: unspecified_inner_aspect
+    next: t_C00_5
+  - text: commissure of lip, unspecified
+    code: commissure_of_lip_unspecified
+    next: t_C00_6
+  - text: overlapping sites of lip
+    code: overlapping_sites_of_lip
+    next: t_C00_8
+  - text: unspecified
+    code: unspecified
+    next: t_C00_9
+- id: t_C00_0
+  type: terminal
+  code: C00.0
+  description: Malignant neoplasm of external upper lip
+- id: t_C00_1
+  type: terminal
+  code: C00.1
+  description: Malignant neoplasm of external lower lip
+- id: t_C00_2
+  type: terminal
+  code: C00.2
+  description: Malignant neoplasm of external lip, unspecified
+- id: t_C00_3
+  type: terminal
+  code: C00.3
+  description: Malignant neoplasm of upper lip, inner aspect
+- id: t_C00_4
+  type: terminal
+  code: C00.4
+  description: Malignant neoplasm of lower lip, inner aspect
+- id: t_C00_5
+  type: terminal
+  code: C00.5
+  description: Malignant neoplasm of lip, unspecified, inner aspect
+- id: t_C00_6
+  type: terminal
+  code: C00.6
+  description: Malignant neoplasm of commissure of lip, unspecified
+- id: t_C00_8
+  type: terminal
+  code: C00.8
+  description: Malignant neoplasm of overlapping sites of lip
+- id: t_C00_9
+  type: terminal
+  code: C00.9
+  description: Malignant neoplasm of lip, unspecified

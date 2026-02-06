@@ -1,0 +1,50 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P72
+  title: Other transitory neonatal endocrine disorders
+  description: Guided coding for other transitory neonatal endocrine disorders
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P72
+nodes:
+- id: q_P72
+  type: question
+  question: 'Select the specific type of other transitory neonatal endocrine disorders:'
+  answers:
+  - text: Neonatal goiter, not elsewhere classified
+    code: neonatal_goiter_not_elsewhere_
+    next: t_P72_0
+  - text: Transitory neonatal hyperthyroidism
+    code: transitory_neonatal_hyperthyro
+    next: t_P72_1
+  - text: disorders of thyroid function, not elsewhere classified
+    code: disorders_of_thyroid_function_
+    next: t_P72_2
+  - text: specified transitory neonatal endocrine disorders
+    code: specified_transitory_neonatal_
+    next: t_P72_8
+  - text: Transitory neonatal endocrine disorder, unspecified
+    code: transitory_neonatal_endocrine_
+    next: t_P72_9
+- id: t_P72_0
+  type: terminal
+  code: P72.0
+  description: Neonatal goiter, not elsewhere classified
+- id: t_P72_1
+  type: terminal
+  code: P72.1
+  description: Transitory neonatal hyperthyroidism
+- id: t_P72_2
+  type: terminal
+  code: P72.2
+  description: Other transitory neonatal disorders of thyroid function, not elsewhere classified
+- id: t_P72_8
+  type: terminal
+  code: P72.8
+  description: Other specified transitory neonatal endocrine disorders
+- id: t_P72_9
+  type: terminal
+  code: P72.9
+  description: Transitory neonatal endocrine disorder, unspecified

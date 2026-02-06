@@ -1,0 +1,29 @@
+tree:
+  code_system: ICD10CM
+  entry_code: J92
+  title: Pleural plaque
+  description: Guided coding for pleural plaque
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_J92
+nodes:
+- id: q_J92
+  type: question
+  question: 'Select the specific type of pleural plaque:'
+  answers:
+  - text: with presence of asbestos
+    code: with_presence_of_asbestos
+    next: t_J92_0
+  - text: without asbestos
+    code: without_asbestos
+    next: t_J92_9
+- id: t_J92_0
+  type: terminal
+  code: J92.0
+  description: Pleural plaque with presence of asbestos
+- id: t_J92_9
+  type: terminal
+  code: J92.9
+  description: Pleural plaque without asbestos

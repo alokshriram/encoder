@@ -1,0 +1,148 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q53
+  title: Undescended and ectopic testicle
+  description: Guided coding for undescended and ectopic testicle
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q53
+nodes:
+- id: q_Q53
+  type: question
+  question: 'Select the specific type of undescended and ectopic testicle:'
+  answers:
+  - text: Ectopic testis
+    code: ectopic_testis
+    next: q_Q53_0
+  - text: testicle, unilateral
+    code: testicle_unilateral
+    next: q_Q53_1
+  - text: testicle, bilateral
+    code: testicle_bilateral
+    next: q_Q53_2
+  - text: testicle, unspecified
+    code: testicle_unspecified
+    next: t_Q53_9
+- id: q_Q53_0
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_Q53_00
+  - text: unilateral
+    code: unilateral
+    next: t_Q53_01
+  - text: testes, bilateral
+    code: testes_bilateral
+    next: t_Q53_02
+- id: q_Q53_11
+  type: question
+  question: 'Select the specific type of abdominal testis, unilateral:'
+  answers:
+  - text: Unilateral intraabdominal testis
+    code: unilateral_intraabdominal_test
+    next: t_Q53_111
+  - text: Unilateral inguinal testis
+    code: unilateral_inguinal_testis
+    next: t_Q53_112
+- id: q_Q53_1
+  type: question
+  question: 'Select the specific type of undescended testicle, unilateral:'
+  answers:
+  - text: Unspecified undescended testicle, unilateral
+    code: unspecified_undescended_testic
+    next: t_Q53_10
+  - text: Abdominal testis, unilateral
+    code: abdominal_testis_unilateral
+    next: q_Q53_11
+  - text: Ectopic perineal testis, unilateral
+    code: ectopic_perineal_testis_unilat
+    next: t_Q53_12
+  - text: Unilateral high scrotal testis
+    code: unilateral_high_scrotal_testis
+    next: t_Q53_13
+- id: q_Q53_21
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: Bilateral intraabdominal testes
+    code: bilateral_intraabdominal_teste
+    next: t_Q53_211
+  - text: Bilateral inguinal testes
+    code: bilateral_inguinal_testes
+    next: t_Q53_212
+- id: q_Q53_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified, bilateral
+    code: unspecified_bilateral
+    next: t_Q53_20
+  - text: Abdominal testis, bilateral
+    code: abdominal_testis_bilateral
+    next: q_Q53_21
+  - text: Ectopic perineal testis, bilateral
+    code: ectopic_perineal_testis_bilate
+    next: t_Q53_22
+  - text: Bilateral high scrotal testes
+    code: bilateral_high_scrotal_testes
+    next: t_Q53_23
+- id: t_Q53_00
+  type: terminal
+  code: Q53.00
+  description: Ectopic testis, unspecified
+- id: t_Q53_01
+  type: terminal
+  code: Q53.01
+  description: Ectopic testis, unilateral
+- id: t_Q53_02
+  type: terminal
+  code: Q53.02
+  description: Ectopic testes, bilateral
+- id: t_Q53_10
+  type: terminal
+  code: Q53.10
+  description: Unspecified undescended testicle, unilateral
+- id: t_Q53_111
+  type: terminal
+  code: Q53.111
+  description: Unilateral intraabdominal testis
+- id: t_Q53_112
+  type: terminal
+  code: Q53.112
+  description: Unilateral inguinal testis
+- id: t_Q53_12
+  type: terminal
+  code: Q53.12
+  description: Ectopic perineal testis, unilateral
+- id: t_Q53_13
+  type: terminal
+  code: Q53.13
+  description: Unilateral high scrotal testis
+- id: t_Q53_20
+  type: terminal
+  code: Q53.20
+  description: Undescended testicle, unspecified, bilateral
+- id: t_Q53_211
+  type: terminal
+  code: Q53.211
+  description: Bilateral intraabdominal testes
+- id: t_Q53_212
+  type: terminal
+  code: Q53.212
+  description: Bilateral inguinal testes
+- id: t_Q53_22
+  type: terminal
+  code: Q53.22
+  description: Ectopic perineal testis, bilateral
+- id: t_Q53_23
+  type: terminal
+  code: Q53.23
+  description: Bilateral high scrotal testes
+- id: t_Q53_9
+  type: terminal
+  code: Q53.9
+  description: Undescended testicle, unspecified

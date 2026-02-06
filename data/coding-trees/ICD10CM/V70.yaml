@@ -1,0 +1,271 @@
+tree:
+  code_system: ICD10CM
+  entry_code: V70
+  title: Bus occupant injured in collision with pedestrian or animal
+  description: Guided coding for bus occupant injured in collision with pedestrian or animal
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_V70
+nodes:
+- id: q_V70
+  type: question
+  question: 'Select the specific type of bus occupant injured in collision with pedestrian or animal:'
+  answers:
+  - text: Driver of bus injured in collision with pedestrian or animal in nontraffic accident
+    code: driver_of_bus_injured_in_colli
+    next: q_V70_0
+  - text: Passenger on bus injured in collision with pedestrian or animal in nontraffic accident
+    code: passenger_on_bus_injured_in_co
+    next: q_V70_1
+  - text: Person on outside of bus injured in collision with pedestrian or animal in nontraffic accident
+    code: person_on_outside_of_bus_injur
+    next: q_V70_2
+  - text: Unspecified occupant of bus injured in collision with pedestrian or animal in nontraffic accident
+    code: unspecified_occupant_of_bus_in
+    next: q_V70_3
+  - text: Person boarding or alighting from bus injured in collision with pedestrian or animal
+    code: person_boarding_or_alighting_f
+    next: q_V70_4
+  - text: Driver of bus injured in collision with pedestrian or animal in traffic accident
+    code: driver_of_bus_injured_in_colli_2
+    next: q_V70_5
+  - text: Passenger on bus injured in collision with pedestrian or animal in traffic accident
+    code: passenger_on_bus_injured_in_co_2
+    next: q_V70_6
+  - text: Person on outside of bus injured in collision with pedestrian or animal in traffic accident
+    code: person_on_outside_of_bus_injur_2
+    next: q_V70_7
+  - text: Unspecified occupant of bus injured in collision with pedestrian or animal in traffic accident
+    code: unspecified_occupant_of_bus_in_2
+    next: q_V70_9
+- id: q_V70_0
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_0XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_0XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_0XXS
+- id: q_V70_1
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_1XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_1XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_1XXS
+- id: q_V70_2
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_2XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_2XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_2XXS
+- id: q_V70_3
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_3XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_3XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_3XXS
+- id: q_V70_4
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_4XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_4XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_4XXS
+- id: q_V70_5
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_5XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_5XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_5XXS
+- id: q_V70_6
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_6XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_6XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_6XXS
+- id: q_V70_7
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_7XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_7XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_7XXS
+- id: q_V70_9
+  type: question
+  question: What is the episode of care?
+  answers:
+  - text: initial encounter
+    code: initial_encounter
+    next: t_V70_9XXA
+  - text: subsequent encounter
+    code: subsequent_encounter
+    next: t_V70_9XXD
+  - text: sequela
+    code: sequela
+    next: t_V70_9XXS
+- id: t_V70_0XXA
+  type: terminal
+  code: V70.0XXA
+  description: Driver of bus injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V70_0XXD
+  type: terminal
+  code: V70.0XXD
+  description: Driver of bus injured in collision with pedestrian or animal in nontraffic accident, subsequent encounter
+- id: t_V70_0XXS
+  type: terminal
+  code: V70.0XXS
+  description: Driver of bus injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V70_1XXA
+  type: terminal
+  code: V70.1XXA
+  description: Passenger on bus injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V70_1XXD
+  type: terminal
+  code: V70.1XXD
+  description: Passenger on bus injured in collision with pedestrian or animal in nontraffic accident, subsequent encounter
+- id: t_V70_1XXS
+  type: terminal
+  code: V70.1XXS
+  description: Passenger on bus injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V70_2XXA
+  type: terminal
+  code: V70.2XXA
+  description: Person on outside of bus injured in collision with pedestrian or animal in nontraffic accident, initial encounter
+- id: t_V70_2XXD
+  type: terminal
+  code: V70.2XXD
+  description: Person on outside of bus injured in collision with pedestrian or animal in nontraffic accident, subsequent
+    encounter
+- id: t_V70_2XXS
+  type: terminal
+  code: V70.2XXS
+  description: Person on outside of bus injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V70_3XXA
+  type: terminal
+  code: V70.3XXA
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in nontraffic accident, initial
+    encounter
+- id: t_V70_3XXD
+  type: terminal
+  code: V70.3XXD
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in nontraffic accident, subsequent
+    encounter
+- id: t_V70_3XXS
+  type: terminal
+  code: V70.3XXS
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in nontraffic accident, sequela
+- id: t_V70_4XXA
+  type: terminal
+  code: V70.4XXA
+  description: Person boarding or alighting from bus injured in collision with pedestrian or animal, initial encounter
+- id: t_V70_4XXD
+  type: terminal
+  code: V70.4XXD
+  description: Person boarding or alighting from bus injured in collision with pedestrian or animal, subsequent encounter
+- id: t_V70_4XXS
+  type: terminal
+  code: V70.4XXS
+  description: Person boarding or alighting from bus injured in collision with pedestrian or animal, sequela
+- id: t_V70_5XXA
+  type: terminal
+  code: V70.5XXA
+  description: Driver of bus injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V70_5XXD
+  type: terminal
+  code: V70.5XXD
+  description: Driver of bus injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V70_5XXS
+  type: terminal
+  code: V70.5XXS
+  description: Driver of bus injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V70_6XXA
+  type: terminal
+  code: V70.6XXA
+  description: Passenger on bus injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V70_6XXD
+  type: terminal
+  code: V70.6XXD
+  description: Passenger on bus injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V70_6XXS
+  type: terminal
+  code: V70.6XXS
+  description: Passenger on bus injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V70_7XXA
+  type: terminal
+  code: V70.7XXA
+  description: Person on outside of bus injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V70_7XXD
+  type: terminal
+  code: V70.7XXD
+  description: Person on outside of bus injured in collision with pedestrian or animal in traffic accident, subsequent encounter
+- id: t_V70_7XXS
+  type: terminal
+  code: V70.7XXS
+  description: Person on outside of bus injured in collision with pedestrian or animal in traffic accident, sequela
+- id: t_V70_9XXA
+  type: terminal
+  code: V70.9XXA
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in traffic accident, initial encounter
+- id: t_V70_9XXD
+  type: terminal
+  code: V70.9XXD
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in traffic accident, subsequent
+    encounter
+- id: t_V70_9XXS
+  type: terminal
+  code: V70.9XXS
+  description: Unspecified occupant of bus injured in collision with pedestrian or animal in traffic accident, sequela

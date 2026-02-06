@@ -1,0 +1,92 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H36
+  title: Retinal disorders in diseases classified elsewhere
+  description: Guided coding for retinal disorders in diseases classified elsewhere
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H36_8
+nodes:
+- id: q_H36_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nonproliferative sickle-cell retinopathy
+    code: nonproliferative_sickle_cell_r
+    next: q_H36_81
+  - text: Proliferative sickle-cell retinopathy
+    code: proliferative_sickle_cell_reti
+    next: q_H36_82
+  - text: Other retinal disorders in diseases classified elsewhere
+    code: other_retinal_disorders_in_dis
+    next: t_H36_89
+- id: q_H36_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H36_811
+  - text: left eye
+    code: left_eye
+    next: t_H36_812
+  - text: bilateral
+    code: bilateral
+    next: t_H36_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H36_819
+- id: q_H36_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H36_821
+  - text: left eye
+    code: left_eye
+    next: t_H36_822
+  - text: bilateral
+    code: bilateral
+    next: t_H36_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H36_829
+- id: t_H36_811
+  type: terminal
+  code: H36.811
+  description: Nonproliferative sickle-cell retinopathy, right eye
+- id: t_H36_812
+  type: terminal
+  code: H36.812
+  description: Nonproliferative sickle-cell retinopathy, left eye
+- id: t_H36_813
+  type: terminal
+  code: H36.813
+  description: Nonproliferative sickle-cell retinopathy, bilateral
+- id: t_H36_819
+  type: terminal
+  code: H36.819
+  description: Nonproliferative sickle-cell retinopathy, unspecified eye
+- id: t_H36_821
+  type: terminal
+  code: H36.821
+  description: Proliferative sickle-cell retinopathy, right eye
+- id: t_H36_822
+  type: terminal
+  code: H36.822
+  description: Proliferative sickle-cell retinopathy, left eye
+- id: t_H36_823
+  type: terminal
+  code: H36.823
+  description: Proliferative sickle-cell retinopathy, bilateral
+- id: t_H36_829
+  type: terminal
+  code: H36.829
+  description: Proliferative sickle-cell retinopathy, unspecified eye
+- id: t_H36_89
+  type: terminal
+  code: H36.89
+  description: Other retinal disorders in diseases classified elsewhere

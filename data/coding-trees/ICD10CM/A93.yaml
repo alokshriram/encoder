@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: A93
+  title: Other arthropod-borne viral fevers, not elsewhere classified
+  description: Guided coding for other arthropod-borne viral fevers, not elsewhere classified
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_A93
+nodes:
+- id: q_A93
+  type: question
+  question: 'Select the specific type of other arthropod-borne viral fevers, not elsewhere classified:'
+  answers:
+  - text: Oropouche virus disease
+    code: oropouche_virus_disease
+    next: t_A93_0
+  - text: Sandfly fever
+    code: sandfly_fever
+    next: t_A93_1
+  - text: Colorado tick fever
+    code: colorado_tick_fever
+    next: t_A93_2
+  - text: specified arthropod-borne viral fevers
+    code: specified_arthropod_borne_vira
+    next: t_A93_8
+- id: t_A93_0
+  type: terminal
+  code: A93.0
+  description: Oropouche virus disease
+- id: t_A93_1
+  type: terminal
+  code: A93.1
+  description: Sandfly fever
+- id: t_A93_2
+  type: terminal
+  code: A93.2
+  description: Colorado tick fever
+- id: t_A93_8
+  type: terminal
+  code: A93.8
+  description: Other specified arthropod-borne viral fevers

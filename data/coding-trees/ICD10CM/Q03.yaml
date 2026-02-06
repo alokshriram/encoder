@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: Q03
+  title: Congenital hydrocephalus
+  description: Guided coding for congenital hydrocephalus
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_Q03
+nodes:
+- id: q_Q03
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Malformations of aqueduct of Sylvius
+    code: malformations_of_aqueduct_of_s
+    next: t_Q03_0
+  - text: Atresia of foramina of Magendie and Luschka
+    code: atresia_of_foramina_of_magendi
+    next: t_Q03_1
+  - text: Other congenital hydrocephalus
+    code: other_congenital_hydrocephalus
+    next: t_Q03_8
+  - text: unspecified
+    code: unspecified
+    next: t_Q03_9
+- id: t_Q03_0
+  type: terminal
+  code: Q03.0
+  description: Malformations of aqueduct of Sylvius
+- id: t_Q03_1
+  type: terminal
+  code: Q03.1
+  description: Atresia of foramina of Magendie and Luschka
+- id: t_Q03_8
+  type: terminal
+  code: Q03.8
+  description: Other congenital hydrocephalus
+- id: t_Q03_9
+  type: terminal
+  code: Q03.9
+  description: Congenital hydrocephalus, unspecified

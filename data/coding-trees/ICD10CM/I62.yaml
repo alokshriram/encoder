@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I62
+  title: Other and unspecified nontraumatic intracranial hemorrhage
+  description: Guided coding for other and unspecified nontraumatic intracranial hemorrhage
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_I62
+nodes:
+- id: q_I62
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Nontraumatic subdural hemorrhage
+    code: nontraumatic_subdural_hemorrha
+    next: q_I62_0
+  - text: Nontraumatic extradural hemorrhage
+    code: nontraumatic_extradural_hemorr
+    next: t_I62_1
+  - text: Nontraumatic intracranial hemorrhage, unspecified
+    code: nontraumatic_intracranial_hemo
+    next: t_I62_9
+- id: q_I62_0
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: unspecified
+    code: unspecified
+    next: t_I62_00
+  - text: acute subdural hemorrhage
+    code: acute_subdural_hemorrhage
+    next: t_I62_01
+  - text: subacute subdural hemorrhage
+    code: subacute_subdural_hemorrhage
+    next: t_I62_02
+  - text: chronic subdural hemorrhage
+    code: chronic_subdural_hemorrhage
+    next: t_I62_03
+- id: t_I62_00
+  type: terminal
+  code: I62.00
+  description: Nontraumatic subdural hemorrhage, unspecified
+- id: t_I62_01
+  type: terminal
+  code: I62.01
+  description: Nontraumatic acute subdural hemorrhage
+- id: t_I62_02
+  type: terminal
+  code: I62.02
+  description: Nontraumatic subacute subdural hemorrhage
+- id: t_I62_03
+  type: terminal
+  code: I62.03
+  description: Nontraumatic chronic subdural hemorrhage
+- id: t_I62_1
+  type: terminal
+  code: I62.1
+  description: Nontraumatic extradural hemorrhage
+- id: t_I62_9
+  type: terminal
+  code: I62.9
+  description: Nontraumatic intracranial hemorrhage, unspecified

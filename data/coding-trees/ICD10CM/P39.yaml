@@ -1,0 +1,64 @@
+tree:
+  code_system: ICD10CM
+  entry_code: P39
+  title: Other infections specific to the perinatal period
+  description: Guided coding for other infections specific to the perinatal period
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_P39
+nodes:
+- id: q_P39
+  type: question
+  question: 'Select the specific type of other infections specific to the perinatal period:'
+  answers:
+  - text: Neonatal infective mastitis
+    code: neonatal_infective_mastitis
+    next: t_P39_0
+  - text: Neonatal conjunctivitis and dacryocystitis
+    code: neonatal_conjunctivitis_and_da
+    next: t_P39_1
+  - text: Intra-amniotic infection affecting newborn, not elsewhere classified
+    code: intra_amniotic_infection_affec
+    next: t_P39_2
+  - text: Neonatal urinary tract infection
+    code: neonatal_urinary_tract_infecti
+    next: t_P39_3
+  - text: Neonatal skin infection
+    code: neonatal_skin_infection
+    next: t_P39_4
+  - text: specified infections specific to the perinatal period
+    code: specified_infections_specific_
+    next: t_P39_8
+  - text: Infection specific to the perinatal period, unspecified
+    code: infection_specific_to_the_peri
+    next: t_P39_9
+- id: t_P39_0
+  type: terminal
+  code: P39.0
+  description: Neonatal infective mastitis
+- id: t_P39_1
+  type: terminal
+  code: P39.1
+  description: Neonatal conjunctivitis and dacryocystitis
+- id: t_P39_2
+  type: terminal
+  code: P39.2
+  description: Intra-amniotic infection affecting newborn, not elsewhere classified
+- id: t_P39_3
+  type: terminal
+  code: P39.3
+  description: Neonatal urinary tract infection
+- id: t_P39_4
+  type: terminal
+  code: P39.4
+  description: Neonatal skin infection
+- id: t_P39_8
+  type: terminal
+  code: P39.8
+  description: Other specified infections specific to the perinatal period
+- id: t_P39_9
+  type: terminal
+  code: P39.9
+  description: Infection specific to the perinatal period, unspecified

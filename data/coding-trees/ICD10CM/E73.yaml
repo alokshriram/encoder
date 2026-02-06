@@ -1,0 +1,43 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E73
+  title: Lactose intolerance
+  description: Guided coding for lactose intolerance
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_E73
+nodes:
+- id: q_E73
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: Congenital lactase deficiency
+    code: congenital_lactase_deficiency
+    next: t_E73_0
+  - text: Secondary lactase deficiency
+    code: secondary_lactase_deficiency
+    next: t_E73_1
+  - text: Other lactose intolerance
+    code: other_lactose_intolerance
+    next: t_E73_8
+  - text: unspecified
+    code: unspecified
+    next: t_E73_9
+- id: t_E73_0
+  type: terminal
+  code: E73.0
+  description: Congenital lactase deficiency
+- id: t_E73_1
+  type: terminal
+  code: E73.1
+  description: Secondary lactase deficiency
+- id: t_E73_8
+  type: terminal
+  code: E73.8
+  description: Other lactose intolerance
+- id: t_E73_9
+  type: terminal
+  code: E73.9
+  description: Lactose intolerance, unspecified

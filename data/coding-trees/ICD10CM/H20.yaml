@@ -1,0 +1,358 @@
+tree:
+  code_system: ICD10CM
+  entry_code: H20
+  title: Iridocyclitis
+  description: Guided coding for iridocyclitis
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_H20
+nodes:
+- id: q_H20
+  type: question
+  question: Is this acute or chronic?
+  answers:
+  - text: Acute and subacute iridocyclitis
+    code: acute_and_subacute_iridocyclit
+    next: q_H20_0
+  - text: Chronic iridocyclitis
+    code: chronic_iridocyclitis
+    next: q_H20_1
+  - text: Lens-induced iridocyclitis
+    code: lens_induced_iridocyclitis
+    next: q_H20_2
+  - text: Other iridocyclitis
+    code: other_iridocyclitis
+    next: q_H20_8
+  - text: Unspecified iridocyclitis
+    code: unspecified_iridocyclitis
+    next: t_H20_9
+- id: q_H20_01
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_011
+  - text: left eye
+    code: left_eye
+    next: t_H20_012
+  - text: bilateral
+    code: bilateral
+    next: t_H20_013
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_019
+- id: q_H20_02
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_021
+  - text: left eye
+    code: left_eye
+    next: t_H20_022
+  - text: bilateral
+    code: bilateral
+    next: t_H20_023
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_029
+- id: q_H20_03
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_031
+  - text: left eye
+    code: left_eye
+    next: t_H20_032
+  - text: bilateral
+    code: bilateral
+    next: t_H20_033
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_039
+- id: q_H20_04
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_041
+  - text: left eye
+    code: left_eye
+    next: t_H20_042
+  - text: bilateral
+    code: bilateral
+    next: t_H20_043
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_049
+- id: q_H20_05
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_051
+  - text: left eye
+    code: left_eye
+    next: t_H20_052
+  - text: bilateral
+    code: bilateral
+    next: t_H20_053
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_059
+- id: q_H20_0
+  type: question
+  question: 'Select the specific type of acute and subacute iridocyclitis:'
+  answers:
+  - text: Unspecified acute and subacute iridocyclitis
+    code: unspecified_acute_and_subacute
+    next: t_H20_00
+  - text: Primary iridocyclitis
+    code: primary_iridocyclitis
+    next: q_H20_01
+  - text: Recurrent acute iridocyclitis
+    code: recurrent_acute_iridocyclitis
+    next: q_H20_02
+  - text: Secondary infectious iridocyclitis
+    code: secondary_infectious_iridocycl
+    next: q_H20_03
+  - text: Secondary noninfectious iridocyclitis
+    code: secondary_noninfectious_iridoc
+    next: q_H20_04
+  - text: Hypopyon
+    code: hypopyon
+    next: q_H20_05
+- id: q_H20_1
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_10
+  - text: right eye
+    code: right_eye
+    next: t_H20_11
+  - text: left eye
+    code: left_eye
+    next: t_H20_12
+  - text: bilateral
+    code: bilateral
+    next: t_H20_13
+- id: q_H20_2
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_20
+  - text: right eye
+    code: right_eye
+    next: t_H20_21
+  - text: left eye
+    code: left_eye
+    next: t_H20_22
+  - text: bilateral
+    code: bilateral
+    next: t_H20_23
+- id: q_H20_81
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_811
+  - text: left eye
+    code: left_eye
+    next: t_H20_812
+  - text: bilateral
+    code: bilateral
+    next: t_H20_813
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_819
+- id: q_H20_82
+  type: question
+  question: Which side is affected?
+  answers:
+  - text: right eye
+    code: right_eye
+    next: t_H20_821
+  - text: left eye
+    code: left_eye
+    next: t_H20_822
+  - text: bilateral
+    code: bilateral
+    next: t_H20_823
+  - text: unspecified eye
+    code: unspecified_eye
+    next: t_H20_829
+- id: q_H20_8
+  type: question
+  question: 'Select the specific type of other iridocyclitis:'
+  answers:
+  - text: Fuchs' heterochromic cyclitis
+    code: fuchs_heterochromic_cyclitis
+    next: q_H20_81
+  - text: Vogt-Koyanagi syndrome
+    code: vogt_koyanagi_syndrome
+    next: q_H20_82
+- id: t_H20_00
+  type: terminal
+  code: H20.00
+  description: Unspecified acute and subacute iridocyclitis
+- id: t_H20_011
+  type: terminal
+  code: H20.011
+  description: Primary iridocyclitis, right eye
+- id: t_H20_012
+  type: terminal
+  code: H20.012
+  description: Primary iridocyclitis, left eye
+- id: t_H20_013
+  type: terminal
+  code: H20.013
+  description: Primary iridocyclitis, bilateral
+- id: t_H20_019
+  type: terminal
+  code: H20.019
+  description: Primary iridocyclitis, unspecified eye
+- id: t_H20_021
+  type: terminal
+  code: H20.021
+  description: Recurrent acute iridocyclitis, right eye
+- id: t_H20_022
+  type: terminal
+  code: H20.022
+  description: Recurrent acute iridocyclitis, left eye
+- id: t_H20_023
+  type: terminal
+  code: H20.023
+  description: Recurrent acute iridocyclitis, bilateral
+- id: t_H20_029
+  type: terminal
+  code: H20.029
+  description: Recurrent acute iridocyclitis, unspecified eye
+- id: t_H20_031
+  type: terminal
+  code: H20.031
+  description: Secondary infectious iridocyclitis, right eye
+- id: t_H20_032
+  type: terminal
+  code: H20.032
+  description: Secondary infectious iridocyclitis, left eye
+- id: t_H20_033
+  type: terminal
+  code: H20.033
+  description: Secondary infectious iridocyclitis, bilateral
+- id: t_H20_039
+  type: terminal
+  code: H20.039
+  description: Secondary infectious iridocyclitis, unspecified eye
+- id: t_H20_041
+  type: terminal
+  code: H20.041
+  description: Secondary noninfectious iridocyclitis, right eye
+- id: t_H20_042
+  type: terminal
+  code: H20.042
+  description: Secondary noninfectious iridocyclitis, left eye
+- id: t_H20_043
+  type: terminal
+  code: H20.043
+  description: Secondary noninfectious iridocyclitis, bilateral
+- id: t_H20_049
+  type: terminal
+  code: H20.049
+  description: Secondary noninfectious iridocyclitis, unspecified eye
+- id: t_H20_051
+  type: terminal
+  code: H20.051
+  description: Hypopyon, right eye
+- id: t_H20_052
+  type: terminal
+  code: H20.052
+  description: Hypopyon, left eye
+- id: t_H20_053
+  type: terminal
+  code: H20.053
+  description: Hypopyon, bilateral
+- id: t_H20_059
+  type: terminal
+  code: H20.059
+  description: Hypopyon, unspecified eye
+- id: t_H20_10
+  type: terminal
+  code: H20.10
+  description: Chronic iridocyclitis, unspecified eye
+- id: t_H20_11
+  type: terminal
+  code: H20.11
+  description: Chronic iridocyclitis, right eye
+- id: t_H20_12
+  type: terminal
+  code: H20.12
+  description: Chronic iridocyclitis, left eye
+- id: t_H20_13
+  type: terminal
+  code: H20.13
+  description: Chronic iridocyclitis, bilateral
+- id: t_H20_20
+  type: terminal
+  code: H20.20
+  description: Lens-induced iridocyclitis, unspecified eye
+- id: t_H20_21
+  type: terminal
+  code: H20.21
+  description: Lens-induced iridocyclitis, right eye
+- id: t_H20_22
+  type: terminal
+  code: H20.22
+  description: Lens-induced iridocyclitis, left eye
+- id: t_H20_23
+  type: terminal
+  code: H20.23
+  description: Lens-induced iridocyclitis, bilateral
+- id: t_H20_811
+  type: terminal
+  code: H20.811
+  description: Fuchs' heterochromic cyclitis, right eye
+- id: t_H20_812
+  type: terminal
+  code: H20.812
+  description: Fuchs' heterochromic cyclitis, left eye
+- id: t_H20_813
+  type: terminal
+  code: H20.813
+  description: Fuchs' heterochromic cyclitis, bilateral
+- id: t_H20_819
+  type: terminal
+  code: H20.819
+  description: Fuchs' heterochromic cyclitis, unspecified eye
+- id: t_H20_821
+  type: terminal
+  code: H20.821
+  description: Vogt-Koyanagi syndrome, right eye
+- id: t_H20_822
+  type: terminal
+  code: H20.822
+  description: Vogt-Koyanagi syndrome, left eye
+- id: t_H20_823
+  type: terminal
+  code: H20.823
+  description: Vogt-Koyanagi syndrome, bilateral
+- id: t_H20_829
+  type: terminal
+  code: H20.829
+  description: Vogt-Koyanagi syndrome, unspecified eye
+- id: t_H20_9
+  type: terminal
+  code: H20.9
+  description: Unspecified iridocyclitis

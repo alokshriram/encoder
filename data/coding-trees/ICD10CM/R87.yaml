@@ -1,0 +1,276 @@
+tree:
+  code_system: ICD10CM
+  entry_code: R87
+  title: Abnormal findings in specimens from female genital organs
+  description: Guided coding for abnormal findings in specimens from female genital organs
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: false
+  generator: rules
+root: q_R87
+nodes:
+- id: q_R87
+  type: question
+  question: 'Select the specific type of abnormal findings in specimens from female genital organs:'
+  answers:
+  - text: level of enzymes in specimens from female genital organs
+    code: level_of_enzymes_in_specimens_
+    next: t_R87_0
+  - text: level of hormones in specimens from female genital organs
+    code: level_of_hormones_in_specimens
+    next: t_R87_1
+  - text: level of other drugs, medicaments and biological substances in specimens from female genital organs
+    code: level_of_other_drugs_medicamen
+    next: t_R87_2
+  - text: level of substances chiefly nonmedicinal as to source in specimens from female genital organs
+    code: level_of_substances_chiefly_no
+    next: t_R87_3
+  - text: immunological findings in specimens from female genital organs
+    code: immunological_findings_in_spec
+    next: t_R87_4
+  - text: microbiological findings in specimens from female genital organs
+    code: microbiological_findings_in_sp
+    next: t_R87_5
+  - text: cytological findings in specimens from female genital organs
+    code: cytological_findings_in_specim
+    next: q_R87_6
+  - text: histological findings in specimens from female genital organs
+    code: histological_findings_in_speci
+    next: t_R87_7
+  - text: Other abnormal findings in specimens from female genital organs
+    code: other_abnormal_findings_in_spe
+    next: q_R87_8
+  - text: Unspecified abnormal finding in specimens from female genital organs
+    code: unspecified_abnormal_finding_i
+    next: t_R87_9
+- id: q_R87_61
+  type: question
+  question: 'Select the specific type of abnormal cytological findings in specimens from cervix uteri:'
+  answers:
+  - text: Atypical squamous cells of undetermined significance on cytologic smear of cervix (ASC-US)
+    code: atypical_squamous_cells_of_und
+    next: t_R87_610
+  - text: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of cervix (ASC-H)
+    code: atypical_squamous_cells_cannot
+    next: t_R87_611
+  - text: Low grade squamous intraepithelial lesion on cytologic smear of cervix (LGSIL)
+    code: low_grade_squamous_intraepithe
+    next: t_R87_612
+  - text: High grade squamous intraepithelial lesion on cytologic smear of cervix (HGSIL)
+    code: high_grade_squamous_intraepith
+    next: t_R87_613
+  - text: Cytologic evidence of malignancy on smear of cervix
+    code: cytologic_evidence_of_malignan
+    next: t_R87_614
+  - text: Unsatisfactory cytologic smear of cervix
+    code: unsatisfactory_cytologic_smear
+    next: t_R87_615
+  - text: Satisfactory cervical smear but lacking transformation zone
+    code: satisfactory_cervical_smear_bu
+    next: t_R87_616
+  - text: Other abnormal cytological findings on specimens from cervix uteri
+    code: other_abnormal_cytological_fin
+    next: t_R87_618
+  - text: Unspecified abnormal cytological findings in specimens from cervix uteri
+    code: unspecified_abnormal_cytologic
+    next: t_R87_619
+- id: q_R87_62
+  type: question
+  question: 'Select the specific type of abnormal cytological findings in specimens from vagina:'
+  answers:
+  - text: Atypical squamous cells of undetermined significance on cytologic smear of vagina (ASC-US)
+    code: atypical_squamous_cells_of_und
+    next: t_R87_620
+  - text: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of vagina (ASC-H)
+    code: atypical_squamous_cells_cannot
+    next: t_R87_621
+  - text: Low grade squamous intraepithelial lesion on cytologic smear of vagina (LGSIL)
+    code: low_grade_squamous_intraepithe
+    next: t_R87_622
+  - text: High grade squamous intraepithelial lesion on cytologic smear of vagina (HGSIL)
+    code: high_grade_squamous_intraepith
+    next: t_R87_623
+  - text: Cytologic evidence of malignancy on smear of vagina
+    code: cytologic_evidence_of_malignan
+    next: t_R87_624
+  - text: Unsatisfactory cytologic smear of vagina
+    code: unsatisfactory_cytologic_smear
+    next: t_R87_625
+  - text: Other abnormal cytological findings on specimens from vagina
+    code: other_abnormal_cytological_fin
+    next: t_R87_628
+  - text: Unspecified abnormal cytological findings in specimens from vagina
+    code: unspecified_abnormal_cytologic
+    next: t_R87_629
+- id: q_R87_6
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: cervix uteri
+    code: cervix_uteri
+    next: q_R87_61
+  - text: vagina
+    code: vagina
+    next: q_R87_62
+  - text: other female genital organs
+    code: other_female_genital_organs
+    next: t_R87_69
+- id: q_R87_81
+  type: question
+  question: 'Select the specific type of high risk human papillomavirus (hpv) dna test positive from female genital organs:'
+  answers:
+  - text: Cervical high risk human papillomavirus (HPV) DNA test positive
+    code: cervical_high_risk_human_papil
+    next: t_R87_810
+  - text: Vaginal high risk human papillomavirus (HPV) DNA test positive
+    code: vaginal_high_risk_human_papill
+    next: t_R87_811
+- id: q_R87_82
+  type: question
+  question: 'Select the specific type of low risk human papillomavirus (hpv) dna test positive from female genital organs:'
+  answers:
+  - text: Cervical low risk human papillomavirus (HPV) DNA test positive
+    code: cervical_low_risk_human_papill
+    next: t_R87_820
+  - text: Vaginal low risk human papillomavirus (HPV) DNA test positive
+    code: vaginal_low_risk_human_papillo
+    next: t_R87_821
+- id: q_R87_8
+  type: question
+  question: Is the specific type documented?
+  answers:
+  - text: High risk human papillomavirus (HPV) DNA test positive from female genital organs
+    code: high_risk_human_papillomavirus
+    next: q_R87_81
+  - text: Low risk human papillomavirus (HPV) DNA test positive from female genital organs
+    code: low_risk_human_papillomavirus_
+    next: q_R87_82
+  - text: Other abnormal findings in specimens from female genital organs
+    code: other_abnormal_findings_in_spe
+    next: t_R87_89
+- id: t_R87_0
+  type: terminal
+  code: R87.0
+  description: Abnormal level of enzymes in specimens from female genital organs
+- id: t_R87_1
+  type: terminal
+  code: R87.1
+  description: Abnormal level of hormones in specimens from female genital organs
+- id: t_R87_2
+  type: terminal
+  code: R87.2
+  description: Abnormal level of other drugs, medicaments and biological substances in specimens from female genital organs
+- id: t_R87_3
+  type: terminal
+  code: R87.3
+  description: Abnormal level of substances chiefly nonmedicinal as to source in specimens from female genital organs
+- id: t_R87_4
+  type: terminal
+  code: R87.4
+  description: Abnormal immunological findings in specimens from female genital organs
+- id: t_R87_5
+  type: terminal
+  code: R87.5
+  description: Abnormal microbiological findings in specimens from female genital organs
+- id: t_R87_610
+  type: terminal
+  code: R87.610
+  description: Atypical squamous cells of undetermined significance on cytologic smear of cervix (ASC-US)
+- id: t_R87_611
+  type: terminal
+  code: R87.611
+  description: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of cervix
+    (ASC-H)
+- id: t_R87_612
+  type: terminal
+  code: R87.612
+  description: Low grade squamous intraepithelial lesion on cytologic smear of cervix (LGSIL)
+- id: t_R87_613
+  type: terminal
+  code: R87.613
+  description: High grade squamous intraepithelial lesion on cytologic smear of cervix (HGSIL)
+- id: t_R87_614
+  type: terminal
+  code: R87.614
+  description: Cytologic evidence of malignancy on smear of cervix
+- id: t_R87_615
+  type: terminal
+  code: R87.615
+  description: Unsatisfactory cytologic smear of cervix
+- id: t_R87_616
+  type: terminal
+  code: R87.616
+  description: Satisfactory cervical smear but lacking transformation zone
+- id: t_R87_618
+  type: terminal
+  code: R87.618
+  description: Other abnormal cytological findings on specimens from cervix uteri
+- id: t_R87_619
+  type: terminal
+  code: R87.619
+  description: Unspecified abnormal cytological findings in specimens from cervix uteri
+- id: t_R87_620
+  type: terminal
+  code: R87.620
+  description: Atypical squamous cells of undetermined significance on cytologic smear of vagina (ASC-US)
+- id: t_R87_621
+  type: terminal
+  code: R87.621
+  description: Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of vagina
+    (ASC-H)
+- id: t_R87_622
+  type: terminal
+  code: R87.622
+  description: Low grade squamous intraepithelial lesion on cytologic smear of vagina (LGSIL)
+- id: t_R87_623
+  type: terminal
+  code: R87.623
+  description: High grade squamous intraepithelial lesion on cytologic smear of vagina (HGSIL)
+- id: t_R87_624
+  type: terminal
+  code: R87.624
+  description: Cytologic evidence of malignancy on smear of vagina
+- id: t_R87_625
+  type: terminal
+  code: R87.625
+  description: Unsatisfactory cytologic smear of vagina
+- id: t_R87_628
+  type: terminal
+  code: R87.628
+  description: Other abnormal cytological findings on specimens from vagina
+- id: t_R87_629
+  type: terminal
+  code: R87.629
+  description: Unspecified abnormal cytological findings in specimens from vagina
+- id: t_R87_69
+  type: terminal
+  code: R87.69
+  description: Abnormal cytological findings in specimens from other female genital organs
+- id: t_R87_7
+  type: terminal
+  code: R87.7
+  description: Abnormal histological findings in specimens from female genital organs
+- id: t_R87_810
+  type: terminal
+  code: R87.810
+  description: Cervical high risk human papillomavirus (HPV) DNA test positive
+- id: t_R87_811
+  type: terminal
+  code: R87.811
+  description: Vaginal high risk human papillomavirus (HPV) DNA test positive
+- id: t_R87_820
+  type: terminal
+  code: R87.820
+  description: Cervical low risk human papillomavirus (HPV) DNA test positive
+- id: t_R87_821
+  type: terminal
+  code: R87.821
+  description: Vaginal low risk human papillomavirus (HPV) DNA test positive
+- id: t_R87_89
+  type: terminal
+  code: R87.89
+  description: Other abnormal findings in specimens from female genital organs
+- id: t_R87_9
+  type: terminal
+  code: R87.9
+  description: Unspecified abnormal finding in specimens from female genital organs
