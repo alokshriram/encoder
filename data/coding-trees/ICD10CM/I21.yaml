@@ -1,0 +1,177 @@
+tree:
+  code_system: ICD10CM
+  entry_code: I21
+  title: Acute myocardial infarction
+  description: Guided coding for acute myocardial infarction (heart attack)
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: true
+  generator: manual
+
+root: q1_mi_type
+
+nodes:
+  # First question: Type of MI
+  - id: q1_mi_type
+    type: question
+    question: What type of myocardial infarction?
+    help: >
+      STEMI (ST-elevation MI) shows ST-segment elevation on ECG, indicating complete
+      coronary artery occlusion. NSTEMI shows no ST elevation but has elevated cardiac
+      enzymes. Type 2 MI is caused by supply/demand mismatch rather than plaque rupture.
+    answers:
+      - text: STEMI (ST-elevation MI)
+        code: stemi
+        next: q2_stemi_location
+      - text: NSTEMI (Non-ST-elevation MI)
+        code: nstemi
+        next: t_I21_4
+      - text: Type 2 MI (demand ischemia)
+        code: type2
+        next: t_I21_A1
+      - text: Other type of MI
+        code: other
+        next: t_I21_A9
+      - text: MI with coronary microvascular dysfunction
+        code: microvascular
+        next: t_I21_B
+      - text: Unspecified
+        code: unspecified
+        next: t_I21_9
+
+  # STEMI location question
+  - id: q2_stemi_location
+    type: question
+    question: Which wall of the heart is involved?
+    help: >
+      Anterior wall MI typically involves LAD territory. Inferior wall MI involves
+      RCA or circumflex territory. Location is determined by ECG lead changes.
+    answers:
+      - text: Anterior wall
+        code: anterior
+        next: q3_anterior_artery
+      - text: Inferior wall
+        code: inferior
+        next: q3_inferior_artery
+      - text: Other sites (lateral, posterior)
+        code: other_sites
+        next: q3_other_artery
+      - text: Unspecified site
+        code: unspecified_site
+        next: t_I21_3
+
+  # Anterior wall - specific artery
+  - id: q3_anterior_artery
+    type: question
+    question: Which coronary artery is involved?
+    help: >
+      The left main and LAD supply the anterior wall. Select based on
+      catheterization findings or clinical documentation.
+    answers:
+      - text: Left main coronary artery
+        code: left_main
+        next: t_I21_01
+      - text: Left anterior descending (LAD)
+        code: lad
+        next: t_I21_02
+      - text: Other coronary artery of anterior wall
+        code: other_anterior
+        next: t_I21_09
+
+  # Inferior wall - specific artery
+  - id: q3_inferior_artery
+    type: question
+    question: Which coronary artery is involved?
+    help: The RCA typically supplies the inferior wall in right-dominant circulation.
+    answers:
+      - text: Right coronary artery (RCA)
+        code: rca
+        next: t_I21_11
+      - text: Other coronary artery of inferior wall
+        code: other_inferior
+        next: t_I21_19
+
+  # Other sites - specific artery
+  - id: q3_other_artery
+    type: question
+    question: Which coronary artery is involved?
+    help: The left circumflex typically supplies the lateral wall.
+    answers:
+      - text: Left circumflex
+        code: circumflex
+        next: t_I21_21
+      - text: Other sites
+        code: other
+        next: t_I21_29
+
+  # Terminal nodes - STEMI anterior
+  - id: t_I21_01
+    type: terminal
+    code: I21.01
+    description: ST elevation (STEMI) myocardial infarction involving left main coronary artery
+
+  - id: t_I21_02
+    type: terminal
+    code: I21.02
+    description: ST elevation (STEMI) myocardial infarction involving left anterior descending coronary artery
+
+  - id: t_I21_09
+    type: terminal
+    code: I21.09
+    description: ST elevation (STEMI) myocardial infarction involving other coronary artery of anterior wall
+
+  # Terminal nodes - STEMI inferior
+  - id: t_I21_11
+    type: terminal
+    code: I21.11
+    description: ST elevation (STEMI) myocardial infarction involving right coronary artery
+
+  - id: t_I21_19
+    type: terminal
+    code: I21.19
+    description: ST elevation (STEMI) myocardial infarction involving other coronary artery of inferior wall
+
+  # Terminal nodes - STEMI other sites
+  - id: t_I21_21
+    type: terminal
+    code: I21.21
+    description: ST elevation (STEMI) myocardial infarction involving left circumflex coronary artery
+
+  - id: t_I21_29
+    type: terminal
+    code: I21.29
+    description: ST elevation (STEMI) myocardial infarction involving other sites
+
+  # Terminal nodes - STEMI unspecified
+  - id: t_I21_3
+    type: terminal
+    code: I21.3
+    description: ST elevation (STEMI) myocardial infarction of unspecified site
+
+  # Terminal nodes - NSTEMI
+  - id: t_I21_4
+    type: terminal
+    code: I21.4
+    description: Non-ST elevation (NSTEMI) myocardial infarction
+
+  # Terminal nodes - Other types
+  - id: t_I21_A1
+    type: terminal
+    code: I21.A1
+    description: Myocardial infarction type 2
+
+  - id: t_I21_A9
+    type: terminal
+    code: I21.A9
+    description: Other myocardial infarction type
+
+  - id: t_I21_B
+    type: terminal
+    code: I21.B
+    description: Myocardial infarction with coronary microvascular dysfunction
+
+  # Terminal node - unspecified
+  - id: t_I21_9
+    type: terminal
+    code: I21.9
+    description: Acute myocardial infarction, unspecified

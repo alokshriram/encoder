@@ -1,0 +1,358 @@
+tree:
+  code_system: ICD10CM
+  entry_code: E11
+  title: Type 2 diabetes mellitus
+  description: Guided coding for Type 2 diabetes mellitus with complications
+  version: '1.0'
+  generated: '2026-02-05'
+  reviewed: true
+  generator: manual
+
+root: q1_complications
+
+nodes:
+  # First question: Complications present?
+  - id: q1_complications
+    type: question
+    question: Are there documented diabetic complications?
+    help: >
+      Type 2 diabetes codes are organized by organ system complications.
+      Select the primary complication or 'without complications' if diabetes
+      is well-controlled with no end-organ damage documented.
+    answers:
+      - text: Hyperosmolarity
+        code: hyperosmolarity
+        next: q2_hyperosmolarity
+      - text: Ketoacidosis
+        code: ketoacidosis
+        next: q2_ketoacidosis
+      - text: Kidney complications
+        code: kidney
+        next: q2_kidney
+      - text: Eye complications
+        code: eye
+        next: q2_eye
+      - text: Neurological complications
+        code: neuro
+        next: q2_neuro
+      - text: Circulatory complications
+        code: circulatory
+        next: q2_circulatory
+      - text: Other specified complications
+        code: other
+        next: q2_other
+      - text: Unspecified complications
+        code: unspecified_comp
+        next: t_E11_8
+      - text: Without complications
+        code: no_complications
+        next: t_E11_9
+
+  # Hyperosmolarity sub-questions
+  - id: q2_hyperosmolarity
+    type: question
+    question: Is coma present?
+    help: Hyperosmolar hyperglycemic state (HHS) may present with or without coma.
+    answers:
+      - text: With hyperosmolar coma
+        code: with_coma
+        next: t_E11_01
+      - text: Without coma
+        code: without_coma
+        next: t_E11_00
+
+  # Ketoacidosis sub-questions
+  - id: q2_ketoacidosis
+    type: question
+    question: Is coma present?
+    help: Diabetic ketoacidosis (DKA) - uncommon in Type 2 but can occur.
+    answers:
+      - text: With coma
+        code: with_coma
+        next: t_E11_11
+      - text: Without coma
+        code: without_coma
+        next: t_E11_10
+
+  # Kidney complications
+  - id: q2_kidney
+    type: question
+    question: What type of kidney complication?
+    help: >
+      Diabetic nephropathy progresses through stages. CKD staging should be
+      coded additionally when documented.
+    answers:
+      - text: Diabetic nephropathy
+        code: nephropathy
+        next: t_E11_21
+      - text: Diabetic chronic kidney disease
+        code: ckd
+        next: t_E11_22
+      - text: Other diabetic kidney complication
+        code: other_kidney
+        next: t_E11_29
+
+  # Eye complications
+  - id: q2_eye
+    type: question
+    question: What type of eye complication?
+    help: >
+      Diabetic retinopathy is the most common. Severity and presence of macular
+      edema should be documented. Additional codes for laterality may apply.
+    answers:
+      - text: Diabetic retinopathy
+        code: retinopathy
+        next: q3_retinopathy
+      - text: Diabetic cataract
+        code: cataract
+        next: t_E11_36
+      - text: Other diabetic ophthalmic complication
+        code: other_eye
+        next: t_E11_39
+
+  # Retinopathy severity
+  - id: q3_retinopathy
+    type: question
+    question: What is the retinopathy severity?
+    help: >
+      NPDR = Non-proliferative diabetic retinopathy (mild, moderate, severe).
+      PDR = Proliferative diabetic retinopathy. Specify macular edema separately.
+    answers:
+      - text: Unspecified retinopathy
+        code: unspecified
+        next: t_E11_319
+      - text: Mild NPDR
+        code: mild_npdr
+        next: t_E11_329
+      - text: Moderate NPDR
+        code: moderate_npdr
+        next: t_E11_339
+      - text: Severe NPDR
+        code: severe_npdr
+        next: t_E11_349
+      - text: Proliferative retinopathy (PDR)
+        code: pdr
+        next: t_E11_359
+
+  # Neurological complications
+  - id: q2_neuro
+    type: question
+    question: What type of neurological complication?
+    help: Diabetic neuropathy can affect peripheral or autonomic nerves.
+    answers:
+      - text: Unspecified neuropathy
+        code: unspecified
+        next: t_E11_40
+      - text: Peripheral neuropathy (polyneuropathy)
+        code: peripheral
+        next: t_E11_42
+      - text: Autonomic neuropathy
+        code: autonomic
+        next: t_E11_43
+      - text: Diabetic amyotrophy
+        code: amyotrophy
+        next: t_E11_44
+      - text: Other neurological complication
+        code: other_neuro
+        next: t_E11_49
+
+  # Circulatory complications
+  - id: q2_circulatory
+    type: question
+    question: What type of circulatory complication?
+    help: >
+      Peripheral angiopathy includes both atherosclerosis and microvascular disease.
+      Gangrene indicates severe ischemia.
+    answers:
+      - text: Peripheral angiopathy without gangrene
+        code: angiopathy
+        next: t_E11_51
+      - text: Peripheral angiopathy with gangrene
+        code: gangrene
+        next: t_E11_52
+      - text: Other circulatory complication
+        code: other_circ
+        next: t_E11_59
+
+  # Other complications
+  - id: q2_other
+    type: question
+    question: What other complication?
+    help: Select the most specific complication documented.
+    answers:
+      - text: Diabetic arthropathy
+        code: arthropathy
+        next: t_E11_610
+      - text: Diabetic skin complication
+        code: skin
+        next: t_E11_620
+      - text: Oral complications
+        code: oral
+        next: t_E11_630
+      - text: Hypoglycemia
+        code: hypoglycemia
+        next: t_E11_649
+      - text: Hyperglycemia
+        code: hyperglycemia
+        next: t_E11_65
+      - text: Other specified complication
+        code: other_spec
+        next: t_E11_69
+
+  # Terminal nodes - Hyperosmolarity
+  - id: t_E11_00
+    type: terminal
+    code: E11.00
+    description: Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+
+  - id: t_E11_01
+    type: terminal
+    code: E11.01
+    description: Type 2 diabetes mellitus with hyperosmolarity with coma
+
+  # Terminal nodes - Ketoacidosis
+  - id: t_E11_10
+    type: terminal
+    code: E11.10
+    description: Type 2 diabetes mellitus with ketoacidosis without coma
+
+  - id: t_E11_11
+    type: terminal
+    code: E11.11
+    description: Type 2 diabetes mellitus with ketoacidosis with coma
+
+  # Terminal nodes - Kidney
+  - id: t_E11_21
+    type: terminal
+    code: E11.21
+    description: Type 2 diabetes mellitus with diabetic nephropathy
+
+  - id: t_E11_22
+    type: terminal
+    code: E11.22
+    description: Type 2 diabetes mellitus with diabetic chronic kidney disease
+
+  - id: t_E11_29
+    type: terminal
+    code: E11.29
+    description: Type 2 diabetes mellitus with other diabetic kidney complication
+
+  # Terminal nodes - Retinopathy (using unspecified laterality for simplicity)
+  - id: t_E11_319
+    type: terminal
+    code: E11.319
+    description: Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+
+  - id: t_E11_329
+    type: terminal
+    code: E11.329
+    description: Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+
+  - id: t_E11_339
+    type: terminal
+    code: E11.339
+    description: Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+
+  - id: t_E11_349
+    type: terminal
+    code: E11.349
+    description: Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+
+  - id: t_E11_359
+    type: terminal
+    code: E11.359
+    description: Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+
+  - id: t_E11_36
+    type: terminal
+    code: E11.36
+    description: Type 2 diabetes mellitus with diabetic cataract
+
+  - id: t_E11_39
+    type: terminal
+    code: E11.39
+    description: Type 2 diabetes mellitus with other diabetic ophthalmic complication
+
+  # Terminal nodes - Neurological
+  - id: t_E11_40
+    type: terminal
+    code: E11.40
+    description: Type 2 diabetes mellitus with diabetic neuropathy, unspecified
+
+  - id: t_E11_42
+    type: terminal
+    code: E11.42
+    description: Type 2 diabetes mellitus with diabetic polyneuropathy
+
+  - id: t_E11_43
+    type: terminal
+    code: E11.43
+    description: Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy
+
+  - id: t_E11_44
+    type: terminal
+    code: E11.44
+    description: Type 2 diabetes mellitus with diabetic amyotrophy
+
+  - id: t_E11_49
+    type: terminal
+    code: E11.49
+    description: Type 2 diabetes mellitus with other diabetic neurological complication
+
+  # Terminal nodes - Circulatory
+  - id: t_E11_51
+    type: terminal
+    code: E11.51
+    description: Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+
+  - id: t_E11_52
+    type: terminal
+    code: E11.52
+    description: Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+
+  - id: t_E11_59
+    type: terminal
+    code: E11.59
+    description: Type 2 diabetes mellitus with other circulatory complications
+
+  # Terminal nodes - Other
+  - id: t_E11_610
+    type: terminal
+    code: E11.610
+    description: Type 2 diabetes mellitus with diabetic neuropathic arthropathy
+
+  - id: t_E11_620
+    type: terminal
+    code: E11.620
+    description: Type 2 diabetes mellitus with diabetic dermatitis
+
+  - id: t_E11_630
+    type: terminal
+    code: E11.630
+    description: Type 2 diabetes mellitus with periodontal disease
+
+  - id: t_E11_649
+    type: terminal
+    code: E11.649
+    description: Type 2 diabetes mellitus with hypoglycemia without coma
+
+  - id: t_E11_65
+    type: terminal
+    code: E11.65
+    description: Type 2 diabetes mellitus with hyperglycemia
+
+  - id: t_E11_69
+    type: terminal
+    code: E11.69
+    description: Type 2 diabetes mellitus with other specified complication
+
+  # Terminal nodes - Unspecified/Without
+  - id: t_E11_8
+    type: terminal
+    code: E11.8
+    description: Type 2 diabetes mellitus with unspecified complications
+
+  - id: t_E11_9
+    type: terminal
+    code: E11.9
+    description: Type 2 diabetes mellitus without complications
